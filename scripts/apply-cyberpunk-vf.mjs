@@ -152,6 +152,23 @@ const unknown = Object.keys(VF).filter((id) => !ids.has(id));
 if (unknown.length) throw new Error(`ids inconnus : ${unknown.join(", ")}`);
 
 const EN = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "cyberpunk-voix-en.json"), "utf8"));
+const EN_SRC = {};
+for (const id of Object.keys(EN)) EN_SRC[id] = "https://cyberpunk.fandom.com/wiki/ (voiced_by)";
+// Persos Facile/Moyen sans voix, cherchés à la main (12-02) : crédits IMDb de Phantom Liberty.
+const IMDB_PL = "https://www.imdb.com/title/tt25808274/fullcredits/";
+const EN_EXTRA = {
+  "carl-robinson": ["Cyril Nri", IMDB_PL],
+  "hideshi-hino": ["Noshir Dalal", IMDB_PL],
+  "leon-rinder": ["Ray Chase", IMDB_PL],
+  "nele-springer": ["Rebecca LaChance", IMDB_PL],
+  "nuka-shank-ohlone": ["Kalani Queypo", IMDB_PL],
+  "odell-blanco": ["Joe Hernandez-Kolski", IMDB_PL],
+};
+for (const [id, [name, src]] of Object.entries(EN_EXTRA)) {
+  if (!ids.has(id)) throw new Error(`id inconnu : ${id}`);
+  EN[id] = [...(EN[id] ?? []), name];
+  EN_SRC[id] = src;
+}
 const split = (s) => (s ? s.split(/,\s*/) : []);
 for (const c of data.characters) {
   c.hint1 = [...split(VF[c.id]?.[0]).map((n) => `🇫🇷 ${n}`), ...(EN[c.id] ?? []).map((n) => `🇬🇧 ${n}`)].join(", ");
@@ -164,9 +181,9 @@ fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 const i = process.argv.indexOf("--csv");
 if (i !== -1) {
   const esc = (s) => (/[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
-  const rows = [["id", "nom", "voix VF", "voix EN", "source VF", "colonne Voix"]];
+  const rows = [["id", "nom", "difficulté", "voix VF", "voix EN", "source VF", "source EN", "colonne Voix"]];
   for (const c of data.characters)
-    rows.push([c.id, c.name, VF[c.id]?.[0] ?? "", (EN[c.id] ?? []).join(", "), VF[c.id]?.[1] ?? "", c.hint1]);
+    rows.push([c.id, c.name, c.difficulty, VF[c.id]?.[0] ?? "", (EN[c.id] ?? []).join(", "), VF[c.id]?.[1] ?? "", EN_SRC[c.id] ?? "", c.hint1]);
   fs.writeFileSync(process.argv[i + 1], "﻿" + rows.map((r) => r.map(esc).join(";")).join("\n") + "\n");
 }
 const n = (f) => data.characters.filter(f).length;
