@@ -83,6 +83,34 @@ for (const c of data.characters) {
   c.affiliation = CIVIL[0];
   c.affiliationType = CIVIL[1];
 }
+// Vanix 12-02 : les persos restants sans faction reçoivent une catégorie générique (comme « Civil »).
+const MEDICAL = /Charcudoc|Chirurgien|Médecin/;
+function generic(c) {
+  const r = c.role.split(/,\s*/), o = c.occupation;
+  if (/Charcudoc/.test(o)) return ["Charcudoc", "Civils"];
+  if (MEDICAL.test(o)) return ["Médecin", "Civils"];
+  if (r.includes("Marchand") || /Vendeu|Brocant/.test(o)) return ["Marchand", "Civils"];
+  if (r.includes("Joytoy")) return ["Joytoy", "Civils"];
+  if (r.includes("Fixer")) return ["Fixer", "Mercenaires"];
+  if (r.includes("Netrunner")) return ["Netrunner indépendant", "Mercenaires"];
+  if (r.includes("Media")) return ["Médias indépendants", "Médias & musique"];
+  if (r.includes("Rockerboy")) return ["Musicien", "Médias & musique"];
+  if (r.includes("Techie")) return ["Technicien", "Civils"];
+  if (r.includes("Gangster")) return ["Criminel", "Gang"];
+  if (r.includes("Corpo")) return ["Corpo", "Corpo"];
+  if (r.includes("IA")) return ["IA", "Civils"];
+  if (/Combattant de rue/.test(o)) return ["Civil", "Civils"];
+  if (r.includes("Solo")) return ["Mercenaire", "Mercenaires"];
+  return null;
+}
+for (const c of data.characters) {
+  if (c.affiliation) continue;
+  const g = generic(c);
+  if (!g) continue;
+  rows.push([c.id, c.name, "", g[0], "", g[1], `catégorie générique (rôle ${c.role}, ${c.occupation})`]);
+  c.affiliation = g[0];
+  c.affiliationType = g[1];
+}
 const missing = Object.keys(FIX).filter((id) => !data.characters.some((c) => c.id === id));
 if (missing.length) throw new Error(`ids inconnus : ${missing.join(", ")}`);
 for (const id of VENDORS) {
