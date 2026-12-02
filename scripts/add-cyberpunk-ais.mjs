@@ -1,6 +1,8 @@
 /**
  * Ajoute les IA de Cyberpunk 2077 absentes de data/cyberpunk.json
  * (liste « Notable Artificial Intelligences » du wiki, page Artificial Intelligence).
+ * Lilith (seulement mentionnée, jamais vue) n'est pas ajoutée : règle de Vanix,
+ * les persos qu'on ne voit jamais en jeu sont exclus.
  *
  *   node scripts/add-cyberpunk-ais.mjs
  *
@@ -37,22 +39,6 @@ const AIS = [
     hint1: "Alec Newman",
     difficulty: "Moyen",
     importance: "Secondaire",
-  },
-  {
-    // IA rebelle invoquée par le Maelstrom (récit de Garry le Prophète).
-    id: "lilith",
-    name: "Lilith",
-    aliases: ["Queen Lilith", "Reine Lilith"],
-    gender: "Femme",
-    status: "Inconnu",
-    occupation: "Inconnu",
-    affiliation: "Maelstrom",
-    affiliationType: "Gang",
-    region: "Net",
-    firstAppearance: "Jeu vidéo",
-    hint1: "",
-    difficulty: "Impossible",
-    importance: "Figurant",
   },
   {
     // Le « pare-feu » de NetWatch, en réalité une IA (wiki).
