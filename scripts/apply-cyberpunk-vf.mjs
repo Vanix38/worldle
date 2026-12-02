@@ -6,7 +6,8 @@
  *   node scripts/apply-cyberpunk-vf.mjs            # applique
  *   node scripts/apply-cyberpunk-vf.mjs --csv out  # + export CSV ';' (id;nom;voix VF;source)
  *
- * Sources : Wikipédia FR (articles du jeu et des deux saisons d'Edgerunners)
+ * Sources : Wikipédia FR (articles du jeu, des deux saisons d'Edgerunners et fiches des comédiens),
+ * RS Doublage
  * et champ « doubleur » du wiki Fandom FR.
  */
 import fs from "fs";
@@ -20,6 +21,10 @@ const WP_GAME = "https://fr.wikipedia.org/wiki/Cyberpunk_2077";
 const WP_ER1 = "https://fr.wikipedia.org/wiki/Cyberpunk:_Edgerunners";
 const WP_ER2 = "https://fr.wikipedia.org/wiki/Cyberpunk:_Edgerunners_2";
 const FANDOM = (p) => `https://cyberpunk.fandom.com/fr/wiki/${p}`;
+const WP = (p) => `https://fr.wikipedia.org/wiki/${p.replace(/ /g, "_")}`; // fiche du comédien
+const RS_GAME = "https://www.rsdoublage.com/jeuvideo-23270-Cyberpunk+2077.html";
+const RS_PL = "https://www.rsdoublage.com/jeuvideo-29239-Cyberpunk+2077+-+Phantom+Liberty.html";
+const RS_ER = "https://www.rsdoublage.com/dessinanime-27393-Cyberpunk+%3A+Edgerunners.html";
 
 // id -> [voix VF, source]
 export const VF = {
@@ -87,6 +92,56 @@ export const VF = {
   "kitano": ["Fabrice Josso", WP_ER2],
   "meshuga": ["Rémi Bichet", WP_ER2],
   "yupi": ["Edwige Lemoine", WP_ER2],
+  // RS Doublage (fiches Cyberpunk 2077, Phantom Liberty, Edgerunners)
+  "cassidy-righter": ["Jean-François Kopf", RS_GAME],
+  "dakota-smith": ["Armelle Gallaud", RS_GAME],
+  "delamain": ["Pierre Tessier", RS_GAME],
+  "finn-gerstatt": ["Thierry Kazazian", RS_GAME], // Fingers
+  "henry-stints": ["Gérard Darier", RS_GAME],
+  "jago-szabo": ["Rémi Caillebot", RS_GAME],
+  "kaoru-fujioka": ["Luc Boulad", RS_GAME],
+  "kirk-sawyer": ["Fabrice Lelyon", RS_GAME],
+  "mateo-thiago": ["Julien Chatelet", RS_GAME], // la fiche WP de J.-F. Aupied cite aussi « Mateo »
+  "milt-nauman": ["Loïc Houdré", RS_GAME],
+  "paco-torres": ["Sébastien Baulain", RS_GAME],
+  "pepe-najarro": ["Stéphane Bazin", RS_GAME],
+  "nadia-petrova": ["Kelly Marot", RS_GAME],
+  "rachel-casich": ["Elsa Davoine", RS_GAME],
+  "ruby-collins": ["Jessica Barrier", RS_GAME],
+  "santiago": ["Antoine Tomé", RS_GAME], // « Santiago » sans nom : le nomade Aldecaldo, a priori
+  "saul-bright": ["Gérard Darier", RS_GAME],
+  "driss-meriana": ["Fabrice Lelyon", RS_GAME], // Scorpion
+  "steve-sanchez": ["Gabriel Bismuth-Bienaimé", RS_GAME], // « Steve »
+  "tom": ["Gabriel Bismuth-Bienaimé", RS_GAME],
+  "oswald-forrest": ["Cédric Dumond", RS_GAME], // Woodman
+  "aaron-waines": ["Arthur Khong", RS_PL],
+  "angelica-whelan": ["Meaghan Dendrael", RS_PL], // Angie
+  "chester-bennett": ["Günther Germain", RS_PL],
+  "aldo": ["Patrice Dozier", RS_ER],
+  "kate-miller": ["Véronique Desmadryl", RS_ER],
+  "katsuo-tanaka": ["Anatole de Bodinat", RS_ER],
+  "principal": ["Stéphane Bazin", RS_ER],
+  "wakako-okada": ["Nathalie Homs", RS_ER],
+  // Fiches Wikipédia FR des comédiens (filmographie « Cyberpunk 2077 : rôle »)
+  "mitch-anderson": ["Patrick d'Assumçao", WP("Patrick d'Assumçao")],
+  "jefferson-peralez": ["Philippe Valmont", WP("Philippe Valmont")],
+  "michael-maldonado": ["Emmanuel Karsen", WP("Emmanuel Karsen")],
+  "coach-fred": ["Gérard Darier", WP("Gérard Darier")],
+  "placide": ["Asto Montcho", WP("Asto Montcho")],
+  "toshiro-harada": ["Guillaume Lebon", WP("Guillaume Lebon")],
+  "andrew-jones": ["Guillaume Lebon", WP("Guillaume Lebon")],
+  "lyle-thompson": ["Jean-François Aupied", WP("Jean-François Aupied")], // « Thompson »
+  "charles-graham": ["Jean-François Aupied", WP("Jean-François Aupied")], // « Charles » (Phantom Liberty)
+  "dennis-cranmer": ["Antoine Tomé", WP("Antoine Tomé")],
+  "brendan": ["Laurent Morteau", WP("Laurent Morteau")],
+  "lucius-rhyne": ["Pierre-François Pistorio", WP("Pierre-François Pistorio")],
+  "cassius-ryder": ["Paul Borne", WP("Paul Borne")],
+  "tanaka": ["Paul Borne", WP("Paul Borne")], // Edgerunners
+  "lina-malina": ["Camille Donda", WP("Camille Donda")],
+  "chang-hoon-nam": ["Philippe Ariotti", WP("Philippe Ariotti")],
+  "bill-mitchel": ["Jim Redler", WP("Jim Redler")], // « Bill » (Phantom Liberty)
+  "sammy-taylor": ["Marc Arnaud", WP("Marc Arnaud")], // « Taylor » (Phantom Liberty)
+  "crispin-weyland": ["Gilles Morvan", WP("Gilles Morvan")],
 };
 
 const data = JSON.parse(fs.readFileSync(DATA, "utf8"));
