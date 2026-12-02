@@ -61,6 +61,8 @@ const ADD = {
   "georgina-zembinsky": ["Mayor's Office", "Gouvernement & armée", "procureure de Night City"],
 };
 for (const [id, v] of Object.entries(ADD)) FIX[id] = v;
+// Vanix 12-02 : tous les persos de rôle Civil sans affiliation → « Civil » (type « Civils »).
+const CIVIL = ["Civil", "Civils", "rôle Civil sans faction"];
 const VENDORS = [
   "food-vendor-biotechnica-flats", "food-vendor-kabuki-market-central", "food-vendor-kabuki-market-plaza",
   "food-vendor-northside", "meds-vendor-docks", "meds-vendor-little-china", "meds-vendor-northside",
@@ -75,6 +77,12 @@ for (const c of data.characters) {
   c.affiliation = f[0];
   c.affiliationType = f[1];
 }
+for (const c of data.characters) {
+  if (c.affiliation || !c.role.split(/,\s*/).includes("Civil")) continue;
+  rows.push([c.id, c.name, c.affiliation, CIVIL[0], c.affiliationType, CIVIL[1], CIVIL[2]]);
+  c.affiliation = CIVIL[0];
+  c.affiliationType = CIVIL[1];
+}
 const missing = Object.keys(FIX).filter((id) => !data.characters.some((c) => c.id === id));
 if (missing.length) throw new Error(`ids inconnus : ${missing.join(", ")}`);
 for (const id of VENDORS) {
@@ -83,6 +91,7 @@ for (const id of VENDORS) {
   if (fs.existsSync(IMG(id))) fs.unlinkSync(IMG(id));
 }
 data.characters = data.characters.filter((c) => !VENDORS.includes(c.id));
+data.fieldMapping.affiliationType.description = data.fieldMapping.affiliationType.description.replace("Médias & musique.", "Médias & musique, Civils.");
 fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 
 const en = path.join(ROOT, "scripts", "cyberpunk-voix-en.json");

@@ -33,7 +33,7 @@ const CLOSED = {
   gender: ["Homme", "Femme"],
   type: ["Humain", "IA", "Engramme", "Animal"],
   status: ["Vivant", "Mort", "Inconnu", "Selon les choix"],
-  affiliationType: ["Gang", "Corpo", "Nomades", "Mercenaires", "Forces de l'ordre", "Gouvernement & armée", "Médias & musique"],
+  affiliationType: ["Gang", "Corpo", "Nomades", "Mercenaires", "Forces de l'ordre", "Gouvernement & armée", "Médias & musique", "Civils"],
   district: ["Watson", "Westbrook", "City Center", "Heywood", "Santo Domingo", "Pacifica", "Dogtown"],
   region: ["Night City", "Badlands", "NUSA", "Japon", "Étranger", "Net", "Orbite"],
   firstAppearance: fm.firstAppearance.order,
