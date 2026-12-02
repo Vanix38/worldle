@@ -1,10 +1,12 @@
 /**
- * Colonne « Voix » (hint1) de Cyberpunk = doubleurs VF uniquement (choix de Vanix, 12-02).
- * Toutes les autres valeurs (VO anglaise, japonaise, polonaise…) sont vidées ;
- * un perso dont la VF n'est pas documentée reste vide.
+ * Colonne « Voix » (hint1) de Cyberpunk (règle de Vanix, 12-02) :
+ * doubleurs VF précédés de 🇫🇷, puis doubleurs anglais précédés de 🇬🇧.
+ * Les voix japonaises / polonaises ne sont pas gardées.
+ * VF : table VF ci-dessous. VO anglaise : scripts/cyberpunk-voix-en.json
+ * (valeurs du wiki Fandom EN, champ voiced_by, sans les annotations).
  *
  *   node scripts/apply-cyberpunk-vf.mjs            # applique
- *   node scripts/apply-cyberpunk-vf.mjs --csv out  # + export CSV ';' (id;nom;voix VF;source)
+ *   node scripts/apply-cyberpunk-vf.mjs --csv out  # + export CSV ';' (id;nom;voix VF;voix EN;source VF)
  *
  * Sources : Wikipédia FR (articles du jeu, des deux saisons d'Edgerunners et fiches des comédiens),
  * RS Doublage
@@ -149,17 +151,23 @@ const ids = new Set(data.characters.map((c) => c.id));
 const unknown = Object.keys(VF).filter((id) => !ids.has(id));
 if (unknown.length) throw new Error(`ids inconnus : ${unknown.join(", ")}`);
 
-for (const c of data.characters) c.hint1 = VF[c.id]?.[0] ?? "";
-data.fieldMapping.hint1.header = "Voix VF";
-data.fieldMapping.hint1.hint.prompt = "Voix VF";
-data.fieldMapping.hint1.description = "Doubleur(s) de la version française uniquement ; vide si la VF n'est pas documentée.";
+const EN = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "cyberpunk-voix-en.json"), "utf8"));
+const split = (s) => (s ? s.split(/,\s*/) : []);
+for (const c of data.characters) {
+  c.hint1 = [...split(VF[c.id]?.[0]).map((n) => `🇫🇷 ${n}`), ...(EN[c.id] ?? []).map((n) => `🇬🇧 ${n}`)].join(", ");
+}
+data.fieldMapping.hint1.header = "Voix";
+data.fieldMapping.hint1.hint.prompt = "Voix";
+data.fieldMapping.hint1.description = "Doubleurs : 🇫🇷 VF puis 🇬🇧 VO anglaise ; vide si aucun n'est documenté.";
 fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 
 const i = process.argv.indexOf("--csv");
 if (i !== -1) {
   const esc = (s) => (/[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
-  const rows = [["id", "nom", "voix VF", "source"]];
-  for (const c of data.characters) rows.push([c.id, c.name, VF[c.id]?.[0] ?? "", VF[c.id]?.[1] ?? ""]);
+  const rows = [["id", "nom", "voix VF", "voix EN", "source VF", "colonne Voix"]];
+  for (const c of data.characters)
+    rows.push([c.id, c.name, VF[c.id]?.[0] ?? "", (EN[c.id] ?? []).join(", "), VF[c.id]?.[1] ?? "", c.hint1]);
   fs.writeFileSync(process.argv[i + 1], "﻿" + rows.map((r) => r.map(esc).join(";")).join("\n") + "\n");
 }
-console.log(`${Object.keys(VF).length} persos avec une VF, ${data.characters.length - Object.keys(VF).length} vides.`);
+const n = (f) => data.characters.filter(f).length;
+console.log(`VF : ${Object.keys(VF).length}, EN : ${n((c) => EN[c.id])}, les deux : ${n((c) => VF[c.id] && EN[c.id])}, aucune : ${n((c) => !c.hint1)}.`);
