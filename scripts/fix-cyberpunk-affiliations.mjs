@@ -1,0 +1,80 @@
+/**
+ * Cyberpunk (Vanix, 12-02) :
+ *  1. les affiliations qui sont des personnes (Maine, Regina Jones, Mr. Hands…) sont remplacées
+ *     par de vraies factions, ou retirées quand le perso n'en a pas d'autre ;
+ *  2. les 7 vendeurs génériques (Food/Meds Vendor) sont retirés du jeu, avec leur image.
+ *
+ *   node scripts/fix-cyberpunk-affiliations.mjs [--csv out.csv]
+ *
+ * Idempotent.
+ */
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const DATA = path.join(ROOT, "data", "cyberpunk.json");
+const IMG = (id) => path.join(ROOT, "public", "universes", "cyberpunk", "characters", `${id}.webp`);
+
+// id -> [affiliation, type de faction, raison]
+const FIX = {
+  "aaron-mccarlson": ["NCPD", "Forces de l'ordre", "Regina Jones = fixer qui lui confie des contrats, pas une faction"],
+  "max-jones": ["WNS, NC Inquirer", "Médias & musique", "Regina Jones retirée (fixer)"],
+  "baird": ["Arasaka", "Corpo", "Mr. Hands retiré (fixer)"],
+  "capricorn": ["Arasaka", "Corpo", "Kyoko, Talia Yang, D retirés (personnes)"],
+  "cassius-ryder": ["", "", "« Doc Ryder » = lui-même ; aucune faction"],
+  "darius-clarke": ["", "", "« Doc Ryder » = son patron, pas une faction"],
+  "chang-hoon-nam": ["", "", "Wakako Okada retirée (fixer) ; aucune faction"],
+  "david-martinez": ["Arasaka, Crew de Maine", "Corpo, Mercenaires", "Maine → Crew de Maine (l'équipe d'edgerunners)"],
+  "lucyna-kushinada": ["Arasaka, Crew de Maine", "Corpo, Mercenaires", "Maine → Crew de Maine"],
+  "dorio-gunnarsdottir": ["Crew de Maine", "Mercenaires", "Maine → Crew de Maine"],
+  "falco": ["Crew de Maine", "Mercenaires", "Maine, David → Crew de Maine"],
+  "kiwi": ["Crew de Maine", "Mercenaires", "Maine, David, Faraday → Crew de Maine"],
+  "pilar": ["Crew de Maine", "Mercenaires", "Maine → Crew de Maine"],
+  "rebecca": ["Crew de Maine", "Mercenaires", "Maine, David → Crew de Maine"],
+  "sasha-yakovleva": ["Crew de Maine", "Mercenaires", "Maine → Crew de Maine"],
+  "julio": ["Crew de Maine", "Mercenaires", "David → Crew de Maine (devenu le crew de David)"],
+  "imogen": ["", "", "Herold Lowe retiré (personne) ; aucune faction"],
+  "iris-tanner": ["Wraiths", "Gang", "Dakota Smith retirée (fixer)"],
+  "mickey": ["AUTOFIXER", "Corpo", "Muamar Reyes retiré (fixer)"],
+  "nadezhda-tiurina": ["KGB", "Gouvernement & armée", "Mikhail Akulov retiré (personne)"],
+  "nibbles": ["", "", "V, Rogue Amendiares retirés (chat de V)"],
+  "oleg-darkevich": ["", "", "Dexter DeShawn retiré (personne) ; aucune faction"],
+  "solomon-reed": ["NUSA SpecOps, FIA, NUSA", "Gouvernement & armée", "Dino Dinovic retiré (personne)"],
+  "yupi": ["", "", "D retiré (personne) ; aucune faction"],
+};
+const VENDORS = [
+  "food-vendor-biotechnica-flats", "food-vendor-kabuki-market-central", "food-vendor-kabuki-market-plaza",
+  "food-vendor-northside", "meds-vendor-docks", "meds-vendor-little-china", "meds-vendor-northside",
+];
+
+const data = JSON.parse(fs.readFileSync(DATA, "utf8"));
+const rows = [["id", "nom", "ancienne affiliation", "nouvelle affiliation", "ancien type", "nouveau type", "raison"]];
+for (const c of data.characters) {
+  const f = FIX[c.id];
+  if (!f) continue;
+  rows.push([c.id, c.name, c.affiliation, f[0], c.affiliationType, f[1], f[2]]);
+  c.affiliation = f[0];
+  c.affiliationType = f[1];
+}
+const missing = Object.keys(FIX).filter((id) => !data.characters.some((c) => c.id === id));
+if (missing.length) throw new Error(`ids inconnus : ${missing.join(", ")}`);
+for (const id of VENDORS) {
+  const c = data.characters.find((x) => x.id === id);
+  if (c) rows.push([id, c.name, c.affiliation, "", c.affiliationType, "", "vendeur générique retiré du jeu"]);
+  if (fs.existsSync(IMG(id))) fs.unlinkSync(IMG(id));
+}
+data.characters = data.characters.filter((c) => !VENDORS.includes(c.id));
+fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
+
+const en = path.join(ROOT, "scripts", "cyberpunk-voix-en.json");
+const EN = JSON.parse(fs.readFileSync(en, "utf8"));
+for (const id of VENDORS) delete EN[id];
+fs.writeFileSync(en, JSON.stringify(EN, null, 1) + "\n");
+
+const i = process.argv.indexOf("--csv");
+if (i !== -1) {
+  const esc = (s) => (/[;"\n]/.test(s) ? `"${String(s).replace(/"/g, '""')}"` : s);
+  fs.writeFileSync(process.argv[i + 1], "﻿" + rows.map((r) => r.map(esc).join(";")).join("\n") + "\n");
+}
+console.log(`${Object.keys(FIX).length} affiliations corrigées, ${VENDORS.length} vendeurs retirés, ${data.characters.length} persos.`);

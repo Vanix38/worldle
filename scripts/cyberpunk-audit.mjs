@@ -58,7 +58,7 @@ const GLUED = /(Vendor|Officer|Bartender|Mechanic|Owner|Investigator|Inspector|F
 const names = new Map(chars.map((c) => [norm(c.name), c.id]));
 const personAffiliations = new Set(["D", "V", "David", "Kyoko", "Faraday", "Mr. Hands", "Regina Jones", "Doc Ryder",
   "Herold Lowe", "Dakota Smith", "Wakako Okada", "Talia Yang", "Muamar Reyes", "Mikhail Akulov", "Rogue Amendiares",
-  "Dexter DeShawn", "Dino Dinovic", "Maine"]);
+  "Dexter DeShawn", "Dino Dinovic", "Maine", "Kyoko"]);
 /** Affiliation → celle avec laquelle elle fait doublon. */
 const DUP_AFFILIATIONS = {
   "U.S. Army": "NUSA Armed Forces",
