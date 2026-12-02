@@ -43,6 +43,24 @@ const FIX = {
   "solomon-reed": ["NUSA SpecOps, FIA, NUSA", "Gouvernement & armée", "Dino Dinovic retiré (personne)"],
   "yupi": ["", "", "D retiré (personne) ; aucune faction"],
 };
+// Affiliations vides complétées (propositions validées par Vanix le 12-02).
+const ADD = {
+  "guadalupe-alejandra-welles": ["El Coyote Cojo", "Corpo", "patronne du bar"],
+  "pepe-najarro": ["El Coyote Cojo", "Corpo", "barman d'El Coyote Cojo"],
+  "misty-olszewski": ["Misty's Esoterica", "Corpo", "sa boutique"],
+  "sal-bigelow": ["Sal Bigelow's Braindance Paradise", "Corpo", "son salon de braindance (comme Jessie)"],
+  "muamar-reyes": ["AUTOFIXER", "Corpo", "comme Mickey"],
+  "t-bug": ["Afterlife Mercs", "Mercenaires", "netrunneuse mercenaire"],
+  "dexter-deshawn": ["Afterlife Mercs", "Mercenaires", "fixer de l'Afterlife"],
+  "herold-lowe": ["BARGHEST", "Gang", "marchand de Dogtown"],
+  "sophia-dupont": ["BARGHEST", "Gang", "marchande de Dogtown"],
+  "sammy-taylor": ["BARGHEST", "Gang", "marchand de Dogtown"],
+  "ronald-malone": ["BARGHEST", "Gang", "brocanteur de Dogtown"],
+  "imogen": ["BARGHEST", "Gang", "vendeuse de Dogtown"],
+  "briana-dolson": ["BARGHEST", "Gang", "meneuse de communauté à Dogtown"],
+  "georgina-zembinsky": ["Mayor's Office", "Gouvernement & armée", "procureure de Night City"],
+};
+for (const [id, v] of Object.entries(ADD)) FIX[id] = v;
 const VENDORS = [
   "food-vendor-biotechnica-flats", "food-vendor-kabuki-market-central", "food-vendor-kabuki-market-plaza",
   "food-vendor-northside", "meds-vendor-docks", "meds-vendor-little-china", "meds-vendor-northside",
