@@ -154,8 +154,9 @@ if (unknown.length) throw new Error(`ids inconnus : ${unknown.join(", ")}`);
 const EN = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "cyberpunk-voix-en.json"), "utf8"));
 const EN_SRC = {};
 for (const id of Object.keys(EN)) EN_SRC[id] = "https://cyberpunk.fandom.com/wiki/ (voiced_by)";
-// Persos Facile/Moyen sans voix, cherchés à la main (12-02) : crédits IMDb de Phantom Liberty.
+// Persos sans voix anglaise, cherchés à la main (12-02) : crédits IMDb du jeu et de Phantom Liberty.
 const IMDB_PL = "https://www.imdb.com/title/tt25808274/fullcredits/";
+const IMDB_GAME = "https://www.imdb.com/title/tt3810192/fullcredits/";
 const EN_EXTRA = {
   "carl-robinson": ["Cyril Nri", IMDB_PL],
   "hideshi-hino": ["Noshir Dalal", IMDB_PL],
@@ -163,6 +164,11 @@ const EN_EXTRA = {
   "nele-springer": ["Rebecca LaChance", IMDB_PL],
   "nuka-shank-ohlone": ["Kalani Queypo", IMDB_PL],
   "odell-blanco": ["Joe Hernandez-Kolski", IMDB_PL],
+  "ana-friedman": ["Valeria Silva", IMDB_PL],
+  "jago-szabo": ["Shaan Dasani", IMDB_PL],
+  "michael-maldonado": ["Luis Bermudez", IMDB_PL],
+  "mike-kowalsky": ["Keisuke Hoashi", IMDB_GAME], // crédité « Mike Kowalski »
+  "josh-kavorkin": ["Eric Meyers", IMDB_GAME],
 };
 for (const [id, [name, src]] of Object.entries(EN_EXTRA)) {
   if (!ids.has(id)) throw new Error(`id inconnu : ${id}`);
