@@ -37,16 +37,26 @@ export function maxSeenProgressRank(
   return max;
 }
 
-/** Valeur de la chronologie connue au rang `maxRank` (null = dernière valeur). */
+/**
+ * Valeur de la chronologie connue au rang `maxRank` (null = dernière valeur).
+ * Étape dont le `from` est hors chronologie (quête secondaire, contrat…) : révélée
+ * seulement si le joueur a coché cette case (`seenSide`), sans bloquer les suivantes.
+ */
 export function resolveTimelineValue(
   steps: ValueTimelineStep[],
   config: ProgressFieldConfig | null,
   maxRank: number | null,
+  seenSide: ReadonlySet<string> = new Set(),
 ): string {
   if (maxRank === null || !config) return steps[steps.length - 1].value;
+  const side = new Set(config.nonChronologicalLabels ?? []);
   let value = steps[0].value;
   for (const step of steps.slice(1)) {
     if (!step.from) continue;
+    if (side.has(step.from)) {
+      if (seenSide.has(step.from)) value = step.value;
+      continue;
+    }
     const rank = rankInOrderedList(step.from, config.order, config.orderLabelEquivalence);
     // Libellé inconnu : on ne révèle rien.
     if (rank === -1 || rank > maxRank) break;
@@ -60,12 +70,13 @@ export function applyValueTimelines(
   character: Character,
   config: ProgressFieldConfig | null,
   maxRank: number | null,
+  seenSide: ReadonlySet<string> = new Set(),
 ): Character {
   let out: Character | null = null;
   for (const [key, raw] of Object.entries(character)) {
     if (!key.endsWith(TIMELINE_SUFFIX) || key === TIMELINE_SUFFIX || !isTimeline(raw)) continue;
     const field = key.slice(0, -TIMELINE_SUFFIX.length);
-    const value = resolveTimelineValue(raw, config, maxRank);
+    const value = resolveTimelineValue(raw, config, maxRank, seenSide);
     if (character[field] === value) continue;
     out ??= { ...character };
     out[field] = value;
@@ -80,5 +91,9 @@ export function applyValueTimelinesToAll(
 ): Character[] {
   const maxRank = maxSeenProgressRank(config, selection);
   if (maxRank === null) return characters;
-  return characters.map((c) => applyValueTimelines(c, config, maxRank));
+  const side = new Set(config?.nonChronologicalLabels ?? []);
+  const seenSide = new Set(
+    selection && selection.mode !== "all" ? selection.labels.filter((l) => side.has(l)) : [],
+  );
+  return characters.map((c) => applyValueTimelines(c, config, maxRank, seenSide));
 }

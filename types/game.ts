@@ -84,7 +84,7 @@ export interface FieldMappingEntry {
   /** Synonym pairs for ordered comparison / hint sorting (same chronological rank). */
   orderLabelEquivalence?: [string, string][];
   /**
-   * Groupes de premier niveau de `order` hors chronologie (ex. « Films ») :
+   * Groupes de `order` hors chronologie, à n'importe quel niveau (ex. « Films », « Quêtes secondaires ») :
    * sélectionnables dans la progression, mais ignorés pour savoir jusqu'où
    * le joueur a avancé (valeurs sans spoiler).
    */

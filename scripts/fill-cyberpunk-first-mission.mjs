@@ -42,7 +42,7 @@ const MAIN_JV = {
   "Acte 1": ["Le sauvetage", "Le charcudoc", "Le rendez-vous", "La collecte", "The Information", "Le casse"],
   "Acte 2": [
     "Playing for Time", "Love Like Fire", "Ghost Town", "Life During Wartime", "Automatic Love",
-    "The Space in Between", "Disasterpiece", "Never Fade Away", "M'ap Tann Pèlen", "I Walk the Line",
+    "The Space in Between", "Disasterpiece", "Double Life", "Never Fade Away", "M'ap Tann Pèlen", "I Walk the Line",
     "Down on the Street", "Play It Safe", "We Gotta Live Together",
   ],
   Fins: ["Where is My Mind?", "Path of Glory", "New Dawn Fades"],
@@ -63,6 +63,7 @@ const NCPD_TYPES = new Set([
 
 /** Sous-groupes des quêtes secondaires du jeu de base (arc / personnage), par titre anglais. */
 const SIDE_ARCS = {
+  "Quêtes de Panam (Aldecaldos)": ["Queen of the Highway", "I'll Fly Away"],
   "Quêtes de Judy": ["Ex-Factor", "Talkin' 'bout a Revolution", "Pisces"],
   "Quêtes de Kerry": ["Holdin' On", "A Like Supreme", "Rebel! Rebel!", "Off the Leash"],
   "Quêtes de River": ["I Fought the Law", "The Hunt"],
@@ -75,6 +76,7 @@ const SIDE_ARCS = {
 /** Contrats du jeu de base par fixer (quartier tiré du baseid du wiki : sts_wat_…, sts_wbr_…). */
 const FIXERS = {
   "Regina Jones (Watson)": [
+    "Monster Hunt",
     "Backs Against the Wall", "Bloodsport", "Catch a Tyger's Toe", "Concrete Cage Trap", "Dirty Biz",
     "Flight of the Cheetah", "Freedom of the Press", "Hippocratic Oath", "Last Login", "Occupational Hazard",
     "Playing for Keeps", "Rite of Passage", "Scrolls before Swine", "Shark in the Water", "Small Man, Big Evil",
@@ -145,6 +147,34 @@ data.characters = data.characters.map((c) => {
   return out;
 });
 if (map.size) throw new Error(`noms introuvables : ${[...map.keys()].join(", ")}`);
+
+/**
+ * Missions où aucun perso n'apparaît pour la première fois, mais où un perso meurt :
+ * elles servent au statut sans spoiler (statusTimeline, scripts/cyberpunk-status-timeline.mjs).
+ */
+const EXTRA = [
+  { value: "Double Life", en: "Double Life", type: "Main Job" },
+  { value: "Queen of the Highway", en: "Queen of the Highway", type: "Side Job" },
+  { value: "I'll Fly Away", en: "I'll Fly Away", type: "Minor Job" },
+  { value: "Contrat : Monster Hunt", en: "Gig: Monster Hunt", type: "Gun for Hire" },
+];
+for (const e of EXTRA) if (!info.has(e.value)) info.set(e.value, { works: new Set([JV]), type: e.type, en: e.en });
+
+/** Tous les épisodes, même sans 1re apparition (morts, et pour que le filtre soit complet). */
+const EPISODES = {
+  1: ["Let You Down", "Like A Boy", "Smooth Criminal", "Lucky You", "All Eyez On Me", "Girl on Fire", "Stronger", "Stay", "Humanity", "My Moon My Man"],
+  2: [
+    "Last Chance for a Slow Dance", "Give Me Another Day", "0+2=1", "Someone That I Used To Know",
+    "Fades (Pass the Distance)", "Everything Hate", "To the Depths With You", "Serce",
+    "Strictly Reserved For You", "Then Everyone Went Home",
+  ],
+};
+for (const [n, titles] of Object.entries(EPISODES)) {
+  titles.forEach((t, i) => {
+    const v = `Saison ${n}, épisode ${i + 1} : ${t}`;
+    if (!info.has(v)) info.set(v, { works: new Set([n === "1" ? ER1 : ER2]), type: "Épisode", en: t });
+  });
+}
 
 // ---- order groupé ----
 const fr = (a, b) => a.localeCompare(b, "fr", { sensitivity: "base" });
@@ -220,6 +250,7 @@ const faEntry = {
   fonction: "Comparaison",
   columnWidth: "large",
   order,
+  nonChronologicalGroups: ["Quêtes secondaires", "Contrats", "Activités NCPD", "Hors mission"],
   description:
     "Mission (jeu / Phantom Liberty) ou épisode (Edgerunners) où le perso apparaît pour la première fois, d'après le wiki. Sert au filtre « Qu'as-tu déjà vu ? » : le joueur coche les missions faites et les épisodes vus. « Aucune mission (…) » = perso croisé hors mission (marchand, exploration…).",
 };
