@@ -179,9 +179,14 @@ const split = (s) => (s ? s.split(/,\s*/) : []);
 for (const c of data.characters) {
   c.hint1 = [...split(VF[c.id]?.[0]).map((n) => `🇫🇷 ${n}`), ...(EN[c.id] ?? []).map((n) => `🇬🇧 ${n}`)].join(", ");
 }
-data.fieldMapping.hint1.header = "Voix";
-data.fieldMapping.hint1.hint.prompt = "Voix";
-data.fieldMapping.hint1.description = "Doubleurs : 🇫🇷 VF puis 🇬🇧 VO anglaise ; vide si aucun n'est documenté.";
+// Colonne retirée du jeu (Vanix, 12-02 : 45 % de vides) ; données gardées pour un futur indice.
+// « Indice » sans méta hint = ni colonne ni indice. Pour en refaire un indice : remettre
+// hint: { prompt: "Voix", icon: "FaMicrophoneLines", unlockAfter: 10 }.
+data.fieldMapping.hint1 = {
+  header: "Voix",
+  fonction: "Indice",
+  description: "Doubleurs : 🇫🇷 VF puis 🇬🇧 VO anglaise ; vide si aucun n'est documenté. Masqué en jeu (ni colonne ni indice).",
+};
 fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 
 const i = process.argv.indexOf("--csv");
