@@ -70,7 +70,7 @@ for k,v in fm.items():
     new['affiliationType']={"header":"Type de faction","fonction":"Multivalue","description":"Type des affiliations : Gang, Corpo, Nomades, Mercenaires, Forces de l'ordre, Gouvernement & armée, Médias & musique. Orange si au moins un type est commun."}
 d['fieldMapping']=new
 # characters: reorder keys, drop home
-order=['id','name','aliases','gender','status','role','occupation','affiliation','affiliationType','district','region','firstAppearance','hint1','difficulty']
+order=['id','name','aliases','gender','status','role','occupation','affiliation','affiliationType','district','region','firstAppearance','difficulty']
 chars=[]
 for x in d['characters']:
   x.pop('home',None); chars.append({k:x[k] for k in order if k in x} | {k:v for k,v in x.items() if k not in order})

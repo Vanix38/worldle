@@ -36,7 +36,6 @@ const AIS = [
     district: "Watson",
     region: "Night City",
     firstAppearance: "Jeu vidéo",
-    hint1: "Alec Newman",
     difficulty: "Moyen",
     importance: "Secondaire",
   },
@@ -52,7 +51,6 @@ const AIS = [
     affiliationType: "Forces de l'ordre",
     region: "Net",
     firstAppearance: "Jeu vidéo",
-    hint1: "",
     difficulty: "Moyen",
     importance: "Secondaire",
   },
@@ -70,14 +68,13 @@ const AIS = [
     district: "Dogtown",
     region: "Night City",
     firstAppearance: "Phantom Liberty",
-    hint1: "",
     difficulty: "Difficile",
     importance: "Secondaire",
   },
 ];
 
 const ORDER = ["id", "name", "aliases", "gender", "type", "status", "role", "cyberware", "occupation", "affiliation",
-  "affiliationType", "district", "region", "firstAppearance", "hint1", "difficulty", "importance"];
+  "affiliationType", "district", "region", "firstAppearance", "difficulty", "importance"];
 
 const data = JSON.parse(fs.readFileSync(DATA, "utf8"));
 const chars = data.characters;

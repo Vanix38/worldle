@@ -167,37 +167,37 @@ const ICONIC_ROLE = /\b(Solo|Netrunner|Fixer|Rockerboy|Nomad|Media)\b/i;
 function guessDifficulty(c) {
   if (EXPLICIT[c.id]) return EXPLICIT[c.id];
 
-  const fa = String(c.firstAppearance || "");
+  const fa = String(c.work || "");
   const aff = String(c.affiliation || "");
   const role = String(c.role || "");
-  const hasVoice = Boolean(c.hint1 && String(c.hint1).trim());
   const majorAff = MAJOR_AFF.some((re) => re.test(aff));
   const iconicRole = ICONIC_ROLE.test(role);
 
   // Anime S1 named cast without override → at least Facile / Moyen
   if (fa === "Edgerunners Saison 1") {
-    if (hasVoice && (majorAff || iconicRole)) return "Facile";
-    if (hasVoice || majorAff) return "Moyen";
+    if (majorAff && iconicRole) return "Facile";
+    if (majorAff || iconicRole) return "Moyen";
     return "Difficile";
   }
 
-  // Phantom Liberty: voiced or major aff → Moyen, sinon Difficile
+  // Phantom Liberty: major aff or iconic role → Moyen, sinon Difficile
   if (fa === "Phantom Liberty") {
-    if (hasVoice && majorAff) return "Facile";
-    if (hasVoice || majorAff || iconicRole) return "Moyen";
+    if (majorAff && iconicRole) return "Facile";
+    if (majorAff || iconicRole) return "Moyen";
     return "Difficile";
   }
 
   // Saison 2 mostly new/obscure for quiz players
   if (fa === "Edgerunners Saison 2") {
-    if (hasVoice) return "Difficile";
+    if (majorAff || iconicRole) return "Difficile";
     return "Impossible";
   }
 
   // Jeu vidéo base
-  if (hasVoice && majorAff && iconicRole) return "Facile";
-  if (hasVoice && (majorAff || iconicRole)) return "Moyen";
-  if (hasVoice || majorAff) return "Difficile";
+  // (les voix servaient de signal ; supprimées le 12-02)
+  if (majorAff && iconicRole) return "Facile";
+  if (majorAff || iconicRole) return "Moyen";
+  if (majorAff) return "Difficile";
   return "Impossible";
 }
 
@@ -216,7 +216,7 @@ function ensureFieldMapping(data) {
   }
   const entries = Object.entries(data.fieldMapping);
   const difficultyEntry = ["difficulty", entry];
-  const faIdx = entries.findIndex(([k]) => k === "firstAppearance");
+  const faIdx = entries.findIndex(([k]) => k === "firstAppearance" || k === "work");
   if (faIdx >= 0) entries.splice(faIdx + 1, 0, difficultyEntry);
   else {
     const hintIdx = entries.findIndex(([k]) => k.startsWith("hint"));
