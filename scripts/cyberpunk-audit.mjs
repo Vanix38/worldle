@@ -27,6 +27,11 @@ const fm = data.fieldMapping;
 const list = (v) => (Array.isArray(v) ? v : String(v ?? "").split(",")).map((s) => String(s).trim()).filter(Boolean);
 const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 
+/** order groupé (Œuvre → partie → valeurs) → liste plate. */
+function flatOrder(o) {
+  return Array.isArray(o) ? o : Object.values(o).flatMap(flatOrder);
+}
+
 /** Colonnes à liste fermée : toute autre valeur est une erreur. */
 const CLOSED = {
   gender: ["Homme", "Femme", "Inconnu"],
@@ -35,7 +40,8 @@ const CLOSED = {
   affiliationType: ["Gang", "Corpo", "Nomades", "Mercenaires", "Forces de l'ordre", "Gouvernement & armée", "Médias & musique", "Civils"],
   district: ["Watson", "Westbrook", "City Center", "Heywood", "Santo Domingo", "Pacifica", "Dogtown", "Toute la ville", "Hors de Night City"],
   region: ["Night City", "Badlands", "NUSA", "Japon", "Étranger", "Net", "Orbite"],
-  firstAppearance: fm.firstAppearance.order,
+  work: fm.work.order,
+  firstAppearance: flatOrder(fm.firstAppearance.order),
   importance: fm.importance.order,
   difficulty: fm.difficulty.order,
 };
@@ -80,7 +86,9 @@ const DIFF_OK = {
 export function problems(c) {
   const out = [];
   for (const [k, allowed] of Object.entries(CLOSED)) {
-    for (const v of list(c[k])) if (!allowed.includes(v)) out.push(`! ${k} hors liste : ${v}`);
+    // 1re apparition : une seule valeur, qui peut contenir des virgules (« Saison 1, épisode 1 : … »).
+    const vals = k === "firstAppearance" ? [c[k]] : list(c[k]);
+    for (const v of vals) if (!allowed.includes(v)) out.push(`! ${k} hors liste : ${v}`);
   }
   if (!c.status) out.push("statut vide (affiché « — », vert entre deux vides)");
   else if (c.status === "Selon les choix") out.push("statut selon les choix");
@@ -139,6 +147,7 @@ const COLUMNS = [
   ["occupation", (c) => c.occupation],
   ["importance", (c) => c.importance],
   ["difficulte", (c) => c.difficulty],
+  ["oeuvre", (c) => c.work],
   ["1re apparition", (c) => c.firstAppearance],
   ["genre", (c) => c.gender],
   ["type", (c) => c.type],

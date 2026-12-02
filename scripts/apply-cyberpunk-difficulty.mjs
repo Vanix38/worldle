@@ -167,7 +167,7 @@ const ICONIC_ROLE = /\b(Solo|Netrunner|Fixer|Rockerboy|Nomad|Media)\b/i;
 function guessDifficulty(c) {
   if (EXPLICIT[c.id]) return EXPLICIT[c.id];
 
-  const fa = String(c.firstAppearance || "");
+  const fa = String(c.work || "");
   const aff = String(c.affiliation || "");
   const role = String(c.role || "");
   const majorAff = MAJOR_AFF.some((re) => re.test(aff));
@@ -216,7 +216,7 @@ function ensureFieldMapping(data) {
   }
   const entries = Object.entries(data.fieldMapping);
   const difficultyEntry = ["difficulty", entry];
-  const faIdx = entries.findIndex(([k]) => k === "firstAppearance");
+  const faIdx = entries.findIndex(([k]) => k === "firstAppearance" || k === "work");
   if (faIdx >= 0) entries.splice(faIdx + 1, 0, difficultyEntry);
   else {
     const hintIdx = entries.findIndex(([k]) => k.startsWith("hint"));

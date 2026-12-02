@@ -48,7 +48,7 @@ for (const c of data.characters) {
   }
   if (c.district || !c.region.includes("Night City")) continue;
   let d = [], why = "";
-  if (c.firstAppearance === "Phantom Liberty") { d = ["Dogtown"]; why = "Phantom Liberty"; }
+  if (c.work === "Phantom Liberty") { d = ["Dogtown"]; why = "Phantom Liberty"; }
   else {
     const affs = c.affiliation.split(/,\s*/).filter((a) => TURF[a]);
     d = [...new Set(affs.flatMap((a) => TURF[a]))];
