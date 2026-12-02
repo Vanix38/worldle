@@ -10,6 +10,8 @@
  * - « Aucune mission (…) » : suffixe « , Phantom Liberty » pour les persos de l'extension, pour
  *   que chaque case du filtre reste dans la bonne œuvre.
  * - order groupé : Œuvre → partie (Prologue, Acte 1…, Quêtes secondaires, Contrats…) → valeurs.
+ *   Jeu de base : quêtes secondaires par arc (Judy, Kerry, River…), contrats par fixer,
+ *   activités NCPD par type.
  *
  *   node scripts/fill-cyberpunk-first-mission.mjs [--csv fichier.csv]
  */
@@ -59,6 +61,58 @@ const NCPD_TYPES = new Set([
   "Reported Crime", "Increased Criminal Activity",
 ]);
 
+/** Sous-groupes des quêtes secondaires du jeu de base (arc / personnage), par titre anglais. */
+const SIDE_ARCS = {
+  "Quêtes de Judy": ["Ex-Factor", "Talkin' 'bout a Revolution", "Pisces"],
+  "Quêtes de Kerry": ["Holdin' On", "A Like Supreme", "Rebel! Rebel!", "Off the Leash"],
+  "Quêtes de River": ["I Fought the Law", "The Hunt"],
+  "Quêtes de Johnny et Rogue": ["Chippin' In", "A Cool Metal Fire"],
+  "Quêtes de Joshua": ["Sinnerman", "There Is A Light That Never Goes Out"],
+  "Quêtes de Peralez": ["Dream On"],
+  "Courses de Claire": ["The Beast in Me: City Center"],
+  "Beat on the Brat (combats)": ["Beat on the Brat", "Beat on the Brat: Kabuki", "Beat on the Brat: The Glen"],
+};
+/** Contrats du jeu de base par fixer (quartier tiré du baseid du wiki : sts_wat_…, sts_wbr_…). */
+const FIXERS = {
+  "Regina Jones (Watson)": [
+    "Backs Against the Wall", "Bloodsport", "Catch a Tyger's Toe", "Concrete Cage Trap", "Dirty Biz",
+    "Flight of the Cheetah", "Freedom of the Press", "Hippocratic Oath", "Last Login", "Occupational Hazard",
+    "Playing for Keeps", "Rite of Passage", "Scrolls before Swine", "Shark in the Water", "Small Man, Big Evil",
+    "Troublesome Neighbors",
+  ],
+  "Wakako Okada (Westbrook)": ["Family Heirloom", "Olive Branch", "Wakako's Favorite", "We Have Your Wife"],
+  "Dino Dinovic (City Center)": ["A Lack of Empathy", "An Inconvenient Killer", "Guinea Pigs"],
+  "Padre (Heywood)": ["Eye for an Eye", "Getting Warmer...", "Going Up or Down?", "Hot Merchandise", "Life's Work", "Old Friends", "On a Tight Leash"],
+  "El Capitán (Santo Domingo)": ["Breaking News", "Cuckoo's Nest", "Desperate Measures", "Family Matters", "Going-away Party", "Hacking the Hacker", "The Union Strikes Back"],
+  "Mr. Hands (Pacifica)": ["For My Son"],
+  "Dakota Smith (Badlands)": ["Goodbye, Night City", "MIA", "No Fixers"],
+};
+const NCPD_GROUPS = {
+  Cyberpsychos: "Cyberpsycho Sighting",
+  "Assauts en cours": "Assault in Progress",
+  "Crime organisé": "Suspected Organized Crime Activity",
+  "Crimes signalés": "Reported Crime",
+  "Activité criminelle": "Increased Criminal Activity",
+};
+
+/** Range une liste en sous-groupes { label: valeurs } ; le reste va dans `other`. */
+function split(list, groups, keyOf, other) {
+  const out = {};
+  const done = new Set();
+  for (const [label, keys] of Object.entries(groups)) {
+    const l = list.filter((v) => keys.includes(keyOf(v)));
+    if (!l.length) continue;
+    l.forEach((v) => done.add(v));
+    out[label] = l.sort((a, b) => keys.indexOf(keyOf(a)) - keys.indexOf(keyOf(b)));
+  }
+  const left = list.filter((v) => !done.has(v));
+  if (left.length) {
+    if (!other) throw new Error(`non classés : ${left.join(", ")}`);
+    out[other] = left;
+  }
+  return out;
+}
+
 const map = new Map();
 for (const line of fs.readFileSync(SRC, "utf8").split("\n")) {
   if (!line.trim() || line.startsWith("#")) continue;
@@ -76,7 +130,7 @@ data.characters = data.characters.map((c) => {
   // Titre FR quand il existe ; sinon titre anglais avec le préfixe de la VF (« Contrat : », « Cyberpsycho repéré : »).
   let value = (m.fr || m.en).replace(/^Gig: /, "Contrat : ").replace(/^Cyberpsycho Sighting: /, "Cyberpsycho repéré : ");
   if (value.startsWith("Aucune mission (") && work === PL) value = value.replace(/\)$/, `, ${PL})`);
-  const i = info.get(value) ?? { works: new Set(), type: m.type };
+  const i = info.get(value) ?? { works: new Set(), type: m.type, en: m.en };
   i.works.add(work);
   info.set(value, i);
   rows.push([c.id, c.name, work, value, m.en, m.type]);
@@ -110,6 +164,17 @@ const sideGroups = (pred) => {
   };
   return Object.fromEntries(Object.entries(g).filter(([, l]) => l.length));
 };
+/** Jeu de base : quêtes secondaires par arc, contrats par fixer, activités NCPD par type. */
+const subgroupJV = (g) => {
+  const en = (v) => info.get(v).en.replace(/^Gig: /, "");
+  if (g["Quêtes secondaires"]) g["Quêtes secondaires"] = split(g["Quêtes secondaires"], SIDE_ARCS, en, "Autres quêtes");
+  if (g.Contrats) {
+    g.Contrats = split(g.Contrats, FIXERS, en);
+    for (const l of Object.values(g.Contrats)) l.sort(fr);
+  }
+  if (g["Activités NCPD"]) g["Activités NCPD"] = split(g["Activités NCPD"], Object.fromEntries(Object.entries(NCPD_GROUPS).map(([k, t]) => [k, [t]])), (v) => info.get(v).type);
+  return g;
+};
 
 const seasonEps = (n) =>
   take([...used].filter((v) => v.startsWith(`Saison ${n},`)).sort((a, b) => episode(a)[1] - episode(b)[1]));
@@ -124,7 +189,7 @@ for (const [part, list] of Object.entries(MAIN_JV)) {
 }
 const pl = { "Missions principales": take(MAIN_PL) };
 Object.assign(pl, sideGroups((v, i) => isPL(v, i)));
-Object.assign(jv, sideGroups((v, i) => !isPL(v, i)));
+Object.assign(jv, subgroupJV(sideGroups((v, i) => !isPL(v, i))));
 order[JV] = jv;
 order[PL] = pl;
 order[ER2] = er2;
@@ -132,8 +197,11 @@ order[ER2] = er2;
 const missing = [...used].filter((v) => !placed.has(v));
 if (missing.length) throw new Error(`valeurs non classées : ${missing.join(", ")}`);
 // cohérence œuvre ↔ groupe
+function flat(o) {
+  return Array.isArray(o) ? o : Object.values(o).flatMap(flat);
+}
 const groupOf = new Map();
-for (const [w, g] of Object.entries(order)) for (const v of (Array.isArray(g) ? g : Object.values(g).flat())) groupOf.set(v, w);
+for (const [w, g] of Object.entries(order)) for (const v of flat(g)) groupOf.set(v, w);
 const mismatch = data.characters.filter((c) => groupOf.get(c.firstAppearance) !== c.work);
 
 // ---- fieldMapping / fieldPrevalence ----
@@ -179,9 +247,9 @@ if (ci !== -1) {
   const esc = (s) => (/[;"\n]/.test(s) ? `"${String(s).replace(/"/g, '""')}"` : s);
   fs.writeFileSync(process.argv[ci + 1], "﻿" + rows.map((r) => r.map(esc).join(";")).join("\n") + "\n");
 }
-const count = (g) => (Array.isArray(g) ? g.length : Object.values(g).flat().length);
+const count = (g) => flat(g).length;
 console.log(`${data.characters.length} persos, ${used.size} cases dans le filtre :`);
 for (const [w, g] of Object.entries(order)) {
-  console.log(`  ${w} (${count(g)})` + (Array.isArray(g) ? "" : " : " + Object.entries(g).map(([k, l]) => `${k} ${l.length}`).join(", ")));
+  console.log(`  ${w} (${count(g)})` + (Array.isArray(g) ? "" : " : " + Object.entries(g).map(([k, l]) => `${k} ${count(l)}`).join(", ")));
 }
 if (mismatch.length) console.log("œuvre ≠ groupe :", mismatch.map((c) => `${c.name} (${c.work} / ${c.firstAppearance})`).join(" ; "));
