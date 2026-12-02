@@ -58,6 +58,13 @@ for (const c of data.characters) {
   rows.push([c.id, c.name, "Quartier", "", d.join(", "), why]);
   c.district = d.join(", ");
 }
+// Vanix 12-02 : plus de case vide. Night City sans territoire → « Toute la ville » ; hors de la ville → « Hors de Night City ».
+for (const c of data.characters) {
+  if (c.district) continue;
+  c.district = c.region.includes("Night City") ? "Toute la ville" : "Hors de Night City";
+  rows.push([c.id, c.name, "Quartier", "", c.district, c.region.includes("Night City") ? "pas de territoire précis" : `région : ${c.region}`]);
+}
+data.fieldMapping.district.description = "Quartier de Night City (Watson, Westbrook, City Center, Heywood, Santo Domingo, Pacifica, Dogtown), « Toute la ville » pour les persos sans territoire précis, « Hors de Night City » pour les autres. Orange si au moins une valeur est commune.";
 fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 const i = process.argv.indexOf("--csv");
 if (i !== -1) {
