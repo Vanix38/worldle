@@ -46,7 +46,7 @@ const DISCOVER_PAGES = [
 const INFOBOX_MARKER = "{{Infobox Character";
 
 /** Toujours garder ces clés sur les persos / fieldMapping. */
-const ALWAYS_FIELD_KEYS = new Set(["aliases", "hint1", "firstAppearance"]);
+const ALWAYS_FIELD_KEYS = new Set(["aliases", "firstAppearance"]);
 
 const FIELD_MAPPING = {
   gender: {
@@ -102,12 +102,6 @@ const FIELD_MAPPING = {
     header: "Alias",
     fonction: "Recherche",
     description: "Surnoms et autres noms (recherche uniquement).",
-  },
-  hint1: {
-    header: "Indice 1",
-    fonction: "Indice",
-    hint: { prompt: "Voix / acteur", icon: "FaMicrophoneLines", unlockAfter: 10 },
-    description: "Doubleur / acteur (voiced_by).",
   },
 };
 
@@ -571,7 +565,6 @@ function buildCharacter(pageTitle, params, categoryTags, wikitext = "") {
   const home = joinMulti(splitMulti(params.home || ""));
   const firstAppearance = detectFirstAppearance(params, categoryTags, wikitext);
   const aliases = extractAliases(params, name);
-  const hint1 = cleanWikiText(params.voiced_by || "");
 
   // Skip pages that are not really characters (empty core fields)
   const useful =
@@ -596,7 +589,6 @@ function buildCharacter(pageTitle, params, categoryTags, wikitext = "") {
     affiliation,
     home,
     firstAppearance,
-    hint1: hint1 || "",
   };
 
   const imgFile = firstImageFilename(params);

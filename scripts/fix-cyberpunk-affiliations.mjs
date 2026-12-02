@@ -164,11 +164,6 @@ data.characters = data.characters.filter((c) => !VENDORS.includes(c.id));
 data.fieldMapping.affiliationType.description = data.fieldMapping.affiliationType.description.replace("Médias & musique.", "Médias & musique, Civils.");
 fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 
-const en = path.join(ROOT, "scripts", "cyberpunk-voix-en.json");
-const EN = JSON.parse(fs.readFileSync(en, "utf8"));
-for (const id of VENDORS) delete EN[id];
-fs.writeFileSync(en, JSON.stringify(EN, null, 1) + "\n");
-
 const i = process.argv.indexOf("--csv");
 if (i !== -1) {
   const esc = (s) => (/[;"\n]/.test(s) ? `"${String(s).replace(/"/g, '""')}"` : s);

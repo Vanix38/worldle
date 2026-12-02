@@ -2,8 +2,7 @@
  * Audit de data/cyberpunk.json.
  *
  *   node scripts/cyberpunk-audit.mjs export [fichier.csv]
- *     → une ligne par perso : id, nom, indices (occupation = indice 5,
- *       hint1 = voix / acteur, indice 10), colonnes de contexte et
+ *     → une ligne par perso : id, nom, occupation, colonnes de contexte et
  *       « problemes », la liste des défauts détectés automatiquement.
  *       Séparateur « ; » (Excel FR), UTF-8 avec BOM.
  *   node scripts/cyberpunk-audit.mjs check
@@ -105,11 +104,6 @@ export function problems(c) {
   for (const a of aff) if (DOUBTFUL_TYPES[a]) out.push(`type de faction douteux : ${a} → ${DOUBTFUL_TYPES[a]}`);
   if (!c.region) out.push("région vide");
   if (list(c.region).includes("Night City") && !c.district && c.importance !== "Figurant") out.push("quartier vide (perso de Night City)");
-  // Voix (hint1) masquée en jeu depuis le 12-02 : un vide n'est plus un problème.
-  else {
-    if (/\((English|Japanese|Polish|Brazilian Portuguese|Male|Female|feminine|masculine)\)/.test(c.hint1)) out.push("voix : libellés de langue en anglais");
-    if (/\(vocalist\)|\(pre-Patch|\(divergent/.test(c.hint1)) out.push("voix : deux noms collés / note en anglais");
-  }
   for (const a of c.aliases ?? []) {
     const other = names.get(norm(a));
     if (other && other !== c.id) out.push(`! alias = nom d'un autre perso : ${a} (${other})`);
@@ -142,8 +136,7 @@ function globalProblems() {
 const COLUMNS = [
   ["id", (c) => c.id],
   ["nom", (c) => c.name],
-  ["occupation (indice 5)", (c) => c.occupation],
-  ["voix (indice 10)", (c) => c.hint1],
+  ["occupation", (c) => c.occupation],
   ["importance", (c) => c.importance],
   ["difficulte", (c) => c.difficulty],
   ["1re apparition", (c) => c.firstAppearance],
