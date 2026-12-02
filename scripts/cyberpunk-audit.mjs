@@ -94,7 +94,7 @@ export function problems(c) {
   else if (c.status === "Selon les choix") out.push("statut selon les choix");
   if (!c.role) out.push("rôle vide");
   for (const r of list(c.role)) if (!ROLES.includes(r)) out.push(`rôle hors des 10 rôles : ${r}`);
-  if (!c.cyberware) out.push("cyberware vide (affiché « Aucun »)");
+  if (!c.cyberware || c.cyberware === "Aucun") out.push("cyberware « Aucun » (rien sur le wiki)");
   const occ = list(c.occupation);
   if (!occ.length) out.push("indice occupation vide");
   else if (c.occupation === "Inconnu") out.push("occupation inconnue");
