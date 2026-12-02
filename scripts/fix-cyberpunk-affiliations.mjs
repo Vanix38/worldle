@@ -124,6 +124,35 @@ for (const c of data.characters) {
   c.affiliation = next;
   c.affiliationType = type;
 }
+// Affiliations à un seul perso (Vanix 12-02) : 4 → catégorie générique, 16 retirées (le perso garde sa grande faction).
+const SINGLE = {
+  "Haven Clinic": "Civil", "Forlorn Hope": "Musicien", "Misty's Esoterica": "Marchand", "Good Old Dogtown": "Marchand",
+  Kiji: null, "Hatashi Shipping Company": null, Hato: null, "Danger Gal": null, Taka: null, Epilogues: null,
+  "Silverhand Studios": null, "MSM Records": null, Blazetech: null, EuroBank: null, "CCI Development": null,
+  "NC Inquirer": null, "FTF Radio": null, "Asukaga & Finch": null, Bakkers: null, HFN: null,
+};
+const TYPE_OF = { Civil: "Civils", Musicien: "Médias & musique", Marchand: "Civils" };
+// Type de faction recalculé à partir des affiliations restantes (type connu par faction dans les données).
+const typeOf = {};
+for (const c of data.characters) {
+  const a = c.affiliation.split(/,\s*/).filter(Boolean), t = c.affiliationType.split(/,\s*/).filter(Boolean);
+  if (a.length === 1 && t.length === 1) typeOf[a[0]] = typeOf[a[0]] ?? t[0];
+}
+Object.assign(typeOf, TYPE_OF, { Samurai: "Médias & musique", Arasaka: "Corpo", Aldecaldos: "Nomades", "The Collective": "Corpo",
+  Militech: "Corpo", Clouds: "Corpo", "The Mox": "Gang", "Steel Dragons": "Gang", "NUSA Armed Forces": "Gouvernement & armée",
+  WNS: "Médias & musique", "Night City Council": "Gouvernement & armée", "Federalist Party": "Gouvernement & armée",
+  "Mayor's Office": "Gouvernement & armée", "Afterlife Mercs": "Mercenaires", FIA: "Gouvernement & armée", NUSA: "Gouvernement & armée",
+  "Night International": "Corpo" });
+for (const c of data.characters) {
+  const old = c.affiliation.split(/,\s*/).filter(Boolean);
+  if (!old.some((a) => a in SINGLE)) continue;
+  const next = [...new Set(old.map((a) => (a in SINGLE ? SINGLE[a] : a)).filter(Boolean))];
+  const types = [...new Set(next.map((a) => typeOf[a]).filter(Boolean))];
+  if (next.some((a) => !typeOf[a])) throw new Error(`type inconnu pour ${c.id} : ${next}`);
+  rows.push([c.id, c.name, c.affiliation, next.join(", "), c.affiliationType, types.join(", "), "affiliation à un seul perso"]);
+  c.affiliation = next.join(", ");
+  c.affiliationType = types.join(", ");
+}
 const missing = Object.keys(FIX).filter((id) => !data.characters.some((c) => c.id === id));
 if (missing.length) throw new Error(`ids inconnus : ${missing.join(", ")}`);
 for (const id of VENDORS) {
