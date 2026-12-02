@@ -36,6 +36,12 @@ const ADD = {
   "Talia Yang": ["Jambes cybernétiques", `${W} : implants aux jambes très visibles (Apparence)`],
   "William Hare": ["Bras cybernétique, Kerenzikov, Armure sous-cutanée", `${W} : infobox Cyberarms, Kerenzikov, Subdermal Armor`],
   "Anders Hellman": ["Neuroport", `${W} : il connecte son « personal link » à V`],
+  // Vanix 12-02 : cyberware attesté mais non précisé → « Implants non précisés ».
+  "Karina Lee": ["Bras cybernétique", `${W} : se fait implanter ce qu'elle présente ; épisode Chip In sur les bras Hausstock-W (validé par Vanix)`],
+  "Tommie Walker": ["Implants non précisés", `${W} : cyberware expérimental pendant son programme sportif`],
+  "Ziggy Q": ["Implants non précisés", `${W} : « a sept implants »`],
+  "Stanley Media": ["Implants non précisés", `${W} : voulait une conversion corporelle complète`],
+  "Driss Meriana": ["Implants non précisés", `${W} : « implants de combat haut de gamme »`],
 };
 for (const c of data.characters) {
   if (!c.cyberware && /Poupée/.test(c.occupation || "")) ADD[c.name] = ["Puce de poupée", "déduit : poupée (doll), donc puce de poupée"];
@@ -45,7 +51,7 @@ const rows = [["id", "nom", "avant", "après", "source"]];
 for (const [name, [cw, src]] of Object.entries(ADD)) {
   const c = data.characters.find((x) => x.name === name);
   if (!c) throw new Error(`perso introuvable : ${name}`);
-  if (c.cyberware) continue;
+  if (c.cyberware && c.cyberware !== cw) continue;
   c.cyberware = cw;
   rows.push([c.id, c.name, "", cw, src]);
 }
