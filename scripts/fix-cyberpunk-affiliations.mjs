@@ -111,6 +111,19 @@ for (const c of data.characters) {
   c.affiliation = g[0];
   c.affiliationType = g[1];
 }
+// Doublons fusionnés (Vanix 12-02). « Nomad » est retiré : le clan (Aldecaldos, Snake Nation…) suffit.
+const MERGE = { "U.S. Army": "NUSA Armed Forces", USMC: "NUSA Armed Forces", "World News Service": "WNS", Afterlife: "Afterlife Mercs", Nomad: null };
+const NOMAD_TYPE_DROP = ["yorinobu-arasaka"]; // n'avait que « Nomad » comme lien nomade
+for (const c of data.characters) {
+  const old = c.affiliation.split(/,\s*/).filter(Boolean);
+  if (!old.some((a) => a in MERGE)) continue;
+  const next = [...new Set(old.map((a) => (a in MERGE ? MERGE[a] : a)).filter(Boolean))].join(", ");
+  let type = c.affiliationType;
+  if (NOMAD_TYPE_DROP.includes(c.id)) type = type.split(/,\s*/).filter((t) => t !== "Nomades").join(", ");
+  rows.push([c.id, c.name, c.affiliation, next, c.affiliationType, type, "fusion de doublons"]);
+  c.affiliation = next;
+  c.affiliationType = type;
+}
 const missing = Object.keys(FIX).filter((id) => !data.characters.some((c) => c.id === id));
 if (missing.length) throw new Error(`ids inconnus : ${missing.join(", ")}`);
 for (const id of VENDORS) {
