@@ -44,7 +44,7 @@ const ADD = {
   "Driss Meriana": ["Implants non précisés", `${W} : « implants de combat haut de gamme »`],
 };
 for (const c of data.characters) {
-  if (!c.cyberware && /Poupée/.test(c.occupation || "")) ADD[c.name] = ["Puce de poupée", "déduit : poupée (doll), donc puce de poupée"];
+  if ((!c.cyberware || c.cyberware === "Puce de poupée") && /Poupée/.test(c.occupation || "")) ADD[c.name] = ["Puce de poupée", "déduit : poupée (doll), donc puce de poupée"];
 }
 
 const rows = [["id", "nom", "avant", "après", "source"]];
