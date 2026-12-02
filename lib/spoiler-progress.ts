@@ -62,10 +62,15 @@ function configFromFieldEntry(
   }
   const order = flattenFieldOrder(entry.order);
   const groups = getOrderGroups(entry.order) ?? undefined;
+  // Groupes hors chronologie : à n'importe quel niveau (ex. One Piece « Films » au premier
+  // niveau, Cyberpunk « Quêtes secondaires » sous « Jeu vidéo »).
   const sideGroups = new Set(entry.nonChronologicalGroups ?? []);
-  const nonChronologicalLabels = (groups ?? [])
-    .filter((g) => sideGroups.has(g.label))
-    .flatMap((g) => g.leaves);
+  const nonChronologicalLabels: string[] = [];
+  const walk = (g: OrderGroup) => {
+    if (sideGroups.has(g.label)) nonChronologicalLabels.push(...g.leaves);
+    else g.children?.forEach(walk);
+  };
+  (groups ?? []).forEach(walk);
   return {
     key,
     label: entry.header,
