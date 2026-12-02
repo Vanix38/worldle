@@ -52,7 +52,14 @@ function configFromFieldEntry(
   key: string,
   entry: NonNullable<UniverseData["fieldMapping"]>[string],
 ): ProgressFieldConfig | null {
-  if (entry.fonction !== "Comparaison" || !fieldOrderHasItems(entry.order)) return null;
+  // « Indice » avec un order : champ masqué des colonnes mais qui sert quand même au filtre
+  // (ex. Cyberpunk : la 1ʳᵉ apparition est un indice et pilote « Qu'as-tu déjà vu ? »).
+  if (
+    (entry.fonction !== "Comparaison" && entry.fonction !== "Indice") ||
+    !fieldOrderHasItems(entry.order)
+  ) {
+    return null;
+  }
   const order = flattenFieldOrder(entry.order);
   const groups = getOrderGroups(entry.order) ?? undefined;
   const sideGroups = new Set(entry.nonChronologicalGroups ?? []);

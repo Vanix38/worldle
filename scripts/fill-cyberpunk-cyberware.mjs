@@ -44,14 +44,14 @@ const ADD = {
   "Driss Meriana": ["Implants non précisés", `${W} : « implants de combat haut de gamme »`],
 };
 for (const c of data.characters) {
-  if ((!c.cyberware || c.cyberware === "Puce de poupée") && /Poupée/.test(c.occupation || "")) ADD[c.name] = ["Puce de poupée", "déduit : poupée (doll), donc puce de poupée"];
+  if ((!c.cyberware || c.cyberware === "Aucun" || c.cyberware === "Puce de poupée") && /Poupée/.test(c.occupation || "")) ADD[c.name] = ["Puce de poupée", "déduit : poupée (doll), donc puce de poupée"];
 }
 
 const rows = [["id", "nom", "avant", "après", "source"]];
 for (const [name, [cw, src]] of Object.entries(ADD)) {
   const c = data.characters.find((x) => x.name === name);
   if (!c) throw new Error(`perso introuvable : ${name}`);
-  if (c.cyberware && c.cyberware !== cw) continue;
+  if (c.cyberware && c.cyberware !== "Aucun" && c.cyberware !== cw) continue;
   c.cyberware = cw;
   rows.push([c.id, c.name, "", cw, src]);
 }
@@ -62,5 +62,5 @@ if (i !== -1) {
   const esc = (s) => (/[;"\n]/.test(s) ? `"${String(s).replace(/"/g, '""')}"` : s);
   fs.writeFileSync(process.argv[i + 1], "﻿" + rows.map((r) => r.map(esc).join(";")).join("\n") + "\n");
 }
-const empty = data.characters.filter((c) => !c.cyberware).length;
+const empty = data.characters.filter((c) => !c.cyberware || c.cyberware === "Aucun").length;
 console.log(`${rows.length - 1} persos complétés, ${empty} restent sans cyberware.`);

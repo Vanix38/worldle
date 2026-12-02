@@ -205,7 +205,8 @@ for (const [w, g] of Object.entries(order)) for (const v of flat(g)) groupOf.set
 const mismatch = data.characters.filter((c) => groupOf.get(c.firstAppearance) !== c.work);
 
 // ---- fieldMapping / fieldPrevalence ----
-const oldFa = data.fieldMapping.work ?? data.fieldMapping.firstAppearance;
+// Si le champ est déjà un indice (scripts/cyberpunk-hints.mjs), on garde son rôle d'indice et on ne refait que l'order.
+const oldFa = data.fieldMapping.work ? data.fieldMapping.firstAppearance : null;
 const workEntry = {
   header: "Œuvre",
   fonction: "Comparaison",
@@ -222,7 +223,12 @@ const faEntry = {
   description:
     "Mission (jeu / Phantom Liberty) ou épisode (Edgerunners) où le perso apparaît pour la première fois, d'après le wiki. Sert au filtre « Qu'as-tu déjà vu ? » : le joueur coche les missions faites et les épisodes vus. « Aucune mission (…) » = perso croisé hors mission (marchand, exploration…).",
 };
-void oldFa;
+if (oldFa?.fonction === "Indice") {
+  const { columnWidth, ...rest } = faEntry;
+  void columnWidth;
+  Object.assign(faEntry, { ...rest, header: oldFa.header, fonction: "Indice", hint: oldFa.hint, description: oldFa.description });
+  delete faEntry.columnWidth;
+}
 const fm = {};
 for (const [k, v] of Object.entries(data.fieldMapping)) {
   if (k === "firstMission" || k === "work") continue;
