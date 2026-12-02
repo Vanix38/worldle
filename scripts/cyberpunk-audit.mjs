@@ -58,7 +58,7 @@ const GLUED = /(Vendor|Officer|Bartender|Mechanic|Owner|Investigator|Inspector|F
 const names = new Map(chars.map((c) => [norm(c.name), c.id]));
 const personAffiliations = new Set(["D", "V", "David", "Kyoko", "Faraday", "Mr. Hands", "Regina Jones", "Doc Ryder",
   "Herold Lowe", "Dakota Smith", "Wakako Okada", "Talia Yang", "Muamar Reyes", "Mikhail Akulov", "Rogue Amendiares",
-  "Dexter DeShawn", "Dino Dinovic", "Maine"]);
+  "Dexter DeShawn", "Dino Dinovic", "Maine", "Kyoko"]);
 /** Affiliation → celle avec laquelle elle fait doublon. */
 const DUP_AFFILIATIONS = {
   "U.S. Army": "NUSA Armed Forces",
@@ -105,7 +105,7 @@ export function problems(c) {
   for (const a of aff) if (DOUBTFUL_TYPES[a]) out.push(`type de faction douteux : ${a} → ${DOUBTFUL_TYPES[a]}`);
   if (!c.region) out.push("région vide");
   if (list(c.region).includes("Night City") && !c.district && c.importance !== "Figurant") out.push("quartier vide (perso de Night City)");
-  if (!c.hint1) out.push("indice voix vide");
+  // Voix (hint1) masquée en jeu depuis le 12-02 : un vide n'est plus un problème.
   else {
     if (/\((English|Japanese|Polish|Brazilian Portuguese|Male|Female|feminine|masculine)\)/.test(c.hint1)) out.push("voix : libellés de langue en anglais");
     if (/\(vocalist\)|\(pre-Patch|\(divergent/.test(c.hint1)) out.push("voix : deux noms collés / note en anglais");
