@@ -83,15 +83,21 @@ export function GameLayout({ children }: GameLayoutProps) {
         Aller au contenu
       </a>
 
-      <header className="sticky top-0 z-40 border-b border-gray-700 bg-gray-900/95 backdrop-blur">
+      <header className="sticky top-0 z-40 border-b border-white/[0.08] bg-gray-950/85 backdrop-blur">
         <nav
           className="mx-auto flex max-w-5xl items-center gap-1.5 px-3 py-2 sm:gap-3 sm:px-6 sm:py-3"
           aria-label="Navigation principale"
         >
           <Link
             href="/"
-            className="shrink-0 text-base font-bold text-white transition hover:text-ocean-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 sm:text-xl"
+            className="inline-flex shrink-0 items-center gap-2.5 font-display text-lg font-bold text-white transition hover:text-ocean-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 sm:text-xl"
           >
+            <span className="wd-logo-mark" aria-hidden>
+              <i className="bg-emerald-400" />
+              <i className="bg-amber-400" />
+              <i className="bg-red-400" />
+              <i className="bg-ocean-500" />
+            </span>
             Worlddle
           </Link>
 
@@ -146,7 +152,7 @@ export function GameLayout({ children }: GameLayoutProps) {
         <PageTransition>{children}</PageTransition>
       </main>
 
-          <footer className="border-t border-gray-700 bg-gray-900/80 py-4">
+          <footer className="border-t border-white/[0.08] bg-gray-950/80 py-5">
         <div className="mx-auto max-w-5xl px-4 text-center text-sm text-gray-500 sm:px-6">
           {stripAccents("Worlddle – Devine le personnage ou le logo")}
         </div>

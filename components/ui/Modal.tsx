@@ -53,7 +53,7 @@ export function Modal({
           aria-labelledby="modal-title"
         >
           <motion.div
-            className="fixed inset-0 bg-black/60"
+            className="fixed inset-0 bg-gray-950/75 backdrop-blur-[2px]"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -61,7 +61,7 @@ export function Modal({
             onClick={onClose}
           />
           <motion.div
-            className="relative z-10 w-full max-w-lg rounded-xl border border-gray-600 bg-gray-900 p-4 shadow-2xl sm:p-6"
+            className="wd-modal relative z-10 max-h-[calc(100vh-2rem)] w-full max-w-lg overflow-y-auto p-5 sm:p-7"
             onClick={(e) => e.stopPropagation()}
             initial={{ opacity: 0, scale: 0.95, y: 10 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -71,7 +71,7 @@ export function Modal({
             <div className="mb-4 flex items-center justify-between gap-4">
               <h2
                 id="modal-title"
-                className="text-xl font-bold text-white sm:text-2xl"
+                className="wd-modal-title text-2xl sm:text-[1.75rem]"
               >
                 {title}
               </h2>

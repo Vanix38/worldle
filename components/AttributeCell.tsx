@@ -17,16 +17,33 @@ interface AttributeCellProps {
   status: FeedbackStatus;
 }
 
+/** Couleur + symbole : le feedback ne repose jamais sur la couleur seule. */
 const statusClasses: Record<FeedbackStatus, string> = {
-  exact: "bg-green-700 text-white border-green-800",
-  partial: "bg-orange-600 text-white border-orange-700",
-  none: "bg-crimson-500 text-white border-crimson-600",
-  higher: "bg-crimson-500 text-white border-crimson-600",
-  lower: "bg-crimson-500 text-white border-crimson-600",
+  exact: "wd-ok",
+  partial: "wd-part",
+  none: "wd-ko",
+  higher: "wd-ko",
+  lower: "wd-ko",
+};
+
+const statusGlyph: Record<FeedbackStatus, string> = {
+  exact: "✓",
+  partial: "≈",
+  none: "✕",
+  higher: "↑",
+  lower: "↓",
+};
+
+const statusText: Record<FeedbackStatus, string> = {
+  exact: "identique",
+  partial: "partiel",
+  none: "différent",
+  higher: "plus haut",
+  lower: "plus bas",
 };
 
 const arrowIconClass =
-  "pointer-events-none h-full min-h-0 max-h-full w-auto max-w-full shrink-0 text-black/35";
+  "pointer-events-none h-full min-h-0 max-h-full w-auto max-w-full shrink-0";
 
 export function AttributeCell({ label, fieldKey, value, status }: AttributeCellProps) {
   const { specificSymbols } = useUniverseData();
@@ -47,15 +64,15 @@ export function AttributeCell({ label, fieldKey, value, status }: AttributeCellP
 
   const valueNode =
     vitality === "alive" ? (
-      <FaHeart className="inline-block h-4 w-4 shrink-0 text-red-100" aria-hidden />
+      <FaHeart className="inline-block h-5 w-5 shrink-0 text-red-100" aria-hidden />
     ) : vitality === "dead" ? (
-      <FaSkull className="inline-block h-4 w-4 shrink-0 text-gray-100" aria-hidden />
+      <FaSkull className="inline-block h-5 w-5 shrink-0 text-gray-100" aria-hidden />
     ) : vitality === "unknown" ? (
       <FaQuestion className="inline-block h-4 w-4 shrink-0 text-amber-100" aria-hidden />
     ) : gender === "male" ? (
-      <FaMars className="inline-block h-4 w-4 shrink-0 text-sky-200" aria-hidden />
+      <FaMars className="inline-block h-5 w-5 shrink-0 text-sky-200" aria-hidden />
     ) : gender === "female" ? (
-      <FaVenus className="inline-block h-4 w-4 shrink-0 text-pink-200" aria-hidden />
+      <FaVenus className="inline-block h-5 w-5 shrink-0 text-pink-200" aria-hidden />
     ) : symbolNode !== null ? (
       symbolNode
     ) : (
@@ -66,13 +83,16 @@ export function AttributeCell({ label, fieldKey, value, status }: AttributeCellP
 
   return (
     <div
-      className={`relative flex min-h-11 min-w-0 w-full items-center justify-center gap-1.5 overflow-hidden rounded border px-2 py-1.5 text-center text-sm font-medium ${className}`}
+      className={`wd-cell gap-1.5 ${className}`}
       title={stripAccents(`${label}: ${value}`)}
-      aria-label={stripAccents(`${label}: ${value} (${status})`)}
+      aria-label={stripAccents(`${label}: ${value} (${statusText[status]})`)}
     >
+      <span className="wd-gl" aria-hidden>
+        {statusGlyph[status]}
+      </span>
       {showArrowIcon ? (
         <span
-          className="pointer-events-none absolute inset-0 z-0 flex items-stretch justify-center px-0.5"
+          className="wd-arw pointer-events-none absolute inset-0 flex items-stretch justify-center px-0.5 py-1"
           aria-hidden
         >
           {status === "higher" ? (
@@ -82,7 +102,7 @@ export function AttributeCell({ label, fieldKey, value, status }: AttributeCellP
           )}
         </span>
       ) : null}
-      <span className="relative z-[1] flex min-w-0 w-full flex-1 flex-col items-center justify-center gap-1 text-center break-words">
+      <span className="wd-val flex min-w-0 w-full flex-1 flex-col items-center justify-center gap-1 text-center break-words">
         {valueNode}
       </span>
     </div>

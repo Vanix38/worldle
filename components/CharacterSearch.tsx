@@ -7,6 +7,7 @@ import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { CharacterAvatar } from "./CharacterAvatar";
 import { stripAccents } from "@/lib/utils";
+import { getSkinCopy, getUniverseSkin } from "@/lib/universe-skin";
 
 function normalizeSearch(s: string): string {
   return stripAccents(s.trim().toLowerCase()).replace(/\s+/g, " ");
@@ -76,6 +77,7 @@ export function CharacterSearch({
   hideSuggestionAvatars = false,
 }: CharacterSearchProps) {
   const { searchFieldKeys } = useUniverseData();
+  const skinCopy = getSkinCopy(getUniverseSkin(universeId));
   const { playableCharacters } = useSpoilerProgress();
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<Character[]>([]);
@@ -131,36 +133,86 @@ export function CharacterSearch({
     inputRef.current?.focus();
   };
 
+  const inputProps = {
+    ref: inputRef,
+    type: "text",
+    value: query,
+    onChange: (e: React.ChangeEvent<HTMLInputElement>) => setQuery(e.target.value),
+    onKeyDown: handleKeyDown,
+    onFocus: () => {
+      if (query.trim() && results.length > 0) setOpen(true);
+    },
+    onBlur: () => setTimeout(() => setOpen(false), 150),
+    disabled,
+    autoComplete: "off",
+    "aria-label": stripAccents("Rechercher un personnage"),
+    "aria-expanded": open,
+    "aria-autocomplete": "list" as const,
+    "aria-controls": open ? "character-listbox" : undefined,
+    "aria-activedescendant":
+      open && results[selectedIndex] ? `character-option-${results[selectedIndex].id}` : undefined,
+  };
+
   return (
-    <div className={`relative w-full ${className}`}>
-      <input
-        ref={inputRef}
-        type="text"
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        onKeyDown={handleKeyDown}
-        onFocus={() => query.trim() && results.length > 0 && setOpen(true)}
-        onBlur={() => setTimeout(() => setOpen(false), 150)}
-        placeholder={stripAccents("Rechercher un personnage...")}
-        disabled={disabled}
-        className={
-          size === "lg"
-            ? "min-h-[44px] w-full rounded-xl border-2 border-gray-600 bg-gray-800/90 px-5 py-4 text-lg text-white placeholder-gray-400 focus:border-ocean-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 disabled:opacity-50"
-            : "min-h-[44px] w-full rounded-lg border border-gray-600 bg-gray-800 px-3 py-3 text-base text-white placeholder-gray-400 focus:border-ocean-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800 disabled:opacity-50 sm:py-2"
-        }
-        autoComplete="off"
-        aria-label={stripAccents("Rechercher un personnage")}
-        aria-expanded={open}
-        aria-autocomplete="list"
-        aria-controls={open ? "character-listbox" : undefined}
-        aria-activedescendant={open && results[selectedIndex] ? `character-option-${results[selectedIndex].id}` : undefined}
-      />
+    <div className={`wd-search-wrap w-full ${className}`}>
+      {size === "lg" ? (
+        <>
+          <span className="wd-qtag" aria-hidden>
+            QUERY://PERSONNAGE
+          </span>
+          <span className="wd-rod" style={{ left: -8 }} aria-hidden />
+          <span className="wd-rod" style={{ right: -8 }} aria-hidden />
+          <div className="wd-srch">
+            <svg className="wd-ico wd-ico-neon h-[22px] w-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="#a3a9c2" strokeWidth="2" strokeLinecap="round" aria-hidden>
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-4-4" />
+            </svg>
+            <svg className="wd-ico wd-ico-op h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="#e8b45f" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 3v2M12 19v2M3 12h2M19 12h2" />
+              <path d="M15.5 8.5l-2 5-5 2 2-5z" fill="#e8b45f" />
+            </svg>
+            <svg className="wd-ico wd-ico-cp h-[22px] w-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="#00f0ff" strokeWidth="2" aria-hidden>
+              <path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5" />
+              <circle cx="12" cy="12" r="3.5" />
+            </svg>
+            {skinCopy.deco ? (
+              <span className="wd-deco" aria-hidden>
+                {skinCopy.deco.trim() ? stripAccents(skinCopy.deco) : null}
+              </span>
+            ) : null}
+            <span className="wd-prompt" aria-hidden>
+              &gt;_
+            </span>
+            <svg className="wd-ico wd-ico-xm h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="#0b0b0b" strokeWidth="2.8" strokeLinecap="round" aria-hidden>
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="M20 20l-4.5-4.5" />
+            </svg>
+            <input
+              {...inputProps}
+              placeholder={disabled ? stripAccents("Partie terminée") : stripAccents(skinCopy.searchPlaceholder)}
+            />
+            <span className="wd-kbd hidden sm:inline" aria-hidden>
+              {stripAccents(skinCopy.enterLabel)}
+            </span>
+          </div>
+          <svg className="wd-tail" width="36" height="28" viewBox="0 0 36 28" aria-hidden>
+            <path d="M2 0 L8 26 L30 0" fill="#fffdf3" stroke="#0b0b0b" strokeWidth="3" strokeLinejoin="round" />
+          </svg>
+        </>
+      ) : (
+        <input
+          {...inputProps}
+          placeholder={stripAccents("Rechercher un personnage...")}
+          className="min-h-[44px] w-full rounded-lg border border-gray-600 bg-gray-800 px-3 py-3 text-base text-white placeholder-gray-400 focus:border-ocean-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800 disabled:opacity-50 sm:py-2"
+        />
+      )}
       {open && results.length > 0 && (
         <div
           ref={listRef}
           id="character-listbox"
           role="listbox"
-          className={`absolute top-full left-0 right-0 z-10 mt-2 overflow-auto rounded-xl border border-gray-600 bg-gray-800 py-1 shadow-xl ${size === "lg" ? "max-h-72" : "max-h-56"}`}
+          className={`wd-sug-box absolute top-full left-0 right-0 z-20 mt-2 overflow-auto p-1.5 ${size === "lg" ? "max-h-80" : "max-h-56"}`}
           aria-label={stripAccents("Suggestions de personnages")}
         >
           {results.map((char, i) => {
@@ -174,17 +226,17 @@ export function CharacterSearch({
                 aria-selected={i === selectedIndex}
                 onClick={() => handleSelect(char)}
                 onMouseEnter={() => setSelectedIndex(i)}
-                className={`flex min-h-[44px] w-full items-center text-left text-white hover:bg-gray-700 focus:bg-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-inset ${
+                className={`wd-opt flex min-h-[52px] w-full items-center rounded-[10px] text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-inset ${
                   hideSuggestionAvatars ? "gap-0" : "gap-3"
-                } ${size === "lg" ? "px-5 py-3 text-base" : "px-4 py-3"} ${i === selectedIndex ? "bg-gray-700" : ""}`}
+                } ${size === "lg" ? "px-4 py-2 text-base" : "px-4 py-3"}`}
               >
                 {!hideSuggestionAvatars ? (
-                  <CharacterAvatar character={char} size={size === "lg" ? "md" : "sm"} />
+                  <CharacterAvatar character={char} size={size === "lg" ? "md" : "sm"} className="wd-av" />
                 ) : null}
                 <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                  <span className="truncate">{stripAccents(char.name)}</span>
+                  <span className="truncate font-semibold">{stripAccents(char.name)}</span>
                   {firstAlias ? (
-                    <span className="truncate text-sm text-gray-400">
+                    <span className="wd-opt-sub truncate text-sm text-gray-400">
                       {stripAccents(firstAlias)}
                     </span>
                   ) : null}

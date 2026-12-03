@@ -1,0 +1,50 @@
+/**
+ * Habillage visuel par univers (direction « Tableau de score néon »).
+ * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
+ * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
+ */
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv";
+
+const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
+  "one-piece-manga": "op",
+  "one-piece-anime": "op",
+  cyberpunk: "cp",
+  xmen: "xm",
+  naruto: "nr",
+  hunterxhunter: "hx",
+  "marvel-cineverse": "mc",
+  "marvel-rivals": "mr",
+  "dead-by-daylight": "db",
+  invincible: "iv",
+};
+
+export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
+  if (!universeId) return "neon";
+  return SKIN_BY_UNIVERSE[universeId] ?? "neon";
+}
+
+export interface SkinCopy {
+  /** Texte d'aide de la barre de recherche. */
+  searchPlaceholder: string;
+  /** Libellé de la touche de validation. */
+  enterLabel: string;
+  /** Pastille décorative à gauche de la recherche (vide = aucune). */
+  deco?: string;
+}
+
+const COPY: Record<UniverseSkin, SkinCopy> = {
+  neon: { searchPlaceholder: "Rechercher un personnage...", enterLabel: "Entrée" },
+  op: { searchPlaceholder: "Quel pirate cherches-tu ?", enterLabel: "Entrée" },
+  cp: { searchPlaceholder: "saisir un nom…", enterLabel: "⏎ ENTRÉE" },
+  xm: { searchPlaceholder: "Qui est ce mutant ?!", enterLabel: "Entrée" },
+  nr: { searchPlaceholder: "Quel ninja cherches-tu ?", enterLabel: "Entrée", deco: "忍" },
+  hx: { searchPlaceholder: "Quel Hunter cherches-tu ?", enterLabel: "Entrée", deco: " " },
+  mc: { searchPlaceholder: "Quel personnage du MCU ?", enterLabel: "Entrée", deco: "Recherche" },
+  mr: { searchPlaceholder: "Choisis un héros…", enterLabel: "Entrée" },
+  db: { searchPlaceholder: "Qui rôde dans le brouillard ?", enterLabel: "Entrée" },
+  iv: { searchPlaceholder: "Quel héros (ou vilain) ?", enterLabel: "Entrée" },
+};
+
+export function getSkinCopy(skin: UniverseSkin): SkinCopy {
+  return COPY[skin];
+}

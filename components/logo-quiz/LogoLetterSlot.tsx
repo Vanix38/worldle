@@ -48,11 +48,11 @@ export function LogoLetterSlot({
             ? stripAccents(`Retirer la lettre ${letter}`)
             : stripAccents("Emplacement vide")
       }
-      className={`box-border flex shrink-0 grow-0 items-center justify-center self-center rounded-lg border-2 text-[length:clamp(0.625rem,2.5vw,1.125rem)] font-bold uppercase transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 ${
+      className={`box-border flex shrink-0 grow-0 items-center justify-center self-center rounded-xl border-2 font-display text-[length:clamp(0.625rem,2.5vw,1.125rem)] font-bold uppercase transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 ${
         locked && isFilled
-          ? "border-green-500 bg-green-600 text-white"
+          ? "border-emerald-400 bg-[#0d3a24] text-emerald-50 shadow-[inset_0_0_14px_rgba(52,211,153,.35)]"
           : isFilled
-            ? "border-ocean-500 bg-gray-800 text-white hover:border-ocean-400"
+            ? "border-ocean-500 bg-[#1f1b3d] text-white shadow-[0_0_0_4px_rgba(169,155,255,.18)] hover:border-ocean-400"
             : "border-gray-600 bg-gray-900/80 text-transparent"
       } disabled:cursor-default`}
       style={{

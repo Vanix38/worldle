@@ -7,17 +7,17 @@ type ButtonSize = "sm" | "md" | "lg";
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "bg-ocean-600 text-white hover:bg-ocean-500 focus-visible:ring-ocean-500 disabled:opacity-50 disabled:hover:bg-ocean-600",
+    "wd-btn-primary font-semibold focus-visible:ring-ocean-500 disabled:opacity-50",
   secondary:
-    "bg-gray-600 text-white hover:bg-gray-500 focus-visible:ring-gray-400 disabled:opacity-50 disabled:hover:bg-gray-600",
+    "border-[1.5px] border-gray-600 bg-gray-800/90 text-gray-100 hover:border-gray-500 hover:bg-gray-700 focus-visible:ring-gray-400 disabled:opacity-50 disabled:hover:bg-gray-800/90",
   ghost:
     "bg-transparent text-gray-300 hover:bg-gray-700/50 hover:text-white focus-visible:ring-gray-400",
   success:
-    "bg-green-600 text-white hover:bg-green-500 focus-visible:ring-green-400 disabled:opacity-50 disabled:hover:bg-green-600",
+    "border-[1.5px] border-emerald-400 bg-[#0d3a24] text-emerald-300 hover:bg-[#11492e] focus-visible:ring-emerald-400 disabled:opacity-50",
   warning:
     "bg-amber-600/80 text-white hover:bg-amber-600 focus-visible:ring-amber-500",
   danger:
-    "bg-red-600 text-white hover:bg-red-500 focus-visible:ring-red-500 disabled:opacity-50 disabled:hover:bg-red-600",
+    "bg-red-700 text-white hover:bg-red-600 focus-visible:ring-red-500 disabled:opacity-50 disabled:hover:bg-red-700",
 };
 
 const sizeClasses: Record<ButtonSize, string> = {
@@ -50,9 +50,9 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     ref
   ) => {
     const baseClasses =
-      "rounded-lg font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900";
+      "wd-btn rounded-xl font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900";
     const animClasses = noAnimation || disabled ? "" : animationClasses;
-    const allClasses = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${animClasses} ${className}`;
+    const allClasses = `${baseClasses} wd-btn-${variant} ${variantClasses[variant]} ${sizeClasses[size]} ${animClasses} ${className}`;
 
     return (
       <button

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import type { Character } from "@/types/game";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
+import { FaLock } from "react-icons/fa";
 import { HintIcon } from "@/lib/hint-icons";
 import {
   DEFAULT_HINT_INTERVAL,
@@ -37,6 +38,11 @@ function useCharacterImage(universeId: string, characterId: string, enabled: boo
 
 const SILHOUETTE_KEY = "__silhouette";
 
+function hintStatusLabel(unlocked: boolean, open: boolean, remaining: number): string {
+  if (unlocked) return stripAccents(open ? "Ouvert" : "Disponible");
+  return stripAccents(`dans ${remaining} essai${remaining > 1 ? "s" : ""}`);
+}
+
 interface GameHintsBarProps {
   target: Character;
   guessCount: number;
@@ -60,13 +66,12 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
   if (hintTiers.length === 0) return null;
 
   return (
-    <div
-      className="rounded-lg border border-amber-700/40 bg-amber-950/20 px-3 py-3"
-      role="region"
-      aria-label={stripAccents("Indices")}
-    >
-      <p className="mb-2 text-xs font-medium uppercase tracking-wide text-amber-500/90">
-        {stripAccents(`Indices (un palier tous les ${interval} tentatives)`)}
+    <div role="region" aria-label={stripAccents("Indices")}>
+      <p className="mb-3 font-display text-sm font-bold uppercase tracking-[0.08em] text-gray-100">
+        {stripAccents("Indices")}{" "}
+        <span className="font-sans text-xs font-medium normal-case tracking-normal text-gray-400">
+          {stripAccents(`(un palier tous les ${interval} tentatives)`)}
+        </span>
       </p>
       <ul className="flex w-full flex-row flex-wrap gap-2 max-sm:items-stretch sm:items-start sm:justify-start">
         {hintTiers.map((tier, index) => {
@@ -78,7 +83,7 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
           return (
             <li
               key={tier.fieldKey}
-              className="flex min-w-0 max-w-full flex-1 flex-col gap-1 max-sm:min-w-[2.5rem] sm:w-auto sm:min-w-[8rem] sm:flex-none"
+              className="flex min-w-0 max-w-full flex-col gap-1 max-sm:basis-[calc(50%-0.25rem)] sm:w-auto sm:min-w-[8rem] sm:flex-none"
             >
               <button
                 type="button"
@@ -94,25 +99,26 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
                 aria-label={stripAccents(
                   `Indice : ${tier.prompt}, ${!unlocked ? "verrouillé" : isOpen ? "affiché" : "masqué"}`
                 )}
-                className={`flex w-full items-center justify-center gap-2 rounded-md border px-2 py-2 text-left text-sm transition-colors max-sm:min-h-[3rem] max-sm:px-3 max-sm:py-3 sm:w-auto sm:justify-start sm:px-2 sm:py-2 ${
-                  unlocked
-                    ? isOpen
-                      ? "border-amber-500/60 bg-amber-900/40 text-amber-100"
-                      : "border-amber-600/40 bg-amber-950/40 text-amber-200 hover:bg-amber-900/30"
-                    : "cursor-not-allowed border-gray-700 bg-gray-900/50 text-gray-500"
+                data-state={!unlocked ? "locked" : isOpen ? "open" : "available"}
+                className={`wd-hint flex min-h-[3.25rem] w-full items-center justify-start gap-2.5 px-3 py-2 text-left text-sm font-semibold transition-colors sm:w-auto ${
+                  unlocked ? "" : "cursor-not-allowed"
                 }`}
               >
-                <HintIcon
-                  name={tier.icon}
-                  className="h-8 w-8 shrink-0 opacity-90 sm:h-5 sm:w-5"
-                />
-                <span className="hidden font-medium leading-tight sm:inline">
-                  {stripAccents(tier.prompt)}
+                {unlocked ? (
+                  <HintIcon name={tier.icon} className="wd-hint-icon h-5 w-5 shrink-0" />
+                ) : (
+                  <FaLock className="h-4 w-4 shrink-0" aria-hidden />
+                )}
+                <span className="flex min-w-0 flex-col leading-tight">
+                  <span>{stripAccents(tier.prompt)}</span>
+                  <span className="text-[11px] font-medium opacity-85 sm:text-xs">
+                    {hintStatusLabel(unlocked, isOpen, unlockAfter - guessCount)}
+                  </span>
                 </span>
               </button>
               {unlocked && isOpen && (
                 <div
-                  className="rounded border border-amber-600/30 bg-gray-900/60 px-2 py-1.5 text-center text-sm text-amber-100"
+                  className="wd-hint-reveal px-3 py-2 text-center font-display text-base font-bold text-gray-50"
                   role="status"
                   aria-live="polite"
                 >
@@ -123,7 +129,7 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
           );
         })}
         {imageSrc && (
-          <li className="flex min-w-0 max-w-full flex-1 flex-col gap-1 max-sm:min-w-[2.5rem] sm:w-auto sm:min-w-[8rem] sm:flex-none">
+          <li className="flex min-w-0 max-w-full flex-col gap-1 max-sm:basis-[calc(50%-0.25rem)] sm:w-auto sm:min-w-[8rem] sm:flex-none">
             <button
               type="button"
               disabled={!silhouetteUnlocked}
@@ -135,22 +141,26 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
               aria-label={stripAccents(
                 `Indice : Silhouette floutée, ${!silhouetteUnlocked ? "verrouillé" : silhouetteOpen ? "affiché" : "masqué"}`
               )}
-              className={`flex w-full items-center justify-center gap-2 rounded-md border px-2 py-2 text-left text-sm transition-colors max-sm:min-h-[3rem] max-sm:px-3 max-sm:py-3 sm:w-auto sm:justify-start sm:px-2 sm:py-2 ${
-                silhouetteUnlocked
-                  ? silhouetteOpen
-                    ? "border-amber-500/60 bg-amber-900/40 text-amber-100"
-                    : "border-amber-600/40 bg-amber-950/40 text-amber-200 hover:bg-amber-900/30"
-                  : "cursor-not-allowed border-gray-700 bg-gray-900/50 text-gray-500"
+              data-state={!silhouetteUnlocked ? "locked" : silhouetteOpen ? "open" : "available"}
+              className={`wd-hint flex min-h-[3.25rem] w-full items-center justify-start gap-2.5 px-3 py-2 text-left text-sm font-semibold transition-colors sm:w-auto ${
+                silhouetteUnlocked ? "" : "cursor-not-allowed"
               }`}
             >
-              <HintIcon name="FaUserSecret" className="h-8 w-8 shrink-0 opacity-90 sm:h-5 sm:w-5" />
-              <span className="hidden font-medium leading-tight sm:inline">
-                {stripAccents("Silhouette floutée")}
+              {silhouetteUnlocked ? (
+                <HintIcon name="FaUserSecret" className="wd-hint-icon h-5 w-5 shrink-0" />
+              ) : (
+                <FaLock className="h-4 w-4 shrink-0" aria-hidden />
+              )}
+              <span className="flex min-w-0 flex-col leading-tight">
+                <span>{stripAccents("Silhouette floutée")}</span>
+                <span className="text-[11px] font-medium opacity-85 sm:text-xs">
+                  {hintStatusLabel(silhouetteUnlocked, silhouetteOpen, silhouetteUnlockAfter - guessCount)}
+                </span>
               </span>
             </button>
             {silhouetteUnlocked && silhouetteOpen && (
               <div
-                className="mx-auto h-32 w-32 overflow-hidden rounded border border-amber-600/30 bg-gray-900/60"
+                className="wd-hint-reveal mx-auto h-32 w-32 overflow-hidden"
                 role="img"
                 aria-label={stripAccents("Image floutée du personnage")}
               >

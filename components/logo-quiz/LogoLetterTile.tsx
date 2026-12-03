@@ -18,9 +18,9 @@ export function LogoLetterTileButton({
 }: LogoLetterTileProps) {
   const hintClasses =
     hint === "present"
-      ? "border-amber-400 bg-amber-500/90 text-gray-900 hover:border-amber-300 hover:bg-amber-400"
+      ? "border-2 border-amber-400 bg-[#43280a] text-amber-300 hover:bg-[#553310]"
       : hint === "absent"
-        ? "border-gray-700 bg-gray-700/70 text-gray-500 opacity-60"
+        ? "border-gray-700 bg-gray-950 text-gray-500 line-through"
         : "border-gray-600 bg-gray-800 text-white hover:border-ocean-500 hover:bg-gray-700";
 
   return (
@@ -35,7 +35,7 @@ export function LogoLetterTileButton({
             ? stripAccents(`Lettre ${letter}, absente du mot`)
             : stripAccents(`Lettre ${letter}`)
       }
-      className={`flex size-10 items-center justify-center rounded-lg border text-base font-bold uppercase transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 disabled:cursor-not-allowed sm:size-11 sm:text-lg ${hintClasses}`}
+      className={`flex size-11 items-center justify-center rounded-xl border-2 font-display text-base font-bold uppercase transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 disabled:cursor-not-allowed sm:size-12 sm:text-lg ${hintClasses}`}
     >
       {letter}
     </button>

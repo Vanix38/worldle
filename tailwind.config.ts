@@ -9,11 +9,31 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-chakra)", "var(--font-inter)", "sans-serif"],
+      },
       colors: {
+        /* Palette « néon » : remplace le gris par défaut sur tout le site. */
+        gray: {
+          50: "#f7f8fc",
+          100: "#eef0f7",
+          200: "#d5d9ea",
+          300: "#c3c8dc",
+          400: "#a3a9c2",
+          500: "#868ca8",
+          600: "#3a4060",
+          700: "#2a2f45",
+          800: "#181b28",
+          900: "#10121b",
+          950: "#07080d",
+        },
+        /* Accent violet néon (anciennement bleu océan). */
         ocean: {
-          500: "#0ea5e9",
-          600: "#0284c7",
-          700: "#0369a1",
+          400: "#c4b9ff",
+          500: "#a99bff",
+          600: "#6d5ce8",
+          700: "#5a48d6",
         },
         gold: {
           400: "#fbbf24",

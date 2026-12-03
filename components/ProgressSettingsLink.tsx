@@ -31,7 +31,7 @@ export function ProgressSettingsLink({ universeId }: ProgressSettingsLinkProps) 
   return (
     <Link
       href={`/game/${universeId}/setup`}
-      className="max-w-[11rem] truncate text-right text-xs text-gray-400 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 sm:max-w-none sm:text-sm"
+      className="flex min-h-[2.75rem] max-w-[11rem] flex-col justify-center truncate text-right text-xs text-gray-400 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 sm:max-w-none sm:text-sm"
       title={stripAccents(`Modifier progression / difficulté : ${summary}`)}
       aria-label={stripAccents("Modifier ce que tu as vu et la difficulté")}
     >
