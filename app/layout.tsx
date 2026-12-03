@@ -1,4 +1,18 @@
 import type { Metadata } from "next";
+import {
+  Bangers,
+  Bebas_Neue,
+  Bungee,
+  Chakra_Petch,
+  Inter,
+  Luckiest_Guy,
+  Orbitron,
+  Pirata_One,
+  Share_Tech_Mono,
+  Special_Elite,
+  Teko,
+} from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { stripAccents } from "@/lib/utils";
 
@@ -11,14 +25,44 @@ export const metadata: Metadata = {
 
 import { GameLayout } from "@/components/layout/GameLayout";
 
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const chakra = Chakra_Petch({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-chakra",
+  display: "swap",
+});
+const pirata = Pirata_One({ subsets: ["latin"], weight: "400", variable: "--font-pirata", display: "swap" });
+const orbitron = Orbitron({ subsets: ["latin"], weight: ["600", "800"], variable: "--font-orbitron", display: "swap" });
+const bangers = Bangers({ subsets: ["latin"], weight: "400", variable: "--font-bangers", display: "swap" });
+const mono = Share_Tech_Mono({ subsets: ["latin"], weight: "400", variable: "--font-mono", display: "swap" });
+
+const bungee = Bungee({ subsets: ["latin"], weight: "400", variable: "--font-bungee", display: "swap" });
+const bebas = Bebas_Neue({ subsets: ["latin"], weight: "400", variable: "--font-bebas", display: "swap" });
+const teko = Teko({ subsets: ["latin"], weight: ["500", "600"], variable: "--font-teko", display: "swap" });
+const elite = Special_Elite({ subsets: ["latin"], weight: "400", variable: "--font-elite", display: "swap" });
+const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
+
+/* Polices propres à chaque univers (titres et titres de modales). */
+const uNaruto = localFont({ src: "../public/universes/naruto/font.ttf", variable: "--font-u-naruto", display: "swap" });
+const uMcu = localFont({ src: "../public/universes/marvel-cineverse/font.ttf", variable: "--font-u-mcu", display: "swap" });
+const uRivals = localFont({ src: "../public/universes/marvel-rivals/font.ttf", variable: "--font-u-rivals", display: "swap" });
+const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", variable: "--font-u-dbd", display: "swap" });
+const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
+
+const fontVars = [
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest,
+  uNaruto, uMcu, uRivals, uDbd, uInvincible,
+].map((f) => f.variable).join(" ");
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr">
-      <body className="min-h-screen bg-gray-900 text-gray-100 antialiased">
+    <html lang="fr" className={fontVars}>
+      <body className="min-h-screen bg-gray-950 font-sans text-gray-100 antialiased">
         <GameLayout>{children}</GameLayout>
       </body>
     </html>

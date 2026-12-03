@@ -119,7 +119,7 @@ export function GameBoard({ universeId }: GameBoardProps) {
   const [newGameModalOpen, setNewGameModalOpen] = useState(false);
   const [abandonModalOpen, setAbandonModalOpen] = useState(false);
   /** Personnage mystère de la partie qu’on vient d’abandonner (affiché après la nouvelle partie). */
-  const [abandonedReveal, setAbandonedReveal] = useState<Character | null>(null);
+  const [abandonedReveal, setAbandonedReveal] = useState<{ character: Character; tries: number } | null>(null);
   const [victoryModalDismissed, setVictoryModalDismissed] = useState(false);
   const [konamiModalOpen, setKonamiModalOpen] = useState(false);
   const konamiProgressRef = useRef(0);
@@ -150,10 +150,11 @@ export function GameBoard({ universeId }: GameBoardProps) {
       return;
     }
     const previousTarget = target;
+    const tries = guessRows.length;
     startNewGame();
     setAbandonModalOpen(false);
-    setAbandonedReveal(previousTarget);
-  }, [startNewGame, target]);
+    setAbandonedReveal({ character: previousTarget, tries });
+  }, [startNewGame, target, guessRows.length]);
 
   const won = state?.won ?? false;
   useEffect(() => {
@@ -210,14 +211,37 @@ export function GameBoard({ universeId }: GameBoardProps) {
   return (
     <div className="min-w-0 max-w-full space-y-6">
       <div
-        className={`flex flex-col-reverse gap-3 sm:flex-row sm:flex-wrap sm:items-start ${showHintsBar ? "sm:justify-between" : "sm:justify-end"}`}
+        className={`wd-panel flex flex-col-reverse gap-4 p-4 sm:flex-row sm:items-stretch sm:p-5 ${showHintsBar ? "sm:justify-between" : "sm:justify-end"}`}
       >
         {showHintsBar && target ? (
           <div className="w-full min-w-0 sm:flex-1">
             <GameHintsBar target={target} guessCount={guessRows.length} />
           </div>
         ) : null}
-        <div className="flex w-full shrink-0 flex-col gap-2 sm:w-[13.5rem] sm:max-w-[13.5rem] sm:self-end">
+        <div className="flex items-center justify-between gap-3 sm:hidden">
+          <span className="text-sm font-semibold text-gray-400">
+            {stripAccents("Essais :")}{" "}
+            <b className="font-display text-lg text-[#ffd23f]">{guessRows.length}</b>
+          </span>
+        </div>
+        {showHintsBar ? <div className="hidden w-px self-stretch bg-white/10 sm:block" aria-hidden /> : null}
+        <div className="flex w-full shrink-0 flex-col justify-center gap-2.5 sm:w-[13.5rem] sm:max-w-[13.5rem]">
+          <p className="hidden text-right text-sm font-semibold text-gray-400 sm:block">
+            {stripAccents("Essais :")}{" "}
+            <b className="font-display text-lg text-[#ffd23f]">{guessRows.length}</b>
+          </p>
+          <Button
+            variant="primary"
+            size="md"
+            className="min-h-[2.75rem] w-full"
+            onClick={openNewGameModal}
+            aria-label={stripAccents("Nouvelle partie")}
+          >
+            <span className="flex items-center justify-center gap-2">
+              <FaRedo className="h-4 w-4 shrink-0" aria-hidden />
+              {stripAccents("Nouvelle partie")}
+            </span>
+          </Button>
           {target && !won ? (
             <Button
               variant="secondary"
@@ -233,22 +257,10 @@ export function GameBoard({ universeId }: GameBoardProps) {
               </span>
             </Button>
           ) : null}
-          <Button
-            variant="primary"
-            size="md"
-            className="min-h-[2.75rem] w-full"
-            onClick={openNewGameModal}
-            aria-label={stripAccents("Nouvelle partie")}
-          >
-            <span className="flex items-center justify-center gap-2">
-              <FaRedo className="h-4 w-4 shrink-0" aria-hidden />
-              {stripAccents("Nouvelle partie")}
-            </span>
-          </Button>
         </div>
       </div>
 
-      <div className="w-full">
+      <div className="relative z-20 mx-auto w-full max-w-3xl">
         <CharacterSearch
           universeId={universeId}
           onSubmit={submitGuess}
@@ -298,16 +310,20 @@ export function GameBoard({ universeId }: GameBoardProps) {
         title={stripAccents("Abandonner ?")}
         closeLabel={stripAccents("Fermer la boîte de dialogue")}
       >
-        <p className="mb-6 text-sm leading-relaxed text-gray-300">
+        <p className="wd-eyebrow mb-3 text-[#ff8095]">{stripAccents("// ALERTE · SESSION EN COURS")}</p>
+        <div className="wd-modal-icon mb-4" aria-hidden>
+          <FaFlag className="h-6 w-6" />
+        </div>
+        <p className="mb-6 text-[15px] leading-relaxed text-gray-300">
           {stripAccents(
-            "Abandonner cette partie ? La progression actuelle sera perdue et une nouvelle partie commencera."
+            "La progression actuelle sera perdue et une nouvelle partie commencera."
           )}
         </p>
-        <div className="flex flex-wrap justify-end gap-2">
-          <Button variant="secondary" size="md" type="button" onClick={closeAbandonModal}>
+        <div className="grid grid-cols-2 gap-3">
+          <Button variant="secondary" size="lg" type="button" onClick={closeAbandonModal}>
             {stripAccents("Annuler")}
           </Button>
-          <Button variant="danger" size="md" type="button" onClick={confirmAbandon}>
+          <Button variant="danger" size="lg" type="button" onClick={confirmAbandon}>
             {stripAccents("Abandonner")}
           </Button>
         </div>
@@ -320,20 +336,34 @@ export function GameBoard({ universeId }: GameBoardProps) {
         closeLabel={stripAccents("Fermer la boîte de dialogue")}
       >
         {abandonedReveal ? (
-          <>
-            <p className="mb-3 text-sm leading-relaxed text-gray-300">
-              {stripAccents("Tu devais trouver :")}
-            </p>
-            <div className="mb-6 flex items-center gap-3 rounded-lg border border-gray-600 bg-gray-800/60 px-3 py-2">
-              <CharacterAvatar character={abandonedReveal} size="md" />
-              <strong className="text-lg text-white">{stripAccents(abandonedReveal.name)}</strong>
-            </div>
-            <div className="flex flex-wrap justify-end">
-              <Button variant="primary" size="md" type="button" onClick={() => setAbandonedReveal(null)}>
-                {stripAccents("OK")}
-              </Button>
-            </div>
-          </>
+          <div className="flex flex-col items-center gap-3 text-center">
+            <p className="wd-eyebrow text-[#5ff6ff]">{stripAccents("// CIBLE IDENTIFIÉE")}</p>
+            <p className="text-[15px] text-gray-300">{stripAccents("Tu devais trouver :")}</p>
+            <CharacterAvatar
+              character={abandonedReveal.character}
+              size="lg"
+              className="wd-reveal"
+            />
+            <strong className="wd-name-tag px-4 py-1 text-base">
+              {stripAccents(abandonedReveal.character.name)}
+            </strong>
+            <span className="text-sm text-gray-400">
+              {(() => {
+                const alias = getFirstDisplayAlias(abandonedReveal.character);
+                const t = abandonedReveal.tries;
+                return stripAccents(`${alias ? `${alias} · ` : ""}${t} essai${t > 1 ? "s" : ""}`);
+              })()}
+            </span>
+            <Button
+              variant="primary"
+              size="lg"
+              type="button"
+              className="mt-2 w-full"
+              onClick={() => setAbandonedReveal(null)}
+            >
+              {stripAccents("OK")}
+            </Button>
+          </div>
         ) : null}
       </Modal>
 
@@ -343,45 +373,45 @@ export function GameBoard({ universeId }: GameBoardProps) {
         title={stripAccents("Nouvelle partie ?")}
         closeLabel={stripAccents("Fermer la boîte de dialogue")}
       >
-        <p className="mb-6 text-sm leading-relaxed">
+        <p className="mb-6 text-[15px] leading-relaxed">
           {stripAccents(
             "Commencer une nouvelle partie ? La progression actuelle sera perdue."
           )}
         </p>
-        <div className="flex flex-wrap justify-end gap-2">
-          <Button variant="secondary" size="md" type="button" onClick={closeNewGameModal}>
+        <div className="grid grid-cols-2 gap-3">
+          <Button variant="secondary" size="lg" type="button" onClick={closeNewGameModal}>
             {stripAccents("Annuler")}
           </Button>
-          <Button variant="primary" size="md" type="button" onClick={confirmNewGame}>
+          <Button variant="primary" size="lg" type="button" onClick={confirmNewGame}>
             {stripAccents("Commencer")}
           </Button>
         </div>
       </Modal>
 
-      <div className="relative max-w-full overflow-x-auto overflow-y-visible rounded-lg border border-gray-600 bg-gray-900/80 shadow-xl lg:overflow-hidden">
+      <div className="wd-panel relative isolate max-w-full overflow-x-auto overflow-y-visible p-2 sm:p-3 lg:overflow-hidden">
         <div
           ref={tableScrollRef}
           onScroll={updateScrollFade}
           className="overflow-x-auto lg:overflow-x-hidden"
         >
           <table
-            className="w-max min-w-full table-auto border-collapse text-center lg:w-full lg:min-w-0 lg:table-fixed"
+            className="w-max min-w-full table-auto border-separate border-spacing-[5px] text-center lg:w-full lg:min-w-0 lg:table-fixed"
             role="grid"
             aria-label={stripAccents("Tentatives et feedback par catégorie")}
           >
             <thead>
-              <tr className="min-h-12 border-b border-gray-600 bg-gray-800/80">
-                <th className="w-44 min-w-[8rem] max-w-none border border-gray-600 px-2 py-2 text-left align-top font-semibold uppercase leading-tight text-gray-300 md:px-3 md:py-2.5 lg:max-w-[32%] lg:px-4 lg:py-3">
-                  <span className="block break-words text-[clamp(0.5rem,2vmin+0.35rem,0.85rem)]">
+              <tr className="min-h-12">
+                <th className="wd-th w-44 min-w-[8rem] max-w-none border-b-2 border-white/10 px-2 pb-2 text-left align-bottom md:px-3 lg:max-w-[32%]">
+                  <span className="block break-words">
                     {stripAccents("Personnage")}
                   </span>
                 </th>
                 {schema.map((entry) => (
                   <th
                     key={entry.key}
-                    className={`min-w-0 border border-gray-600 px-2 py-2 text-center align-top font-semibold uppercase leading-tight text-gray-300 md:px-3 md:py-2.5 lg:px-4 lg:py-3 ${fieldColumnWidthClass(columnWidthByKey.get(entry.key))}`}
+                    className={`wd-th min-w-0 border-b-2 border-white/10 px-1 pb-2 text-center align-bottom leading-tight ${fieldColumnWidthClass(columnWidthByKey.get(entry.key))}`}
                   >
-                    <span className="block break-words text-[clamp(0.5rem,2vmin+0.35rem,0.85rem)]">
+                    <span className="block break-words">
                       {stripAccents(entry.label)}
                     </span>
                   </th>
@@ -389,28 +419,50 @@ export function GameBoard({ universeId }: GameBoardProps) {
               </tr>
             </thead>
             <tbody>
-              {[...guessRows].reverse().map((row) => {
+              {guessRows.length === 0 ? (
+                <tr>
+                  <td colSpan={schema.length + 1} className="p-1">
+                    <div className="flex flex-col items-center gap-4 rounded-2xl border-2 border-dashed border-white/15 px-6 py-8 text-center max-sm:sticky max-sm:left-0 max-sm:w-[calc(100vw-3rem)] max-sm:px-4 sm:flex-row sm:text-left">
+                      <div className="flex gap-1.5" aria-hidden>
+                        <span className="wd-cell wd-ok !w-12 font-display !text-2xl">?</span>
+                        <span className="wd-cell wd-part !w-12 font-display !text-2xl">?</span>
+                        <span className="wd-cell wd-ko !w-12 font-display !text-2xl">?</span>
+                      </div>
+                      <div className="flex flex-col gap-1">
+                        <span className="font-display text-xl font-bold text-white sm:text-2xl">
+                          {stripAccents("Le personnage mystère t'attend.")}
+                        </span>
+                        <span className="text-sm text-gray-400">
+                          {stripAccents("Tape un premier nom : chaque case te dira si tu chauffes. Pas de limite d'essais.")}
+                        </span>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              ) : null}
+              {[...guessRows].reverse().map((row, rowIndex) => {
                 const firstAlias = getFirstDisplayAlias(row.character);
+                const isWinningRow = won && rowIndex === 0;
                 return (
                   <motion.tr
                     key={row.character.id}
                     variants={guessRowVariants}
                     initial="hidden"
                     animate="visible"
-                    className="border-b border-gray-700 bg-gray-800/30 hover:bg-gray-800/50"
+                    className={isWinningRow ? "outline outline-[1.5px] outline-emerald-400" : undefined}
                   >
                     <motion.td
                       variants={guessCellVariants}
-                      className="w-44 min-w-[8rem] max-w-none border border-gray-600 px-2 py-1.5 text-left align-top md:px-3 md:py-2 lg:max-w-[32%] lg:px-4 lg:py-2"
+                      className="w-44 min-w-[8rem] max-w-none px-1 py-0.5 text-left align-middle lg:max-w-[32%]"
                     >
-                      <div className="flex min-h-11 min-w-0 items-start justify-start gap-2">
-                        <CharacterAvatar character={row.character} size="sm" />
+                      <div className="flex min-h-11 min-w-0 items-center justify-start gap-2.5">
+                        <CharacterAvatar character={row.character} size="sm" className="wd-av" />
                         <div className="flex min-w-0 flex-1 flex-col items-start gap-0.5 text-left">
-                          <span className="break-words text-sm font-medium text-white">
+                          <span className="break-words text-sm font-bold text-white">
                             {stripAccents(row.character.name)}
                           </span>
                           {firstAlias ? (
-                            <span className="break-words text-sm text-gray-400">
+                            <span className="break-words text-xs text-gray-400">
                               {stripAccents(firstAlias)}
                             </span>
                           ) : null}
@@ -421,7 +473,7 @@ export function GameBoard({ universeId }: GameBoardProps) {
                       <motion.td
                         key={item.key}
                         variants={guessCellVariants}
-                        className={`min-w-0 border border-gray-600 px-2 py-1.5 text-center align-top break-words md:px-3 md:py-2 lg:px-4 lg:py-2 ${fieldColumnWidthClass(columnWidthByKey.get(item.key))}`}
+                        className={`min-w-0 p-0 text-center align-middle break-words ${fieldColumnWidthClass(columnWidthByKey.get(item.key))}`}
                       >
                         <AttributeCell
                           label={item.label}
@@ -438,7 +490,7 @@ export function GameBoard({ universeId }: GameBoardProps) {
           </table>
         </div>
         <div
-          className={`pointer-events-none absolute inset-y-0 right-0 z-30 w-10 bg-gradient-to-l from-gray-900 via-gray-900/85 to-transparent transition-opacity duration-200 sm:w-12 md:w-14 ${showRightFade ? "opacity-100" : "opacity-0"}`}
+          className={`pointer-events-none absolute inset-y-0 right-0 z-30 w-10 bg-gradient-to-l from-gray-950 via-gray-950/85 to-transparent transition-opacity duration-200 sm:w-12 md:w-14 ${showRightFade ? "opacity-100" : "opacity-0"}`}
           aria-hidden
         />
       </div>
