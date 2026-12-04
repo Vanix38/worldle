@@ -8,22 +8,22 @@
       "header": "Genre",
       "fonction": "Classique",
       "columnWidth": "small",
-      "description": "Homme, Femme ou Inconnu (entités, groupes, Morph), d'après le wiki Marvel."
+      "description": "Homme ou Femme d'après le wiki Marvel ; « Aucun » pour les entités, groupes et robots sans genre (Force Phénix, Sentinelles…)."
     },
     "species": {
       "header": "Espèce",
-      "fonction": "Classique",
-      "description": "Mutant, Humain, Humain modifié (pouvoirs acquis : sérum, expérience, cybernétique), Extraterrestre, Robot / IA, Entité cosmique, Dieu, Animal."
+      "fonction": "Multivalue",
+      "description": "Mutant, Humain, Extraterrestre, Robot ou IA, Entité cosmique, Dieu, Animal. Les humains transformés ont une 2ᵉ valeur : Cyborg (Lady Deathstrike, Bastion…) ou Mutate (mutants artificiels de la Terre sauvage). Orange si une espèce est commune."
     },
     "camp": {
       "header": "Camp",
       "fonction": "Multivalue",
-      "description": "Héros, Méchant ou Neutre (plusieurs si le perso change de camp, ex. Magnéto). Orange si un camp est commun."
+      "description": "Héros, Méchant ou Neutre (plusieurs si le perso change de camp, ex. Magnéto). Orange si un camp est commun. Sans spoiler : un changement de camp n'apparaît qu'une fois l'épisode coché dans ta progression."
     },
     "affiliation": {
       "header": "Affiliation",
       "fonction": "Multivalue",
-      "description": "Équipes et groupes (X-Men, X-Factor, X-Force, Confrérie des mutants, Acolytes, Morlocks, Garde impériale Shi'ar…). « Indépendant » si aucun. Orange si une affiliation est commune."
+      "description": "Équipes et groupes (X-Men, X-Factor, X-Force, Confrérie des mutants, Acolytes, Morlocks, Garde impériale Shi'ar…). « Indépendant » si aucun. Orange si une affiliation est commune. Sans spoiler : une nouvelle affiliation n'apparaît qu'une fois l'épisode coché dans ta progression (ex. Magnéto et les X-Men)."
     },
     "powerType": {
       "header": "Type de pouvoir",
@@ -172,13 +172,13 @@
         "order": 1
       }
     },
-    "realName": {
-      "header": "Vrai nom",
+    "role": {
+      "header": "Rôle",
       "fonction": "Indice",
-      "description": "Indice 2 : vrai nom / identité civile.",
+      "description": "Indice 2 : rôle dans la série (métier, place dans son équipe, lien avec un autre perso), sans jamais son nom.",
       "hint": {
-        "prompt": "Vrai nom",
-        "icon": "FaIdCard",
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
         "order": 2
       }
     },
@@ -233,20 +233,20 @@
     }
   },
   "fieldPrevalence": {
-    "gender": 0.975,
-    "species": 0.99,
+    "gender": 0.98,
+    "species": 1,
     "camp": 1,
     "affiliation": 1,
-    "powerType": 0.892,
-    "origin": 0.946,
+    "powerType": 0.912,
+    "origin": 1,
     "firstAppearance": 1,
     "status": 1,
     "powers": 1,
-    "realName": 1,
+    "role": 1,
     "work": 1,
     "importance": 1,
     "difficulty": 1,
-    "aliases": 0.701
+    "aliases": 0.721
   },
   "characters": [
     {
@@ -263,8 +263,8 @@
       "origin": "Canada",
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Mort",
-      "powers": "Scientifique du programme Weapon X",
-      "realName": "Abraham Cornelius",
+      "powers": "Scientifique qui greffe l'adamantium",
+      "role": "Bras droit du Professeur dans Weapon X",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile",
@@ -294,17 +294,32 @@
       "firstAppearance": "1992 S4E4 · Proteus - Part I",
       "status": "Vivant",
       "powers": "Se change en brume pour se téléporter",
-      "realName": "Amelia Voght",
+      "role": "Acolyte, ancienne compagne de Xavier",
       "work": "X-Men (1992), saison 4",
       "importance": "Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "campTimeline": [
+        {
+          "value": "Méchant"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "1992 S4E7 · Sanctuary - Part II"
+        }
+      ]
     },
     {
       "id": "amphibius",
       "name": "Amphibius",
       "aliases": [],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Mutate"
+      ],
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": "Agilité et combat",
@@ -312,7 +327,7 @@
       "firstAppearance": "1992 S2E10 · Beauty & the Beast",
       "status": "Vivant",
       "powers": "Mutate à l'allure de grenouille",
-      "realName": "Amphibius",
+      "role": "Mutate créé sur la Terre sauvage",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -330,7 +345,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Projette ses émotions sur les autres",
-      "realName": "Annalee",
+      "role": "Morlock maternelle des tunnels",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -348,7 +363,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Mort",
       "powers": "Prend une apparence de singe",
-      "realName": "Ape",
+      "role": "Morlock des tunnels de New York",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -381,7 +396,7 @@
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Vivant",
       "powers": "Mutant immortel qui modifie son corps à volonté",
-      "realName": "En Sabah Nur",
+      "role": "Premier mutant, maître des Cavaliers",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Facile"
@@ -400,8 +415,8 @@
       "origin": "Empire Shi'ar",
       "firstAppearance": "1992 S3E13 · Dark Phoenix - Part III: The Dark Phoenix",
       "status": "Vivant",
-      "powers": "Chancelier de l'Empire Shi'ar",
-      "realName": "Araki",
+      "powers": "Chancelier, homme politique Shi'ar",
+      "role": "Conseiller de Lilandra",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -412,7 +427,8 @@
       "aliases": [
         "Angel",
         "Ange",
-        "Mort"
+        "Mort",
+        "Warren Worthington III"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -429,7 +445,7 @@
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Vivant",
       "powers": "Ailes métalliques tranchantes, vol",
-      "realName": "Warren Worthington III",
+      "role": "Milliardaire ailé transformé par Apocalypse",
       "work": "X-Men (1992), saison 1",
       "importance": "Récurrent",
       "difficulty": "Facile"
@@ -446,8 +462,8 @@
       "origin": "Mojoverse",
       "firstAppearance": "1992 S5E5 · Longshot",
       "status": "Vivant",
-      "powers": "Scientifique du Mojoverse, créateur de Longshot",
-      "realName": "Arize",
+      "powers": "Scientifique et généticien",
+      "role": "Créateur de Longshot",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -459,7 +475,7 @@
       "gender": "Homme",
       "species": "Extraterrestre",
       "camp": "Méchant",
-      "affiliation": "Polemachus",
+      "affiliation": "Indépendant",
       "powerType": [
         "Projection d'énergie",
         "Force surhumaine"
@@ -467,8 +483,8 @@
       "origin": "Espace",
       "firstAppearance": "1992 S5E7 · Storm Front - Part I",
       "status": "Vivant",
-      "powers": "Seigneur de guerre de Polemachus",
-      "realName": "Arkon",
+      "powers": "Guerrier qui lance des éclairs d'énergie",
+      "role": "Seigneur de guerre de Polemachus",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -476,7 +492,9 @@
     {
       "id": "aurora",
       "name": "Aurora",
-      "aliases": [],
+      "aliases": [
+        "Jeanne-Marie Beaubier"
+      ],
       "gender": "Femme",
       "species": "Mutant",
       "camp": "Neutre",
@@ -490,10 +508,10 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Vitesse, vol et éclair de lumière avec son frère",
-      "realName": "Jeanne-Marie Beaubier",
+      "role": "Membre québécoise d'Alpha Flight, sœur jumelle de Véga",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "avalanche",
@@ -510,7 +528,7 @@
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Vivant",
       "powers": "Provoque des séismes",
-      "realName": "Dominic Petros",
+      "role": "Membre de la Confrérie des mutants",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -522,13 +540,13 @@
       "gender": "Homme",
       "species": "Humain",
       "camp": "Neutre",
-      "affiliation": "Sandstormers",
+      "affiliation": "Indépendant",
       "powerType": "Agilité et combat",
       "origin": "Égypte",
       "firstAppearance": "'97 S2E3 · Rise of Apocalypse: Part I",
       "status": "Mort",
       "powers": "Chef des Sandstormers, père adoptif d'En Sabah Nur",
-      "realName": "Baal",
+      "role": "Père adoptif d'Apocalypse",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile",
@@ -547,7 +565,10 @@
       "name": "Barbarus",
       "aliases": [],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Mutate"
+      ],
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": "Force surhumaine",
@@ -555,7 +576,7 @@
       "firstAppearance": "1992 S2E6 · X-Ternally Yours",
       "status": "Vivant",
       "powers": "Mutate à quatre bras",
-      "realName": "Barbarus",
+      "role": "Mutate créé sur la Terre sauvage",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -575,10 +596,10 @@
       "firstAppearance": "'97 S1E8 · Tolerance is Extinction – Part 1",
       "status": "Vivant",
       "powers": "Baron masqué allié de Bastion",
-      "realName": "Helmut Zemo",
+      "role": "Ennemi masqué des Avengers",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "bastion",
@@ -587,7 +608,10 @@
         "Sebastion Gilberti"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
       "camp": "Méchant",
       "affiliation": "Opération Tolérance Zéro",
       "powerType": "Technologie et cybernétique",
@@ -595,7 +619,7 @@
       "firstAppearance": "'97 S1E7 · Bright Eyes",
       "status": "Mort",
       "powers": "Fils d'une Sentinelle et d'une humaine, chef de l'Opération Tolérance Zéro",
-      "realName": "Sebastion Gilberti",
+      "role": "Chef de l'Opération Tolérance Zéro",
       "work": "X-Men '97, saison 1",
       "importance": "Principal",
       "difficulty": "Moyen",
@@ -618,13 +642,13 @@
       "gender": "Femme",
       "species": "Mutant",
       "camp": "Neutre",
-      "affiliation": "Guilde des assassins",
+      "affiliation": "Guildes de La Nouvelle-Orléans",
       "powerType": "Agilité et combat",
       "origin": "États-Unis",
       "firstAppearance": "1992 S2E6 · X-Ternally Yours",
       "status": "Vivant",
       "powers": "Héritière de la Guilde des assassins, ex-fiancée de Gambit",
-      "realName": "Bella Donna Boudreaux",
+      "role": "Ex-fiancée de Gambit",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -650,7 +674,7 @@
       "firstAppearance": "1992 S1E11 · Days of Future Past - Part 1",
       "status": "Vivant",
       "powers": "Absorbe l'énergie qu'on lui envoie et la renvoie",
-      "realName": "Lucas Bishop",
+      "role": "Policier mutant venu d'un futur dévasté",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Facile"
@@ -659,7 +683,8 @@
       "id": "black-tom",
       "name": "Black Tom Cassidy",
       "aliases": [
-        "Black Tom"
+        "Black Tom",
+        "Thomas Cassidy"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -670,10 +695,10 @@
       "firstAppearance": "1992 S3E5 · Phoenix Saga - Part III: Cry of the Banshee",
       "status": "Vivant",
       "powers": "Projette des rafales de force à travers le bois, cousin du Hurleur",
-      "realName": "Thomas Cassidy",
+      "role": "Cousin du Hurleur, partenaire du Fléau",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "blob",
@@ -693,7 +718,7 @@
       "firstAppearance": "1992 S1E7 · Slave Island",
       "status": "Vivant",
       "powers": "Masse immobile et quasi indestructible",
-      "realName": "Fred Dukes",
+      "role": "Membre de la Confrérie, ancien forain",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -703,7 +728,7 @@
       "name": "Boak",
       "aliases": [],
       "gender": "Homme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Héros",
       "affiliation": "Clan Chosen",
       "powerType": "Technologie et cybernétique",
@@ -711,7 +736,7 @@
       "firstAppearance": "1992 S2E7 · Time Fugitives - Part One",
       "status": "Vivant",
       "powers": "Robot du Clan Chosen",
-      "realName": "Boak",
+      "role": "Robot allié de Cable dans le futur",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -730,8 +755,8 @@
       "origin": "États-Unis",
       "firstAppearance": "1992 S1E2 · Night of the Sentinels - Part II",
       "status": "Mort",
-      "powers": "Créateur des Sentinelles",
-      "realName": "Bolivar Trask",
+      "powers": "Ingénieur en robotique",
+      "role": "Créateur des Sentinelles, qui finit par les détruire",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -758,7 +783,7 @@
       "firstAppearance": "1992 S3E1 · Out of the Past - Part I",
       "status": "Vivant",
       "powers": "Cyborg monté sur chenilles",
-      "realName": "Bonebreaker",
+      "role": "Cyborg des Reavers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -778,7 +803,7 @@
       "firstAppearance": "1992 S5E4 · No Mutant Is an Island",
       "status": "Vivant",
       "powers": "Crée des bombes d'énergie",
-      "realName": "Tabitha Smith",
+      "role": "Ado explosive recueillie par un manipulateur",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -788,7 +813,10 @@
       "name": "Brainchild",
       "aliases": [],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Mutate"
+      ],
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": "Génie",
@@ -796,7 +824,7 @@
       "firstAppearance": "1992 S2E12 · Reunion - Part One",
       "status": "Vivant",
       "powers": "Mutate au cerveau surdéveloppé",
-      "realName": "Brainchild",
+      "role": "Mutate créé sur la Terre sauvage",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -812,11 +840,11 @@
       "camp": "Méchant",
       "affiliation": "Acolytes",
       "powerType": "Contrôle des éléments",
-      "origin": "Inconnu",
+      "origin": "États-Unis",
       "firstAppearance": "1992 S4E6 · Sanctuary - Part I",
       "status": "Vivant",
       "powers": "Contrôle le feu",
-      "realName": "Byron Calley",
+      "role": "Acolyte pyromane de Magnéto",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -842,7 +870,7 @@
       "firstAppearance": "1992 S1E7 · Slave Island",
       "status": "Vivant",
       "powers": "Soldat du futur au bras techno-organique, télékinésie",
-      "realName": "Nathan Summers",
+      "role": "Soldat du futur, chef de X-Force",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Facile"
@@ -860,10 +888,10 @@
       "firstAppearance": "1992 S5E9 · The Fifth Horseman",
       "status": "Vivant",
       "powers": "Sent la présence des autres mutants",
-      "realName": "Caliban",
+      "role": "Morlock traqueur de mutants",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "callisto",
@@ -881,7 +909,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Mort",
       "powers": "Cheffe des Morlocks aux sens surdéveloppés",
-      "realName": "Callisto",
+      "role": "Cheffe des Morlocks",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -911,10 +939,22 @@
       "firstAppearance": "1992 S1E3 · Enter Magneto",
       "status": "Mort",
       "powers": "Avocat anti-mutant devenu cyborg avec la Phalanx",
-      "realName": "Cameron Hodge",
+      "role": "Avocat anti-mutant, ex-ami d'Archangel",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
+      "affiliationTimeline": [
+        {
+          "value": "Amis de l'humanité"
+        },
+        {
+          "value": [
+            "Amis de l'humanité",
+            "Phalanx"
+          ],
+          "from": "1992 S5E1 · Phalanx Covenant - Part One"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -934,16 +974,16 @@
       "gender": "Femme",
       "species": "Mutant",
       "camp": "Méchant",
-      "affiliation": "Externes",
+      "affiliation": "Indépendant",
       "powerType": [
         "Régénération et guérison",
         "Magie"
       ],
-      "origin": "Inconnu",
+      "origin": "Égypte",
       "firstAppearance": "1992 S2E6 · X-Ternally Yours",
       "status": "Mort",
       "powers": "Externe immortelle qui manipule Gambit",
-      "realName": "Candra",
+      "role": "Immortelle qui manipule Gambit",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile",
@@ -964,7 +1004,7 @@
         "Steve Rogers"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Avengers",
       "powerType": [
@@ -975,7 +1015,7 @@
       "firstAppearance": "1992 S5E11 · Old Soldiers",
       "status": "Vivant",
       "powers": "Super-soldat au bouclier indestructible",
-      "realName": "Steve Rogers",
+      "role": "Super-soldat de la Seconde Guerre mondiale",
       "work": "X-Men (1992), saison 5",
       "importance": "Secondaire",
       "difficulty": "Facile"
@@ -993,7 +1033,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Saurien géant à la force colossale",
-      "realName": "Ch'od",
+      "role": "Pilote des Starjammers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -1006,12 +1046,12 @@
       "species": "Mutant",
       "camp": "Méchant",
       "affiliation": "Children of the Shadow",
-      "powerType": "Inconnu",
+      "powerType": "Pouvoir atypique",
       "origin": "États-Unis",
       "firstAppearance": "1992 S4E15 · Secrets, Not Long Buried",
       "status": "Vivant",
-      "powers": "Mutant des Children of the Shadow",
-      "realName": "Chet Lambert",
+      "powers": "Traverse les murs",
+      "role": "Hors-la-loi des Children of the Shadow",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -1026,12 +1066,12 @@
       "species": "Mutant",
       "camp": "Méchant",
       "affiliation": "Acolytes",
-      "powerType": "Résistance et invulnérabilité",
-      "origin": "Inconnu",
+      "powerType": "Pouvoir atypique",
+      "origin": "États-Unis",
       "firstAppearance": "1992 S4E6 · Sanctuary - Part I",
       "status": "Vivant",
-      "powers": "Corps couvert d'un métal",
-      "realName": "Allen Marc Yuricic",
+      "powers": "Change la matière et les gens en pierre",
+      "role": "Acolyte de Magnéto sur Avalon",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -1050,8 +1090,8 @@
       "origin": "États-Unis",
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Vivant",
-      "powers": "Premier amour de Malicia, plongé dans le coma par son baiser",
-      "realName": "Cody Robbins",
+      "powers": "Adolescent sans pouvoir du Mississippi",
+      "role": "Premier amour de Malicia, plongé dans le coma par son baiser",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -1074,7 +1114,7 @@
       "firstAppearance": "1992 S1E8 · The Unstoppable Juggernaut",
       "status": "Vivant",
       "powers": "Transforme son corps en acier organique",
-      "realName": "Piotr « Peter » Rasputin",
+      "role": "Fermier sibérien séparé de sa famille",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Facile"
@@ -1083,7 +1123,8 @@
       "id": "corsaire",
       "name": "Corsaire",
       "aliases": [
-        "Corsair"
+        "Corsair",
+        "Christopher Summers"
       ],
       "gender": "Homme",
       "species": "Humain",
@@ -1094,7 +1135,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Pirate de l'espace, père de Cyclope et Havok",
-      "realName": "Christopher Summers",
+      "role": "Capitaine des Starjammers, père de Cyclope",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -1109,13 +1150,13 @@
       "gender": "Homme",
       "species": "Humain",
       "camp": "Méchant",
-      "affiliation": "HYDRA",
+      "affiliation": "Indépendant",
       "powerType": "Agilité et combat",
       "origin": "Allemagne",
       "firstAppearance": "1992 S5E11 · Old Soldiers",
       "status": "Vivant",
       "powers": "Chef nazi, ennemi de Captain America",
-      "realName": "Johann Schmidt",
+      "role": "Chef nazi de HYDRA",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -1136,7 +1177,7 @@
       "firstAppearance": "1992 S4E15 · Secrets, Not Long Buried",
       "status": "Vivant",
       "powers": "Saute très haut et a une langue préhensile",
-      "realName": "Mortimer Toynbee",
+      "role": "Ancien larbin de Magnéto",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -1145,7 +1186,8 @@
       "id": "cyclope",
       "name": "Cyclope",
       "aliases": [
-        "Cyclops"
+        "Cyclops",
+        "Scott Summers"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -1156,7 +1198,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Rafales optiques qu'il contrôle avec sa visière",
-      "realName": "Scott Summers",
+      "role": "Chef de terrain des X-Men",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -1165,7 +1207,8 @@
       "id": "dken",
       "name": "D'Ken",
       "aliases": [
-        "D'ken"
+        "D'ken",
+        "D'Ken Neramani"
       ],
       "gender": "Homme",
       "species": "Extraterrestre",
@@ -1175,8 +1218,8 @@
       "origin": "Empire Shi'ar",
       "firstAppearance": "1992 S3E2 · Out of the Past - Part II",
       "status": "Vivant",
-      "powers": "Empereur fou de l'Empire Shi'ar",
-      "realName": "D'Ken Neramani",
+      "powers": "Empereur Shi'ar",
+      "role": "Frère fou de Lilandra, obsédé par le cristal M'Kraan",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -1186,7 +1229,7 @@
       "name": "Danger",
       "aliases": [],
       "gender": "Femme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Indépendant",
       "powerType": "Technologie et cybernétique",
@@ -1194,10 +1237,10 @@
       "firstAppearance": "'97 S2E6 · Danger.Exe",
       "status": "Vivant",
       "powers": "IA de la Salle des dangers devenue consciente",
-      "realName": "Danger",
+      "role": "Programme d'entraînement de l'école devenu vivant",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "daredevil",
@@ -1206,7 +1249,7 @@
         "Matt Murdock"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Avengers",
       "powerType": [
@@ -1217,7 +1260,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Aveugle aux sens radar",
-      "realName": "Matt Murdock",
+      "role": "Avocat aveugle justicier",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -1231,11 +1274,11 @@
       "camp": "Méchant",
       "affiliation": "Opération Tolérance Zéro",
       "powerType": "Aucun",
-      "origin": "Inconnu",
+      "origin": "États-Unis",
       "firstAppearance": "'97 S1E8 · Tolerance is Extinction – Part 1",
       "status": "Vivant",
-      "powers": "Bras droit de Bastion",
-      "realName": "Daria",
+      "powers": "Militante anti-mutante",
+      "role": "Bras droit de Bastion",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -1247,13 +1290,13 @@
       "gender": "Homme",
       "species": "Mutant",
       "camp": "Héros",
-      "affiliation": "Skull Mesa",
+      "affiliation": "Indépendant",
       "powerType": "Régénération et guérison",
       "origin": "États-Unis",
       "firstAppearance": "1992 S4E15 · Secrets, Not Long Buried",
       "status": "Vivant",
       "powers": "Mutant guérisseur de la ville de Skull Mesa",
-      "realName": "Darrell Tanaka",
+      "role": "Ado mutant persécuté de Skull Mesa",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -1263,15 +1306,15 @@
       "name": "Dawnsilk",
       "aliases": [],
       "gender": "Femme",
-      "species": "Inconnu",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Clan Chosen",
-      "powerType": "Inconnu",
+      "powerType": "Aucun",
       "origin": "Futur",
       "firstAppearance": "1992 S2E7 · Time Fugitives - Part One",
       "status": "Vivant",
-      "powers": "Membre du Clan Chosen dans le futur de Cable",
-      "realName": "Dawnsilk",
+      "powers": "Combattante armée d'un fusil laser",
+      "role": "Rebelle du Clan Chosen dans le futur",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -1291,7 +1334,7 @@
       "firstAppearance": "1992 S3E11 · Dark Phoenix - Part I: Dazzled",
       "status": "Mort",
       "powers": "Convertit le son en lumière",
-      "realName": "Alison Blaire",
+      "role": "Chanteuse pop",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Moyen",
@@ -1323,7 +1366,7 @@
       "firstAppearance": "1992 S3E16 · Orphan's End",
       "status": "Vivant",
       "powers": "Sœur ailée et cruelle de Lilandra",
-      "realName": "Cal'syee Neramani",
+      "role": "Sœur rebelle de Lilandra",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -1351,7 +1394,7 @@
       "firstAppearance": "1992 S1E3 · Enter Magneto",
       "status": "Vivant",
       "powers": "Facteur guérisseur, griffes et sens bestiaux",
-      "realName": "Victor Creed",
+      "role": "Ennemi juré de Wolverine",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Facile"
@@ -1360,7 +1403,8 @@
       "id": "diablo",
       "name": "Diablo",
       "aliases": [
-        "Nightcrawler"
+        "Nightcrawler",
+        "Kurt Wagner"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -1374,7 +1418,7 @@
       "firstAppearance": "1992 S3E18 · Nightcrawler",
       "status": "Mort",
       "powers": "Se téléporte dans un nuage de soufre, agilité acrobatique",
-      "realName": "Kurt Wagner",
+      "role": "Homme de foi à l'allure démoniaque",
       "work": "X-Men (1992), saison 3",
       "importance": "Récurrent",
       "difficulty": "Facile",
@@ -1398,7 +1442,7 @@
       "gender": "Homme",
       "species": "Humain",
       "camp": "Méchant",
-      "affiliation": "Latvérie",
+      "affiliation": "Indépendant",
       "powerType": [
         "Génie",
         "Magie",
@@ -1408,7 +1452,7 @@
       "firstAppearance": "'97 S1E8 · Tolerance is Extinction – Part 1",
       "status": "Vivant",
       "powers": "Monarque de Latvérie en armure",
-      "realName": "Victor von Doom",
+      "role": "Monarque de Latvérie",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Facile"
@@ -1432,10 +1476,10 @@
       "firstAppearance": "1992 S3E11 · Dark Phoenix - Part I: Dazzled",
       "status": "Vivant",
       "powers": "Cyborg anti-mutant, chef des Reavers",
-      "realName": "Donald Pierce",
+      "role": "Chef des Reavers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "earthquake",
@@ -1452,7 +1496,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Provoque des séismes",
-      "realName": "Earthquake",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -1479,10 +1523,22 @@
       "firstAppearance": "1992 S3E11 · Dark Phoenix - Part I: Dazzled",
       "status": "Vivant",
       "powers": "Télépathe qui peut se changer en diamant",
-      "realName": "Emma Frost",
+      "role": "Membre du Club des Damnés devenue enseignante",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "campTimeline": [
+        {
+          "value": "Méchant"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "'97 S1E5 · Remember It"
+        }
+      ]
     },
     {
       "id": "erg",
@@ -1500,7 +1556,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Mort",
       "powers": "Absorbe l'énergie et la renvoie par son œil",
-      "realName": "Erg",
+      "role": "Morlock des tunnels de New York",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Difficile",
@@ -1530,7 +1586,7 @@
       "firstAppearance": "1992 S3E3 · Phoenix Saga - Part I: Sacrifice",
       "status": "Vivant",
       "powers": "Agent Shi'ar masqué au service de D'Ken",
-      "realName": "Davan Shakari",
+      "role": "Agent masqué de l'empereur Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -1539,7 +1595,8 @@
       "id": "etoile-noire",
       "name": "Étoile Noire",
       "aliases": [
-        "Darkstar"
+        "Darkstar",
+        "Laynia Petrovna"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -1550,10 +1607,10 @@
       "firstAppearance": "1992 S2E4 · Red Dawn",
       "status": "Vivant",
       "powers": "Manipule une énergie noire de la Force noire",
-      "realName": "Laynia Petrovna",
+      "role": "Agente du gouvernement russe",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "exodus",
@@ -1573,7 +1630,7 @@
       "firstAppearance": "'97 S1E5 · Remember It",
       "status": "Mort",
       "powers": "Puissant télépathe et télékinésiste, fanatique de Magnéto",
-      "realName": "Bennet du Paris",
+      "role": "Disciple fanatique de Magnéto",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Moyen",
@@ -1598,11 +1655,11 @@
       "camp": "Méchant",
       "affiliation": "Acolytes",
       "powerType": "Absorption et contrôle des pouvoirs",
-      "origin": "Inconnu",
+      "origin": "États-Unis",
       "firstAppearance": "1992 S4E6 · Sanctuary - Part I",
       "status": "Mort",
       "powers": "Amplifie les pouvoirs des autres mutants",
-      "realName": "Fabian Cortez",
+      "role": "Acolyte ambitieux qui trahit Magnéto",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile",
@@ -1620,7 +1677,8 @@
       "id": "felina",
       "name": "Félina",
       "aliases": [
-        "Wolfsbane"
+        "Wolfsbane",
+        "Rahne Sinclair"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -1634,7 +1692,7 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Se transforme en loup-garou",
-      "realName": "Rahne Sinclair",
+      "role": "Jeune Écossaise de X-Factor élevée par Moira",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -1654,7 +1712,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Garde impérial qui lance des éclairs",
-      "realName": "Grannz",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -1666,7 +1724,7 @@
         "Phoenix Force",
         "Phénix"
       ],
-      "gender": "Inconnu",
+      "gender": "Aucun",
       "species": "Entité cosmique",
       "camp": "Neutre",
       "affiliation": "Indépendant",
@@ -1679,7 +1737,7 @@
       "firstAppearance": "1992 S3E3 · Phoenix Saga - Part I: Sacrifice",
       "status": "Vivant",
       "powers": "Entité cosmique de vie et de mort",
-      "realName": "Force Phénix",
+      "role": "Entité cosmique qui fusionne avec une X-Men",
       "work": "X-Men (1992), saison 3",
       "importance": "Récurrent",
       "difficulty": "Facile"
@@ -1687,7 +1745,9 @@
     {
       "id": "forge",
       "name": "Forge",
-      "aliases": [],
+      "aliases": [
+        "Daniel"
+      ],
       "gender": "Homme",
       "species": "Mutant",
       "camp": "Héros",
@@ -1701,10 +1761,26 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Inventeur mutant de génie, crée n'importe quelle machine",
-      "realName": "Daniel",
+      "role": "Inventeur amérindien, ancien de X-Factor",
       "work": "X-Men (1992), saison 3",
       "importance": "Principal",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": [
+            "X-Factor",
+            "XSE"
+          ]
+        },
+        {
+          "value": [
+            "X-Factor",
+            "X-Men",
+            "XSE"
+          ],
+          "from": "'97 S1E9 · Tolerance is Extinction – Part 2"
+        }
+      ]
     },
     {
       "id": "frenzy",
@@ -1724,7 +1800,7 @@
       "firstAppearance": "1992 S4E6 · Sanctuary - Part I",
       "status": "Vivant",
       "powers": "Force et résistance surhumaines",
-      "realName": "Joanna Cargill",
+      "role": "Acolyte de Magnéto aux poings d'acier",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -1733,14 +1809,15 @@
       "id": "gambit",
       "name": "Gambit",
       "aliases": [
-        "Remy"
+        "Remy",
+        "Remy LeBeau"
       ],
       "gender": "Homme",
       "species": "Mutant",
       "camp": "Héros",
       "affiliation": [
         "X-Men",
-        "Guilde des voleurs",
+        "Guildes de La Nouvelle-Orléans",
         "Cavaliers d'Apocalypse"
       ],
       "powerType": [
@@ -1751,10 +1828,26 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Charge les objets (cartes) d'énergie explosive, combat au bâton",
-      "realName": "Remy LeBeau",
+      "role": "Voleur cajun de La Nouvelle-Orléans",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile",
+      "affiliationTimeline": [
+        {
+          "value": [
+            "X-Men",
+            "Guildes de La Nouvelle-Orléans"
+          ]
+        },
+        {
+          "value": [
+            "X-Men",
+            "Guildes de La Nouvelle-Orléans",
+            "Cavaliers d'Apocalypse"
+          ],
+          "from": "'97 S2E6 · Danger.Exe"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -1781,8 +1874,8 @@
       "origin": "Terre sauvage",
       "firstAppearance": "1992 S3E8 · Savage Land, Savage Heart - Part One",
       "status": "Vivant",
-      "powers": "Dieu de pierre de la Terre sauvage",
-      "realName": "Garokk",
+      "powers": "Corps de pierre, rayons d'énergie par les yeux",
+      "role": "Dieu de pierre de la Terre sauvage",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -1794,7 +1887,10 @@
         "Weapon X"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
       "camp": "Héros",
       "affiliation": [
         "Team X",
@@ -1805,10 +1901,10 @@
       "firstAppearance": "'97 S2E5 · Weapon X, Lies, and DVDs",
       "status": "Mort",
       "powers": "Mercenaire aux bras cybernétiques",
-      "realName": "Garrison Kane",
+      "role": "Mercenaire de Team X",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible",
+      "difficulty": "Difficile",
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -1823,7 +1919,8 @@
       "id": "general-logos",
       "name": "Général Logos",
       "aliases": [
-        "General Logos"
+        "General Logos",
+        "Logos"
       ],
       "gender": "Homme",
       "species": "Humain",
@@ -1833,8 +1930,8 @@
       "origin": "Égypte",
       "firstAppearance": "'97 S2E3 · Rise of Apocalypse: Part I",
       "status": "Mort",
-      "powers": "Commandant de l'armée de Rama-Tut",
-      "realName": "Logos",
+      "powers": "Soldat d'élite redoutable au combat",
+      "role": "Commandant de l'armée de Rama-Tut",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible",
@@ -1858,16 +1955,16 @@
       "gender": "Homme",
       "species": "Humain",
       "camp": "Neutre",
-      "affiliation": "Armée américaine",
+      "affiliation": "Gouvernement américain",
       "powerType": "Aucun",
       "origin": "États-Unis",
       "firstAppearance": "'97 S1E7 · Bright Eyes",
       "status": "Vivant",
-      "powers": "Général de l'armée américaine",
-      "realName": "Thaddeus Ross",
+      "powers": "Militaire de haut rang",
+      "role": "Ennemi juré de Hulk",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "genesis",
@@ -1884,7 +1981,7 @@
       "firstAppearance": "1992 S2E8 · Time Fugitives - Part Two",
       "status": "Vivant",
       "powers": "Fils de Cable, venu du futur",
-      "realName": "Tyler Dayspring",
+      "role": "Fils de Cable passé à l'ennemi dans le futur",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -1894,10 +1991,11 @@
       "name": "Giant-Man",
       "aliases": [
         "Goliath",
-        "Hank Pym"
+        "Hank Pym",
+        "Henry Pym"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Avengers",
       "powerType": "Changement de taille",
@@ -1905,7 +2003,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Devient géant grâce aux particules Pym",
-      "realName": "Henry Pym",
+      "role": "Scientifique des Avengers",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -1929,7 +2027,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Chef de la Garde impériale, force immense",
-      "realName": "Kallark",
+      "role": "Chef de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -1949,7 +2047,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Morlock lumineux à l'allure de ver",
-      "realName": "Glow Worm",
+      "role": "Morlock des tunnels de New York",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -1967,7 +2065,7 @@
       "firstAppearance": "1992 S5E5 · Longshot",
       "status": "Vivant",
       "powers": "Créature géante du Mojoverse",
-      "realName": "Gog",
+      "role": "Monstre du Mojoverse",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -1987,7 +2085,7 @@
       "firstAppearance": "1992 S2E2 · Till Death Do Us Part - Part Two",
       "status": "Vivant",
       "powers": "Corps élastique et visqueux",
-      "realName": "George Blair",
+      "role": "Homme de main de Mister Sinistre",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -2004,8 +2102,8 @@
       "origin": "États-Unis",
       "firstAppearance": "1992 S2E1 · Till Death Do Us Part - Part One",
       "status": "Vivant",
-      "powers": "Chef des Amis de l'humanité, fils de Mystique et Dents-de-Sabre",
-      "realName": "Graydon Creed",
+      "powers": "Militant anti-mutant charismatique",
+      "role": "Fils de Mystique et Dents-de-Sabre",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -2025,7 +2123,7 @@
       "firstAppearance": "1992 S2E2 · Till Death Do Us Part - Part Two",
       "status": "Vivant",
       "powers": "Mutant velu et sauvage",
-      "realName": "Michael Suggs",
+      "role": "Homme de main de Mister Sinistre",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -2034,7 +2132,8 @@
       "id": "harfang",
       "name": "Harfang",
       "aliases": [
-        "Snowbird"
+        "Snowbird",
+        "Narya"
       ],
       "gender": "Femme",
       "species": "Dieu",
@@ -2048,17 +2147,18 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Demi-déesse qui prend la forme d'animaux arctiques",
-      "realName": "Narya",
+      "role": "Demi-déesse inuite d'Alpha Flight",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "harry-leland",
       "name": "Harry Leland",
       "aliases": [
         "Black Bishop",
-        "Fou Noir"
+        "Fou Noir",
+        "Harold Leland"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -2069,7 +2169,7 @@
       "firstAppearance": "1992 S3E11 · Dark Phoenix - Part I: Dazzled",
       "status": "Vivant",
       "powers": "Augmente le poids des objets",
-      "realName": "Harold Leland",
+      "role": "Membre du Club des Damnés",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2092,7 +2192,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Projette des ondes de plasma cosmique",
-      "realName": "Alex Summers",
+      "role": "Frère cadet de Cyclope, membre de X-Factor",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -2101,7 +2201,8 @@
       "id": "heather-hudson",
       "name": "Heather Hudson",
       "aliases": [
-        "Heather McNeil"
+        "Heather McNeil",
+        "Heather McNeil Hudson"
       ],
       "gender": "Femme",
       "species": "Humain",
@@ -2111,8 +2212,8 @@
       "origin": "Canada",
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
-      "powers": "Scientifique, épouse de James Hudson",
-      "realName": "Heather McNeil Hudson",
+      "powers": "Scientifique et ingénieure",
+      "role": "Épouse du chef d'Alpha Flight",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2134,8 +2235,8 @@
       "origin": "États-Unis",
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Mort",
-      "powers": "Fonctionnaire anti-mutant de l'Agence de contrôle des mutants",
-      "realName": "Henry Peter Gyrich",
+      "powers": "Fonctionnaire de l'Agence de contrôle des mutants",
+      "role": "Veut ficher tous les mutants dès le 1er épisode",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -2165,7 +2266,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Guerrière mephitisoïde agile",
-      "realName": "Hepzibah",
+      "role": "Guerrière des Starjammers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -2185,7 +2286,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Demi-dieu olympien",
-      "realName": "Hercule",
+      "role": "Demi-dieu des Avengers",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -2205,7 +2306,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Chaméloïde qui change de forme",
-      "realName": "Hobgoblin",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -2215,15 +2316,15 @@
       "name": "Hope",
       "aliases": [],
       "gender": "Femme",
-      "species": "Inconnu",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Clan Chosen",
-      "powerType": "Inconnu",
+      "powerType": "Aucun",
       "origin": "Futur",
       "firstAppearance": "1992 S2E7 · Time Fugitives - Part One",
       "status": "Vivant",
-      "powers": "Membre du Clan Chosen dans le futur de Cable",
-      "realName": "Hope",
+      "powers": "Résistante qui se bat au fusil laser",
+      "role": "Combattante du Clan Chosen dans le futur",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2243,10 +2344,10 @@
       "firstAppearance": "1992 S5E12 · Hidden Agendas",
       "status": "Vivant",
       "powers": "Change de peau pour changer de matière",
-      "realName": "Paige Guthrie",
+      "role": "Petite sœur de Rocket",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "hussar",
@@ -2261,7 +2362,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Fouet électrique",
-      "realName": "Hussar",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -2271,7 +2372,8 @@
       "name": "Iceberg",
       "aliases": [
         "Iceman",
-        "Bobby Drake"
+        "Bobby Drake",
+        "Robert Drake"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -2282,7 +2384,7 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Crée et contrôle la glace",
-      "realName": "Robert « Bobby » Drake",
+      "role": "Un des cinq premiers élèves de Xavier",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Facile"
@@ -2306,7 +2408,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Armure high-tech",
-      "realName": "Arno Stark",
+      "role": "Héros en armure des Avengers",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Facile"
@@ -2331,7 +2433,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Télépathie et télékinésie, hôte de la Force Phénix",
-      "realName": "Jean Grey",
+      "role": "Membre fondatrice des X-Men, fiancée de Cyclope",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -2340,7 +2442,8 @@
       "id": "jubile",
       "name": "Jubilé",
       "aliases": [
-        "Jubilee"
+        "Jubilee",
+        "Jubilation Lee"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -2351,7 +2454,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Projette des « feux d'artifice » d'énergie depuis ses mains",
-      "realName": "Jubilation Lee",
+      "role": "Ado recueillie par les X-Men au tout premier épisode",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -2371,7 +2474,7 @@
       "firstAppearance": "1992 S2E12 · Reunion - Part One",
       "status": "Vivant",
       "powers": "Seigneur de la Terre sauvage",
-      "realName": "Kevin Plunder",
+      "role": "Seigneur de la jungle de la Terre sauvage",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -2380,9 +2483,10 @@
       "id": "l-adversaire",
       "name": "L'Adversaire",
       "aliases": [
-        "Adversary"
+        "Adversary",
+        "Adversaire"
       ],
-      "gender": "Inconnu",
+      "gender": "Aucun",
       "species": "Dieu",
       "camp": "Méchant",
       "affiliation": "Indépendant",
@@ -2390,11 +2494,11 @@
         "Magie",
         "Métamorphose"
       ],
-      "origin": "Inconnu",
+      "origin": "Royaume des ombres",
       "firstAppearance": "'97 S1E4 · Motendo / Lifedeath – Part 1",
       "status": "Vivant",
       "powers": "Démon-hibou qui se nourrit des émotions négatives",
-      "realName": "Adversaire",
+      "role": "Démon trompeur, ennemi de Tornade",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2404,7 +2508,8 @@
       "name": "L'Homme Pourpre",
       "aliases": [
         "Purple Man",
-        "Killgrave"
+        "Killgrave",
+        "Zebediah Killgrave"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -2415,10 +2520,10 @@
       "firstAppearance": "1992 S5E4 · No Mutant Is an Island",
       "status": "Vivant",
       "powers": "Contrôle l'esprit des enfants qu'il recueille",
-      "realName": "Zebediah Killgrave",
+      "role": "Manipulateur qui exploite des orphelins",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "la-guepe",
@@ -2428,7 +2533,7 @@
         "Janet van Dyne"
       ],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Avengers",
       "powerType": [
@@ -2439,7 +2544,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Rapetisse et vole",
-      "realName": "Janet Van Dyne",
+      "role": "Héroïne ailée des Avengers",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -2451,7 +2556,10 @@
         "Yuriko Oyama"
       ],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
       "camp": "Méchant",
       "affiliation": "Reavers",
       "powerType": [
@@ -2462,7 +2570,7 @@
       "firstAppearance": "1992 S3E1 · Out of the Past - Part I",
       "status": "Vivant",
       "powers": "Cyborg aux ongles en adamantium",
-      "realName": "Yuriko Oyama",
+      "role": "Tueuse obsédée par Wolverine",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -2479,21 +2587,22 @@
       "camp": "Méchant",
       "affiliation": "Club des Damnés",
       "powerType": "Manipulation mentale",
-      "origin": "Inconnu",
+      "origin": "États-Unis",
       "firstAppearance": "1992 S3E11 · Dark Phoenix - Part I: Dazzled",
       "status": "Vivant",
       "powers": "Crée des illusions qui manipulent Jean Grey",
-      "realName": "Jason Wyngarde",
+      "role": "Membre du Club des Damnés épris de Jean",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "le-fauve",
       "name": "Le Fauve",
       "aliases": [
         "Beast",
-        "Hank McCoy"
+        "Hank McCoy",
+        "Henry McCoy"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -2508,7 +2617,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Force et agilité bestiales, génie scientifique",
-      "realName": "Henry « Hank » McCoy",
+      "role": "Scientifique et médecin des X-Men",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -2521,7 +2630,7 @@
         "Cain Marko"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Méchant",
       "affiliation": "Indépendant",
       "powerType": [
@@ -2532,7 +2641,7 @@
       "firstAppearance": "1992 S1E8 · The Unstoppable Juggernaut",
       "status": "Vivant",
       "powers": "Inarrêtable grâce au rubis de Cyttorak",
-      "realName": "Cain Marko",
+      "role": "Demi-frère de Xavier",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Facile"
@@ -2541,7 +2650,8 @@
       "id": "le-hurleur",
       "name": "Le Hurleur",
       "aliases": [
-        "Banshee"
+        "Banshee",
+        "Sean Cassidy"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -2555,7 +2665,7 @@
       "firstAppearance": "1992 S3E4 · Phoenix Saga - Part II: The Dark Shroud",
       "status": "Mort",
       "powers": "Cri supersonique, vol",
-      "realName": "Sean Cassidy",
+      "role": "Ancien policier irlandais d'Interpol",
       "work": "X-Men (1992), saison 3",
       "importance": "Récurrent",
       "difficulty": "Moyen",
@@ -2577,18 +2687,18 @@
         "Herbert Wyndham"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Méchant",
-      "affiliation": "Chevaliers de Wundagore",
+      "affiliation": "Indépendant",
       "powerType": "Génie",
       "origin": "Royaume-Uni",
       "firstAppearance": "1992 S4E17 · Family Ties",
       "status": "Vivant",
-      "powers": "Généticien qui fait évoluer les animaux en Hommes Nouveaux",
-      "realName": "Herbert Wyndham",
+      "powers": "Généticien de génie",
+      "role": "Créateur des Hommes Nouveaux",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "le-professeur",
@@ -2605,8 +2715,8 @@
       "origin": "Canada",
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Mort",
-      "powers": "Scientifique du programme Weapon X",
-      "realName": "Truett Hudson",
+      "powers": "Scientifique sans scrupules",
+      "role": "Chef du programme Weapon X",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile",
@@ -2635,7 +2745,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Mort",
       "powers": "Annule les pouvoirs des mutants autour de lui",
-      "realName": "Leech",
+      "role": "Enfant morlock",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -2653,7 +2763,8 @@
       "id": "lilandra",
       "name": "Lilandra",
       "aliases": [
-        "Majestrix Lilandra"
+        "Majestrix Lilandra",
+        "Lilandra Neramani"
       ],
       "gender": "Femme",
       "species": "Extraterrestre",
@@ -2663,8 +2774,8 @@
       "origin": "Empire Shi'ar",
       "firstAppearance": "1992 S3E2 · Out of the Past - Part II",
       "status": "Vivant",
-      "powers": "Impératrice de l'Empire Shi'ar",
-      "realName": "Lilandra Neramani",
+      "powers": "Impératrice Shi'ar",
+      "role": "Grand amour de Xavier",
       "work": "X-Men (1992), saison 3",
       "importance": "Récurrent",
       "difficulty": "Moyen"
@@ -2674,7 +2785,7 @@
       "name": "Longshot",
       "aliases": [],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Mojoverse",
       "powerType": [
@@ -2685,7 +2796,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Chance surnaturelle, adresse au lancer de couteaux",
-      "realName": "Longshot",
+      "role": "Rebelle échappé du Mojoverse",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -2695,7 +2806,10 @@
       "name": "Lupo",
       "aliases": [],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Mutate"
+      ],
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": "Griffes et armes naturelles",
@@ -2703,7 +2817,7 @@
       "firstAppearance": "1992 S2E12 · Reunion - Part One",
       "status": "Vivant",
       "powers": "Mutate à l'allure de loup",
-      "realName": "Lupo",
+      "role": "Mutate créé sur la Terre sauvage",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2731,10 +2845,22 @@
       "firstAppearance": "1992 S2E8 · Time Fugitives - Part Two",
       "status": "Mort",
       "powers": "Clone de Jean Grey créé par Mister Sinistre, mère de Cable",
-      "realName": "Madelyne Pryor",
+      "role": "Sosie de Jean Grey créée en laboratoire",
       "work": "X-Men (1992), saison 2",
       "importance": "Récurrent",
       "difficulty": "Moyen",
+      "campTimeline": [
+        {
+          "value": "Héros"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "'97 S1E3 · Fire Made Flesh"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -2763,7 +2889,7 @@
       "firstAppearance": "1992 S2E4 · Red Dawn",
       "status": "Mort",
       "powers": "Sœur de Colossus ; ouvre des disques de téléportation, magie des Limbes",
-      "realName": "Illyana Rasputina",
+      "role": "Petite sœur de Colossus, reine des Limbes",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -2782,7 +2908,8 @@
       "name": "Magnéto",
       "aliases": [
         "Magneto",
-        "Magnus"
+        "Magnus",
+        "Erik Lehnsherr"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -2803,10 +2930,42 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Mort",
       "powers": "Contrôle du magnétisme et des métaux",
-      "realName": "Erik Lehnsherr",
+      "role": "Vieil ami devenu ennemi juré de Xavier",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile",
+      "campTimeline": [
+        {
+          "value": "Méchant"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "'97 S1E1 · To Me, My X-Men"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": "Confrérie des mutants"
+        },
+        {
+          "value": [
+            "Confrérie des mutants",
+            "Acolytes"
+          ],
+          "from": "1992 S4E6 · Sanctuary - Part I"
+        },
+        {
+          "value": [
+            "Confrérie des mutants",
+            "Acolytes",
+            "X-Men"
+          ],
+          "from": "'97 S1E1 · To Me, My X-Men"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -2822,15 +2981,15 @@
       "name": "Major Domo",
       "aliases": [],
       "gender": "Homme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Mojoverse",
       "powerType": "Aucun",
       "origin": "Mojoverse",
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
-      "powers": "Androïde servile de Mojo",
-      "realName": "Major Domo",
+      "powers": "Androïde servile",
+      "role": "Serviteur de Mojo",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2843,12 +3002,12 @@
       "species": "Mutant",
       "camp": "Héros",
       "affiliation": "XSE",
-      "powerType": "Inconnu",
+      "powerType": "Sens surdéveloppés",
       "origin": "Futur",
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
-      "powers": "Mutant du futur de Bishop",
-      "realName": "Malcolm",
+      "powers": "Policier au fusil à énergie qui détecte les humains autour de lui",
+      "role": "Policier du futur de Bishop, coéquipier de Randall",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2857,7 +3016,8 @@
       "id": "malicia",
       "name": "Malicia",
       "aliases": [
-        "Rogue"
+        "Rogue",
+        "Anna-Marie"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -2875,7 +3035,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Absorbe pouvoirs et souvenirs par contact, force et vol volés à Miss Marvel",
-      "realName": "Anna-Marie",
+      "role": "Ancienne protégée de Mystique devenue X-Men",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -2896,7 +3056,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Vole et émet des flashs aveuglants",
-      "realName": "Manta",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -2911,12 +3071,15 @@
       "species": "Mutant",
       "camp": "Méchant",
       "affiliation": "Acolytes",
-      "powerType": "Force surhumaine",
-      "origin": "Inconnu",
+      "powerType": [
+        "Force surhumaine",
+        "Changement de taille"
+      ],
+      "origin": "États-Unis",
       "firstAppearance": "1992 S4E6 · Sanctuary - Part I",
       "status": "Vivant",
-      "powers": "Acolyte à la force surhumaine",
-      "realName": "Marco Delgado",
+      "powers": "Grandit et gagne une force surhumaine",
+      "role": "Acolyte costaud de Magnéto",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -2931,12 +3094,12 @@
       "species": "Mutant",
       "camp": "Neutre",
       "affiliation": "Morlocks",
-      "powerType": "Inconnu",
+      "powerType": "Aucun",
       "origin": "États-Unis",
       "firstAppearance": "1992 S4E12 · Have Yourself a Morlock Little X-Mas",
       "status": "Vivant",
       "powers": "Morlock à la peau verte",
-      "realName": "Marianna",
+      "role": "Meilleure amie de Leech",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2954,7 +3117,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Modèle le visage des autres par contact",
-      "realName": "Masque",
+      "role": "Morlock qui défigure les autres",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -2964,7 +3127,7 @@
       "name": "Master Mold",
       "aliases": [],
       "gender": "Homme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Programme Sentinelle",
       "powerType": "Technologie et cybernétique",
@@ -2972,7 +3135,7 @@
       "firstAppearance": "1992 S1E7 · Slave Island",
       "status": "Vivant",
       "powers": "Sentinelle géante qui fabrique les autres Sentinelles",
-      "realName": "Master Mold",
+      "role": "Usine-robot qui fabrique les Sentinelles",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -2998,7 +3161,7 @@
       "firstAppearance": "1992 S1E4 · Deadly Reunions",
       "status": "Mort",
       "powers": "Absorbe l'énergie cinétique, soldat d'élite",
-      "realName": "Christoph Nord",
+      "role": "Ancien coéquipier de Wolverine dans Team X",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -3022,7 +3185,7 @@
       "gender": "Femme",
       "species": "Mutant",
       "camp": "Héros",
-      "affiliation": "Clan Askani",
+      "affiliation": "Clan Chosen",
       "powerType": [
         "Télépathie",
         "Télékinésie"
@@ -3031,10 +3194,10 @@
       "firstAppearance": "1992 S4E11 · Beyond Good and Evil - Part 4: End and Beginning",
       "status": "Vivant",
       "powers": "Télépathe du futur, fille de Cyclope et Jean",
-      "realName": "Rachel Summers",
+      "role": "Guide d'un clan rebelle du futur",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "miss-marvel",
@@ -3044,7 +3207,7 @@
         "Carol Danvers"
       ],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Indépendant",
       "powerType": [
@@ -3055,7 +3218,7 @@
       "firstAppearance": "1992 S2E9 · A Rogue's Tale",
       "status": "Vivant",
       "powers": "Force, vol et invulnérabilité, pouvoirs volés par Malicia",
-      "realName": "Carol Danvers",
+      "role": "Héroïne dont Malicia a volé les pouvoirs",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3068,7 +3231,7 @@
         "Nathaniel Essex"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Méchant",
       "affiliation": "Nasty Boys",
       "powerType": [
@@ -3079,7 +3242,7 @@
       "firstAppearance": "1992 S1E2 · Night of the Sentinels - Part II",
       "status": "Vivant",
       "powers": "Généticien obsédé par les gènes de Cyclope et Jean",
-      "realName": "Nathaniel Essex",
+      "role": "Généticien victorien, patron des Nasty Boys",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Facile"
@@ -3097,7 +3260,7 @@
       "firstAppearance": "1992 S2E3 · Whatever It Takes",
       "status": "Vivant",
       "powers": "Filleul de Tornade, très rapide",
-      "realName": "Mjnari",
+      "role": "Jeune Africain, filleul de Tornade",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3117,7 +3280,7 @@
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Mort",
       "powers": "Généticienne spécialiste des mutants",
-      "realName": "Moira MacTaggert",
+      "role": "Mère de Proteus, amie de Xavier",
       "work": "X-Men (1992), saison 1",
       "importance": "Récurrent",
       "difficulty": "Moyen",
@@ -3144,7 +3307,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Producteur télé tyrannique du Mojoverse",
-      "realName": "Mojo",
+      "role": "Tyran qui transforme tout en télé-réalité",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3162,7 +3325,7 @@
       "firstAppearance": "1992 S2E1 · Till Death Do Us Part - Part One",
       "status": "Vivant",
       "powers": "Creuse des tunnels comme une taupe",
-      "realName": "Mole",
+      "role": "Morlock des tunnels de New York",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3171,9 +3334,10 @@
       "id": "morph",
       "name": "Morph",
       "aliases": [
-        "Changeling"
+        "Changeling",
+        "Kevin Sidney"
       ],
-      "gender": "Inconnu",
+      "gender": "Homme",
       "species": "Mutant",
       "camp": "Héros",
       "affiliation": "X-Men",
@@ -3182,7 +3346,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Change d'apparence à volonté",
-      "realName": "Kevin Sidney",
+      "role": "X-Men farceur qui imite ses coéquipiers",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Facile",
@@ -3205,7 +3369,8 @@
       "name": "Multiple Man",
       "aliases": [
         "Madrox",
-        "L'Homme multiple"
+        "L'Homme multiple",
+        "James Madrox"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -3216,7 +3381,7 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Crée des doubles de lui-même à chaque choc",
-      "realName": "James Madrox",
+      "role": "Membre de X-Factor qui envoie ses doubles en éclaireurs",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -3234,7 +3399,7 @@
       "firstAppearance": "1992 S3E1 · Out of the Past - Part I",
       "status": "Vivant",
       "powers": "Cyborg des Reavers, ancien de Weapon X",
-      "realName": "Murray Reese",
+      "role": "Ancien soldat devenu cyborg des Reavers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3250,11 +3415,11 @@
       "camp": "Méchant",
       "affiliation": "Confrérie des mutants",
       "powerType": "Métamorphose",
-      "origin": "Inconnu",
+      "origin": "États-Unis",
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Vivant",
       "powers": "Prend l'apparence de n'importe qui",
-      "realName": "Raven Darkholme",
+      "role": "Mère adoptive de Malicia",
       "work": "X-Men (1992), saison 1",
       "importance": "Récurrent",
       "difficulty": "Facile"
@@ -3264,7 +3429,7 @@
       "name": "Nimrod",
       "aliases": [],
       "gender": "Homme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Programme Sentinelle",
       "powerType": [
@@ -3275,7 +3440,7 @@
       "firstAppearance": "1992 S1E11 · Days of Future Past - Part 1",
       "status": "Vivant",
       "powers": "Sentinelle du futur, la plus avancée",
-      "realName": "Nimrod",
+      "role": "Sentinelle venue du futur",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3292,8 +3457,8 @@
       "origin": "Brésil",
       "firstAppearance": "'97 S1E3 · Fire Made Flesh",
       "status": "Vivant",
-      "powers": "Mère de Solar",
-      "realName": "Nina Da Costa",
+      "powers": "Humaine du Brésil",
+      "role": "Mère de Solar",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -3316,7 +3481,7 @@
       "firstAppearance": "1992 S1E4 · Deadly Reunions",
       "status": "Vivant",
       "powers": "Tentacules en carbonadium et aspiration de la force vitale",
-      "realName": "Arkady Rossovich",
+      "role": "Super-soldat soviétique",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -3336,7 +3501,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Télépathe de la Garde impériale",
-      "realName": "Sybil",
+      "role": "Télépathe de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -3346,7 +3511,7 @@
       "name": "Ozymandias",
       "aliases": [],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Méchant",
       "affiliation": "Cavaliers d'Apocalypse",
       "powerType": "Pouvoir atypique",
@@ -3354,7 +3519,7 @@
       "firstAppearance": "'97 S2E1 · Days of Past Future",
       "status": "Vivant",
       "powers": "Serviteur de pierre d'Apocalypse, sculpte l'avenir",
-      "realName": "Ozymandias",
+      "role": "Serviteur d'Apocalypse",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3363,7 +3528,7 @@
       "id": "phalanx",
       "name": "Phalanx",
       "aliases": [],
-      "gender": "Inconnu",
+      "gender": "Aucun",
       "species": "Extraterrestre",
       "camp": "Méchant",
       "affiliation": "Phalanx",
@@ -3375,7 +3540,7 @@
       "firstAppearance": "1992 S5E1 · Phalanx Covenant - Part One",
       "status": "Vivant",
       "powers": "Race techno-organique qui assimile toute vie",
-      "realName": "Phalanx",
+      "role": "Race extraterrestre envahisseuse",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3398,15 +3563,29 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Propage des maladies par contact",
-      "realName": "Plague",
+      "role": "Morlock rancunière envers la surface",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "affiliationTimeline": [
+        {
+          "value": "Morlocks"
+        },
+        {
+          "value": [
+            "Morlocks",
+            "Cavaliers d'Apocalypse"
+          ],
+          "from": "1992 S1E9 · The Cure"
+        }
+      ]
     },
     {
       "id": "polaris",
       "name": "Polaris",
-      "aliases": [],
+      "aliases": [
+        "Lorna Dane"
+      ],
       "gender": "Femme",
       "species": "Mutant",
       "camp": "Héros",
@@ -3422,7 +3601,7 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Contrôle du magnétisme comme Magnéto",
-      "realName": "Lorna Dane",
+      "role": "Membre de X-Factor, fille cachée de Magnéto",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -3440,7 +3619,7 @@
       "firstAppearance": "1992 S3E1 · Out of the Past - Part I",
       "status": "Vivant",
       "powers": "Cyborg aux bras extensibles",
-      "realName": "Pretty Boy",
+      "role": "Cyborg des Reavers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3461,7 +3640,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Le plus puissant télépathe du monde, utilise Cerebro",
-      "realName": "Charles Xavier",
+      "role": "Fondateur de l'école pour jeunes surdoués",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -3475,13 +3654,13 @@
       "gender": "Homme",
       "species": "Mutant",
       "camp": "Méchant",
-      "affiliation": "Indépendant",
+      "affiliation": "Île de Muir",
       "powerType": "Pouvoir atypique",
       "origin": "Royaume-Uni",
       "firstAppearance": "1992 S4E4 · Proteus - Part I",
       "status": "Vivant",
       "powers": "Déforme la réalité, fils de Moira",
-      "realName": "Kevin MacTaggert",
+      "role": "Fils de Moira enfermé sur l'île de Muir",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3490,7 +3669,8 @@
       "id": "psylocke",
       "name": "Psylocke",
       "aliases": [
-        "Betsy Braddock"
+        "Betsy Braddock",
+        "Elizabeth Braddock"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -3507,10 +3687,22 @@
       "firstAppearance": "1992 S4E9 · Beyond Good and Evil - Part 2: Promise of Apocalypse",
       "status": "Vivant",
       "powers": "Télépathe, lame psychique et arts martiaux",
-      "realName": "Elizabeth « Betsy » Braddock",
+      "role": "Aristocrate anglaise devenue ninja",
       "work": "X-Men (1992), saison 4",
       "importance": "Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": "Indépendant"
+        },
+        {
+          "value": [
+            "X-Force",
+            "X-Men"
+          ],
+          "from": "'97 S2E2 · A Force to be Reckoned With"
+        }
+      ]
     },
     {
       "id": "puck",
@@ -3519,7 +3711,7 @@
         "Eugene Judd"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Neutre",
       "affiliation": "Alpha Flight",
       "powerType": [
@@ -3530,10 +3722,10 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Petit acrobate à la force surhumaine",
-      "realName": "Eugene Judd",
+      "role": "Membre bourru d'Alpha Flight",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "pyro",
@@ -3550,7 +3742,7 @@
       "firstAppearance": "1992 S1E9 · The Cure",
       "status": "Vivant",
       "powers": "Contrôle le feu avec son lance-flammes",
-      "realName": "St. John Allerdyce",
+      "role": "Membre australien de la Confrérie des mutants",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3563,12 +3755,15 @@
       "species": "Extraterrestre",
       "camp": "Méchant",
       "affiliation": "Mojoverse",
-      "powerType": "Inconnu",
+      "powerType": [
+        "Agilité et combat",
+        "Super-vitesse"
+      ],
       "origin": "Mojoverse",
       "firstAppearance": "1992 S5E5 · Longshot",
       "status": "Vivant",
-      "powers": "Créature traqueuse du Mojoverse",
-      "realName": "Quark",
+      "powers": "Créature rapide et agile, armée d'un pistolet laser",
+      "role": "Chasseur du Mojoverse",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3583,7 +3778,7 @@
       "gender": "Homme",
       "species": "Humain",
       "camp": "Méchant",
-      "affiliation": "Indépendant",
+      "affiliation": "Armée de Rama-Tut",
       "powerType": [
         "Génie",
         "Technologie et cybernétique"
@@ -3592,7 +3787,7 @@
       "firstAppearance": "'97 S2E3 · Rise of Apocalypse: Part I",
       "status": "Vivant",
       "powers": "Pharaon venu du futur",
-      "realName": "Nathaniel Richards",
+      "role": "Conquérant qui voyage dans le temps",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3605,12 +3800,12 @@
       "species": "Mutant",
       "camp": "Héros",
       "affiliation": "XSE",
-      "powerType": "Inconnu",
+      "powerType": "Absorption et contrôle des pouvoirs",
       "origin": "Futur",
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
-      "powers": "Mutant du futur de Bishop",
-      "realName": "Randall",
+      "powers": "Absorbe les radiations et les rend inoffensives",
+      "role": "Policier du futur de Bishop, coéquipier de Malcolm",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3633,7 +3828,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Pirate cyborg et bretteur",
-      "realName": "Raza Longknife",
+      "role": "Bretteur cyborg des Starjammers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -3656,7 +3851,7 @@
       "firstAppearance": "1992 S3E19 · Weapon X, Lies, and Video Tape",
       "status": "Vivant",
       "powers": "Facteur guérisseur, ancienne compagne de Wolverine",
-      "realName": "Silver Fox",
+      "role": "Ancienne compagne de Wolverine dans Team X",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -3676,8 +3871,8 @@
       "origin": "États-Unis",
       "firstAppearance": "1992 S1E2 · Night of the Sentinels - Part II",
       "status": "Vivant",
-      "powers": "Sénateur anti-mutant devenu président des États-Unis",
-      "realName": "Robert Kelly",
+      "powers": "Sénateur, puis président des États-Unis",
+      "role": "Cible de l'attentat que Bishop vient empêcher",
       "work": "X-Men (1992), saison 1",
       "importance": "Récurrent",
       "difficulty": "Moyen"
@@ -3687,7 +3882,8 @@
       "name": "Rocket",
       "aliases": [
         "Cannonball",
-        "Sam Guthrie"
+        "Sam Guthrie",
+        "Samuel Guthrie"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -3701,10 +3897,10 @@
       "firstAppearance": "1992 S5E12 · Hidden Agendas",
       "status": "Vivant",
       "powers": "Se propulse comme un boulet de canon invulnérable",
-      "realName": "Samuel Guthrie",
+      "role": "Fils de mineur du Kentucky, grand frère de Husk",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "roi-d-ombre",
@@ -3722,7 +3918,7 @@
       "firstAppearance": "1992 S2E3 · Whatever It Takes",
       "status": "Mort",
       "powers": "Entité télépathique du plan astral",
-      "realName": "Amahl Farouk",
+      "role": "Parasite psychique tapi au Caire",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Moyen",
@@ -3740,12 +3936,13 @@
       "id": "ronan",
       "name": "Ronan l'Accusateur",
       "aliases": [
-        "Ronan the Accuser"
+        "Ronan the Accuser",
+        "Ronan"
       ],
       "gender": "Homme",
       "species": "Extraterrestre",
       "camp": "Méchant",
-      "affiliation": "Empire Kree",
+      "affiliation": "Indépendant",
       "powerType": [
         "Force surhumaine",
         "Agilité et combat"
@@ -3754,7 +3951,7 @@
       "firstAppearance": "'97 S1E6 · Lifedeath – Part 2",
       "status": "Vivant",
       "powers": "Accusateur kree armé du Marteau universel",
-      "realName": "Ronan",
+      "role": "Juge et bourreau de l'Empire Kree",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Moyen"
@@ -3764,15 +3961,18 @@
       "name": "Rose Gilberti",
       "aliases": [],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
       "camp": "Neutre",
       "affiliation": "Indépendant",
       "powerType": "Technologie et cybernétique",
       "origin": "États-Unis",
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Mort",
-      "powers": "Mère de Bastion",
-      "realName": "Rose Gilberti",
+      "powers": "Humaine transformée par la technologie Sentinelle",
+      "role": "Mère de Bastion",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile",
@@ -3801,7 +4001,7 @@
       "firstAppearance": "1992 S2E2 · Till Death Do Us Part - Part Two",
       "status": "Vivant",
       "powers": "Cri qui déstabilise",
-      "realName": "Clement Wilson",
+      "role": "Homme de main de Mister Sinistre",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -3822,7 +4022,7 @@
       "firstAppearance": "1992 S5E4 · No Mutant Is an Island",
       "status": "Vivant",
       "powers": "Projette des flammes",
-      "realName": "Russell « Rusty » Collins",
+      "role": "Ado pyromane sous l'emprise d'un manipulateur",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3837,7 +4037,7 @@
       "gender": "Homme",
       "species": "Mutant",
       "camp": "Méchant",
-      "affiliation": "Clan Yashida",
+      "affiliation": "Indépendant",
       "powerType": [
         "Projection d'énergie",
         "Agilité et combat"
@@ -3846,10 +4046,10 @@
       "firstAppearance": "1992 S4E13 · The Lotus and the Steel",
       "status": "Vivant",
       "powers": "Katana chargé d'énergie tachyonique",
-      "realName": "Kenuichio Harada",
+      "role": "Héritier du clan Yashida",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "sasquatch",
@@ -3858,7 +4058,7 @@
         "Walter Langkowski"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Neutre",
       "affiliation": "Alpha Flight",
       "powerType": [
@@ -3869,7 +4069,7 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Se change en créature velue géante",
-      "realName": "Walter Langkowski",
+      "role": "Scientifique d'Alpha Flight changé en bête",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -3881,7 +4081,10 @@
         "Karl Lykos"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Mutate"
+      ],
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": [
@@ -3893,7 +4096,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Ptérodactyle qui draine l'énergie vitale et hypnotise",
-      "realName": "Karl Lykos",
+      "role": "Médecin changé en ptérodactyle",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -3911,7 +4114,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Se change en créature reptilienne géante",
-      "realName": "Scaleface",
+      "role": "Morlock des tunnels de New York",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -3923,7 +4126,7 @@
         "Ben Reilly"
       ],
       "gender": "Homme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Héros",
       "affiliation": "Avengers",
       "powerType": [
@@ -3934,10 +4137,10 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Clone de Spider-Man",
-      "realName": "Ben Reilly",
+      "role": "Clone de Peter Parker",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "sebastian-shaw",
@@ -3958,7 +4161,7 @@
       "firstAppearance": "1992 S3E11 · Dark Phoenix - Part I: Dazzled",
       "status": "Mort",
       "powers": "Absorbe l'énergie cinétique pour devenir plus fort",
-      "realName": "Sebastian Shaw",
+      "role": "Chef du Club des Damnés, homme d'affaires",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -3978,8 +4181,8 @@
       "aliases": [
         "Sentinels"
       ],
-      "gender": "Inconnu",
-      "species": "Robot / IA",
+      "gender": "Aucun",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Programme Sentinelle",
       "powerType": [
@@ -3990,7 +4193,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Robots géants chasseurs de mutants",
-      "realName": "Sentinelles",
+      "role": "Armée de robots anti-mutants",
       "work": "X-Men (1992), saison 1",
       "importance": "Récurrent",
       "difficulty": "Facile"
@@ -4010,10 +4213,10 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Magie chamanique",
-      "realName": "Michael Twoyoungmen",
+      "role": "Médecin amérindien d'Alpha Flight",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "shanna",
@@ -4031,15 +4234,17 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Épouse de Ka-Zar, guerrière de la jungle",
-      "realName": "Shanna O'Hara",
+      "role": "Guerrière de la jungle, épouse de Ka-Zar",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "shard",
       "name": "Shard",
-      "aliases": [],
+      "aliases": [
+        "Shard Bishop"
+      ],
       "gender": "Femme",
       "species": "Mutant",
       "camp": "Héros",
@@ -4049,7 +4254,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Absorbe la lumière et la projette",
-      "realName": "Shard Bishop",
+      "role": "Sœur de Bishop, policière du futur",
       "work": "X-Men (1992), saison 4",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -4072,10 +4277,10 @@
       "firstAppearance": "'97 S2E9 · Survival of the Fittest",
       "status": "Vivant",
       "powers": "Cri supersonique qui lui permet aussi de voler",
-      "realName": "Theresa Cassidy",
+      "role": "Fille du Hurleur, membre de X-Factor",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "skids",
@@ -4092,7 +4297,7 @@
       "firstAppearance": "1992 S5E4 · No Mutant Is an Island",
       "status": "Vivant",
       "powers": "Champ de force qui la rend glissante et intouchable",
-      "realName": "Sally Blevins",
+      "role": "Orpheline sous l'emprise d'un manipulateur",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4109,8 +4314,8 @@
       "origin": "Australie",
       "firstAppearance": "1992 S3E1 · Out of the Past - Part I",
       "status": "Vivant",
-      "powers": "Cyborg des Reavers",
-      "realName": "Skullbuster",
+      "powers": "Corps cybernétique armé",
+      "role": "Cyborg des Reavers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4133,7 +4338,7 @@
       "firstAppearance": "1992 S2E2 · Till Death Do Us Part - Part Two",
       "status": "Vivant",
       "powers": "Grossit et gagne en force",
-      "realName": "Kris Anderson",
+      "role": "Homme de main de Mister Sinistre",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4156,7 +4361,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Force et vol grâce à ses lunettes",
-      "realName": "Vril Rokk",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4165,7 +4370,8 @@
       "id": "soeur-anne",
       "name": "Sœur Anne",
       "aliases": [
-        "Sister Anne"
+        "Sister Anne",
+        "Anne"
       ],
       "gender": "Femme",
       "species": "Humain",
@@ -4175,8 +4381,8 @@
       "origin": "États-Unis",
       "firstAppearance": "'97 S2E6 · Danger.Exe",
       "status": "Vivant",
-      "powers": "Membre des Purificateurs",
-      "realName": "Anne",
+      "powers": "Religieuse fanatique",
+      "role": "Membre des Purificateurs",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4185,7 +4391,8 @@
       "id": "solar",
       "name": "Solar",
       "aliases": [
-        "Sunspot"
+        "Sunspot",
+        "Roberto da Costa"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -4199,7 +4406,7 @@
       "firstAppearance": "'97 S1E1 · To Me, My X-Men",
       "status": "Vivant",
       "powers": "Absorbe l'énergie solaire pour décupler sa force",
-      "realName": "Roberto da Costa",
+      "role": "Jeune héritier brésilien",
       "work": "X-Men '97, saison 1",
       "importance": "Principal",
       "difficulty": "Facile"
@@ -4219,7 +4426,7 @@
       "firstAppearance": "1992 S4E15 · Secrets, Not Long Buried",
       "status": "Vivant",
       "powers": "Absorbe la chaleur et la projette",
-      "realName": "Bill Braddock",
+      "role": "Hors-la-loi des Children of the Shadow",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4228,7 +4435,8 @@
       "id": "sorciere-rouge",
       "name": "Sorcière Rouge",
       "aliases": [
-        "Scarlet Witch"
+        "Scarlet Witch",
+        "Wanda Maximoff"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -4239,7 +4447,7 @@
       "firstAppearance": "1992 S4E17 · Family Ties",
       "status": "Vivant",
       "powers": "Manipule les probabilités par des sortilèges hexagonaux",
-      "realName": "Wanda Maximoff",
+      "role": "Sœur jumelle de Vif-Argent",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Facile"
@@ -4251,7 +4459,7 @@
         "Rita Wayword"
       ],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Méchant",
       "affiliation": "Mojoverse",
       "powerType": [
@@ -4263,7 +4471,7 @@
       "firstAppearance": "1992 S2E11 · Mojovision",
       "status": "Vivant",
       "powers": "Danseuse à six bras, magie et téléportation entre dimensions",
-      "realName": "Rita Wayword",
+      "role": "Bras droit de Mojo",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -4284,7 +4492,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Vole et projette des flammes d'énergie",
-      "realName": "Starbolt",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4293,7 +4501,8 @@
       "id": "strong-guy",
       "name": "Strong Guy",
       "aliases": [
-        "Guido"
+        "Guido",
+        "Guido Carosella"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -4304,7 +4513,7 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Convertit l'énergie cinétique reçue en force",
-      "realName": "Guido Carosella",
+      "role": "Gros bras de X-Factor",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -4324,7 +4533,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Morlock à la force colossale",
-      "realName": "Mark Hallett",
+      "role": "Gros bras des Morlocks",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4334,15 +4543,15 @@
       "name": "Talos",
       "aliases": [],
       "gender": "Homme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Indépendant",
       "powerType": "Force surhumaine",
-      "origin": "Inconnu",
+      "origin": "Canada",
       "firstAppearance": "1992 S1E4 · Deadly Reunions",
       "status": "Vivant",
       "powers": "Robot de combat",
-      "realName": "Talos",
+      "role": "Robot de combat ennemi",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4360,7 +4569,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Vivant",
       "powers": "Sécrète une substance collante comme du goudron",
-      "realName": "Tar Baby",
+      "role": "Morlock des tunnels de New York",
       "work": "X-Men (1992), saison 1",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4378,7 +4587,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Devient géant",
-      "realName": "Titan",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4396,7 +4605,7 @@
       "firstAppearance": "1992 S1E5 · Captive Hearts",
       "status": "Mort",
       "powers": "Devient bidimensionnelle",
-      "realName": "Tommy",
+      "role": "Jeune Morlock",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
@@ -4414,7 +4623,8 @@
       "id": "tornade",
       "name": "Tornade",
       "aliases": [
-        "Storm"
+        "Storm",
+        "Ororo Munroe"
       ],
       "gender": "Femme",
       "species": "Mutant",
@@ -4428,7 +4638,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Contrôle de la météo : vents, foudre, pluie, vol",
-      "realName": "Ororo Munroe",
+      "role": "Ancienne voleuse du Caire vénérée comme une déesse",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -4451,7 +4661,7 @@
       "firstAppearance": "1992 S4E1 · One Man's Worth - Part I",
       "status": "Vivant",
       "powers": "Ouvre des portails temporels en absorbant la force vitale",
-      "realName": "Trevor Fitzroy",
+      "role": "Criminel du futur de Bishop",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -4465,13 +4675,13 @@
       "gender": "Femme",
       "species": "Humain",
       "camp": "Neutre",
-      "affiliation": "Médias",
+      "affiliation": "Indépendant",
       "powerType": "Aucun",
       "origin": "États-Unis",
       "firstAppearance": "1992 S5E14 · Graduation Day",
       "status": "Vivant",
-      "powers": "Journaliste télé, ex-petite amie du Fauve",
-      "realName": "Patricia « Trish » Tilby",
+      "powers": "Journaliste télé",
+      "role": "Ex-petite amie du Fauve",
       "work": "X-Men (1992), saison 5",
       "importance": "Secondaire",
       "difficulty": "Moyen"
@@ -4487,11 +4697,11 @@
       "camp": "Méchant",
       "affiliation": "Acolytes",
       "powerType": "Champ de force",
-      "origin": "Inconnu",
+      "origin": "Italie",
       "firstAppearance": "1992 S4E6 · Sanctuary - Part I",
       "status": "Vivant",
       "powers": "Crée un exosquelette d'énergie psionique",
-      "realName": "Carmella Unuscione",
+      "role": "Acolyte de Magnéto, combattante d'élite",
       "work": "X-Men (1992), saison 4",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -4503,21 +4713,54 @@
         "Dr Valerie Cooper"
       ],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
       "camp": "Méchant",
       "affiliation": [
         "ONU",
-        "Opération Tolérance Zéro"
+        "Opération Tolérance Zéro",
+        "X-Factor"
       ],
       "powerType": "Technologie et cybernétique",
       "origin": "États-Unis",
       "firstAppearance": "'97 S1E1 · To Me, My X-Men",
       "status": "Mort",
       "powers": "Diplomate de l'ONU, en réalité une Prime Sentinel",
-      "realName": "Valerie Cooper",
+      "role": "Diplomate de l'ONU chargée des mutants",
       "work": "X-Men '97, saison 1",
       "importance": "Récurrent",
       "difficulty": "Moyen",
+      "campTimeline": [
+        {
+          "value": "Neutre"
+        },
+        {
+          "value": "Méchant",
+          "from": "'97 S1E8 · Tolerance is Extinction – Part 1"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": "ONU"
+        },
+        {
+          "value": [
+            "ONU",
+            "Opération Tolérance Zéro"
+          ],
+          "from": "'97 S1E8 · Tolerance is Extinction – Part 1"
+        },
+        {
+          "value": [
+            "ONU",
+            "Opération Tolérance Zéro",
+            "X-Factor"
+          ],
+          "from": "'97 S2E2 · A Force to be Reckoned With"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -4532,7 +4775,8 @@
       "id": "vega",
       "name": "Véga",
       "aliases": [
-        "Northstar"
+        "Northstar",
+        "Jean-Paul Beaubier"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -4547,17 +4791,20 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Vitesse, vol et éclair de lumière avec sa sœur",
-      "realName": "Jean-Paul Beaubier",
+      "role": "Membre québécois d'Alpha Flight, frère jumeau d'Aurora",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "vertigo",
       "name": "Vertigo",
       "aliases": [],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": [
+        "Humain",
+        "Mutate"
+      ],
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": "Manipulation mentale",
@@ -4565,7 +4812,7 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Provoque des vertiges",
-      "realName": "Vertigo",
+      "role": "Mutate créée sur la Terre sauvage",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4586,7 +4833,7 @@
       "firstAppearance": "'97 S2E4 · Rise of Apocalypse: Part II",
       "status": "Vivant",
       "powers": "Espionne russe experte en combat",
-      "realName": "Natasha Romanoff",
+      "role": "Espionne russe des Avengers",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
       "difficulty": "Facile"
@@ -4595,7 +4842,8 @@
       "id": "vif-argent",
       "name": "Vif-Argent",
       "aliases": [
-        "Quicksilver"
+        "Quicksilver",
+        "Pietro Maximoff"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -4606,7 +4854,7 @@
       "firstAppearance": "1992 S3E15 · Cold Comfort",
       "status": "Vivant",
       "powers": "Se déplace à une vitesse surhumaine",
-      "realName": "Pietro Maximoff",
+      "role": "Membre de X-Factor, frère jumeau de la Sorcière Rouge",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Facile"
@@ -4630,10 +4878,10 @@
       "firstAppearance": "1992 S2E5 · Repo Man",
       "status": "Vivant",
       "powers": "Armure qui vole, tire de l'énergie et crée un champ de force",
-      "realName": "James Hudson",
+      "role": "Chef d'Alpha Flight, a recueilli Wolverine",
       "work": "X-Men (1992), saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "vulcain",
@@ -4654,10 +4902,10 @@
       "firstAppearance": "'97 S1E6 · Lifedeath – Part 2",
       "status": "Vivant",
       "powers": "Manipule l'énergie, troisième frère Summers",
-      "realName": "Gabriel Summers",
+      "role": "Frère oublié de Cyclope et Havok",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "wade-cole",
@@ -4672,7 +4920,7 @@
       "firstAppearance": "1992 S3E1 · Out of the Past - Part I",
       "status": "Vivant",
       "powers": "Cyborg des Reavers, ancien de Weapon X",
-      "realName": "Wade Cole",
+      "role": "Ancien soldat devenu cyborg des Reavers",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4693,10 +4941,10 @@
       "firstAppearance": "1992 S5E1 · Phalanx Covenant - Part One",
       "status": "Vivant",
       "powers": "Extraterrestre techno-organique qui change de forme",
-      "realName": "Warlock",
+      "role": "Allié extraterrestre contre la Phalanx",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "warstar",
@@ -4705,7 +4953,7 @@
         "B'nee et C'cil"
       ],
       "gender": "Homme",
-      "species": "Robot / IA",
+      "species": "Robot ou IA",
       "camp": "Méchant",
       "affiliation": "Garde impériale Shi'ar",
       "powerType": [
@@ -4716,7 +4964,7 @@
       "firstAppearance": "1992 S3E6 · Phoenix Saga - Part IV: The Starjammers",
       "status": "Vivant",
       "powers": "Duo de robots, un petit électrique et un grand très fort",
-      "realName": "B'nee et C'cil",
+      "role": "Membre de la Garde impériale Shi'ar",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4735,11 +4983,11 @@
       "origin": "États-Unis",
       "firstAppearance": "'97 S2E6 · Danger.Exe",
       "status": "Vivant",
-      "powers": "Pasteur anti-mutant, chef des Purificateurs",
-      "realName": "William Stryker",
+      "powers": "Pasteur et prédicateur",
+      "role": "Chef des Purificateurs",
       "work": "X-Men '97, saison 2",
       "importance": "Figurant",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile"
     },
     {
       "id": "wiz-kid",
@@ -4756,7 +5004,7 @@
       "firstAppearance": "1992 S5E4 · No Mutant Is an Island",
       "status": "Vivant",
       "powers": "Génie de la technologie",
-      "realName": "Takeshi Matsuya",
+      "role": "Orphelin sous l'emprise de Killgrave",
       "work": "X-Men (1992), saison 5",
       "importance": "Figurant",
       "difficulty": "Impossible"
@@ -4766,7 +5014,8 @@
       "name": "Wolverine",
       "aliases": [
         "Logan",
-        "Serval"
+        "Serval",
+        "James Howlett"
       ],
       "gender": "Homme",
       "species": "Mutant",
@@ -4785,7 +5034,7 @@
       "firstAppearance": "1992 S1E1 · Night of the Sentinels - Part I",
       "status": "Vivant",
       "powers": "Facteur guérisseur, griffes et squelette en adamantium, odorat surdéveloppé",
-      "realName": "Logan (James Howlett)",
+      "role": "Solitaire au passé effacé par Weapon X",
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile"
@@ -4805,7 +5054,7 @@
       "firstAppearance": "'97 S1E1 · To Me, My X-Men",
       "status": "Vivant",
       "powers": "Chasseur de mutants armé de leurs armes",
-      "realName": "Carl Denti",
+      "role": "Chasseur de mutants, ex-agent du FBI",
       "work": "X-Men '97, saison 1",
       "importance": "Figurant",
       "difficulty": "Difficile"
@@ -4823,7 +5072,7 @@
       "firstAppearance": "1992 S2E12 · Reunion - Part One",
       "status": "Vivant",
       "powers": "Tigre à dents de sabre, compagnon de Ka-Zar",
-      "realName": "Zabu",
+      "role": "Compagnon félin d'un seigneur de la jungle",
       "work": "X-Men (1992), saison 2",
       "importance": "Secondaire",
       "difficulty": "Difficile"
@@ -4835,7 +5084,7 @@
         "Zala Dane"
       ],
       "gender": "Femme",
-      "species": "Humain modifié",
+      "species": "Humain",
       "camp": "Méchant",
       "affiliation": "Mutates de la Terre sauvage",
       "powerType": [
@@ -4846,7 +5095,7 @@
       "firstAppearance": "1992 S3E8 · Savage Land, Savage Heart - Part One",
       "status": "Vivant",
       "powers": "Grande prêtresse de Garokk, vole les pouvoirs de Polaris",
-      "realName": "Zala Dane",
+      "role": "Grande prêtresse de la Terre sauvage",
       "work": "X-Men (1992), saison 3",
       "importance": "Figurant",
       "difficulty": "Impossible"

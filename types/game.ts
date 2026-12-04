@@ -167,8 +167,9 @@ export interface GameState {
  * `from` = libellé du champ de progression (ex. « Chapitre 574 ») à partir duquel
  * la valeur s'applique ; absent sur la première étape.
  * Stocké sur le personnage sous `<champ>Timeline` (ex. `statusTimeline`).
+ * `value` est une liste pour les champs à plusieurs valeurs (ex. `affiliationTimeline`).
  */
 export interface ValueTimelineStep {
-  value: string;
+  value: string | string[];
   from?: string;
 }
