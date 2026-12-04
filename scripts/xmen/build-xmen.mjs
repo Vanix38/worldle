@@ -96,6 +96,28 @@ const DEATHS = {
   "cameron-hodge": ["A5.02"],
 };
 
+// --- Camps / affiliations sans spoiler (d'après les pages du wiki Marvel) ---------------------
+// champ → [valeur de départ, [clé épisode, valeur à partir de cet épisode], …]
+// La dernière valeur doit être celle de roster.txt.
+const VALUE_TIMELINES = {
+  magneto: {
+    camp: ["Méchant", ["N1.01", "Méchant/Héros"]], // devient directeur de l'école
+    affiliation: ["Confrérie des mutants", ["A4.06", "Confrérie des mutants/Acolytes"], ["N1.01", "Confrérie des mutants/Acolytes/X-Men"]],
+  },
+  gambit: { affiliation: ["X-Men/Guilde des voleurs", ["N2.06", "X-Men/Guilde des voleurs/Cavaliers d'Apocalypse"]] },
+  "cameron-hodge": { affiliation: ["Amis de l'humanité", ["A5.01", "Amis de l'humanité/Phalanx"]] },
+  plague: { affiliation: ["Morlocks", ["A1.09", "Morlocks/Cavaliers d'Apocalypse"]] }, // devient Pestilence
+  "emma-frost": { camp: ["Méchant", ["N1.05", "Méchant/Héros"]] }, // conseil de Genosha
+  "madelyne-pryor": { camp: ["Héros", ["N1.03", "Méchant/Héros"]] }, // Reine des Démons
+  "amelia-voght": { camp: ["Méchant", ["A4.07", "Méchant/Héros"]] }, // se retourne contre Cortez
+  "valerie-cooper": {
+    camp: ["Neutre", ["N1.08", "Méchant"]], // révélée membre de l'OTZ
+    affiliation: ["ONU", ["N1.08", "ONU/Opération Tolérance Zéro"], ["N2.02", "ONU/Opération Tolérance Zéro/X-Factor"]],
+  },
+  forge: { affiliation: ["X-Factor/XSE", ["N1.09", "X-Factor/X-Men/XSE"]] },
+  psylocke: { affiliation: ["Indépendant", ["N2.02", "X-Force/X-Men"]] },
+};
+
 // --- Importance & difficulté ----------------------------------------------------------------
 const PRINCIPAL = new Set(
   "cyclope wolverine malicia tornade le-fauve gambit jubile jean-grey professeur-x morph bishop magneto solar forge cable mister-sinistre apocalypse dents-de-sabre bastion".split(" "),
@@ -186,6 +208,12 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     importance: importanceOf(id, w.count),
     difficulty: difficultyOf(id, w.count),
   };
+  for (const [field, [first, ...changes]] of Object.entries(VALUE_TIMELINES[id] ?? {})) {
+    const steps = [{ value: one(split(first)) }, ...changes.map(([ep, v]) => ({ value: one(split(v)), from: episodeLabel(ep) }))];
+    const last = JSON.stringify(steps[steps.length - 1].value);
+    if (last !== JSON.stringify(c[field])) throw new Error(`${id}.${field} : fin de chronologie ${last} ≠ ${JSON.stringify(c[field])}`);
+    c[`${field}Timeline`] = steps;
+  }
   const death = DEATHS[id];
   if (death) {
     const steps = [{ value: "Vivant" }, { value: "Mort", from: episodeLabel(death[0]) }];
@@ -219,13 +247,13 @@ const fieldMapping = {
   camp: {
     header: "Camp",
     fonction: "Multivalue",
-    description: "Héros, Méchant ou Neutre (plusieurs si le perso change de camp, ex. Magnéto). Orange si un camp est commun.",
+    description: "Héros, Méchant ou Neutre (plusieurs si le perso change de camp, ex. Magnéto). Orange si un camp est commun. Sans spoiler : un changement de camp n'apparaît qu'une fois l'épisode coché dans ta progression.",
   },
   affiliation: {
     header: "Affiliation",
     fonction: "Multivalue",
     description:
-      "Équipes et groupes (X-Men, X-Factor, X-Force, Confrérie des mutants, Acolytes, Morlocks, Garde impériale Shi'ar…). « Indépendant » si aucun. Orange si une affiliation est commune.",
+      "Équipes et groupes (X-Men, X-Factor, X-Force, Confrérie des mutants, Acolytes, Morlocks, Garde impériale Shi'ar…). « Indépendant » si aucun. Orange si une affiliation est commune. Sans spoiler : une nouvelle affiliation n'apparaît qu'une fois l'épisode coché dans ta progression (ex. Magnéto et les X-Men).",
   },
   powerType: {
     header: "Type de pouvoir",

@@ -10,11 +10,20 @@ import type { ProgressFieldConfig, SpoilerProgressSelection } from "@/lib/spoile
  */
 const TIMELINE_SUFFIX = "Timeline";
 
+function isStepValue(v: unknown): v is string | string[] {
+  return typeof v === "string" || (Array.isArray(v) && v.every((x) => typeof x === "string"));
+}
+
+function sameValue(a: unknown, b: string | string[]): boolean {
+  if (typeof b === "string") return a === b;
+  return Array.isArray(a) && a.length === b.length && a.every((x, i) => x === b[i]);
+}
+
 function isTimeline(value: unknown): value is ValueTimelineStep[] {
   return (
     Array.isArray(value) &&
     value.length > 0 &&
-    value.every((s) => s !== null && typeof s === "object" && typeof (s as ValueTimelineStep).value === "string")
+    value.every((s) => s !== null && typeof s === "object" && isStepValue((s as ValueTimelineStep).value))
   );
 }
 
@@ -47,7 +56,7 @@ export function resolveTimelineValue(
   config: ProgressFieldConfig | null,
   maxRank: number | null,
   seenSide: ReadonlySet<string> = new Set(),
-): string {
+): string | string[] {
   if (maxRank === null || !config) return steps[steps.length - 1].value;
   const side = new Set(config.nonChronologicalLabels ?? []);
   let value = steps[0].value;
@@ -77,7 +86,7 @@ export function applyValueTimelines(
     if (!key.endsWith(TIMELINE_SUFFIX) || key === TIMELINE_SUFFIX || !isTimeline(raw)) continue;
     const field = key.slice(0, -TIMELINE_SUFFIX.length);
     const value = resolveTimelineValue(raw, config, maxRank, seenSide);
-    if (character[field] === value) continue;
+    if (sameValue(character[field], value)) continue;
     out ??= { ...character };
     out[field] = value;
   }

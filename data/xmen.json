@@ -18,12 +18,12 @@
     "camp": {
       "header": "Camp",
       "fonction": "Multivalue",
-      "description": "Héros, Méchant ou Neutre (plusieurs si le perso change de camp, ex. Magnéto). Orange si un camp est commun."
+      "description": "Héros, Méchant ou Neutre (plusieurs si le perso change de camp, ex. Magnéto). Orange si un camp est commun. Sans spoiler : un changement de camp n'apparaît qu'une fois l'épisode coché dans ta progression."
     },
     "affiliation": {
       "header": "Affiliation",
       "fonction": "Multivalue",
-      "description": "Équipes et groupes (X-Men, X-Factor, X-Force, Confrérie des mutants, Acolytes, Morlocks, Garde impériale Shi'ar…). « Indépendant » si aucun. Orange si une affiliation est commune."
+      "description": "Équipes et groupes (X-Men, X-Factor, X-Force, Confrérie des mutants, Acolytes, Morlocks, Garde impériale Shi'ar…). « Indépendant » si aucun. Orange si une affiliation est commune. Sans spoiler : une nouvelle affiliation n'apparaît qu'une fois l'épisode coché dans ta progression (ex. Magnéto et les X-Men)."
     },
     "powerType": {
       "header": "Type de pouvoir",
@@ -297,7 +297,19 @@
       "role": "Acolyte, ancienne compagne de Xavier",
       "work": "X-Men (1992), saison 4",
       "importance": "Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "campTimeline": [
+        {
+          "value": "Méchant"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "1992 S4E7 · Sanctuary - Part II"
+        }
+      ]
     },
     {
       "id": "amphibius",
@@ -919,6 +931,18 @@
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
       "difficulty": "Moyen",
+      "affiliationTimeline": [
+        {
+          "value": "Amis de l'humanité"
+        },
+        {
+          "value": [
+            "Amis de l'humanité",
+            "Phalanx"
+          ],
+          "from": "1992 S5E1 · Phalanx Covenant - Part One"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -1490,7 +1514,19 @@
       "role": "Membre du Club des Damnés devenue enseignante",
       "work": "X-Men (1992), saison 3",
       "importance": "Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "campTimeline": [
+        {
+          "value": "Méchant"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "'97 S1E5 · Remember It"
+        }
+      ]
     },
     {
       "id": "erg",
@@ -1716,7 +1752,23 @@
       "role": "Inventeur amérindien, ancien de X-Factor",
       "work": "X-Men (1992), saison 3",
       "importance": "Principal",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": [
+            "X-Factor",
+            "XSE"
+          ]
+        },
+        {
+          "value": [
+            "X-Factor",
+            "X-Men",
+            "XSE"
+          ],
+          "from": "'97 S1E9 · Tolerance is Extinction – Part 2"
+        }
+      ]
     },
     {
       "id": "frenzy",
@@ -1768,6 +1820,22 @@
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile",
+      "affiliationTimeline": [
+        {
+          "value": [
+            "X-Men",
+            "Guilde des voleurs"
+          ]
+        },
+        {
+          "value": [
+            "X-Men",
+            "Guilde des voleurs",
+            "Cavaliers d'Apocalypse"
+          ],
+          "from": "'97 S2E6 · Danger.Exe"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -2760,6 +2828,18 @@
       "work": "X-Men (1992), saison 2",
       "importance": "Récurrent",
       "difficulty": "Moyen",
+      "campTimeline": [
+        {
+          "value": "Héros"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "'97 S1E3 · Fire Made Flesh"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -2833,6 +2913,38 @@
       "work": "X-Men (1992), saison 1",
       "importance": "Principal",
       "difficulty": "Très facile",
+      "campTimeline": [
+        {
+          "value": "Méchant"
+        },
+        {
+          "value": [
+            "Méchant",
+            "Héros"
+          ],
+          "from": "'97 S1E1 · To Me, My X-Men"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": "Confrérie des mutants"
+        },
+        {
+          "value": [
+            "Confrérie des mutants",
+            "Acolytes"
+          ],
+          "from": "1992 S4E6 · Sanctuary - Part I"
+        },
+        {
+          "value": [
+            "Confrérie des mutants",
+            "Acolytes",
+            "X-Men"
+          ],
+          "from": "'97 S1E1 · To Me, My X-Men"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
@@ -3430,7 +3542,19 @@
       "role": "Morlock rancunière envers la surface",
       "work": "X-Men (1992), saison 1",
       "importance": "Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "affiliationTimeline": [
+        {
+          "value": "Morlocks"
+        },
+        {
+          "value": [
+            "Morlocks",
+            "Cavaliers d'Apocalypse"
+          ],
+          "from": "1992 S1E9 · The Cure"
+        }
+      ]
     },
     {
       "id": "polaris",
@@ -3542,7 +3666,19 @@
       "role": "Aristocrate anglaise devenue ninja",
       "work": "X-Men (1992), saison 4",
       "importance": "Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": "Indépendant"
+        },
+        {
+          "value": [
+            "X-Force",
+            "X-Men"
+          ],
+          "from": "'97 S2E2 · A Force to be Reckoned With"
+        }
+      ]
     },
     {
       "id": "puck",
@@ -4548,7 +4684,8 @@
       "camp": "Méchant",
       "affiliation": [
         "ONU",
-        "Opération Tolérance Zéro"
+        "Opération Tolérance Zéro",
+        "X-Factor"
       ],
       "powerType": "Technologie et cybernétique",
       "origin": "États-Unis",
@@ -4559,6 +4696,35 @@
       "work": "X-Men '97, saison 1",
       "importance": "Récurrent",
       "difficulty": "Moyen",
+      "campTimeline": [
+        {
+          "value": "Neutre"
+        },
+        {
+          "value": "Méchant",
+          "from": "'97 S1E8 · Tolerance is Extinction – Part 1"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": "ONU"
+        },
+        {
+          "value": [
+            "ONU",
+            "Opération Tolérance Zéro"
+          ],
+          "from": "'97 S1E8 · Tolerance is Extinction – Part 1"
+        },
+        {
+          "value": [
+            "ONU",
+            "Opération Tolérance Zéro",
+            "X-Factor"
+          ],
+          "from": "'97 S2E2 · A Force to be Reckoned With"
+        }
+      ],
       "statusTimeline": [
         {
           "value": "Vivant"
