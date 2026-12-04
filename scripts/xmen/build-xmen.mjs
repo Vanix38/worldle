@@ -104,7 +104,7 @@ const VALUE_TIMELINES = {
     camp: ["Méchant", ["N1.01", "Méchant/Héros"]], // devient directeur de l'école
     affiliation: ["Confrérie des mutants", ["A4.06", "Confrérie des mutants/Acolytes"], ["N1.01", "Confrérie des mutants/Acolytes/X-Men"]],
   },
-  gambit: { affiliation: ["X-Men/Guilde des voleurs", ["N2.06", "X-Men/Guilde des voleurs/Cavaliers d'Apocalypse"]] },
+  gambit: { affiliation: ["X-Men/Guildes de La Nouvelle-Orléans", ["N2.06", "X-Men/Guildes de La Nouvelle-Orléans/Cavaliers d'Apocalypse"]] },
   "cameron-hodge": { affiliation: ["Amis de l'humanité", ["A5.01", "Amis de l'humanité/Phalanx"]] },
   plague: { affiliation: ["Morlocks", ["A1.09", "Morlocks/Cavaliers d'Apocalypse"]] }, // devient Pestilence
   "emma-frost": { camp: ["Méchant", ["N1.05", "Méchant/Héros"]] }, // conseil de Genosha
