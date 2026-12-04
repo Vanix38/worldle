@@ -207,7 +207,7 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     name,
     aliases: aliasList,
     gender: GENDER_OVERRIDES[id] ?? GENDER[w.gender] ?? "Inconnu",
-    species,
+    species: one(split(species)),
     camp: one(split(camp)),
     affiliation: one(split(affiliation)),
     powerType: one(split(powerType)),
@@ -252,9 +252,9 @@ const fieldMapping = {
   },
   species: {
     header: "Espèce",
-    fonction: "Classique",
+    fonction: "Multivalue",
     description:
-      "Mutant, Humain, Humain modifié (pouvoirs acquis : sérum, expérience, cybernétique), Extraterrestre, Robot / IA, Entité cosmique, Dieu, Animal.",
+      "Mutant, Humain, Extraterrestre, Robot ou IA, Entité cosmique, Dieu, Animal. Les humains transformés ont une 2ᵉ valeur : Cyborg (Lady Deathstrike, Bastion…) ou Mutate (mutants artificiels de la Terre sauvage). Orange si une espèce est commune.",
   },
   camp: {
     header: "Camp",
