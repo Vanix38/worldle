@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
  * Construit data/league-of-legends.json (173 champions jouables).
+ * Pas de difficulté ni de progression : la partie se lance sans écran de réglages (choix de Vanix).
  *
  * Sources (dans scripts/lol/) :
  *  - ddragon.csv : Data Dragon fr_FR (nom FR, titre, classes, ressource, nom de l'ultime)
  *  - roster.txt  : écrit à la main d'après le wiki LoL et le site Universe de Riot
- *                  (genre, espèce, origine, faction, postes, portée, année, dégâts, difficulté, rôle, alias)
+ *                  (genre, espèce, origine, faction, postes, portée, année, dégâts, rôle, alias)
  *
  * Nouveau champion : ajouter une ligne dans les deux fichiers puis relancer.
  * Usage : node scripts/lol/build-lol.mjs
@@ -34,8 +35,6 @@ const CLASSES = {
 };
 const POSTES = { H: "Haut", J: "Jungle", M: "Milieu", B: "Bas", S: "Support" };
 const POSTE_ORDER = ["Haut", "Jungle", "Milieu", "Bas", "Support"];
-const DIFF = { TF: "Très facile", F: "Facile", M: "Moyen", D: "Difficile", I: "Impossible" };
-const DIFF_ORDER = Object.values(DIFF);
 
 /** Ressource Data Dragon → famille (Mundo et Zac : la santé, d'après le wiki). */
 function ressource(id, partype) {
@@ -72,11 +71,11 @@ const characters = [];
 const problems = [];
 for (const l of lines("roster.txt")) {
   const f = l.split("|");
-  if (f.length !== 12) {
-    problems.push(`${f[0]} : ${f.length} champs au lieu de 12`);
+  if (f.length !== 11) {
+    problems.push(`${f[0]} : ${f.length} champs au lieu de 11`);
     continue;
   }
-  const [id, gender, species, origin, faction, postes, range, year, dmg, diff, role, aliases] = f;
+  const [id, gender, species, origin, faction, postes, range, year, dmg, role, aliases] = f;
   const d = dd[id];
   if (!d) {
     problems.push(`${id} absent de ddragon.csv`);
@@ -120,9 +119,7 @@ for (const l of lines("roster.txt")) {
     lore: role,
     ultimate: ult,
     title: d.title,
-    difficulty: DIFF[diff],
   });
-  if (!DIFF[diff]) problems.push(`${id} : difficulté inconnue ${diff}`);
   if (!POSTES[postes.split("/")[0]]) problems.push(`${id} : poste inconnu ${postes}`);
 }
 for (const id of Object.keys(dd))
@@ -206,13 +203,6 @@ const fieldMapping = {
     fonction: "Indice",
     description: "Indice 3 : titre officiel du champion.",
     hint: { prompt: "Titre", icon: "FaCrown", order: 3 },
-  },
-  difficulty: {
-    header: "Difficulté",
-    fonction: "Comparaison",
-    columnWidth: "small",
-    order: DIFF_ORDER,
-    description: "Facilité à deviner le champion (notoriété, pas difficulté en jeu). Ordre : Très facile → Facile → Moyen → Difficile → Impossible.",
   },
   aliases: { header: "Alias", fonction: "Recherche", description: "Nom anglais, orthographe sans apostrophe et surnoms de joueurs (recherche uniquement)." },
 };
