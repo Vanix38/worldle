@@ -45,6 +45,7 @@ export interface DifficultyConfig {
   order: string[];
 }
 
+/** Seuls champs de progression (« Qu'as-tu déjà vu ? ») : aucun autre champ ordonné n'ouvre l'écran de réglages. */
 const PROGRESS_FIELD_PRIORITY = ["firstAppearance", "arc"] as const;
 const DIFFICULTY_FIELD_KEY = "difficulty";
 
@@ -94,12 +95,6 @@ export function getProgressFieldConfig(universeData: UniverseData): ProgressFiel
     if (config) return config;
   }
 
-  for (const [key, entry] of Object.entries(fm)) {
-    if (key === "ninjaRank" || key === DIFFICULTY_FIELD_KEY) continue;
-    const config = configFromFieldEntry(key, entry);
-    if (config) return config;
-  }
-
   return null;
 }
 
@@ -107,7 +102,11 @@ export function universeHasSpoilerProgress(universeData: UniverseData): boolean 
   return getProgressFieldConfig(universeData) !== null;
 }
 
-/** True when the universe has a setup screen (progress and/or difficulty). */
+/**
+ * True when the universe has a setup screen: only if it has a progress field
+ * (firstAppearance, or arc for Naruto / Hunter x Hunter) and/or a difficulty field.
+ * Without either (League of Legends, Marvel Rivals, Dead by Daylight…), the game starts directly.
+ */
 export function universeNeedsSetup(universeData: UniverseData): boolean {
   return (
     getProgressFieldConfig(universeData) !== null || getDifficultyConfig(universeData) !== null

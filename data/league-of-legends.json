@@ -1,0 +1,4052 @@
+{
+  "id": "league-of-legends",
+  "name": "League of Legends",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Multivalue",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (créatures et démons sans genre). Kindred : Femme et Homme (l'Agneau et le Loup)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Grandes familles d'après le wiki LoL : Humain, Yordle, Vastaya, Darkin, Créature du Néant, Mort-vivant, Esprit, Ascendant, Démon, Golem, Dragon, Céleste… Hybrides : Humain + Aspect (hôtes d'un Aspect de Targon), Humain + Darkin (Kayn, Varus), Humain + Dragon (Shyvana). Orange si une espèce est commune."
+    },
+    "origin": {
+      "header": "Origine",
+      "fonction": "Classique",
+      "description": "Région de naissance d'après le wiki LoL (Demacia, Noxus, Ionia, Freljord, Piltover, Zaun, Bilgewater, Shurima, Targon, Îles obscures, Camavor, Ixtal, Bandle, Néant, Icathia, Royaume céleste, Royaume des esprits…)."
+    },
+    "faction": {
+      "header": "Faction",
+      "fonction": "Multivalue",
+      "description": "Région ou groupe actuel : la faction officielle du site Universe de Riot, plus les grands groupes du lore (Ordre Kinkou, Ordre de l'Ombre, Rose noire, Sentinelles de la lumière, Darkin, Avarosans, Griffes d'hiver, Trifarix…). « Sans faction » pour les errants. Orange si une faction est commune."
+    },
+    "class": {
+      "header": "Classe",
+      "fonction": "Multivalue",
+      "description": "Classes officielles du jeu (Combattant, Mage, Assassin, Tireur, Tank, Support). Orange si une classe est commune."
+    },
+    "position": {
+      "header": "Poste",
+      "fonction": "Multivalue",
+      "description": "Postes où le champion est joué (Haut, Jungle, Milieu, Bas, Support), d'après le wiki LoL. Orange si un poste est commun."
+    },
+    "range": {
+      "header": "Portée",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Mêlée ou Distance (attaque de base)."
+    },
+    "resource": {
+      "header": "Ressource",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Mana, Énergie, Fureur (Fureur ou Rage), Santé (Dr. Mundo, Zac), Aucune, ou Spéciale (ressource propre au champion : Puits de sang, Courage, Flux…)."
+    },
+    "damage": {
+      "header": "Dégâts",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Type de dégâts principal (adaptatif) : Physiques ou Magiques."
+    },
+    "releaseYear": {
+      "header": "Sortie",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de sortie du champion ; la flèche indique s'il est sorti avant ou après."
+    },
+    "lore": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le lore, écrit à la main, sans jamais le nom.",
+      "hint": {
+        "prompt": "Rôle dans le lore",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "ultimate": {
+      "header": "Ultime",
+      "fonction": "Indice",
+      "description": "Indice 2 : nom français du sort ultime (le passif quand l'ultime contient le nom).",
+      "hint": {
+        "prompt": "Ultime",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "title": {
+      "header": "Titre",
+      "fonction": "Indice",
+      "description": "Indice 3 : titre officiel du champion.",
+      "hint": {
+        "prompt": "Titre",
+        "icon": "FaCrown",
+        "order": 3
+      }
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, orthographe sans apostrophe et surnoms de joueurs (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "species": 1,
+    "origin": 1,
+    "faction": 1,
+    "class": 1,
+    "position": 1,
+    "range": 1,
+    "resource": 1,
+    "damage": 1,
+    "releaseYear": 1,
+    "lore": 1,
+    "ultimate": 1,
+    "title": 1,
+    "aliases": 0.329
+  },
+  "characters": [
+    {
+      "id": "aatrox",
+      "name": "Aatrox",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Darkin",
+      "origin": "Shurima",
+      "faction": "Darkin",
+      "class": "Combattant",
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2013,
+      "lore": "Ancien héros ascendant devenu seigneur de guerre emprisonné dans son épée",
+      "ultimate": "Fossoyeur des mondes",
+      "title": "Épée des Darkin"
+    },
+    {
+      "id": "ahri",
+      "name": "Ahri",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Vastaya",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Mage",
+        "Assassin"
+      ],
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Dévoreuse d'âmes devenue protectrice errante",
+      "ultimate": "Assaut spirituel",
+      "title": "Renarde à neuf queues"
+    },
+    {
+      "id": "akali",
+      "name": "Akali",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": "Assassin",
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Énergie",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Ancienne disciple d'un ordre d'équilibre, devenue justicière solitaire",
+      "ultimate": "Maîtrise absolue",
+      "title": "Assassine rebelle"
+    },
+    {
+      "id": "akshan",
+      "name": "Akshan",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": [
+        "Shurima",
+        "Sentinelles de la lumière"
+      ],
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2021,
+      "lore": "Voyou au grand cœur qui venge les innocents grâce à une arme volée à un ordre sacré",
+      "ultimate": "Bien mérité !",
+      "title": "Sentinelle rebelle"
+    },
+    {
+      "id": "alistar",
+      "name": "Alistar",
+      "aliases": [
+        "Ali"
+      ],
+      "gender": "Homme",
+      "species": "Minotaure",
+      "origin": "Inconnu",
+      "faction": "Sans faction",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Ancien esclave des arènes, guerrier en quête de vengeance contre un empire",
+      "ultimate": "Volonté de fer",
+      "title": "Minotaure"
+    },
+    {
+      "id": "ambessa",
+      "name": "Ambessa",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": [
+        "Noxus",
+        "Maison Medarda"
+      ],
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Énergie",
+      "damage": "Physiques",
+      "releaseYear": 2024,
+      "lore": "Générale impitoyable, cheffe d'une grande famille de conquérants",
+      "ultimate": "Exécution publique",
+      "title": "Matriarche de guerre"
+    },
+    {
+      "id": "amumu",
+      "name": "Amumu",
+      "aliases": [],
+      "gender": "Homme",
+      "species": [
+        "Yordle",
+        "Mort-vivant"
+      ],
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": [
+        "Jungle",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Momie solitaire maudite, qui cherche un ami depuis des siècles",
+      "ultimate": "Toucher maudit (passif)",
+      "title": "Momie mélancolique"
+    },
+    {
+      "id": "anivia",
+      "name": "Anivia",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Esprit",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Esprit ailé ancestral qui renaît sans cesse pour protéger le Nord",
+      "ultimate": "Tempête glaciale",
+      "title": "Cryophénix"
+    },
+    {
+      "id": "annie",
+      "name": "Annie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Sans faction",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Fillette pyromane accompagnée de son ours en peluche",
+      "ultimate": "Invocation : Tibbers",
+      "title": "Enfant des ténèbres"
+    },
+    {
+      "id": "aphelios",
+      "name": "Aphelios",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Targon",
+      "faction": "Targon",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2019,
+      "lore": "Tueur silencieux d'un culte lunaire, guidé par sa sœur jumelle",
+      "ultimate": "Veille au clair de lune",
+      "title": "Arme des Lunaris"
+    },
+    {
+      "id": "ashe",
+      "name": "Ashe",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": [
+        "Freljord",
+        "Avarosans"
+      ],
+      "class": [
+        "Tireur",
+        "Support"
+      ],
+      "position": [
+        "Bas",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Mère de guerre qui veut unir les tribus du Nord",
+      "ultimate": "Flèche de cristal enchantée",
+      "title": "Archère de givre"
+    },
+    {
+      "id": "aurelion-sol",
+      "name": "Aurelion Sol",
+      "aliases": [
+        "ASol",
+        "Aurelion"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Céleste",
+        "Dragon"
+      ],
+      "origin": "Royaume céleste",
+      "faction": "Sans faction",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2016,
+      "lore": "Dragon cosmique créateur d'étoiles, longtemps asservi par une montagne sacrée",
+      "ultimate": "Étoile finale/Apocalypse",
+      "title": "Forgeur d'étoiles"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Vastaya",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": [
+        "Mage",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2024,
+      "lore": "Sorcière qui voyage entre le monde des vivants et celui des esprits",
+      "ultimate": "Entre les mondes",
+      "title": "Sorcière d'entre les mondes"
+    },
+    {
+      "id": "azir",
+      "name": "Azir",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Ascendant",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Mage",
+        "Tireur"
+      ],
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2014,
+      "lore": "Empereur revenu à la vie qui veut restaurer son empire des sables",
+      "ultimate": "Partition impériale",
+      "title": "Empereur des sables"
+    },
+    {
+      "id": "bard",
+      "name": "Bard",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Céleste",
+      "origin": "Royaume céleste",
+      "faction": "Sans faction",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2015,
+      "lore": "Gardien cosmique errant qui joue des carillons et protège des artefacts",
+      "ultimate": "Destin tempéré",
+      "title": "Gardien errant"
+    },
+    {
+      "id": "bel-veth",
+      "name": "Bel'Veth",
+      "aliases": [
+        "Belveth"
+      ],
+      "gender": "Femme",
+      "species": "Créature du Néant",
+      "origin": "Néant",
+      "faction": "Le Néant",
+      "class": "Combattant",
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Aucune",
+      "damage": "Physiques",
+      "releaseYear": 2022,
+      "lore": "Impératrice née du Néant à partir des souvenirs d'une cité engloutie",
+      "ultimate": "Banquet infini",
+      "title": "Impératrice du Néant"
+    },
+    {
+      "id": "blitzcrank",
+      "name": "Blitzcrank",
+      "aliases": [
+        "Blitz"
+      ],
+      "gender": "Aucun",
+      "species": "Golem",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Robot à vapeur devenu conscient, qui aide les habitants des bas-fonds",
+      "ultimate": "Champ de stase",
+      "title": "Golem de vapeur"
+    },
+    {
+      "id": "brand",
+      "name": "Brand",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": "Sans faction",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Jungle",
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Ancien pilleur possédé par une flamme primordiale",
+      "ultimate": "Pyrolyse",
+      "title": "Vengeur flamboyant"
+    },
+    {
+      "id": "braum",
+      "name": "Braum",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2014,
+      "lore": "Héros des légendes populaires, avec son bouclier fait d'une porte de coffre",
+      "ultimate": "Fissure glaciale",
+      "title": "Cœur de Freljord"
+    },
+    {
+      "id": "briar",
+      "name": "Briar",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Golem",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2023,
+      "lore": "Arme vivante assoiffée de sang, contenue par un pilori",
+      "ultimate": "Vol mortel",
+      "title": "Faim insatiable"
+    },
+    {
+      "id": "caitlyn",
+      "name": "Caitlyn",
+      "aliases": [
+        "Cait"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Piltover",
+      "faction": "Piltover",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Shérif et tireuse d'élite de la cité du progrès",
+      "ultimate": "Tir chirurgical",
+      "title": "Shérif de Piltover"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Piltover",
+      "faction": "Piltover",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2016,
+      "lore": "Espionne augmentée d'une grande famille marchande",
+      "ultimate": "Ultimatum Hextech",
+      "title": "Ombre d'acier"
+    },
+    {
+      "id": "cassiopeia",
+      "name": "Cassiopeia",
+      "aliases": [
+        "Cassio"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Noble transformée en créature serpentine par une malédiction",
+      "ultimate": "Regard de la Méduse",
+      "title": "Étreinte du serpent"
+    },
+    {
+      "id": "cho-gath",
+      "name": "Cho'Gath",
+      "aliases": [
+        "Chogath",
+        "Cho"
+      ],
+      "gender": "Homme",
+      "species": "Créature du Néant",
+      "origin": "Néant",
+      "faction": "Le Néant",
+      "class": [
+        "Tank",
+        "Mage"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Monstre du Néant qui grandit à chaque proie dévorée",
+      "ultimate": "Festin",
+      "title": "Terreur noire"
+    },
+    {
+      "id": "corki",
+      "name": "Corki",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": [
+        "Milieu",
+        "Bas"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Pilote yordle à moustache aux commandes de son hélicoptère",
+      "ultimate": "Barrage de projectiles",
+      "title": "Artilleur téméraire"
+    },
+    {
+      "id": "darius",
+      "name": "Darius",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": [
+        "Noxus",
+        "Trifarix"
+      ],
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Général qui incarne la puissance de l'empire",
+      "ultimate": "Guillotine noxienne",
+      "title": "Main de Noxus"
+    },
+    {
+      "id": "diana",
+      "name": "Diana",
+      "aliases": [],
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Aspect"
+      ],
+      "origin": "Targon",
+      "faction": "Targon",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Jungle",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Hérétique devenue l'Aspect de la Lune",
+      "ultimate": "Attraction lunaire",
+      "title": "Mépris de la lune"
+    },
+    {
+      "id": "dr-mundo",
+      "name": "Dr. Mundo",
+      "aliases": [
+        "Mundo",
+        "Dr Mundo"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Tank",
+        "Combattant"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Santé",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Patient d'un asile qui se prend pour un médecin",
+      "ultimate": "Dosage maximal",
+      "title": "Dément de Zaun"
+    },
+    {
+      "id": "draven",
+      "name": "Draven",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Bourreau vaniteux qui adore le spectacle et ses haches",
+      "ultimate": "Volée mortelle",
+      "title": "Glorieux exécuteur"
+    },
+    {
+      "id": "ekko",
+      "name": "Ekko",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": [
+        "Jungle",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2015,
+      "lore": "Jeune génie des bas-fonds qui manipule le temps",
+      "ultimate": "Chronofracture",
+      "title": "Fractureur du temps"
+    },
+    {
+      "id": "elise",
+      "name": "Elise",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": [
+        "Noxus",
+        "Rose noire"
+      ],
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Noble qui sacrifie des fidèles à une déesse araignée",
+      "ultimate": "Forme arachnéenne",
+      "title": "Reine araignée"
+    },
+    {
+      "id": "evelynn",
+      "name": "Evelynn",
+      "aliases": [
+        "Eve"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "origin": "Inconnu",
+      "faction": "Sans faction",
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Démon qui séduit ses victimes pour se nourrir de leur douleur",
+      "ultimate": "Faiseuse de veuves",
+      "title": "Démon sadique"
+    },
+    {
+      "id": "ezreal",
+      "name": "Ezreal",
+      "aliases": [
+        "Ez"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Piltover",
+      "faction": "Piltover",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Explorateur arrogant qui pille les tombeaux anciens",
+      "ultimate": "Arc térébrant",
+      "title": "Explorateur prodigue"
+    },
+    {
+      "id": "fiddlesticks",
+      "name": "Fiddlesticks",
+      "aliases": [
+        "Fiddle"
+      ],
+      "gender": "Aucun",
+      "species": "Démon",
+      "origin": "Royaume des esprits",
+      "faction": "Demacia",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Épouvantail hanté par un démon de la peur",
+      "ultimate": "Rafale de corbeaux",
+      "title": "Effroi nocturne"
+    },
+    {
+      "id": "fiora",
+      "name": "Fiora",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Duelliste redoutée, cheffe de sa maison noble",
+      "ultimate": "Défi suprême",
+      "title": "Sublime bretteuse"
+    },
+    {
+      "id": "fizz",
+      "name": "Fizz",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bilgewater",
+      "class": [
+        "Assassin",
+        "Combattant"
+      ],
+      "position": "Milieu",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Farceur amphibie qui protège les fonds marins",
+      "ultimate": "Pêche au gros",
+      "title": "Filou des mers"
+    },
+    {
+      "id": "galio",
+      "name": "Galio",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Golem",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Tank",
+        "Mage"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Statue géante qui s'éveille face à la magie",
+      "ultimate": "Entrée héroïque",
+      "title": "Colosse"
+    },
+    {
+      "id": "gangplank",
+      "name": "Gangplank",
+      "aliases": [
+        "GP"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Bilgewater",
+      "faction": "Bilgewater",
+      "class": "Combattant",
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Pirate impitoyable, ancien maître du port, amateur d'oranges",
+      "ultimate": "Tir de barrage",
+      "title": "Fléau des mers"
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Aucune",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Soldat d'élite qui combat au nom de son royaume",
+      "ultimate": "Justice de Demacia",
+      "title": "Force de Demacia"
+    },
+    {
+      "id": "gnar",
+      "name": "Gnar",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Freljord",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Distance",
+      "resource": "Fureur",
+      "damage": "Physiques",
+      "releaseYear": 2014,
+      "lore": "Petite créature préhistorique qui se change en monstre quand elle s'énerve",
+      "ultimate": "Rage génique (passif)",
+      "title": "Chaînon manquant"
+    },
+    {
+      "id": "gragas",
+      "name": "Gragas",
+      "aliases": [
+        "Gragou"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Inconnu",
+      "faction": "Freljord",
+      "class": [
+        "Combattant",
+        "Mage"
+      ],
+      "position": [
+        "Haut",
+        "Jungle",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Brasseur bagarreur en quête de la bière parfaite",
+      "ultimate": "Fût explosif",
+      "title": "Agitateur"
+    },
+    {
+      "id": "graves",
+      "name": "Graves",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Bilgewater",
+      "faction": "Bilgewater",
+      "class": "Tireur",
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Hors-la-loi au fusil à pompe, ancien partenaire d'un tricheur aux cartes",
+      "ultimate": "Dégâts collatéraux",
+      "title": "Hors-la-loi"
+    },
+    {
+      "id": "gwen",
+      "name": "Gwen",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Golem",
+      "origin": "Camavor",
+      "faction": "Îles obscures",
+      "class": "Combattant",
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2021,
+      "lore": "Poupée de chiffon devenue vivante, armée de ciseaux magiques",
+      "ultimate": "Piqûre",
+      "title": "Couturière sacrée"
+    },
+    {
+      "id": "hecarim",
+      "name": "Hecarim",
+      "aliases": [
+        "Heca"
+      ],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Camavor",
+      "faction": "Îles obscures",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Chevalier fusionné à sa monture par une malédiction",
+      "ultimate": "Légion des ombres",
+      "title": "Ombre de la guerre"
+    },
+    {
+      "id": "heimerdinger",
+      "name": "Heimerdinger",
+      "aliases": [
+        "Heimer",
+        "Donger"
+      ],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Piltover",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Haut",
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Professeur génial et excentrique, inventeur de tourelles",
+      "ultimate": "AMÉLIORATION !",
+      "title": "Inventeur réputé"
+    },
+    {
+      "id": "hwei",
+      "name": "Hwei",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2023,
+      "lore": "Peintre tourmenté qui donne vie à ses toiles",
+      "ultimate": "Vision de désespoir",
+      "title": "Visionnaire"
+    },
+    {
+      "id": "illaoi",
+      "name": "Illaoi",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Bilgewater",
+      "faction": "Bilgewater",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2015,
+      "lore": "Prêtresse qui teste les âmes au nom d'un dieu-serpent",
+      "ultimate": "Acte de foi",
+      "title": "Prêtresse du kraken"
+    },
+    {
+      "id": "irelia",
+      "name": "Irelia",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Danseuse devenue cheffe de la résistance, entourée de lames volantes",
+      "ultimate": "Pointe de l'avant-garde",
+      "title": "Danseuse des lames"
+    },
+    {
+      "id": "ivern",
+      "name": "Ivern",
+      "aliases": [],
+      "gender": "Homme",
+      "species": [
+        "Esprit",
+        "Plante"
+      ],
+      "origin": "Freljord",
+      "faction": "Ionia",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2016,
+      "lore": "Ancien roi conquérant devenu protecteur de la forêt",
+      "ultimate": "Marguerite !",
+      "title": "Aîné de la forêt"
+    },
+    {
+      "id": "janna",
+      "name": "Janna",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Esprit",
+      "origin": "Shurima",
+      "faction": "Zaun",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Esprit du vent qui protège les marins et les opprimés",
+      "ultimate": "Mousson",
+      "title": "Avatar de l'air"
+    },
+    {
+      "id": "jarvan-iv",
+      "name": "Jarvan IV",
+      "aliases": [
+        "J4",
+        "Jarvan"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Prince héritier devenu roi de son royaume",
+      "ultimate": "Cataclysme",
+      "title": "Exemple demacien"
+    },
+    {
+      "id": "jax",
+      "name": "Jax",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Inconnu",
+      "origin": "Icathia",
+      "faction": "Sans faction",
+      "class": "Combattant",
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Guerrier légendaire qui se bat avec une lanterne",
+      "ultimate": "Acharnement (passif)",
+      "title": "Maître d'armes"
+    },
+    {
+      "id": "jayce",
+      "name": "Jayce",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Piltover",
+      "faction": "Piltover",
+      "class": [
+        "Combattant",
+        "Tireur"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Inventeur qui a découvert la technologie hextech",
+      "ultimate": "Canon Mercury / Marteau Mercury",
+      "title": "Protecteur du futur"
+    },
+    {
+      "id": "jhin",
+      "name": "Jhin",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2016,
+      "lore": "Tueur en série qui voit le meurtre comme un art, obsédé par le chiffre quatre",
+      "ultimate": "Rappel de rideau",
+      "title": "Virtuose"
+    },
+    {
+      "id": "jinx",
+      "name": "Jinx",
+      "aliases": [
+        "Powder"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2013,
+      "lore": "Criminelle déjantée adepte des explosions",
+      "ultimate": "Super roquette de la mort !",
+      "title": "Gâchette folle"
+    },
+    {
+      "id": "k-sante",
+      "name": "K'Santé",
+      "aliases": [
+        "KSante",
+        "K'Sante"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Tank",
+        "Combattant"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2022,
+      "lore": "Chasseur de monstres qui protège sa cité",
+      "ultimate": "Grand jeu",
+      "title": "Fierté de Nazumah"
+    },
+    {
+      "id": "kai-sa",
+      "name": "Kai'Sa",
+      "aliases": [
+        "Kaisa"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Le Néant",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2018,
+      "lore": "Survivante qui a grandi dans le Néant, fusionnée à une armure vivante",
+      "ultimate": "Instinct meurtrier",
+      "title": "Fille du Néant"
+    },
+    {
+      "id": "kalista",
+      "name": "Kalista",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Mort-vivant",
+      "origin": "Camavor",
+      "faction": "Îles obscures",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2014,
+      "lore": "Spectre de la vengeance invoqué par les trahis",
+      "ultimate": "Appel du destin",
+      "title": "Lance de la vengeance"
+    },
+    {
+      "id": "karma",
+      "name": "Karma",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Haut",
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Incarnation spirituelle de son pays, réincarnée à chaque génération",
+      "ultimate": "Mantra",
+      "title": "Sagesse incarnée"
+    },
+    {
+      "id": "karthus",
+      "name": "Karthus",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Noxus",
+      "faction": "Îles obscures",
+      "class": "Mage",
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Liche qui chante les louanges de la mort",
+      "ultimate": "Requiem",
+      "title": "Liche"
+    },
+    {
+      "id": "kassadin",
+      "name": "Kassadin",
+      "aliases": [
+        "Kass"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Le Néant",
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Milieu",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Ancien guide du désert qui traque les créatures du Néant",
+      "ultimate": "Fissure",
+      "title": "Chasseur du Néant"
+    },
+    {
+      "id": "katarina",
+      "name": "Katarina",
+      "aliases": [
+        "Kata"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Milieu",
+      "range": "Mêlée",
+      "resource": "Aucune",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Assassine aux couteaux, fille d'un général disparu",
+      "ultimate": "Lotus mortel",
+      "title": "Lame sinistre"
+    },
+    {
+      "id": "kayle",
+      "name": "Kayle",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Targon",
+      "faction": "Demacia",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Guerrière ailée de la justice divine, jumelle de l'autre",
+      "ultimate": "Jugement divin",
+      "title": "Vertueuse"
+    },
+    {
+      "id": "kayn",
+      "name": "Kayn",
+      "aliases": [
+        "Rhaast"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Darkin"
+      ],
+      "origin": "Noxus",
+      "faction": [
+        "Ionia",
+        "Ordre de l'Ombre",
+        "Darkin"
+      ],
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2017,
+      "lore": "Ancien enfant soldat lié à une faux vivante",
+      "ultimate": "Intrusion obscure",
+      "title": "Faucheur de l'ombre"
+    },
+    {
+      "id": "kennen",
+      "name": "Kennen",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": [
+        "Ionia",
+        "Ordre Kinkou"
+      ],
+      "class": "Mage",
+      "position": "Haut",
+      "range": "Distance",
+      "resource": "Énergie",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Ninja yordle rapide comme l'éclair",
+      "ultimate": "Maelström",
+      "title": "Cœur de la tempête"
+    },
+    {
+      "id": "kha-zix",
+      "name": "Kha'Zix",
+      "aliases": [
+        "Khazix",
+        "Kha"
+      ],
+      "gender": "Homme",
+      "species": "Créature du Néant",
+      "origin": "Néant",
+      "faction": "Le Néant",
+      "class": "Assassin",
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Prédateur qui évolue en dévorant ses proies",
+      "ultimate": "Assaut du Néant",
+      "title": "Faucheur du Néant"
+    },
+    {
+      "id": "kindred",
+      "name": "Kindred",
+      "aliases": [],
+      "gender": [
+        "Femme",
+        "Homme"
+      ],
+      "species": "Esprit",
+      "origin": "Inconnu",
+      "faction": "Sans faction",
+      "class": "Tireur",
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2015,
+      "lore": "Duo qui incarne la mort, l'agneau et le loup",
+      "ultimate": "Repos d'Agneau",
+      "title": "Chasseurs éternels"
+    },
+    {
+      "id": "kled",
+      "name": "Kled",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Noxus",
+      "class": "Combattant",
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2016,
+      "lore": "Cavalier colérique et fier de son lézard froussard",
+      "ultimate": "Chaaaaaaaargez !!!",
+      "title": "Cavalier colérique"
+    },
+    {
+      "id": "kog-maw",
+      "name": "Kog'Maw",
+      "aliases": [
+        "Kogmaw",
+        "Kog"
+      ],
+      "gender": "Homme",
+      "species": "Créature du Néant",
+      "origin": "Néant",
+      "faction": "Le Néant",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Créature affamée et baveuse sortie d'une faille sous le désert",
+      "ultimate": "Artillerie vivante",
+      "title": "Gueule des abysses"
+    },
+    {
+      "id": "leblanc",
+      "name": "LeBlanc",
+      "aliases": [
+        "Emilia"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Inconnu",
+      "faction": [
+        "Noxus",
+        "Rose noire"
+      ],
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Manipulatrice millénaire à la tête d'une organisation secrète",
+      "ultimate": "Imitation",
+      "title": "Manipulatrice"
+    },
+    {
+      "id": "lee-sin",
+      "name": "Lee Sin",
+      "aliases": [
+        "Lee"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Énergie",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Moine aveugle maître des arts martiaux",
+      "ultimate": "Rage du dragon",
+      "title": "Moine aveugle"
+    },
+    {
+      "id": "leona",
+      "name": "Leona",
+      "aliases": [],
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Aspect"
+      ],
+      "origin": "Targon",
+      "faction": "Targon",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Guerrière qui incarne l'Aspect du Soleil",
+      "ultimate": "Éruption solaire",
+      "title": "Aube radieuse"
+    },
+    {
+      "id": "lillia",
+      "name": "Lillia",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Esprit",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Mage"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2020,
+      "lore": "Faonne timide qui sème des rêves",
+      "ultimate": "Douce berceuse",
+      "title": "Fleur timide"
+    },
+    {
+      "id": "lissandra",
+      "name": "Lissandra",
+      "aliases": [
+        "Liss"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": [
+        "Freljord",
+        "Garde de givre"
+      ],
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2013,
+      "lore": "Sorcière millénaire qui veut libérer d'anciens êtres de glace",
+      "ultimate": "Tombeau polaire",
+      "title": "Sorcière de glace"
+    },
+    {
+      "id": "locke",
+      "name": "Locke",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Milieu",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2026,
+      "lore": "Exorciste qui chasse les démons",
+      "ultimate": "Purgatoire",
+      "title": "Exorciste cendré"
+    },
+    {
+      "id": "lucian",
+      "name": "Lucian",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Sentinelles de la lumière",
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2013,
+      "lore": "Chasseur de morts-vivants armé de pistolets sacrés, en quête de sa femme",
+      "ultimate": "Déluge de balles",
+      "title": "Purificateur"
+    },
+    {
+      "id": "lulu",
+      "name": "Lulu",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Sorcière fantasque qui grossit ou rétrécit les gens",
+      "ultimate": "Croissance prodigieuse",
+      "title": "Sorcière féérique"
+    },
+    {
+      "id": "lux",
+      "name": "Lux",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Mage de lumière issue d'une grande famille qui cache ses pouvoirs",
+      "ultimate": "Éclat final",
+      "title": "Dame de lumière"
+    },
+    {
+      "id": "maitre-yi",
+      "name": "Maître Yi",
+      "aliases": [
+        "MasterYi",
+        "Master Yi",
+        "Yi"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Dernier héritier d'un art martial ancien, à la lame rapide",
+      "ultimate": "Highlander",
+      "title": "Fine lame Wuju"
+    },
+    {
+      "id": "malphite",
+      "name": "Malphite",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Golem",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": [
+        "Tank",
+        "Mage"
+      ],
+      "position": [
+        "Haut",
+        "Milieu",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Fragment vivant d'un monolithe, gardien de l'ordre",
+      "ultimate": "Force indomptable",
+      "title": "Éclat du monolithe"
+    },
+    {
+      "id": "malzahar",
+      "name": "Malzahar",
+      "aliases": [
+        "Malz"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Le Néant",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Prophète qui prépare la venue du Néant",
+      "ultimate": "Poigne du Néant",
+      "title": "Prophète du Néant"
+    },
+    {
+      "id": "maokai",
+      "name": "Maokai",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Plante",
+      "origin": "Îles obscures",
+      "faction": "Îles obscures",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": [
+        "Haut",
+        "Jungle",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Arbre déformé par la Ruine qui veut guérir son île",
+      "ultimate": "Emprise de la nature",
+      "title": "Tréant torturé"
+    },
+    {
+      "id": "mel",
+      "name": "Mel",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": [
+        "Noxus",
+        "Maison Medarda"
+      ],
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2025,
+      "lore": "Diplomate et conseillère, fille d'une grande générale",
+      "ultimate": "Éclipse dorée",
+      "title": "Reflet de l'âme"
+    },
+    {
+      "id": "milio",
+      "name": "Milio",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2023,
+      "lore": "Garçon qui manie le feu pour soigner",
+      "ultimate": "Flammes vitales",
+      "title": "Douce flamme"
+    },
+    {
+      "id": "miss-fortune",
+      "name": "Miss Fortune",
+      "aliases": [
+        "MF",
+        "Sarah"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Bilgewater",
+      "faction": "Bilgewater",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Capitaine et chasseuse de primes, dirigeante de son port",
+      "ultimate": "Barrage de plomb",
+      "title": "Chasseuse de primes"
+    },
+    {
+      "id": "mordekaiser",
+      "name": "Mordekaiser",
+      "aliases": [
+        "Morde"
+      ],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Inconnu",
+      "faction": "Noxus",
+      "class": [
+        "Combattant",
+        "Mage"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Revenant de fer qui règne sur un royaume des morts",
+      "ultimate": "Royaume des morts",
+      "title": "Revenant de fer"
+    },
+    {
+      "id": "morgana",
+      "name": "Morgana",
+      "aliases": [
+        "Morg"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Targon",
+      "faction": "Demacia",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Mage déchue qui protège les opprimés, jumelle de l'autre",
+      "ultimate": "Chaînes spirituelles",
+      "title": "Déchue"
+    },
+    {
+      "id": "naafiri",
+      "name": "Naafiri",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Darkin",
+      "origin": "Shurima",
+      "faction": [
+        "Shurima",
+        "Darkin"
+      ],
+      "class": [
+        "Assassin",
+        "Combattant"
+      ],
+      "position": "Milieu",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2023,
+      "lore": "Meute de chiens possédés par une lame maudite",
+      "ultimate": "Hallali",
+      "title": "La meute de fer"
+    },
+    {
+      "id": "nami",
+      "name": "Nami",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Vastaya",
+      "origin": "Océan",
+      "faction": "Sans faction",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Émissaire des profondeurs qui commande les marées",
+      "ultimate": "Raz-de-marée",
+      "title": "Aquamancienne"
+    },
+    {
+      "id": "nasus",
+      "name": "Nasus",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Ascendant",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Sage à tête de chacal, gardien du savoir d'un empire",
+      "ultimate": "Fureur des sables",
+      "title": "Gardien des sables"
+    },
+    {
+      "id": "nautilus",
+      "name": "Nautilus",
+      "aliases": [
+        "Nau"
+      ],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Bilgewater",
+      "faction": "Bilgewater",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Scaphandrier géant revenu des profondeurs avec son ancre",
+      "ultimate": "Grenade ASM",
+      "title": "Titan des profondeurs"
+    },
+    {
+      "id": "neeko",
+      "name": "Neeko",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Vastaya",
+      "origin": "Océan",
+      "faction": "Ixtal",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2018,
+      "lore": "Caméléon curieuse qui prend l'apparence des autres",
+      "ultimate": "Floraison renversante",
+      "title": "Caméléon curieux"
+    },
+    {
+      "id": "nidalee",
+      "name": "Nidalee",
+      "aliases": [
+        "Nida"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": [
+        "Assassin",
+        "Mage"
+      ],
+      "position": "Jungle",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Chasseresse de la jungle qui se change en félin",
+      "ultimate": "Aspect du Couguar",
+      "title": "Chasseresse bestiale"
+    },
+    {
+      "id": "nilah",
+      "name": "Nilah",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Kathkan",
+      "faction": "Bilgewater",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Bas",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2022,
+      "lore": "Guerrière ascète liée à un démon de la joie",
+      "ultimate": "Apothéose",
+      "title": "Joie incarnée"
+    },
+    {
+      "id": "nocturne",
+      "name": "Nocturne",
+      "aliases": [
+        "Noc"
+      ],
+      "gender": "Aucun",
+      "species": "Démon",
+      "origin": "Royaume des esprits",
+      "faction": "Demacia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Démon né des cauchemars des mortels",
+      "ultimate": "Paranoïa",
+      "title": "Éternel cauchemar"
+    },
+    {
+      "id": "nunu-et-willump",
+      "name": "Nunu et Willump",
+      "aliases": [
+        "Nunu & Willump",
+        "Nunu",
+        "Willump"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Animal"
+      ],
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": [
+        "Tank",
+        "Mage"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Garçon qui voyage sur le dos de son ami yéti",
+      "ultimate": "Zéro absolu",
+      "title": "Le Garçon et son yéti"
+    },
+    {
+      "id": "olaf",
+      "name": "Olaf",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": [
+        "Freljord",
+        "Griffes d'hiver"
+      ],
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Berserker qui cherche une mort glorieuse au combat",
+      "ultimate": "Ragnarok",
+      "title": "Berzerker"
+    },
+    {
+      "id": "orianna",
+      "name": "Orianna",
+      "aliases": [
+        "Ori"
+      ],
+      "gender": "Femme",
+      "species": "Golem",
+      "origin": "Piltover",
+      "faction": "Zaun",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Danseuse mécanique créée par un inventeur, et sa balle magique",
+      "ultimate": "Ordre : Onde de choc",
+      "title": "Demoiselle mécanique"
+    },
+    {
+      "id": "ornn",
+      "name": "Ornn",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Esprit",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": "Tank",
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2017,
+      "lore": "Demi-dieu forgeron des volcans",
+      "ultimate": "Appel du dieu de la forge",
+      "title": "Dieu de la forge volcanique"
+    },
+    {
+      "id": "pantheon",
+      "name": "Pantheon",
+      "aliases": [
+        "Panth"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Aspect"
+      ],
+      "origin": "Targon",
+      "faction": "Targon",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Jungle",
+        "Milieu",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Ancien Aspect de la Guerre devenu mortel",
+      "ultimate": "Météore",
+      "title": "Lance éternelle"
+    },
+    {
+      "id": "poppy",
+      "name": "Poppy",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Demacia",
+      "class": [
+        "Tank",
+        "Combattant"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Gardienne yordle au marteau qui cherche un héros",
+      "ultimate": "Verdict de la gardienne",
+      "title": "Gardienne du marteau"
+    },
+    {
+      "id": "pyke",
+      "name": "Pyke",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Bilgewater",
+      "faction": "Bilgewater",
+      "class": [
+        "Support",
+        "Assassin"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2018,
+      "lore": "Harponneur noyé revenu tuer ceux qui l'ont trahi",
+      "ultimate": "Exécution abyssale",
+      "title": "Éventreur des abysses"
+    },
+    {
+      "id": "qiyana",
+      "name": "Qiyana",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": "Assassin",
+      "position": "Milieu",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2019,
+      "lore": "Princesse arrogante qui contrôle les éléments",
+      "ultimate": "Tour de force suprême",
+      "title": "Impératrice des éléments"
+    },
+    {
+      "id": "quinn",
+      "name": "Quinn",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Demacia",
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": "Haut",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2013,
+      "lore": "Éclaireuse qui combat avec un aigle",
+      "ultimate": "En territoire ennemi",
+      "title": "Ailes de Demacia"
+    },
+    {
+      "id": "rakan",
+      "name": "Rakan",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Vastaya",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": "Support",
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2017,
+      "lore": "Charmeur flamboyant, en couple avec une rebelle aux plumes",
+      "ultimate": "Danse ultime",
+      "title": "Charmeur"
+    },
+    {
+      "id": "rammus",
+      "name": "Rammus",
+      "aliases": [
+        "OK"
+      ],
+      "gender": "Homme",
+      "species": "Inconnu",
+      "origin": "Inconnu",
+      "faction": "Shurima",
+      "class": "Tank",
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Tatou mystérieux qui roule en boule, adoré dans le désert",
+      "ultimate": "Frappe ascendante",
+      "title": "Tatou blindé"
+    },
+    {
+      "id": "rek-sai",
+      "name": "Rek'Sai",
+      "aliases": [
+        "Reksai"
+      ],
+      "gender": "Femme",
+      "species": "Créature du Néant",
+      "origin": "Néant",
+      "faction": "Le Néant",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Fureur",
+      "damage": "Physiques",
+      "releaseYear": 2014,
+      "lore": "Reine prédatrice qui chasse sous le sable",
+      "ultimate": "Rush du Néant",
+      "title": "Traqueuse du Néant"
+    },
+    {
+      "id": "rell",
+      "name": "Rell",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2020,
+      "lore": "Fugitive qui contrôle le métal, échappée d'une école d'armes vivantes",
+      "ultimate": "Tempête magnétique",
+      "title": "Cavalière de fer"
+    },
+    {
+      "id": "renata-glasc",
+      "name": "Renata Glasc",
+      "aliases": [
+        "Renata"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2022,
+      "lore": "Baronne de la chimie à la tête d'une entreprise d'implants",
+      "ultimate": "Prise de contrôle hostile",
+      "title": "Baronne de la chimie"
+    },
+    {
+      "id": "renekton",
+      "name": "Renekton",
+      "aliases": [
+        "Croco"
+      ],
+      "gender": "Homme",
+      "species": "Ascendant",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Fureur",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Ascendant crocodile rendu fou par des siècles d'emprisonnement",
+      "ultimate": "Dominus",
+      "title": "Dévoreur des sables"
+    },
+    {
+      "id": "rengar",
+      "name": "Rengar",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Vastaya",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": [
+        "Assassin",
+        "Combattant"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Chasseur de trophées qui veut tuer la plus grande proie",
+      "ultimate": "Chasseur-né",
+      "title": "Fier traqueur"
+    },
+    {
+      "id": "riven",
+      "name": "Riven",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Aucune",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Ancienne soldate exilée à la lame brisée",
+      "ultimate": "Lame de l'exilée",
+      "title": "Exilée brisée"
+    },
+    {
+      "id": "rumble",
+      "name": "Rumble",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": [
+        "Combattant",
+        "Mage"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Mécanicien yordle aux commandes de son robot de ferraille",
+      "ultimate": "Éradication",
+      "title": "Menace mécanisée"
+    },
+    {
+      "id": "ryze",
+      "name": "Ryze",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Khom",
+      "faction": "Sans faction",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Archimage qui cherche les pierres runiques du monde",
+      "ultimate": "Portail transdimensionnel",
+      "title": "Mage runique"
+    },
+    {
+      "id": "samira",
+      "name": "Samira",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Noxus",
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2020,
+      "lore": "Mercenaire casse-cou qui vit pour le danger",
+      "ultimate": "Gâchette infernale",
+      "title": "Rose du désert"
+    },
+    {
+      "id": "sejuani",
+      "name": "Sejuani",
+      "aliases": [
+        "Seju"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": [
+        "Freljord",
+        "Griffes d'hiver"
+      ],
+      "class": "Tank",
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Mère de guerre brutale qui chevauche un sanglier",
+      "ultimate": "Prison de glace",
+      "title": "Fureur du nord"
+    },
+    {
+      "id": "senna",
+      "name": "Senna",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Mort-vivant",
+      "origin": "Inconnu",
+      "faction": "Sentinelles de la lumière",
+      "class": [
+        "Support",
+        "Tireur"
+      ],
+      "position": [
+        "Bas",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2019,
+      "lore": "Chasseuse de morts-vivants libérée d'une lanterne, armée d'un canon de lumière",
+      "ultimate": "Ténèbres aveuglantes",
+      "title": "Rédemptrice"
+    },
+    {
+      "id": "seraphine",
+      "name": "Séraphine",
+      "aliases": [
+        "Seraphine"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Piltover",
+      "faction": "Piltover",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": [
+        "Bas",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2020,
+      "lore": "Chanteuse qui entend les âmes des autres",
+      "ultimate": "Bis",
+      "title": "Chanteuse rêveuse"
+    },
+    {
+      "id": "sett",
+      "name": "Sett",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2020,
+      "lore": "Patron d'arène de combat, fils d'une vastaya",
+      "ultimate": "Le Clou du spectacle",
+      "title": "Patron"
+    },
+    {
+      "id": "shaco",
+      "name": "Shaco",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Inconnu",
+      "origin": "Inconnu",
+      "faction": "Sans faction",
+      "class": "Assassin",
+      "position": [
+        "Jungle",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Bouffon meurtrier qui crée des clones",
+      "ultimate": "Hallucination",
+      "title": "Bouffon des ténèbres"
+    },
+    {
+      "id": "shen",
+      "name": "Shen",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": [
+        "Ionia",
+        "Ordre Kinkou"
+      ],
+      "class": "Tank",
+      "position": [
+        "Haut",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Énergie",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Chef d'un ordre qui maintient l'équilibre entre les mondes",
+      "ultimate": "Soutien indéfectible",
+      "title": "Œil du crépuscule"
+    },
+    {
+      "id": "shyvana",
+      "name": "Shyvana",
+      "aliases": [],
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Dragon"
+      ],
+      "origin": "Inconnu",
+      "faction": "Demacia",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Fureur",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Demi-dragon au service d'un prince",
+      "ultimate": "Vol du dragon",
+      "title": "Demi-dragon"
+    },
+    {
+      "id": "singed",
+      "name": "Singed",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Piltover",
+      "faction": "Zaun",
+      "class": [
+        "Tank",
+        "Mage"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Chimiste sans scrupules qui laisse une traînée de poison",
+      "ultimate": "Potion de démence",
+      "title": "Chimiste fou"
+    },
+    {
+      "id": "sion",
+      "name": "Sion",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": [
+        "Tank",
+        "Combattant"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Héros de guerre ramené à la vie comme arme",
+      "ultimate": "Assaut inarrêtable",
+      "title": "Colosse mort-vivant"
+    },
+    {
+      "id": "sivir",
+      "name": "Sivir",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Mercenaire du désert, héritière d'un empereur sans le savoir",
+      "ultimate": "En chasse",
+      "title": "Mercenaire du désert"
+    },
+    {
+      "id": "skarner",
+      "name": "Skarner",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Animal",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": [
+        "Tank",
+        "Combattant"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Scorpion de cristal ancestral, gardien de sa terre",
+      "ultimate": "Empalement",
+      "title": "Souverain originel"
+    },
+    {
+      "id": "smolder",
+      "name": "Smolder",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Dragon",
+      "origin": "Camavor",
+      "faction": "Noxus",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": [
+        "Haut",
+        "Milieu",
+        "Bas"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2024,
+      "lore": "Jeune dragon qui apprend à cracher du feu",
+      "ultimate": "MAMAAAN !",
+      "title": "Dragonnet flamboyant"
+    },
+    {
+      "id": "sona",
+      "name": "Sona",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Demacia",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Musicienne muette qui joue d'un instrument magique",
+      "ultimate": "Crescendo",
+      "title": "Virtuose de la harpe"
+    },
+    {
+      "id": "soraka",
+      "name": "Soraka",
+      "aliases": [
+        "Raka"
+      ],
+      "gender": "Femme",
+      "species": "Céleste",
+      "origin": "Royaume céleste",
+      "faction": "Targon",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Être céleste qui a renoncé à l'immortalité pour soigner",
+      "ultimate": "Souhait",
+      "title": "Enfant des étoiles"
+    },
+    {
+      "id": "swain",
+      "name": "Swain",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": [
+        "Noxus",
+        "Trifarix"
+      ],
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Bas",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Grand général qui a pris le pouvoir, lié à un démon et à ses corbeaux",
+      "ultimate": "Incarnation démoniaque",
+      "title": "Grand général noxien"
+    },
+    {
+      "id": "sylas",
+      "name": "Sylas",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": "Freljord",
+      "class": [
+        "Mage",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2019,
+      "lore": "Mage révolutionnaire qui vole les sorts des autres",
+      "ultimate": "Détournement",
+      "title": "Révolutionnaire déchaîné"
+    },
+    {
+      "id": "syndra",
+      "name": "Syndra",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Mage au pouvoir immense, crainte depuis l'enfance",
+      "ultimate": "Déchaînement de puissance",
+      "title": "Souveraine obscure"
+    },
+    {
+      "id": "tahm-kench",
+      "name": "Tahm Kench",
+      "aliases": [
+        "Tahm"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "origin": "Shurima",
+      "faction": "Sans faction",
+      "class": [
+        "Tank",
+        "Support"
+      ],
+      "position": [
+        "Haut",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2015,
+      "lore": "Démon gourmand des rivières qui avale ses victimes",
+      "ultimate": "Dévoration",
+      "title": "Roi des rivières"
+    },
+    {
+      "id": "taliyah",
+      "name": "Taliyah",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Jungle",
+        "Milieu"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2016,
+      "lore": "Jeune nomade qui tisse la roche",
+      "ultimate": "Mur de la tisseuse",
+      "title": "Tisseuse de pierres"
+    },
+    {
+      "id": "talon",
+      "name": "Talon",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Noxus",
+      "class": "Assassin",
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Assassin des rues adopté par une famille de tueurs",
+      "ultimate": "Assaut ténébreux",
+      "title": "Lame des ténèbres"
+    },
+    {
+      "id": "taric",
+      "name": "Taric",
+      "aliases": [],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Aspect"
+      ],
+      "origin": "Demacia",
+      "faction": "Targon",
+      "class": [
+        "Support",
+        "Tank"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Ancien chevalier devenu l'Aspect du Protecteur",
+      "ultimate": "Lumière cosmique",
+      "title": "Bouclier de Valoran"
+    },
+    {
+      "id": "teemo",
+      "name": "Teemo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": [
+        "Haut",
+        "Jungle",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Éclaireur yordle aux champignons empoisonnés",
+      "ultimate": "Piège nocif",
+      "title": "Éclaireur de Bandle"
+    },
+    {
+      "id": "thresh",
+      "name": "Thresh",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Îles obscures",
+      "faction": "Îles obscures",
+      "class": [
+        "Support",
+        "Tank"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2013,
+      "lore": "Geôlier sadique qui collectionne les âmes dans sa lanterne",
+      "ultimate": "La cage",
+      "title": "Garde aux chaînes"
+    },
+    {
+      "id": "tristana",
+      "name": "Tristana",
+      "aliases": [
+        "Trist"
+      ],
+      "gender": "Femme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": [
+        "Milieu",
+        "Bas"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Artilleuse yordle et son canon",
+      "ultimate": "Tir à impact",
+      "title": "Canonnière yordle"
+    },
+    {
+      "id": "trundle",
+      "name": "Trundle",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Troll",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Roi des trolls à la massue de glace",
+      "ultimate": "Soumission",
+      "title": "Roi des trolls"
+    },
+    {
+      "id": "tryndamere",
+      "name": "Tryndamere",
+      "aliases": [
+        "Trynda"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": [
+        "Freljord",
+        "Avarosans"
+      ],
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Fureur",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Barbare qui survit grâce à sa rage",
+      "ultimate": "Rage inépuisable",
+      "title": "Roi barbare"
+    },
+    {
+      "id": "twisted-fate",
+      "name": "Twisted Fate",
+      "aliases": [
+        "TF"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Shurima",
+      "faction": "Bilgewater",
+      "class": [
+        "Mage",
+        "Tireur"
+      ],
+      "position": [
+        "Haut",
+        "Milieu",
+        "Bas"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Joueur de cartes tricheur qui se téléporte",
+      "ultimate": "Destinée",
+      "title": "Maître des cartes"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "aliases": [],
+      "gender": "Homme",
+      "species": [
+        "Animal",
+        "Chimère"
+      ],
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": [
+        "Bas",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Rat géant des égouts armé d'une arbalète",
+      "ultimate": "Panique",
+      "title": "Semeur de peste"
+    },
+    {
+      "id": "udyr",
+      "name": "Udyr",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Chaman qui canalise les esprits animaux",
+      "ultimate": "Tempête spirituelle",
+      "title": "Gardien des esprits"
+    },
+    {
+      "id": "urgot",
+      "name": "Urgot",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Noxus",
+      "faction": "Zaun",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Bourreau transformé en machine de mort à six pattes",
+      "ultimate": "Règne de la terreur",
+      "title": "Broyeur"
+    },
+    {
+      "id": "varus",
+      "name": "Varus",
+      "aliases": [],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Darkin"
+      ],
+      "origin": "Shurima",
+      "faction": [
+        "Ionia",
+        "Darkin"
+      ],
+      "class": [
+        "Tireur",
+        "Mage"
+      ],
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Archer possédé par une arme maudite, deux amants enfermés dans un même corps",
+      "ultimate": "Chaîne corruptrice",
+      "title": "Flèche de la vengeance"
+    },
+    {
+      "id": "vayne",
+      "name": "Vayne",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Demacia",
+      "faction": [
+        "Demacia",
+        "Sentinelles de la lumière"
+      ],
+      "class": [
+        "Tireur",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Bas"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Noble qui chasse les créatures des ténèbres depuis le meurtre de ses parents",
+      "ultimate": "Combat ultime",
+      "title": "Chasseresse nocturne"
+    },
+    {
+      "id": "veigar",
+      "name": "Veigar",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": "Mage",
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Petit sorcier maléfique qui rêve de domination",
+      "ultimate": "Explosion primordiale",
+      "title": "Seigneur des maléfices"
+    },
+    {
+      "id": "vel-koz",
+      "name": "Vel'Koz",
+      "aliases": [
+        "Velkoz"
+      ],
+      "gender": "Homme",
+      "species": "Créature du Néant",
+      "origin": "Néant",
+      "faction": "Le Néant",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2014,
+      "lore": "Créature du Néant qui étudie le monde en le désintégrant",
+      "ultimate": "Désintégrateur de formes de vie",
+      "title": "Œil du Néant"
+    },
+    {
+      "id": "vex",
+      "name": "Vex",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Îles obscures",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2021,
+      "lore": "Yordle déprimée et son ombre",
+      "ultimate": "Déferlement d'Ombre",
+      "title": "Ombre du désespoir"
+    },
+    {
+      "id": "vi",
+      "name": "Vi",
+      "aliases": [
+        "Violet"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Piltover",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Ancienne voyou des bas-fonds devenue agente de la loi, aux énormes gantelets",
+      "ultimate": "Mise en demeure",
+      "title": "Pacifieuse de Piltover"
+    },
+    {
+      "id": "viego",
+      "name": "Viego",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Mort-vivant",
+      "origin": "Camavor",
+      "faction": "Îles obscures",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Aucune",
+      "damage": "Physiques",
+      "releaseYear": 2021,
+      "lore": "Roi déchu qui a provoqué la Ruine pour retrouver sa reine",
+      "ultimate": "Cœur brisé",
+      "title": "Roi déchu"
+    },
+    {
+      "id": "viktor",
+      "name": "Viktor",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Scientifique qui veut faire évoluer l'humanité par la machine",
+      "ultimate": "Tempête arcanique",
+      "title": "Héraut de l'arcane"
+    },
+    {
+      "id": "vladimir",
+      "name": "Vladimir",
+      "aliases": [
+        "Vlad"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Camavor",
+      "faction": [
+        "Noxus",
+        "Rose noire"
+      ],
+      "class": [
+        "Mage",
+        "Combattant"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Distance",
+      "resource": "Spéciale",
+      "damage": "Magiques",
+      "releaseYear": 2010,
+      "lore": "Mage du sang millénaire",
+      "ultimate": "Peste sanguine",
+      "title": "Saigneur pourpre"
+    },
+    {
+      "id": "volibear",
+      "name": "Volibear",
+      "aliases": [
+        "Voli"
+      ],
+      "gender": "Homme",
+      "species": "Esprit",
+      "origin": "Freljord",
+      "faction": "Freljord",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Demi-dieu ours de la tempête",
+      "ultimate": "Tempête incarnée",
+      "title": "Tempête impitoyable"
+    },
+    {
+      "id": "warwick",
+      "name": "Warwick",
+      "aliases": [
+        "Vander",
+        "WW"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Chimère"
+      ],
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2009,
+      "lore": "Chasseur des bas-fonds transformé en monstre par des expériences",
+      "ultimate": "Contrainte infinie",
+      "title": "Fureur déchaînée de Zaun"
+    },
+    {
+      "id": "wukong",
+      "name": "Wukong",
+      "aliases": [
+        "MonkeyKing",
+        "Monkey King",
+        "Roi singe"
+      ],
+      "gender": "Homme",
+      "species": "Vastaya",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": [
+        "Haut",
+        "Jungle"
+      ],
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Farceur au bâton qui se multiplie, disciple d'un maître épéiste",
+      "ultimate": "Cyclone",
+      "title": "Roi des singes"
+    },
+    {
+      "id": "xayah",
+      "name": "Xayah",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Vastaya",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2017,
+      "lore": "Rebelle aux plumes tranchantes, en couple avec un charmeur",
+      "ultimate": "Rafale de plumes",
+      "title": "Rebelle"
+    },
+    {
+      "id": "xerath",
+      "name": "Xerath",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Ascendant",
+      "origin": "Shurima",
+      "faction": "Shurima",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": [
+        "Milieu",
+        "Support"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2011,
+      "lore": "Ancien esclave devenu être d'énergie pure",
+      "ultimate": "Rite arcanique",
+      "title": "Mage suprême"
+    },
+    {
+      "id": "xin-zhao",
+      "name": "Xin Zhao",
+      "aliases": [
+        "Xin"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Demacia",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Jungle",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2010,
+      "lore": "Ancien gladiateur devenu garde du roi",
+      "ultimate": "Garde circulaire",
+      "title": "Sénéchal de Demacia"
+    },
+    {
+      "id": "yasuo",
+      "name": "Yasuo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Milieu",
+        "Bas"
+      ],
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2013,
+      "lore": "Épéiste du vent accusé d'un meurtre qu'il n'a pas commis",
+      "ultimate": "Dernier soupir",
+      "title": "Disgracié"
+    },
+    {
+      "id": "yone",
+      "name": "Yone",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": [
+        "Combattant",
+        "Assassin"
+      ],
+      "position": [
+        "Haut",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Spéciale",
+      "damage": "Physiques",
+      "releaseYear": 2020,
+      "lore": "Frère revenu d'entre les morts qui chasse les démons masqués",
+      "ultimate": "Destin scellé",
+      "title": "Inoublié"
+    },
+    {
+      "id": "yorick",
+      "name": "Yorick",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Îles obscures",
+      "faction": "Îles obscures",
+      "class": [
+        "Combattant",
+        "Tank"
+      ],
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2011,
+      "lore": "Fossoyeur et berger des âmes qui commande des goules",
+      "ultimate": "Élégie des Îles",
+      "title": "Berger des âmes"
+    },
+    {
+      "id": "yunara",
+      "name": "Yunara",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": "Ionia",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2025,
+      "lore": "Prêtresse dévouée qui protège les terres de son ordre",
+      "ultimate": "Transe",
+      "title": "Foi inébranlable"
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Animal",
+      "origin": "Bandle",
+      "faction": "Bandle",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2019,
+      "lore": "Chatte magique qui cherche sa maîtresse disparue",
+      "ultimate": "Chat-pitre final",
+      "title": "Gardienne du Grimoire"
+    },
+    {
+      "id": "zaahen",
+      "name": "Zaahen",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Darkin",
+      "origin": "Shurima",
+      "faction": "Darkin",
+      "class": "Combattant",
+      "position": "Haut",
+      "range": "Mêlée",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2025,
+      "lore": "Darkin qui refuse de se laisser corrompre",
+      "ultimate": "Libération inexorable",
+      "title": "Incorruptible"
+    },
+    {
+      "id": "zac",
+      "name": "Zac",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Golem",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": [
+        "Tank",
+        "Combattant"
+      ],
+      "position": [
+        "Haut",
+        "Jungle",
+        "Support"
+      ],
+      "range": "Mêlée",
+      "resource": "Santé",
+      "damage": "Magiques",
+      "releaseYear": 2013,
+      "lore": "Créature gélatineuse née d'une expérience chimique",
+      "ultimate": "Boing !",
+      "title": "Arme secrète"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Ionia",
+      "faction": [
+        "Ionia",
+        "Ordre de l'Ombre"
+      ],
+      "class": "Assassin",
+      "position": [
+        "Jungle",
+        "Milieu"
+      ],
+      "range": "Mêlée",
+      "resource": "Énergie",
+      "damage": "Physiques",
+      "releaseYear": 2012,
+      "lore": "Maître des ombres à la tête de son propre ordre d'assassins",
+      "ultimate": "Marque de la mort",
+      "title": "Maître des ombres"
+    },
+    {
+      "id": "zeri",
+      "name": "Zeri",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "origin": "Zaun",
+      "faction": "Zaun",
+      "class": "Tireur",
+      "position": "Bas",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Physiques",
+      "releaseYear": 2022,
+      "lore": "Jeune fille électrique qui se bat pour son quartier",
+      "ultimate": "Éruption électrique",
+      "title": "Étincelle de Zaun"
+    },
+    {
+      "id": "ziggs",
+      "name": "Ziggs",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Yordle",
+      "origin": "Bandle",
+      "faction": "Zaun",
+      "class": "Mage",
+      "position": [
+        "Milieu",
+        "Bas"
+      ],
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Yordle passionné d'explosifs",
+      "ultimate": "Méga bombe infernale",
+      "title": "Expert des Hexplosifs"
+    },
+    {
+      "id": "zilean",
+      "name": "Zilean",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "origin": "Icathia",
+      "faction": "Sans faction",
+      "class": [
+        "Support",
+        "Mage"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2009,
+      "lore": "Mage du temps hanté par la destruction de sa patrie",
+      "ultimate": "Retour temporel",
+      "title": "Gardien du Temps"
+    },
+    {
+      "id": "zoe",
+      "name": "Zoé",
+      "aliases": [
+        "Zoe"
+      ],
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Aspect"
+      ],
+      "origin": "Targon",
+      "faction": "Targon",
+      "class": "Mage",
+      "position": "Milieu",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2017,
+      "lore": "Enfant espiègle qui incarne l'Aspect du Crépuscule",
+      "ultimate": "Bond dimensionnel",
+      "title": "Manifestation du Crépuscule"
+    },
+    {
+      "id": "zyra",
+      "name": "Zyra",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Plante",
+      "origin": "Ixtal",
+      "faction": "Ixtal",
+      "class": [
+        "Mage",
+        "Support"
+      ],
+      "position": "Support",
+      "range": "Distance",
+      "resource": "Mana",
+      "damage": "Magiques",
+      "releaseYear": 2012,
+      "lore": "Plante meurtrière devenue humaine",
+      "ultimate": "Ronces étrangleuses",
+      "title": "Dame aux ronces"
+    }
+  ]
+}
