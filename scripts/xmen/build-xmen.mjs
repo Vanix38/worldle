@@ -150,6 +150,14 @@ function difficultyOf(id, count) {
 }
 
 const GENDER = { Male: "Homme", Female: "Femme" };
+// Genre choisi par Vanix quand le wiki n'en donne pas (entités, groupes, robots).
+const GENDER_OVERRIDES = {
+  morph: "Homme",
+  "force-phenix": "Aucun",
+  "l-adversaire": "Aucun",
+  sentinelles: "Aucun",
+  phalanx: "Aucun",
+};
 const split = (s) =>
   s
     .split("/")
@@ -198,7 +206,7 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     id,
     name,
     aliases: aliasList,
-    gender: GENDER[w.gender] ?? "Inconnu",
+    gender: GENDER_OVERRIDES[id] ?? GENDER[w.gender] ?? "Inconnu",
     species,
     camp: one(split(camp)),
     affiliation: one(split(affiliation)),
@@ -240,7 +248,7 @@ const fieldMapping = {
     header: "Genre",
     fonction: "Classique",
     columnWidth: "small",
-    description: "Homme, Femme ou Inconnu (entités, groupes, Morph), d'après le wiki Marvel.",
+    description: "Homme ou Femme d'après le wiki Marvel ; « Aucun » pour les entités, groupes et robots sans genre (Force Phénix, Sentinelles…).",
   },
   species: {
     header: "Espèce",
