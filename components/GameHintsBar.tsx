@@ -63,7 +63,7 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
     if (guessCount === 0) setExpanded({});
   }, [guessCount]);
 
-  if (hintTiers.length === 0) return null;
+  if (hintTiers.length === 0 && !imageSrc) return null;
 
   return (
     <div role="region" aria-label={stripAccents("Indices")}>

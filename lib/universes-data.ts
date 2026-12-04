@@ -1,5 +1,6 @@
 import type { Character, FieldMapping, SpecificSymbolEntry, UniverseData } from "@/types/game";
 import { stripAccents } from "@/lib/utils";
+import { CHARACTER_IMAGE_EXTENSIONS } from "@/lib/character-image";
 import fs from "fs";
 import path from "path";
 
@@ -75,6 +76,21 @@ function detectImageInDir(dir: string, baseName: string, universeId: string): st
     if (fs.existsSync(filePath)) return assetPath(`/universes/${universeId}/${baseName}.${ext}`);
   }
   return undefined;
+}
+
+/**
+ * Vrai si public/universes/<id>/characters/ contient au moins une image :
+ * la silhouette floutée est alors proposée comme dernier indice.
+ */
+function hasCharacterImages(universeId: string): boolean {
+  try {
+    const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
+    if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return false;
+    const exts = new Set<string>(CHARACTER_IMAGE_EXTENSIONS.map((e) => `.${e}`));
+    return fs.readdirSync(dir).some((f) => exts.has(path.extname(f).toLowerCase()));
+  } catch {
+    return false;
+  }
 }
 
 function detectBackgroundImage(universeId: string): string | undefined {
@@ -210,7 +226,9 @@ export function getUniverseData(universeId: string): UniverseData | null {
       characters,
       ...(fieldMapping && Object.keys(fieldMapping).length > 0 && { fieldMapping }),
       ...(hintInterval !== undefined && { hintInterval }),
-      ...(o.silhouetteHint === true && { silhouetteHint: true }),
+      // Silhouette floutée = toujours le dernier indice, pour tout univers qui a des images
+      // de persos (désactivable avec "silhouetteHint": false dans le JSON).
+      ...(o.silhouetteHint !== false && hasCharacterImages(data.id) && { silhouetteHint: true }),
       ...(backgroundImage && { backgroundImage }),
       schema: Array.isArray(o.schema) ? (o.schema as UniverseData["schema"]) : undefined,
       ...(specificSymbols.length > 0 && { specificSymbols }),

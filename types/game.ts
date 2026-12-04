@@ -142,8 +142,10 @@ export interface UniverseData {
    */
   hintInterval?: number;
   /**
-   * Ajoute un dernier indice visuel : l'image du perso, floutée, débloquée un palier
-   * après le dernier indice texte. Affiché seulement si le perso a une image.
+   * Dernier indice visuel : l'image du perso, floutée, débloquée un palier après le
+   * dernier indice texte (toujours en dernier). Activé automatiquement dès que
+   * public/universes/<id>/characters/ contient des images ; `false` pour le couper.
+   * Affiché seulement si le perso a une image.
    */
   silhouetteHint?: boolean;
   /** Set by server when public/universes/[id]/background.webp|.png|.jpg exists */
