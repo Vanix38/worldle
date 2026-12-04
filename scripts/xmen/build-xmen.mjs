@@ -7,6 +7,7 @@
  *  - wiki-apparitions.csv  : 1er épisode / nombre d'épisodes / genre, lus sur marvel.fandom.com
  *                            (sections « Appearing » des 95 pages d'épisodes, apparitions réelles seulement)
  *  - episodes.json         : clé d'épisode (A3.06 = 1992 S3E6, N1.05 = '97 S1E5) → titre
+ *  - roles.txt             : rôle dans la série (indice 2), écrit à la main, sans jamais le nom du perso
  *
  * Usage : node scripts/xmen/build-xmen.mjs
  */
@@ -130,6 +131,26 @@ const split = (s) =>
     .filter(Boolean);
 const one = (arr) => (arr.length === 1 ? arr[0] : arr);
 
+// --- Rôles (indice 2) -----------------------------------------------------------------------
+const roles = {};
+for (const line of fs.readFileSync(path.join(DIR, "roles.txt"), "utf8").split("\n")) {
+  if (!line.trim() || line.startsWith("#")) continue;
+  const [id, role] = line.split("|");
+  roles[id] = role.trim();
+}
+
+/** « Henry « Hank » McCoy » → « Henry McCoy », « Logan (James Howlett) » → « James Howlett » */
+function searchableRealName(realName) {
+  const paren = realName.match(/\(([^)]+)\)/);
+  if (paren) return paren[1].trim();
+  return realName.replace(/\s*«[^»]*»\s*/g, " ").replace(/\s+/g, " ").trim();
+}
+const norm = (s) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
 // --- Personnages ----------------------------------------------------------------------------
 const characters = [];
 for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("\n")) {
@@ -137,15 +158,20 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
   const [id, name, page, aliases, camp, affiliation, species, powerType, powers, realName, origin] = line.split("|");
   const w = wiki[page.replace(" (Earth-92131)", "")];
   if (!w) throw new Error(`Pas de données wiki pour ${id} (${page})`);
+  if (!roles[id]) throw new Error(`Pas de rôle pour ${id} (scripts/xmen/roles.txt)`);
+  const aliasList = aliases
+    ? aliases
+        .split(",")
+        .map((a) => a.trim())
+        .filter((a) => a && a !== name)
+    : [];
+  // Le vrai nom n'est plus un indice : il reste cherchable dans les alias.
+  const real = searchableRealName(realName);
+  if (real && ![name, ...aliasList].some((a) => norm(a) === norm(real))) aliasList.push(real);
   const c = {
     id,
     name,
-    aliases: aliases
-      ? aliases
-          .split(",")
-          .map((a) => a.trim())
-          .filter((a) => a && a !== name)
-      : [],
+    aliases: aliasList,
     gender: GENDER[w.gender] ?? "Inconnu",
     species,
     camp: one(split(camp)),
@@ -155,7 +181,7 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     firstAppearance: episodeLabel(w.first),
     status: "Vivant",
     powers,
-    realName,
+    role: roles[id],
     work: workLabel(w.first),
     importance: importanceOf(id, w.count),
     difficulty: difficultyOf(id, w.count),
@@ -233,11 +259,11 @@ const fieldMapping = {
     description: "Indice 1 : pouvoirs en détail.",
     hint: { prompt: "Pouvoirs", icon: "FaBolt", order: 1 },
   },
-  realName: {
-    header: "Vrai nom",
+  role: {
+    header: "Rôle",
     fonction: "Indice",
-    description: "Indice 2 : vrai nom / identité civile.",
-    hint: { prompt: "Vrai nom", icon: "FaIdCard", order: 2 },
+    description: "Indice 2 : rôle dans la série (métier, place dans son équipe, lien avec un autre perso), sans jamais son nom.",
+    hint: { prompt: "Rôle", icon: "FaUserTag", order: 2 },
   },
   work: {
     header: "Œuvre",
