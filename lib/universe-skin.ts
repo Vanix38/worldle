@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -16,6 +16,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "marvel-rivals": "mr",
   "dead-by-daylight": "db",
   invincible: "iv",
+  "league-of-legends": "lol",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -43,6 +44,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   mr: { searchPlaceholder: "Choisis un héros…", enterLabel: "Entrée" },
   db: { searchPlaceholder: "Qui rôde dans le brouillard ?", enterLabel: "Entrée" },
   iv: { searchPlaceholder: "Quel héros (ou vilain) ?", enterLabel: "Entrée" },
+  lol: { searchPlaceholder: "Quel champion cherches-tu ?", enterLabel: "Entrée" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {

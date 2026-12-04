@@ -177,7 +177,6 @@ const fieldMapping = {
   damage: {
     header: "Dégâts",
     fonction: "Classique",
-    columnWidth: "small",
     description: "Type de dégâts principal (adaptatif) : Physiques ou Magiques.",
   },
   releaseYear: {

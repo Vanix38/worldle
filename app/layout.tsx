@@ -3,6 +3,7 @@ import {
   Bangers,
   Bebas_Neue,
   Bungee,
+  Cinzel,
   Chakra_Petch,
   Inter,
   Luckiest_Guy,
@@ -41,6 +42,7 @@ const bungee = Bungee({ subsets: ["latin"], weight: "400", variable: "--font-bun
 const bebas = Bebas_Neue({ subsets: ["latin"], weight: "400", variable: "--font-bebas", display: "swap" });
 const teko = Teko({ subsets: ["latin"], weight: ["500", "600"], variable: "--font-teko", display: "swap" });
 const elite = Special_Elite({ subsets: ["latin"], weight: "400", variable: "--font-elite", display: "swap" });
+const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-cinzel", display: "swap" });
 const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
@@ -51,7 +53,7 @@ const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", v
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
