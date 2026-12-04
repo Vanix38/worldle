@@ -1493,6 +1493,121 @@ body {
   border-radius: 999px;
 }
 
+/* ---------- League of Legends : hextech, or et bleu nuit, coins biseautés ---------- */
+[data-skin="lol"] {
+  --acc: #c8aa6e;
+  --acc-ink: #010a13;
+  --acc-soft: rgba(200, 170, 110, 0.14);
+  --acc-link: #f0e6d2;
+}
+[data-skin="lol"] .wd-skin-bg {
+  background:
+    radial-gradient(900px 380px at 50% -8%, rgba(10, 200, 185, 0.16), transparent 70%),
+    radial-gradient(600px 300px at 90% 100%, rgba(200, 170, 110, 0.1), transparent 70%),
+    linear-gradient(180deg, #0a1428, #010a13);
+}
+[data-skin="lol"] .wd-title,
+[data-skin="lol"] .wd-modal-title {
+  font-family: var(--font-cinzel), serif;
+  font-weight: 700;
+  color: #f0e6d2;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+[data-skin="lol"] .wd-title {
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  background: linear-gradient(180deg, #f0e6d2 30%, #c8aa6e 75%, #785a28);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+[data-skin="lol"] .wd-panel {
+  border-radius: 0;
+  border: 1px solid #785a28;
+  background: linear-gradient(180deg, rgba(10, 20, 40, 0.94), rgba(1, 10, 19, 0.94));
+  box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.12);
+  clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+}
+[data-skin="lol"] .wd-cell {
+  border-radius: 0;
+  clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+}
+[data-skin="lol"] .wd-th {
+  font-family: var(--font-cinzel), serif;
+  font-weight: 600;
+  font-size: 0.66rem;
+  letter-spacing: 0.02em;
+  color: #c8aa6e;
+}
+[data-skin="lol"] .wd-av {
+  border: 2px solid #c8aa6e;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #010a13, 0 0 10px rgba(10, 200, 185, 0.35);
+}
+[data-skin="lol"] .wd-hint,
+[data-skin="lol"] .wd-hint-reveal {
+  border-radius: 0;
+  border-color: #785a28;
+}
+[data-skin="lol"] .wd-srch {
+  border: 1px solid #785a28;
+  border-radius: 0;
+  background: #010a13;
+  box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.15);
+}
+[data-skin="lol"] .wd-srch:focus-within {
+  border-color: #c8aa6e;
+  box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.35), 0 0 14px rgba(10, 200, 185, 0.25);
+}
+[data-skin="lol"] .wd-sug-box {
+  border: 1px solid #785a28;
+  border-radius: 0;
+  background: #0a1428;
+}
+[data-skin="lol"] .wd-modal {
+  border: 2px solid #785a28;
+  border-radius: 0;
+  background: linear-gradient(180deg, #0a1428, #010a13);
+  clip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 18px 100%, 0 calc(100% - 18px), 0 18px);
+}
+[data-skin="lol"] .wd-modal-icon {
+  border: 1px solid #c8aa6e;
+  border-radius: 0;
+  background: rgba(10, 200, 185, 0.12);
+  color: #0ac8b9;
+  transform: rotate(45deg);
+}
+[data-skin="lol"] .wd-modal-icon > * {
+  transform: rotate(-45deg);
+}
+[data-skin="lol"] .wd-reveal {
+  border: 2px solid #c8aa6e;
+  border-radius: 0;
+  box-shadow: 0 0 18px rgba(10, 200, 185, 0.3);
+}
+[data-skin="lol"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-cinzel), serif;
+}
+[data-skin="lol"] .wd-btn {
+  border: 1px solid #c8aa6e;
+  border-radius: 0;
+  background: linear-gradient(180deg, #1e2328, #0a1428);
+  color: #f0e6d2;
+  font-family: var(--font-cinzel), serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="lol"] .wd-btn:hover {
+  border-color: #f0e6d2;
+  box-shadow: 0 0 12px rgba(10, 200, 185, 0.35);
+}
+[data-skin="lol"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
 /* ---------- Mobile ---------- */
 /* Les barres avec marges latérales (rouleaux, biseau) ne doivent pas déborder. */
 [data-skin="op"] .wd-search-wrap,
