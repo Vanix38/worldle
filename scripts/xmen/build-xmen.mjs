@@ -131,6 +131,10 @@ const FACILE = new Set(
 const MOYEN = new Set(
   "havok polaris madelyne-pryor omega-red lilandra bastion lady-deathstrike le-hurleur moira-mactaggert robert-kelly gyrich bolivar-trask graydon-creed master-mold mojo spiral magik daredevil crane-rouge exodus callisto dazzler deathbird gladiator roi-d-ombre sebastian-shaw multiple-man strong-guy proteus nimrod juggernaut miss-marvel la-guepe giant-man hercule ronan rama-tut phalanx avalanche pyro blob crapaud cameron-hodge felina corsaire valerie-cooper".split(" "),
 );
+// Persos peu présents dans la série mais connus des fans (comics, films, X-Men '97) : Difficile au lieu d'Impossible.
+const DIFFICILE = new Set(
+  "le-cerveau samourai-d-argent vulcain black-tom aurora vega baron-zemo general-ross scarlet-spider william-stryker warlock mere-askani homme-pourpre maitre-de-l-evolution donald-pierce caliban garrison-kane harfang puck shaman vindicator siryn rocket husk etoile-noire danger shanna".split(" "),
+);
 function importanceOf(id, count) {
   if (PRINCIPAL.has(id)) return "Principal";
   if (count >= 10) return "Récurrent";
@@ -141,7 +145,7 @@ function difficultyOf(id, count) {
   if (TRES_FACILE.has(id)) return "Très facile";
   if (FACILE.has(id)) return "Facile";
   if (MOYEN.has(id) || count >= 6) return "Moyen";
-  if (count >= 3) return "Difficile";
+  if (DIFFICILE.has(id) || count >= 3) return "Difficile";
   return "Impossible";
 }
 
