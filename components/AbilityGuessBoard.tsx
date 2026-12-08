@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { FaFlag, FaRedo } from "react-icons/fa";
+import { useEffect, useMemo, useState } from "react";
+import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { ABILITY_KEYS, abilityImageSrc, abilitySlotLabel, type AbilityData } from "@/types/abilities";
@@ -13,6 +13,8 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
+import { DailyModeBar, NextGameButton } from "@/components/DailyModeBar";
+import { useDailyGame } from "@/hooks/useDailyGame";
 
 /**
  * Flou (px, sur l'icône affichée) selon le nombre de mauvaises réponses ;
@@ -37,26 +39,7 @@ interface AbilityGameState {
   bonusGuess?: string;
 }
 
-function loadState(universeId: string): AbilityGameState | null {
-  try {
-    const all = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") as Record<string, AbilityGameState>;
-    return all[universeId] ?? null;
-  } catch {
-    return null;
-  }
-}
-
-function saveState(universeId: string, state: AbilityGameState) {
-  try {
-    const all = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") as Record<string, AbilityGameState>;
-    all[universeId] = state;
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-  } catch {
-    // stockage indisponible : partie non sauvegardée
-  }
-}
-
-const pick = <T,>(list: T[]): T => list[Math.floor(Math.random() * list.length)];
+const pick = <T,>(list: T[], rand: () => number = Math.random): T => list[Math.floor(rand() * list.length)];
 
 interface AbilityGuessBoardProps {
   universeId: string;
@@ -67,45 +50,37 @@ interface AbilityGuessBoardProps {
 export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuessBoardProps) {
   const { characters } = useUniverseData();
   const { playableCharacters, hydrated } = useSpoilerProgress();
-  const [state, setState] = useState<AbilityGameState | null>(null);
-  const [victoryDismissed, setVictoryDismissed] = useState(false);
+  // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
+  const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (abilities[c.id]?.length ?? 0) > 0),
     [playableCharacters, abilities]
   );
 
-  const newGame = useCallback(
-    (previousId?: string) => {
-      if (candidates.length === 0) return;
-      const pool = candidates.length > 1 ? candidates.filter((c) => c.id !== previousId) : candidates;
-      const target = pick(pool);
-      const next: AbilityGameState = {
-        targetId: target.id,
-        abilityKey: pick(abilities[target.id]).key,
-        rotation: pick(ROTATIONS),
-        guessIds: [],
-        won: false,
-        gaveUp: false,
-      };
-      setState(next);
-      setVictoryDismissed(false);
-      saveState(universeId, next);
-    },
-    [candidates, abilities, universeId]
-  );
+  const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
+  const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
+  const { state, update, newGame, daily } = useDailyGame<AbilityGameState>({
+    kind: "competence",
+    themeId: universeId,
+    storageKey: STORAGE_KEY,
+    ready: hydrated,
+    rankingIds,
+    candidateIds,
+    create: (targetId, rand) => ({
+      targetId,
+      abilityKey: pick(abilities[targetId], rand).key,
+      rotation: pick(ROTATIONS, rand),
+      guessIds: [],
+      won: false,
+      gaveUp: false,
+    }),
+    isValid: (s) => Boolean(abilities[s.targetId]?.some((a) => a.key === s.abilityKey)),
+    isFinished: (s) => s.won || s.gaveUp,
+    isWon: (s) => s.won,
+  });
 
-  useEffect(() => {
-    if (!hydrated || state) return;
-    const saved = loadState(universeId);
-    if (
-      saved &&
-      candidates.some((c) => c.id === saved.targetId) &&
-      abilities[saved.targetId]?.some((a) => a.key === saved.abilityKey)
-    )
-      setState(saved);
-    else newGame();
-  }, [hydrated, state, universeId, candidates, abilities, newGame]);
+  useEffect(() => setVictoryDismissed(true), [daily?.mode]);
 
   const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
   const target = state ? byId.get(state.targetId) : undefined;
@@ -126,22 +101,21 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
       guessIds: [character.id, ...state.guessIds],
       won: character.id === state.targetId,
     };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
+    if (next.won) setVictoryDismissed(false);
   };
 
   const handleBonus = (key: string) => {
     if (!state || !bonusPending) return;
     const next = { ...state, bonusGuess: key };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
+    setVictoryDismissed(false);
   };
 
   const handleGiveUp = () => {
     if (!state || finished) return;
     const next = { ...state, gaveUp: true };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
   };
 
   if (!state || !target || !ability) {
@@ -156,6 +130,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
 
   return (
     <div className="flex flex-col items-center gap-5">
+      <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
         {stripAccents("À quel champion appartient cette compétence ? Chaque erreur rend l'icône plus nette.")}
       </p>
@@ -239,12 +214,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
               <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>
             </>
           )}
-          <Button type="button" variant="primary" onClick={() => newGame(target.id)}>
-            <span className="inline-flex items-center gap-2">
-              <FaRedo className="h-3.5 w-3.5" aria-hidden />
-              {stripAccents("Nouvelle partie")}
-            </span>
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       ) : (
         <div className="flex w-full max-w-xl flex-col items-center gap-3">
@@ -306,9 +276,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
             )}
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>
-          <Button type="button" variant="primary" className="w-full" onClick={() => newGame(target.id)}>
-            {stripAccents("Nouvelle partie")}
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>

@@ -160,6 +160,8 @@ export interface GameState {
   targetId: string;
   guesses: string[];
   won: boolean;
+  /** Abandonnée (défi du jour : la réponse reste affichée jusqu'au lendemain). */
+  gaveUp?: boolean;
 }
 
 /**

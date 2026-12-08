@@ -300,16 +300,25 @@ export function persistedFromSelection(
 
 export function clearGameStorageForUniverse(universeId: string): void {
   if (typeof window === "undefined") return;
-  const keys = ["worlddle-game"];
-  for (const key of keys) {
-    try {
-      const raw = localStorage.getItem(key);
-      if (!raw) continue;
-      const parsed = JSON.parse(raw) as { universeId?: string };
-      if (parsed.universeId === universeId) localStorage.removeItem(key);
-    } catch {
-      // ignore
+  try {
+    // Ancien format (une seule partie, tous univers confondus).
+    const legacy = localStorage.getItem("worlddle-game");
+    if (legacy && (JSON.parse(legacy) as { universeId?: string }).universeId === universeId) {
+      localStorage.removeItem("worlddle-game");
     }
+  } catch {
+    // ignore
+  }
+  // Partie infinie de cet univers (le défi du jour, lui, est gardé).
+  try {
+    const key = "worlddle-game-v2";
+    const all = JSON.parse(localStorage.getItem(key) || "{}") as Record<string, unknown>;
+    if (universeId in all) {
+      delete all[universeId];
+      localStorage.setItem(key, JSON.stringify(all));
+    }
+  } catch {
+    // ignore
   }
 }
 

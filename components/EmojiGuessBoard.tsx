@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { FaFlag, FaRedo } from "react-icons/fa";
+import { useEffect, useMemo, useState } from "react";
+import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
@@ -13,6 +13,8 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
+import { DailyModeBar, NextGameButton } from "@/components/DailyModeBar";
+import { useDailyGame } from "@/hooks/useDailyGame";
 
 const STORAGE_KEY = "worlddle-emoji";
 
@@ -21,25 +23,6 @@ interface EmojiGameState {
   guessIds: string[];
   won: boolean;
   gaveUp: boolean;
-}
-
-function loadState(universeId: string): EmojiGameState | null {
-  try {
-    const all = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") as Record<string, EmojiGameState>;
-    return all[universeId] ?? null;
-  } catch {
-    return null;
-  }
-}
-
-function saveState(universeId: string, state: EmojiGameState) {
-  try {
-    const all = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") as Record<string, EmojiGameState>;
-    all[universeId] = state;
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-  } catch {
-    // stockage indisponible : partie non sauvegardée
-  }
 }
 
 /** Un emoji de plus à chaque mauvaise réponse, jusqu'à tous (4). */
@@ -84,38 +67,30 @@ interface EmojiGuessBoardProps {
 export function EmojiGuessBoard({ universeId, emojis, modes }: EmojiGuessBoardProps) {
   const { characters } = useUniverseData();
   const { playableCharacters, hydrated } = useSpoilerProgress();
-  const [state, setState] = useState<EmojiGameState | null>(null);
-  const [victoryDismissed, setVictoryDismissed] = useState(false);
+  // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
+  const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (emojis[c.id]?.length ?? 0) > 0),
     [playableCharacters, emojis]
   );
 
-  const newGame = useCallback(
-    (previousId?: string) => {
-      if (candidates.length === 0) return;
-      const pool = candidates.length > 1 ? candidates.filter((c) => c.id !== previousId) : candidates;
-      const target = pool[Math.floor(Math.random() * pool.length)];
-      const next: EmojiGameState = {
-        targetId: target.id,
-        guessIds: [],
-        won: false,
-        gaveUp: false,
-      };
-      setState(next);
-      setVictoryDismissed(false);
-      saveState(universeId, next);
-    },
-    [candidates, universeId]
-  );
+  const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
+  const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
+  const { state, update, newGame, daily } = useDailyGame<EmojiGameState>({
+    kind: "emoji",
+    themeId: universeId,
+    storageKey: STORAGE_KEY,
+    ready: hydrated,
+    rankingIds,
+    candidateIds,
+    create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
+    isValid: (s) => Boolean(emojis[s.targetId]),
+    isFinished: (s) => s.won || s.gaveUp,
+    isWon: (s) => s.won,
+  });
 
-  useEffect(() => {
-    if (!hydrated || state) return;
-    const saved = loadState(universeId);
-    if (saved && emojis[saved.targetId] && candidates.some((c) => c.id === saved.targetId)) setState(saved);
-    else newGame();
-  }, [hydrated, state, universeId, candidates, emojis, newGame]);
+  useEffect(() => setVictoryDismissed(true), [daily?.mode]);
 
   const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
   const target = state ? byId.get(state.targetId) : undefined;
@@ -133,15 +108,14 @@ export function EmojiGuessBoard({ universeId, emojis, modes }: EmojiGuessBoardPr
       guessIds: [character.id, ...state.guessIds],
       won: character.id === state.targetId,
     };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
+    if (next.won) setVictoryDismissed(false);
   };
 
   const handleGiveUp = () => {
     if (!state || finished) return;
     const next = { ...state, gaveUp: true };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
   };
 
   if (!state || !target) {
@@ -155,6 +129,7 @@ export function EmojiGuessBoard({ universeId, emojis, modes }: EmojiGuessBoardPr
 
   return (
     <div className="flex flex-col items-center gap-5">
+      <DailyModeBar daily={daily} />
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
         <span>
           {stripAccents("Essais :")} <strong className="text-white">{state.guessIds.length}</strong>
@@ -197,12 +172,7 @@ export function EmojiGuessBoard({ universeId, emojis, modes }: EmojiGuessBoardPr
             {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
             <strong className="text-white">{stripAccents(target.name)}</strong>
           </p>
-          <Button type="button" variant="primary" onClick={() => newGame(target.id)}>
-            <span className="inline-flex items-center gap-2">
-              <FaRedo className="h-3.5 w-3.5" aria-hidden />
-              {stripAccents("Nouvelle partie")}
-            </span>
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       ) : (
         <div className="flex w-full max-w-xl flex-col items-center gap-3">
@@ -256,9 +226,7 @@ export function EmojiGuessBoard({ universeId, emojis, modes }: EmojiGuessBoardPr
               `Tu as trouvé ${target.name} en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
             )}
           </p>
-          <Button type="button" variant="primary" className="w-full" onClick={() => newGame(target.id)}>
-            {stripAccents("Nouvelle partie")}
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>
