@@ -84,6 +84,62 @@ function shuffledOrder(count: number): number[] {
 
 const isSolved = (order: number[]) => order.every((p, i) => p === i);
 
+/**
+ * Blocs : deux cases voisines sont dans le même bloc quand leurs pièces sont voisines
+ * dans le même sens sur l'image d'origine (déjà « collées »). Renvoie le n° de bloc de chaque case.
+ */
+export function computeGroups(order: number[], size: number): number[] {
+  const parent = order.map((_, i) => i);
+  const find = (i: number): number => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+  const join = (a: number, b: number) => {
+    parent[find(a)] = find(b);
+  };
+  for (let cell = 0; cell < order.length; cell++) {
+    const piece = order[cell];
+    // voisin de droite
+    if (cell % size < size - 1 && piece % size < size - 1 && order[cell + 1] === piece + 1) join(cell, cell + 1);
+    // voisin du dessous
+    if (cell + size < order.length && order[cell + size] === piece + size) join(cell, cell + size);
+  }
+  return order.map((_, i) => find(i));
+}
+
+/**
+ * Déplace le bloc qui contient `from` pour que cette case arrive sur `to`. Les pièces de la
+ * zone d'arrivée glissent dans les cases libérées par le bloc. Renvoie null si le bloc sort
+ * de la grille ou recouvrirait une pièce déjà bien placée.
+ */
+export function moveGroup(order: number[], size: number, from: number, to: number): number[] | null {
+  const groups = computeGroups(order, size);
+  const cells = order.map((_, i) => i).filter((i) => groups[i] === groups[from]);
+  const dr = Math.floor(to / size) - Math.floor(from / size);
+  const dc = (to % size) - (from % size);
+  const delta = dr * size + dc;
+  const targets: number[] = [];
+  for (const c of cells) {
+    const r = Math.floor(c / size) + dr;
+    const col = (c % size) + dc;
+    if (r < 0 || r >= size || col < 0 || col >= size) return null;
+    targets.push(r * size + col);
+  }
+  const inGroup = new Set(cells);
+  const inTarget = new Set(targets);
+  // Une pièce bien placée reste verrouillée.
+  if (targets.some((t) => !inGroup.has(t) && order[t] === t)) return null;
+  const next = [...order];
+  cells.forEach((c, k) => {
+    next[targets[k]] = order[c];
+  });
+  // Chaque pièce chassée recule du même décalage jusqu'à tomber sur une case libérée.
+  for (const t of targets) {
+    if (inGroup.has(t)) continue;
+    let dest = t - delta;
+    while (inTarget.has(dest)) dest -= delta;
+    next[dest] = order[t];
+  }
+  return next;
+}
+
 interface PuzzleBoardProps {
   universeId: string;
   splashes: SplashData["characters"];
@@ -94,8 +150,16 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
   const { characters } = useUniverseData();
   const { playableCharacters, hydrated } = useSpoilerProgress();
   const [state, setState] = useState<PuzzleGameState | null>(null);
-  /** Case sélectionnée (1er clic), en attente du 2e clic pour l'échange. */
+  /** Case touchée en 1er (son bloc est sélectionné), en attente de la case d'arrivée. */
   const [selected, setSelected] = useState<number | null>(null);
+  /** Message bref quand un bloc ne peut pas aller là. */
+  const [notice, setNotice] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!notice) return;
+    const t = setTimeout(() => setNotice(null), 1800);
+    return () => clearTimeout(t);
+  }, [notice]);
   const [victoryDismissed, setVictoryDismissed] = useState(false);
 
   const candidates = useMemo(
@@ -167,6 +231,8 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
   const placed = state.order.filter((p, i) => p === i).length;
   const total = size * size;
   const imageSrc = splashImageSrc(universeId, target.id, skin.num);
+  const groups = computeGroups(state.order, size);
+  const selectedGroup = selected !== null ? groups[selected] : null;
 
   const handleTile = (cell: number) => {
     if (finished) return;
@@ -176,13 +242,18 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
       setSelected(cell);
       return;
     }
-    if (selected === cell) {
+    // Toucher le bloc sélectionné le désélectionne.
+    if (groups[cell] === groups[selected]) {
       setSelected(null);
       return;
     }
-    const order = [...state.order];
-    [order[selected], order[cell]] = [order[cell], order[selected]];
+    const order = moveGroup(state.order, size, selected, cell);
+    if (!order) {
+      setNotice("Le bloc ne rentre pas à cet endroit");
+      return;
+    }
     setSelected(null);
+    setNotice(null);
     update({ ...state, order, moves: state.moves + 1, solved: isSolved(order) });
   };
 
@@ -208,7 +279,7 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
     <div className="flex flex-col items-center gap-5">
       <p className="max-w-md text-center text-sm text-gray-300">
         {stripAccents(
-          "Reconstitue le splash art : touche une pièce puis une autre pour les échanger. Bonus : devine le champion avant la fin !"
+          "Reconstitue le splash art : touche une pièce puis l'endroit où la poser. Les pièces bien collées forment un bloc qui se déplace d'un coup. Bonus : devine le champion avant la fin !"
         )}
       </p>
 
@@ -250,9 +321,7 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
       </div>
 
       <div
-        className={`grid aspect-[1215/717] w-full max-w-xl overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 transition-[gap] duration-500 ${
-          finished ? "gap-0" : "gap-[2px]"
-        }`}
+        className="grid aspect-[1215/717] w-full max-w-xl overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50"
         style={{ gridTemplateColumns: `repeat(${size}, 1fr)`, gridTemplateRows: `repeat(${size}, 1fr)` }}
         role={finished ? "img" : "group"}
         aria-label={stripAccents(finished ? `${skin.name}, ${target.name}` : "Pièces du puzzle")}
@@ -261,7 +330,28 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
           const row = Math.floor(piece / size);
           const col = piece % size;
           const correct = piece === cell;
-          const isSelected = selected === cell;
+          const isSelected = selectedGroup !== null && groups[cell] === selectedGroup;
+          // Bords : trait sombre là où la case voisine n'est pas dans le même bloc (couleur
+          // d'accent autour du bloc sélectionné). Rien quand le puzzle est fini.
+          const edge = (neighbor: number | null) => neighbor === null || groups[neighbor] !== groups[cell];
+          const r = Math.floor(cell / size);
+          const c = cell % size;
+          const edges = {
+            top: edge(r > 0 ? cell - size : null),
+            bottom: edge(r < size - 1 ? cell + size : null),
+            left: edge(c > 0 ? cell - 1 : null),
+            right: edge(c < size - 1 ? cell + 1 : null),
+          };
+          const w = isSelected ? 3 : 1;
+          const color = isSelected ? "var(--acc-link,#a99bff)" : "rgba(0,0,0,0.85)";
+          const shadows = finished
+            ? []
+            : [
+                edges.top && `inset 0 ${w}px 0 ${color}`,
+                edges.bottom && `inset 0 -${w}px 0 ${color}`,
+                edges.left && `inset ${w}px 0 0 ${color}`,
+                edges.right && `inset -${w}px 0 0 ${color}`,
+              ].filter(Boolean);
           return (
             <button
               key={cell}
@@ -269,21 +359,28 @@ export function PuzzleBoard({ universeId, splashes, modes }: PuzzleBoardProps) {
               disabled={finished || correct}
               onClick={() => handleTile(cell)}
               aria-label={stripAccents(
-                `Case ${Math.floor(cell / size) + 1}-${(cell % size) + 1}${correct ? ", bien placée" : ""}`
+                `Case ${r + 1}-${c + 1}${correct ? ", bien placée" : ""}`
               )}
               aria-pressed={isSelected}
               className={`relative min-h-0 min-w-0 touch-manipulation select-none bg-no-repeat transition duration-150 focus:outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-white disabled:cursor-default ${
-                isSelected ? "z-10 scale-[0.92] ring-[3px] ring-[var(--acc-link,#a99bff)] brightness-110" : ""
+                isSelected ? "brightness-125" : ""
               } ${!finished && !correct && !isSelected ? "hover:brightness-110" : ""}`}
               style={{
                 backgroundImage: `url(${imageSrc})`,
                 backgroundSize: `${size * 100}% ${size * 100}%`,
                 backgroundPosition: `${(col / (size - 1)) * 100}% ${(row / (size - 1)) * 100}%`,
+                boxShadow: shadows.length ? shadows.join(", ") : undefined,
               }}
             />
           );
         })}
       </div>
+
+      {notice ? (
+        <p role="status" className="-mt-3 text-center text-sm font-semibold text-amber-300">
+          {stripAccents(notice)}
+        </p>
+      ) : null}
 
       {championFound || finished ? (
         <div className="flex w-full max-w-xl flex-col items-center gap-1">
