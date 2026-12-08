@@ -1,5 +1,5 @@
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
-import { getUniverses } from "@/lib/universes-data";
+import { getUniverseEntryHref, getUniverses } from "@/lib/universes-data";
 import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
 
@@ -25,7 +25,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
       kind: "dle",
       id: u.id,
       name: u.name,
-      href: `/game/${u.id}/setup`,
+      href: getUniverseEntryHref(u),
       themes: [u.id],
     })),
   flou: () =>

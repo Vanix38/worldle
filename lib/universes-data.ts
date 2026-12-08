@@ -3,6 +3,7 @@ import { stripAccents } from "@/lib/utils";
 import { CHARACTER_IMAGE_EXTENSIONS } from "@/lib/character-image";
 import fs from "fs";
 import path from "path";
+import { universeNeedsSetup } from "@/lib/spoiler-progress";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 const PUBLIC_UNIVERSES_DIR = path.join(process.cwd(), "public", "universes");
@@ -176,6 +177,13 @@ export interface UniverseListItem {
   blurMode?: boolean;
   /** Mode « Citation » activé (fichier data/quotes/<id>.json avec au moins une citation). */
   quoteMode?: boolean;
+  /** Écran de setup (progression et/ou difficulté) avant de jouer. */
+  needsSetup?: boolean;
+}
+
+/** Lien d'entrée du mode dle : le setup seulement si l'univers en a un, sinon le jeu directement. */
+export function getUniverseEntryHref(u: Pick<UniverseListItem, "id" | "needsSetup">): string {
+  return u.needsSetup ? `/game/${u.id}/setup` : `/game/${u.id}`;
 }
 
 /**
@@ -211,6 +219,7 @@ export function getUniverses(): UniverseListItem[] {
             item.blurMode = true;
           }
           if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
+          if (universeNeedsSetup(data as unknown as UniverseData)) item.needsSetup = true;
           result.push(item);
         }
       } catch {
