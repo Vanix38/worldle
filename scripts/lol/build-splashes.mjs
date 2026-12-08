@@ -12,7 +12,7 @@
  *
  * Écrit :
  *   data/splashes/league-of-legends.json  ({ source, characters: { <id>: [{ num, name }] } })
- *   public/universes/league-of-legends/splashes/<id>-<num>.webp  (960 px de large, webp q50, ~33 Ko)
+ *   public/universes/league-of-legends/splashes/<id>-<num>.webp  (960 px de large, webp q30, ~24 Ko)
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -20,7 +20,7 @@ import sharp from "sharp";
 
 const UNIVERSE = "league-of-legends";
 const WIDTH = 960;
-const QUALITY = 50;
+const QUALITY = 30;
 /** Nom affiché pour l'apparence par défaut (« default » dans Data Dragon). */
 const DEFAULT_SKIN = "Apparence de base";
 
