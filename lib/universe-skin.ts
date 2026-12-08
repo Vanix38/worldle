@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "bc";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -20,6 +20,8 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "attack-on-titan": "aot",
   "my-hero-academia": "mha",
   "demon-slayer": "ds",
+  "clair-obscur": "co",
+  "elden-ring": "er",
   "black-clover": "bc",
 };
 
@@ -52,6 +54,8 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   aot: { searchPlaceholder: "Qui se cache derrière les Murs ?", enterLabel: "Entrée", deco: "進撃" },
   mha: { searchPlaceholder: "Quel héros (ou vilain) cherches-tu ?", enterLabel: "Plus Ultra !" },
   ds: { searchPlaceholder: "Pourfendeur ou démon ?", enterLabel: "Entrée", deco: "滅" },
+  co: { searchPlaceholder: "Expéditionnaire ou Nevron ?", enterLabel: "Peindre", deco: "33" },
+  er: { searchPlaceholder: "Qui croises-tu dans l'Entre-terre ?", enterLabel: "Entrée", deco: "✦" },
   bc: { searchPlaceholder: "Quel mage cherches-tu ?", enterLabel: "Entrée", deco: "♣" },
 };
 

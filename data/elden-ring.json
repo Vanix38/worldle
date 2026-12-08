@@ -1,0 +1,4723 @@
+{
+  "id": "elden-ring",
+  "name": "Elden Ring",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (créatures, dragons, entités)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ, Boss, ou PNJ et boss (PNJ qu'on peut aussi affronter : Rennala, Millicent, Patches…)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Démidieu, Numen, Réprouvé, Dragon, Géant, Albinaurique, Semi-humain, Kérastien, Les Doigts… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Table ronde, Lignée dorée, Famille royale de Caria, Manoir du volcan, Doigts sanglants, Fidèles de Miquella… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Région",
+      "fonction": "Multivalue",
+      "description": "Régions où on le croise. Orange si une région est commune."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Magie, Incantations, Feu, Foudre, Givre, Saignement, Putréfaction, Sacré, Gravité, Folie, Mort, Sommeil… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "work": {
+      "header": "Œuvre",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": [
+        "Jeu de base",
+        "Shadow of the Erdtree"
+      ],
+      "description": "Jeu de base ou DLC Shadow of the Erdtree (d'après la 1ʳᵉ rencontre)."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Jeu de base": {
+          "Surface": [
+            "Nécrolimbe",
+            "Péninsule larmoyante",
+            "Bastion de la Table ronde",
+            "Liurnia, contrée lacustre",
+            "Caelid",
+            "Plateau Altus",
+            "Mont Gelmir",
+            "Leyndell, capitale royale",
+            "Cimes des Géants",
+            "Champs enneigés consacrés",
+            "Arbre-Sacré de Miquella",
+            "Ruines de Farum Azula",
+            "Leyndell, capitale des cendres"
+          ],
+          "Souterrains": [
+            "La Siofra et Nokron",
+            "L'Ainsel et Nokstella",
+            "Lac putréfié",
+            "Profondeurs de Fonderacine",
+            "Palais Mohgwyn"
+          ]
+        },
+        "Shadow of the Erdtree": [
+          "Plaine sépulcrale",
+          "Altus occulte",
+          "Château noir",
+          "Ruines antiques de Rauh",
+          "Côte céruléenne",
+          "Pic déchiqueté",
+          "Bois abyssaux",
+          "Enir-Ilim"
+        ]
+      },
+      "nonChronologicalGroups": [
+        "Souterrains"
+      ],
+      "description": "Région où on le croise pour la première fois, dans l'ordre habituel de progression (flèche avant/après). Les souterrains sont hors chronologie."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet ou souvenir lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "work": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.956
+  },
+  "characters": [
+    {
+      "id": "adan-le-voleur-du-feu",
+      "name": "Adan le Voleur du feu",
+      "aliases": [
+        "Adan",
+        "Adan, Thief of Fire"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Voleur prisonnier d'un geôle",
+      "place": "Geôle éternelle du scélérat",
+      "item": "Flamme du dieu cruel",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "adula-dragon-de-pierre-d-eclat",
+      "name": "Adula, dragon de pierre d'éclat",
+      "aliases": [
+        "Adula",
+        "Glintstone Dragon Adula"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Dragon d'une cathédrale",
+      "place": "Les Trois sœurs",
+      "item": "Cœur de dragon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "agheel-le-dragon-volant",
+      "name": "Agheel le dragon volant",
+      "aliases": [
+        "Agheel",
+        "Flying Dragon Agheel"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Dragon de lac",
+      "place": "Ruines calcinées par un dragon",
+      "item": "Cœur de dragon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "alberich-le-railleur",
+      "name": "Alberich le Railleur",
+      "aliases": [
+        "Alberich",
+        "Mad Tongue Alberich"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Envahisseur qui chasse les aînés",
+      "place": "Catacombes de Leyndell",
+      "item": "Langue de raillerie",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "alecto-meneuse-des-couteaux-noirs",
+      "name": "Alecto, meneuse des Couteaux noirs",
+      "aliases": [
+        "Alecto",
+        "Alecto, Black Knife Ringleader"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Numen"
+      ],
+      "affiliation": [
+        "Couteaux noirs"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Meneuse d'assassins",
+      "place": "Geôle éternelle de la meneuse des Couteaux noirs",
+      "item": "Tiche des Couteaux noirs",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "alexander-le-guerrier-jarre",
+      "name": "Alexander le Guerrier-jarre",
+      "aliases": [
+        "Alexander",
+        "Iron Fist Alexander",
+        "Alexander, Warrior Jar"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Jarre vivante"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "Caelid",
+        "Mont Gelmir",
+        "Ruines de Farum Azula"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Guerrier-jarre en quête de force",
+      "place": "Valorage",
+      "item": "Ses entrailles, après un dernier duel",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "anastasia-la-devoreuse-de-sans-eclat",
+      "name": "Anastasia la Dévoreuse de Sans-éclat",
+      "aliases": [
+        "Anastasia",
+        "Anastasia, Tarnished-Eater"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Caelid",
+        "Mont Gelmir",
+        "Champs enneigés consacrés"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Envahisseuse cannibale",
+      "place": "Caelid",
+      "item": "Couteau de boucher",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "anna-epeiste-nocturne",
+      "name": "Anna, épéiste nocturne",
+      "aliases": [
+        "Anna",
+        "Swordhand of Night Anna"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Épéistes nocturnes"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Envahisseuse",
+      "place": "Tour de Rabbath",
+      "item": "Griffes de la nuit",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ansbach-le-chevalier-de-sang-pur",
+      "name": "Ansbach, le chevalier de sang pur",
+      "aliases": [
+        "Ansbach",
+        "Sir Ansbach"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Dynastie Mohgwyn"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Château noir"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Ancien serviteur de Mohg",
+      "place": "Croisée des trois chemins",
+      "item": "Lame d'Ansbach",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "astel-le-rejeton-du-vide",
+      "name": "Astel le Rejeton du vide",
+      "aliases": [
+        "Astel",
+        "Astel, Naturalborn of the Void"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Étoile"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "L'Ainsel et Nokstella"
+      ],
+      "combat": [
+        "Magie",
+        "Gravité"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "L'Ainsel et Nokstella",
+      "role": "Créature venue du cosmos",
+      "place": "Grand cloître",
+      "item": "Souvenir du Rejeton",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "aureliette",
+      "name": "Aureliette",
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Esprit"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Méduse spirituelle bavarde",
+      "place": "Ruines de l'observatoire céleste",
+      "item": "Cendres de méduse spirituelle",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "azur-le-sorcier-originel",
+      "name": "Azur le Sorcier originel",
+      "aliases": [
+        "Azur",
+        "Primeval Sorcerer Azur"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Sorcier pétrifié par le cosmos",
+      "place": "Mont Gelmir",
+      "item": "Bâton d'un sorcier originel",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bayle-l-effroyable",
+      "name": "Bayle l'Effroyable",
+      "aliases": [
+        "Bayle",
+        "Bayle the Dread"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Dragons"
+      ],
+      "region": [
+        "Pic déchiqueté"
+      ],
+      "combat": [
+        "Foudre",
+        "Feu"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Pic déchiqueté",
+      "role": "Dragon rival de Placidusax",
+      "place": "Pic déchiqueté",
+      "item": "Le cœur d'un dragon rival",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "blaidd-le-semi-loup",
+      "name": "Blaidd le Semi-loup",
+      "aliases": [
+        "Blaidd",
+        "Blaidd the Half-Wolf"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Homme-loup"
+      ],
+      "affiliation": [
+        "Disciples de Ranni"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "La Siofra et Nokron"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Ombre au service d'une sorcière",
+      "place": "Bâtisse abandonnée des Bois brumeux",
+      "item": "Espadon royal",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "boc-le-couturier",
+      "name": "Boc le couturier",
+      "aliases": [
+        "Boc le semi-humain",
+        "Boc the Seamster"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Semi-humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "Plateau Altus",
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Couturier",
+      "place": "Grotte marine",
+      "item": "Outils de couture",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "boggart-le-malfrat",
+      "name": "Boggart le Malfrat",
+      "aliases": [
+        "Boggart",
+        "Blackguard Big Boggart"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Marchand de crevettes",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Crevette bouillie",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bols-chevalier-de-caria",
+      "name": "Bols, chevalier de Caria",
+      "aliases": [
+        "Bols",
+        "Bols, Carian Knight"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Troll"
+      ],
+      "affiliation": [
+        "Famille royale de Caria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Troll prisonnier d'un geôle",
+      "place": "Geôle éternelle du Coucou",
+      "item": "Phalange de grandes lames",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "borealis-la-brume-glaciale",
+      "name": "Borealis la Brume glaciale",
+      "aliases": [
+        "Borealis",
+        "Borealis the Freezing Fog"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Givre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimes des Géants",
+      "role": "Dragon des glaces",
+      "place": "Lac gelé",
+      "item": "Cœur de dragon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bete-d-elden",
+      "name": "Bête d'Elden",
+      "aliases": [
+        "Elden Beast"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Étoile"
+      ],
+      "affiliation": [
+        "Ordre d'or"
+      ],
+      "region": [
+        "Leyndell, capitale des cendres"
+      ],
+      "combat": [
+        "Sacré"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale des cendres",
+      "role": "Incarnation de l'Ordre d'or",
+      "place": "Trône d'Elden",
+      "item": "Souvenir d'Elden",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "carcasses-des-servantes-jumelles",
+      "name": "Carcasses des Servantes jumelles",
+      "aliases": [
+        "Twin Maiden Husks"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Esprit"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Marchandes",
+      "place": "Bastion de la Table ronde",
+      "item": "Perles cinéraires",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chevalier-bernahl",
+      "name": "Chevalier Bernahl",
+      "aliases": [
+        "Bernahl le Réfractaire",
+        "Knight Bernahl"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Manoir du volcan"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Mont Gelmir",
+        "Ruines de Farum Azula"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Chevalier qui vend des cendres de guerre",
+      "place": "Cabane du maître de guerre",
+      "item": "Armure du champion bestial",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chevalier-diallos",
+      "name": "Chevalier Diallos",
+      "aliases": [
+        "Potentat Diallos",
+        "Knight Diallos"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde",
+        "Liurnia, contrée lacustre",
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Héritier déchu de la Maison Hoslow",
+      "place": "Bastion de la Table ronde",
+      "item": "Fouet floral des Hoslow",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chevalier-du-feu-queelign",
+      "name": "Chevalier du feu Queelign",
+      "aliases": [
+        "Queelign",
+        "Fire Knight Queelign"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Armée de Messmer"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Château noir"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Croisé envahisseur",
+      "place": "Église de la croisade",
+      "item": "Insigne du croisé",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chevalier-noir-edredd",
+      "name": "Chevalier noir Edredd",
+      "aliases": [
+        "Edredd",
+        "Black Knight Edredd"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Armée de Messmer"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Chevalier noir",
+      "place": "Fort de la Réprimande",
+      "item": "Cendres de guerre : Aspects du Creuset : Ailes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "chevalier-noir-garrew",
+      "name": "Chevalier noir Garrew",
+      "aliases": [
+        "Garrew",
+        "Black Knight Garrew"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Armée de Messmer"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Chevalier noir",
+      "place": "Fort de la Brume",
+      "item": "Grand bouclier d'acier noir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "chevalier-putride",
+      "name": "Chevalier putride",
+      "aliases": [
+        "Putrescent Knight"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Côte céruléenne"
+      ],
+      "combat": [
+        "Givre",
+        "Mort"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Côte céruléenne",
+      "role": "Chevalier sur une monture squelettique",
+      "place": "Fissure des cercueils de pierre",
+      "item": "Souvenir de la putrescence",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chatelain-edgar",
+      "name": "Châtelain Edgar",
+      "aliases": [
+        "Edgar le vengeur",
+        "Castellan Edgar"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Péninsule larmoyante",
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Péninsule larmoyante",
+      "role": "Châtelain envahisseur",
+      "place": "Château de Vent-Hurlant",
+      "item": "Bouclier de culpabilité",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chatelain-jerren",
+      "name": "Châtelain Jerren",
+      "aliases": [
+        "Jerren le Chasseur de sorcières",
+        "Castellan Jerren"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Armée de Radahn"
+      ],
+      "region": [
+        "Caelid",
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Organisateur d'un festival",
+      "place": "Château du Lion rouge",
+      "item": "Lame double d'Eleonora",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "commandant-gaius",
+      "name": "Commandant Gaïus",
+      "aliases": [
+        "Gaïus",
+        "Commander Gaius"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Albinaurique"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Armée de Radahn"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Physique",
+        "Gravité"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Compagnon d'armes de Radahn",
+      "place": "Château noir",
+      "item": "Souvenir du chevalier au sanglier",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "comte-ymir-grand-pretre",
+      "name": "Comte Ymir, grand prêtre",
+      "aliases": [
+        "Ymir",
+        "Count Ymir"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Les Doigts"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Grand prêtre",
+      "place": "Cathédrale de Manus Metyr",
+      "item": "Sorts des Doigts",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "d-traqueur-des-non-morts",
+      "name": "D, traqueur des non-morts",
+      "aliases": [
+        "D",
+        "D, Hunter of the Dead"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ordre d'or",
+        "Table ronde"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Traqueur des morts-vivants",
+      "place": "Village des Eaux nécromantes",
+      "item": "Armure de D",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "d-temoin-de-la-mort",
+      "name": "D, témoin de la Mort",
+      "aliases": [
+        "Frère de D",
+        "D, Beholder of Death"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ordre d'or"
+      ],
+      "region": [
+        "La Siofra et Nokron"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "La Siofra et Nokron",
+      "role": "Jumeau qui veille sur la mort",
+      "place": "Nokron, la Ville éternelle",
+      "item": "Cuirasse géminée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dane-mortefeuille",
+      "name": "Dane Mortefeuille",
+      "aliases": [
+        "Dane",
+        "Dryleaf Dane"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Altus occulte"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Moine guerrier",
+      "place": "Plaine sépulcrale",
+      "item": "Lunettes de moine",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "danseuse-de-ranah",
+      "name": "Danseuse de Ranah",
+      "aliases": [
+        "Dancer of Ranah"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Pic déchiqueté"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Pic déchiqueté",
+      "role": "Danseuse",
+      "place": "Sud du Pic déchiqueté",
+      "item": "Ensemble de danseuse",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "darriwil-chevalier-limier",
+      "name": "Darriwil, Chevalier-limier",
+      "aliases": [
+        "Darriwil",
+        "Bloodhound Knight Darriwil"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Chevalier-limier",
+      "place": "Geôle éternelle du limier esseulé",
+      "item": "Croc de limier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "devonia-chevalier-du-creuset",
+      "name": "Devonia, chevalier du Creuset",
+      "aliases": [
+        "Devonia",
+        "Crucible Knight Devonia"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Chevaliers du Creuset"
+      ],
+      "region": [
+        "Ruines antiques de Rauh"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Ruines antiques de Rauh",
+      "role": "Chevalier du Creuset",
+      "place": "Ruines antiques de Rauh",
+      "item": "Heaume-marteau du Creuset",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "doigt-sanglant-nerijus",
+      "name": "Doigt sanglant Nerijus",
+      "aliases": [
+        "Nerijus",
+        "Bloody Finger Nerijus"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Envahisseur",
+      "place": "Cavernes des eaux noires",
+      "item": "Reduvia",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "doigt-sanglant-pourpre-eleonora",
+      "name": "Doigt sanglant pourpre, Eleonora",
+      "aliases": [
+        "Eleonora",
+        "Eleonora, Violet Bloody Finger"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Envahisseuse",
+      "place": "Plateau Altus",
+      "item": "Larme de cristal purificatrice",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dolores-la-fleche-silencieuse",
+      "name": "Dolores la Flèche silencieuse",
+      "aliases": [
+        "Dolores",
+        "Dolores the Sleeping Arrow"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Esprit"
+      ],
+      "affiliation": [
+        "Disciples de Ranni"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Sommeil"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Esprit d'une archère",
+      "place": "Les Trois sœurs",
+      "item": "Pantin d'une archère",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "doyenne-kerastienne",
+      "name": "Doyenne Kérastienne",
+      "aliases": [
+        "Hornsent Grandam"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Kérastien"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Vieille dame d'un peuple oublié",
+      "place": "Belurat, colonie de la tour",
+      "item": "Ragoût de scorpion",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ekzykes-le-putrefie",
+      "name": "Ekzykes le Putréfié",
+      "aliases": [
+        "Ekzykes",
+        "Decaying Ekzykes"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Putréfaction"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Dragon rongé par la putréfaction",
+      "place": "Caelid",
+      "item": "Cœur de dragon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elemer-du-roncier",
+      "name": "Elemer du Roncier",
+      "aliases": [
+        "Elemer",
+        "Elemer of the Briar"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Saignement",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Gardien d'une tour",
+      "place": "Le Bastiombre",
+      "item": "Pavois des ronces",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "enia-l-augure-des-doigts",
+      "name": "Enia l'Augure des Doigts",
+      "aliases": [
+        "Enia",
+        "Finger Reader Enia"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Les Doigts",
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Augure qui échange les souvenirs",
+      "place": "Bastion de la Table ronde",
+      "item": "Souvenirs de boss",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ensha-porteur-de-la-depouille-royale",
+      "name": "Ensha, porteur de la dépouille royale",
+      "aliases": [
+        "Ensha",
+        "Ensha of the Royal Remains"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Garde silencieux de la Table ronde",
+      "place": "Bastion de la Table ronde",
+      "item": "Casque de la dépouille royale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "esgar-pretre-du-sang",
+      "name": "Esgar, prêtre du sang",
+      "aliases": [
+        "Esgar",
+        "Esgar, Priest of Blood"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Dynastie Mohgwyn"
+      ],
+      "region": [
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Prêtre du sang",
+      "place": "Catacombes de Leyndell",
+      "item": "Exultation du seigneur du sang",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "esprit-ancestral-royal",
+      "name": "Esprit ancestral royal",
+      "aliases": [
+        "Regal Ancestor Spirit"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Bête",
+        "Esprit"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "La Siofra et Nokron"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "La Siofra et Nokron",
+      "role": "Esprit protecteur d'un peuple disparu",
+      "place": "Nokron, la Ville éternelle",
+      "item": "Souvenir de l'Esprit ancestral royal",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "fia-la-compagne-mortuaire",
+      "name": "Fia la Compagne mortuaire",
+      "aliases": [
+        "Fia",
+        "Fia, Deathbed Companion"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde",
+        "Profondeurs de Fonderacine"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Compagne de lit",
+      "place": "Bastion de la Table ronde",
+      "item": "Dague érodée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "fortissax-la-liche-draconique",
+      "name": "Fortissax la Liche draconique",
+      "aliases": [
+        "Fortissax",
+        "Lichdragon Fortissax"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Dragons"
+      ],
+      "region": [
+        "Profondeurs de Fonderacine"
+      ],
+      "combat": [
+        "Foudre",
+        "Mort"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Profondeurs de Fonderacine",
+      "role": "Ami d'un demi-dieu mort",
+      "place": "Profondeurs de Fonderacine",
+      "item": "Souvenir de la Liche draconique",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "freyja-chevaleresse-du-lion-rouge",
+      "name": "Freyja, chevaleresse du lion rouge",
+      "aliases": [
+        "Freyja",
+        "Redmane Freyja"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Armée de Radahn",
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Fidèle de Miquella",
+      "place": "Plaine sépulcrale",
+      "item": "Espadon du Lion rouge",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "frere-corhyn",
+      "name": "Frère Corhyn",
+      "aliases": [
+        "Scribe Corhyn",
+        "Brother Corhyn"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ordre d'or",
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde",
+        "Plateau Altus",
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Prêtre qui enseigne les incantations",
+      "place": "Bastion de la Table ronde",
+      "item": "Guenilles du Masque d'or",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "garris-le-necromancien",
+      "name": "Garris le Nécromancien",
+      "aliases": [
+        "Garris",
+        "Necromancer Garris"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Nécromancien",
+      "place": "Cavernes du sage",
+      "item": "Têtes du clan",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gilika-reine-semi-humaine",
+      "name": "Gilika, reine semi-humaine",
+      "aliases": [
+        "Gilika",
+        "Demi-Human Queen Gilika"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Semi-humain"
+      ],
+      "affiliation": [
+        "Semi-humains"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Reine semi-humaine",
+      "place": "Ruines de Lux",
+      "item": "Pot rituel",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "godefroy-le-greffe",
+      "name": "Godefroy le Greffé",
+      "aliases": [
+        "Godefroy",
+        "Godefroy the Grafted"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Numen"
+      ],
+      "affiliation": [
+        "Lignée dorée"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Prisonnier d'un geôle",
+      "place": "Geôle étern. de la lignée dorée",
+      "item": "Icône de Godfrey",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "godfrey-premier-seigneur-d-elden",
+      "name": "Godfrey, premier Seigneur d'Elden",
+      "aliases": [
+        "Godfrey",
+        "Hoarah Loux le Guerrier",
+        "Godfrey, First Elden Lord"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Lignée dorée"
+      ],
+      "region": [
+        "Leyndell, capitale royale",
+        "Leyndell, capitale des cendres"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Premier seigneur d'Elden",
+      "place": "Trône d'Elden",
+      "item": "Souvenir de Hoarah Loux",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "godrick-le-greffe",
+      "name": "Godrick le Greffé",
+      "aliases": [
+        "Godrick",
+        "Godrick the Grafted"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démidieu",
+        "Numen"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Château de Voilorage"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Porteur de rune majeure",
+      "place": "Château de Voilorage",
+      "item": "Souvenir du Greffé",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "godwyn-le-dore",
+      "name": "Godwyn le Doré",
+      "aliases": [
+        "Godwyn",
+        "Godwyn the Golden"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Démidieu",
+        "Numen"
+      ],
+      "affiliation": [
+        "Lignée dorée"
+      ],
+      "region": [
+        "Profondeurs de Fonderacine"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Profondeurs de Fonderacine",
+      "role": "Premier demi-dieu mort",
+      "place": "Profondeurs de Fonderacine",
+      "item": "Marque maudite de Mort",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gostoc-gardien-des-portes",
+      "name": "Gostoc, gardien des portes",
+      "aliases": [
+        "Gostoc",
+        "Gatekeeper Gostoc"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Château de Voilorage"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Portier fourbe",
+      "place": "Château de Voilorage",
+      "item": "Perle cinéraire de Gostoc",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gowry-le-sage",
+      "name": "Gowry, le Sage",
+      "aliases": [
+        "Gowry",
+        "Sage Gowry"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Insecte"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Vieux sage qui protège une jeune fille",
+      "place": "Caelid",
+      "item": "Talisman en toile des ouailles",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gransax-le-dragon-ancien",
+      "name": "Gransax le dragon ancien",
+      "aliases": [
+        "Gransax",
+        "Ancient Dragon Gransax"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Dragons"
+      ],
+      "region": [
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Dragon mort transpercé",
+      "place": "Leyndell, capitale royale",
+      "item": "Une lance de foudre plantée dans la capitale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "greyoll-dragon-ancestral",
+      "name": "Greyoll, dragon ancestral",
+      "aliases": [
+        "Greyoll",
+        "Elder Dragon Greyoll"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Mère des dragons",
+      "place": "Caelid",
+      "item": "Cœur de dragon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "guerrier-draconique-igon",
+      "name": "Guerrier draconique Igon",
+      "aliases": [
+        "Igon"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Pic déchiqueté"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Chasseur de dragons",
+      "place": "Plaine sépulcrale",
+      "item": "Grand arc de chasse aux dragons",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gurranq-le-clerc-bestial",
+      "name": "Gurranq le Clerc bestial",
+      "aliases": [
+        "Gurranq",
+        "Maliketh",
+        "Gurranq, Beast Clergyman"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Démidieu",
+        "Bête"
+      ],
+      "affiliation": [
+        "Ordre d'or"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Clerc affamé de Mortefleurs",
+      "place": "Sanctuaire bestial",
+      "item": "Mortefleur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "geant-de-feu",
+      "name": "Géant de feu",
+      "aliases": [
+        "Fire Giant"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimes des Géants",
+      "role": "Dernier gardien d'une forge",
+      "place": "Pic de la Flamme",
+      "item": "Souvenir du Géant de feu",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "henricus-le-refractaire",
+      "name": "Henricus le réfractaire",
+      "aliases": [
+        "Henricus",
+        "Recusant Henricus"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Manoir du volcan"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Cible du Manoir du volcan",
+      "place": "Nécrolimbe",
+      "item": "Talisman du marteau",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "hewg-maitre-forgeron",
+      "name": "Hewg, maître forgeron",
+      "aliases": [
+        "Hewg",
+        "Smithing Master Hewg"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Chimère"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Forgeron enchaîné",
+      "place": "Bastion de la Table ronde",
+      "item": "Pierres de forge",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hyetta-la-chercheuse-de-lumiere",
+      "name": "Hyetta la chercheuse de lumière",
+      "aliases": [
+        "Hyetta",
+        "Hyetta, Servante de l'Augure des Doigts",
+        "Lightseeker Hyetta"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Flamme exaltée"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre",
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Aveugle qui cherche la lumière",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Raisins",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "iji-le-conseiller-de-guerre",
+      "name": "Iji le conseiller de guerre",
+      "aliases": [
+        "Maître forgeron Iji",
+        "War Counselor Iji"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Troll"
+      ],
+      "affiliation": [
+        "Disciples de Ranni"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Forgeron conseiller de guerre",
+      "place": "Ruines du domaine royal",
+      "item": "Heaume-miroir",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "inaba-disciple-d-okina",
+      "name": "Inaba, disciple d'Okina",
+      "aliases": [
+        "Inaba",
+        "Inaba, Disciple of Okina"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimes des Géants",
+      "role": "Envahisseur",
+      "place": "Cimes des Géants",
+      "item": "Masque d'Okina",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "inquisiteur-ghiza",
+      "name": "Inquisiteur Ghiza",
+      "aliases": [
+        "Ghiza",
+        "Inquisitor Ghiza"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Bourreau envahisseur",
+      "place": "Mont Gelmir",
+      "item": "Une roue de supplice",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "irina-de-vent-hurlant",
+      "name": "Irina de Vent-Hurlant",
+      "aliases": [
+        "Irina",
+        "Irina of Morne"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Péninsule larmoyante"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Péninsule larmoyante",
+      "role": "Fille aveugle d'un châtelain",
+      "place": "Pont du sacrifice",
+      "item": "Une lettre pour son père",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "istvan-le-vieux-chevalier",
+      "name": "Istvan le vieux chevalier",
+      "aliases": [
+        "Istvan",
+        "Old Knight Istvan"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Cible du Manoir du volcan",
+      "place": "Valorage",
+      "item": "Armure en écailles",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jori-inquisiteur-en-chef",
+      "name": "Jori, inquisiteur en chef",
+      "aliases": [
+        "Jori",
+        "Jori, Elder Inquisitor"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Kérastien"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Inquisiteur",
+      "place": "Catacombes de la lumière noire",
+      "item": "Lance-bâton barbelée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "juno-hoslow-chevalier-de-sang",
+      "name": "Juno Hoslow, chevalier de sang",
+      "aliases": [
+        "Juno Hoslow",
+        "Juno Hoslow, Knight of Blood"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimes des Géants",
+      "role": "Envahisseur",
+      "place": "Cimes des Géants",
+      "item": "Ensemble de chevalier de sang",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kale-le-marchand",
+      "name": "Kalé le marchand",
+      "aliases": [
+        "Kalé",
+        "Merchant Kalé"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Marchands nomades"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Marchand",
+      "place": "Église d'Elleh",
+      "item": "Nécessaire de fabrication",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kenneth-haight-heritier-de-necrolimbe",
+      "name": "Kenneth Haight, héritier de Nécrolimbe",
+      "aliases": [
+        "Kenneth Haight"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Noble qui veut récupérer son fort",
+      "place": "Nécrolimbe",
+      "item": "Dague en acier-monde",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "la-grande-jarre",
+      "name": "La Grande jarre",
+      "aliases": [
+        "Great Jar"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Jarre vivante"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Jarre qui lance des défis",
+      "place": "Caelid",
+      "item": "Arsenal de la Grande jarre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lame-maudite-labirith",
+      "name": "Lame maudite Labirith",
+      "aliases": [
+        "Labirith",
+        "Curseblade Labirith"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Kérastien"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Lame maudite",
+      "place": "Ruines de la Colline des Doigts",
+      "item": "Lame maudite Meera",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "lansseax-le-dragon-ancien",
+      "name": "Lansseax le dragon ancien",
+      "aliases": [
+        "Lansseax",
+        "Ancient Dragon Lansseax"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Dragons"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Dragon ancien prêtre",
+      "place": "Plateau Altus",
+      "item": "Un glaive draconique",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lanya",
+      "name": "Lanya",
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Compagne de Diallos",
+      "place": "Village aux portes de l'Académie",
+      "item": "Fouet floral des Hoslow",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "latenna-l-albinaurique",
+      "name": "Latenna l'Albinaurique",
+      "aliases": [
+        "Latenna",
+        "Latenna the Albinauric"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Albinaurique"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Archère accompagnée d'un loup",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Médaillon secret de l'Arbre-Sacré (droite)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "le-coprophage",
+      "name": "Le Coprophage",
+      "aliases": [
+        "Dung Eater"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bastion de la Table ronde",
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Profanateur de cadavres",
+      "place": "Prison souterraine des parias",
+      "item": "Malédiction du semis",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "le-kerastien",
+      "name": "Le Kérastien",
+      "aliases": [
+        "Kérastien",
+        "Hornsent (NPC)"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Kérastien"
+      ],
+      "affiliation": [
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Vengeur d'un peuple",
+      "place": "Croisée des trois chemins",
+      "item": "Masque de Kérastien",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "le-vieil-albus",
+      "name": "Le vieil Albus",
+      "aliases": [
+        "Albus",
+        "Old Albus"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Albinaurique"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Ancien caché dans une jarre",
+      "place": "Village des Albinauriques",
+      "item": "Médaillon secret de l'Arbre-Sacré (gauche)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "leda-chevaleresse-de-l-aiguille",
+      "name": "Leda, chevaleresse de l'aiguille",
+      "aliases": [
+        "Leda",
+        "Needle Knight Leda"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Physique",
+        "Sacré"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Fidèle de Miquella",
+      "place": "Plaine sépulcrale",
+      "item": "Armure blanche des fidèles de Miquella",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "les-deux-doigts",
+      "name": "Les Deux Doigts",
+      "aliases": [
+        "Two Fingers"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Les Doigts"
+      ],
+      "affiliation": [
+        "Les Doigts"
+      ],
+      "region": [
+        "Bastion de la Table ronde",
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Messager de la Volonté supérieure",
+      "place": "Bastion de la Table ronde",
+      "item": "Héritage des Deux Doigts",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "les-trois-doigts",
+      "name": "Les Trois Doigts",
+      "aliases": [
+        "Three Fingers"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Les Doigts"
+      ],
+      "affiliation": [
+        "Flamme exaltée"
+      ],
+      "region": [
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Folie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Messagers de la Flamme exaltée",
+      "place": "Sceau de la Flamme exaltée",
+      "item": "Étincelle exaltée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lion-dansant-de-la-bete-divine",
+      "name": "Lion dansant de la bête divine",
+      "aliases": [
+        "Divine Beast Dancing Lion"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Bête"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Ruines antiques de Rauh"
+      ],
+      "combat": [
+        "Foudre",
+        "Givre",
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Bête divine dansante",
+      "place": "Belurat, colonie de la tour",
+      "item": "Souvenir du lion dansant",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "lionel-coeur-de-lion",
+      "name": "Lionel Cœur-de-Lion",
+      "aliases": [
+        "Lionel",
+        "Lionel the Lionhearted"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Profondeurs de Fonderacine"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Profondeurs de Fonderacine",
+      "role": "Champion de Fia",
+      "place": "Profondeurs de Fonderacine",
+      "item": "Armure de Lionel",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "logur-griffe-bestiale",
+      "name": "Logur Griffe-bestiale",
+      "aliases": [
+        "Logur",
+        "Logur, the Beast Claw"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Envahisseur",
+      "place": "Plaine sépulcrale",
+      "item": "Griffe bestiale",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "loretta-chevaleresse-de-l-arbre-sacre",
+      "name": "Loretta, chevaleresse de l'Arbre-Sacré",
+      "aliases": [
+        "Loretta",
+        "Loretta, chevaleresse royale",
+        "Loretta, Knight of the Haligtree"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Arbre-Sacré",
+        "Famille royale de Caria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre",
+        "Arbre-Sacré de Miquella"
+      ],
+      "combat": [
+        "Magie",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Ancienne chevalière royale",
+      "place": "Manoir de Caria",
+      "item": "Faucille de guerre de Loretta",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "loup-cramoisi-de-radagon",
+      "name": "Loup cramoisi de Radagon",
+      "aliases": [
+        "Red Wolf of Radagon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Bête"
+      ],
+      "affiliation": [
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Loup gardien d'une académie",
+      "place": "Académie de Raya Lucaria",
+      "item": "Mémolithe",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lusat-le-sorcier-originel",
+      "name": "Lusat le Sorcier originel",
+      "aliases": [
+        "Lusat",
+        "Primeval Sorcerer Lusat"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Sorcier pétrifié par le cosmos",
+      "place": "Antre de Sellia",
+      "item": "Étoiles de la perdition",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "maggie-reine-semi-humaine",
+      "name": "Maggie, reine semi-humaine",
+      "aliases": [
+        "Maggie",
+        "Demi-Human Queen Maggie"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Semi-humain"
+      ],
+      "affiliation": [
+        "Semi-humains"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Reine semi-humaine",
+      "place": "Village des ermites",
+      "item": "Mémolithe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "magnus-griffe-bestiale",
+      "name": "Magnus Griffe-bestiale",
+      "aliases": [
+        "Magnus",
+        "Magnus the Beast Claw"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Envahisseur",
+      "place": "Ruines Grouille-Sang",
+      "item": "Griffes bestiales",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "maleigh-tourbier-chatelain-du-bastiombre",
+      "name": "Maleigh Tourbier, châtelain du Bastiombre",
+      "aliases": [
+        "Maleigh Marais",
+        "Maleigh Marais, Shaded Castle Castellan"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Châtelain envahisseur",
+      "place": "Plateau Altus",
+      "item": "Rapière myrmicéenne",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "malenia-epee-de-miquella",
+      "name": "Malenia, épée de Miquella",
+      "aliases": [
+        "Malenia",
+        "Malenia, Déesse de la putréfaction",
+        "Malenia, Blade of Miquella"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Démidieu",
+        "Empyréenne"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Arbre-Sacré"
+      ],
+      "region": [
+        "Arbre-Sacré de Miquella"
+      ],
+      "combat": [
+        "Physique",
+        "Putréfaction",
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Arbre-Sacré de Miquella",
+      "role": "Lame de Miquella",
+      "place": "Elphael, corset de l'Arbre-Sacré",
+      "item": "Souvenir de la déesse de la putréfaction",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "maliketh-la-lame-d-ebene",
+      "name": "Maliketh la Lame d'ébène",
+      "aliases": [
+        "Maliketh",
+        "Maliketh, the Black Blade"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démidieu",
+        "Bête"
+      ],
+      "affiliation": [
+        "Ordre d'or"
+      ],
+      "region": [
+        "Ruines de Farum Azula"
+      ],
+      "combat": [
+        "Physique",
+        "Mort"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines de Farum Azula",
+      "role": "Ombre de Marika",
+      "place": "Ruines de Farum Azula",
+      "item": "Souvenir de la Lame d'ébène",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "margit-le-dechu",
+      "name": "Margit le Déchu",
+      "aliases": [
+        "Margit",
+        "Margit, the Fell Omen"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Réprouvé"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Château de Voilorage"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Physique",
+        "Sacré"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Gardien de Voilorage",
+      "place": "Château de Voilorage",
+      "item": "Sacoche à talisman",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "margot-reine-semi-humaine",
+      "name": "Margot, reine semi-humaine",
+      "aliases": [
+        "Margot",
+        "Demi-Human Queen Margot"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Semi-humain"
+      ],
+      "affiliation": [
+        "Semi-humains"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Reine semi-humaine",
+      "place": "Grotte volcanique",
+      "item": "Canon jarre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "marigga-reine-semi-humaine",
+      "name": "Marigga, reine semi-humaine",
+      "aliases": [
+        "Marigga",
+        "Demi-Human Queen Marigga"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Semi-humain"
+      ],
+      "affiliation": [
+        "Semi-humains"
+      ],
+      "region": [
+        "Côte céruléenne"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Côte céruléenne",
+      "role": "Reine semi-humaine",
+      "place": "Côte céruléenne",
+      "item": "Épée étoilée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "marika",
+      "name": "Marika",
+      "aliases": [
+        "Reine Marika l'Éternelle",
+        "Radagon",
+        "Queen Marika the Eternal"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Dieu",
+        "Numen"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Ordre d'or"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Leyndell, capitale des cendres"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Reine éternelle",
+      "place": "Marika brisée",
+      "item": "L'Anneau d'Elden brisé",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "masque-d-or",
+      "name": "Masque d'or",
+      "aliases": [
+        "Noble Masque d'or",
+        "Goldmask"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ordre d'or"
+      ],
+      "region": [
+        "Plateau Altus",
+        "Leyndell, capitale royale",
+        "Leyndell, capitale des cendres"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Ascète qui étudie l'Ordre d'or",
+      "place": "Plateau Altus",
+      "item": "Guenilles du Masque d'or",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "melina",
+      "name": "Melina",
+      "aliases": [
+        "Servante sans doigt"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Numen"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Bastion de la Table ronde",
+        "Ruines de Farum Azula"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Servante qui t'accompagne et améliore ton niveau",
+      "place": "Sites de grâce",
+      "item": "Sifflet de destrier spectral",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "messmer-l-empaleur",
+      "name": "Messmer l'Empaleur",
+      "aliases": [
+        "Messmer",
+        "Messmer the Impaler"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démidieu",
+        "Numen"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Armée de Messmer"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Château noir"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Seigneur du Royaume des Ombres",
+      "place": "Château noir",
+      "item": "Souvenir de l'Empaleur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "metyr-mere-des-doigts",
+      "name": "Metyr, mère des Doigts",
+      "aliases": [
+        "Metyr",
+        "Metyr, Mother of Fingers"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Les Doigts"
+      ],
+      "affiliation": [
+        "Les Doigts"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Mère des Doigts",
+      "place": "Cathédrale de Manus Metyr",
+      "item": "Souvenir de la mère des Doigts",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "midra-seigneur-de-la-flamme-exaltee",
+      "name": "Midra, seigneur de la Flamme exaltée",
+      "aliases": [
+        "Midra",
+        "Sage Midra",
+        "Midra, Lord of Frenzied Flame"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Flamme exaltée"
+      ],
+      "region": [
+        "Bois abyssaux"
+      ],
+      "combat": [
+        "Folie",
+        "Feu"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Bois abyssaux",
+      "role": "Seigneur de la Flamme exaltée",
+      "place": "Bois abyssaux",
+      "item": "Souvenir du seigneur de la Flamme exaltée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "millicent",
+      "name": "Millicent",
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Caelid",
+        "Plateau Altus",
+        "Mont Gelmir",
+        "Cimes des Géants",
+        "Arbre-Sacré de Miquella"
+      ],
+      "combat": [
+        "Physique",
+        "Putréfaction"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Jeune fille rongée par la putréfaction",
+      "place": "Église de la putréfaction",
+      "item": "Aiguille d'or pur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "miquella",
+      "name": "Miquella",
+      "aliases": [
+        "Miquella le Bienveillant",
+        "Miquella of the Haligtree"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Démidieu",
+        "Empyréen"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Arbre-Sacré",
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Arbre-Sacré de Miquella",
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Sacré"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Arbre-Sacré de Miquella",
+      "role": "Empyréen enfant",
+      "place": "Elphael, corset de l'Arbre-Sacré",
+      "item": "Un cocon dans un arbre",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "miranda-la-fleur-galeuse",
+      "name": "Miranda la Fleur galeuse",
+      "aliases": [
+        "Miranda",
+        "Miranda the Blighted Bloom"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Plante"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Poison",
+        "Folie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Fleur géante",
+      "place": "Grotte du Parfumeur",
+      "item": "Réprouvicide",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "miriel-pretre-des-voeux",
+      "name": "Miriel, prêtre des vœux",
+      "aliases": [
+        "Miriel",
+        "Miriel, Pastor of Vows"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Tortue"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Tortue marchande de sorts",
+      "place": "Église des vœux",
+      "item": "Sorts et incantations",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mohg-seigneur-du-sang",
+      "name": "Mohg, seigneur du sang",
+      "aliases": [
+        "Mohg",
+        "Mohg le réprouvé",
+        "Mohg, Lord of Blood"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Réprouvé",
+        "Démidieu"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Dynastie Mohgwyn"
+      ],
+      "region": [
+        "Leyndell, capitale royale",
+        "Palais Mohgwyn"
+      ],
+      "combat": [
+        "Saignement",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Seigneur d'une dynastie sanglante",
+      "place": "Palais Mohgwyn",
+      "item": "Souvenir du seigneur du sang",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "moongrum-chevalier-de-caria",
+      "name": "Moongrum, chevalier de Caria",
+      "aliases": [
+        "Moongrum",
+        "Moongrum, Carian Knight"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Caria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Envahisseur",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Bouclier de chevalier de Caria",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "moore",
+      "name": "Moore",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Insecte"
+      ],
+      "affiliation": [
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Marchand insecte",
+      "place": "Croisée de la grande porte",
+      "item": "Un grand pot de cuisine",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "morgott-roi-des-reprouves",
+      "name": "Morgott, roi des Réprouvés",
+      "aliases": [
+        "Morgott",
+        "Morgott, the Omen King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Réprouvé",
+        "Démidieu"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Leyndell"
+      ],
+      "region": [
+        "Leyndell, capitale royale"
+      ],
+      "combat": [
+        "Physique",
+        "Sacré"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale royale",
+      "role": "Porteur de rune majeure",
+      "place": "Trône d'Elden",
+      "item": "Souvenir du Roi des Réprouvés",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "mome-jarre",
+      "name": "Môme-jarre",
+      "aliases": [
+        "Jar-Bairn"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Jarre vivante"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Petite jarre qui veut devenir guerrier",
+      "place": "Jarrebourg",
+      "item": "Jarre de compagnie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nepheli-loux-la-guerriere",
+      "name": "Nepheli Loux la Guerrière",
+      "aliases": [
+        "Nepheli",
+        "Nepheli Loux, Warrior"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Château de Voilorage",
+        "Table ronde"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Bastion de la Table ronde",
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Guerrière, future dame de Voilorage",
+      "place": "Château de Voilorage",
+      "item": "Hache de faucon des tempêtes",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "noble-sanglant-nataan",
+      "name": "Noble sanglant Nataan",
+      "aliases": [
+        "Nataan",
+        "Sanguine Noble Nataan"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Enir-Ilim",
+      "role": "Esprit allié",
+      "place": "Enir-Ilim",
+      "item": "Ensemble de noble sanglant",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "okina",
+      "name": "Okina",
+      "aliases": [
+        "Doigt sanglant Okina"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants"
+      ],
+      "region": [
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimes des Géants",
+      "role": "Envahisseur",
+      "place": "Cimes des Géants",
+      "item": "Un sabre sanglant",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "onze-maitre-d-armes-semi-humain",
+      "name": "Onze, maître d'armes semi-humain",
+      "aliases": [
+        "Onze",
+        "Yosh",
+        "Demi-Human Swordmaster Onze"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Semi-humain"
+      ],
+      "affiliation": [
+        "Semi-humains"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Maître d'armes semi-humain",
+      "place": "Geôle de Belurat",
+      "item": "Cendres de Yosh",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ordovis-chevalier-du-creuset",
+      "name": "Ordovis, chevalier du Creuset",
+      "aliases": [
+        "Ordovis",
+        "Crucible Knight Ordovis"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Chevaliers du Creuset"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Chevalier du Creuset",
+      "place": "Tombe des héros d'Auriza",
+      "item": "Armure-hache du Creuset",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "parfumeuse-tricia",
+      "name": "Parfumeuse Tricia",
+      "aliases": [
+        "Tricia",
+        "Perfumer Tricia"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Péninsule larmoyante"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Péninsule larmoyante",
+      "role": "Parfumeuse",
+      "place": "Catacombes des aberrations",
+      "item": "Flacons de parfum",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pat",
+      "name": "Pat",
+      "aliases": [
+        "Patches",
+        "Patches le Sans-attache"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Manoir du volcan"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Marchand traître et pilleur",
+      "place": "Cavernes des eaux noires",
+      "item": "Un coffre piégé",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "phillia-l-immense-petite-soeur",
+      "name": "Phillia, l'immense petite sœur",
+      "aliases": [
+        "Phillia",
+        "Phillia, Towering Little Sister"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Albinaurique"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Champs enneigés consacrés"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Champs enneigés consacrés",
+      "role": "Immense petite sœur",
+      "place": "Ruines cléricales",
+      "item": "Robe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pidia-serviteur-de-caria",
+      "name": "Pidia, serviteur de Caria",
+      "aliases": [
+        "Pidia",
+        "Pidia, Carian Servant"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Caria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Serviteur marchand",
+      "place": "Manoir de Caria",
+      "item": "Perle cinéraire d'un serviteur",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "placidusax-seigneur-draconique",
+      "name": "Placidusax, seigneur draconique",
+      "aliases": [
+        "Placidusax",
+        "Dragonlord Placidusax"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Dragons"
+      ],
+      "region": [
+        "Ruines de Farum Azula"
+      ],
+      "combat": [
+        "Foudre",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines de Farum Azula",
+      "role": "Ancien seigneur d'Elden",
+      "place": "Ruines de Farum Azula",
+      "item": "Souvenir du Seigneur draconique",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "precepteur-seluvis",
+      "name": "Précepteur Seluvis",
+      "aliases": [
+        "Seluvis",
+        "Preceptor Seluvis"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Disciples de Ranni"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Précepteur et marionnettiste",
+      "place": "Les Trois sœurs",
+      "item": "Un breuvage suspect",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pretresse-de-la-communion-draconique",
+      "name": "Prêtresse de la communion draconique",
+      "aliases": [
+        "Dragon Communion Priestess"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Communion draconique"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Prêtresse de la communion draconique",
+      "place": "Grand autel de la communion draconique",
+      "item": "Incantations draconiques",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "radagon-de-l-ordre-d-or",
+      "name": "Radagon de l'Ordre d'or",
+      "aliases": [
+        "Radagon",
+        "Radagon of the Golden Order"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dieu"
+      ],
+      "affiliation": [
+        "Ordre d'or",
+        "Lignée dorée",
+        "Famille royale de Caria"
+      ],
+      "region": [
+        "Leyndell, capitale des cendres"
+      ],
+      "combat": [
+        "Sacré",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Leyndell, capitale des cendres",
+      "role": "Second seigneur d'Elden",
+      "place": "Trône d'Elden",
+      "item": "Marteau de Marika",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "radahn-le-fleau-des-astres",
+      "name": "Radahn le Fléau des astres",
+      "aliases": [
+        "Radahn",
+        "Radahn, consort de Miquella",
+        "Radahn, futur consort",
+        "Starscourge Radahn"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démidieu",
+        "Numen"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Armée de Radahn",
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Caelid",
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Physique",
+        "Gravité"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Porteur de rune majeure",
+      "place": "Dunes gémissantes",
+      "item": "Souvenir du Fléau des astres",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "rakshasa",
+      "name": "Rakshasa",
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Gardien d'un mausolée",
+      "place": "Mausolée sans nom de l'est",
+      "item": "Un grand katana démoniaque",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ralva-le-grand-ours-rouge",
+      "name": "Ralva, le grand ours rouge",
+      "aliases": [
+        "Ralva",
+        "Ralva the Great Red Bear"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Bête"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Ours géant",
+      "place": "Plaine sépulcrale",
+      "item": "Peau d'ours rouge",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ranni-la-sorciere",
+      "name": "Ranni la Sorcière",
+      "aliases": [
+        "Renna",
+        "Ranni",
+        "Princesse lunaire",
+        "Ranni the Witch"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Démidieu",
+        "Empyréenne"
+      ],
+      "affiliation": [
+        "Famille royale de Caria",
+        "Disciples de Ranni"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Sorcière qui recrute des serviteurs",
+      "place": "Les Trois sœurs",
+      "item": "Espadon de la lune obscure",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "rellana-chevaleresse-des-lunes-jumelles",
+      "name": "Rellana, chevaleresse des lunes jumelles",
+      "aliases": [
+        "Rellana",
+        "Rellana, Twin Moon Knight"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Caria",
+        "Armée de Messmer"
+      ],
+      "region": [
+        "Plaine sépulcrale"
+      ],
+      "combat": [
+        "Magie",
+        "Feu"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Chevaleresse de Caria",
+      "place": "Château d'Ensis",
+      "item": "Souvenir des lunes jumelles",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rennala-reine-de-la-pleine-lune",
+      "name": "Rennala, reine de la pleine lune",
+      "aliases": [
+        "Rennala",
+        "Rennala, Queen of the Full Moon"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Caria",
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Porteuse de rune majeure",
+      "place": "Grande bibliothèque de Raya Lucaria",
+      "item": "Souvenir de la reine de la pleine lune",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rileigh-l-oisif",
+      "name": "Rileigh l'Oisif",
+      "aliases": [
+        "Rileigh",
+        "Rileigh the Idle"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Plateau Altus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Plateau Altus",
+      "role": "Envahisseur",
+      "place": "Plateau Altus",
+      "item": "Fiole de Crepus",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "roderika",
+      "name": "Roderika",
+      "aliases": [
+        "Roderika, harmonisatrice spirituelle",
+        "Roderika, Spirit Tuner"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Harmonisatrice spirituelle",
+      "place": "Cabane de Valorage",
+      "item": "Cloche mande-esprit",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rogier-le-sorcier",
+      "name": "Rogier le Sorcier",
+      "aliases": [
+        "Rogier",
+        "Sorcerer Rogier"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Bastion de la Table ronde"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Sorcier qui enquête sur le prince de la Mort",
+      "place": "Château de Voilorage",
+      "item": "Rapière de Rogier",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "romina-sainte-du-bourgeon",
+      "name": "Romina, sainte du bourgeon",
+      "aliases": [
+        "Romina",
+        "Romina, Saint of the Bud"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Insecte"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Ruines antiques de Rauh"
+      ],
+      "combat": [
+        "Putréfaction",
+        "Feu"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Ruines antiques de Rauh",
+      "role": "Sainte devenue insecte",
+      "place": "Ruines antiques de Rauh",
+      "item": "Souvenir de la sainte du bourgeon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rya-la-recruteuse",
+      "name": "Rya la recruteuse",
+      "aliases": [
+        "Zorayas",
+        "Zorayas la recruteuse",
+        "Rya the Scout"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Homme-serpent"
+      ],
+      "affiliation": [
+        "Manoir du volcan"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre",
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Recruteuse du Manoir du volcan",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Collier de Rya",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rykard-seigneur-du-blaspheme",
+      "name": "Rykard, seigneur du blasphème",
+      "aliases": [
+        "Rykard",
+        "Serpent dévoreur de dieux",
+        "Rykard, Lord of Blasphemy"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démidieu",
+        "Serpent"
+      ],
+      "affiliation": [
+        "Lignée dorée",
+        "Manoir du volcan"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Porteur de rune majeure",
+      "place": "Manoir du volcan",
+      "item": "Souvenir du seigneur du blasphème",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sainte-trina",
+      "name": "Sainte Trina",
+      "aliases": [
+        "Trina",
+        "St. Trina"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Numen"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Côte céruléenne"
+      ],
+      "combat": [
+        "Sommeil"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Côte céruléenne",
+      "role": "Sainte du sommeil",
+      "place": "Fissure des cercueils de pierre",
+      "item": "Torche de Sainte Trina",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sellen-la-sorciere",
+      "name": "Sellen la Sorcière",
+      "aliases": [
+        "Sellen",
+        "Sorceress Sellen"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "L'Ainsel et Nokstella"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Professeure de sorcellerie",
+      "place": "Relais en ruines",
+      "item": "Pierre d'éclat primordiale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "senessax-le-dragon-ancien",
+      "name": "Senessax le dragon ancien",
+      "aliases": [
+        "Senessax",
+        "Ancient Dragon Senessax"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Dragons"
+      ],
+      "region": [
+        "Pic déchiqueté"
+      ],
+      "combat": [
+        "Foudre"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Pic déchiqueté",
+      "role": "Dragon ancien",
+      "place": "Pic déchiqueté",
+      "item": "Pierre de forge de dragon ancien",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shabriri",
+      "name": "Shabriri",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Flamme exaltée"
+      ],
+      "region": [
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimes des Géants",
+      "role": "Prophète de la Flamme exaltée",
+      "place": "Cimes des Géants",
+      "item": "Pierre de Flamme exaltée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "siluria-du-creuset",
+      "name": "Siluria du Creuset",
+      "aliases": [
+        "Siluria",
+        "Crucible Knight Siluria"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Chevaliers du Creuset"
+      ],
+      "region": [
+        "Profondeurs de Fonderacine"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Profondeurs de Fonderacine",
+      "role": "Chevalier du Creuset",
+      "place": "Profondeurs de Fonderacine",
+      "item": "Une lance en forme d'arbre",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sire-gideon-ofnir-l-omniscient",
+      "name": "Sire Gideon Ofnir l'Omniscient",
+      "aliases": [
+        "Gideon",
+        "Sir Gideon Ofnir, the All-Knowing"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde"
+      ],
+      "region": [
+        "Bastion de la Table ronde",
+        "Leyndell, capitale des cendres"
+      ],
+      "combat": [
+        "Magie",
+        "Incantations"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de la Table ronde",
+      "role": "Chef de la Table ronde",
+      "place": "Bastion de la Table ronde",
+      "item": "Casque de l'Omniscient",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "smarag-dragon-de-pierre-d-eclat",
+      "name": "Smarag, dragon de pierre d'éclat",
+      "aliases": [
+        "Smarag",
+        "Glintstone Dragon Smarag"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Dragon des marais",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Cœur de dragon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tanith-proprietaire-du-manoir-du-volcan",
+      "name": "Tanith, propriétaire du Manoir du volcan",
+      "aliases": [
+        "Tanith",
+        "Tanith, Volcano Manor Proprietress"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Manoir du volcan"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Maîtresse de maison",
+      "place": "Manoir du volcan",
+      "item": "Masque de consort",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "therolina-la-servante-de-l-augure-des-doigts",
+      "name": "Therolina la Servante de l'Augure des Doigts",
+      "aliases": [
+        "Therolina",
+        "Finger Maiden Therolina"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Les Doigts"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Servante qui s'incline",
+      "place": "Liurnia, contrée lacustre",
+      "item": "Aucun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "thiollier",
+      "name": "Thiollier",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Fidèles de Miquella"
+      ],
+      "region": [
+        "Plaine sépulcrale",
+        "Enir-Ilim"
+      ],
+      "combat": [
+        "Poison",
+        "Sommeil"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Plaine sépulcrale",
+      "role": "Ami de Sainte Trina",
+      "place": "Croisée du chemin des piliers",
+      "item": "Lance de Sainte Trina",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "thops-le-sorcier",
+      "name": "Thops le Sorcier",
+      "aliases": [
+        "Thops",
+        "Sorcerer Thops"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Sorcier recalé de l'Académie",
+      "place": "Église d'Irith",
+      "item": "Champ de force de Thops",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "torrent",
+      "name": "Torrent",
+      "aliases": [
+        "Destrier spectral"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Destrier"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Monture spectrale",
+      "place": "Nécrolimbe",
+      "item": "Sifflet de destrier spectral",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "tragoth-le-cornu",
+      "name": "Tragoth le Cornu",
+      "aliases": [
+        "Tragoth",
+        "Great Horned Tragoth"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Caelid"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Caelid",
+      "role": "Allié invocable",
+      "place": "Caelid",
+      "item": "Armure du mouflon",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vargram-le-loup-enrage",
+      "name": "Vargram le Loup enragé",
+      "aliases": [
+        "Vargram",
+        "Vargram the Raging Wolf"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Envahisseur",
+      "place": "Manoir fortifié, rez-de-chaussée",
+      "item": "Armure du Loup enragé",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "varre-le-bleme",
+      "name": "Varré le Blême",
+      "aliases": [
+        "Varré",
+        "White Mask Varré"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts sanglants",
+        "Dynastie Mohgwyn"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "Palais Mohgwyn"
+      ],
+      "combat": [
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Porteur de quête, envahisseur",
+      "place": "Église de la rose",
+      "item": "Doigt sanglant",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vyke-chevalier-de-la-table-ronde",
+      "name": "Vyke, chevalier de la Table ronde",
+      "aliases": [
+        "Vyke",
+        "Vyke aux doigts putréfiés",
+        "Vyke la Lance des dragons"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Table ronde",
+        "Flamme exaltée"
+      ],
+      "region": [
+        "Liurnia, contrée lacustre",
+        "Cimes des Géants"
+      ],
+      "combat": [
+        "Folie",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Liurnia, contrée lacustre",
+      "role": "Ancien chevalier de la Table ronde",
+      "place": "Geôle éternelle du prétendant",
+      "item": "Lance de guerre de Vyke",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "wilhelm-le-sorcier-errant",
+      "name": "Wilhelm le Sorcier errant",
+      "aliases": [
+        "Wilhelm",
+        "Errant Sorcerer Wilhelm"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Raya Lucaria"
+      ],
+      "region": [
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Mont Gelmir",
+      "role": "Envahisseur",
+      "place": "Manoir fortifié, rez-de-chaussée",
+      "item": "Robe de sorcier",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yura-chasseur-de-doigts-sanglants",
+      "name": "Yura, chasseur de Doigts sanglants",
+      "aliases": [
+        "Yura",
+        "Bloody Finger Hunter Yura"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Nécrolimbe",
+        "Liurnia, contrée lacustre",
+        "Mont Gelmir"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Nécrolimbe",
+      "role": "Chasseur de Doigts sanglants",
+      "place": "Cavernes des eaux noires",
+      "item": "Rivière sanglante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "epeiste-nocturne-jolan",
+      "name": "Épéiste nocturne Jolàn",
+      "aliases": [
+        "Jolán",
+        "Jolàn",
+        "Jolán, Swordhand of Night"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Épéistes nocturnes"
+      ],
+      "region": [
+        "Altus occulte"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Shadow of the Erdtree",
+      "firstAppearance": "Altus occulte",
+      "role": "Épéiste nocturne",
+      "place": "Cathédrale de Manus Metyr",
+      "item": "Épée de la nuit",
+      "difficulty": "Difficile"
+    }
+  ]
+}

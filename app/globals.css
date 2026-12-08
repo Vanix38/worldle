@@ -1999,6 +1999,399 @@ body {
   background: transparent;
 }
 
+/* ---------- Clair Obscur : Expedition 33 : toile claire (ivoire), rouge pétale, touches de peinture, cases-tableaux ---------- */
+/* Seul skin clair : on réencre les utilitaires Tailwind sombres à l'intérieur du skin (hors cases de feedback). */
+[data-skin="co"] {
+  --acc: #a3262c;
+  --acc-ink: #fbf5e8;
+  --acc-soft: rgba(163, 38, 44, 0.1);
+  --acc-link: #8e1c22;
+  color: #2b2118;
+}
+[data-skin="co"] .wd-skin-bg {
+  background:
+    radial-gradient(7px 5px at 12% 22%, rgba(178, 34, 40, 0.55), transparent 70%),
+    radial-gradient(5px 8px at 78% 14%, rgba(178, 34, 40, 0.5), transparent 70%),
+    radial-gradient(8px 5px at 64% 68%, rgba(178, 34, 40, 0.45), transparent 70%),
+    radial-gradient(5px 7px at 28% 82%, rgba(178, 34, 40, 0.5), transparent 70%),
+    radial-gradient(7px 5px at 90% 46%, rgba(178, 34, 40, 0.45), transparent 70%),
+    radial-gradient(220px 60px at 8% 12%, rgba(43, 33, 24, 0.07), transparent 70%),
+    radial-gradient(260px 70px at 92% 88%, rgba(43, 33, 24, 0.07), transparent 70%),
+    radial-gradient(180px 50px at 85% 30%, rgba(163, 38, 44, 0.06), transparent 70%),
+    repeating-linear-gradient(45deg, rgba(120, 96, 60, 0.035) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(-45deg, rgba(120, 96, 60, 0.035) 0 1px, transparent 1px 4px),
+    linear-gradient(180deg, #f6efdf, #eadfc6);
+  background-size: 420px 420px, 520px 520px, 380px 380px, 460px 460px, 600px 600px, auto, auto, auto, auto, auto, auto;
+}
+/* Textes : encre brune au lieu du blanc / gris clair (sauf dans les cases de feedback et les boutons). */
+[data-skin="co"] :is(.text-white, .text-gray-50, .text-gray-100, .text-gray-200):not(.wd-cell *, .wd-btn *, .wd-btn) {
+  color: #2b2118;
+}
+[data-skin="co"] :is(.text-gray-300, .text-gray-400):not(.wd-cell *, .wd-btn *, .wd-btn) {
+  color: #5a4a38;
+}
+[data-skin="co"] :is(.text-gray-500, .text-gray-600):not(.wd-cell *, .wd-btn *, .wd-btn) {
+  color: #7a6850;
+}
+[data-skin="co"] .wd-opt {
+  color: #2b2118;
+}
+[data-skin="co"] :is(.text-\[\#ffd23f\], .text-ocean-300, .text-ocean-400, .text-amber-300, .text-amber-400, .text-yellow-300, .text-yellow-400):not(.wd-cell *, .wd-btn *) {
+  color: #a3262c;
+}
+[data-skin="co"] .wd-kbd {
+  border-color: #b89b62;
+  background: #f4ecdb;
+  color: #5a4a38;
+}
+[data-skin="co"] .wd-bg-veil {
+  background: linear-gradient(180deg, rgba(246, 239, 223, 0.15), rgba(246, 239, 223, 0.55) 50%, rgba(234, 223, 198, 0.8));
+  opacity: 1;
+}
+[data-skin="co"] .wd-hint {
+  border-color: rgba(122, 104, 80, 0.45);
+  background: rgba(244, 236, 219, 0.9);
+  color: #8a7658;
+}
+[data-skin="co"] .wd-hint[data-state="available"],
+[data-skin="co"] .wd-hint[data-state="open"] {
+  border-color: #a3262c;
+  background: #fdf9f0;
+  color: #2b2118;
+}
+[data-skin="co"] .wd-hint[data-state="open"],
+[data-skin="co"] .wd-hint[data-state="available"]:hover,
+[data-skin="co"] .wd-hint-reveal {
+  background: rgba(163, 38, 44, 0.08);
+}
+/* Fonds sombres → papier. */
+[data-skin="co"] .bg-gray-950,
+[data-skin="co"] .bg-gray-900,
+[data-skin="co"] [class*="bg-gray-950/"],
+[data-skin="co"] [class*="bg-gray-900/"] {
+  background-color: rgba(251, 245, 232, 0.92);
+}
+[data-skin="co"] .bg-gray-800,
+[data-skin="co"] .bg-gray-700,
+[data-skin="co"] [class*="bg-gray-800/"],
+[data-skin="co"] [class*="bg-gray-700/"],
+[data-skin="co"] [class*="bg-black/"] {
+  background-color: rgba(234, 223, 198, 0.9);
+}
+[data-skin="co"] [class*="border-gray-"] {
+  border-color: rgba(122, 104, 80, 0.35);
+}
+[data-skin="co"] .wd-title,
+[data-skin="co"] .wd-modal-title {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #2b2118;
+}
+[data-skin="co"] .wd-title {
+  font-size: clamp(1.15rem, 4.4vw, 2.9rem);
+  color: #1f1812;
+  text-shadow: 3px 3px 0 rgba(163, 38, 44, 0.28);
+}
+[data-skin="co"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid #b89b62;
+  background: linear-gradient(180deg, rgba(253, 249, 240, 0.96), rgba(244, 236, 219, 0.96));
+  box-shadow: inset 0 0 0 4px #fbf5e8, inset 0 0 0 5px rgba(184, 155, 98, 0.55), 0 14px 30px -18px rgba(60, 40, 20, 0.45);
+}
+/* Cases-tableaux : cadre doré à double filet sur papier, ombre portée comme une toile accrochée. */
+[data-skin="co"] .wd-cell {
+  border-radius: 1px;
+  border-width: 2px;
+  box-shadow: inset 0 0 0 3px rgba(251, 245, 232, 0.9), inset 0 0 0 4px rgba(184, 155, 98, 0.9), 2px 3px 0 rgba(60, 40, 20, 0.25);
+}
+[data-skin="co"] .wd-th {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: #8e1c22;
+}
+[data-skin="co"] .wd-av {
+  border: 2px solid #b89b62;
+  border-radius: 50% 50% 4px 4px;
+  box-shadow: 0 0 0 2px #fbf5e8, 0 0 0 3px #8e1c22;
+}
+[data-skin="co"] .wd-hint,
+[data-skin="co"] .wd-hint-reveal {
+  border-radius: 1px;
+  border-color: #b89b62;
+  font-family: var(--font-cinzel), Georgia, serif;
+}
+[data-skin="co"] .wd-srch {
+  border: 1px solid #b89b62;
+  border-radius: 2px;
+  background: #fdf9f0;
+  box-shadow: inset 0 0 0 3px #fdf9f0, inset 0 0 0 4px rgba(184, 155, 98, 0.6), 2px 3px 0 rgba(60, 40, 20, 0.18);
+}
+[data-skin="co"] .wd-srch:focus-within {
+  border-color: #8e1c22;
+  box-shadow: inset 0 0 0 3px #fdf9f0, inset 0 0 0 4px rgba(163, 38, 44, 0.6), 0 0 0 3px rgba(163, 38, 44, 0.2);
+}
+[data-skin="co"] .wd-srch input {
+  font-family: var(--font-cinzel), Georgia, serif;
+  color: #2b2118;
+}
+[data-skin="co"] .wd-srch input::placeholder {
+  color: #9a8668;
+}
+@media (max-width: 639px) {
+  [data-skin="co"] .wd-title {
+    letter-spacing: 0.02em;
+  }
+  [data-skin="co"] .wd-srch input {
+    font-size: 0.85rem;
+  }
+}
+/* Pastille : le nombre peint sur le Monolithe, en coup de pinceau rouge. */
+[data-skin="co"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 46% 54% 52% 48% / 55% 45% 55% 45%;
+  background: radial-gradient(circle at 45% 40%, #c0353b, #8e1c22);
+  color: #fbf5e8;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transform: rotate(-6deg);
+}
+[data-skin="co"] .wd-sug-box {
+  border: 1px solid #b89b62;
+  border-radius: 2px;
+  background: #fdf9f0;
+}
+[data-skin="co"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 #a3262c;
+  background: rgba(163, 38, 44, 0.08);
+}
+[data-skin="co"] .wd-modal {
+  border: 1px solid #b89b62;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #fdf9f0, #f1e7d1);
+  box-shadow: inset 0 0 0 5px #fdf9f0, inset 0 0 0 6px rgba(184, 155, 98, 0.6), 0 20px 50px rgba(40, 25, 10, 0.45);
+}
+[data-skin="co"] .wd-modal-icon {
+  border: 1px solid #b89b62;
+  border-radius: 50%;
+  background: #f1e7d1;
+  color: #8e1c22;
+}
+[data-skin="co"] .wd-reveal {
+  border: 3px solid #b89b62;
+  border-radius: 2px;
+  box-shadow: 0 0 0 6px #fbf5e8, 0 0 0 8px #8e1c22, 4px 8px 20px rgba(60, 40, 20, 0.4);
+}
+[data-skin="co"] .wd-name-tag {
+  border-radius: 1px;
+  font-family: var(--font-cinzel), Georgia, serif;
+  letter-spacing: 0.05em;
+}
+[data-skin="co"] .wd-btn {
+  border: 1px solid #8e1c22;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #b5323a, #8e1c22);
+  color: #fbf5e8;
+  font-family: var(--font-cinzel), Georgia, serif;
+  letter-spacing: 0.06em;
+}
+[data-skin="co"] .wd-btn:hover {
+  background: linear-gradient(180deg, #2b2118, #1a130d);
+  border-color: #2b2118;
+}
+[data-skin="co"] .wd-btn-ghost,
+[data-skin="co"] .wd-btn-ghost:hover {
+  border-color: transparent;
+  background: transparent;
+  color: #5a4a38;
+}
+
+/* ---------- Elden Ring : or de la Grâce, cadres ciselés, cases taillées en octogone ---------- */
+[data-skin="er"] {
+  --acc: #d4b45f;
+  --acc-ink: #14110a;
+  --acc-soft: rgba(212, 180, 95, 0.14);
+  --acc-link: #f1e2b0;
+  --er-gold: #c9a95a;
+  --er-pale: #efe0ae;
+  --er-cut: 9px;
+}
+[data-skin="er"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 420px at 50% -6%, rgba(255, 214, 120, 0.22), transparent 70%),
+    radial-gradient(160px 700px at 50% 0%, rgba(255, 220, 140, 0.08), transparent 75%),
+    radial-gradient(900px 420px at 50% 115%, rgba(70, 60, 30, 0.35), transparent 70%),
+    linear-gradient(180deg, #17150f, #0c0b08 60%, #080705);
+}
+[data-skin="er"] .wd-title,
+[data-skin="er"] .wd-modal-title {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--er-pale);
+}
+[data-skin="er"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  background: linear-gradient(180deg, #fff6d6 0%, #e3c77a 45%, #9b7a35 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 14px rgba(255, 205, 110, 0.35)) drop-shadow(0 2px 0 #000);
+}
+[data-skin="er"] .wd-panel {
+  border-radius: 0;
+  border: 1px solid rgba(201, 169, 90, 0.55);
+  background:
+    linear-gradient(var(--er-gold), var(--er-gold)) top left / 18px 1px no-repeat,
+    linear-gradient(var(--er-gold), var(--er-gold)) top left / 1px 18px no-repeat,
+    linear-gradient(var(--er-gold), var(--er-gold)) bottom right / 18px 1px no-repeat,
+    linear-gradient(var(--er-gold), var(--er-gold)) bottom right / 1px 18px no-repeat,
+    linear-gradient(180deg, rgba(28, 25, 18, 0.94), rgba(14, 13, 10, 0.95));
+  outline: 1px solid rgba(201, 169, 90, 0.18);
+  outline-offset: 4px;
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+}
+/* Cases taillées : coins coupés en biseau, filet d'or intérieur et losange de Grâce en bas. */
+[data-skin="er"] .wd-cell {
+  border-radius: 0;
+  border-width: 1.5px;
+  clip-path: polygon(
+    var(--er-cut) 0, calc(100% - var(--er-cut)) 0, 100% var(--er-cut), 100% calc(100% - var(--er-cut)),
+    calc(100% - var(--er-cut)) 100%, var(--er-cut) 100%, 0 calc(100% - var(--er-cut)), 0 var(--er-cut)
+  );
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.35), inset 0 0 0 4px rgba(239, 224, 174, 0.12);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+[data-skin="er"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  transform: translateX(-50%) rotate(45deg);
+  background: rgba(239, 224, 174, 0.45);
+  box-shadow: 0 0 6px rgba(255, 210, 120, 0.6);
+}
+[data-skin="er"] .wd-ok {
+  box-shadow: inset 0 0 18px rgba(255, 214, 120, 0.25), inset 0 0 0 4px rgba(239, 224, 174, 0.16);
+}
+[data-skin="er"] .wd-th {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: #d9c68f;
+}
+[data-skin="er"] .wd-av {
+  border: 1.5px solid var(--er-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #0c0b08, 0 0 12px rgba(255, 205, 110, 0.45);
+}
+[data-skin="er"] .wd-hint,
+[data-skin="er"] .wd-hint-reveal {
+  border-radius: 0;
+  border-color: rgba(201, 169, 90, 0.45);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 600;
+}
+[data-skin="er"] .wd-hint[data-state="available"],
+[data-skin="er"] .wd-hint[data-state="open"] {
+  box-shadow: 0 0 14px rgba(255, 205, 110, 0.25);
+}
+[data-skin="er"] .wd-srch {
+  border: 1px solid rgba(201, 169, 90, 0.6);
+  border-radius: 0;
+  background: linear-gradient(180deg, #1c1912, #110f0b);
+  box-shadow: inset 0 0 0 3px #110f0b, inset 0 0 0 4px rgba(201, 169, 90, 0.18);
+}
+[data-skin="er"] .wd-srch:focus-within {
+  border-color: var(--er-pale);
+  box-shadow: inset 0 0 0 3px #110f0b, inset 0 0 0 4px rgba(239, 224, 174, 0.3), 0 0 22px rgba(255, 205, 110, 0.3);
+}
+[data-skin="er"] .wd-srch input {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+[data-skin="er"] .wd-srch input::placeholder {
+  color: #a39472;
+  font-style: italic;
+}
+[data-skin="er"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: #ffe3a0;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(255, 205, 110, 0.9);
+}
+[data-skin="er"] .wd-sug-box {
+  border: 1px solid rgba(201, 169, 90, 0.45);
+  border-radius: 0;
+  background: #14120d;
+}
+[data-skin="er"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 2px 0 0 var(--er-gold);
+  background: rgba(212, 180, 95, 0.08);
+}
+[data-skin="er"] .wd-modal {
+  border: 1px solid rgba(201, 169, 90, 0.7);
+  border-radius: 0;
+  outline: 1px solid rgba(201, 169, 90, 0.25);
+  outline-offset: -6px;
+  background: radial-gradient(500px 220px at 50% 0%, rgba(255, 214, 120, 0.12), transparent 70%), linear-gradient(180deg, #1c1912, #0e0d0a);
+}
+[data-skin="er"] .wd-modal-icon {
+  border: 1px solid var(--er-gold);
+  border-radius: 50%;
+  background: #1c1912;
+  color: #ffe3a0;
+  box-shadow: 0 0 16px rgba(255, 205, 110, 0.45);
+}
+[data-skin="er"] .wd-reveal {
+  border: 1.5px solid var(--er-gold);
+  border-radius: 0;
+  box-shadow: 0 0 0 5px #0c0b08, 0 0 0 6px rgba(201, 169, 90, 0.4), 0 0 30px rgba(255, 205, 110, 0.3);
+}
+[data-skin="er"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+[data-skin="er"] .wd-btn {
+  border: 1px solid rgba(201, 169, 90, 0.7);
+  border-radius: 0;
+  background: linear-gradient(180deg, #2a2416, #17140d);
+  color: var(--er-pale);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  font-size: 1.05em;
+  letter-spacing: 0.1em;
+}
+[data-skin="er"] .wd-btn:hover {
+  border-color: var(--er-pale);
+  background: linear-gradient(180deg, #3a311c, #211c11);
+  box-shadow: 0 0 16px rgba(255, 205, 110, 0.3);
+}
+[data-skin="er"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
 /* ---------- Mobile ---------- */
 /* Les barres avec marges latérales (rouleaux, biseau) ne doivent pas déborder. */
 [data-skin="op"] .wd-search-wrap,
