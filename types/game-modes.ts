@@ -4,7 +4,7 @@
  * 2. add a provider in lib/game-modes.ts that lists its entries with their themes.
  * Client-safe.
  */
-export type GameModeKind = "dle" | "flou" | "competence" | "splash" | "puzzle" | "citation" | "emoji" | "objet" | "implant" | "grille" | "logo";
+export type GameModeKind = "dle" | "flou" | "competence" | "splash" | "puzzle" | "citation" | "emoji" | "musique" | "fruit" | "objet" | "implant" | "grille" | "logo";
 
 /** One playable entry of a mode (a dle universe, a logo pack...). */
 export interface GameModeLink {

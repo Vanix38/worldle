@@ -23,7 +23,9 @@ export const DAILY_SLOTS: Record<string, number> = {
   citation: 4,
   emoji: 5,
   objet: 6,
-  implant: 7,
+  fruit: 7,
+  musique: 8,
+  implant: 9,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */

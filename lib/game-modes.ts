@@ -98,6 +98,26 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/emoji/${u.id}`,
         themes: [u.id],
       })),
+  fruit: () =>
+    getUniverses()
+      .filter((u) => u.fruitMode)
+      .map((u) => ({
+        kind: "fruit",
+        id: u.id,
+        name: u.name,
+        href: `/fruit/${u.id}`,
+        themes: [u.id],
+      })),
+  musique: () =>
+    getUniverses()
+      .filter((u) => u.musicMode)
+      .map((u) => ({
+        kind: "musique",
+        id: u.id,
+        name: u.name,
+        href: `/musique/${u.id}`,
+        themes: [u.id],
+      })),
   objet: () => {
     const ids = new Set(getItemUniverseIds());
     return getUniverses()
@@ -149,7 +169,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "objet", "implant", "grille", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "musique", "fruit", "objet", "implant", "grille", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
