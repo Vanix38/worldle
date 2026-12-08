@@ -14,12 +14,6 @@ import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
 
-/**
- * Flou (px, sur l'icône affichée) selon le nombre de mauvaises réponses ;
- * au-delà de la liste, icône nette (toujours en noir et blanc et tournée).
- */
-export const BLUR_STEPS = [28, 23, 19, 16, 13, 10, 8, 6, 4.5, 3, 2, 1];
-
 /** Rotations possibles (jamais à l'endroit pendant la partie). */
 const ROTATIONS = [90, 180, 270];
 
@@ -111,13 +105,10 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
   const target = state ? byId.get(state.targetId) : undefined;
   const ability = state ? abilities[state.targetId]?.find((a) => a.key === state.abilityKey) : undefined;
 
-  const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
   /** Champion trouvé, touche du sort pas encore proposée. */
   const bonusPending = Boolean(state?.won && !state.bonusGuess);
   const bonusOk = Boolean(state?.bonusGuess && state.bonusGuess === state.abilityKey);
-  const blur = finished ? 0 : BLUR_STEPS[wrongCount] ?? 0;
-  const clearAfter = Math.max(0, BLUR_STEPS.length - wrongCount);
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -157,7 +148,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
   return (
     <div className="flex flex-col items-center gap-5">
       <p className="max-w-md text-center text-sm text-gray-300">
-        {stripAccents("À quel champion appartient cette compétence ? Chaque erreur rend l'icône plus nette.")}
+        {stripAccents("À quel champion appartient cette compétence ?")}
       </p>
 
       <div className="flex w-full max-w-md items-center justify-between gap-2 text-sm text-gray-300">
@@ -165,11 +156,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
           {stripAccents("Essais :")} <strong className="text-white">{state.guessIds.length}</strong>
         </span>
         <span className="text-right">
-          {finished
-            ? stripAccents(state.won ? "Trouvé !" : "Réponse révélée")
-            : clearAfter > 0
-              ? stripAccents(`Icône nette dans ${clearAfter} essai${clearAfter > 1 ? "s" : ""}`)
-              : stripAccents("Icône nette")}
+          {finished ? stripAccents(state.won ? "Trouvé !" : "Réponse révélée") : null}
         </span>
       </div>
 
@@ -177,7 +164,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
         className="relative aspect-square w-full max-w-[16rem] overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 sm:max-w-[20rem]"
         role="img"
         aria-label={stripAccents(
-          finished ? (bonusPending ? target.name : `${abilityLabel}, ${target.name}`) : "Icône floutée de la compétence à deviner"
+          finished ? (bonusPending ? target.name : `${abilityLabel}, ${target.name}`) : "Icône de la compétence à deviner, en noir et blanc et tournée"
         )}
       >
         <div
@@ -192,18 +179,9 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
             src={abilityImageSrc(universeId, target.id, ability.key)}
             alt=""
             draggable={false}
-            className="pointer-events-none h-full w-full select-none object-cover transition-[filter] duration-700 ease-out"
-            style={{ filter: `blur(${blur}px)`, transform: blur > 0 ? "scale(1.15)" : undefined }}
+            className="pointer-events-none h-full w-full select-none object-cover"
           />
         </div>
-        {!finished ? (
-          <div className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40" aria-hidden>
-            <div
-              className="h-full bg-[var(--acc-link,#a99bff)] transition-all duration-700"
-              style={{ width: `${Math.min(100, (wrongCount / BLUR_STEPS.length) * 100)}%` }}
-            />
-          </div>
-        ) : null}
       </div>
 
       {finished ? (
