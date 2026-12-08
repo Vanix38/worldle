@@ -21,6 +21,8 @@ export function OnboardingModal() {
 
   const handleClose = (dismissForever?: boolean) => {
     setIsOpen(false);
+    // La fenêtre du pseudo (classement) attend la fermeture de celle-ci.
+    window.dispatchEvent(new Event("worlddle-onboarding-closed"));
     if (dismissForever) {
       try {
         localStorage.setItem(STORAGE_KEY, "1");

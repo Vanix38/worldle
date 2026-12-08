@@ -19,6 +19,7 @@ import { CharacterSearch, getFirstDisplayAlias } from "./CharacterSearch";
 import { AttributeCell } from "./AttributeCell";
 import { ShareResult } from "./ShareResult";
 import { GameModeSuggestions } from "./GameModeSwitch";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "./DailyModeBar";
 import type { GameModes } from "@/types/game-modes";
 import { GameHintsBar } from "./GameHintsBar";
 import { CharacterAvatar } from "./CharacterAvatar";
@@ -118,13 +119,17 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
     schema,
     submitGuess,
     startNewGame,
+    giveUp,
+    daily,
   } = useGameState(universeId);
+  const isDaily = daily?.mode === "daily";
 
   const [newGameModalOpen, setNewGameModalOpen] = useState(false);
   const [abandonModalOpen, setAbandonModalOpen] = useState(false);
   /** Personnage mystère de la partie qu’on vient d’abandonner (affiché après la nouvelle partie). */
   const [abandonedReveal, setAbandonedReveal] = useState<{ character: Character; tries: number } | null>(null);
-  const [victoryModalDismissed, setVictoryModalDismissed] = useState(false);
+  // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
+  const [victoryModalDismissed, setVictoryModalDismissed] = useState(true);
   const [konamiModalOpen, setKonamiModalOpen] = useState(false);
   const konamiProgressRef = useRef(0);
 
@@ -155,15 +160,24 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
     }
     const previousTarget = target;
     const tries = guessRows.length;
-    startNewGame();
+    giveUp();
     setAbandonModalOpen(false);
     setAbandonedReveal({ character: previousTarget, tries });
-  }, [startNewGame, target, guessRows.length]);
+  }, [giveUp, target, guessRows.length]);
 
   const won = state?.won ?? false;
+  const gaveUp = Boolean(state?.gaveUp);
+  const finished = won || gaveUp;
+  const handleGuess = useCallback(
+    (character: Character) => {
+      submitGuess(character);
+      if (state && !finished && character.id === state.targetId) setVictoryModalDismissed(false);
+    },
+    [submitGuess, state, finished]
+  );
   useEffect(() => {
-    if (won) setVictoryModalDismissed(false);
-  }, [won]);
+    setVictoryModalDismissed(true);
+  }, [daily?.mode]);
 
   useEffect(() => {
     konamiProgressRef.current = 0;
@@ -209,11 +223,12 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
   }
 
   const guessedIds = state.guesses;
-  const showHintsBar = Boolean(target && !won && hintTiers.length > 0);
+  const showHintsBar = Boolean(target && !finished && hintTiers.length > 0);
   const victoryModalOpen = Boolean(won && target && !victoryModalDismissed);
 
   return (
     <div className="min-w-0 max-w-full space-y-6">
+      <DailyModeBar daily={daily} />
       <div
         className={`wd-panel flex flex-col-reverse gap-4 p-4 sm:flex-row sm:items-stretch sm:p-5 ${showHintsBar ? "sm:justify-between" : "sm:justify-end"}`}
       >
@@ -234,19 +249,30 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
             {stripAccents("Essais :")}{" "}
             <b className="font-display text-lg text-[#ffd23f]">{guessRows.length}</b>
           </p>
-          <Button
-            variant="primary"
-            size="md"
-            className="min-h-[2.75rem] w-full"
-            onClick={openNewGameModal}
-            aria-label={stripAccents("Nouvelle partie")}
-          >
-            <span className="flex items-center justify-center gap-2">
-              <FaRedo className="h-4 w-4 shrink-0" aria-hidden />
-              {stripAccents("Nouvelle partie")}
-            </span>
-          </Button>
-          {target && !won ? (
+          {gaveUp && target ? (
+            <p className="text-center text-sm text-gray-300 sm:text-right">
+              {stripAccents("C'était")} <strong className="text-white">{stripAccents(target.name)}</strong>
+            </p>
+          ) : null}
+          {isDaily ? (
+            daily?.dailyDone ? (
+              <NextGameButton daily={daily} onNewGame={startNewGame} className="min-h-[2.75rem] w-full" />
+            ) : null
+          ) : (
+            <Button
+              variant="primary"
+              size="md"
+              className="min-h-[2.75rem] w-full"
+              onClick={openNewGameModal}
+              aria-label={stripAccents("Nouvelle partie")}
+            >
+              <span className="flex items-center justify-center gap-2">
+                <FaRedo className="h-4 w-4 shrink-0" aria-hidden />
+                {stripAccents("Nouvelle partie")}
+              </span>
+            </Button>
+          )}
+          {target && !finished ? (
             <Button
               variant="secondary"
               size="md"
@@ -267,8 +293,8 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
       <div className="relative z-20 mx-auto w-full max-w-3xl">
         <CharacterSearch
           universeId={universeId}
-          onSubmit={submitGuess}
-          disabled={won}
+          onSubmit={handleGuess}
+          disabled={finished}
           guessedIds={guessedIds}
           className="w-full"
           size="lg"
@@ -287,11 +313,14 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
             <ShareResult
               character={target}
               guessCount={guessRows.length}
+              newGameLabel={isDaily ? "Jouer en mode infini" : "Nouvelle partie"}
               onNewGame={() => {
                 setVictoryModalDismissed(true);
-                openNewGameModal();
+                if (isDaily) daily?.setMode("infinite");
+                else openNewGameModal();
               }}
             />
+            <DailyRankingCard daily={daily} />
             <GameModeSuggestions modes={modes} />
           </div>
         ) : null}
@@ -323,7 +352,9 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
         </div>
         <p className="mb-6 text-[15px] leading-relaxed text-gray-300">
           {stripAccents(
-            "La progression actuelle sera perdue et une nouvelle partie commencera."
+            isDaily
+              ? "La réponse sera révélée et le défi du jour sera terminé (le mode infini se débloque)."
+              : "La progression actuelle sera perdue et une nouvelle partie commencera."
           )}
         </p>
         <div className="grid grid-cols-2 gap-3">

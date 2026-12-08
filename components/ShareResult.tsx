@@ -13,6 +13,8 @@ interface ShareResultProps {
   character: Character;
   guessCount: number;
   onNewGame: () => void;
+  /** Libellé du bouton (« Jouer en mode infini » après le défi du jour). */
+  newGameLabel?: string;
 }
 
 function buildGameUrl(universeId: string): string {
@@ -22,7 +24,7 @@ function buildGameUrl(universeId: string): string {
   return `${window.location.origin}${path}`;
 }
 
-export function ShareResult({ character, guessCount, onNewGame }: ShareResultProps) {
+export function ShareResult({ character, guessCount, onNewGame, newGameLabel = "Nouvelle partie" }: ShareResultProps) {
   const { universeId, universeName } = useUniverseData();
   const displayName = stripAccents(character.name);
   const displayUniverse = stripAccents(universeName);
@@ -153,9 +155,9 @@ export function ShareResult({ character, guessCount, onNewGame }: ShareResultPro
         type="button"
         className="inline-flex w-full items-center justify-center gap-2"
         onClick={onNewGame}
-        aria-label={stripAccents("Nouvelle partie")}
+        aria-label={stripAccents(newGameLabel)}
       >
-        {stripAccents("Nouvelle partie")}
+        {stripAccents(newGameLabel)}
       </Button>
     </div>
   );

@@ -1,47 +1,19 @@
 "use client";
 
-import { useState, useCallback, useEffect } from "react";
+import { useCallback, useMemo } from "react";
 import type { GameState, Character } from "@/types/game";
 import type { UniverseId } from "@/types/game";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { getFeedback } from "@/lib/compare";
 import type { AttributeFeedback } from "@/types/game";
+import { useDailyGame } from "@/hooks/useDailyGame";
 
-const STORAGE_KEY = "worlddle-game";
-
-function loadState(universeId: UniverseId): GameState | null {
-  if (typeof window === "undefined") return null;
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw) as GameState;
-    if (parsed.universeId !== universeId) return null;
-    return parsed;
-  } catch {
-    return null;
-  }
-}
-
-function saveState(state: GameState): void {
-  if (typeof window === "undefined") return;
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  } catch {}
-}
+/** Parties infinies, par univers (le défi du jour est sous `${STORAGE_KEY}-daily`). */
+const STORAGE_KEY = "worlddle-game-v2";
 
 function getCharacterById(characters: Character[], id: string): Character | undefined {
   return characters.find((c) => c.id === id);
-}
-
-function createNewGame(universeId: UniverseId, characters: Character[]): GameState {
-  const target = characters[Math.floor(Math.random() * characters.length)];
-  return {
-    universeId,
-    targetId: target.id,
-    guesses: [],
-    won: false,
-  };
 }
 
 export interface GuessRowData {
@@ -50,35 +22,29 @@ export interface GuessRowData {
 }
 
 export function useGameState(universeId: UniverseId) {
-  const { schema } = useUniverseData();
+  const { schema, characters: allCharacters } = useUniverseData();
   // Valeurs ramenées à la progression du joueur (ex. Ace « Vivant » avant Marineford).
   const {
     playableCharacters,
     spoilerSafeCharacters: characters,
     hydrated: spoilerHydrated,
   } = useSpoilerProgress();
-  const [state, setState] = useState<GameState | null>(null);
 
-  useEffect(() => {
-    if (!spoilerHydrated || playableCharacters.length === 0) return;
-    const saved = loadState(universeId);
-    if (saved && playableCharacters.some((c) => c.id === saved.targetId)) {
-      setState(saved);
-    } else {
-      setState(createNewGame(universeId, playableCharacters));
-    }
-  }, [universeId, spoilerHydrated, playableCharacters]);
+  const rankingIds = useMemo(() => allCharacters.map((c) => c.id), [allCharacters]);
+  const candidateIds = useMemo(() => playableCharacters.map((c) => c.id), [playableCharacters]);
 
-  useEffect(() => {
-    if (!state || !spoilerHydrated || playableCharacters.length === 0) return;
-    if (!playableCharacters.some((c) => c.id === state.targetId)) {
-      setState(createNewGame(universeId, playableCharacters));
-    }
-  }, [state, spoilerHydrated, playableCharacters, universeId]);
-
-  useEffect(() => {
-    if (state) saveState(state);
-  }, [state]);
+  const { state, update, newGame, daily } = useDailyGame<GameState>({
+    kind: "dle",
+    themeId: universeId,
+    storageKey: STORAGE_KEY,
+    ready: spoilerHydrated,
+    rankingIds,
+    candidateIds,
+    create: (targetId) => ({ universeId, targetId, guesses: [], won: false }),
+    isFinished: (s) => s.won || Boolean(s.gaveUp),
+    isWon: (s) => s.won,
+    getAttempts: (s) => s.guesses.length,
+  });
 
   const target = state ? getCharacterById(characters, state.targetId) : undefined;
 
@@ -97,22 +63,25 @@ export function useGameState(universeId: UniverseId) {
 
   const submitGuess = useCallback(
     (character: Character) => {
-      if (!state || state.won || !target) return;
+      if (!state || state.won || state.gaveUp || !target) return;
       if (state.guesses.includes(character.id)) return;
-      const newGuesses = [...state.guesses, character.id];
-      setState({
+      update({
         ...state,
-        guesses: newGuesses,
+        guesses: [...state.guesses, character.id],
         won: character.id === state.targetId,
       });
     },
-    [state, target]
+    [state, target, update]
   );
 
-  const startNewGame = useCallback(() => {
-    if (playableCharacters.length === 0) return;
-    setState(createNewGame(universeId, playableCharacters));
-  }, [universeId, playableCharacters]);
+  /** Abandon : en mode infini on enchaîne sur une nouvelle partie, le défi du jour reste révélé. */
+  const giveUp = useCallback(() => {
+    if (!state || state.won || state.gaveUp) return;
+    if (daily?.mode === "daily") update({ ...state, gaveUp: true });
+    else newGame(state.targetId);
+  }, [state, daily?.mode, update, newGame]);
+
+  const startNewGame = useCallback(() => newGame(state?.targetId), [newGame, state?.targetId]);
 
   return {
     state,
@@ -121,5 +90,7 @@ export function useGameState(universeId: UniverseId) {
     schema,
     submitGuess,
     startNewGame,
+    giveUp,
+    daily,
   };
 }

@@ -76,6 +76,10 @@ jobs:
       - name: Build with Next.js
         env:
           NEXT_PUBLIC_BASE_PATH: "/${{ github.event.repository.name }}"
+          # Classement du défi du jour (Supabase). Valeurs publiques : la clé publishable est faite
+          # pour être dans le navigateur, la sécurité est dans les fonctions RPC (supabase/migrations).
+          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL || 'https://hryqpjcvdykjnltwqrml.supabase.co' }}
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_Y2Et1fDsFi3S91FWFc9Egw_fkgFtq3F' }}
         run: ${{ steps.detect-package-manager.outputs.runner }} next build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

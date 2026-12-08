@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { FaFlag, FaRedo } from "react-icons/fa";
+import { useEffect, useMemo, useState } from "react";
+import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { splashImageSrc, type SplashData } from "@/types/splashes";
@@ -13,6 +13,8 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
+import { useDailyGame } from "@/hooks/useDailyGame";
 
 /**
  * Zoom sur le splash art selon le nombre de mauvaises réponses (5 = on voit 1/5 de la largeur
@@ -36,27 +38,8 @@ interface SplashGameState {
   bonusGuess?: number;
 }
 
-function loadState(universeId: string): SplashGameState | null {
-  try {
-    const all = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") as Record<string, SplashGameState>;
-    return all[universeId] ?? null;
-  } catch {
-    return null;
-  }
-}
-
-function saveState(universeId: string, state: SplashGameState) {
-  try {
-    const all = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") as Record<string, SplashGameState>;
-    all[universeId] = state;
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
-  } catch {
-    // stockage indisponible : partie non sauvegardée
-  }
-}
-
-const pick = <T,>(list: T[]): T => list[Math.floor(Math.random() * list.length)];
-const between = (min: number, max: number) => min + Math.random() * (max - min);
+const pick = <T,>(list: T[], rand: () => number = Math.random): T => list[Math.floor(rand() * list.length)];
+const between = (min: number, max: number, rand: () => number = Math.random) => min + rand() * (max - min);
 
 interface SplashGuessBoardProps {
   universeId: string;
@@ -67,47 +50,40 @@ interface SplashGuessBoardProps {
 export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoardProps) {
   const { characters } = useUniverseData();
   const { playableCharacters, hydrated } = useSpoilerProgress();
-  const [state, setState] = useState<SplashGameState | null>(null);
-  const [victoryDismissed, setVictoryDismissed] = useState(false);
+  // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
+  const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (splashes[c.id]?.length ?? 0) > 0),
     [playableCharacters, splashes]
   );
 
-  const newGame = useCallback(
-    (previousId?: string) => {
-      if (candidates.length === 0) return;
-      const pool = candidates.length > 1 ? candidates.filter((c) => c.id !== previousId) : candidates;
-      const target = pick(pool);
-      const next: SplashGameState = {
-        targetId: target.id,
-        skinNum: pick(splashes[target.id]).num,
-        // Plutôt vers le centre et le haut, là où sont en général les champions.
-        focusX: between(0.25, 0.75),
-        focusY: between(0.2, 0.65),
-        guessIds: [],
-        won: false,
-        gaveUp: false,
-      };
-      setState(next);
-      setVictoryDismissed(false);
-      saveState(universeId, next);
-    },
-    [candidates, splashes, universeId]
-  );
+  const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
+  const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
+  const { state, update, newGame, daily } = useDailyGame<SplashGameState>({
+    kind: "splash",
+    themeId: universeId,
+    storageKey: STORAGE_KEY,
+    ready: hydrated,
+    rankingIds,
+    candidateIds,
+    create: (targetId, rand) => ({
+      targetId,
+      skinNum: pick(splashes[targetId], rand).num,
+      // Plutôt vers le centre et le haut, là où sont en général les champions.
+      focusX: between(0.25, 0.75, rand),
+      focusY: between(0.2, 0.65, rand),
+      guessIds: [],
+      won: false,
+      gaveUp: false,
+    }),
+    isValid: (s) => Boolean(splashes[s.targetId]?.some((x) => x.num === s.skinNum)),
+    isFinished: (s) => s.won || s.gaveUp,
+    isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
+  });
 
-  useEffect(() => {
-    if (!hydrated || state) return;
-    const saved = loadState(universeId);
-    if (
-      saved &&
-      candidates.some((c) => c.id === saved.targetId) &&
-      splashes[saved.targetId]?.some((s) => s.num === saved.skinNum)
-    )
-      setState(saved);
-    else newGame();
-  }, [hydrated, state, universeId, candidates, splashes, newGame]);
+  useEffect(() => setVictoryDismissed(true), [daily?.mode]);
 
   const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
   const target = state ? byId.get(state.targetId) : undefined;
@@ -130,22 +106,21 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
       guessIds: [character.id, ...state.guessIds],
       won: character.id === state.targetId,
     };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
+    if (next.won) setVictoryDismissed(false);
   };
 
   const handleBonus = (num: number) => {
     if (!state || !bonusPending) return;
     const next = { ...state, bonusGuess: num };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
+    setVictoryDismissed(false);
   };
 
   const handleGiveUp = () => {
     if (!state || finished) return;
     const next = { ...state, gaveUp: true };
-    setState(next);
-    saveState(universeId, next);
+    update(next);
   };
 
   if (!state || !target || !skin) {
@@ -160,6 +135,7 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
 
   return (
     <div className="flex flex-col items-center gap-5">
+      <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
         {stripAccents("À quel champion appartient ce splash art ? Chaque erreur dézoome l'image.")}
       </p>
@@ -247,12 +223,7 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
               <p className="text-center text-sm text-gray-300">{stripAccents(skin.name)}</p>
             </>
           )}
-          <Button type="button" variant="primary" onClick={() => newGame(target.id)}>
-            <span className="inline-flex items-center gap-2">
-              <FaRedo className="h-3.5 w-3.5" aria-hidden />
-              {stripAccents("Nouvelle partie")}
-            </span>
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       ) : (
         <div className="flex w-full max-w-xl flex-col items-center gap-3">
@@ -310,9 +281,8 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
             {stripAccents(bonusOk ? "Bonus réussi : bonne apparence !" : bonusMissText)}
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(skin.name)}</p>
-          <Button type="button" variant="primary" className="w-full" onClick={() => newGame(target.id)}>
-            {stripAccents("Nouvelle partie")}
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>
