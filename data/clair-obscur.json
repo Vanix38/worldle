@@ -1,0 +1,4155 @@
+{
+  "id": "clair-obscur",
+  "name": "Clair Obscur : Expedition 33",
+  "hintInterval": 5,
+  "fieldPrevalence": {
+    "gender": 1,
+    "species": 1,
+    "category": 1,
+    "affiliation": 1,
+    "zone": 1,
+    "weakness": 1,
+    "status": 1,
+    "firstAppearance": 1,
+    "hint1": 1,
+    "hint2": 1,
+    "hint3": 1,
+    "difficulty": 1,
+    "aliases": 0.241
+  },
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme d'après le wiki ; « Aucun » pour les Nevrons et quand le wiki ne dit rien."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "description": "Humain, Gestral, Nevron, Axon, Grandis, Créature (Esquie, François), Création de Renoir ou Entité (la Peintresse)."
+    },
+    "category": {
+      "header": "Catégorie",
+      "fonction": "Classique",
+      "description": "Personnage jouable, Allié, PNJ, Marchand, Boss, Boss optionnel ou Ennemi."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Expédition 33, Expédition Zéro, Lumière, Famille Dessendre, Gestrals, Nevrons, Axons, Grandis… Orange si une affiliation est commune. Sans spoiler : une affiliation révélée plus tard n'apparaît qu'une fois la zone cochée."
+    },
+    "zone": {
+      "header": "Zone",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise (noms VF du jeu). Orange si une zone est commune."
+    },
+    "weakness": {
+      "header": "Faiblesse",
+      "fonction": "Multivalue",
+      "description": "Faiblesse(s) élémentaire(s) d'après le wiki : Physique, Feu, Glace, Foudre, Terre, Clair, Obscur. « Aucune » pour les alliés et quand le wiki n'en donne pas."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Selon la fin (sort qui dépend de la fin choisie). Sans spoiler : le statut affiché est celui connu à la dernière zone cochée."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Zone où on le rencontre pour la première fois, rangée par acte. Sert à « Qu'as-tu déjà vu ? ». Les zones optionnelles ne comptent que si tu les coches.",
+      "nonChronologicalGroups": [
+        "Zones optionnelles"
+      ],
+      "order": {
+        "Prologue": [
+          "Lumière (Prologue)"
+        ],
+        "Acte I": [
+          "Vallons fleuris",
+          "Océan suspendu",
+          "Sanctuaire ancien",
+          "Village des Gestrals",
+          "Nid d'Esquie",
+          "Falaises de Rochevague"
+        ],
+        "Acte II": [
+          "Terres oubliées",
+          "Gare de Monoco",
+          "Vieille Lumière",
+          "Visages",
+          "Sirène",
+          "Le Monolithe"
+        ],
+        "Acte III": [
+          "Lumière (Acte III)",
+          "Fins"
+        ],
+        "Zones optionnelles": [
+          "Campement",
+          "Rives obscures",
+          "Moisson dorée",
+          "Feuilles Ambrées",
+          "Grotte côtière",
+          "Grotte de Rochevague",
+          "Arène Secrète des Gestrals",
+          "Petit Bourgeon",
+          "Caverne Écrasante",
+          "Glacier Ardent",
+          "La Fontaine",
+          "Dunes de Sirène",
+          "Sylve cramoisie",
+          "L'Atelier",
+          "L'Aspirante",
+          "Manoir Suspendu",
+          "Esquisses de Verso",
+          "Esquisses de Renoir",
+          "Tour Sans Fin",
+          "Le Continent"
+        ]
+      }
+    },
+    "hint1": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans l'histoire, sans spoiler.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "hint2": {
+      "header": "Capacité",
+      "fonction": "Indice",
+      "description": "Indice 2 : capacité, attaque ou action marquante.",
+      "hint": {
+        "prompt": "Capacité",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "hint3": {
+      "header": "Signe distinctif",
+      "fonction": "Indice",
+      "description": "Indice 3 : apparence reconnaissable.",
+      "hint": {
+        "prompt": "Signe distinctif",
+        "icon": "FaEye",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (importance dans le jeu)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms anglais et surnoms (recherche uniquement)."
+    }
+  },
+  "characters": [
+    {
+      "id": "aberration",
+      "name": "Aberration",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Création de Renoir",
+      "category": "Ennemi",
+      "affiliation": [
+        "Aucune"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Hybride qui ralentit l'Expédition",
+      "hint2": "Créé pour bloquer l'Expédition",
+      "hint3": "Corps difforme",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "adrien",
+      "name": "Adrien",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Un des trois apprentis de Gustave",
+      "hint2": "Apprend l'ingénierie avec Gustave",
+      "hint3": "Garçon en uniforme bleu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alan",
+      "name": "Alan",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Commandant de l'Expédition 33",
+      "hint2": "Mène le débarquement sur le Continent",
+      "hint3": "Barbe et veste d'expédition",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "alexandre",
+      "name": "Alexandre",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Un des trois apprentis de Gustave",
+      "hint2": "Apprend l'ingénierie avec Gustave",
+      "hint3": "Jeune homme aux cheveux bruns",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alexcyclo",
+      "name": "Alexcyclo",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Marchand près du théâtre",
+      "hint2": "Vend une tenue Sakapatate",
+      "hint3": "Gestral violet aux pointes blanches",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "alexsoundro",
+      "name": "Alexsoundro",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Gardien d'un Gestral qui vient de renaître",
+      "hint2": "Veut faire descendre Purumi de sa colonne",
+      "hint3": "Grand Gestral crème et bleu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "alicenisa",
+      "name": "Alicenisa",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Clin d'œil à la chanteuse de la BO",
+      "hint2": "Ne dit rien quand on lui parle",
+      "hint3": "Assis à côté d'un guitariste",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "alicia",
+      "name": "Alicia",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "Boss",
+      "affiliation": [
+        "Famille Dessendre"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Version peinte et brisée d'une fille de la famille",
+      "hint2": "Combat avec la couleur",
+      "hint3": "Masque géométrique et brûlures",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "aline-dessendre",
+      "name": "Aline Dessendre",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Famille Dessendre"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Peintre réfugiée dans une toile",
+      "hint2": "Peint des mondes entiers",
+      "hint3": "Cheveux bouclés grisonnants",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "amandine",
+      "name": "Amandine",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Coiffeuse de Lumière",
+      "hint2": "Coiffe les expéditionnaires au festival",
+      "hint3": "Lunettes de soleil rouges",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "amphorien",
+      "name": "Amphorien",
+      "aliases": [
+        "Jar"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Moisson dorée"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Moisson dorée",
+      "hint1": "Nevron en forme de ruche",
+      "hint2": "Frappe avec un lampadaire",
+      "hint3": "Lampadaire comme arme",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "amphorien-inacheve",
+      "name": "Amphorien inachevé",
+      "aliases": [
+        "Unfinished Jar"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "PNJ",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vallons fleuris"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Nevron blanc qui parle",
+      "hint2": "Demande qu'on rallume sa lampe",
+      "hint3": "Amphorien tout blanc",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "antoine",
+      "name": "Antoine",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Habitant qui pose des devinettes",
+      "hint2": "Fait gagner un jeton de festival",
+      "hint3": "Crâne rasé",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "arbuscule",
+      "name": "Arbuscule",
+      "aliases": [
+        "Sapling"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Feuilles Ambrées"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Feuilles Ambrées",
+      "hint1": "Arbre envahi de résine",
+      "hint2": "Marque ses cibles",
+      "hint3": "Écorce couverte de résine",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "arbuscule-geant",
+      "name": "Arbuscule géant",
+      "aliases": [
+        "Giant Sapling"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Caverne Écrasante"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Caverne Écrasante",
+      "hint1": "Boss d'une caverne qui se referme",
+      "hint2": "Les murs se resserrent",
+      "hint3": "Arbuscule énorme",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bagara",
+      "name": "Bagara",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Arène Secrète des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Arène Secrète des Gestrals",
+      "hint1": "Organise un club de combat secret",
+      "hint2": "Propose des duels clandestins",
+      "hint3": "Gestral turquoise et brun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ballerine",
+      "name": "Ballerine",
+      "aliases": [
+        "Ballet"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sirène",
+        "Dunes de Sirène"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sirène",
+      "hint1": "Pantin volant du colisée",
+      "hint2": "Danse dans les airs",
+      "hint3": "Pantin élancé masqué",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bastien",
+      "name": "Bastien",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Futur commandant de l'Expédition 34",
+      "hint2": "Remplacera le commandant si l'Expédition échoue",
+      "hint3": "Costume sombre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "benoit",
+      "name": "Benoit",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Habitant qui accepte son Gommage",
+      "hint2": "Porte une guirlande de fleurs",
+      "hint3": "Guirlande de fleurs",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "berrami",
+      "name": "Berrami",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Copie les journaux d'expédition",
+      "hint2": "Récompense en Couleurs de Lumina",
+      "hint3": "Grand Gestral bleu et blanc",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bertrand-grosses-mains",
+      "name": "Bertrand Grosses Mains",
+      "aliases": [
+        "Bertrand Big Hands"
+      ],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Ennemi",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Arène Secrète des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Arène Secrète des Gestrals",
+      "hint1": "Combattant de l'arène secrète",
+      "hint2": "Frappe avec ses mains énormes",
+      "hint3": "Mains géantes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "blanche",
+      "name": "Blanche",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "La Fontaine"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "La Fontaine",
+      "hint1": "Nevron inachevée qui protège les autres",
+      "hint2": "Combat si on a tué des Nevrons inachevés",
+      "hint3": "Noire inachevée toute blanche",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "boucheclier",
+      "name": "Boucheclier",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Visages"
+      ],
+      "weakness": [
+        "Feu",
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Visages",
+      "hint1": "Créature massive de l'île de Visages",
+      "hint2": "Bouclier en forme de tête",
+      "hint3": "Bouclier-tête",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bourgeon",
+      "name": "Bourgeon",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Boss optionnel de l'Océan suspendu",
+      "hint2": "Écrase avec son corps",
+      "hint3": "Bourgeon géant",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bourgeon-inacheve",
+      "name": "Bourgeon inachevé",
+      "aliases": [
+        "Unfinished Bourgeon"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Petit Bourgeon"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Petit Bourgeon",
+      "hint1": "Nevron inachevé qui veut grandir",
+      "hint2": "Demande de l'aide pour voir sa créatrice",
+      "hint3": "Petit Bourgeon pâle",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "braseleur",
+      "name": "Braseleur",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Glacier Ardent"
+      ],
+      "weakness": [
+        "Feu",
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Glacier Ardent",
+      "hint1": "Humanoïde moitié gelé, moitié en fusion",
+      "hint2": "Marteau",
+      "hint3": "Corps mi-glace mi-lave",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bruleur",
+      "name": "Bruleur",
+      "aliases": [
+        "Bruler"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Nevron aquatique costaud",
+      "hint2": "Attaque à l'ancre",
+      "hint3": "Masse aquatique",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bruleur-inacheve",
+      "name": "Bruleur inachevé",
+      "aliases": [
+        "Unfinished Bruler"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Marchand",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Grotte côtière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Grotte côtière",
+      "hint1": "Nevron inachevé qui tient une armurerie",
+      "hint2": "Combat amical avant de vendre",
+      "hint3": "Bruleur inachevé",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "benisseur",
+      "name": "Bénisseur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Nevron costaud sans arme",
+      "hint2": "Fait apparaître une lance",
+      "hint3": "Disque de liquide sur la tête",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "carrabi",
+      "name": "Carrabi",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Le Continent"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Marchand installé sur une plage",
+      "hint2": "Vend des tenues de Lumière",
+      "hint3": "Gestral de plage",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "catherine",
+      "name": "Catherine",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Recrute des volontaires en ville",
+      "hint2": "Tient un stand de recrutement",
+      "hint3": "Cheveux roux attachés",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "chalier",
+      "name": "Chalier",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Soldat des Terres oubliées",
+      "hint2": "Épée, lance ou marteau",
+      "hint3": "Armure partielle",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chapelier",
+      "name": "Chapelier",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Visages"
+      ],
+      "weakness": [
+        "Feu",
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Visages",
+      "hint1": "Petit Nevron monté sur un visage",
+      "hint2": "Lance des masques",
+      "hint3": "Haut-de-forme et hallebarde",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "charognard",
+      "name": "Charognard",
+      "aliases": [
+        "Scavenger"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Feuilles Ambrées"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Feuilles Ambrées",
+      "hint1": "Boss caché des Feuilles Ambrées",
+      "hint2": "Assombrit le ciel",
+      "hint3": "Torse volant couvert de masques",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chevaliere-en-acier",
+      "name": "Chevalière en acier",
+      "aliases": [
+        "Steel Chevalière"
+      ],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vieille Lumière"
+      ],
+      "weakness": [
+        "Physique"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vieille Lumière",
+      "hint1": "Gardienne en armure d'acier",
+      "hint2": "Fait pleuvoir des projectiles",
+      "hint3": "Armure d'acier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chevaliere-en-ceramique",
+      "name": "Chevalière en céramique",
+      "aliases": [
+        "Ceramic Chevalière"
+      ],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vieille Lumière"
+      ],
+      "weakness": [
+        "Glace",
+        "Feu",
+        "Terre",
+        "Foudre",
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vieille Lumière",
+      "hint1": "Gardienne en armure de céramique",
+      "hint2": "Grande épée",
+      "hint3": "Armure de céramique",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chevaliere-en-or",
+      "name": "Chevalière en or",
+      "aliases": [
+        "Gold Chevalière"
+      ],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Falaises de Rochevague",
+        "Vieille Lumière",
+        "Sylve cramoisie"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Gardienne en armure dorée",
+      "hint2": "Attaques de glace et de feu",
+      "hint3": "Armure dorée et grande épée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chorale",
+      "name": "Chorale",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sirène"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sirène",
+      "hint1": "Boule de tissu en lévitation",
+      "hint2": "Chante pour ses alliés",
+      "hint3": "Masques brisés sur une boule",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "clair",
+      "name": "Clair",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sylve cramoisie"
+      ],
+      "weakness": [
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sylve cramoisie",
+      "hint1": "Humanoïde fait de lumière",
+      "hint2": "Frappe qui réduit au silence",
+      "hint3": "Corps lumineux",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "clair-obscur",
+      "name": "Clair Obscur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Le Monolithe"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Le Monolithe",
+      "hint1": "Fusion de deux Nevrons opposés",
+      "hint2": "Alterne Clair et Obscur",
+      "hint3": "Moitié lumière, moitié ténèbres",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "clea",
+      "name": "Clea",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Famille Dessendre"
+      ],
+      "zone": [
+        "Manoir Suspendu"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Manoir Suspendu",
+      "hint1": "Superboss qui crée les Nevrons",
+      "hint2": "Invoque des Nevrons parfaits",
+      "hint3": "Peau grise craquelée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "clea-dessendre",
+      "name": "Clea Dessendre",
+      "aliases": [
+        "La Maîtresse"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Famille Dessendre"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Peintre de génie de la famille",
+      "hint2": "Peint par-dessus les créations des autres",
+      "hint3": "Cheveux auburn avec frange",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "colette",
+      "name": "Colette",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Gardienne de reliques d'avant la Fracture",
+      "hint2": "Les échange contre des jetons de festival",
+      "hint3": "Chapeau noir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "contorsionniste",
+      "name": "Contorsionniste",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Visages",
+        "Lumière"
+      ],
+      "weakness": [
+        "Feu",
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Visages",
+      "hint1": "Pantin aux mouvements étranges",
+      "hint2": "Absorbe la vie",
+      "hint3": "Grand pantin désarticulé",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cruleur",
+      "name": "Cruleur",
+      "aliases": [
+        "Cruler"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Nevron aquatique costaud",
+      "hint2": "Accompagne souvent un Bruleur",
+      "hint3": "Corps couvert de coquillages",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cruleur-inacheve",
+      "name": "Cruleur inachevé",
+      "aliases": [
+        "Unfinished Cruler"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Marchand",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Grotte côtière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Grotte côtière",
+      "hint1": "Associé d'un autre Nevron marchand",
+      "hint2": "Combat amical avant de vendre",
+      "hint3": "Cruleur inachevé",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "creation",
+      "name": "Création",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Création de Renoir",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Aucune"
+      ],
+      "zone": [
+        "Lumière",
+        "Esquisses de Renoir"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Monstre fait d'expéditionnaires morts",
+      "hint2": "S'envole et lance des orbes du Néant",
+      "hint3": "Quadrupède fait de corps",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cultiste-faucheur",
+      "name": "Cultiste faucheur",
+      "aliases": [
+        "Reaper Cultist"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Falaises de Rochevague"
+      ],
+      "weakness": [
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Petit Nevron vêtu de blanc",
+      "hint2": "Faux et projectiles d'ombre",
+      "hint3": "Trois orbes rouges autour de lui",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cultiste-epeiste",
+      "name": "Cultiste épéiste",
+      "aliases": [
+        "Greatsword Cultist"
+      ],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Falaises de Rochevague"
+      ],
+      "weakness": [
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Silhouette vêtue de noir",
+      "hint2": "Épée blanche ensanglantée",
+      "hint3": "Grande épée blanche",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cyril",
+      "name": "Cyril",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Jeune journaliste de Lumière",
+      "hint2": "Cherche un titre pour son article",
+      "hint3": "Veste verte",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "danseuse",
+      "name": "Danseuse",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Glacier Ardent"
+      ],
+      "weakness": [
+        "Feu",
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Glacier Ardent",
+      "hint1": "Danseuse de glace en lévitation",
+      "hint2": "Combos de danse",
+      "hint3": "Corps de glace au cœur de feu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "delsitra",
+      "name": "Delsitra",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Marchand près de l'usine à Sakapatates",
+      "hint2": "Vend des tenues Sakapatate",
+      "hint3": "Gestral blanc et brun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dominique-grands-pieds",
+      "name": "Dominique Grands Pieds",
+      "aliases": [
+        "Dominique Giant Feet"
+      ],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Ennemi",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Arène Secrète des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Arène Secrète des Gestrals",
+      "hint1": "Combattant de l'arène secrète",
+      "hint2": "Frappe avec ses pieds énormes",
+      "hint3": "Pieds géants",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dualliste",
+      "name": "Dualliste",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Tueur d'expéditionnaires des Terres oubliées",
+      "hint2": "Fait apparaître une seconde épée",
+      "hint3": "Quatre bras et longue épée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "demineur",
+      "name": "Démineur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Petit Nevron flottant",
+      "hint2": "Pose des mines",
+      "hint3": "Casque de scaphandrier et algues",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "eesda",
+      "name": "Eesda",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Racketteur de la ruelle du bazar",
+      "hint2": "Combat avant de vendre ses objets",
+      "hint3": "Gestral vert et brun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "eloise",
+      "name": "Eloise",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Jeune femme rancunière envers les Expéditions",
+      "hint2": "Son père est parti avec l'Expédition 34",
+      "hint3": "Veste noire",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "emma",
+      "name": "Emma",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Cheffe du conseil de Lumière",
+      "hint2": "Reste à Lumière pour la protéger",
+      "hint3": "Grand chapeau noir",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ]
+    },
+    {
+      "id": "esquie",
+      "name": "Esquie",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Créature",
+      "category": "Allié",
+      "affiliation": [
+        "Aucune"
+      ],
+      "zone": [
+        "Nid d'Esquie",
+        "Le Continent"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Nid d'Esquie",
+      "hint1": "Créature légendaire qui sert de monture",
+      "hint2": "Vole, nage et brise les rochers",
+      "hint3": "Énorme guimauve à moustache",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "estelle",
+      "name": "Estelle",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Sculptrice de Lumière",
+      "hint2": "A sculpté une statue d'Esquie",
+      "hint3": "Gilet et chemise blanche",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "eugene",
+      "name": "Eugène",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Habitant gommé devant ses amis",
+      "hint2": "Fait ses adieux au port",
+      "hint3": "Casquette plate",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "florian",
+      "name": "Florian",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Adorateur de la Peintresse",
+      "hint2": "Traite les autres de blasphémateurs",
+      "hint3": "Costume brun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Créature",
+      "category": "Boss",
+      "affiliation": [
+        "Aucune"
+      ],
+      "zone": [
+        "Nid d'Esquie"
+      ],
+      "weakness": [
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Nid d'Esquie",
+      "hint1": "Voisin grincheux d'Esquie",
+      "hint2": "Vole les rochers d'Esquie",
+      "hint3": "Tortue géante couverte de champignons bleus",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gargant",
+      "name": "Gargant",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Glacier Ardent"
+      ],
+      "weakness": [
+        "Feu",
+        "Glace"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Glacier Ardent",
+      "hint1": "Boss gelé au sommet du Glacier Ardent",
+      "hint2": "Alterne glace et feu",
+      "hint3": "Membres en forme de marteaux",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gault",
+      "name": "Gault",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Moisson dorée",
+        "Feuilles Ambrées"
+      ],
+      "weakness": [
+        "Feu",
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Moisson dorée",
+      "hint1": "Ruche ambulante",
+      "hint2": "Coups de poing",
+      "hint3": "Ruche sur pattes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "glaise",
+      "name": "Glaise",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Moisson dorée",
+        "Feuilles Ambrées"
+      ],
+      "weakness": [
+        "Feu",
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Moisson dorée",
+      "hint1": "Colosse des Feuilles Ambrées",
+      "hint2": "Frappe le sol",
+      "hint3": "Tête en boule de résine",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "glissando",
+      "name": "Glissando",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sirène"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Sirène",
+      "hint1": "Gardien du colisée de Sirène",
+      "hint2": "Invoque des Ballerines",
+      "hint3": "Serpent de tissu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "goblu",
+      "name": "Goblu",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Boss final de l'Océan suspendu",
+      "hint2": "Fait pousser des fleurs pour se soigner",
+      "hint3": "Corps rond couvert de fleurs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "golgra",
+      "name": "Golgra",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Gestral",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Cheffe des Gestrals",
+      "hint2": "Meilleure combattante du village",
+      "hint3": "Immense Gestrale musclée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "grosse-tete",
+      "name": "Grosse Tête",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Grotte côtière"
+      ],
+      "weakness": [
+        "Obscur"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Grotte côtière",
+      "hint1": "Boss d'une grotte côtière",
+      "hint2": "Rebondit sur l'Expédition",
+      "hint3": "Tête aussi grosse que le corps",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "guillaume",
+      "name": "Guillaume",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Un des trois apprentis de Gustave",
+      "hint2": "Apprend l'ingénierie avec Gustave",
+      "hint3": "Garçon aux cheveux courts",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gustave",
+      "name": "Gustave",
+      "aliases": [
+        "Monsieur G"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "Personnage jouable",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Ingénieur de Lumière devenu expéditionnaire",
+      "hint2": "Épée et bras mécanique Lumina",
+      "hint3": "Moustache et bras gauche mécanique",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Terres oubliées"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ]
+    },
+    {
+      "id": "habitant-de-lumiere",
+      "name": "Habitant de Lumière",
+      "aliases": [
+        "Lumière Citizen"
+      ],
+      "gender": "Aucun",
+      "species": "Création de Renoir",
+      "category": "Ennemi",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Habitant recréé pour bloquer l'Expédition",
+      "hint2": "Attaque l'Expédition dans Lumière",
+      "hint3": "Silhouette blanchâtre",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "henri",
+      "name": "Henri",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Habitant méfiant envers les Pictos",
+      "hint2": "Préfère les Pictos sur les machines",
+      "hint3": "Lunettes et bretelles",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "hexga",
+      "name": "Hexga",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Falaises de Rochevague"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Colosse de roche des falaises",
+      "hint2": "Frappe avec un cylindre hexagonal",
+      "hint3": "Cristaux hexagonaux sur le dos",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean",
+      "name": "Jean",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Ami d'un homme qui va être gommé",
+      "hint2": "Maudit la Peintresse au port",
+      "hint3": "Casquette",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jerijeri",
+      "name": "Jerijeri",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Falaises de Rochevague"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Marchand caché près d'un raccourci",
+      "hint2": "Combat avant de vendre ses objets",
+      "hint3": "Gestral bleu et violet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jujubree",
+      "name": "Jujubree",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Marchand du bazar des Gestrals",
+      "hint2": "Transforme les Pictos bizarres",
+      "hint3": "Gestral brun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jules",
+      "name": "Jules",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Fils qui veut devenir expéditionnaire",
+      "hint2": "Reçoit un uniforme cousu par son père",
+      "hint3": "Enfant au béret rouge",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "julie",
+      "name": "Julie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition Zéro"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Membre de l'Expédition Zéro, vue en souvenirs",
+      "hint2": "Maniait l'épée Delaram",
+      "hint3": "Longs cheveux sombres",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "julien-petite-tete",
+      "name": "Julien Petite Tête",
+      "aliases": [
+        "Julien Tiny Head"
+      ],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Ennemi",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Arène Secrète des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Arène Secrète des Gestrals",
+      "hint1": "Combattant de l'arène secrète",
+      "hint2": "Esquive grâce à sa petite tête",
+      "hint3": "Tête minuscule",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jerome",
+      "name": "Jérôme",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Expéditionnaire optimiste",
+      "hint2": "Ordonne la retraite au débarquement",
+      "hint3": "Coupe courte et uniforme",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "karatom",
+      "name": "Karatom",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Constructeur et pilote de Sakapatate",
+      "hint2": "Veut construire un Sakapatate encore meilleur",
+      "hint3": "Gestral bleu et violet",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kasumi",
+      "name": "Kasumi",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Marchand des Terres oubliées",
+      "hint2": "Combat avant de vendre ses objets",
+      "hint3": "Gestral orange et jaune",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "l-aspirante",
+      "name": "L'Aspirante",
+      "aliases": [
+        "Reacher"
+      ],
+      "gender": "Femme",
+      "species": "Axon",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Axons"
+      ],
+      "zone": [
+        "L'Aspirante"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "L'Aspirante",
+      "hint1": "Axon pacifique qui veut toucher le ciel",
+      "hint2": "Ses Nevrons ne sont pas agressifs",
+      "hint3": "Tour vivante tendue vers le ciel",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "la-peintresse",
+      "name": "La Peintresse",
+      "aliases": [
+        "Peintresse"
+      ],
+      "gender": "Femme",
+      "species": "Entité",
+      "category": "Boss",
+      "affiliation": [
+        "Aucune"
+      ],
+      "zone": [
+        "Le Monolithe"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Le Monolithe",
+      "hint1": "Géante qui peint un nombre sur le Monolithe",
+      "hint2": "Provoque le Gommage",
+      "hint3": "Silhouette géante au visage voilé",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "lancelier",
+      "name": "Lancelier",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vallons fleuris"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Sentinelle silencieuse",
+      "hint2": "Ne lâche jamais sa longue lance",
+      "hint3": "Chevalier de pierre à orbe noir",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "limonsol",
+      "name": "Limonsol",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Organise les combats de l'arène du village",
+      "hint2": "Propose des duels",
+      "hint3": "Gestral jaune aux cheveux volumineux",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lorieniso",
+      "name": "Lorieniso",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Clin d'œil au compositeur de la BO",
+      "hint2": "Joue de la guitare sans parler",
+      "hint3": "Gestral guitariste",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "lucie",
+      "name": "Lucie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "A renoncé à partir avec l'Expédition 33",
+      "hint2": "Reste vivre sa dernière année en paix",
+      "hint3": "Béret et col roulé rouge",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "lucien",
+      "name": "Lucien",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Expéditionnaire de l'Expédition 33",
+      "hint2": "Se cache avec Gustave au débarquement",
+      "hint3": "Cheveux mi-longs",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "lune",
+      "name": "Lune",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "Personnage jouable",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Chercheuse, fille de célèbres chercheurs",
+      "hint2": "Sorts élémentaires et taches de couleur",
+      "hint3": "Longs cheveux noirs",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ]
+    },
+    {
+      "id": "lustrion",
+      "name": "Lustrion",
+      "aliases": [
+        "Luster"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Nevron aquatique très rapide",
+      "hint2": "Combos de trois coups",
+      "hint3": "Bec rouge",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Survivant du débarquement",
+      "hint2": "Rejoint l'Arbre Indigo",
+      "hint3": "Cheveux bouclés",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "maelle",
+      "name": "Maelle",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "Personnage jouable",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Benjamine de l'Expédition, sœur adoptive de Gustave",
+      "hint2": "Rapière et postures de combat",
+      "hint3": "Cheveux roux et cicatrice au visage",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Expédition 33"
+          ]
+        },
+        {
+          "value": [
+            "Expédition 33",
+            "Famille Dessendre"
+          ],
+          "from": "Le Monolithe"
+        }
+      ]
+    },
+    {
+      "id": "mandelgo",
+      "name": "Mandelgo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Vieille Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vieille Lumière",
+      "hint1": "Marchand qui trouve Vieille Lumière géniale",
+      "hint2": "Combat avant de vendre ses objets",
+      "hint3": "Gestral rose et blanc",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "marchand-grandis",
+      "name": "Marchand grandis",
+      "aliases": [
+        "Grandis Merchant"
+      ],
+      "gender": "Aucun",
+      "species": "Grandis",
+      "category": "Marchand",
+      "affiliation": [
+        "Grandis"
+      ],
+      "zone": [
+        "Gare de Monoco"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Gare de Monoco",
+      "hint1": "Marchand d'un peuple de géants",
+      "hint2": "Vend dans la gare de Monoco",
+      "hint3": "Géant à masque",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "marie",
+      "name": "Marie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Mère qui défend d'avoir des enfants",
+      "hint2": "Se dispute avec Sophie",
+      "hint3": "Chapeau et robe à carreaux",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Lumière (Acte III)"
+        }
+      ]
+    },
+    {
+      "id": "matthieu-le-colosse",
+      "name": "Matthieu le Colosse",
+      "aliases": [
+        "Matthieu the Colossus"
+      ],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Ennemi",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Arène Secrète des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Arène Secrète des Gestrals",
+      "hint1": "Combattant de l'arène secrète",
+      "hint2": "Écrase par sa taille",
+      "hint3": "Gestral colossal",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "maxime",
+      "name": "Maxime",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Veuf qui noie son chagrin",
+      "hint2": "Ivre devant le Grand Café",
+      "hint3": "Haut-de-forme",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "maitre-des-lampes",
+      "name": "Maître des lampes",
+      "aliases": [
+        "Lampmaster"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Falaises de Rochevague",
+        "L'Atelier"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Boss de fin de l'Acte I",
+      "hint2": "Ses lampes déclenchent ses attaques",
+      "hint3": "Abomination faite de bras",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "L'Atelier"
+        }
+      ]
+    },
+    {
+      "id": "maitre-du-masque",
+      "name": "Maître du Masque",
+      "aliases": [
+        "Mask Keeper"
+      ],
+      "gender": "Homme",
+      "species": "Axon",
+      "category": "Boss",
+      "affiliation": [
+        "Axons"
+      ],
+      "zone": [
+        "Visages"
+      ],
+      "weakness": [
+        "Obscur"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Visages",
+      "hint1": "Serviteur de l'Axon Visages",
+      "hint2": "Il faut détruire trois masques d'émotion",
+      "hint3": "Homme-masque à la lance",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "melosh",
+      "name": "Melosh",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Le Monolithe"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Le Monolithe",
+      "hint1": "Marchand caché dans le Monolithe",
+      "hint2": "Combat avant de vendre ses objets",
+      "hint3": "Gestral jaune et brun",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "michel",
+      "name": "Michel",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Expéditionnaire joueur de cartes",
+      "hint2": "Triche aux cartes",
+      "hint3": "Veste sombre",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "mistra",
+      "name": "Mistra",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Le Monolithe"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Le Monolithe",
+      "hint1": "Marchand caché dans le Monolithe",
+      "hint2": "Combat avant de vendre ses objets",
+      "hint3": "Gestral bleu et violet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mitrien",
+      "name": "Mitrien",
+      "aliases": [
+        "Abbest"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vallons fleuris"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Automate des Vallons fleuris",
+      "hint2": "Lance des sorts",
+      "hint3": "Coiffe en forme de mitre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "moissonneuse",
+      "name": "Moissonneuse",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Visages",
+        "Lumière"
+      ],
+      "weakness": [
+        "Feu",
+        "Obscur"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Visages",
+      "hint1": "Nevron à deux armes",
+      "hint2": "Entre en rage",
+      "hint3": "Masque et deux lames",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "monoco",
+      "name": "Monoco",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Personnage jouable",
+      "affiliation": [
+        "Gestrals",
+        "Expédition 33"
+      ],
+      "zone": [
+        "Gare de Monoco",
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Gare de Monoco",
+      "hint1": "Vieux Gestral qui rejoint l'Expédition",
+      "hint2": "Prend la forme des Nevrons vaincus",
+      "hint3": "Corps de pantin et grosse barbe",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ]
+    },
+    {
+      "id": "najabla",
+      "name": "Najabla",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Esquisses de Verso"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Esquisses de Verso",
+      "hint1": "Marchand d'un monde dessiné par un enfant",
+      "hint2": "Vend des catalyseurs de Chroma",
+      "hint3": "Gestral lumineux et translucide",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nicolas",
+      "name": "Nicolas",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Peintre officiel de l'Opéra",
+      "hint2": "Demande à Gustave et Sophie de danser",
+      "hint3": "Chapeau melon",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Ami d'un homme qui va être gommé",
+      "hint2": "Maudit la Peintresse au port",
+      "hint3": "Barbe et bretelles",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "noco",
+      "name": "Noco",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Océan suspendu"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Océan suspendu",
+      "hint1": "Petit Gestral qui vend des objets",
+      "hint2": "Ouvre sa boutique au campement",
+      "hint3": "Petit pantin à tête de pinceau",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "noire",
+      "name": "Noire",
+      "aliases": [
+        "Noir"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Rives obscures",
+        "La Fontaine"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Rives obscures",
+      "hint1": "Entité drapée de noir",
+      "hint2": "Absorbe la Chroma d'Obscur",
+      "hint3": "Deux mains qui protègent un orbe",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "obscur",
+      "name": "Obscur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sylve cramoisie"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sylve cramoisie",
+      "hint1": "Humanoïde fait de ténèbres",
+      "hint2": "Combo épuisant",
+      "hint3": "Corps sombre",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "olivierso",
+      "name": "Olivierso",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Habitant du village des Gestrals",
+      "hint2": "Grand Gestral du village",
+      "hint3": "Grand Gestral jaune vif",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ono-puncho",
+      "name": "Ono-Puncho",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Gestral qui se laisse frapper",
+      "hint2": "Il faut l'assommer en un seul coup",
+      "hint3": "Gestral violet et bleu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ophelie",
+      "name": "Ophélie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Jeune fleuriste du marché",
+      "hint2": "Vend des guirlandes pour le Gommage",
+      "hint3": "Robe à fleurs",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "orphelin",
+      "name": "Orphelin",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Lumière",
+        "L'Aspirante"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Nevron du territoire de l'Aspirante",
+      "hint2": "Attaque au marteau, au clou ou à la cuillère",
+      "hint3": "Petite créature aux outils",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "portier",
+      "name": "Portier",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vallons fleuris"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Gardien de pierre qui bloque le chemin",
+      "hint2": "Deux boucliers gravés",
+      "hint3": "Rempart de pierre et de racines",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "potier",
+      "name": "Potier",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Moisson dorée"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Moisson dorée",
+      "hint1": "Nevron en céramique en lévitation",
+      "hint2": "Invoque des pots",
+      "hint3": "Corps fait de poteries",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "purumi",
+      "name": "Purumi",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Gestral qui vient de renaître",
+      "hint2": "Refuse de descendre de sa colonne",
+      "hint3": "Petit Gestral bleu et violet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pelerin",
+      "name": "Pèlerin",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Gare de Monoco",
+        "Glacier Ardent"
+      ],
+      "weakness": [
+        "Feu",
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Gare de Monoco",
+      "hint1": "Silhouette noire des glaces",
+      "hint2": "Glaive de glace",
+      "hint3": "Corps noir",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "petank",
+      "name": "Pétank",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sanctuaire ancien",
+        "Nid d'Esquie",
+        "Falaises de Rochevague",
+        "Terres oubliées",
+        "Visages",
+        "Sirène"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sanctuaire ancien",
+      "hint1": "Boule qui fuit l'Expédition",
+      "hint2": "Roule pour s'enfuir",
+      "hint3": "Sphère pleine de butin",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ramasseur",
+      "name": "Ramasseur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Pilleur de champ de bataille",
+      "hint2": "Arrache des membres aux cadavres",
+      "hint3": "Habits d'expéditionnaire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "renoir",
+      "name": "Renoir",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "Boss",
+      "affiliation": [
+        "Aucune"
+      ],
+      "zone": [
+        "Vallons fleuris",
+        "Vieille Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Vieil homme qui massacre les expéditionnaires",
+      "hint2": "Contrôle la couleur et les Nevrons",
+      "hint3": "Cheveux blancs et cicatrice sur l'œil",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Fins"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Aucune"
+          ]
+        },
+        {
+          "value": [
+            "Famille Dessendre",
+            "Expédition Zéro"
+          ],
+          "from": "Vieille Lumière"
+        }
+      ]
+    },
+    {
+      "id": "renoir-dessendre",
+      "name": "Renoir Dessendre",
+      "aliases": [
+        "Le Conservateur"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "Boss",
+      "affiliation": [
+        "Famille Dessendre"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Peintre venu du monde réel",
+      "hint2": "Peut effacer ce qu'il touche",
+      "hint3": "Barbe grise et long manteau",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "richard",
+      "name": "Richard",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Père qui va être gommé",
+      "hint2": "Coud un uniforme pour son fils",
+      "hint3": "Veste rouge",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "rocher",
+      "name": "Rocher",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Falaises de Rochevague"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Rocher hexagonal sur pattes",
+      "hint2": "Attaque en tournoyant",
+      "hint3": "Jambes en racines",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sakapatate-catapulte",
+      "name": "Sakapatate catapulte",
+      "aliases": [
+        "Catapult Sakapatate"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sanctuaire ancien"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sanctuaire ancien",
+      "hint1": "Robot du Sanctuaire ancien",
+      "hint2": "Catapulte de foudre",
+      "hint3": "Catapulte sur les épaules",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sakapatate-forestier",
+      "name": "Sakapatate forestier",
+      "aliases": [
+        "Ranger Sakapatate"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sanctuaire ancien"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sanctuaire ancien",
+      "hint1": "Robot tireur du Sanctuaire ancien",
+      "hint2": "Bras canon",
+      "hint3": "Bras en forme de canon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sakapatate-robuste",
+      "name": "Sakapatate robuste",
+      "aliases": [
+        "Robust Sakapatate"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sanctuaire ancien"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Sanctuaire ancien",
+      "hint1": "Premier combat du Sanctuaire ancien",
+      "hint2": "Charge au bouclier",
+      "hint3": "Robot de pierre au bras armé",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sakapatate-ultime",
+      "name": "Sakapatate ultime",
+      "aliases": [
+        "Ultimate Sakapatate"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sanctuaire ancien"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Sanctuaire ancien",
+      "hint1": "Dernier combat du Sanctuaire ancien",
+      "hint2": "Salve de canons",
+      "hint3": "Énorme robot de pierre gestral",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sciel",
+      "name": "Sciel",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "Personnage jouable",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Ancienne fermière devenue institutrice",
+      "hint2": "Lames et cartes Lune/Soleil",
+      "hint3": "Cheveux bouclés et sourire espiègle",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ]
+    },
+    {
+      "id": "seba",
+      "name": "Seba",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Remplaçant de dernière minute",
+      "hint2": "Prend la place de Lucie",
+      "hint3": "Queue de cheval",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "serpenphare",
+      "name": "Serpenphare",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Le Continent"
+      ],
+      "weakness": [
+        "Foudre"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Le Continent",
+      "hint1": "Serpent géant qui vole dans le ciel",
+      "hint2": "Absorbe les PA puis explose",
+      "hint3": "Serpent volant avec un phare",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "simon",
+      "name": "Simon",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Expédition Zéro"
+      ],
+      "zone": [
+        "Esquisses de Renoir"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Esquisses de Renoir",
+      "hint1": "Ancien membre de l'Expédition Zéro piégé dans l'Abîme",
+      "hint2": "Combos d'épée très puissants",
+      "hint3": "Longs cheveux blonds cendrés",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sirene",
+      "name": "Sirène",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Axon",
+      "category": "Boss",
+      "affiliation": [
+        "Axons"
+      ],
+      "zone": [
+        "Sirène"
+      ],
+      "weakness": [
+        "Obscur",
+        "Glace"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Sirène",
+      "hint1": "Axon qui contrôle le colisée",
+      "hint2": "Fait danser ses créatures",
+      "hint3": "Immense pantin de tissu",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sophie",
+      "name": "Sophie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Ancienne compagne de Gustave",
+      "hint2": "Fête son dernier jour avant le Gommage",
+      "hint3": "Carré brun et béret rouge",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Mort"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ]
+    },
+    {
+      "id": "sprong",
+      "name": "Sprong",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Le Continent"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Le Continent",
+      "hint1": "Une des premières créations d'une peintre",
+      "hint2": "Aucune faiblesse ni résistance",
+      "hint3": "Créature ailée de cristal",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "stalact",
+      "name": "Stalact",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Gare de Monoco",
+        "Glacier Ardent"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Gare de Monoco",
+      "hint1": "Quadrupède géant de glace",
+      "hint2": "Tremblement de terre",
+      "hint3": "Glace dehors, feu dedans",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sunniso",
+      "name": "Sunniso",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Nid d'Esquie"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Nid d'Esquie",
+      "hint1": "Garde le chemin du nid d'Esquie",
+      "hint2": "Ne connaît pas le mot de passe",
+      "hint3": "Gestral brun et violet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tiffanie",
+      "name": "Tiffanie",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Fleuriste plus jeune que Sophie",
+      "hint2": "Vend de moins en moins de fleurs",
+      "hint3": "Robe bleue au col montant",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tisseur",
+      "name": "Tisseur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Sirène"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Sirène",
+      "hint1": "Tisse les étoffes des créations de Sirène",
+      "hint2": "Combat à coups de fils",
+      "hint3": "Énorme pantin tisserand",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tom",
+      "name": "Tom",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Expéditionnaire de l'Expédition 33",
+      "hint2": "Part au festival de l'Expédition",
+      "hint3": "Uniforme bleu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "tristan",
+      "name": "Tristan",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Ami d'enfance de Lune",
+      "hint2": "Ancien apprenti des parents de Lune",
+      "hint3": "Cheveux courts et col montant",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Vallons fleuris"
+        }
+      ]
+    },
+    {
+      "id": "troubadour",
+      "name": "Troubadour",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Terres oubliées"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Terres oubliées",
+      "hint1": "Musicien qui soutient ses alliés",
+      "hint2": "Joue de la trompette",
+      "hint3": "Trompette",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ulysse",
+      "name": "Ulysse",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Orphelin qui croit aux Gestrals",
+      "hint2": "Danse sur la place avec son petit frère",
+      "hint3": "Enfant au chapeau",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Lumière (Acte III)"
+        }
+      ]
+    },
+    {
+      "id": "veilleur",
+      "name": "Veilleur",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "L'Aspirante"
+      ],
+      "weakness": [
+        "Clair"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "L'Aspirante",
+      "hint1": "Géant de racines",
+      "hint2": "Frappe avec son bras-massue",
+      "hint3": "Cape noire et grande lampe",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "verogo",
+      "name": "Verogo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Gestral",
+      "category": "Marchand",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Glacier Ardent"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Glacier Ardent",
+      "hint1": "Marchand perdu dans le froid",
+      "hint2": "Vend des tenues Pèlerin et Danseuse",
+      "hint3": "Gestral bleu et blanc",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "verso",
+      "name": "Verso",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "Personnage jouable",
+      "affiliation": [
+        "Expédition 33"
+      ],
+      "zone": [
+        "Le Continent"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Selon la fin",
+      "firstAppearance": "Falaises de Rochevague",
+      "hint1": "Inconnu immortel qui suit l'Expédition",
+      "hint2": "Épée et rangs de style (D à S)",
+      "hint3": "Cheveux grisonnants et longue cicatrice",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Selon la fin",
+          "from": "Fins"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Aucune"
+          ]
+        },
+        {
+          "value": [
+            "Expédition 33"
+          ],
+          "from": "Terres oubliées"
+        },
+        {
+          "value": [
+            "Expédition 33",
+            "Famille Dessendre"
+          ],
+          "from": "Vieille Lumière"
+        }
+      ]
+    },
+    {
+      "id": "verso-dessendre",
+      "name": "Verso Dessendre",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Famille Dessendre"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Musicien mort dans un incendie",
+      "hint2": "Créateur d'un monde peint dans son enfance",
+      "hint3": "Barbe brune et regard bleu intense",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "victor",
+      "name": "Victor",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "category": "PNJ",
+      "affiliation": [
+        "Lumière"
+      ],
+      "zone": [
+        "Lumière"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Prologue)",
+      "hint1": "Partisan des Expéditions",
+      "hint2": "Va élever l'enfant de son frère",
+      "hint3": "Veste bleue",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "victorifo",
+      "name": "Victorifo",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Gestral",
+      "category": "PNJ",
+      "affiliation": [
+        "Gestrals"
+      ],
+      "zone": [
+        "Village des Gestrals"
+      ],
+      "weakness": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Village des Gestrals",
+      "hint1": "Garde une maison cachée derrière un miroir",
+      "hint2": "Attaque si on prend sa Chroma",
+      "hint3": "Grand Gestral rose",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "visages",
+      "name": "Visages",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Axon",
+      "category": "Boss",
+      "affiliation": [
+        "Axons"
+      ],
+      "zone": [
+        "Visages"
+      ],
+      "weakness": [
+        "Feu",
+        "Obscur"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Visages",
+      "hint1": "Axon de l'île aux masques",
+      "hint2": "Change d'émotion selon le masque",
+      "hint3": "Amas de visages",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "volesteur",
+      "name": "Volesteur",
+      "aliases": [
+        "Volester"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vallons fleuris"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Automate volant des Vallons fleuris",
+      "hint2": "Plane dans les airs",
+      "hint3": "Cadre fin et anguleux",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "echassier",
+      "name": "Échassier",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Ennemi",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Lumière",
+        "L'Aspirante"
+      ],
+      "weakness": [
+        "Feu"
+      ],
+      "status": "Vivant",
+      "firstAppearance": "Lumière (Acte III)",
+      "hint1": "Nevron sur échasses",
+      "hint2": "Frappe de loin",
+      "hint3": "Longues jambes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "eveque",
+      "name": "Évêque",
+      "aliases": [],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Vallons fleuris"
+      ],
+      "weakness": [
+        "Glace"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Vallons fleuris",
+      "hint1": "Premier boss au pied de l'Arbre Indigo",
+      "hint2": "Invoque des lances et des boucliers",
+      "hint3": "Mitre géante et longue robe",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "eveque-foudroyant",
+      "name": "Évêque Foudroyant",
+      "aliases": [
+        "Thunder Évêque"
+      ],
+      "gender": "Aucun",
+      "species": "Nevron",
+      "category": "Boss optionnel",
+      "affiliation": [
+        "Nevrons"
+      ],
+      "zone": [
+        "Manoir Suspendu"
+      ],
+      "weakness": [
+        "Terre"
+      ],
+      "status": "Mort",
+      "firstAppearance": "Manoir Suspendu",
+      "hint1": "Variante plus forte de l'Évêque",
+      "hint2": "Attaques de foudre",
+      "hint3": "Évêque entouré d'éclairs",
+      "difficulty": "Difficile"
+    }
+  ]
+}
