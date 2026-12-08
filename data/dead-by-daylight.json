@@ -22,6 +22,59 @@
       "fonction": "ComparaisonDate",
       "description": "Date d'arrivée du personnage dans Dead by Daylight ; la grille indique si ta date est avant ou après."
     },
+    "nationality": {
+      "header": "Nationalité",
+      "fonction": "Classique",
+      "description": "Pays d'origine (infobox « Origin » du wiki DBD). « Autre monde » : monde fictif ou autre planète ; « Aucune » : créature fabriquée ; « Inconnue » : jamais révélée."
+    },
+    "nature": {
+      "header": "Nature",
+      "fonction": "Multivalue",
+      "description": "Nature du personnage (Humain, Mutant, Mort-vivant, Esprit, Démon, Monstre, Extraterrestre, Robot, Vampire, Poupée, Goule). Orange si une valeur est commune."
+    },
+    "occupation": {
+      "header": "Métier",
+      "fonction": "Classique",
+      "description": "Domaine du métier ou de l'activité avant l'Entité (Santé, Police, Études, Musique…). « Aucun » si le wiki n'en donne pas."
+    },
+    "releaseType": {
+      "header": "Type de sortie",
+      "fonction": "Classique",
+      "description": "Jeu de base, Chapitre (tueur + survivant), DLC tueur seul ou DLC survivant seul."
+    },
+    "speed": {
+      "header": "Vitesse",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Vitesse de déplacement de base en m/s (wiki DBD). Survivants : 4.0."
+    },
+    "terrorRadius": {
+      "header": "Rayon de terreur",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Rayon de terreur de base en mètres (mode par défaut, sans add-on). Survivants : Aucun."
+    },
+    "height": {
+      "header": "Taille",
+      "fonction": "Comparaison",
+      "order": [
+        "Petit",
+        "Moyen",
+        "Grand"
+      ],
+      "columnWidth": "small",
+      "description": "Catégorie de taille officielle du tueur (Short / Average / Tall). Survivants : Survivant."
+    },
+    "weapon": {
+      "header": "Arme",
+      "fonction": "Classique",
+      "description": "Type d'arme principale du tueur (infobox Weapon du wiki). Survivants : Aucune."
+    },
+    "powerType": {
+      "header": "Type de pouvoir",
+      "fonction": "Multivalue",
+      "description": "Ce que fait le pouvoir du tueur : Piège, Furtivité, Mobilité, Téléportation, Distance, Effet de statut, Invocation. Survivants : Aucun."
+    },
     "aliases": {
       "header": "Alias",
       "fonction": "Recherche",
@@ -64,6 +117,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Bureau",
+      "releaseType": "Jeu de base",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -76,6 +140,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Sport",
+      "releaseType": "Jeu de base",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -88,6 +163,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "Canada",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Jeu de base",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -100,6 +186,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "Corée du Sud",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Jeu de base",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -112,6 +209,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "18 août 2016",
+      "nationality": "Suède",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Art",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -124,6 +232,17 @@
       "role": "Survivant",
       "license": "Halloween",
       "releaseDate": "25 octobre 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -136,6 +255,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "8 décembre 2016",
+      "nationality": "Argentine",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Jeux d'argent",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -150,6 +280,17 @@
       "role": "Survivant",
       "license": "Left 4 Dead",
       "releaseDate": "8 mars 2017",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Armée",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -162,6 +303,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "11 mai 2017",
+      "nationality": "Chine",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Jeu vidéo",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -174,6 +326,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "27 juillet 2017",
+      "nationality": "Royaume-Uni",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -186,6 +349,17 @@
       "role": "Survivant",
       "license": "A Nightmare on Elm Street",
       "releaseDate": "26 octobre 2017",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -200,6 +374,17 @@
       "role": "Survivant",
       "license": "Saw",
       "releaseDate": "23 janvier 2018",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Police",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -212,6 +397,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "12 juin 2018",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Musique",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -224,6 +420,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "18 septembre 2018",
+      "nationality": "Jamaïque",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Éducation",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -236,6 +443,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "11 décembre 2018",
+      "nationality": "Canada",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Art",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -248,6 +466,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "19 mars 2019",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Médias",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -262,6 +491,17 @@
       "role": "Survivant",
       "license": "Evil Dead",
       "releaseDate": "2 avril 2019",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Commerce",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -274,6 +514,17 @@
       "role": "Survivant",
       "license": "Stranger Things",
       "releaseDate": "17 septembre 2019",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -286,6 +537,17 @@
       "role": "Survivant",
       "license": "Stranger Things",
       "releaseDate": "17 septembre 2019",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -298,6 +560,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "3 décembre 2019",
+      "nationality": "Japon",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Sport",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -310,6 +583,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "10 mars 2020",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Cinéma",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -324,6 +608,17 @@
       "role": "Survivant",
       "license": "Silent Hill",
       "releaseDate": "16 juin 2020",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -336,6 +631,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "8 septembre 2020",
+      "nationality": "Allemagne",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Ingénierie",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -348,6 +654,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "1er décembre 2020",
+      "nationality": "France",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Occultisme",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -360,6 +677,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "30 mars 2021",
+      "nationality": "Corée du Sud",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Musique",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -372,6 +700,17 @@
       "role": "Survivant",
       "license": "Resident Evil",
       "releaseDate": "15 juin 2021",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Police",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -386,6 +725,17 @@
       "role": "Survivant",
       "license": "Resident Evil",
       "releaseDate": "15 juin 2021",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Police",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -398,6 +748,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "19 octobre 2021",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Occultisme",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -410,6 +771,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "30 novembre 2021",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Science",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -422,6 +794,17 @@
       "role": "Survivant",
       "license": "Ring",
       "releaseDate": "8 mars 2022",
+      "nationality": "Japon",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Science",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -434,6 +817,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "7 juin 2022",
+      "nationality": "Canada",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Médias",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -446,6 +840,17 @@
       "role": "Survivant",
       "license": "Resident Evil",
       "releaseDate": "30 septembre 2022",
+      "nationality": "Inconnue",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Espionnage",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -458,6 +863,17 @@
       "role": "Survivant",
       "license": "Resident Evil",
       "releaseDate": "30 septembre 2022",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Santé",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -470,6 +886,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "22 novembre 2022",
+      "nationality": "Italie",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -482,6 +909,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "7 mars 2023",
+      "nationality": "Brésil",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Sport",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -494,6 +932,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "7 mars 2023",
+      "nationality": "Brésil",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Sport",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -506,6 +955,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "13 juin 2023",
+      "nationality": "Autre monde",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Ingénierie",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -518,6 +978,17 @@
       "role": "Survivant",
       "license": "Vraie vie",
       "releaseDate": "25 juillet 2023",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Cinéma",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -532,6 +1003,17 @@
       "role": "Survivant",
       "license": "Alien",
       "releaseDate": "29 août 2023",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Navigation",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -544,6 +1026,17 @@
       "role": "Survivant",
       "license": "Alan Wake",
       "releaseDate": "30 janvier 2024",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Littérature",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -556,6 +1049,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "12 mars 2024",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Commerce",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -571,6 +1075,17 @@
       "role": "Survivant",
       "license": "Donjons et Dragons",
       "releaseDate": "3 juin 2024",
+      "nationality": "Autre monde",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Musique",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -583,6 +1098,17 @@
       "role": "Survivant",
       "license": "Tomb Raider",
       "releaseDate": "16 juillet 2024",
+      "nationality": "Royaume-Uni",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Science",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -595,6 +1121,17 @@
       "role": "Survivant",
       "license": "Castlevania",
       "releaseDate": "27 août 2024",
+      "nationality": "Roumanie",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Chasse",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -607,6 +1144,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "28 novembre 2024",
+      "nationality": "Royaume-Uni",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Occultisme",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -619,6 +1167,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "6 mai 2025",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Santé",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -631,6 +1190,17 @@
       "role": "Survivant",
       "license": "The Walking Dead",
       "releaseDate": "29 juillet 2025",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Police",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -645,6 +1215,17 @@
       "role": "Survivant",
       "license": "The Walking Dead",
       "releaseDate": "29 juillet 2025",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Justice",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -657,6 +1238,17 @@
       "role": "Survivant",
       "license": "Personnage Original",
       "releaseDate": "23 septembre 2025",
+      "nationality": "Thaïlande",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Musique",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -669,6 +1261,17 @@
       "role": "Survivant",
       "license": "Stranger Things",
       "releaseDate": "27 janvier 2026",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -685,6 +1288,17 @@
       "role": "Survivant",
       "license": "Stranger Things",
       "releaseDate": "27 janvier 2026",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -700,6 +1314,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Industrie",
+      "releaseType": "Jeu de base",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Hachoir",
+      "powerType": [
+        "Piège"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -715,6 +1342,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "Nigeria",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Industrie",
+      "releaseType": "Jeu de base",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Crâne",
+      "powerType": [
+        "Furtivité",
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -730,6 +1371,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "16 juin 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Jeu de base",
+      "speed": "4.6",
+      "terrorRadius": "40",
+      "height": "Grand",
+      "weapon": "Marteau",
+      "powerType": [
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -745,6 +1399,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "18 août 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Mort-vivant"
+      ],
+      "occupation": "Santé",
+      "releaseType": "Chapitre",
+      "speed": "3.85",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Scie à os",
+      "powerType": [
+        "Téléportation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -760,6 +1427,19 @@
       "role": "Tueur",
       "license": "Halloween",
       "releaseDate": "25 octobre 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.2",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Couteau",
+      "powerType": [
+        "Furtivité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -775,6 +1455,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "8 décembre 2016",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Griffes",
+      "powerType": [
+        "Piège",
+        "Téléportation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -790,6 +1484,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "11 mai 2017",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Santé",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Matraque",
+      "powerType": [
+        "Effet de statut",
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -805,6 +1513,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "27 juillet 2017",
+      "nationality": "Russie",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Chasse",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "20",
+      "height": "Grand",
+      "weapon": "Hache",
+      "powerType": [
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -821,6 +1542,19 @@
       "role": "Tueur",
       "license": "Massacre à la tronçonneuse",
       "releaseDate": "14 septembre 2017",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Masse",
+      "powerType": [
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -836,6 +1570,21 @@
       "role": "Tueur",
       "license": "A Nightmare on Elm Street",
       "releaseDate": "26 octobre 2017",
+      "nationality": "États-Unis",
+      "nature": [
+        "Démon"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Griffes",
+      "powerType": [
+        "Effet de statut",
+        "Téléportation",
+        "Piège"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -851,6 +1600,20 @@
       "role": "Tueur",
       "license": "Saw",
       "releaseDate": "23 janvier 2018",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Lame",
+      "powerType": [
+        "Piège",
+        "Furtivité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -866,6 +1629,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "12 juin 2018",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Spectacle",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Couteau",
+      "powerType": [
+        "Distance",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -881,6 +1658,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "18 septembre 2018",
+      "nationality": "Japon",
+      "nature": [
+        "Esprit"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Katana",
+      "powerType": [
+        "Furtivité",
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -899,6 +1690,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "11 décembre 2018",
+      "nationality": "Canada",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Études",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Couteau",
+      "powerType": [
+        "Mobilité",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -914,6 +1719,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "19 mars 2019",
+      "nationality": "Babylone",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Religion",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Encensoir",
+      "powerType": [
+        "Distance",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -929,6 +1748,19 @@
       "role": "Tueur",
       "license": "Scream",
       "releaseDate": "18 juin 2019",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Médias",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.6",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Couteau",
+      "powerType": [
+        "Furtivité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -943,6 +1775,20 @@
       "role": "Tueur",
       "license": "Stranger Things",
       "releaseDate": "17 septembre 2019",
+      "nationality": "Autre monde",
+      "nature": [
+        "Monstre"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Griffes",
+      "powerType": [
+        "Téléportation",
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -958,6 +1804,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "3 décembre 2019",
+      "nationality": "Japon",
+      "nature": [
+        "Démon"
+      ],
+      "occupation": "Armée",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Katana",
+      "powerType": [
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -973,6 +1832,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "10 mars 2020",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Ingénierie",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Fusil",
+      "powerType": [
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -988,6 +1860,20 @@
       "role": "Tueur",
       "license": "Silent Hill",
       "releaseDate": "16 juin 2020",
+      "nationality": "Autre monde",
+      "nature": [
+        "Monstre"
+      ],
+      "occupation": "Justice",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Grand couteau",
+      "powerType": [
+        "Distance",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1003,6 +1889,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "8 septembre 2020",
+      "nationality": "Royaume-Uni",
+      "nature": [
+        "Humain",
+        "Mutant"
+      ],
+      "occupation": "Science",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "40",
+      "height": "Moyen",
+      "weapon": "Canne",
+      "powerType": [
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1019,6 +1919,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "1er décembre 2020",
+      "nationality": "France",
+      "nature": [
+        "Humain",
+        "Mutant"
+      ],
+      "occupation": "Criminalité",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Lame",
+      "powerType": [
+        "Invocation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1034,6 +1948,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "30 mars 2021",
+      "nationality": "Corée du Sud",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Musique",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Lame",
+      "powerType": [
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1049,6 +1976,21 @@
       "role": "Tueur",
       "license": "Resident Evil",
       "releaseDate": "15 juin 2021",
+      "nationality": "Aucune",
+      "nature": [
+        "Mutant"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Poings",
+      "powerType": [
+        "Distance",
+        "Effet de statut",
+        "Invocation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1065,6 +2007,20 @@
       "role": "Tueur",
       "license": "Hellraiser",
       "releaseDate": "7 septembre 2021",
+      "nationality": "Royaume-Uni",
+      "nature": [
+        "Démon"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Crochet et chaîne",
+      "powerType": [
+        "Distance",
+        "Téléportation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1080,6 +2036,21 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "30 novembre 2021",
+      "nationality": "Chili",
+      "nature": [
+        "Humain",
+        "Esprit"
+      ],
+      "occupation": "Art",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Couteau",
+      "powerType": [
+        "Distance",
+        "Invocation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1095,6 +2066,21 @@
       "role": "Tueur",
       "license": "Ring",
       "releaseDate": "8 mars 2022",
+      "nationality": "Japon",
+      "nature": [
+        "Esprit"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "24",
+      "height": "Petit",
+      "weapon": "Anneau",
+      "powerType": [
+        "Téléportation",
+        "Furtivité",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1109,6 +2095,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "7 juin 2022",
+      "nationality": "Autre monde",
+      "nature": [
+        "Monstre"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Appendice",
+      "powerType": [
+        "Téléportation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1124,6 +2123,21 @@
       "role": "Tueur",
       "license": "Resident Evil",
       "releaseDate": "30 août 2022",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain",
+        "Mutant"
+      ],
+      "occupation": "Science",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "40",
+      "height": "Moyen",
+      "weapon": "Couteau",
+      "powerType": [
+        "Mobilité",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1139,6 +2153,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "22 novembre 2022",
+      "nationality": "Hongrie",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Armée",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Épée",
+      "powerType": [
+        "Invocation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1154,6 +2181,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "7 mars 2023",
+      "nationality": "Brésil",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Commerce",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Lame",
+      "powerType": [
+        "Piège",
+        "Invocation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1168,6 +2209,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "13 juin 2023",
+      "nationality": "Aucune",
+      "nature": [
+        "Robot"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Griffes",
+      "powerType": [
+        "Téléportation",
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1182,6 +2237,20 @@
       "role": "Tueur",
       "license": "Alien",
       "releaseDate": "29 août 2023",
+      "nationality": "Autre monde",
+      "nature": [
+        "Extraterrestre"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Bras",
+      "powerType": [
+        "Mobilité",
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1198,6 +2267,20 @@
       "role": "Tueur",
       "license": "Chucky",
       "releaseDate": "28 novembre 2023",
+      "nationality": "États-Unis",
+      "nature": [
+        "Poupée"
+      ],
+      "occupation": "Criminalité",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.4",
+      "terrorRadius": "32",
+      "height": "Petit",
+      "weapon": "Couteau",
+      "powerType": [
+        "Furtivité",
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1212,6 +2295,21 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "12 mars 2024",
+      "nationality": "Inconnue",
+      "nature": [
+        "Monstre"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Hache",
+      "powerType": [
+        "Distance",
+        "Téléportation",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1227,6 +2325,20 @@
       "role": "Tueur",
       "license": "Donjons et Dragons",
       "releaseDate": "3 juin 2024",
+      "nationality": "Autre monde",
+      "nature": [
+        "Mort-vivant"
+      ],
+      "occupation": "Occultisme",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Dague",
+      "powerType": [
+        "Distance",
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1242,6 +2354,21 @@
       "role": "Tueur",
       "license": "Castlevania",
       "releaseDate": "27 août 2024",
+      "nationality": "Roumanie",
+      "nature": [
+        "Vampire"
+      ],
+      "occupation": "Noblesse",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Griffes",
+      "powerType": [
+        "Distance",
+        "Mobilité",
+        "Téléportation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1256,6 +2383,19 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "28 novembre 2024",
+      "nationality": "Caraïbes",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Navigation",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Canne",
+      "powerType": [
+        "Invocation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1271,6 +2411,20 @@
       "role": "Tueur",
       "license": "Tokyo Ghoul",
       "releaseDate": "2 avril 2025",
+      "nationality": "Japon",
+      "nature": [
+        "Humain",
+        "Goule"
+      ],
+      "occupation": "Études",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.6",
+      "terrorRadius": "40",
+      "height": "Moyen",
+      "weapon": "Tentacules",
+      "powerType": [
+        "Mobilité"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1287,6 +2441,21 @@
       "role": "Tueur",
       "license": "Five Nights at Freddy's",
       "releaseDate": "17 juin 2025",
+      "nationality": "États-Unis",
+      "nature": [
+        "Mort-vivant",
+        "Robot"
+      ],
+      "occupation": "Ingénierie",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.4",
+      "terrorRadius": "24",
+      "height": "Moyen",
+      "weapon": "Couteau",
+      "powerType": [
+        "Téléportation",
+        "Distance"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1301,6 +2470,20 @@
       "role": "Tueur",
       "license": "Personnage Original",
       "releaseDate": "23 septembre 2025",
+      "nationality": "Thaïlande",
+      "nature": [
+        "Esprit"
+      ],
+      "occupation": "Musique",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Couteau",
+      "powerType": [
+        "Mobilité",
+        "Effet de statut"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
@@ -1318,6 +2501,20 @@
       "role": "Tueur",
       "license": "Stranger Things",
       "releaseDate": "27 janvier 2026",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Mains",
+      "powerType": [
+        "Distance",
+        "Téléportation"
+      ],
       "hint1": "",
       "hint2": "",
       "hint3": ""
