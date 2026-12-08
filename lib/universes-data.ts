@@ -174,6 +174,8 @@ export interface UniverseListItem {
   logo?: string;
   /** Mode « photo floutée » activé (JSON `"blurMode": true` + images de persos). */
   blurMode?: boolean;
+  /** Mode « Citation » activé (fichier data/quotes/<id>.json avec au moins une citation). */
+  quoteMode?: boolean;
 }
 
 /**
@@ -208,6 +210,7 @@ export function getUniverses(): UniverseListItem[] {
           if ((data as Record<string, unknown>).blurMode === true && hasCharacterImages(data.id)) {
             item.blurMode = true;
           }
+          if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
           result.push(item);
         }
       } catch {
@@ -218,6 +221,29 @@ export function getUniverses(): UniverseListItem[] {
     // no data dir or read error
   }
   return result;
+}
+
+/**
+ * Citations du mode « Citation » : data/quotes/<universeId>.json
+ * (`{ "quotes": { "<characterId>": ["…", "…"] } }`). Server-only.
+ */
+export function getUniverseQuotes(universeId: string): Record<string, string[]> {
+  if (typeof window !== "undefined") return {};
+  try {
+    const filePath = path.join(DATA_DIR, "quotes", `${universeId}.json`);
+    if (!fs.existsSync(filePath)) return {};
+    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as { quotes?: unknown };
+    if (!data.quotes || typeof data.quotes !== "object") return {};
+    const result: Record<string, string[]> = {};
+    for (const [id, list] of Object.entries(data.quotes as Record<string, unknown>)) {
+      if (!Array.isArray(list)) continue;
+      const quotes = list.filter((q): q is string => typeof q === "string" && q.trim() !== "");
+      if (quotes.length > 0) result[id] = quotes;
+    }
+    return result;
+  } catch {
+    return {};
+  }
 }
 
 /**
