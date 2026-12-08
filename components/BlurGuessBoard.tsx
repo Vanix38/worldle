@@ -13,9 +13,13 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
+import { PixelatedImage } from "@/components/PixelatedImage";
 
-/** Flou (px) selon le nombre de mauvaises réponses ; au-delà de la liste, image nette. */
-export const BLUR_STEPS = [30, 24, 19, 15, 12, 9, 7, 5, 3, 2, 1];
+/**
+ * Nombre de « gros pixels » sur la largeur de l'image selon le nombre de mauvaises réponses ;
+ * au-delà de la liste, image nette.
+ */
+export const PIXEL_STEPS = [5, 6, 8, 10, 12, 15, 19, 24, 32, 44, 64];
 
 const STORAGE_KEY = "worlddle-flou";
 
@@ -89,8 +93,8 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
 
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
-  const blur = finished ? 0 : BLUR_STEPS[wrongCount] ?? 0;
-  const clearAfter = Math.max(0, BLUR_STEPS.length - wrongCount);
+  const blocks = finished ? null : PIXEL_STEPS[wrongCount] ?? null;
+  const clearAfter = Math.max(0, PIXEL_STEPS.length - wrongCount);
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -136,18 +140,9 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
       <div
         className="relative aspect-square w-full max-w-[18rem] overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 sm:max-w-[22rem]"
         role="img"
-        aria-label={stripAccents(finished ? target.name : "Image floutée du personnage à deviner")}
+        aria-label={stripAccents(finished ? target.name : "Image pixelisée du personnage à deviner")}
       >
-        {imageSrc ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={imageSrc}
-            alt=""
-            draggable={false}
-            className="pointer-events-none h-full w-full select-none object-cover object-top transition-[filter] duration-700 ease-out"
-            style={{ filter: `blur(${blur}px)`, transform: blur > 0 ? "scale(1.12)" : undefined }}
-          />
-        ) : null}
+        {imageSrc ? <PixelatedImage src={imageSrc} blocks={blocks} /> : null}
         {!finished ? (
           <div
             className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40"
@@ -155,7 +150,7 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
           >
             <div
               className="h-full bg-[var(--acc-link,#a99bff)] transition-all duration-700"
-              style={{ width: `${Math.min(100, (wrongCount / BLUR_STEPS.length) * 100)}%` }}
+              style={{ width: `${Math.min(100, (wrongCount / PIXEL_STEPS.length) * 100)}%` }}
             />
           </div>
         ) : null}

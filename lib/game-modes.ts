@@ -1,5 +1,5 @@
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
-import { getUniverses } from "@/lib/universes-data";
+import { getUniverseEntryHref, getUniverses } from "@/lib/universes-data";
 import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
 import { getSplashUniverseIds } from "@/lib/splashes-data";
@@ -26,7 +26,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
       kind: "dle",
       id: u.id,
       name: u.name,
-      href: `/game/${u.id}/setup`,
+      href: getUniverseEntryHref(u),
       themes: [u.id],
     })),
   flou: () =>
@@ -73,6 +73,16 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/citation/${u.id}`,
         themes: [u.id],
       })),
+  emoji: () =>
+    getUniverses()
+      .filter((u) => u.emojiMode)
+      .map((u) => ({
+        kind: "emoji",
+        id: u.id,
+        name: u.name,
+        href: `/emoji/${u.id}`,
+        themes: [u.id],
+      })),
   logo: () =>
     getLogoQuizPacks().flatMap((item) => {
       const pack = getLogoQuizPack(item.id);
@@ -90,7 +100,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "citation", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "citation", "emoji", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

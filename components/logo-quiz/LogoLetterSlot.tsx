@@ -52,7 +52,7 @@ export function LogoLetterSlot({
         locked && isFilled
           ? "border-emerald-400 bg-[#0d3a24] text-emerald-50 shadow-[inset_0_0_14px_rgba(52,211,153,.35)]"
           : isFilled
-            ? "border-ocean-500 bg-[#1f1b3d] text-white shadow-[0_0_0_4px_rgba(169,155,255,.18)] hover:border-ocean-400"
+            ? "border-[var(--acc)] bg-[#1f1b3d] text-white shadow-[0_0_0_4px_var(--acc-soft)] hover:brightness-110"
             : "border-gray-600 bg-gray-900/80 text-transparent"
       } disabled:cursor-default`}
       style={{
