@@ -16,6 +16,7 @@ import { GameModeSuggestions } from "@/components/GameModeSwitch";
 import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
 import { PixelatedImage } from "@/components/PixelatedImage";
+import { arenaImageSrc, type BossArena } from "@/types/arenas";
 
 /**
  * Nombre de « gros pixels » sur la largeur de l'image selon le nombre de mauvaises réponses ;
@@ -24,6 +25,7 @@ import { PixelatedImage } from "@/components/PixelatedImage";
 export const PIXEL_STEPS = [5, 6, 8, 10, 12, 15, 19, 24, 32, 44, 64];
 
 const STORAGE_KEY = "worlddle-flou";
+const ARENA_STORAGE_KEY = "worlddle-arene";
 
 interface BlurGameState {
   targetId: string;
@@ -37,9 +39,16 @@ interface BlurGuessBoardProps {
   /** Ids des persos qui ont une image (seuls ceux-là peuvent être à deviner). */
   imageIds: string[];
   modes?: GameModes | null;
+  /**
+   * Mode « Arène » : l'image à deviner est l'arène du boss (data/arenas), pas son portrait.
+   * Seuls les boss de cette liste peuvent être à deviner.
+   */
+  arenas?: BossArena[];
 }
 
-export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardProps) {
+export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGuessBoardProps) {
+  const isArena = Boolean(arenas);
+  const arenaById = useMemo(() => new Map((arenas ?? []).map((a) => [a.characterId, a])), [arenas]);
   const { characters } = useUniverseData();
   const { playableCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
@@ -53,9 +62,9 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
   const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
   const { state, update, newGame, daily } = useDailyGame<BlurGameState>({
-    kind: "flou",
+    kind: isArena ? "arene" : "flou",
     themeId: universeId,
-    storageKey: STORAGE_KEY,
+    storageKey: isArena ? ARENA_STORAGE_KEY : STORAGE_KEY,
     ready: hydrated,
     rankingIds,
     candidateIds,
@@ -69,7 +78,9 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
 
   const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
   const target = state ? byId.get(state.targetId) : undefined;
-  const imageSrc = useCharacterImage(universeId, target?.id);
+  const portraitSrc = useCharacterImage(universeId, target?.id, !isArena);
+  const imageSrc = isArena ? (target ? arenaImageSrc(universeId, target.id) : null) : portraitSrc;
+  const arena = target ? arenaById.get(target.id) : undefined;
 
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
@@ -96,7 +107,13 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
   if (!state || !target) {
     return (
       <p className="py-16 text-center text-gray-400">
-        {stripAccents(hydrated && candidates.length === 0 ? "Aucun personnage avec une image." : "Chargement…")}
+        {stripAccents(
+          hydrated && candidates.length === 0
+            ? isArena
+              ? "Aucun boss jouable avec ces réglages."
+              : "Aucun personnage avec une image."
+            : "Chargement…"
+        )}
       </p>
     );
   }
@@ -104,6 +121,11 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
   return (
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
+      {isArena ? (
+        <p className="max-w-md text-center text-sm text-gray-300">
+          {stripAccents("Quel boss affronte-t-on dans cette arène ? Chaque erreur rend l'image plus nette.")}
+        </p>
+      ) : null}
       <div className="flex w-full max-w-md items-center justify-between gap-2 text-sm text-gray-300">
         <span>
           {stripAccents("Essais :")} <strong className="text-white">{state.guessIds.length}</strong>
@@ -118,11 +140,15 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
       </div>
 
       <div
-        className="relative aspect-square w-full max-w-[18rem] overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 sm:max-w-[22rem]"
+        className={`relative w-full overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 ${
+          isArena ? "aspect-video max-w-2xl" : "aspect-square max-w-[18rem] sm:max-w-[22rem]"
+        }`}
         role="img"
-        aria-label={stripAccents(finished ? target.name : "Image pixelisée du personnage à deviner")}
+        aria-label={stripAccents(
+          finished ? target.name : isArena ? "Image pixelisée de l'arène du boss à deviner" : "Image pixelisée du personnage à deviner"
+        )}
       >
-        {imageSrc ? <PixelatedImage src={imageSrc} blocks={blocks} /> : null}
+        {imageSrc ? <PixelatedImage src={imageSrc} blocks={blocks} aspect={isArena ? 16 / 9 : 1} /> : null}
         {!finished ? (
           <div
             className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40"
@@ -142,6 +168,14 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
             {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
             <strong className="text-white">{stripAccents(target.name)}</strong>
           </p>
+          {arena ? (
+            <div className="flex items-center gap-3">
+              <CharacterAvatar character={target} size="md" />
+              <span className="text-sm text-gray-300">
+                {stripAccents("Arène :")} <strong className="text-gray-100">{stripAccents(arena.place)}</strong>
+              </span>
+            </div>
+          ) : null}
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       ) : (

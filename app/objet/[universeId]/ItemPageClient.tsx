@@ -7,7 +7,7 @@ import type { GameModes } from "@/types/game-modes";
 import type { GameItem } from "@/types/items";
 import { UniverseDataProvider } from "@/contexts/UniverseDataContext";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
-import { ItemGuessBoard } from "@/components/ItemGuessBoard";
+import { ItemGuessBoard, type ItemModeVariant } from "@/components/ItemGuessBoard";
 import { getUniverseSkin } from "@/lib/universe-skin";
 
 interface ItemPageClientProps {
@@ -15,9 +15,10 @@ interface ItemPageClientProps {
   universeData: UniverseData;
   items: GameItem[];
   modes?: GameModes | null;
+  variant?: ItemModeVariant;
 }
 
-export function ItemPageClient({ universeId, universeData, items, modes }: ItemPageClientProps) {
+export function ItemPageClient({ universeId, universeData, items, modes, variant = "objet" }: ItemPageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
   const skin = getUniverseSkin(universeId);
 
@@ -57,7 +58,7 @@ export function ItemPageClient({ universeId, universeData, items, modes }: ItemP
 
           <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
 
-          <ItemGuessBoard universeId={universeId} items={items} modes={modes} />
+          <ItemGuessBoard universeId={universeId} items={items} modes={modes} variant={variant} />
         </div>
       </div>
     </UniverseDataProvider>
