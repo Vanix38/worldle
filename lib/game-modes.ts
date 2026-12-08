@@ -4,7 +4,7 @@ import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
 import { getSplashUniverseIds } from "@/lib/splashes-data";
 import { getItemUniverseIds } from "@/lib/items-data";
-import { getTitanUniverseIds } from "@/lib/titans-data";
+import { getImplantUniverseIds, getTitanUniverseIds } from "@/lib/implants-data";
 
 /**
  * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
@@ -98,6 +98,26 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/emoji/${u.id}`,
         themes: [u.id],
       })),
+  fruit: () =>
+    getUniverses()
+      .filter((u) => u.fruitMode)
+      .map((u) => ({
+        kind: "fruit",
+        id: u.id,
+        name: u.name,
+        href: `/fruit/${u.id}`,
+        themes: [u.id],
+      })),
+  musique: () =>
+    getUniverses()
+      .filter((u) => u.musicMode)
+      .map((u) => ({
+        kind: "musique",
+        id: u.id,
+        name: u.name,
+        href: `/musique/${u.id}`,
+        themes: [u.id],
+      })),
   objet: () => {
     const ids = new Set(getItemUniverseIds());
     return getUniverses()
@@ -107,6 +127,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         id: u.id,
         name: u.name,
         href: `/objet/${u.id}`,
+        themes: [u.id],
+      }));
+  },
+  implant: () => {
+    const ids = new Set(getImplantUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "implant",
+        id: u.id,
+        name: u.name,
+        href: `/implant/${u.id}`,
         themes: [u.id],
       }));
   },
@@ -149,7 +181,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "titan", "objet", "grille", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "titan", "musique", "fruit", "objet", "implant", "grille", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
