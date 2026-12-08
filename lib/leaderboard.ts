@@ -20,6 +20,10 @@ export interface LocalPlayer {
   id: string;
   token: string;
   pseudo: string;
+  /** Pseudo protégé par un mot de passe (compte) : on peut s'y connecter sur un autre appareil. */
+  account?: boolean;
+  /** Email du compte (facultatif) : identifiant de connexion possible à la place du pseudo. */
+  email?: string | null;
 }
 
 export interface DailyRank {
@@ -44,7 +48,15 @@ const ERROR_MESSAGES: Record<string, string> = {
   joueur_inconnu: "Joueur inconnu : choisis un nouveau pseudo.",
   debut_invalide: "Ce défi a déjà été enregistré.",
   defi_expire: "Ce défi est terminé depuis trop longtemps pour être classé.",
+  mot_de_passe_invalide: "Mot de passe trop court : au moins 6 caractères.",
+  mot_de_passe_faux: "Mot de passe actuel incorrect.",
+  deja_un_compte: "Ce pseudo a déjà un mot de passe.",
+  pas_de_compte: "Ce pseudo n'a pas de compte.",
+  compte_bloque: "Trop d'essais : compte bloqué 15 minutes.",
+  email_invalide: "Adresse email invalide.",
+  email_pris: "Cette adresse email est déjà utilisée par un autre compte.",
 };
+const WRONG_LOGIN = "Pseudo ou mot de passe incorrect.";
 
 async function rpc<T>(fn: string, args: Record<string, unknown>): Promise<T> {
   if (!leaderboardEnabled) throw new LeaderboardError("Classement indisponible.");
@@ -75,7 +87,7 @@ export function getLocalPlayer(): LocalPlayer | null {
   }
 }
 
-function setLocalPlayer(player: LocalPlayer | null) {
+export function setLocalPlayer(player: LocalPlayer | null) {
   try {
     if (player) {
       localStorage.setItem(PLAYER_KEY, JSON.stringify(player));
@@ -138,9 +150,153 @@ export async function submitDailyResult(
     if (!row) throw new LeaderboardError("Erreur du classement, réessaie plus tard.");
     return { rank: Number(row.rank), total: Number(row.total), durationMs: row.duration_ms };
   } catch (e) {
-    if (e instanceof LeaderboardError && e.message === ERROR_MESSAGES.joueur_inconnu) setLocalPlayer(null);
+    forgetIfUnknown(e);
     throw e;
   }
+}
+
+/** Jeton refusé (déconnecté ailleurs, compte supprimé...) : on oublie le joueur sur cet appareil. */
+function forgetIfUnknown(e: unknown) {
+  if (e instanceof LeaderboardError && e.message === ERROR_MESSAGES.joueur_inconnu) setLocalPlayer(null);
+}
+
+/** Appelle une RPC de compte avec le joueur courant ; oublie le joueur si son jeton est refusé. */
+async function accountRpc<T>(fn: string, player: LocalPlayer, args: Record<string, unknown> = {}): Promise<T> {
+  try {
+    return await rpc<T>(fn, { p_player: player.id, p_token: player.token, ...args });
+  } catch (e) {
+    forgetIfUnknown(e);
+    throw e;
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Comptes : pseudo + mot de passe. Le pseudo de cet appareil devient un compte quand on lui
+// ajoute un mot de passe ; on s'y connecte ensuite sur n'importe quel appareil.
+
+/** Crée le compte : pseudo (celui de cet appareil, ou un nouveau) + mot de passe (+ email facultatif). */
+export async function createAccount(pseudo: string | null, password: string, email?: string): Promise<LocalPlayer> {
+  if (password.length < 6) throw new LeaderboardError(ERROR_MESSAGES.mot_de_passe_invalide);
+  let player = getLocalPlayer();
+  if (!player || (pseudo && pseudo.trim().replace(/\s+/g, " ") !== player.pseudo)) {
+    player = await registerPlayer(pseudo ?? "");
+  }
+  const cleanEmail = email?.trim().toLowerCase() || null;
+  await accountRpc<null>("set_player_password", player, { p_password: password, p_email: cleanEmail });
+  const account = { ...player, account: true, email: cleanEmail };
+  setLocalPlayer(account);
+  return account;
+}
+
+/**
+ * Connexion. Le pseudo sans compte de cet appareil (s'il y en a un) est repris par le compte :
+ * ses défis du jour réussis passent au compte.
+ */
+export async function loginAccount(pseudo: string, password: string): Promise<LocalPlayer> {
+  const current = getLocalPlayer();
+  const anonymous = current && !current.account ? current : null;
+  const rows = await rpc<{ player_id: string; pseudo: string; token: string; email: string | null }[]>("login_player", {
+    p_pseudo: pseudo,
+    p_password: password,
+    p_player: anonymous?.id ?? null,
+    p_token: anonymous?.token ?? null,
+  });
+  const row = rows[0];
+  if (!row) throw new LeaderboardError(WRONG_LOGIN);
+  const player = { id: row.player_id, token: row.token, pseudo: row.pseudo, account: true, email: row.email };
+  setLocalPlayer(player);
+  return player;
+}
+
+/** Déconnexion de cet appareil (le compte reste ; on peut s'y reconnecter). */
+export async function logoutAccount(): Promise<void> {
+  const player = getLocalPlayer();
+  if (player) await rpc<null>("logout_player", { p_player: player.id, p_token: player.token }).catch(() => null);
+  declinePseudo();
+}
+
+export async function renameAccount(pseudo: string): Promise<LocalPlayer> {
+  const player = getLocalPlayer();
+  if (!player?.account) throw new LeaderboardError(ERROR_MESSAGES.pas_de_compte);
+  const next = await accountRpc<string>("rename_player", player, { p_pseudo: pseudo });
+  const updated = { ...player, pseudo: next };
+  setLocalPlayer(updated);
+  return updated;
+}
+
+/** Ajoute, change ou retire (chaîne vide) l'email du compte. */
+export async function setAccountEmail(email: string): Promise<LocalPlayer> {
+  const player = getLocalPlayer();
+  if (!player?.account) throw new LeaderboardError(ERROR_MESSAGES.pas_de_compte);
+  const saved = await accountRpc<string | null>("set_player_email", player, { p_email: email });
+  const updated = { ...player, email: saved };
+  setLocalPlayer(updated);
+  return updated;
+}
+
+export async function changePassword(oldPassword: string, newPassword: string): Promise<void> {
+  const player = getLocalPlayer();
+  if (!player?.account) throw new LeaderboardError(ERROR_MESSAGES.pas_de_compte);
+  if (newPassword.length < 6) throw new LeaderboardError(ERROR_MESSAGES.mot_de_passe_invalide);
+  await accountRpc<null>("change_player_password", player, { p_old: oldPassword, p_new: newPassword });
+}
+
+export interface MyDailyResult {
+  universeId: string;
+  mode: string;
+  day: string;
+  attempts: number;
+  durationMs: number;
+  rank: number;
+  total: number;
+}
+
+/** Derniers défis du jour réussis du compte + nombre total de défis réussis. */
+export async function getMyDailyResults(limit = 30): Promise<{ results: MyDailyResult[]; wonCount: number }> {
+  const player = getLocalPlayer();
+  if (!player?.account) return { results: [], wonCount: 0 };
+  const rows = await accountRpc<
+    {
+      universe_id: string;
+      mode: string;
+      day: string;
+      attempts: number;
+      duration_ms: number;
+      rank: number;
+      total: number;
+      won_count: number;
+    }[]
+  >("get_my_daily_results", player, { p_limit: limit });
+  return {
+    wonCount: Number(rows[0]?.won_count ?? 0),
+    results: rows.map((r) => ({
+      universeId: r.universe_id,
+      mode: r.mode,
+      day: r.day,
+      attempts: r.attempts,
+      durationMs: r.duration_ms,
+      rank: Number(r.rank),
+      total: Number(r.total),
+    })),
+  };
+}
+
+/** Envoie les logos trouvés sur cet appareil ; renvoie tous ceux du compte (pack → logos). */
+export async function syncAccountLogos(found: Record<string, string[]>): Promise<Record<string, string[]> | null> {
+  const player = getLocalPlayer();
+  if (!leaderboardEnabled || !player?.account) return null;
+  const rows = await accountRpc<{ pack_id: string; logo_id: string }[]>("sync_logo_progress", player, {
+    p_found: found,
+  });
+  const out: Record<string, string[]> = {};
+  for (const r of rows) (out[r.pack_id] ??= []).push(r.logo_id);
+  return out;
+}
+
+export async function removeAccountLogo(packId: string, logoId: string): Promise<void> {
+  const player = getLocalPlayer();
+  if (!leaderboardEnabled || !player?.account) return;
+  await accountRpc<null>("remove_logo_progress", player, { p_pack: packId, p_logo: logoId });
 }
 
 export async function getDailyLeaderboard(universeId: string, day: string): Promise<LeaderboardRow[]> {
