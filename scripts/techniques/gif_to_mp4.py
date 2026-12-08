@@ -1,9 +1,15 @@
-"""Convert GIF/animated WebP to a light looping mp4 (h264, no audio)."""
+"""Convert GIF/animated WebP (or mp4) to a light looping mp4 (h264, no audio)."""
 import sys, subprocess
 from PIL import Image, ImageSequence
 src, dst = sys.argv[1], sys.argv[2]
 W = int(sys.argv[3]) if len(sys.argv) > 3 else 360
 MAXS = 12.0
+if src.lower().endswith('.mp4'):
+    # Tenor : déjà en vidéo, on réduit seulement (largeur W, 24 i/s, 12 s max, sans son)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-t', str(MAXS), '-vf', f'scale={W}:-2:flags=lanczos,fps=24',
+                    '-c:v', 'libx264', '-preset', 'slow', '-crf', '32', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', dst], check=True)
+    print(f'{src}\tmp4')
+    sys.exit(0)
 im = Image.open(src)
 import struct
 def webp_durations(path):

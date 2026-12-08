@@ -15,13 +15,13 @@ import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
 import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
-import { PixelatedVideo } from "@/components/PixelatedVideo";
+import { BlurredVideo } from "@/components/BlurredVideo";
 
 /**
- * Nombre de « gros pixels » sur la largeur de la vidéo selon le nombre de mauvaises réponses ;
+ * Flou (px pour 500 px de large) selon le nombre de mauvaises réponses ;
  * au-delà de la liste, vidéo nette.
  */
-const PIXEL_STEPS = [8, 10, 13, 16, 20, 25, 32, 42, 56, 80];
+const BLUR_STEPS = [30, 24, 19, 15, 12, 9, 7, 5, 3.5, 2];
 
 /** Le nom de la technique est donné en indice après ce nombre de mauvaises réponses. */
 const HINT_AFTER = 5;
@@ -86,8 +86,8 @@ export function TechniqueGuessBoard({ universeId, techniques, modes }: Technique
 
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
-  const blocks = finished ? null : PIXEL_STEPS[wrongCount] ?? null;
-  const clearAfter = Math.max(0, PIXEL_STEPS.length - wrongCount);
+  const blur = finished ? null : BLUR_STEPS[wrongCount] ?? null;
+  const clearAfter = Math.max(0, BLUR_STEPS.length - wrongCount);
   const hintShown = finished || wrongCount >= HINT_AFTER;
   const hintIn = Math.max(0, HINT_AFTER - wrongCount);
 
@@ -139,15 +139,15 @@ export function TechniqueGuessBoard({ universeId, techniques, modes }: Technique
         className="relative aspect-video w-full max-w-xl overflow-hidden rounded-2xl border-2 border-white/15 bg-black shadow-2xl shadow-black/50"
         role="img"
         aria-label={stripAccents(
-          finished ? `${technique.name}, ${target.name}` : "Vidéo pixelisée de la technique à deviner"
+          finished ? `${technique.name}, ${target.name}` : "Vidéo floutée de la technique à deviner"
         )}
       >
-        <PixelatedVideo src={techniqueVideoSrc(universeId, technique.file)} blocks={blocks} />
+        <BlurredVideo src={techniqueVideoSrc(universeId, technique.file)} blur={blur} />
         {!finished ? (
           <div className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40" aria-hidden>
             <div
               className="h-full bg-[var(--acc-link,#a99bff)] transition-all duration-700"
-              style={{ width: `${Math.min(100, (wrongCount / PIXEL_STEPS.length) * 100)}%` }}
+              style={{ width: `${Math.min(100, (wrongCount / BLUR_STEPS.length) * 100)}%` }}
             />
           </div>
         ) : null}
