@@ -1,0 +1,6468 @@
+{
+  "id": "my-hero-academia",
+  "name": "My Hero Academia",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme d'après le wiki My Hero Academia."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Multivalue",
+      "description": "Place dans l'histoire : Élève, Héros pro, Enseignant, Vilain, Yakuza, Police, Commission, Civil… Orange si un rôle est commun (ex. Héros pro + Enseignant)."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Lycée, classe et groupes (Lycée Yuei, Seconde A, Seconde B, Les Big 3, Alliance des super-vilains, Front de Libération du Paranormal, Huit Préceptes de la Mort…), noms du wiki français. « Aucune » si aucun groupe. Sans spoiler : une affiliation révélée tard n'apparaît qu'une fois l'épisode coché."
+    },
+    "quirkType": {
+      "header": "Type d'Alter",
+      "fonction": "Multivalue",
+      "description": "Catégorie officielle de l'Alter : Émission (projette un pouvoir), Transformation (change son corps un temps), Mutation (corps changé en permanence). « Sans Alter » pour ceux qui n'en ont pas, « Aucun » quand le wiki n'en dit rien."
+    },
+    "age": {
+      "header": "Âge",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Âge à sa 1ʳᵉ apparition dans l'histoire (avant l'ellipse de l'épilogue). « ~53 » = âge approximatif. Âge inconnu : « ? », sans flèche."
+    },
+    "height": {
+      "header": "Taille",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Taille en centimètres (forme normale). Taille inconnue : « ? », sans flèche."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Premier épisode où on voit le perso (les simples mentions ne comptent pas), groupé par saison et arc. Sert à « Qu'as-tu déjà vu ? ». Les persos des films n'apparaissent que si tu coches le film.",
+      "nonChronologicalGroups": [
+        "Films"
+      ],
+      "order": {
+        "Saison 1": {
+          "Examen d'entrée": [
+            "Épisode 1",
+            "Épisode 2",
+            "Épisode 3",
+            "Épisode 4"
+          ],
+          "Test d'évaluation des Alters": [
+            "Épisode 5",
+            "Épisode 6"
+          ],
+          "Combat d'entraînement": [
+            "Épisode 7",
+            "Épisode 8"
+          ],
+          "Attaque de l'USJ": [
+            "Épisode 9",
+            "Épisode 10",
+            "Épisode 11",
+            "Épisode 12",
+            "Épisode 13"
+          ]
+        },
+        "Saison 2": {
+          "Festival sportif": [
+            "Épisode 14",
+            "Épisode 15",
+            "Épisode 16",
+            "Épisode 17",
+            "Épisode 18",
+            "Épisode 19",
+            "Épisode 20",
+            "Épisode 21",
+            "Épisode 22",
+            "Épisode 23",
+            "Épisode 24",
+            "Épisode 25"
+          ],
+          "Tueur de héros": [
+            "Épisode 26",
+            "Épisode 27",
+            "Épisode 28",
+            "Épisode 29",
+            "Épisode 30",
+            "Épisode 31",
+            "Épisode 32",
+            "Épisode 33"
+          ],
+          "Examens de fin de semestre": [
+            "Épisode 34",
+            "Épisode 35",
+            "Épisode 36",
+            "Épisode 37",
+            "Épisode 38"
+          ]
+        },
+        "Saison 3": {
+          "Camp d'entraînement": [
+            "Épisode 39",
+            "Épisode 40",
+            "Épisode 41",
+            "Épisode 42",
+            "Épisode 43",
+            "Épisode 44",
+            "Épisode 45"
+          ],
+          "Raid contre l'Alliance": [
+            "Épisode 46",
+            "Épisode 47",
+            "Épisode 48",
+            "Épisode 49",
+            "Épisode 50"
+          ],
+          "Examen de licence provisoire": [
+            "Épisode 51",
+            "Épisode 52",
+            "Épisode 53",
+            "Épisode 54",
+            "Épisode 55",
+            "Épisode 56",
+            "Épisode 57",
+            "Épisode 58",
+            "Épisode 59",
+            "Épisode 60",
+            "Épisode 61",
+            "Épisode 62"
+          ],
+          "Huit Préceptes de la Mort": [
+            "Épisode 63"
+          ]
+        },
+        "Saison 4": {
+          "Huit Préceptes de la Mort": [
+            "Épisode 64",
+            "Épisode 65",
+            "Épisode 66",
+            "Épisode 67",
+            "Épisode 68",
+            "Épisode 69",
+            "Épisode 70",
+            "Épisode 71",
+            "Épisode 72",
+            "Épisode 73",
+            "Épisode 74",
+            "Épisode 75",
+            "Épisode 76",
+            "Épisode 77",
+            "Épisode 78"
+          ],
+          "Cours de rattrapage": [
+            "Épisode 79",
+            "Épisode 80"
+          ],
+          "Festival de Yuei": [
+            "Épisode 81",
+            "Épisode 82",
+            "Épisode 83",
+            "Épisode 84",
+            "Épisode 85",
+            "Épisode 86"
+          ],
+          "Héros pro": [
+            "Épisode 87",
+            "Épisode 88"
+          ]
+        },
+        "Saison 5": {
+          "Héros pro": [
+            "Épisode 89",
+            "Épisode 90"
+          ],
+          "Entraînement commun": [
+            "Épisode 91",
+            "Épisode 92",
+            "Épisode 93",
+            "Épisode 94",
+            "Épisode 95",
+            "Épisode 96",
+            "Épisode 97",
+            "Épisode 98",
+            "Épisode 99",
+            "Épisode 100"
+          ],
+          "Agence Endeavor": [
+            "Épisode 101",
+            "Épisode 102",
+            "Épisode 103",
+            "Épisode 104",
+            "Épisode 105",
+            "Épisode 106",
+            "Épisode 107"
+          ],
+          "Armée de Libération des super-pouvoirs": [
+            "Épisode 108",
+            "Épisode 109",
+            "Épisode 110",
+            "Épisode 111",
+            "Épisode 112"
+          ],
+          "Guerre de Libération du Paranormal": [
+            "Épisode 113"
+          ]
+        },
+        "Saison 6": {
+          "Guerre de Libération du Paranormal": [
+            "Épisode 114",
+            "Épisode 115",
+            "Épisode 116",
+            "Épisode 117",
+            "Épisode 118",
+            "Épisode 119",
+            "Épisode 120",
+            "Épisode 121",
+            "Épisode 122",
+            "Épisode 123",
+            "Épisode 124",
+            "Épisode 125",
+            "Épisode 126",
+            "Épisode 127",
+            "Épisode 128",
+            "Épisode 129",
+            "Épisode 130",
+            "Épisode 131"
+          ],
+          "Héros sombre": [
+            "Épisode 132",
+            "Épisode 133",
+            "Épisode 134",
+            "Épisode 135",
+            "Épisode 136",
+            "Épisode 137",
+            "Épisode 138"
+          ]
+        },
+        "Saison 7": {
+          "Star and Stripe": [
+            "Épisode 139",
+            "Épisode 140"
+          ],
+          "Traître de Yuei": [
+            "Épisode 141",
+            "Épisode 142",
+            "Épisode 143"
+          ],
+          "Guerre finale": [
+            "Épisode 144",
+            "Épisode 145",
+            "Épisode 146",
+            "Épisode 147",
+            "Épisode 148",
+            "Épisode 149",
+            "Épisode 150",
+            "Épisode 151",
+            "Épisode 152",
+            "Épisode 153",
+            "Épisode 154",
+            "Épisode 155",
+            "Épisode 156",
+            "Épisode 157",
+            "Épisode 158",
+            "Épisode 159"
+          ]
+        },
+        "Saison 8": {
+          "Guerre finale": [
+            "Épisode 160",
+            "Épisode 161",
+            "Épisode 162",
+            "Épisode 163",
+            "Épisode 164",
+            "Épisode 165",
+            "Épisode 166",
+            "Épisode 167",
+            "Épisode 168"
+          ],
+          "Épilogue": [
+            "Épisode 169",
+            "Épisode 170",
+            "Épisode 171"
+          ]
+        },
+        "Films": [
+          "Film 1 : Two Heroes",
+          "Film 2 : Heroes Rising",
+          "Film 3 : World Heroes' Mission",
+          "Film 4 : You're Next"
+        ]
+      }
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort. Sans spoiler : le statut affiché est celui connu au dernier épisode coché dans ta progression."
+    },
+    "hint1": {
+      "header": "Rôle dans l'histoire",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans l'histoire, sans jamais son nom.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "hint2": {
+      "header": "Effet de l'Alter",
+      "fonction": "Indice",
+      "description": "Indice 2 : ce que fait son Alter, sans son nom.",
+      "hint": {
+        "prompt": "Effet de l'Alter",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "hint3": {
+      "header": "Nom de l'Alter",
+      "fonction": "Indice",
+      "description": "Indice 3 : nom de l'Alter (wiki français, sinon anglais).",
+      "hint": {
+        "prompt": "Nom de l'Alter",
+        "icon": "FaTag",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom, nom de héros ou de vilain, nom anglais (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "role": 1,
+    "affiliation": 1,
+    "quirkType": 1,
+    "age": 0.464,
+    "height": 0.565,
+    "firstAppearance": 1,
+    "status": 1,
+    "hint1": 1,
+    "hint2": 1,
+    "hint3": 1,
+    "difficulty": 1,
+    "aliases": 0.42
+  },
+  "characters": [
+    {
+      "id": "izuku-midoriya",
+      "name": "Izuku Midoriya",
+      "aliases": [
+        "Deku"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 14,
+      "height": 166,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Héros principal, né sans Alter",
+      "hint2": "Puissance colossale transmise de génération en génération",
+      "hint3": "One For All",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "tsubasa",
+      "name": "Tsubasa",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Inconnu",
+      "hint1": "Ami d'enfance qui se moque du héros sans Alter",
+      "hint2": "Petites ailes dans le dos",
+      "hint3": "Pterodactyl",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "katsuki-bakugo",
+      "name": "Katsuki Bakugo",
+      "aliases": [
+        "Kacchan",
+        "Dynamight"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 14,
+      "height": 172,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Ami d'enfance et grand rival du héros",
+      "hint2": "Sueur qui explose dans ses paumes",
+      "hint3": "Explosion",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "vilain-geant",
+      "name": "Vilain géant",
+      "aliases": [
+        "Giant Villain"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Premier vilain affronté par Mont Lady dès le premier épisode",
+      "hint2": "Devient immense",
+      "hint3": "Gigantification",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bebe-lumineux",
+      "name": "Bébé lumineux",
+      "aliases": [
+        "Luminescent Baby"
+      ],
+      "gender": "Inconnu",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "hint1": "Premier enfant né avec un Alter, en Chine",
+      "hint2": "Son corps émet de la lumière",
+      "hint3": "Luminescence",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "all-might",
+      "name": "All Might",
+      "aliases": [
+        "Toshinori Yagi"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": "~53",
+      "height": 220,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Symbole de la paix et n°1 des héros",
+      "hint2": "Force surhumaine transmise de génération en génération",
+      "hint3": "One For All",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "death-arms",
+      "name": "Death Arms",
+      "aliases": [
+        "Bare Handeath"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 205,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Héros aux gros bras vu dès le premier épisode",
+      "hint2": "Bras d'une force énorme",
+      "hint3": "Force Surhumaine",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "backdraft",
+      "name": "Backdraft",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 165,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Héros pompier vu face au vilain de boue",
+      "hint2": "Projette de l'eau sous pression",
+      "hint3": "Hydrokinesis",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kamui-woods",
+      "name": "Kamui Woods",
+      "aliases": [
+        "Shinji Nishiya"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 27,
+      "height": 168,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Héros populaire au masque de bois",
+      "hint2": "Bras qui se changent en branches",
+      "hint3": "Arborescence",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mont-lady",
+      "name": "Mont Lady",
+      "aliases": [
+        "Mt. Lady",
+        "Yu Takeyama"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 22,
+      "height": 162,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Héroïne médiatique qui fait ses débuts au 1er épisode",
+      "hint2": "Devient géante",
+      "hint3": "Gigantisme",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vilain-de-boue",
+      "name": "Vilain de boue",
+      "aliases": [
+        "Sludge Villain",
+        "Le Gluant"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Vilain qui attaque le héros principal puis prend son ami en otage",
+      "hint2": "Corps fait de boue",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "inko-midoriya",
+      "name": "Inko Midoriya",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 29,
+      "height": 160,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Mère du héros principal",
+      "hint2": "Attire de petits objets à elle",
+      "hint3": "Attraction Mineure d'Objets",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kyudai-garaki",
+      "name": "Kyudai Garaki",
+      "aliases": [
+        "Daruma Ujiko",
+        "Docteur",
+        "Dr. Tsubasa"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Mutation",
+      "age": "~120",
+      "height": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "hint1": "Scientifique qui crée les Nomu",
+      "hint2": "Prolonge sa propre vie",
+      "hint3": "Force Vitale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "slugger",
+      "name": "Slugger",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 2",
+      "status": "Vivant",
+      "hint1": "Héros au thème du baseball",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "hitchcock-a-doodle",
+      "name": "Hitchcock-A-Doodle",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 2",
+      "status": "Vivant",
+      "hint1": "Héros oiseau qui félicite un candidat à l'examen",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ochaco-uraraka",
+      "name": "Ochaco Uraraka",
+      "aliases": [
+        "Uravity"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 156,
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "hint1": "Camarade toujours souriante qui devient l'amie du héros dès l'examen d'entrée",
+      "hint2": "Annule la gravité de ce qu'elle touche du bout des doigts",
+      "hint3": "Gravité Zero",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "present-mic",
+      "name": "Present Mic",
+      "aliases": [
+        "Hizashi Yamada"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 30,
+      "height": 185,
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "hint1": "Professeur d'anglais et animateur radio très bruyant",
+      "hint2": "Voix surpuissante",
+      "hint3": "Voice",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "tenya-ida",
+      "name": "Tenya Ida",
+      "aliases": [
+        "Ingenium"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 179,
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "hint1": "Délégué de classe très strict",
+      "hint2": "Moteurs dans les mollets",
+      "hint3": "Engine",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "endeavor",
+      "name": "Endeavor",
+      "aliases": [
+        "Enji Todoroki"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Agence Endeavor",
+      "quirkType": "Émission",
+      "age": 45,
+      "height": 195,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Héros n°2 obsédé par l'idée de dépasser le n°1",
+      "hint2": "Flammes extrêmement chaudes",
+      "hint3": "Hell Flame",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "best-jeanist",
+      "name": "Best Jeanist",
+      "aliases": [
+        "Tsunagu Hakamada",
+        "Tsunagu Hakamata"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 35,
+      "height": 190,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Héros mode qui prend un élève explosif en stage",
+      "hint2": "Contrôle les fibres de tissu",
+      "hint3": "Maîtrise des Fibres",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "mezo-shoji",
+      "name": "Mezo Shoji",
+      "aliases": [
+        "Tentacole"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 187,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Élève masqué, calme et protecteur",
+      "hint2": "Bras multiples qui reproduisent ses organes",
+      "hint3": "Bras cloneurs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "yuga-aoyama",
+      "name": "Yuga Aoyama",
+      "aliases": [
+        "Can't Stop Twinkling"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A",
+        "Alliance des super-vilains"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 168,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Élève extravagant qui adore briller",
+      "hint2": "Laser tiré depuis le nombril",
+      "hint3": "Nombrilaser",
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Lycée Yuei",
+            "Seconde A"
+          ]
+        },
+        {
+          "value": [
+            "Lycée Yuei",
+            "Seconde A",
+            "Alliance des super-vilains"
+          ],
+          "from": "Épisode 141"
+        }
+      ]
+    },
+    {
+      "id": "nezu",
+      "name": "Nezu",
+      "gender": "Homme",
+      "role": "Enseignant",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 85,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Directeur de l'école, un animal",
+      "hint2": "Intelligence supérieure à celle des humains",
+      "hint3": "Haute perf.",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "cementoss",
+      "name": "Cementoss",
+      "aliases": [
+        "Ken Ishiyama"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 28,
+      "height": 185,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Professeur de lettres qui façonne les arènes",
+      "hint2": "Modèle le béton qu'il touche",
+      "hint3": "Ciment",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ectoplasm",
+      "name": "Ectoplasm",
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 41,
+      "height": 180,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Professeur de maths qui fait passer des examens",
+      "hint2": "Crée des clones de lui-même par la bouche",
+      "hint3": "Clones",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "recovery-girl",
+      "name": "Recovery Girl",
+      "aliases": [
+        "Chiyo Shuzenji"
+      ],
+      "gender": "Femme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": "~60",
+      "height": 115,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Infirmière de l'école",
+      "hint2": "Soigne d'un baiser en puisant dans l'endurance du blessé",
+      "hint3": "Récupération",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "tetsutetsu-tetsutetsu",
+      "name": "Tetsutetsu Tetsutetsu",
+      "aliases": [
+        "Real Steel"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 174,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Élève fougueux, double du garçon au corps durci",
+      "hint2": "Change sa peau en acier",
+      "hint3": "Acier",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "eijiro-kirishima",
+      "name": "Eijiro Kirishima",
+      "aliases": [
+        "Red Riot"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 170,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Élève viril et loyal, meilleur ami du garçon explosif",
+      "hint2": "Durcit son corps comme de la roche",
+      "hint3": "Durcissement",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "ibara-shiozaki",
+      "name": "Ibara Shiozaki",
+      "aliases": [
+        "Vine"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 167,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "hint1": "Élève très pieuse au festival sportif",
+      "hint2": "Cheveux en lianes",
+      "hint3": "Ronces",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "itsuka-kendo",
+      "name": "Itsuka Kendo",
+      "aliases": [
+        "Battle Fist"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 166,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Déléguée qui calme son camarade arrogant d'un coup",
+      "hint2": "Agrandit ses mains",
+      "hint3": "Giant Fists",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yosetsu-awase",
+      "name": "Yosetsu Awase",
+      "aliases": [
+        "Welder"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 172,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève qui se bat contre le garçon au nombril laser",
+      "hint2": "Soude des objets entre eux",
+      "hint3": "Fusion",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "shota-aizawa",
+      "name": "Shota Aizawa",
+      "aliases": [
+        "Eraser Head"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 30,
+      "height": 183,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Professeur principal fatigué et sévère",
+      "hint2": "Efface l'Alter de ceux qu'il regarde",
+      "hint3": "Effacement",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "mina-ashido",
+      "name": "Mina Ashido",
+      "aliases": [
+        "Pinky"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 159,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève à la peau rose, pleine d'énergie",
+      "hint2": "Sécrète de l'acide",
+      "hint3": "Acide",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "denki-kaminari",
+      "name": "Denki Kaminari",
+      "aliases": [
+        "Chargebolt"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 168,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève drôle qui grille ses neurones",
+      "hint2": "Électricité qu'il décharge autour de lui",
+      "hint3": "Électricité",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hanta-sero",
+      "name": "Hanta Sero",
+      "aliases": [
+        "Cellophane"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 177,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève sympa battu en un instant au festival",
+      "hint2": "Ruban adhésif qui sort de ses coudes",
+      "hint3": "Ruban Adhésif",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mashirao-ojiro",
+      "name": "Mashirao Ojiro",
+      "aliases": [
+        "Tailman"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 169,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève expert en arts martiaux",
+      "hint2": "Grosse queue musclée",
+      "hint3": "Tail",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kyoka-jiro",
+      "name": "Kyoka Jiro",
+      "aliases": [
+        "Earphone Jack"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 154,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève musicienne au caractère sec",
+      "hint2": "Lobes d'oreilles en jacks audio",
+      "hint3": "Earphone Jack",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "shoto-todoroki",
+      "name": "Shoto Todoroki",
+      "aliases": [
+        "Shoto"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 176,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Fils du héros n°2, entré à l'école sur recommandation",
+      "hint2": "Glace d'un côté, feu de l'autre",
+      "hint3": "Glace et Feu",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "koji-koda",
+      "name": "Koji Koda",
+      "aliases": [
+        "Anima"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 186,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève timide qui ne parle presque pas",
+      "hint2": "Parle aux animaux",
+      "hint3": "La voix du vivant",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tsuyu-asui",
+      "name": "Tsuyu Asui",
+      "aliases": [
+        "Froppy"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 150,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève franche qui dit tout ce qu'elle pense",
+      "hint2": "Capacités d'une grenouille",
+      "hint3": "Grenouille",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "toru-hagakure",
+      "name": "Toru Hagakure",
+      "aliases": [
+        "Invisible Girl"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 152,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève joyeuse qu'on ne voit jamais",
+      "hint2": "Corps invisible",
+      "hint3": "Invisibilité",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "fumikage-tokoyami",
+      "name": "Fumikage Tokoyami",
+      "aliases": [
+        "Tsukuyomi"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 158,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève à tête d'oiseau, sombre et poétique",
+      "hint2": "Ombre vivante qui se bat pour lui",
+      "hint3": "Dark Shadow",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rikido-sato",
+      "name": "Rikido Sato",
+      "aliases": [
+        "Sugarman"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 185,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève costaud qui fait des gâteaux",
+      "hint2": "Force décuplée en mangeant du sucre",
+      "hint3": "Sugar Dope",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "minoru-mineta",
+      "name": "Minoru Mineta",
+      "aliases": [
+        "Grape Juice"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 108,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Élève minuscule et pervers",
+      "hint2": "Boules collantes qui poussent sur sa tête",
+      "hint3": "Boing Boing",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "momo-yaoyorozu",
+      "name": "Momo Yaoyorozu",
+      "aliases": [
+        "Creati",
+        "Yaomomo"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde A"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 173,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "hint1": "Vice-déléguée issue d'une famille riche",
+      "hint2": "Crée des objets à partir de sa graisse",
+      "hint3": "Création",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "lunch-rush",
+      "name": "Lunch Rush",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": 160,
+      "firstAppearance": "Épisode 6",
+      "status": "Vivant",
+      "hint1": "Cuisinier de la cantine de l'école",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kurogiri",
+      "name": "Kurogiri",
+      "aliases": [
+        "Black Mist"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 190,
+      "firstAppearance": "Épisode 8",
+      "status": "Mort",
+      "hint1": "Bras droit fait de brume qui ouvre les portes de la Ligue",
+      "hint2": "Ouvre des portails de brume",
+      "hint3": "Création de portails",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 169"
+        }
+      ]
+    },
+    {
+      "id": "nomu-de-l-usj",
+      "name": "Nomu de l'USJ",
+      "aliases": [
+        "Brainless"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 195,
+      "firstAppearance": "Épisode 8",
+      "status": "Vivant",
+      "hint1": "Monstre créé pour tuer le Symbole de la paix",
+      "hint2": "Absorbe les chocs et se régénère",
+      "hint3": "Super Régénération",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tomura-shigaraki",
+      "name": "Tomura Shigaraki",
+      "aliases": [
+        "Tenko Shimura"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Émission",
+        "Transformation"
+      ],
+      "age": 20,
+      "height": 175,
+      "firstAppearance": "Épisode 8",
+      "status": "Mort",
+      "hint1": "Chef de la Ligue couvert de mains",
+      "hint2": "Désintègre ce qu'il touche des cinq doigts",
+      "hint3": "Désintégration",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 167"
+        }
+      ]
+    },
+    {
+      "id": "journaliste-de-nha",
+      "name": "Journaliste de NHA",
+      "aliases": [
+        "NHA Reporter"
+      ],
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "hint1": "Présentatrice des informations à la télévision",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tensei-ida",
+      "name": "Tensei Ida",
+      "aliases": [
+        "Ingenium",
+        "Tensei Iida"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Team Idaten",
+      "quirkType": "Mutation",
+      "age": 30,
+      "height": 183,
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "hint1": "Grand frère héros d'un délégué de classe, attaqué par un tueur",
+      "hint2": "Moteurs dans les coudes",
+      "hint3": "Engine",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "aliases": [
+        "Nemuri Kayama"
+      ],
+      "gender": "Femme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 30,
+      "height": 175,
+      "firstAppearance": "Épisode 9",
+      "status": "Mort",
+      "hint1": "Professeur d'arts aux tenues provocantes, arbitre du festival",
+      "hint2": "Parfum qui endort",
+      "hint3": "Parfum Soporifique",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 120"
+        }
+      ]
+    },
+    {
+      "id": "thirteen",
+      "name": "Thirteen",
+      "aliases": [
+        "Anan Kurose"
+      ],
+      "gender": "Femme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 28,
+      "height": 180,
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "hint1": "Héros de sauvetage en combinaison d'astronaute",
+      "hint2": "Trou noir au bout des doigts",
+      "hint3": "Trou Noir",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "geant-recousu",
+      "name": "Géant recousu",
+      "aliases": [
+        "Stitched Giant"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "hint1": "Vilain de l'attaque de l'USJ",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Mutant Bovini",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mille-yeux",
+      "name": "Mille-yeux",
+      "aliases": [
+        "Thousand Eyes"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "hint1": "Vilain de l'attaque de l'USJ",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Curse",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "griffe-faucille",
+      "name": "Griffe-faucille",
+      "aliases": [
+        "Sickle Claw"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "hint1": "Vilain de l'attaque de l'USJ",
+      "hint2": "Griffes de fer",
+      "hint3": "Ongles d'Acier",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 182,
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "hint1": "Professeur cow-boy",
+      "hint2": "Ses balles suivent leur cible",
+      "hint3": "Tête chercheuse",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vlad-king",
+      "name": "Vlad King",
+      "aliases": [
+        "Sekijiro Kan"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 30,
+      "height": 194,
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "hint1": "Professeur principal de la classe rivale",
+      "hint2": "Contrôle son sang",
+      "hint3": "Manipulation du Sang",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hound-dog",
+      "name": "Hound Dog",
+      "aliases": [
+        "Ryo Inui"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Mutation",
+      "age": 32,
+      "height": 196,
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "hint1": "Surveillant de l'école à tête de chien",
+      "hint2": "Flair et instincts de chien",
+      "hint3": "Chien",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "power-loader",
+      "name": "Power Loader",
+      "aliases": [
+        "Higari Maijima"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Mutation",
+      "age": 40,
+      "height": 155,
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "hint1": "Professeur de l'atelier de soutien",
+      "hint2": "Griffes qui creusent la terre",
+      "hint3": "Ongles d'Acier",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "naomasa-tsukauchi",
+      "name": "Naomasa Tsukauchi",
+      "gender": "Homme",
+      "role": "Police",
+      "affiliation": "Police",
+      "quirkType": "Aucun",
+      "age": 31,
+      "height": 180,
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "hint1": "Inspecteur, ami du Symbole de la paix",
+      "hint2": "Sait si on lui ment",
+      "hint3": "Détecteur de mensonges",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sansa-tamagawa",
+      "name": "Sansa Tamagawa",
+      "aliases": [
+        "Sansa Tamakawa"
+      ],
+      "gender": "Homme",
+      "role": "Police",
+      "affiliation": "Police",
+      "quirkType": "Mutation",
+      "age": 33,
+      "height": "?",
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "hint1": "Policier à tête de chat",
+      "hint2": "Capacités d'un chat",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "stain",
+      "name": "Stain",
+      "aliases": [
+        "Chizome Akaguro",
+        "Tueur de héros"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 31,
+      "height": 182,
+      "firstAppearance": "Épisode 13",
+      "status": "Mort",
+      "hint1": "Tueur de faux héros à Hosu",
+      "hint2": "Paralyse en léchant le sang",
+      "hint3": "Coagulation",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 161"
+        }
+      ]
+    },
+    {
+      "id": "gran-torino",
+      "name": "Gran Torino",
+      "aliases": [
+        "Sorahiko Torino"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": [
+        "Émission",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": 120,
+      "firstAppearance": "Épisode 14",
+      "status": "Vivant",
+      "hint1": "Vieux héros, ancien professeur du Symbole de la paix",
+      "hint2": "Propulse de l'air par ses pieds",
+      "hint3": "Réacteurs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "edgeshot",
+      "name": "Edgeshot",
+      "aliases": [
+        "Shinya Kamihara"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 33,
+      "height": 170,
+      "firstAppearance": "Épisode 14",
+      "status": "Vivant",
+      "hint1": "Héros ninja du top 10",
+      "hint2": "Aplatit son corps comme du papier",
+      "hint3": "Corps de Papier",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hitoshi-shinso",
+      "name": "Hitoshi Shinso",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 177,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève de la section générale qui veut devenir héros",
+      "hint2": "Contrôle celui qui lui répond",
+      "hint3": "Lavage de Cerveau",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "neito-monoma",
+      "name": "Neito Monoma",
+      "aliases": [
+        "Phantom Thief"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 170,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève arrogant obsédé par la classe rivale",
+      "hint2": "Copie l'Alter de ceux qu'il touche",
+      "hint3": "Copie",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nirengeki-shoda",
+      "name": "Nirengeki Shoda",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 165,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale à l'air sérieux",
+      "hint2": "Frappe deux fois au même endroit",
+      "hint3": "Twin Impact",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "juzo-honenuki",
+      "name": "Juzo Honenuki",
+      "aliases": [
+        "Mudman"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 174,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale au calme stratégique",
+      "hint2": "Ramollit ce qu'il touche",
+      "hint3": "Ramollissement",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kojiro-bondo",
+      "name": "Kojiro Bondo",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 191,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale à tête de pot de colle",
+      "hint2": "Colle de son corps",
+      "hint3": "Super Glue",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yui-kodai",
+      "name": "Yui Kodai",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 160,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale inexpressive",
+      "hint2": "Change la taille des objets",
+      "hint3": "Minimax",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pony-tsunotori",
+      "name": "Pony Tsunotori",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Mutation",
+      "age": 16,
+      "height": 155,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève américaine de la classe rivale",
+      "hint2": "Tire ses cornes",
+      "hint3": "Cornes Canon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mei-hatsume",
+      "name": "Mei Hatsume",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Mutation",
+      "age": 16,
+      "height": 157,
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "hint1": "Élève inventrice du département de soutien",
+      "hint2": "Vue zoom",
+      "hint3": "Zoom",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hiryu-rin",
+      "name": "Hiryu Rin",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 170,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève chinois de la classe rivale",
+      "hint2": "Écailles qu'il projette",
+      "hint3": "Écailles",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kinoko-komori",
+      "name": "Kinoko Komori",
+      "aliases": [
+        "Shemage"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 152,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale passionnée de champignons",
+      "hint2": "Fait pousser des champignons",
+      "hint3": "Champignon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shihai-kuroiro",
+      "name": "Shihai Kuroiro",
+      "aliases": [
+        "Vantablack"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 176,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale qui adore le noir",
+      "hint2": "Se fond dans ce qui est noir",
+      "hint3": "Black Integration",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sen-kaibara",
+      "name": "Sen Kaibara",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 172,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale",
+      "hint2": "Fait tourner ses membres comme des forets",
+      "hint3": "Tourbillon",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "setsuna-tokage",
+      "name": "Setsuna Tokage",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 158,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève bavarde de la classe rivale",
+      "hint2": "Découpe son corps en morceaux qui bougent seuls",
+      "hint3": "Division",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "togaru-kamakiri",
+      "name": "Togaru Kamakiri",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 189,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale au look de mante",
+      "hint2": "Lames qui sortent du corps",
+      "hint3": "Rasoir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "manga-fukidashi",
+      "name": "Manga Fukidashi",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": 140,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale à tête de bulle",
+      "hint2": "Les onomatopées qu'il dit deviennent réelles",
+      "hint3": "Comics",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kosei-tsuburaba",
+      "name": "Kosei Tsuburaba",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 170,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale",
+      "hint2": "Murs d'air solide qu'il souffle",
+      "hint3": "Solidification de l'Air",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "reiko-yanagi",
+      "name": "Reiko Yanagi",
+      "aliases": [
+        "Emily"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 165,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale au look de fantôme",
+      "hint2": "Déplace les objets à distance",
+      "hint3": "Poltergeist",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jurota-shishida",
+      "name": "Jurota Shishida",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Seconde B"
+      ],
+      "quirkType": "Transformation",
+      "age": 15,
+      "height": 174,
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "hint1": "Élève de la classe rivale très poli",
+      "hint2": "Se transforme en bête",
+      "hint3": "Beast",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "airjet",
+      "name": "Airjet",
+      "aliases": [
+        "Air-Jet"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 17",
+      "status": "Vivant",
+      "hint1": "Héros vu dans les rêves de stage",
+      "hint2": "Souffle de l'air par les bras",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "rei-todoroki",
+      "name": "Rei Todoroki",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 19",
+      "status": "Vivant",
+      "hint1": "Mère hospitalisée d'une famille brisée",
+      "hint2": "Glace",
+      "hint3": "Glace",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ms-joke",
+      "name": "Ms. Joke",
+      "aliases": [
+        "Emi Fukukado",
+        "Emie Fukukado"
+      ],
+      "gender": "Femme",
+      "role": [
+        "Héros pro",
+        "Enseignant"
+      ],
+      "affiliation": "Lycée Ketsubutsu",
+      "quirkType": "Émission",
+      "age": 28,
+      "height": 166,
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "hint1": "Héroïne blagueuse amoureuse du professeur fatigué",
+      "hint2": "Rend les gens hilares",
+      "hint3": "Éclat de Rire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yoichi-shigaraki",
+      "name": "Yoichi Shigaraki",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 20",
+      "status": "Mort",
+      "hint1": "Petit frère fragile du grand méchant, à l'origine de tout",
+      "hint2": "Transmet un Alter",
+      "hint3": "One For All",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hikage-shinomori",
+      "name": "Hikage Shinomori",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 40,
+      "height": "?",
+      "firstAppearance": "Épisode 20",
+      "status": "Mort",
+      "hint1": "Ancien détenteur du pouvoir du héros",
+      "hint2": "Sent le danger",
+      "hint3": "Détection du Danger",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "daigoro-banjo",
+      "name": "Daigoro Banjo",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 20",
+      "status": "Mort",
+      "hint1": "Ancien détenteur du pouvoir du héros, au cœur vaillant",
+      "hint2": "Fouets noirs",
+      "hint3": "One For All",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "nana-shimura",
+      "name": "Nana Shimura",
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 35,
+      "height": "?",
+      "firstAppearance": "Épisode 20",
+      "status": "Mort",
+      "hint1": "Maîtresse du Symbole de la paix",
+      "hint2": "Lévitation",
+      "hint3": "Voltige",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "toy-toy",
+      "name": "Toy-Toy",
+      "aliases": [
+        "Toïtoï"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 22",
+      "status": "Vivant",
+      "hint1": "Héroïne qui fait le stage d'une élève",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "all-for-one",
+      "name": "All For One",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Émission",
+        "Transformation",
+        "Mutation"
+      ],
+      "age": "~121",
+      "height": 225,
+      "firstAppearance": "Épisode 22",
+      "status": "Mort",
+      "hint1": "Maître de la Ligue, roi des ténèbres",
+      "hint2": "Vole et donne des Alters",
+      "hint3": "Alter qui porte le même nom que lui",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 164"
+        }
+      ]
+    },
+    {
+      "id": "fuyumi-todoroki",
+      "name": "Fuyumi Todoroki",
+      "gender": "Femme",
+      "role": [
+        "Civil",
+        "Enseignant"
+      ],
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 22,
+      "height": 160,
+      "firstAppearance": "Épisode 23",
+      "status": "Vivant",
+      "hint1": "Grande sœur institutrice qui veut réunir sa famille",
+      "hint2": "Glace",
+      "hint3": "Glace",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "natsuo-todoroki",
+      "name": "Natsuo Todoroki",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": 19,
+      "height": 181,
+      "firstAppearance": "Épisode 23",
+      "status": "Vivant",
+      "hint1": "Grand frère étudiant qui en veut à son père",
+      "hint2": "Glace",
+      "hint3": "Glace",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dabi",
+      "name": "Dabi",
+      "aliases": [
+        "Crématorium"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": 23,
+      "height": 176,
+      "firstAppearance": "Épisode 23",
+      "status": "Mort",
+      "hint1": "Vilain balafré aux flammes bleues",
+      "hint2": "Flammes bleues brûlantes",
+      "hint3": "Crémation",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 168"
+        }
+      ]
+    },
+    {
+      "id": "crimson-riot",
+      "name": "Crimson Riot",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 26",
+      "status": "Inconnu",
+      "hint1": "Héros idole du garçon au corps durci",
+      "hint2": "Durcit ses cheveux",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gunhead",
+      "name": "Gunhead",
+      "aliases": [
+        "Gun Head"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 191,
+      "firstAppearance": "Épisode 26",
+      "status": "Vivant",
+      "hint1": "Héros qui apprend le combat à mains nues pendant un stage",
+      "hint2": "Mitraille avec ses bras",
+      "hint3": "Gatling",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mizushima",
+      "name": "Mizushima",
+      "aliases": [
+        "Masaki Mizushima"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 28,
+      "height": 176,
+      "firstAppearance": "Épisode 27",
+      "status": "Vivant",
+      "hint1": "Héros vu à Hosu",
+      "hint2": "Contrôle de l'eau",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "fourth-kind",
+      "name": "Fourth Kind",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 184,
+      "firstAppearance": "Épisode 27",
+      "status": "Vivant",
+      "hint1": "Héros à quatre bras qui prend un élève en stage",
+      "hint2": "Quatre bras",
+      "hint3": "Quatre bras",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "uwabami",
+      "name": "Uwabami",
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 170,
+      "firstAppearance": "Épisode 27",
+      "status": "Vivant",
+      "hint1": "Héroïne star des pubs",
+      "hint2": "Serpents dans les cheveux",
+      "hint3": "Cheveux serpents",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sirius",
+      "name": "Sirius",
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Oki Mariner",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 165,
+      "firstAppearance": "Épisode 27",
+      "status": "Vivant",
+      "hint1": "Membre de l'équipage d'un héros marin",
+      "hint2": "Ouïe fine",
+      "hint3": "Good Ear",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mick",
+      "name": "Mick",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Oki Mariner",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 27",
+      "status": "Vivant",
+      "hint1": "Membre de l'équipage d'un héros marin",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nomu-de-hosu",
+      "name": "Nomu de Hosu",
+      "gender": "Inconnu",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 28",
+      "status": "Mort",
+      "hint1": "Monstres lâchés sur Hosu",
+      "hint2": "Plusieurs Alters greffés",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "native",
+      "name": "Native",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 28",
+      "status": "Mort",
+      "hint1": "Héros sauvé du tueur de héros à Hosu",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 127"
+        }
+      ]
+    },
+    {
+      "id": "the-fly",
+      "name": "The Fly",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 29",
+      "status": "Vivant",
+      "hint1": "Héros mouche",
+      "hint2": "Capacités de mouche",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "onima",
+      "name": "Onima",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Agence Endeavor",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 30",
+      "status": "Vivant",
+      "hint1": "Acolyte du héros des flammes",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kido",
+      "name": "Kido",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Agence Endeavor",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 31",
+      "status": "Vivant",
+      "hint1": "Acolyte du héros des flammes",
+      "hint2": "Se projette en avant",
+      "hint3": "Trajet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kenji-tsuragamae",
+      "name": "Kenji Tsuragamae",
+      "gender": "Homme",
+      "role": "Police",
+      "affiliation": "Police",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 31",
+      "status": "Vivant",
+      "hint1": "Chef de la police à tête de chien",
+      "hint2": "Capacités de chien",
+      "hint3": "Dog",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "daikaku-miyagi",
+      "name": "Daikaku Miyagi",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 31",
+      "status": "Vivant",
+      "hint1": "Présentateur de journal",
+      "hint2": "Grosse corne",
+      "hint3": "Big Horn",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gigantomachia",
+      "name": "Gigantomachia",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": [
+        "Émission",
+        "Transformation",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": 2500,
+      "firstAppearance": "Épisode 31",
+      "status": "Mort",
+      "hint1": "Garde du corps géant et fidèle du roi des ténèbres",
+      "hint2": "Plusieurs Alters dont le gigantisme",
+      "hint3": "Endurance",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 164"
+        }
+      ]
+    },
+    {
+      "id": "himiko-toga",
+      "name": "Himiko Toga",
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Transformation",
+      "age": 16,
+      "height": 157,
+      "firstAppearance": "Épisode 31",
+      "status": "Mort",
+      "hint1": "Lycéenne fan de sang",
+      "hint2": "Prend l'apparence de ceux dont elle boit le sang",
+      "hint3": "Métamorphose",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 158"
+        }
+      ]
+    },
+    {
+      "id": "giran",
+      "name": "Giran",
+      "aliases": [
+        "Kagero Okuta"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 31",
+      "status": "Vivant",
+      "hint1": "Courtier du milieu qui recrute pour la Ligue",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Amnésie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 31",
+      "status": "Vivant",
+      "hint1": "Vilain qui attaque le camp d'entraînement",
+      "hint2": "Gaz qui endort",
+      "hint3": "Sleep Gas",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "spinner",
+      "name": "Spinner",
+      "aliases": [
+        "Shuichi Iguchi"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": [
+        "Transformation",
+        "Mutation"
+      ],
+      "age": 20,
+      "height": 174,
+      "firstAppearance": "Épisode 31",
+      "status": "Vivant",
+      "hint1": "Vilain lézard fan du tueur de héros",
+      "hint2": "Capacités de gecko",
+      "hint3": "Gecko",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "selkie",
+      "name": "Selkie",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Oki Mariner",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 195,
+      "firstAppearance": "Épisode 32",
+      "status": "Vivant",
+      "hint1": "Héros marin qui prend une élève en stage",
+      "hint2": "Capacités de phoque",
+      "hint3": "Phoca largha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "innsmouth",
+      "name": "Innsmouth",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 32",
+      "status": "Vivant",
+      "hint1": "Contrebandier arrêté en mer",
+      "hint2": "Capacités de pieuvre",
+      "hint3": "Octopus",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "aliases": [
+        "Shino Sosaki"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Wild Wild Pussycats",
+      "quirkType": "Émission",
+      "age": 31,
+      "height": 168,
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "hint1": "Héroïne de l'équipe du camp, tante d'un garçon",
+      "hint2": "Télépathie",
+      "hint3": "Télépathie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pixie-bob",
+      "name": "Pixie-Bob",
+      "aliases": [
+        "Ryuko Tsuchikawa"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Wild Wild Pussycats",
+      "quirkType": "Émission",
+      "age": 31,
+      "height": 167,
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "hint1": "Héroïne de l'équipe du camp qui cherche un mari",
+      "hint2": "Modèle la terre",
+      "hint3": "Flot de Terre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kota-izumi",
+      "name": "Kota Izumi",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Wild Wild Pussycats",
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 107,
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "hint1": "Garçon qui déteste les héros",
+      "hint2": "Jet d'eau",
+      "hint3": "Water Creation",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "muscular",
+      "name": "Muscular",
+      "aliases": [
+        "Goto Imasuji",
+        "Imasuji Goto"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Transformation",
+      "age": 25,
+      "height": 200,
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "hint1": "Vilain qui adore se battre",
+      "hint2": "Fibres musculaires gonflées",
+      "hint3": "Augmentation Musculaire",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ragdoll",
+      "name": "Ragdoll",
+      "aliases": [
+        "Tomoko Shiretoko"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Wild Wild Pussycats",
+      "quirkType": "Émission",
+      "age": 31,
+      "height": 166,
+      "firstAppearance": "Épisode 41",
+      "status": "Vivant",
+      "hint1": "Héroïne de l'équipe du camp, enlevée",
+      "hint2": "Analyse de loin les gens qu'elle voit",
+      "hint3": "Recherche",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "aliases": [
+        "Yawara Chatora"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Wild Wild Pussycats",
+      "quirkType": "Transformation",
+      "age": 31,
+      "height": 190,
+      "firstAppearance": "Épisode 41",
+      "status": "Vivant",
+      "hint1": "Héros musclé de l'équipe du camp",
+      "hint2": "Corps élastique",
+      "hint3": "Souplesse",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "magne",
+      "name": "Magne",
+      "aliases": [
+        "Kenji Hikiishi"
+      ],
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 41",
+      "status": "Mort",
+      "hint1": "Vilaine grande sœur de la Ligue",
+      "hint2": "Aimante les gens",
+      "hint3": "Magnétisme",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 65"
+        }
+      ]
+    },
+    {
+      "id": "moonfish",
+      "name": "Moonfish",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 41",
+      "status": "Vivant",
+      "hint1": "Vilain évadé du couloir de la mort, attaque le camp",
+      "hint2": "Dents en lames",
+      "hint3": "Manipulation Dentaire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "twice",
+      "name": "Twice",
+      "aliases": [
+        "Jin Bubaigawara"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": 31,
+      "height": 178,
+      "firstAppearance": "Épisode 43",
+      "status": "Mort",
+      "hint1": "Vilain masqué qui se contredit sans cesse",
+      "hint2": "Crée des copies de gens",
+      "hint3": "Duplicité",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 116"
+        }
+      ]
+    },
+    {
+      "id": "nomu-a-tronconneuse",
+      "name": "Nomu à tronçonneuse",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 43",
+      "status": "Inconnu",
+      "hint1": "Nomu du camp d'entraînement",
+      "hint2": "Bras en outils",
+      "hint3": "Tool Arms",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mr-compress",
+      "name": "Mr. Compress",
+      "aliases": [
+        "Atsuhiro Sako"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": 31,
+      "height": 181,
+      "firstAppearance": "Épisode 44",
+      "status": "Vivant",
+      "hint1": "Magicien de la Ligue",
+      "hint2": "Enferme ce qu'il touche dans des billes",
+      "hint3": "Compress",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gang-orca",
+      "name": "Gang Orca",
+      "aliases": [
+        "Kugo Sakamata"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 34,
+      "height": 202,
+      "firstAppearance": "Épisode 46",
+      "status": "Vivant",
+      "hint1": "Héros orque, examinateur de la licence provisoire",
+      "hint2": "Capacités d'orque",
+      "hint3": "Orque",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "x-less",
+      "name": "X-Less",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 47",
+      "status": "Mort",
+      "hint1": "Héros vu dans l'assaut de Kamino",
+      "hint2": "Laser",
+      "hint3": "Laser",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 127"
+        }
+      ]
+    },
+    {
+      "id": "moko-tamashi",
+      "name": "Moko Tamashi",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 25,
+      "height": "?",
+      "firstAppearance": "Épisode 49",
+      "status": "Vivant",
+      "hint1": "Fille vue à la télévision",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kotaro-shimura",
+      "name": "Kotaro Shimura",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": 32,
+      "height": 178,
+      "firstAppearance": "Épisode 50",
+      "status": "Mort",
+      "hint1": "Père sévère d'un futur grand vilain",
+      "hint2": "Aucun",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kyotoku-jiro",
+      "name": "Kyotoku Jiro",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": 40,
+      "height": 171,
+      "firstAppearance": "Épisode 50",
+      "status": "Vivant",
+      "hint1": "Père musicien d'une élève",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Ouïe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mika-jiro",
+      "name": "Mika Jiro",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 36,
+      "height": 159,
+      "firstAppearance": "Épisode 50",
+      "status": "Vivant",
+      "hint1": "Mère d'une élève musicienne",
+      "hint2": "Lobes en jacks audio",
+      "hint3": "Earphone Jack",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mitsuki-bakugo",
+      "name": "Mitsuki Bakugo",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 38,
+      "height": 170,
+      "firstAppearance": "Épisode 50",
+      "status": "Vivant",
+      "hint1": "Mère au caractère explosif",
+      "hint2": "Peau qui sécrète de la glycérine",
+      "hint3": "Glycérine",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "masaru-bakugo",
+      "name": "Masaru Bakugo",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 42,
+      "height": 177,
+      "firstAppearance": "Épisode 50",
+      "status": "Vivant",
+      "hint1": "Père doux d'un élève explosif",
+      "hint2": "Sueur acide",
+      "hint3": "Sueur oxydante",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "inasa-yoarashi",
+      "name": "Inasa Yoarashi",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Shiketsu",
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 190,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève passionné d'une école rivale qui déteste le héros n°2",
+      "hint2": "Vents puissants",
+      "hint3": "Vent",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "camie-utsushimi",
+      "name": "Camie Utsushimi",
+      "aliases": [
+        "Kemi Utsushimi"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Shiketsu",
+      "quirkType": "Émission",
+      "age": 17,
+      "height": 161,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève d'une école rivale dont l'image est volée",
+      "hint2": "Illusions",
+      "hint3": "Ensorcellement",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "seiji-shishikura",
+      "name": "Seiji Shishikura",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Shiketsu",
+      "quirkType": "Transformation",
+      "age": 16,
+      "height": 172,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève hautain d'une école rivale",
+      "hint2": "Transforme les gens en boulettes de viande",
+      "hint3": "Boucherie",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "nagamasa-mora",
+      "name": "Nagamasa Mora",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Shiketsu",
+      "quirkType": "Mutation",
+      "age": 16,
+      "height": 180,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève d'une école rivale aux longs cheveux",
+      "hint2": "Cheveux qui s'allongent",
+      "hint3": "Hypertrichose",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "itejiro-toteki",
+      "name": "Itejiro Toteki",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Ketsubutsu",
+      "quirkType": "Émission",
+      "age": 16,
+      "height": 171,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève qui vise le héros à l'examen",
+      "hint2": "Boomerang",
+      "hint3": "Boomerang",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tatami-nakagame",
+      "name": "Tatami Nakagame",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Ketsubutsu",
+      "quirkType": [
+        "Transformation",
+        "Mutation"
+      ],
+      "age": 16,
+      "height": 155,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève qui se rétracte comme une tortue",
+      "hint2": "Corps télescopique",
+      "hint3": "Pliage",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yo-shindo",
+      "name": "Yo Shindo",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Ketsubutsu",
+      "quirkType": "Émission",
+      "age": 17,
+      "height": 176,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève sympa en apparence qui provoque un séisme à l'examen",
+      "hint2": "Vibrations",
+      "hint3": "Vibration",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shikkui-makabe",
+      "name": "Shikkui Makabe",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Ketsubutsu",
+      "quirkType": "Émission",
+      "age": 16,
+      "height": 180,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Élève qui piège à l'examen",
+      "hint2": "Durcit ce qu'il touche",
+      "hint3": "Renforcement",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yokumiru-mera",
+      "name": "Yokumiru Mera",
+      "aliases": [
+        "Mera Yokumiru"
+      ],
+      "gender": "Homme",
+      "role": "Commission",
+      "affiliation": "Commission de Sécurité Publique Héroïque",
+      "quirkType": "Aucun",
+      "age": 38,
+      "height": 171,
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "hint1": "Examinateur endormi de la licence provisoire",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "saiko-intelli",
+      "name": "Saiko Intelli",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 16,
+      "height": "?",
+      "firstAppearance": "Épisode 55",
+      "status": "Vivant",
+      "hint1": "Élève intello d'une école rivale",
+      "hint2": "Intelligence",
+      "hint3": "Q.I.",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "star-and-stripe",
+      "name": "Star and Stripe",
+      "aliases": [
+        "Cathleen Bate"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 42,
+      "height": 193,
+      "firstAppearance": "Épisode 58",
+      "status": "Mort",
+      "hint1": "N°1 des héros américains, élève du Symbole de la paix",
+      "hint2": "Change les règles de ce qu'elle touche",
+      "hint3": "New Order",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 140"
+        }
+      ]
+    },
+    {
+      "id": "david-shield",
+      "name": "David Shield",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 185,
+      "firstAppearance": "Épisode 58",
+      "status": "Vivant",
+      "hint1": "Scientifique de l'île I, ancien partenaire du Symbole de la paix",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Doigts Flexibles",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "melissa-shield",
+      "name": "Melissa Shield",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Sans Alter",
+      "age": 17,
+      "height": 169,
+      "firstAppearance": "Épisode 58",
+      "status": "Vivant",
+      "hint1": "Fille d'un scientifique, sans Alter, qui fabrique des gadgets",
+      "hint2": "Aucun",
+      "hint3": "Sans Alter",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "overhaul",
+      "name": "Overhaul",
+      "aliases": [
+        "Kai Chisaki"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": 27,
+      "height": 179,
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Chef de yakuzas obsédé par la propreté",
+      "hint2": "Démonte et répare ce qu'il touche",
+      "hint3": "Overhaul",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "rikiya-katsukame",
+      "name": "Rikiya Katsukame",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Garde du corps yakuza",
+      "hint2": "Absorbe l'énergie",
+      "hint3": "Vole de Vitalité",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "shin-nemoto",
+      "name": "Shin Nemoto",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Lieutenant yakuza",
+      "hint2": "Force à dire la vérité",
+      "hint3": "Confession",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hari-kurono",
+      "name": "Hari Kurono",
+      "aliases": [
+        "Chronostasis"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Bras droit du chef de yakuzas",
+      "hint2": "Ralentit ceux que touchent ses aiguilles",
+      "hint3": "Chronostasis",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tamaki-amajiki",
+      "name": "Tamaki Amajiki",
+      "aliases": [
+        "Suneater"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Les Big 3"
+      ],
+      "quirkType": "Transformation",
+      "age": 17,
+      "height": 177,
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Élève très timide parmi les trois meilleurs de l'école",
+      "hint2": "Reproduit ce qu'il a mangé",
+      "hint3": "Assimilation",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nejire-hado",
+      "name": "Nejire Hado",
+      "aliases": [
+        "Nejire Chan"
+      ],
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Les Big 3"
+      ],
+      "quirkType": "Émission",
+      "age": 17,
+      "height": 164,
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Élève très curieuse parmi les trois meilleurs de l'école",
+      "hint2": "Ondes d'énergie",
+      "hint3": "Surge",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "mirio-togata",
+      "name": "Mirio Togata",
+      "aliases": [
+        "Lemillion"
+      ],
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": [
+        "Lycée Yuei",
+        "Les Big 3"
+      ],
+      "quirkType": "Transformation",
+      "age": 18,
+      "height": 181,
+      "firstAppearance": "Épisode 62",
+      "status": "Vivant",
+      "hint1": "Meilleur élève de l'école",
+      "hint2": "Traverse la matière",
+      "hint3": "Perméation",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "bubble-girl",
+      "name": "Bubble Girl",
+      "aliases": [
+        "Kaoruko Awata"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Bureau de Sir Nighteye",
+      "quirkType": "Émission",
+      "age": 21,
+      "height": 167,
+      "firstAppearance": "Épisode 63",
+      "status": "Vivant",
+      "hint1": "Acolyte d'un héros qui voit l'avenir",
+      "hint2": "Bulles",
+      "hint3": "Bulles",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sir-nighteye",
+      "name": "Sir Nighteye",
+      "aliases": [
+        "Mirai Sasaki"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Bureau de Sir Nighteye",
+      "quirkType": "Émission",
+      "age": 38,
+      "height": 200,
+      "firstAppearance": "Épisode 63",
+      "status": "Mort",
+      "hint1": "Ancien acolyte du Symbole de la paix",
+      "hint2": "Voit l'avenir",
+      "hint3": "Prescience",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 77"
+        }
+      ]
+    },
+    {
+      "id": "victor",
+      "name": "Victor",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Émission",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 64",
+      "status": "Vivant",
+      "hint1": "Vilain recruté par la Ligue",
+      "hint2": "Doigts en pistolet",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "taneo-tokuda",
+      "name": "Taneo Tokuda",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 64",
+      "status": "Vivant",
+      "hint1": "Journaliste qui suit la classe",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Objectif Corporel",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "joi-irinaka",
+      "name": "Joi Irinaka",
+      "aliases": [
+        "Mimic"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 65",
+      "status": "Vivant",
+      "hint1": "Lieutenant yakuza qui déforme le repaire",
+      "hint2": "Fusionne avec les objets",
+      "hint3": "Mimétisme",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "eri",
+      "name": "Eri",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 110,
+      "firstAppearance": "Épisode 66",
+      "status": "Vivant",
+      "hint1": "Fillette retenue par les yakuzas",
+      "hint2": "Remonte le temps du corps des autres",
+      "hint3": "Rembobinage",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ryukyu",
+      "name": "Ryukyu",
+      "aliases": [
+        "Ryuko Tatsuma"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 25,
+      "height": 166,
+      "firstAppearance": "Épisode 68",
+      "status": "Vivant",
+      "hint1": "Héroïne dragon du top 10",
+      "hint2": "Se change en dragon",
+      "hint3": "Dragon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "fat-gum",
+      "name": "Fat Gum",
+      "aliases": [
+        "Taishiro Toyomitsu"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 29,
+      "height": 250,
+      "firstAppearance": "Épisode 68",
+      "status": "Vivant",
+      "hint1": "Héros rond qui prend deux élèves en stage",
+      "hint2": "Absorbe les coups dans sa graisse",
+      "hint3": "Graisse Absorbante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rock-lock",
+      "name": "Rock Lock",
+      "aliases": [
+        "Ken Takagi"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 32,
+      "height": 173,
+      "firstAppearance": "Épisode 69",
+      "status": "Vivant",
+      "hint1": "Héros grincheux de l'assaut des yakuzas",
+      "hint2": "Fige ce qu'il touche",
+      "hint3": "Verrouiller",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kesagiri-man",
+      "name": "Kesagiri Man",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": 175,
+      "firstAppearance": "Épisode 69",
+      "status": "Vivant",
+      "hint1": "Héros sabreur",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mr-brave",
+      "name": "Mr. Brave",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 69",
+      "status": "Vivant",
+      "hint1": "Héros vu lors de l'assaut des yakuzas",
+      "hint2": "Cheveux dressés",
+      "hint3": "Hair-Raiser",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "centipeder",
+      "name": "Centipeder",
+      "aliases": [
+        "Juzo Moashi"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Bureau de Sir Nighteye",
+      "quirkType": "Mutation",
+      "age": 35,
+      "height": 205,
+      "firstAppearance": "Épisode 69",
+      "status": "Vivant",
+      "hint1": "Acolyte mille-pattes d'un héros qui voit l'avenir",
+      "hint2": "Capacités de mille-pattes",
+      "hint3": "Mille-Pattes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "parrain-des-huit-preceptes",
+      "name": "Parrain des Huit Préceptes",
+      "aliases": [
+        "Shie Hassaikai Boss"
+      ],
+      "gender": "Homme",
+      "role": "Yakuza",
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Vieux parrain dans le coma",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "soramitsu-tabe",
+      "name": "Soramitsu Tabe",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Yakuza qui mange tout",
+      "hint2": "Peut tout manger",
+      "hint3": "Glouton",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "toya-setsuno",
+      "name": "Toya Setsuno",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Yakuza voleur",
+      "hint2": "Vole ce qu'il touche",
+      "hint3": "Pickpocket",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yu-hojo",
+      "name": "Yu Hojo",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Yakuza cristallin",
+      "hint2": "Cristaux sur le corps",
+      "hint3": "Cristallisation",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "rappa",
+      "name": "Rappa",
+      "aliases": [
+        "Kendo Rappa"
+      ],
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Yakuza qui vit pour le combat",
+      "hint2": "Coups de poing très rapides",
+      "hint3": "Épaules Fortes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hekiji-tengai",
+      "name": "Hekiji Tengai",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Yakuza qui protège un camarade",
+      "hint2": "Barrière",
+      "hint3": "Barrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "deidoro-sakaki",
+      "name": "Deidoro Sakaki",
+      "gender": "Homme",
+      "role": [
+        "Vilain",
+        "Yakuza"
+      ],
+      "affiliation": "Huit Préceptes de la Mort",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 70",
+      "status": "Vivant",
+      "hint1": "Yakuza buveur",
+      "hint2": "Rend ivre",
+      "hint3": "Saoul à Mort",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "varanus",
+      "name": "Varanus",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 73",
+      "status": "Vivant",
+      "hint1": "Vilain recruté par la Ligue",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gorille",
+      "name": "Gorille",
+      "aliases": [
+        "Gorilla"
+      ],
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 73",
+      "status": "Vivant",
+      "hint1": "Vilaine recrutée par la Ligue",
+      "hint2": "Bras de gorille",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "snatch",
+      "name": "Snatch",
+      "aliases": [
+        "Sajin Higawara"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": 45,
+      "height": 180,
+      "firstAppearance": "Épisode 77",
+      "status": "Mort",
+      "hint1": "Héros chasseur de vilains brûlé",
+      "hint2": "Se change en sable",
+      "hint3": "Sandstorm",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 77"
+        }
+      ]
+    },
+    {
+      "id": "takuto",
+      "name": "Takuto",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 79",
+      "status": "Vivant",
+      "hint1": "Écolier insolent de l'examen de rattrapage",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tamashiro",
+      "name": "Tamashiro",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 79",
+      "status": "Vivant",
+      "hint1": "Écolier insolent de l'examen de rattrapage",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Binging Balles",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sho",
+      "name": "Sho",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 79",
+      "status": "Vivant",
+      "hint1": "Écolier insolent de l'examen de rattrapage",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "komari-ikoma",
+      "name": "Komari Ikoma",
+      "gender": "Femme",
+      "role": "Enseignant",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": 23,
+      "height": 157,
+      "firstAppearance": "Épisode 79",
+      "status": "Vivant",
+      "hint1": "Institutrice des écoliers insolents",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gentle-criminal",
+      "name": "Gentle Criminal",
+      "aliases": [
+        "Danjuro Tobita"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 32,
+      "height": 181,
+      "firstAppearance": "Épisode 81",
+      "status": "Vivant",
+      "hint1": "Vilain youtubeur qui veut attaquer la fête de l'école",
+      "hint2": "Rend l'air élastique",
+      "hint3": "Elasticité",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "la-brava",
+      "name": "La Brava",
+      "aliases": [
+        "Manami Aiba"
+      ],
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 21,
+      "height": 111,
+      "firstAppearance": "Épisode 81",
+      "status": "Vivant",
+      "hint1": "Hackeuse amoureuse d'un vilain youtubeur",
+      "hint2": "Renforce l'être aimé",
+      "hint3": "Amour",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "destro",
+      "name": "Destro",
+      "aliases": [
+        "Chikara Yotsubashi"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Armée de Libération des super-pouvoirs",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 82",
+      "status": "Mort",
+      "hint1": "Fondateur d'une armée qui réclame la libération des Alters",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "oji-harima",
+      "name": "Oji Harima",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 82",
+      "status": "Mort",
+      "hint1": "Ancien vilain de légende",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tsutsutaka-agoyamato",
+      "name": "Tsutsutaka Agoyamato",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 82",
+      "status": "Vivant",
+      "hint1": "Élève vu à la fête de l'école",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "chikuchi-togeike",
+      "name": "Chikuchi Togeike",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 82",
+      "status": "Vivant",
+      "hint1": "Élève vue à la fête de l'école",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yuyu-haya",
+      "name": "Yuyu Haya",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": 18,
+      "height": 160,
+      "firstAppearance": "Épisode 83",
+      "status": "Vivant",
+      "hint1": "Élève de la section générale",
+      "hint2": "Flèches électriques",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bibimi-kenranzaki",
+      "name": "Bibimi Kenranzaki",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": 17,
+      "height": 160,
+      "firstAppearance": "Épisode 83",
+      "status": "Vivant",
+      "hint1": "Élève reine du concours de beauté de l'école",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "takeshita",
+      "name": "Takeshita",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 85",
+      "status": "Vivant",
+      "hint1": "Héros vu à la télévision",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gori",
+      "name": "Gori",
+      "aliases": [
+        "M. Gori"
+      ],
+      "gender": "Homme",
+      "role": "Police",
+      "affiliation": "Police",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 86",
+      "status": "Vivant",
+      "hint1": "Policier gorille",
+      "hint2": "Capacités de gorille",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "yoroi-musha",
+      "name": "Yoroi Musha",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 87",
+      "status": "Vivant",
+      "hint1": "Vieux héros samouraï du classement",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "wash",
+      "name": "Wash",
+      "aliases": [
+        "Susugu Mitarai"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 28,
+      "height": 176,
+      "firstAppearance": "Épisode 87",
+      "status": "Vivant",
+      "hint1": "Héros machine à laver du classement",
+      "hint2": "Bulles qui nettoient",
+      "hint3": "Clean Bubbler",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "crust",
+      "name": "Crust",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 87",
+      "status": "Mort",
+      "hint1": "Héros au bouclier du classement",
+      "hint2": "Boucliers",
+      "hint3": "Shield",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 118"
+        }
+      ]
+    },
+    {
+      "id": "mirko",
+      "name": "Mirko",
+      "aliases": [
+        "Rumi Usagiyama"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 26,
+      "height": 159,
+      "firstAppearance": "Épisode 87",
+      "status": "Vivant",
+      "hint1": "Héroïne lapine du top 5",
+      "hint2": "Capacités de lapin",
+      "hint3": "Lapin",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "hawks",
+      "name": "Hawks",
+      "aliases": [
+        "Keigo Takami"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Commission de Sécurité Publique Héroïque",
+      "quirkType": "Mutation",
+      "age": 22,
+      "height": 172,
+      "firstAppearance": "Épisode 87",
+      "status": "Vivant",
+      "hint1": "Jeune héros n°2 aux ailes rouges",
+      "hint2": "Ailes de plumes contrôlables",
+      "hint3": "Ailes D'Acier",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "presidente-de-la-commission",
+      "name": "Présidente de la Commission",
+      "aliases": [
+        "Madam President",
+        "Présidente de la Commission de Sécurité Publique Héroïque"
+      ],
+      "gender": "Femme",
+      "role": "Commission",
+      "affiliation": "Commission de Sécurité Publique Héroïque",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 87",
+      "status": "Mort",
+      "hint1": "Dirigeante de la Commission des héros",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 140"
+        }
+      ]
+    },
+    {
+      "id": "nomu-superieur-de-fukuoka",
+      "name": "Nomu supérieur de Fukuoka",
+      "aliases": [
+        "High-End",
+        "Hood"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Émission",
+        "Transformation",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 87",
+      "status": "Mort",
+      "hint1": "Nomu qui parle et affronte les héros n°1 et 2",
+      "hint2": "Plusieurs Alters greffés",
+      "hint3": "Réacteurs Scapulaires",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 90"
+        }
+      ]
+    },
+    {
+      "id": "teruo-hazukashi",
+      "name": "Teruo Hazukashi",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 31,
+      "height": "?",
+      "firstAppearance": "Épisode 87",
+      "status": "Vivant",
+      "hint1": "Vilain qui fait honte aux gens",
+      "hint2": "Fait honte",
+      "hint3": "Honte",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dozaemon",
+      "name": "Dozaemon",
+      "gender": "Inconnu",
+      "role": "Vilain",
+      "affiliation": [
+        "Alliance des super-vilains",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": [
+        "Émission",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 92",
+      "status": "Vivant",
+      "hint1": "Vilain de la Ligue",
+      "hint2": "Contrôle de l'eau",
+      "hint3": "Water Control",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sliding-go",
+      "name": "Sliding Go",
+      "aliases": [
+        "Tatsuyuki Tokoname"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": 36,
+      "height": 187,
+      "firstAppearance": "Épisode 100",
+      "status": "Vivant",
+      "hint1": "Ancien héros devenu conseiller du Front",
+      "hint2": "Glisse sur le sol",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "aorio-kuraishisu",
+      "name": "Aorio Kuraishisu",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 101",
+      "status": "Vivant",
+      "hint1": "Spécialiste des héros à la télévision",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "skeptic",
+      "name": "Skeptic",
+      "aliases": [
+        "Tomoyasu Chikazoku"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 102",
+      "status": "Vivant",
+      "hint1": "Cadre qui manipule l'opinion sur Internet pour une armée qui libère les Alters",
+      "hint2": "Donne vie à des mannequins",
+      "hint3": "Anthropomorphisme",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "starservant",
+      "name": "Starservant",
+      "aliases": [
+        "Serviteur des Étoiles"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 102",
+      "status": "Vivant",
+      "hint1": "Vilain arrêté par le héros n°1",
+      "hint2": "Verre",
+      "hint3": "Manipulation du Verre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "burnin",
+      "name": "Burnin",
+      "aliases": [
+        "Moe Kamiji"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Agence Endeavor",
+      "quirkType": "Mutation",
+      "age": 25,
+      "height": 169,
+      "firstAppearance": "Épisode 102",
+      "status": "Vivant",
+      "hint1": "Acolyte aux cheveux en feu du héros des flammes",
+      "hint2": "Cheveux en flammes",
+      "hint3": "Blazing hair",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "re-destro",
+      "name": "Re-Destro",
+      "aliases": [
+        "Rikiya Yotsubashi"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 103",
+      "status": "Vivant",
+      "hint1": "PDG qui dirige en secret une armée libérant les Alters",
+      "hint2": "Plus il stresse, plus il devient fort",
+      "hint3": "Stress",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "trumpet",
+      "name": "Trumpet",
+      "aliases": [
+        "Koku Hanabata"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 103",
+      "status": "Vivant",
+      "hint1": "Politicien d'une armée qui libère les Alters",
+      "hint2": "Galvanise ceux qui l'écoutent",
+      "hint3": "Incitement",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shishido",
+      "name": "Shishido",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 103",
+      "status": "Vivant",
+      "hint1": "Héros lion",
+      "hint2": "Capacités de lion",
+      "hint3": "Lion",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "majestic",
+      "name": "Majestic",
+      "aliases": [
+        "Enma Kannagi"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 36,
+      "height": 183,
+      "firstAppearance": "Épisode 103",
+      "status": "Mort",
+      "hint1": "Héros magicien du classement",
+      "hint2": "Magie",
+      "hint3": "Magie",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 127"
+        }
+      ]
+    },
+    {
+      "id": "flect-turn",
+      "name": "Flect Turn",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Humarise",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 200,
+      "firstAppearance": "Épisode 104",
+      "status": "Vivant",
+      "hint1": "Chef d'une secte qui veut éliminer les Alters",
+      "hint2": "Renvoie tout ce qu'on lui envoie",
+      "hint3": "Reflet",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ending",
+      "name": "Ending",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 105",
+      "status": "Vivant",
+      "hint1": "Vilain qui veut être tué par un héros",
+      "hint2": "Lignes blanches",
+      "hint3": "White Line",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takami",
+      "name": "Takami",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 106",
+      "status": "Vivant",
+      "hint1": "Père vilain d'un héros ailé",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "oboro-shirakumo",
+      "name": "Oboro Shirakumo",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Émission",
+      "age": 17,
+      "height": 187,
+      "firstAppearance": "Épisode 107",
+      "status": "Mort",
+      "hint1": "Ancien camarade du professeur fatigué, mort jeune",
+      "hint2": "Nuages",
+      "hint3": "Nuage",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "steel-bulwark",
+      "name": "Steel Bulwark",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 107",
+      "status": "Vivant",
+      "hint1": "Vilain recruté par la Ligue",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Body Morph",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mawata-fuwa",
+      "name": "Mawata Fuwa",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": 17,
+      "height": 155,
+      "firstAppearance": "Épisode 107",
+      "status": "Vivant",
+      "hint1": "Élève de la section générale",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "eleph",
+      "name": "Eleph",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Nomu supérieur de Jaku",
+      "hint2": "Capacités d'éléphant",
+      "hint3": "Super Regeneration",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "ribby",
+      "name": "Ribby",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Nomu supérieur de Jaku",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Super Regeneration",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "woman",
+      "name": "Woman",
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Émission",
+        "Transformation",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Nomu supérieur de Jaku",
+      "hint2": "Corps liquide",
+      "hint3": "Super Régénération",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "chubs",
+      "name": "Chubs",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Transformation",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Nomu supérieur de Jaku",
+      "hint2": "Corps qui gonfle",
+      "hint3": "Super Régénération",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "robot",
+      "name": "Robot",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": [
+        "Émission",
+        "Mutation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Nomu supérieur de Jaku",
+      "hint2": "Rayons laser par les yeux",
+      "hint3": "Super Regeneration",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "nao-shimura",
+      "name": "Nao Shimura",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Mère d'un garçon qui deviendra un grand vilain",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "hana-shimura",
+      "name": "Hana Shimura",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": 7,
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Grande sœur d'un garçon qui deviendra un grand vilain",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "johnny",
+      "name": "Johnny",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Nomu supérieur qui téléporte",
+      "hint2": "Portails",
+      "hint3": "Téléportation",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "curious",
+      "name": "Curious",
+      "aliases": [
+        "Chitose Kizuki"
+      ],
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Armée de Libération des super-pouvoirs",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 108",
+      "status": "Mort",
+      "hint1": "Journaliste d'une armée qui libère les Alters",
+      "hint2": "Change ce qu'elle touche en bombe",
+      "hint3": "Mine",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 109"
+        }
+      ]
+    },
+    {
+      "id": "geten",
+      "name": "Geten",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 109",
+      "status": "Vivant",
+      "hint1": "Jeune guerrier d'une armée qui libère les Alters",
+      "hint2": "Contrôle la glace",
+      "hint3": "Ice Ply",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "saito",
+      "name": "Saito",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 109",
+      "status": "Inconnu",
+      "hint1": "Élève vu dans un souvenir",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mere-des-alters",
+      "name": "Mère des Alters",
+      "aliases": [
+        "The Mother of Quirks"
+      ],
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 110",
+      "status": "Mort",
+      "hint1": "Femme exécutée car née avec un Alter",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "chizuo-magi",
+      "name": "Chizuo Magi",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 111",
+      "status": "Mort",
+      "hint1": "Grand-père d'un garçon qui deviendra un grand vilain",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mako-magi",
+      "name": "Mako Magi",
+      "aliases": [
+        "Mako"
+      ],
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 111",
+      "status": "Mort",
+      "hint1": "Grand-mère d'un garçon qui deviendra un grand vilain",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "chomper",
+      "name": "Chomper",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 112",
+      "status": "Vivant",
+      "hint1": "Vilain recruté par la Ligue",
+      "hint2": "Plante",
+      "hint3": "Plante",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dai",
+      "name": "Dai",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 14,
+      "height": "?",
+      "firstAppearance": "Épisode 113",
+      "status": "Vivant",
+      "hint1": "Enfant sauvé par le héros principal",
+      "hint2": "Soucoupe",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 114",
+      "status": "Inconnu",
+      "hint1": "Conseiller du Front",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sanctum",
+      "name": "Sanctum",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 114",
+      "status": "Inconnu",
+      "hint1": "Conseiller du Front",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "amplivolt",
+      "name": "Amplivolt",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 114",
+      "status": "Vivant",
+      "hint1": "Conseiller du Front",
+      "hint2": "Électricité",
+      "hint3": "Amplivolt",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takaie-kanigumo",
+      "name": "Takaie Kanigumo",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": [
+        "Armée de Libération des super-pouvoirs",
+        "Front de Libération du Paranormal"
+      ],
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 114",
+      "status": "Vivant",
+      "hint1": "Conseiller du Front",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mocha",
+      "name": "Mocha",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Front de Libération du Paranormal",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 114",
+      "status": "Mort",
+      "hint1": "Nomu supérieur de Jaku",
+      "hint2": "Copies",
+      "hint3": "Duplicité",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 115"
+        }
+      ]
+    },
+    {
+      "id": "eel-boy",
+      "name": "Eel Boy",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 114",
+      "status": "Mort",
+      "hint1": "Héros anguille de la guerre",
+      "hint2": "Capacités d'anguille",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 157"
+        }
+      ]
+    },
+    {
+      "id": "master-driller",
+      "name": "Master Driller",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 126",
+      "status": "Mort",
+      "hint1": "Héros foreuse tombé à la guerre",
+      "hint2": "Perceuse",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 126"
+        }
+      ]
+    },
+    {
+      "id": "funkman",
+      "name": "Funkman",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 127",
+      "status": "Mort",
+      "hint1": "Héros tombé à la guerre",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 127"
+        }
+      ]
+    },
+    {
+      "id": "briareos",
+      "name": "Briareos",
+      "aliases": [
+        "Briarée"
+      ],
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Tartarus",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 128",
+      "status": "Mort",
+      "hint1": "Gardien de la prison Tartarus",
+      "hint2": "Plusieurs bras",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 128"
+        }
+      ]
+    },
+    {
+      "id": "gyges",
+      "name": "Gyges",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Tartarus",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 128",
+      "status": "Mort",
+      "hint1": "Gardien de la prison Tartarus",
+      "hint2": "Plusieurs bras",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 128"
+        }
+      ]
+    },
+    {
+      "id": "lady-nagant",
+      "name": "Lady Nagant",
+      "aliases": [
+        "Kaina Tsutsumi"
+      ],
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Commission de Sécurité Publique Héroïque",
+      "quirkType": [
+        "Émission",
+        "Transformation"
+      ],
+      "age": 40,
+      "height": 171,
+      "firstAppearance": "Épisode 128",
+      "status": "Vivant",
+      "hint1": "Ancienne héroïne tireuse d'élite évadée de prison",
+      "hint2": "Bras-fusil et balles de cheveux",
+      "hint3": "Fusil",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ryu-yoshida",
+      "name": "Ryu Yoshida",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 128",
+      "status": "Vivant",
+      "hint1": "Médecin",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tomie-takami",
+      "name": "Tomie Takami",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 129",
+      "status": "Vivant",
+      "hint1": "Mère d'un héros ailé",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mon",
+      "name": "Mon",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 131",
+      "status": "Mort",
+      "hint1": "Chien d'une famille détruite",
+      "hint2": "Aucun",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "femme-ordinaire",
+      "name": "Femme ordinaire",
+      "aliases": [
+        "Ordinary Woman"
+      ],
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 300,
+      "firstAppearance": "Épisode 133",
+      "status": "Vivant",
+      "hint1": "Femme qui insulte le héros principal",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dictator",
+      "name": "Dictator",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Front de Libération du Paranormal",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 135",
+      "status": "Vivant",
+      "hint1": "Vilain évadé qui contrôle la foule",
+      "hint2": "Contrôle les gens",
+      "hint3": "Dicton",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "salaam",
+      "name": "Salaam",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": 190,
+      "firstAppearance": "Épisode 138",
+      "status": "Vivant",
+      "hint1": "Héros étranger venu aider le Japon",
+      "hint2": "Papyrus",
+      "hint3": "Papyrus",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "big-red-dot",
+      "name": "Big Red Dot",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 215,
+      "firstAppearance": "Épisode 138",
+      "status": "Vivant",
+      "hint1": "Héros étranger venu aider le Japon",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Tidal Bore",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ethan-drive",
+      "name": "Ethan Drive",
+      "gender": "Homme",
+      "role": "Militaire",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": 45,
+      "height": 190,
+      "firstAppearance": "Épisode 139",
+      "status": "Vivant",
+      "hint1": "Pilote de chasse américain",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "timothy-agpar",
+      "name": "Timothy Agpar",
+      "gender": "Homme",
+      "role": "Militaire",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 139",
+      "status": "Vivant",
+      "hint1": "Commandant militaire américain",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kashiko-kashi",
+      "name": "Kashiko Kashi",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 140",
+      "status": "Mort",
+      "hint1": "Vilain vu une seule fois",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 140"
+        }
+      ]
+    },
+    {
+      "id": "tajima",
+      "name": "Tajima",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Front de Libération du Paranormal",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 143",
+      "status": "Vivant",
+      "hint1": "Soldat du Front",
+      "hint2": "Électricité",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mihaera",
+      "name": "Mihaera",
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Front de Libération du Paranormal",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 143",
+      "status": "Vivant",
+      "hint1": "Soldate du Front",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "haruaki-sun-sun",
+      "name": "Haruaki Sun-Sun",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Alliance des super-vilains",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 146",
+      "status": "Vivant",
+      "hint1": "Gardien d'un jardin",
+      "hint2": "Tournesol",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kunieda",
+      "name": "Kunieda",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Front de Libération du Paranormal",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 147",
+      "status": "Vivant",
+      "hint1": "Soldat du Front",
+      "hint2": "Fait pousser des plantes",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "maina-furasu",
+      "name": "Maina Furasu",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Lycée Yuei",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 148",
+      "status": "Vivant",
+      "hint1": "Élève de l'école",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "en-tayutai",
+      "name": "En Tayutai",
+      "aliases": [
+        "En"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 151",
+      "status": "Mort",
+      "hint1": "Ancien détenteur du pouvoir du héros",
+      "hint2": "Fumée",
+      "hint3": "Écran de fumée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "meryl-hope",
+      "name": "Meryl Hope",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 153",
+      "status": "Vivant",
+      "hint1": "Présentatrice météo",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "katsuma-shimano",
+      "name": "Katsuma Shimano",
+      "gender": "Homme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 15,
+      "height": 98,
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Enfant d'une île protégée par la classe",
+      "hint2": "Active les cellules",
+      "hint3": "Cell Activation",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mahoro-shimano",
+      "name": "Mahoro Shimano",
+      "gender": "Femme",
+      "role": "Élève",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 10,
+      "height": 120,
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Grande sœur d'une île protégée par la classe",
+      "hint2": "Hologrammes",
+      "hint3": "Hologram",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rody-soul",
+      "name": "Rody Soul",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 16,
+      "height": 174,
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Jeune voleur au grand cœur",
+      "hint2": "Oiseau qui révèle ses émotions",
+      "hint3": "Soul",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "roro-soul",
+      "name": "Roro Soul",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Petit frère d'un jeune voleur",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "lala-soul",
+      "name": "Lala Soul",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Petite sœur d'un jeune voleur",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "anna-scervino",
+      "name": "Anna Scervino",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 161,
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Fille d'une famille mafieuse à l'Alter instable",
+      "hint2": "Renforce les Alters autour d'elle",
+      "hint3": "Overmodification",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "giulio-gandini",
+      "name": "Giulio Gandini",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 176,
+      "firstAppearance": "Épisode 156",
+      "status": "Vivant",
+      "hint1": "Majordome et garde du corps",
+      "hint2": "Neutralise les Alters",
+      "hint3": "Neutralization",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "toshie-yagi",
+      "name": "Toshie Yagi",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 161",
+      "status": "Mort",
+      "hint1": "Mère du Symbole de la paix",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "toshitsugu-kudo",
+      "name": "Toshitsugu Kudo",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 161",
+      "status": "Mort",
+      "hint1": "Ancien détenteur du pouvoir du héros, ami du premier",
+      "hint2": "Change de vitesse",
+      "hint3": "Gearshift",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bruce-lee",
+      "name": "Bruce Lee",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 161",
+      "status": "Mort",
+      "hint1": "Ancien détenteur du pouvoir du héros",
+      "hint2": "Coups chargés",
+      "hint3": "Fa Jin",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gashly-eijiju",
+      "name": "Gashly Eijiju",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Front de Libération du Paranormal",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Épisode 162",
+      "status": "Vivant",
+      "hint1": "Vilain aux pantins bébés",
+      "hint2": "Bébés pantins",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": 155,
+      "firstAppearance": "Épisode 166",
+      "status": "Vivant",
+      "hint1": "Héros vu à la fin de la guerre",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bell-asui",
+      "name": "Bell Asui",
+      "aliases": [
+        "Beru Asui"
+      ],
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 40,
+      "height": "?",
+      "firstAppearance": "Épisode 167",
+      "status": "Vivant",
+      "hint1": "Mère d'une élève grenouille",
+      "hint2": "Capacités de grenouille",
+      "hint3": "Frog",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ganma-asui",
+      "name": "Ganma Asui",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 44,
+      "height": "?",
+      "firstAppearance": "Épisode 167",
+      "status": "Vivant",
+      "hint1": "Père d'une élève grenouille",
+      "hint2": "Capacités de crapaud",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "samidare-asui",
+      "name": "Samidare Asui",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 10,
+      "height": "?",
+      "firstAppearance": "Épisode 167",
+      "status": "Vivant",
+      "hint1": "Petit frère d'une élève grenouille",
+      "hint2": "Capacités de grenouille",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "satsuki-asui",
+      "name": "Satsuki Asui",
+      "gender": "Femme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 15,
+      "height": "?",
+      "firstAppearance": "Épisode 167",
+      "status": "Vivant",
+      "hint1": "Petite sœur d'une élève grenouille",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "cow-lady",
+      "name": "Cow Lady",
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": 172,
+      "firstAppearance": "Épisode 168",
+      "status": "Vivant",
+      "hint1": "Héroïne vache",
+      "hint2": "Capacités de vache",
+      "hint3": "Cow",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "koichi-haimawari",
+      "name": "Koichi Haimawari",
+      "aliases": [
+        "The Crawler"
+      ],
+      "gender": "Homme",
+      "role": "Justicier",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": 19,
+      "height": 172,
+      "firstAppearance": "Épisode 168",
+      "status": "Vivant",
+      "hint1": "Justicier glissant, héros d'une autre série",
+      "hint2": "Glisse sur le sol",
+      "hint3": "Glissade",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elecplant",
+      "name": "Elecplant",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 185,
+      "firstAppearance": "Épisode 168",
+      "status": "Vivant",
+      "hint1": "Héros électrique de l'île I",
+      "hint2": "Génère de l'électricité",
+      "hint3": "Electricity Generation",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "wolfram",
+      "name": "Wolfram",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": [
+        "Émission",
+        "Transformation"
+      ],
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Vilain qui attaque l'île I",
+      "hint2": "Contrôle le métal",
+      "hint3": "Manipulation du métal",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "daigo",
+      "name": "Daigo",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Homme de main bestial de l'île I",
+      "hint2": "Forme de bête",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "swordkil",
+      "name": "Swordkil",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Homme de main de l'île I",
+      "hint2": "Lames",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nobu",
+      "name": "Nobu",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Homme de main de l'île I",
+      "hint2": "Déplace les gens",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "aliases": [
+        "Samuel Abraham"
+      ],
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": 180,
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Inconnu",
+      "hint1": "Assistant traître d'un scientifique",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "godzillo",
+      "name": "Godzillo",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 400,
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héros géant de l'île I",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Toho",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nyikang",
+      "name": "Nyikang",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 188,
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héros étranger",
+      "hint2": "Possession d'esprit",
+      "hint3": "Spirit Possession",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pankration",
+      "name": "Pankration",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 190,
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héros étranger",
+      "hint2": "Puissance",
+      "hint3": "Power",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takahiro",
+      "name": "Takahiro",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 175,
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héros aigle",
+      "hint2": "Capacités d'aigle",
+      "hint3": "Eagle",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mr-plastic",
+      "name": "Mr. Plastic",
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 190,
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héros étranger",
+      "hint2": "Plastique",
+      "hint3": "Plastic Transformation",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nine",
+      "name": "Nine",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 189,
+      "firstAppearance": "Film 2 : Heroes Rising",
+      "status": "Mort",
+      "hint1": "Vilain qui attaque l'île de Nabu",
+      "hint2": "Contrôle la météo",
+      "hint3": "Météo",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chimera",
+      "name": "Chimera",
+      "aliases": [
+        "Chojuro Kon"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 208,
+      "firstAppearance": "Film 2 : Heroes Rising",
+      "status": "Vivant",
+      "hint1": "Bras droit chimère du vilain de l'île de Nabu",
+      "hint2": "Chimère",
+      "hint3": "Chimère",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mummy",
+      "name": "Mummy",
+      "aliases": [
+        "Hoyo Makihara"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 192,
+      "firstAppearance": "Film 2 : Heroes Rising",
+      "status": "Vivant",
+      "hint1": "Vilain momie de l'île de Nabu",
+      "hint2": "Bandelettes",
+      "hint3": "Momification",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "slice",
+      "name": "Slice",
+      "aliases": [
+        "Kiruka Hasaki"
+      ],
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": 163,
+      "firstAppearance": "Film 2 : Heroes Rising",
+      "status": "Vivant",
+      "hint1": "Vilaine de l'île de Nabu",
+      "hint2": "Cheveux tranchants",
+      "hint3": "Slice",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alan-kay",
+      "name": "Alan Kay",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Humarise",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Inconnu",
+      "hint1": "Chercheur qui fuit une secte",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "clair-voyance",
+      "name": "Clair Voyance",
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 174,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Héroïne voyante",
+      "hint2": "Voyance",
+      "hint3": "Voyance",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vilain-du-vent",
+      "name": "Vilain du vent",
+      "aliases": [
+        "Gale Villain"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 178,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Cambrioleur",
+      "hint2": "Vent",
+      "hint3": "Gale Gale",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vilain-a-la-bombe",
+      "name": "Vilain à la bombe",
+      "aliases": [
+        "Bomb Villain"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 190,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Cambrioleur",
+      "hint2": "Pétards",
+      "hint3": "Fire Cracker",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "beros",
+      "name": "Beros",
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Humarise",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": 170,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Inconnu",
+      "hint1": "Archère d'une secte anti-Alters",
+      "hint2": "Arc",
+      "hint3": "Longbow",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "eddie-soul",
+      "name": "Eddie Soul",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Humarise",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Mort",
+      "hint1": "Ingénieur, père d'un jeune voleur",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "rogone",
+      "name": "Rogone",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Humarise",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": 183,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Inconnu",
+      "hint1": "Combattant d'une secte anti-Alters",
+      "hint2": "Massue",
+      "hint3": "Iron Club",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sidero",
+      "name": "Sidero",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Humarise",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 210,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Combattant d'une secte anti-Alters",
+      "hint2": "Boulet",
+      "hint3": "Iron Ball",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "leviathan",
+      "name": "Leviathan",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Humarise",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": 250,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Combattant d'une secte anti-Alters",
+      "hint2": "Faux",
+      "hint3": "Helical Scythe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "serpenters",
+      "name": "Serpenters",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Humarise",
+      "quirkType": "Transformation",
+      "age": "?",
+      "height": 177,
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Combattants d'une secte anti-Alters",
+      "hint2": "Épées",
+      "hint3": "Sword Kill",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "valdo-gollini",
+      "name": "Valdo Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 215,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Parrain d'une famille mafieuse",
+      "hint2": "Alchimie",
+      "hint3": "Alchemy",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "deborah-gollini",
+      "name": "Deborah Gollini",
+      "gender": "Femme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": 28,
+      "height": 190,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Rêve éveillé",
+      "hint3": "Day Dream",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kamile-gollini",
+      "name": "Kamile Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": 138,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Excursion spatiale",
+      "hint3": "Spatial Excursion",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ugo-gollini",
+      "name": "Ugo Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": 62,
+      "height": 72,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Télékinésie",
+      "hint3": "Telekinesis",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gil-gollini",
+      "name": "Gil Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": 34,
+      "height": 250,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Téléportation",
+      "hint3": "Teleportation",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "paulo-gollini",
+      "name": "Paulo Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": 29,
+      "height": 184,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Zone d'effacement",
+      "hint3": "Erasure Spot",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "simon-gollini",
+      "name": "Simon Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": 33,
+      "height": 175,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Invoque des monstres",
+      "hint3": "Monster Summon",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bruno-gollini",
+      "name": "Bruno Gollini",
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Famille Gollini",
+      "quirkType": "Émission",
+      "age": 34,
+      "height": 194,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Inconnu",
+      "hint1": "Membre d'une famille mafieuse",
+      "hint2": "Zone de retard",
+      "hint3": "Delay Spot",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vilain-au-boomerang",
+      "name": "Vilain au boomerang",
+      "aliases": [
+        "Boomerang Villain"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Vivant",
+      "hint1": "Vilain arrêté au début du film",
+      "hint2": "Boomerang",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "heroine-abeille",
+      "name": "Héroïne abeille",
+      "aliases": [
+        "Bee Hero"
+      ],
+      "gender": "Femme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héroïne de l'île I",
+      "hint2": "Ongles",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "heros-compositeur",
+      "name": "Héros compositeur",
+      "aliases": [
+        "Composer Hero"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Émission",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Héros de l'île I",
+      "hint2": "Musique",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dark-might",
+      "name": "Dark Might",
+      "aliases": [
+        "Ginji Kurau"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": 29,
+      "height": 191,
+      "firstAppearance": "Film 4 : You're Next",
+      "status": "Vivant",
+      "hint1": "Vilain qui se prend pour le nouveau Symbole de la paix",
+      "hint2": "Avale et utilise ce qu'il mange",
+      "hint3": "Mad Gluttony",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "heros-mitrailleur",
+      "name": "Héros mitrailleur",
+      "aliases": [
+        "Gatling Hero"
+      ],
+      "gender": "Homme",
+      "role": "Héros pro",
+      "affiliation": "Aucune",
+      "quirkType": "Mutation",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 2 : Heroes Rising",
+      "status": "Vivant",
+      "hint1": "Héros vu dans le film",
+      "hint2": "Mitraille",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "stanleyk",
+      "name": "Stanleyk",
+      "gender": "Homme",
+      "role": "Civil",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 3 : World Heroes' Mission",
+      "status": "Vivant",
+      "hint1": "Patron de bar",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vilain-technicien",
+      "name": "Vilain technicien",
+      "aliases": [
+        "Tech Villain"
+      ],
+      "gender": "Homme",
+      "role": "Vilain",
+      "affiliation": "Aucune",
+      "quirkType": "Aucun",
+      "age": "?",
+      "height": "?",
+      "firstAppearance": "Film 1 : Two Heroes",
+      "status": "Vivant",
+      "hint1": "Homme de main de l'île I",
+      "hint2": "Effet de l'Alter inconnu",
+      "hint3": "Alter sans nom connu",
+      "difficulty": "Impossible"
+    }
+  ]
+}
