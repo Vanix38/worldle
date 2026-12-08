@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getUniverses } from "@/lib/universes-data";
+import { getUniverseEntryHref, getUniverses } from "@/lib/universes-data";
 import { getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { stripAccents } from "@/lib/utils";
 import { Card } from "@/components/ui/Card";
@@ -31,7 +31,7 @@ export default function Home() {
             <li key={u.id}>
               <Card padding="none" variant="outline" className="overflow-hidden rounded-2xl transition hover:-translate-y-0.5 hover:border-ocean-500 hover:shadow-[0_0_0_1px_rgba(169,155,255,.4),0_18px_40px_-18px_rgba(169,155,255,.6)]">
                 <Link
-                  href={`/game/${u.id}/setup`}
+                  href={getUniverseEntryHref(u)}
                   className="relative flex min-h-[4.5rem] items-center justify-center overflow-hidden px-4 py-4 transition hover:border-ocean-500/50 hover:bg-gray-800/60 sm:min-h-[5rem] sm:px-5 sm:py-5"
                   style={{
                     ...(u.banner && {
