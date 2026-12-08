@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaCalendarDay, FaInfinity, FaEye, FaGem, FaImage, FaMagic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
+import { FaCalendarDay, FaMicrochip, FaInfinity, FaEye, FaGem, FaImage, FaMagic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -25,6 +25,7 @@ export const GAME_MODE_KINDS: Record<
   citation: { label: "Citation", icon: FaQuoteLeft, suggestion: (n) => `Citation ${n}`, daily: true },
   emoji: { label: "Emoji", icon: FaSmile, suggestion: (n) => `Emoji ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}` },
+  implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
   grille: { label: "Grille", icon: FaTh, suggestion: (n) => `Grille ${n}` },
   logo: { label: "Logos", icon: FaShieldAlt, suggestion: (n) => `Logo Quiz ${n}` },
 };
