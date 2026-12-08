@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { FaFlag, FaRedo } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
@@ -15,10 +15,10 @@ import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
 
 /**
- * Nombre de « gros pixels » sur la largeur de l'icône selon le nombre de mauvaises réponses ;
- * au-delà de la liste, icône à pleine résolution (toujours en noir et blanc et tournée).
+ * Flou (px, sur l'icône affichée) selon le nombre de mauvaises réponses ;
+ * au-delà de la liste, icône nette (toujours en noir et blanc et tournée).
  */
-export const PIXEL_STEPS = [4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 24, 32];
+export const BLUR_STEPS = [28, 23, 19, 16, 13, 10, 8, 6, 4.5, 3, 2, 1];
 
 /** Rotations possibles (jamais à l'endroit pendant la partie). */
 const ROTATIONS = [90, 180, 270];
@@ -57,43 +57,6 @@ function saveState(universeId: string, state: AbilityGameState) {
 }
 
 const pick = <T,>(list: T[]): T => list[Math.floor(Math.random() * list.length)];
-
-/** Icône pixelisée : dessinée en `blocks`×`blocks` puis agrandie sans lissage. */
-function PixelatedIcon({ src, blocks }: { src: string; blocks: number | null }) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [img, setImg] = useState<HTMLImageElement | null>(null);
-
-  useEffect(() => {
-    setImg(null);
-    const image = new Image();
-    image.onload = () => setImg(image);
-    image.src = src;
-  }, [src]);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    const ctx = canvas?.getContext("2d");
-    if (!canvas || !ctx || !img) return;
-    const size = canvas.width;
-    ctx.clearRect(0, 0, size, size);
-    if (blocks === null) {
-      ctx.imageSmoothingEnabled = true;
-      ctx.drawImage(img, 0, 0, size, size);
-      return;
-    }
-    const small = document.createElement("canvas");
-    small.width = blocks;
-    small.height = blocks;
-    const sctx = small.getContext("2d");
-    if (!sctx) return;
-    sctx.imageSmoothingEnabled = true;
-    sctx.drawImage(img, 0, 0, blocks, blocks);
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(small, 0, 0, size, size);
-  }, [img, blocks]);
-
-  return <canvas ref={canvasRef} width={384} height={384} className="block h-full w-full" />;
-}
 
 interface AbilityGuessBoardProps {
   universeId: string;
@@ -153,8 +116,8 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
   /** Champion trouvé, touche du sort pas encore proposée. */
   const bonusPending = Boolean(state?.won && !state.bonusGuess);
   const bonusOk = Boolean(state?.bonusGuess && state.bonusGuess === state.abilityKey);
-  const blocks = finished ? null : PIXEL_STEPS[wrongCount] ?? null;
-  const clearAfter = Math.max(0, PIXEL_STEPS.length - wrongCount);
+  const blur = finished ? 0 : BLUR_STEPS[wrongCount] ?? 0;
+  const clearAfter = Math.max(0, BLUR_STEPS.length - wrongCount);
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -214,7 +177,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
         className="relative aspect-square w-full max-w-[16rem] overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 sm:max-w-[20rem]"
         role="img"
         aria-label={stripAccents(
-          finished ? (bonusPending ? target.name : `${abilityLabel}, ${target.name}`) : "Icône pixelisée de la compétence à deviner"
+          finished ? (bonusPending ? target.name : `${abilityLabel}, ${target.name}`) : "Icône floutée de la compétence à deviner"
         )}
       >
         <div
@@ -224,13 +187,20 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
             filter: finished ? "none" : "grayscale(1)",
           }}
         >
-          <PixelatedIcon src={abilityImageSrc(universeId, target.id, ability.key)} blocks={blocks} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={abilityImageSrc(universeId, target.id, ability.key)}
+            alt=""
+            draggable={false}
+            className="pointer-events-none h-full w-full select-none object-cover transition-[filter] duration-700 ease-out"
+            style={{ filter: `blur(${blur}px)`, transform: blur > 0 ? "scale(1.15)" : undefined }}
+          />
         </div>
         {!finished ? (
           <div className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40" aria-hidden>
             <div
               className="h-full bg-[var(--acc-link,#a99bff)] transition-all duration-700"
-              style={{ width: `${Math.min(100, (wrongCount / PIXEL_STEPS.length) * 100)}%` }}
+              style={{ width: `${Math.min(100, (wrongCount / BLUR_STEPS.length) * 100)}%` }}
             />
           </div>
         ) : null}
