@@ -5,8 +5,10 @@
  *
  * Sources (dans scripts/demon-slayer/) :
  *  - roster.txt : une ligne par perso, écrite à la main (genre, espèce, affiliations, rang, souffle,
- *                 rôle = indice 1, technique = indice 2, arc = indice 3, arc ou épisode de la mort, difficulté)
- *  - wiki.csv   : id;âge;taille;1re apparition (libellé d'épisode), lus sur kimetsu-no-yaiba.fandom.com
+ *                 rôle = indice 1, technique = indice 2, arc ou épisode de la mort, difficulté)
+ *  - wiki.csv   : id;âge;taille;1re apparition (libellé d'épisode), produit par extract-wiki.py
+ *                 depuis les fiches de kimetsu-no-yaiba.fandom.com
+ * L'arc (indice 3) se déduit de l'épisode de la 1re apparition.
  *
  * Colonne « 1ʳᵉ apparition » = épisode de l'anime (pilote « Qu'as-tu déjà vu ? »).
  *
@@ -51,6 +53,22 @@ const ARCS = {
   "Château infini (film, partie 1)": [FILM_IC1, FILM_IC1],
 };
 const ARC_ORDER = Object.keys(ARCS);
+function arcOf(label) {
+  const i = flatOrder.indexOf(label);
+  return ARC_ORDER.find((a) => flatOrder.indexOf(ARCS[a][0]) <= i && i <= flatOrder.indexOf(ARCS[a][1]));
+}
+
+// Changements sans spoiler (valeur au début → valeur à partir d'un épisode)
+const VALUE_TIMELINES = {
+  // Kaigaku : vu en pourfendeur dans un souvenir (saison 1), devenu Lune supérieure dans le film
+  kaigaku: {
+    species: ["Humain", "Démon", FILM_IC1],
+    rank: ["Pourfendeur", "Lune supérieure", FILM_IC1],
+    affiliation: ["Corps des pourfendeurs", "Douze Lunes démoniaques", FILM_IC1],
+  },
+  // Nakime : joueuse de biwa du château, promue Lune supérieure plus tard
+  nakime: { rank: ["Démon", "Lune supérieure", FILM_IC1] },
+};
 
 // --- Données wiki ---------------------------------------------------------------------------
 const wiki = {};
@@ -75,20 +93,15 @@ const multi = (v) => {
 };
 
 const characters = [];
-const warnings = [];
 for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("\n")) {
   if (!line.trim() || line.startsWith("#")) continue;
   const f = line.split("|");
   if (f.length !== 14) throw new Error(`Ligne invalide (${f.length} champs) : ${line}`);
-  const [id, name, , aliases, gender, species, affiliation, rank, breathing, role, technique, arc, death, difficulty] = f;
-  if (!ARCS[arc]) throw new Error(`Arc inconnu pour ${id} : ${arc}`);
+  const [id, name, , aliases, gender, species, affiliation, rank, breathing, role, technique, , death, difficulty] = f;
   const w = wiki[id] ?? {};
-  let first = w.first;
-  if (!first || !flatOrder.includes(first)) {
-    if (first) warnings.push(`${id} : épisode inconnu « ${first} »`);
-    first = ARCS[arc][0];
-    warnings.push(`${id} : 1re apparition déduite de l'arc → ${first}`);
-  }
+  const first = w.first;
+  if (!first || !flatOrder.includes(first)) throw new Error(`${id} : 1re apparition absente ou inconnue dans wiki.csv (${first})`);
+  const arcOfFirst = arcOf(first);
   const c = {
     id,
     name,
@@ -104,7 +117,7 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     status: death ? "Mort" : "Vivant",
     role,
     technique,
-    arc,
+    arc: arcOfFirst,
     difficulty,
   };
   if (death && death !== "début") {
@@ -113,6 +126,10 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     if (flatOrder.indexOf(from) > flatOrder.indexOf(first)) {
       c.statusTimeline = [{ value: "Vivant" }, { value: "Mort", from }];
     }
+  }
+  for (const [key, [before, after, from]] of Object.entries(VALUE_TIMELINES[id] ?? {})) {
+    c[key] = after;
+    if (flatOrder.indexOf(from) > flatOrder.indexOf(first)) c[`${key}Timeline`] = [{ value: before }, { value: after, from }];
   }
   characters.push(c);
 }
@@ -192,4 +209,3 @@ const data = {
 };
 fs.writeFileSync(OUT, JSON.stringify(data, null, 2) + "\n");
 console.log(`${characters.length} persos → ${path.relative(ROOT, OUT)}`);
-if (warnings.length) console.log(`${warnings.length} avertissements (wiki.csv manquant ou incomplet)`);
