@@ -79,10 +79,6 @@ function detectImageInDir(dir: string, baseName: string, universeId: string): st
   return undefined;
 }
 
-/**
- * Vrai si public/universes/<id>/characters/ contient au moins une image :
- * la silhouette floutée est alors proposée comme dernier indice.
- */
 /** Ids of characters that have an image in public/universes/<id>/characters/. Server-only. */
 export function getCharacterImageIds(universeId: string): string[] {
   try {
@@ -102,6 +98,10 @@ export function getCharacterImageIds(universeId: string): string[] {
   }
 }
 
+/**
+ * Vrai si public/universes/<id>/characters/ contient au moins une image : la silhouette
+ * floutée est alors le dernier indice et le mode « Photo pixelisée » est activé.
+ */
 function hasCharacterImages(universeId: string): boolean {
   try {
     const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
@@ -173,7 +173,10 @@ export interface UniverseListItem {
   icon?: string;
   banner?: string;
   logo?: string;
-  /** Mode « photo floutée » activé (JSON `"blurMode": true` + images de persos). */
+  /**
+   * Mode « Photo pixelisée » activé : automatique dès que l'univers a des images de persos
+   * (désactivable avec `"blurMode": false` dans le JSON). Les persos sans image sont exclus du tirage.
+   */
   blurMode?: boolean;
   /** Mode « Citation » activé (fichier data/quotes/<id>.json avec au moins une citation). */
   quoteMode?: boolean;
@@ -217,7 +220,7 @@ export function getUniverses(): UniverseListItem[] {
           if (banner) item.banner = banner;
           const logo = detectLogo(data.id);
           if (logo) item.logo = logo;
-          if ((data as Record<string, unknown>).blurMode === true && hasCharacterImages(data.id)) {
+          if ((data as Record<string, unknown>).blurMode !== false && hasCharacterImages(data.id)) {
             item.blurMode = true;
           }
           if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
