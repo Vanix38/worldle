@@ -2031,3 +2031,161 @@ body {
 }
 .wd-emoji-pop { display: inline-block; animation: wd-emoji-pop 0.35s ease-out; }
 @media (prefers-reduced-motion: reduce) { .wd-emoji-pop { animation: none; } }
+
+/* ---------- Black Clover : grimoire noir à coins dorés, mana vert, trèfle ---------- */
+[data-skin="bc"] {
+  --acc: #d8b45a;
+  --acc-ink: #0d0f0b;
+  --acc-soft: rgba(216, 180, 90, 0.14);
+  --acc-link: #9be38a;
+  --bc-gold: #d8b45a;
+  --bc-green: #3fae5a;
+  --bc-notch: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+[data-skin="bc"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 360px at 50% -6%, rgba(63, 174, 90, 0.3), transparent 70%),
+    radial-gradient(520px 520px at 100% 100%, rgba(120, 20, 20, 0.22), transparent 65%),
+    radial-gradient(420px 420px at 0% 70%, rgba(63, 174, 90, 0.12), transparent 70%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, #10150f, #0a0c09 55%, #060705);
+}
+[data-skin="bc"] .wd-title,
+[data-skin="bc"] .wd-modal-title {
+  font-family: var(--font-cinzel), serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="bc"] .wd-title {
+  font-size: clamp(1.9rem, 4.4vw, 2.9rem);
+  background: linear-gradient(180deg, #fff3c4 0%, #e3c06a 45%, #a07a26 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 14px rgba(63, 174, 90, 0.45));
+}
+[data-skin="bc"] .wd-modal-title {
+  color: #e9cd7e;
+  text-shadow: 0 2px 0 #000;
+}
+/* Panneaux = couverture de grimoire : cuir sombre, double filet doré, coins métalliques */
+[data-skin="bc"] .wd-panel {
+  border: 1px solid rgba(216, 180, 90, 0.55);
+  border-radius: 6px;
+  background:
+    linear-gradient(var(--bc-gold), var(--bc-gold)) top left / 18px 2px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) top left / 2px 18px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) top right / 18px 2px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) top right / 2px 18px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) bottom left / 18px 2px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) bottom left / 2px 18px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) bottom right / 18px 2px no-repeat,
+    linear-gradient(var(--bc-gold), var(--bc-gold)) bottom right / 2px 18px no-repeat,
+    linear-gradient(180deg, rgba(24, 28, 21, 0.96), rgba(12, 14, 11, 0.96));
+  box-shadow: inset 0 0 0 4px rgba(12, 14, 11, 0.9), inset 0 0 0 5px rgba(216, 180, 90, 0.25), 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+}
+/* Cases à coins coupés, comme les coins renforcés d'un grimoire */
+[data-skin="bc"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--bc-notch);
+}
+[data-skin="bc"] .wd-th {
+  font-family: var(--font-cinzel), serif;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: #e3c06a;
+}
+[data-skin="bc"] .wd-av {
+  border: 2px solid var(--bc-gold);
+  border-radius: 0;
+  clip-path: var(--bc-notch);
+  box-shadow: inset 0 0 0 2px #0d0f0b;
+}
+[data-skin="bc"] .wd-hint,
+[data-skin="bc"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--bc-notch);
+  border-color: rgba(216, 180, 90, 0.45);
+}
+[data-skin="bc"] .wd-srch {
+  border: 1px solid rgba(216, 180, 90, 0.6);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #161a13, #0c0e0a);
+  padding-left: 0.55rem;
+}
+[data-skin="bc"] .wd-srch:focus-within {
+  border-color: var(--bc-gold);
+  box-shadow: 0 0 0 1px var(--bc-gold), 0 0 18px rgba(63, 174, 90, 0.4);
+}
+[data-skin="bc"] .wd-srch input::placeholder {
+  color: #a9ad9c;
+}
+[data-skin="bc"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  clip-path: var(--bc-notch);
+  background: linear-gradient(180deg, #2a2f24, #0d0f0b);
+  color: var(--bc-gold);
+  font-size: 1.45rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px var(--bc-gold);
+  text-shadow: 0 0 8px rgba(63, 174, 90, 0.7);
+}
+[data-skin="bc"] .wd-sug-box {
+  border: 1px solid rgba(216, 180, 90, 0.5);
+  border-radius: 4px;
+  background: #11140f;
+}
+[data-skin="bc"] .wd-opt[aria-selected="true"] {
+  background: rgba(63, 174, 90, 0.18);
+}
+[data-skin="bc"] .wd-modal {
+  border: 1px solid rgba(216, 180, 90, 0.6);
+  border-radius: 6px;
+  background:
+    radial-gradient(420px 200px at 50% 0%, rgba(63, 174, 90, 0.18), transparent 70%),
+    linear-gradient(180deg, #181c15, #0b0d0a);
+  box-shadow: inset 0 0 0 4px #0b0d0a, inset 0 0 0 5px rgba(216, 180, 90, 0.3), 0 20px 50px -18px #000;
+}
+[data-skin="bc"] .wd-modal-icon {
+  border: 0;
+  clip-path: var(--bc-notch);
+  background: var(--bc-gold);
+  color: #0d0f0b;
+}
+[data-skin="bc"] .wd-reveal {
+  border: 3px solid var(--bc-gold);
+  clip-path: var(--bc-notch);
+  box-shadow: 0 0 22px rgba(63, 174, 90, 0.5);
+}
+[data-skin="bc"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-cinzel), serif;
+  font-weight: 700;
+}
+[data-skin="bc"] .wd-btn {
+  border: 1px solid var(--bc-gold);
+  border-radius: 0;
+  clip-path: var(--bc-notch);
+  background: linear-gradient(180deg, #e3c06a, #a07a26);
+  color: #0d0f0b;
+  font-family: var(--font-cinzel), serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+[data-skin="bc"] .wd-btn:hover {
+  background: linear-gradient(180deg, #f3d488, #b88d30);
+  box-shadow: 0 0 14px rgba(63, 174, 90, 0.5);
+}
+[data-skin="bc"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: #e3c06a;
+  clip-path: none;
+}
