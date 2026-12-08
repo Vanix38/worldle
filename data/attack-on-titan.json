@@ -1,0 +1,5369 @@
+{
+  "id": "attack-on-titan",
+  "name": "L'Attaque des Titans",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme d'après le wiki ; « Non précisé » pour Hansi, « Aucun » pour les Titans purs."
+    },
+    "people": {
+      "header": "Peuple",
+      "fonction": "Classique",
+      "description": "Eldien (Paradis), Eldien (Mahr), Mahr, Hizuru, Autre pays ou Empire eldien (temps anciens). Sans spoiler : l'origine révélée plus tard (ex. Reiner) n'apparaît qu'une fois l'épisode coché."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Toutes les affiliations connues (Bataillon d'exploration, Garnison, Brigades spéciales, Brigade d'entraînement, Guerriers mahr, Jägeristes…). Orange si une affiliation est commune. Sans spoiler : une affiliation s'ajoute seulement une fois l'épisode coché."
+    },
+    "titan": {
+      "header": "Titan",
+      "fonction": "Multivalue",
+      "description": "Pouvoir des Titans : un des Neuf Titans, « Titan pur » ou « Aucun ». Sans spoiler : un Titan n'apparaît qu'une fois l'épisode de la révélation coché (ex. Reiner reste « Aucun » avant S2E06)."
+    },
+    "height": {
+      "header": "Taille",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Taille humaine en centimètres d'après le wiki (Titans purs : taille du Titan). « ? » si inconnue, affichée sans flèche."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu. Sans spoiler : le statut affiché est celui connu au dernier épisode coché dans ta progression."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Saison 1": [
+          "S1E01 · To You, in 2000 Years",
+          "S1E02 · That Day",
+          "S1E03 · A Dim Light Amid Despair",
+          "S1E04 · The Night of the Closing Ceremony",
+          "S1E05 · First Battle",
+          "S1E06 · The World the Girl Saw",
+          "S1E07 · Small Blade",
+          "S1E08 · I Can Hear His Heartbeat",
+          "S1E09 · Whereabouts of His Left Arm",
+          "S1E10 · Response",
+          "S1E11 · Idol",
+          "S1E12 · Wound",
+          "S1E13 · Primal Desire",
+          "S1E14 · Can't Look into His Eyes Yet",
+          "S1E15 · Special Operations Squad",
+          "S1E16 · What Needs to be Done Now",
+          "S1E17 · Female Titan",
+          "S1E18 · Forest of Giant Trees",
+          "S1E19 · Bite",
+          "S1E20 · Erwin Smith",
+          "S1E21 · Crushing Blow",
+          "S1E22 · The Defeated",
+          "S1E23 · Smile",
+          "S1E24 · Mercy",
+          "S1E25 · Wall"
+        ],
+        "Saison 2": [
+          "S2E01 · Beast Titan",
+          "S2E02 · I'm Home",
+          "S2E03 · Southwestward",
+          "S2E04 · Soldier",
+          "S2E05 · Historia",
+          "S2E06 · Warrior",
+          "S2E07 · Close Combat",
+          "S2E08 · The Hunters",
+          "S2E09 · Opening",
+          "S2E10 · Children",
+          "S2E11 · Charge",
+          "S2E12 · Scream"
+        ],
+        "Saison 3 · Partie 1": [
+          "S3E01 · Smoke Signal",
+          "S3E02 · Pain",
+          "S3E03 · Old Story",
+          "S3E04 · Trust",
+          "S3E05 · Reply",
+          "S3E06 · Sin",
+          "S3E07 · Wish",
+          "S3E08 · Outside the Walls of Orvud District",
+          "S3E09 · Ruler of the Walls",
+          "S3E10 · Friends",
+          "S3E11 · Bystander",
+          "S3E12 · Night of the Battle to Retake the Wall"
+        ],
+        "Saison 3 · Partie 2": [
+          "S3E13 · The Town Where Everything Began",
+          "S3E14 · Thunder Spears",
+          "S3E15 · Descent",
+          "S3E16 · Perfect Game",
+          "S3E17 · Hero",
+          "S3E18 · Midnight Sun",
+          "S3E19 · The Basement",
+          "S3E20 · That Day",
+          "S3E21 · Attack Titan",
+          "S3E22 · The Other Side of the Wall"
+        ],
+        "Saison finale · Partie 1": [
+          "S4E01 · The Other Side of the Sea",
+          "S4E02 · Midnight Train",
+          "S4E03 · The Door of Hope",
+          "S4E04 · From One Hand to Another",
+          "S4E05 · Declaration of War",
+          "S4E06 · The War Hammer Titan",
+          "S4E07 · Assault",
+          "S4E08 · Assassin's Bullet",
+          "S4E09 · Brave Volunteers",
+          "S4E10 · A Sound Argument",
+          "S4E11 · Deceiver",
+          "S4E12 · Guides",
+          "S4E13 · Children of the Forest",
+          "S4E14 · Savagery",
+          "S4E15 · Sole Salvation",
+          "S4E16 · Above and Below"
+        ],
+        "Saison finale · Partie 2": [
+          "S4E17 · Judgment",
+          "S4E18 · Sneak Attack",
+          "S4E19 · Two Brothers",
+          "S4E20 · Memories of the Future",
+          "S4E21 · From You, 2,000 Years Ago",
+          "S4E22 · Thaw",
+          "S4E23 · Sunset",
+          "S4E24 · Pride",
+          "S4E25 · Night of the End",
+          "S4E26 · Traitor",
+          "S4E27 · Retrospective",
+          "S4E28 · The Dawn of Humanity"
+        ],
+        "Chapitres finaux": [
+          "S4E29 · The Rumbling",
+          "S4E30 · The Wings of Freedom",
+          "S4E31 · In the Depths of Despair",
+          "S4E32 · The Battle of Heaven and Earth",
+          "S4E33 · Dedicate Your Heart",
+          "S4E34 · A Long Dream",
+          "S4E35 · Toward the Tree on That Hill"
+        ]
+      },
+      "description": "Premier épisode de l'anime où le personnage est vu (flash-backs compris). Sert à « Qu'as-tu déjà vu ? »."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : grade ou rôle, tel qu'on le connaît à sa 1ʳᵉ apparition.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "sign": {
+      "header": "Signe distinctif",
+      "fonction": "Indice",
+      "description": "Indice 2 : apparence ou détail reconnaissable.",
+      "hint": {
+        "prompt": "Signe distinctif",
+        "icon": "FaEye",
+        "order": 2
+      }
+    },
+    "link": {
+      "header": "Lien",
+      "fonction": "Indice",
+      "description": "Indice 3 : lien avec un autre personnage, sans spoiler.",
+      "hint": {
+        "prompt": "Lien",
+        "icon": "FaLink",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété, nombre d'épisodes)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms anglais et japonais, surnoms (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "people": 1,
+    "affiliation": 1,
+    "titan": 1,
+    "height": 0.258,
+    "status": 1,
+    "firstAppearance": 1,
+    "role": 1,
+    "sign": 1,
+    "link": 1,
+    "difficulty": 1,
+    "aliases": 0.64
+  },
+  "characters": [
+    {
+      "id": "premier-roi-fritz",
+      "name": "1ᵉʳ roi Fritz",
+      "aliases": [
+        "King Fritz",
+        "Fritz"
+      ],
+      "gender": "Homme",
+      "people": "Empire eldien",
+      "affiliation": [
+        "Empire eldien"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S4E21 · From You, 2,000 Years Ago",
+      "role": "Roi d'un empire antique",
+      "sign": "Barbe, couronne",
+      "link": "Maître d'une esclave",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "abel",
+      "name": "Abel",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E02 · Pain"
+        }
+      ],
+      "firstAppearance": "S1E20 · Erwin Smith",
+      "role": "Soldat de l'escouade de Hansi",
+      "sign": "Cheveux noirs, barbe",
+      "link": "Coéquipier de Keiji",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alma",
+      "name": "Alma",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E02 · Pain",
+      "role": "Courtisane d'un noble",
+      "sign": "Cheveux blonds",
+      "link": "Mère d'Historia",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "anka-rheinberger",
+      "name": "Anka Rheinberger",
+      "aliases": [
+        "Anka"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan pur"
+          ],
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E29 · The Rumbling"
+        }
+      ],
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Aide de camp d'un commandant de la Garnison",
+      "sign": "Cheveux courts, regard sérieux",
+      "link": "Assistante de Pixis",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "annie-leonhart",
+      "name": "Annie Leonhart",
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Eldien (Paradis)"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Brigades spéciales",
+        "Guerriers mahr"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Brigades spéciales"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Brigades spéciales",
+            "Guerriers mahr"
+          ],
+          "from": "S1E24 · Mercy"
+        }
+      ],
+      "titan": [
+        "Titan Féminin"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Féminin"
+          ],
+          "from": "S1E24 · Mercy"
+        }
+      ],
+      "height": 153,
+      "status": "Vivant",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Recrue des Brigades spéciales, experte du combat à mains nues",
+      "sign": "Nez aquilin, mèche blonde et capuche",
+      "link": "Son père lui a appris à se battre",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "armin-arlelt",
+      "name": "Armin Arlelt",
+      "aliases": [
+        "Armin Arlert"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Civil"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ],
+          "from": "S1E03 · A Dim Light Amid Despair"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        }
+      ],
+      "titan": [
+        "Titan Colossal"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Colossal"
+          ],
+          "from": "S3E18 · Midnight Sun"
+        }
+      ],
+      "height": 163,
+      "status": "Vivant",
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Stratège de la 104ᵉ brigade",
+      "sign": "Coupe au bol blonde",
+      "link": "Ami d'enfance d'Eren",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "arthur-braus",
+      "name": "Arthur Braus",
+      "aliases": [
+        "Artur Braus",
+        "Artur Blouse"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S2E02 · I'm Home",
+      "role": "Chasseur du village de Dauper",
+      "sign": "Barbe, grosse moustache",
+      "link": "Père de Sasha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "aurille",
+      "name": "Aurille",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Noblesse",
+        "Gouvernement royal"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Membre du gouvernement royal",
+      "sign": "Cheveux bruns, air hautain",
+      "link": "Siège avec Detlev et Gerald",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "auruo-bossard",
+      "name": "Auruo Bossard",
+      "aliases": [
+        "Oruo Bozad",
+        "Oluo Bozado",
+        "Oluo"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 173,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E21 · Crushing Blow"
+        }
+      ],
+      "firstAppearance": "S1E15 · Special Operations Squad",
+      "role": "Membre de l'escouade spéciale d'opérations",
+      "sign": "Se mord la langue, imite son chef",
+      "link": "Imite Livaï",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "balto",
+      "name": "Balto",
+      "aliases": [
+        "Wald",
+        "Marquis Bart"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Noblesse"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Noble de Trost",
+      "sign": "Moustache, habits luxueux",
+      "link": "Se plaint auprès de Pixis",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "balys",
+      "name": "Balys",
+      "aliases": [
+        "Varis"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan pur"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "firstAppearance": "S4E08 · Assassin's Bullet",
+      "role": "Soldat chargé de surveiller un prisonnier",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Livaï dans la forêt",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bean",
+      "name": "Bean",
+      "aliases": [
+        "Beane"
+      ],
+      "gender": "Aucun",
+      "people": "Inconnu",
+      "affiliation": [
+        "Aucune"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "height": 700,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E15 · Special Operations Squad"
+        }
+      ],
+      "firstAppearance": "S1E13 · Primal Desire",
+      "role": "Titan capturé pour la science",
+      "sign": "Titan de 7 mètres",
+      "link": "Baptisé par Hansi",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "beirer",
+      "name": "Beirer",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E12 · Scream"
+        }
+      ],
+      "firstAppearance": "S2E08 · The Hunters",
+      "role": "Soldat du Bataillon d'exploration",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Mike",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bertolt-hoover",
+      "name": "Bertolt Hoover",
+      "aliases": [
+        "Bertholdt Hoover"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Eldien (Paradis)"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration",
+        "Guerriers mahr"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration",
+            "Guerriers mahr"
+          ],
+          "from": "S2E06 · Warrior"
+        }
+      ],
+      "titan": [
+        "Titan Colossal"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Colossal"
+          ],
+          "from": "S2E06 · Warrior"
+        }
+      ],
+      "height": 192,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E18 · Midnight Sun"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Recrue discrète, 3ᵉ de sa promotion",
+      "sign": "Très grand, transpire beaucoup",
+      "link": "Ami d'enfance de Reiner",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "boris-feulner",
+      "name": "Boris Feulner",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E23 · Smile",
+      "role": "Recrue des Brigades spéciales",
+      "sign": "Cheveux noirs",
+      "link": "Camarade de Marlowe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "calvi",
+      "name": "Calvi",
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E06 · The War Hammer Titan"
+        }
+      ],
+      "firstAppearance": "S4E02 · Midnight Train",
+      "role": "Général mahr",
+      "sign": "Moustache, uniforme décoré",
+      "link": "Supérieur de Magath",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "carla-jager",
+      "name": "Carla Jäger",
+      "aliases": [
+        "Carla Yeager"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 165,
+      "status": "Mort",
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Mère au foyer de Shiganshina",
+      "sign": "Cheveux bruns attachés sur le côté",
+      "link": "Mère d'Eren",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "carlo",
+      "name": "Carlo",
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E07 · Assault"
+        }
+      ],
+      "firstAppearance": "S4E05 · Declaration of War",
+      "role": "Soldat mahr de l'unité Panzer",
+      "sign": "Casque",
+      "link": "Protège Peak",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "carsten",
+      "name": "Carsten",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E08 · Outside the Walls of Orvud District",
+      "role": "Commandant de la Garnison d'Orvud",
+      "sign": "Moustache",
+      "link": "Défend le district d'Orvud",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "clown",
+      "name": "Clown",
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S4E28 · The Dawn of Humanity",
+      "role": "Vendeur de bonbons de Mahr",
+      "sign": "Maquillage de clown",
+      "link": "Croise Eren enfant",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "conny-springer",
+      "name": "Conny Springer",
+      "aliases": [
+        "Connie Springer"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 158,
+      "status": "Vivant",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Soldat de la 104ᵉ brigade, natif de Ragako",
+      "sign": "Crâne rasé, petite taille",
+      "link": "Inséparable de Sasha",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "daris-zackley",
+      "name": "Daris Zackley",
+      "aliases": [
+        "Darius Zackly",
+        "Dhalis Zachary",
+        "Zackly"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Gouvernement royal"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 165,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E12 · Guides"
+        }
+      ],
+      "firstAppearance": "S1E14 · Can't Look into His Eyes Yet",
+      "role": "Généralissime des trois régiments",
+      "sign": "Cheveux blancs, lunettes",
+      "link": "Supérieur de Pixis et Erwin",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "darius-baer-varbrun",
+      "name": "Darius Baer-Varbrun",
+      "aliases": [
+        "Darius Baer Walbrunn"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E21 · Crushing Blow"
+        }
+      ],
+      "firstAppearance": "S1E16 · What Needs to be Done Now",
+      "role": "Chef d'escouade du flanc",
+      "sign": "Moustache",
+      "link": "Membre de l'expédition",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "daz",
+      "name": "Daz",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E27 · Retrospective"
+        }
+      ],
+      "firstAppearance": "S1E03 · A Dim Light Amid Despair",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Visage rond, pleure souvent",
+      "link": "Camarade de la 104ᵉ brigade",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dennis-eibringer",
+      "name": "Dennis Eibringer",
+      "aliases": [
+        "Dennis Aiblinger"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E23 · Smile",
+      "role": "Officier des Brigades spéciales",
+      "sign": "Cheveux noirs",
+      "link": "Supérieur de Marlowe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "detlev",
+      "name": "Detlev",
+      "aliases": [
+        "Deltoff"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Noblesse",
+        "Gouvernement royal"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Membre du gouvernement royal",
+      "sign": "Calvitie, favoris",
+      "link": "Siège avec Aurille et Gerald",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dieter",
+      "name": "Dieter",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E22 · The Defeated",
+      "role": "Soldat de l'arrière-garde",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Pere",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dimo-reeves",
+      "name": "Dimo Reeves",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Société Reeves"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 162,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E03 · Old Story"
+        }
+      ],
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Patron d'une grande société marchande",
+      "sign": "Embonpoint, moustache",
+      "link": "Père de Flegel",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dinah-jager",
+      "name": "Dinah Jäger",
+      "aliases": [
+        "Dina Fritz",
+        "Dina Yeager",
+        "Smiling Titan"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Restaurationnistes"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "height": 168,
+      "status": "Mort",
+      "firstAppearance": "S3E20 · That Day",
+      "role": "Descendante d'une lignée royale",
+      "sign": "Cheveux blonds, sourire doux",
+      "link": "Épouse de Grisha",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dirk",
+      "name": "Dirk",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E17 · Hero"
+        }
+      ],
+      "firstAppearance": "S3E12 · Night of the Battle to Retake the Wall",
+      "role": "Chef d'équipe à Shiganshina",
+      "sign": "Cheveux bruns, uniforme vert",
+      "link": "Coéquipier de Harold",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dirk-reiss",
+      "name": "Dirk Reiss",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E05 · Reply",
+      "role": "Fils d'une famille noble",
+      "sign": "Cheveux bruns courts",
+      "link": "Frère de Frieda",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dita-ness",
+      "name": "Dita Ness",
+      "aliases": [
+        "Dieter Ness"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 178,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E18 · Forest of Giant Trees"
+        }
+      ],
+      "firstAppearance": "S1E16 · What Needs to be Done Now",
+      "role": "Chef d'escouade attaché à son cheval",
+      "sign": "Moustache, cheveux sombres",
+      "link": "Inséparable de sa jument",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "djer-sanes",
+      "name": "Djer Sanes",
+      "aliases": [
+        "Djel Sannes"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Police centrale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Bourreau de la police centrale",
+      "sign": "Moustache, cheveux gris",
+      "link": "Supérieur de Ralf",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dot-pixis",
+      "name": "Dot Pixis",
+      "aliases": [
+        "Dot Pyxis"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan pur"
+          ],
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "height": 180,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E29 · The Rumbling"
+        }
+      ],
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Commandant de la Garnison du sud",
+      "sign": "Crâne chauve, moustache, flasque d'alcool",
+      "link": "Supérieur de Ian et Rico",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "duran",
+      "name": "Duran",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Escouade anti-humains"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E02 · Pain"
+        }
+      ],
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Soldat d'une escouade d'assassins",
+      "sign": "Cheveux noirs",
+      "link": "Membre de l'escouade de Kenny",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ebel-reiss",
+      "name": "Ebel Reiss",
+      "aliases": [
+        "Abel Reiss"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E05 · Reply",
+      "role": "Fille d'une famille noble",
+      "sign": "Cheveux blonds, robe",
+      "link": "Sœur de Frieda",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elie",
+      "name": "Élie",
+      "aliases": [
+        "Ellie"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E16 · What Needs to be Done Now",
+      "role": "Fillette de Trost",
+      "sign": "Cheveux noirs",
+      "link": "Amie de Louise",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "erd-gin",
+      "name": "Erd Gin",
+      "aliases": [
+        "Eld Gin",
+        "Eld Jinn"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 182,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E21 · Crushing Blow"
+        }
+      ],
+      "firstAppearance": "S1E09 · Whereabouts of His Left Arm",
+      "role": "Second de l'escouade spéciale d'opérations",
+      "sign": "Cheveux blonds attachés, petite barbe",
+      "link": "Membre de l'escouade de Livaï",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "eren-jager",
+      "name": "Eren Jäger",
+      "aliases": [
+        "Eren Yeager",
+        "Eren Jaeger"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Civil"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ],
+          "from": "S1E03 · A Dim Light Amid Despair"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Titan Assaillant",
+        "Titan Originel",
+        "Titan Marteau d'armes"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Assaillant"
+          ],
+          "from": "S1E08 · I Can Hear His Heartbeat"
+        },
+        {
+          "value": [
+            "Titan Assaillant",
+            "Titan Originel"
+          ],
+          "from": "S3E07 · Wish"
+        },
+        {
+          "value": [
+            "Titan Assaillant",
+            "Titan Originel",
+            "Titan Marteau d'armes"
+          ],
+          "from": "S4E07 · Assault"
+        }
+      ],
+      "height": 170,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E34 · A Long Dream"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Recrue qui veut exterminer tous les Titans",
+      "sign": "Yeux verts, clé autour du cou",
+      "link": "Ami d'enfance d'Armin et Mikasa",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "eren-kruger",
+      "name": "Eren Kruger",
+      "aliases": [
+        "The Owl",
+        "Le Hibou"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Sécurité publique mahr",
+        "Restaurationnistes"
+      ],
+      "titan": [
+        "Titan Assaillant"
+      ],
+      "height": 188,
+      "status": "Mort",
+      "firstAppearance": "S3E20 · That Day",
+      "role": "Agent de la sécurité publique mahr",
+      "sign": "Cheveux noirs, lunettes",
+      "link": "Infiltré parmi les Mahr",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "erwin-smith",
+      "name": "Erwin Smith",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 188,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E18 · Midnight Sun"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Major du Bataillon d'exploration",
+      "sign": "Sourcils épais, blond peigné",
+      "link": "Son père était instituteur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "falco-gleis",
+      "name": "Falco Gleis",
+      "aliases": [
+        "Falco Grice"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Titan Mâchoire"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Mâchoire"
+          ],
+          "from": "S4E20 · Memories of the Future"
+        }
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Jeune aspirant guerrier au grand cœur",
+      "sign": "Cheveux châtains, brassard eldien",
+      "link": "Petit frère de Kord",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "faye-jager",
+      "name": "Faye Jäger",
+      "aliases": [
+        "Faye Yeager"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E19 · The Basement",
+      "role": "Fillette de Liberio",
+      "sign": "Cheveux bruns courts",
+      "link": "Petite sœur de Grisha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "fiene-teyber",
+      "name": "Fiene Teyber",
+      "aliases": [
+        "Fine Tybur"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Famille Tybur"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S4E02 · Midnight Train",
+      "role": "Membre d'une famille noble de Mahr",
+      "sign": "Cheveux noirs",
+      "link": "Famille de Willy",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "flagon",
+      "name": "Flagon",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E16 · Perfect Game",
+      "role": "Chef d'escouade d'une ancienne expédition",
+      "sign": "Cheveux bruns",
+      "link": "Supérieur de Livaï à ses débuts",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "flegel-reeves",
+      "name": "Flegel Reeves",
+      "aliases": [
+        "Flegel"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Société Reeves"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Héritier d'une société marchande",
+      "sign": "Petite moustache, embonpoint",
+      "link": "Fils de Dimo Reeves",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "florian-reiss",
+      "name": "Florian Reiss",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E05 · Reply",
+      "role": "Fille d'une famille noble",
+      "sign": "Cheveux blonds",
+      "link": "Sœur de Frieda",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "franz-kefka",
+      "name": "Franz Kefka",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E05 · First Battle"
+        }
+      ],
+      "firstAppearance": "S1E03 · A Dim Light Amid Despair",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux bruns, visage rond",
+      "link": "Petit ami de Hannah",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "frieda-reiss",
+      "name": "Frieda Reiss",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E05 · Reply",
+      "role": "Aînée d'une famille noble",
+      "sign": "Cheveux noirs, sourire bienveillant",
+      "link": "Demi-sœur d'Historia",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "frock-vorster",
+      "name": "Frock Vorster",
+      "aliases": [
+        "Floch Forster",
+        "Floch"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Bataillon d'exploration"
+          ]
+        },
+        {
+          "value": [
+            "Bataillon d'exploration",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 175,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E30 · The Wings of Freedom"
+        }
+      ],
+      "firstAppearance": "S3E11 · Bystander",
+      "role": "Recrue survivante de l'escouade Klaus",
+      "sign": "Cheveux roux en brosse",
+      "link": "Rejoint le bataillon avec Marlowe",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "furlan-church",
+      "name": "Furlan Church",
+      "aliases": [
+        "Furlan"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E16 · Perfect Game",
+      "role": "Voyou des bas-fonds devenu soldat",
+      "sign": "Cheveux blonds-roux",
+      "link": "Ami de Livaï",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gaby-braun",
+      "name": "Gaby Braun",
+      "aliases": [
+        "Gabi Braun",
+        "Gabi"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Aspirante guerrière la plus douée",
+      "sign": "Bandeau sur le front, cheveux noirs courts",
+      "link": "Cousine de Reiner",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gelgar",
+      "name": "Gelgar",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E04 · Soldier"
+        }
+      ],
+      "firstAppearance": "S2E01 · Beast Titan",
+      "role": "Soldat de l'escouade de Mike",
+      "sign": "Banane blonde",
+      "link": "Adore l'alcool",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gerald",
+      "name": "Gerald",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Noblesse",
+        "Gouvernement royal"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Membre du gouvernement royal",
+      "sign": "Cheveux gris, uniforme décoré",
+      "link": "Siège avec Aurille et Detlev",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gleis",
+      "name": "Gleis",
+      "aliases": [
+        "Grice"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Restaurationnistes"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E20 · That Day",
+      "role": "Membre d'un groupe clandestin",
+      "sign": "Cheveux bruns",
+      "link": "Ancêtre de Falco",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gordon",
+      "name": "Gordon",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E17 · Hero"
+        }
+      ],
+      "firstAppearance": "S3E11 · Bystander",
+      "role": "Recrue de l'escouade Klaus",
+      "sign": "Cheveux noirs courts",
+      "link": "Recrue arrivée avec Frock",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "grand-pere-ackerman",
+      "name": "Grand-père Ackerman",
+      "aliases": [
+        "Kenny's grandfather"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E06 · Sin",
+      "role": "Vieil homme alité",
+      "sign": "Cheveux blancs",
+      "link": "Grand-père de Kenny",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "grand-pere-d-armin",
+      "name": "Grand-père d'Armin",
+      "aliases": [
+        "Armin's grandfather"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E03 · A Dim Light Amid Despair"
+        }
+      ],
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Vieil homme de Shiganshina",
+      "sign": "Chauve, barbe blanche",
+      "link": "Grand-père d'Armin",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "griez",
+      "name": "Griez",
+      "aliases": [
+        "Greiz"
+      ],
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr",
+        "Volontaires anti-Mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E16 · Above and Below"
+        }
+      ],
+      "firstAppearance": "S4E10 · A Sound Argument",
+      "role": "Volontaire venu d'outre-mer",
+      "sign": "Cheveux châtains",
+      "link": "Collègue de Nicolo",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "grisha-jager",
+      "name": "Grisha Jäger",
+      "aliases": [
+        "Grisha Yeager"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Eldien (Paradis)"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E19 · The Basement"
+        }
+      ],
+      "affiliation": [
+        "Restaurationnistes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Civil"
+          ]
+        },
+        {
+          "value": [
+            "Restaurationnistes"
+          ],
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "titan": [
+        "Titan Assaillant",
+        "Titan Originel"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Assaillant",
+            "Titan Originel"
+          ],
+          "from": "S3E07 · Wish"
+        }
+      ],
+      "height": 182,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E07 · Wish"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Médecin de Shiganshina",
+      "sign": "Lunettes rondes, queue de cheval",
+      "link": "Père d'Eren",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gross",
+      "name": "Gross",
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Sécurité publique mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E20 · That Day",
+      "role": "Sergent-chef de la sécurité publique mahr",
+      "sign": "Cheveux noirs, cruel",
+      "link": "Collègue de Kruger",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gunther-schultz",
+      "name": "Gunther Schültz",
+      "aliases": [
+        "Gunther Schultz"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 183,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E20 · Erwin Smith"
+        }
+      ],
+      "firstAppearance": "S1E09 · Whereabouts of His Left Arm",
+      "role": "Membre de l'escouade spéciale d'opérations",
+      "sign": "Cheveux noirs en brosse",
+      "link": "Membre de l'escouade de Livaï",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gustav",
+      "name": "Gustav",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Soldat de la Garnison",
+      "sign": "Cheveux blonds, moustache",
+      "link": "Garde du corps de Pixis",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "halil",
+      "name": "Halil",
+      "gender": "Homme",
+      "people": "Autre pays",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E29 · The Rumbling"
+        }
+      ],
+      "firstAppearance": "S4E28 · The Dawn of Humanity",
+      "role": "Enfant réfugié du Moyen-Orient",
+      "sign": "Cheveux noirs",
+      "link": "Petit frère de Ramzi",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "hannah-diamant",
+      "name": "Hannah Diamant",
+      "aliases": [
+        "Hanna Diament",
+        "Hannah"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E06 · The World the Girl Saw"
+        }
+      ],
+      "firstAppearance": "S1E03 · A Dim Light Amid Despair",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux roux courts",
+      "link": "Petite amie de Franz",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hannes",
+      "name": "Hannes",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 190,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E12 · Scream"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Soldat de la Garnison de Shiganshina",
+      "sign": "Barbe, souvent ivre",
+      "link": "Ami de la famille Jäger",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hansi-zoe",
+      "name": "Hansi Zoe",
+      "aliases": [
+        "Hange Zoë",
+        "Hanji Zoe"
+      ],
+      "gender": "Non précisé",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 170,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E30 · The Wings of Freedom"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Chef d'escouade passionnée par l'étude des Titans",
+      "sign": "Lunettes de protection, queue de cheval",
+      "link": "Inséparable de son assistant Moblit",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "harold",
+      "name": "Harold",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E17 · Hero"
+        }
+      ],
+      "firstAppearance": "S3E12 · Night of the Battle to Retake the Wall",
+      "role": "Chef d'équipe à Shiganshina",
+      "sign": "Cheveux noirs, uniforme vert",
+      "link": "Coéquipier de Dirk",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "henning",
+      "name": "Henning",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E04 · Soldier"
+        }
+      ],
+      "firstAppearance": "S2E01 · Beast Titan",
+      "role": "Soldat de l'escouade de Mike",
+      "sign": "Cheveux bruns",
+      "link": "Coéquipier de Line",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "historia-reiss",
+      "name": "Historia Reiss",
+      "aliases": [
+        "Krista Lenz",
+        "Christa Lenz"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration",
+        "Famille royale"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration",
+            "Famille royale"
+          ],
+          "from": "S3E03 · Old Story"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 145,
+      "status": "Vivant",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Recrue douce et dévouée, 10ᵉ de sa promotion",
+      "sign": "Petite, blonde aux yeux bleus",
+      "link": "Inséparable d'Ymir",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "hitch-doris",
+      "name": "Hitch Doris",
+      "aliases": [
+        "Hitch Dreyse"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigades spéciales"
+          ]
+        },
+        {
+          "value": [
+            "Brigades spéciales",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 168,
+      "status": "Vivant",
+      "firstAppearance": "S1E23 · Smile",
+      "role": "Recrue nonchalante des Brigades spéciales",
+      "sign": "Cheveux bruns bouclés",
+      "link": "Colocataire d'Annie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "holger",
+      "name": "Holger",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Bataillon d'exploration"
+          ]
+        },
+        {
+          "value": [
+            "Bataillon d'exploration",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E08 · Assassin's Bullet",
+      "role": "Soldat partisan d'Eren",
+      "sign": "Cheveux bruns",
+      "link": "Ami de Wim",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "aliases": [
+        "Fugo"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E02 · That Day"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Soldat de la Garnison de Shiganshina",
+      "sign": "Cheveux noirs",
+      "link": "Camarade de Hannes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ian-dietrich",
+      "name": "Ian Dietrich",
+      "aliases": [
+        "Ian"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 188,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E13 · Primal Desire"
+        }
+      ],
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Chef d'escouade d'élite de la Garnison",
+      "sign": "Cheveux châtains attachés",
+      "link": "Supérieur de Rico",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ilse-langner",
+      "name": "Ilse Langner",
+      "aliases": [
+        "Ilse Langnar",
+        "Ilse"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E16 · Perfect Game",
+      "role": "Soldate dont on retrouve le carnet",
+      "sign": "Cheveux noirs",
+      "link": "Son carnet intrigue Hansi",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "isabel-magnolia",
+      "name": "Isabel Magnolia",
+      "aliases": [
+        "Isabel"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E16 · Perfect Game",
+      "role": "Voyou des bas-fonds devenue soldate",
+      "sign": "Couettes rousses",
+      "link": "Amie de Livaï",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ivan",
+      "name": "Ivan",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E22 · The Defeated",
+      "role": "Soldat de l'arrière-garde",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Pere",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jean-kirschtein",
+      "name": "Jean Kirschtein",
+      "aliases": [
+        "Jean Kirstein"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 175,
+      "status": "Vivant",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Chef d'escouade de la 104ᵉ brigade",
+      "sign": "Tête de cheval selon Eren",
+      "link": "Meilleur ami de Marco",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jelena",
+      "name": "Jelena",
+      "aliases": [
+        "Yelena"
+      ],
+      "gender": "Femme",
+      "people": "Autre pays",
+      "affiliation": [
+        "Armée mahr",
+        "Volontaires anti-Mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E05 · Declaration of War",
+      "role": "Meneuse des volontaires venus d'outre-mer",
+      "sign": "Très grande, cheveux blonds courts",
+      "link": "Admire profondément Sieg",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jurgen",
+      "name": "Jurgen",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E22 · The Defeated",
+      "role": "Soldat de l'arrière-garde",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Pere",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "karina-braun",
+      "name": "Karina Braun",
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E02 · Midnight Train",
+      "role": "Habitante de la zone d'internement de Liberio",
+      "sign": "Cheveux blonds attachés",
+      "link": "Mère de Reiner",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "karl-fritz",
+      "name": "Karl Fritz",
+      "gender": "Homme",
+      "people": "Empire eldien",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E07 · Wish",
+      "role": "145ᵉ roi d'une lignée antique",
+      "sign": "Couronne, cheveux blonds",
+      "link": "Ancêtre d'Historia",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kaya",
+      "name": "Kaya",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S2E02 · I'm Home",
+      "role": "Fillette d'un village de Wall Rose",
+      "sign": "Cheveux noirs, robe simple",
+      "link": "Sauvée par Sasha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "keiji",
+      "name": "Keiji",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E02 · Pain"
+        }
+      ],
+      "firstAppearance": "S1E20 · Erwin Smith",
+      "role": "Soldat de l'escouade de Hansi",
+      "sign": "Moustache, cheveux noirs",
+      "link": "Coéquipier d'Abel",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "keith-shardiz",
+      "name": "Keith Shardiz",
+      "aliases": [
+        "Keith Shadis",
+        "Keith Sadies"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E24 · Pride"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Instructeur en chef de la 104ᵉ brigade",
+      "sign": "Crâne chauve, regard terrifiant",
+      "link": "Ancien major du Bataillon d'exploration",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kenny-ackerman",
+      "name": "Kenny Ackerman",
+      "aliases": [
+        "Kenny the Ripper",
+        "Kenny l'Éventreur"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Escouade anti-humains"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 190,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E12 · Night of the Battle to Retake the Wall"
+        }
+      ],
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Chef d'une escouade d'assassins",
+      "sign": "Chapeau, long manteau, pistolets",
+      "link": "A élevé un enfant des bas-fonds",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kitts-verman",
+      "name": "Kitts Verman",
+      "aliases": [
+        "Kitz Woermann",
+        "Kitz Weilman"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 195,
+      "status": "Vivant",
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Capitaine de la Garnison de Trost",
+      "sign": "Crâne rasé, moustache",
+      "link": "Panique face à Eren",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kiyomi-azumabito",
+      "name": "Kiyomi Azumabito",
+      "aliases": [
+        "Kiyomi"
+      ],
+      "gender": "Femme",
+      "people": "Hizuru",
+      "affiliation": [
+        "Famille Azumabito"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E04 · From One Hand to Another",
+      "role": "Ambassadrice venue d'un pays lointain",
+      "sign": "Kimono, éventail",
+      "link": "Liée à la famille de Mikasa",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "klass",
+      "name": "Klass",
+      "aliases": [
+        "Klaus"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E14 · Thunder Spears"
+        }
+      ],
+      "firstAppearance": "S3E12 · Night of the Battle to Retake the Wall",
+      "role": "Chef de l'escouade des nouvelles recrues",
+      "sign": "Cheveux bruns",
+      "link": "Chef de Frock et Marlowe",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kord-gleis",
+      "name": "Kord Gleis",
+      "aliases": [
+        "Colt Grice",
+        "Colt"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Aspirant guerrier le plus âgé",
+      "sign": "Blond, air protecteur",
+      "link": "Grand frère de Falco",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "koslo",
+      "name": "Koslo",
+      "aliases": [
+        "Koslow"
+      ],
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Officier mahr de Liberio",
+      "sign": "Moustache, képi",
+      "link": "Adjoint de Magath",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kuchel-ackerman",
+      "name": "Kuchel Ackerman",
+      "aliases": [
+        "Kuchel",
+        "Olympia"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E10 · Friends",
+      "role": "Femme des bas-fonds",
+      "sign": "Cheveux noirs",
+      "link": "Mère de Livaï",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lauda",
+      "name": "Lauda",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S2E07 · Close Combat",
+      "role": "Chef d'escouade",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Hansi",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "line",
+      "name": "Line",
+      "aliases": [
+        "Lynne"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E04 · Soldier"
+        }
+      ],
+      "firstAppearance": "S2E01 · Beast Titan",
+      "role": "Soldate de l'escouade de Mike",
+      "sign": "Cheveux noirs mi-longs",
+      "link": "Coéquipière de Henning",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lisa-braus",
+      "name": "Lisa Braus",
+      "aliases": [
+        "Lisa Blouse"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E09 · Brave Volunteers",
+      "role": "Habitante du village de Dauper",
+      "sign": "Cheveux noirs attachés",
+      "link": "Mère de Sasha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "livai-ackerman",
+      "name": "Livaï Ackerman",
+      "aliases": [
+        "Levi Ackerman",
+        "Levi",
+        "Livai"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 160,
+      "status": "Vivant",
+      "firstAppearance": "S1E04 · The Night of the Closing Ceremony",
+      "role": "Caporal-chef, le soldat le plus fort de l'humanité",
+      "sign": "Petite taille, cravate blanche, maniaque de la propreté",
+      "link": "Chef de l'escouade spéciale d'opérations",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "lobov",
+      "name": "Lobov",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E08 · Assassin's Bullet"
+        }
+      ],
+      "firstAppearance": "S1E10 · Response",
+      "role": "Membre d'une escouade de la Garnison",
+      "sign": "Cheveux bruns",
+      "link": "Dérange les plans d'Erwin",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "luise",
+      "name": "Luise",
+      "aliases": [
+        "Louise"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Civil"
+          ]
+        },
+        {
+          "value": [
+            "Bataillon d'exploration"
+          ],
+          "from": "S4E08 · Assassin's Bullet"
+        },
+        {
+          "value": [
+            "Bataillon d'exploration",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S1E06 · The World the Girl Saw",
+      "role": "Fillette sauvée à Trost devenue soldate",
+      "sign": "Cheveux noirs courts, taches de rousseur",
+      "link": "Admiratrice de Mikasa",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "luke-siss",
+      "name": "Luke Siss",
+      "aliases": [
+        "Luke Cis"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E18 · Forest of Giant Trees"
+        }
+      ],
+      "firstAppearance": "S1E16 · What Needs to be Done Now",
+      "role": "Soldat de l'aile droite",
+      "sign": "Cheveux noirs, moustache",
+      "link": "Escouade de Dita Ness",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "m-ackerman",
+      "name": "M. Ackerman",
+      "aliases": [
+        "Mikasa's father"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 183,
+      "status": "Mort",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Chasseur vivant à l'écart",
+      "sign": "Cheveux noirs",
+      "link": "Père de Mikasa",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "m-finger",
+      "name": "M. Finger",
+      "aliases": [
+        "Finger",
+        "Pieck's father"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E02 · Midnight Train",
+      "role": "Habitant de Liberio",
+      "sign": "Cheveux gris, alité",
+      "link": "Père de Peak",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "m-jager",
+      "name": "M. Jäger",
+      "aliases": [
+        "Grisha's father",
+        "Yeager"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E20 · That Day",
+      "role": "Médecin de Liberio",
+      "sign": "Lunettes, barbe",
+      "link": "Père de Grisha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "m-leonhart",
+      "name": "M. Leonhart",
+      "aliases": [
+        "Leonhart",
+        "Annie's father"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E23 · Smile",
+      "role": "Habitant de Liberio",
+      "sign": "Barbe, cheveux gris",
+      "link": "Père d'Annie",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "m-reiss",
+      "name": "M. Reiss",
+      "aliases": [
+        "Rod and Uri's father"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E07 · Wish",
+      "role": "Roi caché derrière les Murs",
+      "sign": "Barbe, cheveux gris",
+      "link": "Père de Rhodes et Uli",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "m-springer",
+      "name": "M. Springer",
+      "aliases": [
+        "Conny's father",
+        "Mr. Springer"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S2E02 · I'm Home",
+      "role": "Habitant de Ragako",
+      "sign": "Cheveux bruns courts",
+      "link": "Père de Conny",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "maire-de-stohess",
+      "name": "Maire de Stohess",
+      "aliases": [
+        "Stohess District Mayor"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Gouvernement royal"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E25 · Wall",
+      "role": "Maire d'un district de Wall Sina",
+      "sign": "Embonpoint, costume",
+      "link": "Accueille le cortège royal",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "marcel-galliard",
+      "name": "Marcel Galliard",
+      "aliases": [
+        "Marcel"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Titan Mâchoire"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S2E04 · Soldier",
+      "role": "Guerrier choisi par l'armée mahr",
+      "sign": "Cheveux blonds, regard bienveillant",
+      "link": "Grand frère de Porco",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "marco-bott",
+      "name": "Marco Bott",
+      "aliases": [
+        "Marco Bodt"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 178,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E13 · Primal Desire"
+        }
+      ],
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Recrue modèle, 7ᵉ de sa promotion",
+      "sign": "Taches de rousseur, raie au milieu",
+      "link": "Meilleur ami de Jean",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "maria-fritz",
+      "name": "Maria Fritz",
+      "gender": "Femme",
+      "people": "Empire eldien",
+      "affiliation": [
+        "Empire eldien"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S4E21 · From You, 2,000 Years Ago",
+      "role": "Princesse d'un empire antique",
+      "sign": "Cheveux blonds",
+      "link": "Fille d'Ymir Fritz",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "marlene",
+      "name": "Marlène",
+      "aliases": [
+        "Marlene"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E14 · Thunder Spears"
+        }
+      ],
+      "firstAppearance": "S3E12 · Night of the Battle to Retake the Wall",
+      "role": "Cheffe d'équipe à Shiganshina",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Klass",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "marlowe-freudenberg",
+      "name": "Marlowe Freudenberg",
+      "aliases": [
+        "Marlo Freudenberg",
+        "Marlo"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigades spéciales"
+          ]
+        },
+        {
+          "value": [
+            "Brigades spéciales",
+            "Bataillon d'exploration"
+          ],
+          "from": "S3E11 · Bystander"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 178,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E17 · Hero"
+        }
+      ],
+      "firstAppearance": "S1E23 · Smile",
+      "role": "Recrue idéaliste des Brigades spéciales",
+      "sign": "Coupe au bol",
+      "link": "Coéquipier de Hitch",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "martin-springer",
+      "name": "Martin Springer",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S2E02 · I'm Home",
+      "role": "Enfant de Ragako",
+      "sign": "Crâne rasé",
+      "link": "Petit frère de Conny",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mere-de-moses",
+      "name": "Mère de Moses",
+      "aliases": [
+        "Moses' mother"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Habitante de Shiganshina",
+      "sign": "Cheveux bruns",
+      "link": "Mère de Moses",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mihna-carolina",
+      "name": "Mihna Carolina",
+      "aliases": [
+        "Mina Carolina"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E05 · First Battle"
+        }
+      ],
+      "firstAppearance": "S1E03 · A Dim Light Amid Despair",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Deux couettes noires",
+      "link": "Amie d'Annie",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mikasa-ackerman",
+      "name": "Mikasa Ackerman",
+      "aliases": [
+        "Mikasa Ackermann"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Civil"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ],
+          "from": "S1E03 · A Dim Light Amid Despair"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 170,
+      "status": "Vivant",
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Soldate d'élite, première de sa promotion",
+      "sign": "Écharpe rouge",
+      "link": "Élevée par la famille Jäger",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "mike-zacharias",
+      "name": "Mike Zacharias",
+      "aliases": [
+        "Miche Zacharius",
+        "Mike"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 196,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E01 · Beast Titan"
+        }
+      ],
+      "firstAppearance": "S1E04 · The Night of the Closing Ceremony",
+      "role": "Chef d'escouade, second meilleur soldat de l'humanité",
+      "sign": "Très grand, moustache, renifle les gens",
+      "link": "Bras droit d'Erwin",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mitabi-jarnach",
+      "name": "Mitabi Jarnach",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E13 · Primal Desire"
+        }
+      ],
+      "firstAppearance": "S1E11 · Idol",
+      "role": "Chef d'escouade d'élite de la Garnison",
+      "sign": "Cheveux noirs, sourcils froncés",
+      "link": "Coéquipier de Ian et Rico",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mme-ackerman",
+      "name": "Mme Ackerman",
+      "aliases": [
+        "Mikasa's mother"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 158,
+      "status": "Mort",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Mère vivant hors de Shiganshina",
+      "sign": "Cheveux noirs, tatouage au poignet",
+      "link": "Mère de Mikasa",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mme-jager",
+      "name": "Mme Jäger",
+      "aliases": [
+        "Grisha's mother",
+        "Mrs. Yeager"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E19 · The Basement",
+      "role": "Habitante de Liberio",
+      "sign": "Cheveux attachés, foulard",
+      "link": "Mère de Grisha",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mme-reiss",
+      "name": "Mme Reiss",
+      "aliases": [
+        "Lady Reiss",
+        "Frieda's mother"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E05 · Reply",
+      "role": "Épouse d'un noble",
+      "sign": "Cheveux bruns, robe sombre",
+      "link": "Mère de Frieda",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mme-springer",
+      "name": "Mme Springer",
+      "aliases": [
+        "Conny's mother",
+        "Ms. Springer"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S2E02 · I'm Home",
+      "role": "Mère au foyer de Ragako",
+      "sign": "Cheveux bruns, tablier",
+      "link": "Mère de Conny",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "moblit-berner",
+      "name": "Moblit Berner",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 176,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E15 · Descent"
+        }
+      ],
+      "firstAppearance": "S1E15 · Special Operations Squad",
+      "role": "Assistant d'un chef d'escouade",
+      "sign": "Cheveux châtains en épis, toujours inquiet",
+      "link": "Bras droit de Hansi",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "moses-braun",
+      "name": "Moses Braun",
+      "aliases": [
+        "Moses"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Soldat du Bataillon d'exploration",
+      "sign": "Cheveux bruns",
+      "link": "Sa mère attend son retour",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "muller",
+      "name": "Müller",
+      "aliases": [
+        "Muller"
+      ],
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E31 · In the Depths of Despair",
+      "role": "Commandant mahr",
+      "sign": "Cheveux gris, moustache",
+      "link": "Officier sur le continent",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "myllius-zermsky",
+      "name": "Myllius Zermsky",
+      "aliases": [
+        "Milieus Zeremski",
+        "Mylius"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E05 · First Battle"
+        }
+      ],
+      "firstAppearance": "S1E04 · The Night of the Closing Ceremony",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Thomas",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nack-tias",
+      "name": "Nack Tias",
+      "aliases": [
+        "Nack Tierce"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E05 · First Battle",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Thomas",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "naile-dork",
+      "name": "Naile Dork",
+      "aliases": [
+        "Nile Dawk",
+        "Nile Dok"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan pur"
+          ],
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "height": 177,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E22 · Thaw"
+        }
+      ],
+      "firstAppearance": "S1E14 · Can't Look into His Eyes Yet",
+      "role": "Commandant des Brigades spéciales",
+      "sign": "Bouc, cheveux noirs plaqués",
+      "link": "Ancien camarade d'Erwin",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nambia",
+      "name": "Nambia",
+      "gender": "Femme",
+      "people": "Autre pays",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S4E04 · From One Hand to Another",
+      "role": "Ambassadrice d'un pays lointain",
+      "sign": "Coiffe colorée",
+      "link": "Invitée de Willy",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nick",
+      "name": "Nick",
+      "aliases": [
+        "Pastor Nick",
+        "Pasteur Nick"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Culte des Murs"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 192,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E01 · Smoke Signal"
+        }
+      ],
+      "firstAppearance": "S1E01 · To You, in 2000 Years",
+      "role": "Pasteur du culte des Murs",
+      "sign": "Robe de prêtre, chapeau",
+      "link": "Hansi le menace",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nicolo",
+      "name": "Nicolo",
+      "aliases": [
+        "Niccolo"
+      ],
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E09 · Brave Volunteers",
+      "role": "Cuisinier mahr sur l'île",
+      "sign": "Cheveux blonds, tablier",
+      "link": "Tombé amoureux de Sasha",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nifa",
+      "name": "Nifa",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E02 · Pain"
+        }
+      ],
+      "firstAppearance": "S2E01 · Beast Titan",
+      "role": "Soldate de l'escouade de Hansi",
+      "sign": "Petite, cheveux noirs au carré",
+      "link": "Coéquipière d'Abel et Keiji",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ogweno",
+      "name": "Ogweno",
+      "gender": "Homme",
+      "people": "Autre pays",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S4E04 · From One Hand to Another",
+      "role": "Ambassadeur d'un pays lointain",
+      "sign": "Barbe, chapeau",
+      "link": "Invité de Willy",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "olivier",
+      "name": "Olivier",
+      "aliases": [
+        "Oliver"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E24 · Pride"
+        }
+      ],
+      "firstAppearance": "S4E17 · Judgment",
+      "role": "Soldat partisan d'Eren",
+      "sign": "Cheveux bruns",
+      "link": "Recrue jägeriste",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "onyankopon",
+      "name": "Onyankopon",
+      "gender": "Homme",
+      "people": "Autre pays",
+      "affiliation": [
+        "Armée mahr",
+        "Volontaires anti-Mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E07 · Assault",
+      "role": "Pilote et mécanicien venu d'outre-mer",
+      "sign": "Peau noire, cheveux tressés",
+      "link": "Collègue de Jelena",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "peak-finger",
+      "name": "Peak Finger",
+      "aliases": [
+        "Pieck Finger",
+        "Pieck"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Inconnu"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Aucune"
+          ]
+        },
+        {
+          "value": [
+            "Guerriers mahr"
+          ],
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "titan": [
+        "Titan Charrette"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E13 · The Town Where Everything Began",
+      "role": "Guerrière à l'esprit vif",
+      "sign": "Cheveux noirs, air endormi",
+      "link": "Son père est malade",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pere",
+      "name": "Pere",
+      "aliases": [
+        "Peer"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E12 · Scream"
+        }
+      ],
+      "firstAppearance": "S1E22 · The Defeated",
+      "role": "Cheffe d'escouade de l'arrière-garde",
+      "sign": "Cheveux bruns",
+      "link": "Escouade avec Dieter et Jurgen",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "pere-d-erwin",
+      "name": "Père d'Erwin",
+      "aliases": [
+        "Erwin's father",
+        "Mr. Smith"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E02 · Pain",
+      "role": "Instituteur",
+      "sign": "Lunettes, costume",
+      "link": "Père d'Erwin",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "pere-de-petra",
+      "name": "Père de Petra",
+      "aliases": [
+        "Petra's father"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E22 · The Defeated",
+      "role": "Habitant de Wall Rose",
+      "sign": "Cheveux gris",
+      "link": "Père de Petra",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pere-de-reiner",
+      "name": "Père de Reiner",
+      "aliases": [
+        "Reiner's father"
+      ],
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S4E03 · The Door of Hope",
+      "role": "Cuisinier mahr",
+      "sign": "Cheveux blonds, barbe",
+      "link": "Père de Reiner",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "petra-ralle",
+      "name": "Petra Ralle",
+      "aliases": [
+        "Petra Ral",
+        "Petra Rall"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 158,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E21 · Crushing Blow"
+        }
+      ],
+      "firstAppearance": "S1E09 · Whereabouts of His Left Arm",
+      "role": "Membre de l'escouade spéciale d'opérations",
+      "sign": "Cheveux roux-blond courts",
+      "link": "Admire Livaï",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "phil",
+      "name": "Phil",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Inconnu",
+      "firstAppearance": "S1E04 · The Night of the Closing Ceremony",
+      "role": "Soldat de la Garnison",
+      "sign": "Cheveux bruns, uniforme de la Garnison",
+      "link": "Camarade de Hannes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "porco-galliard",
+      "name": "Porco Galliard",
+      "aliases": [
+        "Porco"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Titan Mâchoire"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "firstAppearance": "S3E21 · Attack Titan",
+      "role": "Guerrier au tempérament impulsif",
+      "sign": "Cheveux blonds plaqués, regard dur",
+      "link": "Rival de Reiner",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pyre",
+      "name": "Pyré",
+      "aliases": [
+        "Peaure"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Journal Berg"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E04 · Trust",
+      "role": "Journaliste du Berg",
+      "sign": "Barbe, bonnet",
+      "link": "Collègue de Roy",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ralf",
+      "name": "Ralf",
+      "aliases": [
+        "Ralph"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Police centrale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Soldat de la police centrale",
+      "sign": "Cheveux noirs",
+      "link": "Subordonné de Djer Sanes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ramzi",
+      "name": "Ramzi",
+      "gender": "Homme",
+      "people": "Autre pays",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E29 · The Rumbling"
+        }
+      ],
+      "firstAppearance": "S4E19 · Two Brothers",
+      "role": "Enfant réfugié du Moyen-Orient",
+      "sign": "Cheveux noirs",
+      "link": "Grand frère de Halil",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "rashad",
+      "name": "Rashad",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S2E07 · Close Combat"
+        }
+      ],
+      "firstAppearance": "S2E06 · Warrior",
+      "role": "Chef d'escouade",
+      "sign": "Cheveux noirs",
+      "link": "Escouade de Hansi",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "reiner-braun",
+      "name": "Reiner Braun",
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Eldien (Paradis)"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration",
+        "Guerriers mahr"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration",
+            "Guerriers mahr"
+          ],
+          "from": "S2E06 · Warrior"
+        }
+      ],
+      "titan": [
+        "Titan Cuirassé"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Cuirassé"
+          ],
+          "from": "S2E06 · Warrior"
+        }
+      ],
+      "height": 185,
+      "status": "Vivant",
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Grand frère protecteur de la 104ᵉ brigade, 2ᵉ de sa promotion",
+      "sign": "Blond, carrure massive",
+      "link": "Ami d'enfance de Bertolt",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "rhodes-reiss",
+      "name": "Rhodes Reiss",
+      "aliases": [
+        "Rod Reiss"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Noblesse",
+        "Famille royale"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Noblesse"
+          ]
+        },
+        {
+          "value": [
+            "Noblesse",
+            "Famille royale"
+          ],
+          "from": "S3E03 · Old Story"
+        }
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan pur"
+          ],
+          "from": "S3E09 · Ruler of the Walls"
+        }
+      ],
+      "height": 158,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E09 · Ruler of the Walls"
+        }
+      ],
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Noble du nord de Wall Rose",
+      "sign": "Calvitie, moustache",
+      "link": "Père d'Historia",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rico-bretzenska",
+      "name": "Rico Bretzenska",
+      "aliases": [
+        "Rico Brzenska",
+        "Rico"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Garnison",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Garnison"
+          ]
+        },
+        {
+          "value": [
+            "Garnison",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 156,
+      "status": "Vivant",
+      "firstAppearance": "S1E09 · Whereabouts of His Left Arm",
+      "role": "Cheffe d'escouade d'élite de la Garnison",
+      "sign": "Cheveux blancs courts, lunettes",
+      "link": "Coéquipière de Ian",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "roderich",
+      "name": "Roderich",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Culte des Murs"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E25 · Wall",
+      "role": "Prêtre du culte des Murs",
+      "sign": "Robe de prêtre",
+      "link": "Chef du culte",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "roeg",
+      "name": "Roeg",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan pur"
+          ],
+          "from": "S4E19 · Two Brothers"
+        }
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E22 · Thaw"
+        }
+      ],
+      "firstAppearance": "S4E10 · A Sound Argument",
+      "role": "Officier des Brigades spéciales",
+      "sign": "Cheveux noirs plaqués",
+      "link": "Subordonné de Naile",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "roger",
+      "name": "Roger",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Police centrale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E03 · Old Story",
+      "role": "Soldat de la police centrale",
+      "sign": "Cheveux bruns",
+      "link": "Arrêté par le bataillon",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "roi-fritz",
+      "name": "Roi Fritz",
+      "aliases": [
+        "King Fritz",
+        "Fritz (Figurehead)"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Gouvernement royal"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Roi des Murs",
+      "sign": "Barbe blanche, couronne",
+      "link": "Souverain de façade",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rose-fritz",
+      "name": "Rose Fritz",
+      "gender": "Femme",
+      "people": "Empire eldien",
+      "affiliation": [
+        "Empire eldien"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S4E21 · From You, 2,000 Years Ago",
+      "role": "Princesse d'un empire antique",
+      "sign": "Cheveux blonds",
+      "link": "Fille d'Ymir Fritz",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "roy",
+      "name": "Roy",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Journal Berg"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S3E04 · Trust",
+      "role": "Rédacteur en chef du Berg",
+      "sign": "Lunettes, moustache",
+      "link": "Collègue de Pyré",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ruth-d-kline",
+      "name": "Ruth D. Kline",
+      "aliases": [
+        "Ruth"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E13 · Primal Desire",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux bruns",
+      "link": "Camarade de la 104ᵉ",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sandra",
+      "name": "Sandra",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E17 · Hero"
+        }
+      ],
+      "firstAppearance": "S3E11 · Bystander",
+      "role": "Recrue de l'escouade Klaus",
+      "sign": "Cheveux bruns attachés",
+      "link": "Recrue arrivée avec Marlowe",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sasha-braus",
+      "name": "Sasha Braus",
+      "aliases": [
+        "Sasha Blouse"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 168,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E08 · Assassin's Bullet"
+        }
+      ],
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Tireuse d'élite venue d'un village de chasseurs",
+      "sign": "Queue de cheval, toujours affamée",
+      "link": "Fille d'un chasseur de Dauper",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sawney",
+      "name": "Sawney",
+      "aliases": [
+        "Sonny"
+      ],
+      "gender": "Aucun",
+      "people": "Inconnu",
+      "affiliation": [
+        "Aucune"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "height": 400,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E15 · Special Operations Squad"
+        }
+      ],
+      "firstAppearance": "S1E13 · Primal Desire",
+      "role": "Titan capturé pour la science",
+      "sign": "Titan de 4 mètres",
+      "link": "Baptisé par Hansi",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sieg-jager",
+      "name": "Sieg Jäger",
+      "aliases": [
+        "Zeke Yeager",
+        "Zeke Jaeger",
+        "Zeke"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Inconnu"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "affiliation": [
+        "Guerriers mahr",
+        "Volontaires anti-Mahr"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Aucune"
+          ]
+        },
+        {
+          "value": [
+            "Guerriers mahr"
+          ],
+          "from": "S3E20 · That Day"
+        },
+        {
+          "value": [
+            "Guerriers mahr",
+            "Volontaires anti-Mahr"
+          ],
+          "from": "S4E10 · A Sound Argument"
+        }
+      ],
+      "titan": [
+        "Titan Bestial"
+      ],
+      "height": 183,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E34 · A Long Dream"
+        }
+      ],
+      "firstAppearance": "S2E01 · Beast Titan",
+      "role": "Chef des guerriers",
+      "sign": "Barbe blonde, lunettes rondes",
+      "link": "Élevé par son grand-père",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sina-fritz",
+      "name": "Sina Fritz",
+      "aliases": [
+        "Sheena Fritz"
+      ],
+      "gender": "Femme",
+      "people": "Empire eldien",
+      "affiliation": [
+        "Empire eldien"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S4E21 · From You, 2,000 Years Ago",
+      "role": "Princesse d'un empire antique",
+      "sign": "Cheveux blonds",
+      "link": "Fille d'Ymir Fritz",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sophia",
+      "name": "Sophia",
+      "aliases": [
+        "Zofia"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E06 · The War Hammer Titan"
+        }
+      ],
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Aspirante guerrière",
+      "sign": "Cheveux noirs, air impassible",
+      "link": "Camarade de Gaby et Falco",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sunny-springer",
+      "name": "Sunny Springer",
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Civil"
+      ],
+      "titan": [
+        "Titan pur"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S2E02 · I'm Home",
+      "role": "Enfant de Ragako",
+      "sign": "Cheveux bruns",
+      "link": "Petite sœur de Conny",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "theo-magath",
+      "name": "Theo Magath",
+      "aliases": [
+        "Magath"
+      ],
+      "gender": "Homme",
+      "people": "Mahr",
+      "affiliation": [
+        "Armée mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E24 · Pride"
+        }
+      ],
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Commandant mahr des guerriers",
+      "sign": "Moustache, cheveux gris plaqués",
+      "link": "Supérieur de Reiner et Peak",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tomas",
+      "name": "Thomas (bataillon)",
+      "aliases": [
+        "Tomas",
+        "Thomas"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S2E01 · Beast Titan",
+      "role": "Soldat de l'escouade de Mike",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Mike",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "thomas-wagner",
+      "name": "Thomas Wagner",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S1E05 · First Battle"
+        }
+      ],
+      "firstAppearance": "S1E02 · That Day",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux blonds en arrière",
+      "link": "Fait équipe avec Eren à Trost",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tom",
+      "name": "Tom",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S1E07 · Small Blade",
+      "role": "Recrue de la 104ᵉ brigade",
+      "sign": "Cheveux bruns",
+      "link": "Escouade de Thomas",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tom-xaver",
+      "name": "Tom Xaver",
+      "aliases": [
+        "Tom Ksaver"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Titan Bestial"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E19 · The Basement",
+      "role": "Guerrier passionné de base-ball",
+      "sign": "Lunettes, cheveux gris",
+      "link": "Mentor de Sieg",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "traute-caven",
+      "name": "Traute Caven",
+      "aliases": [
+        "Traute Carven"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales",
+        "Escouade anti-humains"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": 172,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S3E08 · Outside the Walls of Orvud District"
+        }
+      ],
+      "firstAppearance": "S3E01 · Smoke Signal",
+      "role": "Second d'une escouade d'assassins",
+      "sign": "Cheveux blonds courts, mâchoire carrée",
+      "link": "Bras droit de Kenny",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "udo",
+      "name": "Udo",
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Guerriers mahr"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E06 · The War Hammer Titan"
+        }
+      ],
+      "firstAppearance": "S4E01 · The Other Side of the Sea",
+      "role": "Aspirant guerrier",
+      "sign": "Lunettes rondes",
+      "link": "Camarade de Gaby et Falco",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "uli-reiss",
+      "name": "Uli Reiss",
+      "aliases": [
+        "Uri Reiss"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E07 · Wish",
+      "role": "Membre d'une famille noble",
+      "sign": "Cheveux blonds longs",
+      "link": "Frère de Rhodes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ulklin-reiss",
+      "name": "Ulklin Reiss",
+      "aliases": [
+        "Urklyn Reiss"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Famille royale"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E05 · Reply",
+      "role": "Fils d'une famille noble",
+      "sign": "Petit garçon brun",
+      "link": "Frère de Frieda",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "waltz",
+      "name": "Waltz",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigades spéciales"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S1E14 · Can't Look into His Eyes Yet",
+      "role": "Soldat des Brigades spéciales",
+      "sign": "Cheveux bruns, uniforme à licorne",
+      "link": "Camarade de Hitch",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "willy-teyber",
+      "name": "Willy Teyber",
+      "aliases": [
+        "Willy Tybur"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Mahr)",
+      "affiliation": [
+        "Famille Tybur"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E05 · Declaration of War"
+        }
+      ],
+      "firstAppearance": "S4E02 · Midnight Train",
+      "role": "Chef d'une famille noble de Mahr",
+      "sign": "Cheveux noirs plaqués, costume",
+      "link": "Frère de Lara",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "wim",
+      "name": "Wim",
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Bataillon d'exploration",
+        "Jägeristes"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Bataillon d'exploration"
+          ]
+        },
+        {
+          "value": [
+            "Bataillon d'exploration",
+            "Jägeristes"
+          ],
+          "from": "S4E14 · Savagery"
+        }
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E08 · Assassin's Bullet",
+      "role": "Soldat partisan d'Eren",
+      "sign": "Cheveux châtains",
+      "link": "Ami de Holger",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ymir",
+      "name": "Ymir",
+      "aliases": [
+        "Freckles"
+      ],
+      "gender": "Femme",
+      "people": "Eldien (Mahr)",
+      "peopleTimeline": [
+        {
+          "value": "Eldien (Paradis)"
+        },
+        {
+          "value": "Eldien (Mahr)",
+          "from": "S3E20 · That Day"
+        }
+      ],
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Bataillon d'exploration"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Brigade d'entraînement"
+          ]
+        },
+        {
+          "value": [
+            "Brigade d'entraînement",
+            "Bataillon d'exploration"
+          ],
+          "from": "S1E14 · Can't Look into His Eyes Yet"
+        }
+      ],
+      "titan": [
+        "Titan Mâchoire"
+      ],
+      "titanTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Titan Mâchoire"
+          ],
+          "from": "S2E05 · Historia"
+        }
+      ],
+      "height": 172,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "S4E03 · The Door of Hope"
+        }
+      ],
+      "firstAppearance": "S1E03 · A Dim Light Amid Despair",
+      "role": "Recrue sarcastique, 9ᵉ de sa promotion",
+      "sign": "Taches de rousseur, grande taille",
+      "link": "Protège Krista",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ymir-fritz",
+      "name": "Ymir Fritz",
+      "gender": "Femme",
+      "people": "Empire eldien",
+      "affiliation": [
+        "Empire eldien"
+      ],
+      "titan": [
+        "Titan Originel"
+      ],
+      "height": "?",
+      "status": "Mort",
+      "firstAppearance": "S3E06 · Sin",
+      "role": "Esclave devenue légende",
+      "sign": "Cheveux blonds longs",
+      "link": "Mère de Maria, Rose et Sina",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "zulma",
+      "name": "Zulma",
+      "aliases": [
+        "Surma"
+      ],
+      "gender": "Homme",
+      "people": "Eldien (Paradis)",
+      "affiliation": [
+        "Brigade d'entraînement",
+        "Jägeristes"
+      ],
+      "titan": [
+        "Aucun"
+      ],
+      "height": "?",
+      "status": "Vivant",
+      "firstAppearance": "S4E14 · Savagery",
+      "role": "Jeune recrue fascinée par Eren",
+      "sign": "Cheveux bruns, visage juvénile",
+      "link": "Recrue de la 109ᵉ brigade",
+      "difficulty": "Difficile"
+    }
+  ]
+}
