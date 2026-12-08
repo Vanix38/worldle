@@ -1608,6 +1608,260 @@ body {
   background: transparent;
 }
 
+/* ---------- Demon Slayer : ère Taishō, nuit et cramoisi, damier du haori de Tanjiro ---------- */
+[data-skin="ds"] {
+  --acc: #e0394f;
+  --acc-ink: #12070a;
+  --acc-soft: rgba(224, 57, 79, 0.14);
+  --acc-link: #ff8fa0;
+  --ds-check: repeating-conic-gradient(#1d6b4c 0 25%, #0c0f10 0 50%);
+}
+[data-skin="ds"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 520px at 82% 6%, rgba(255, 236, 214, 0.12), transparent 62%),
+    radial-gradient(900px 420px at 50% -10%, rgba(224, 57, 79, 0.28), transparent 70%),
+    radial-gradient(600px 320px at 8% 100%, rgba(244, 143, 177, 0.1), transparent 70%),
+    linear-gradient(180deg, #1a0d14, #0b0a10 55%, #07070a);
+}
+[data-skin="ds"] .wd-title,
+[data-skin="ds"] .wd-modal-title {
+  font-family: var(--font-shippori), serif;
+  font-weight: 800;
+  color: #f6ede4;
+  letter-spacing: 0.04em;
+}
+[data-skin="ds"] .wd-title {
+  font-size: clamp(1.9rem, 4.4vw, 2.8rem);
+  text-shadow: 0 0 1px #000, 3px 3px 0 #a3172c, 0 0 24px rgba(224, 57, 79, 0.45);
+}
+[data-skin="ds"] .wd-modal-title {
+  color: #ff8fa0;
+}
+[data-skin="ds"] .wd-panel {
+  border-radius: 4px;
+  border: 1px solid rgba(224, 57, 79, 0.35);
+  border-top: 0;
+  background:
+    var(--ds-check) top left / 10px 10px repeat-x,
+    linear-gradient(180deg, rgba(22, 14, 20, 0.95), rgba(10, 9, 13, 0.95));
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.9), inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+[data-skin="ds"] .wd-cell {
+  border-radius: 2px;
+}
+[data-skin="ds"] .wd-th {
+  font-family: var(--font-shippori), serif;
+  font-weight: 700;
+  color: #f2b8c0;
+  letter-spacing: 0.03em;
+}
+[data-skin="ds"] .wd-av {
+  border: 2px solid #e0394f;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #0b0a10, 0 0 10px rgba(224, 57, 79, 0.4);
+}
+[data-skin="ds"] .wd-hint,
+[data-skin="ds"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(224, 57, 79, 0.4);
+}
+[data-skin="ds"] .wd-srch {
+  border: 1px solid rgba(224, 57, 79, 0.55);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #17101a, #0d0b11);
+  padding-left: 0.55rem;
+}
+[data-skin="ds"] .wd-srch:focus-within {
+  border-color: #e0394f;
+  box-shadow: 0 0 0 1px #e0394f, 0 0 18px rgba(224, 57, 79, 0.35);
+}
+[data-skin="ds"] .wd-srch input::placeholder {
+  color: #b9a3ab;
+}
+[data-skin="ds"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background: #e0394f;
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  box-shadow: inset 0 0 0 2px #0b0a10, 0 0 0 1px #e0394f;
+}
+[data-skin="ds"] .wd-sug-box {
+  border: 1px solid rgba(224, 57, 79, 0.45);
+  border-radius: 4px;
+  background: #120d14;
+}
+[data-skin="ds"] .wd-modal {
+  border: 1px solid rgba(224, 57, 79, 0.5);
+  border-top: 0;
+  border-radius: 4px;
+  background:
+    var(--ds-check) top left / 12px 12px repeat-x,
+    linear-gradient(180deg, #1a1018, #0b0a10);
+}
+[data-skin="ds"] .wd-modal-icon {
+  border: 0;
+  border-radius: 50%;
+  background: #e0394f;
+  color: #fff;
+}
+[data-skin="ds"] .wd-reveal {
+  border: 3px solid #e0394f;
+  box-shadow: 0 0 0 4px #1d6b4c, 0 0 22px rgba(224, 57, 79, 0.4);
+}
+[data-skin="ds"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-shippori), serif;
+}
+[data-skin="ds"] .wd-btn {
+  border: 1px solid #e0394f;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #c42a40, #8c1426);
+  color: #fff4f0;
+  font-family: var(--font-shippori), serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+[data-skin="ds"] .wd-btn:hover {
+  background: linear-gradient(180deg, #e0394f, #a3172c);
+  box-shadow: 0 0 14px rgba(224, 57, 79, 0.45);
+}
+[data-skin="ds"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+/* ---------- My Hero Academia : affiche de héros, vert Yuei, jaune « Plus Ultra », traits de comics ---------- */
+[data-skin="mha"] {
+  --acc: #ffd21f;
+  --acc-ink: #0b1a12;
+  --acc-soft: rgba(255, 210, 31, 0.13);
+  --acc-link: #7ee0a8;
+}
+[data-skin="mha"] .wd-skin-bg {
+  background:
+    radial-gradient(rgba(255, 210, 31, 0.13) 1.4px, transparent 1.8px) 0 0 / 12px 12px,
+    repeating-conic-gradient(from 0deg at 50% -20%, rgba(255, 255, 255, 0.045) 0 4deg, transparent 4deg 12deg),
+    radial-gradient(900px 420px at 50% -8%, rgba(46, 160, 98, 0.55), transparent 70%),
+    linear-gradient(180deg, #0f3d2a, #0a1f17 55%, #07100c);
+}
+[data-skin="mha"] .wd-title,
+[data-skin="mha"] .wd-modal-title {
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+[data-skin="mha"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #ffd21f;
+  transform: skewX(-8deg);
+  -webkit-text-stroke: 2px #0b0b0b;
+  text-shadow: 3px 3px 0 #0b0b0b, 6px 6px 0 #2ea062;
+}
+[data-skin="mha"] .wd-modal-title {
+  color: #ffd21f;
+  text-shadow: 2px 2px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-panel {
+  border: 3px solid #0b0b0b;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(18, 52, 37, 0.95), rgba(8, 22, 16, 0.95));
+  box-shadow: 0 0 0 2px #2ea062, 6px 6px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-cell {
+  border-width: 2px;
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.75);
+}
+[data-skin="mha"] .wd-th {
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: #ffd21f;
+}
+[data-skin="mha"] .wd-av {
+  border: 3px solid #0b0b0b;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #ffd21f;
+}
+[data-skin="mha"] .wd-hint,
+[data-skin="mha"] .wd-hint-reveal {
+  border: 2px solid #0b0b0b;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.7);
+}
+[data-skin="mha"] .wd-srch {
+  border: 3px solid #0b0b0b;
+  border-radius: 12px;
+  background: #0d2219;
+  box-shadow: 0 0 0 2px #2ea062, 5px 5px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 3px #ffd21f, 5px 5px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-sug-box {
+  border: 3px solid #0b0b0b;
+  border-radius: 10px;
+  background: #0d2219;
+  box-shadow: 5px 5px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-modal {
+  border: 3px solid #0b0b0b;
+  border-radius: 14px;
+  background:
+    radial-gradient(rgba(255, 210, 31, 0.1) 1.4px, transparent 1.8px) 0 0 / 12px 12px,
+    linear-gradient(180deg, #123425, #08160f);
+  box-shadow: 0 0 0 3px #2ea062, 8px 8px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-modal-icon {
+  border: 3px solid #0b0b0b;
+  background: #ffd21f;
+  color: #0b0b0b;
+}
+[data-skin="mha"] .wd-reveal {
+  border: 3px solid #0b0b0b;
+  box-shadow: 0 0 0 3px #ffd21f, 6px 6px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-name-tag {
+  font-family: var(--font-luckiest), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="mha"] .wd-btn {
+  border: 3px solid #0b0b0b;
+  border-radius: 10px;
+  background: #ffd21f;
+  color: #0b0b0b;
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 #0b0b0b;
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+[data-skin="mha"] .wd-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #2ea062;
+}
+[data-skin="mha"] .wd-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffd21f;
+  box-shadow: none;
+  border-color: transparent;
+}
+
 /* ---------- L'Attaque des Titans : Bataillon d'exploration, pierre des Murs, cuir et sang ---------- */
 [data-skin="aot"] {
   --acc: #c9b48a;

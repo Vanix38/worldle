@@ -109,6 +109,16 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  grille: () =>
+    getUniverses()
+      .filter((u) => u.gridFields)
+      .map((u) => ({
+        kind: "grille",
+        id: u.id,
+        name: u.name,
+        href: `/grille/${u.id}`,
+        themes: [u.id],
+      })),
   logo: () =>
     getLogoQuizPacks().flatMap((item) => {
       const pack = getLogoQuizPack(item.id);
@@ -126,7 +136,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "objet", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "objet", "grille", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

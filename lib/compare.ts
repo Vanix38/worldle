@@ -6,17 +6,18 @@ const FRENCH_MONTHS: Record<string, number> = {
   juillet: 7, août: 8, septembre: 9, octobre: 10, novembre: 11, décembre: 12,
 };
 
-/** Parse "Mois YYYY" or "YYYY" to a comparable number (YYYY * 12 + month). */
+/** Parse "JJ mois YYYY", "1er mois YYYY", "Mois YYYY" or "YYYY" to a comparable number. */
 function parseDateOrder(val: unknown): number {
   const s = String(val ?? "").trim();
   if (!s) return 0;
   const parts = s.split(/\s+/);
   const year = parseInt(parts[parts.length - 1], 10);
   if (Number.isNaN(year)) return 0;
-  if (parts.length === 1) return year * 12;
-  const monthName = parts[0].toLowerCase();
+  if (parts.length === 1) return year * 12 * 32;
+  const monthName = parts[parts.length - 2].toLowerCase();
   const month = FRENCH_MONTHS[monthName] ?? 0;
-  return year * 12 + month;
+  const day = parts.length >= 3 ? parseInt(parts[0], 10) || 0 : 0;
+  return (year * 12 + month) * 32 + day;
 }
 
 function compareCategorical(guessVal: unknown, targetVal: unknown): FeedbackStatus {

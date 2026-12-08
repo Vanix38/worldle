@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "aot";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -18,6 +18,8 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   invincible: "iv",
   "league-of-legends": "lol",
   "attack-on-titan": "aot",
+  "my-hero-academia": "mha",
+  "demon-slayer": "ds",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -47,6 +49,8 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   iv: { searchPlaceholder: "Quel héros (ou vilain) ?", enterLabel: "Entrée" },
   lol: { searchPlaceholder: "Quel champion cherches-tu ?", enterLabel: "Entrée" },
   aot: { searchPlaceholder: "Qui se cache derrière les Murs ?", enterLabel: "Entrée", deco: "進撃" },
+  mha: { searchPlaceholder: "Quel héros (ou vilain) cherches-tu ?", enterLabel: "Plus Ultra !" },
+  ds: { searchPlaceholder: "Pourfendeur ou démon ?", enterLabel: "Entrée", deco: "滅" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
