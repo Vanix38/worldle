@@ -4,7 +4,8 @@ import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
 import { getSplashUniverseIds } from "@/lib/splashes-data";
 import { getItemUniverseIds } from "@/lib/items-data";
-import { getImplantUniverseIds, getTitanUniverseIds } from "@/lib/implants-data";
+import { getImplantUniverseIds } from "@/lib/implants-data";
+import { getTitanUniverseIds } from "@/lib/titans-data";
 
 /**
  * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
