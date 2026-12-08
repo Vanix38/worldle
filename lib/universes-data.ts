@@ -182,6 +182,8 @@ export interface UniverseListItem {
   quoteMode?: boolean;
   /** Mode « Emoji » activé (fichier data/emojis/<id>.json avec au moins un personnage). */
   emojiMode?: boolean;
+  /** Mode « Musique » activé (fichier data/music/<id>.json avec au moins une musique). */
+  musicMode?: boolean;
   /** Mode « Grille » : colonnes du jeu utilisées comme critères (JSON `"gridFields": [...]`). */
   gridFields?: string[];
   /** Écran de setup (progression et/ou difficulté) avant de jouer. */
@@ -227,6 +229,7 @@ export function getUniverses(): UniverseListItem[] {
           }
           if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
           if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
+          if (Object.keys(getUniverseMusic(data.id)).length > 0) item.musicMode = true;
           const gridFields = (data as Record<string, unknown>).gridFields;
           if (Array.isArray(gridFields) && gridFields.length >= 2 && gridFields.every((f) => typeof f === "string")) {
             item.gridFields = gridFields as string[];
@@ -260,6 +263,30 @@ export function getUniverseEmojis(universeId: string): Record<string, string[]> 
       if (!Array.isArray(list)) continue;
       const emojis = list.filter((e): e is string => typeof e === "string" && e.trim() !== "");
       if (emojis.length > 0) result[id] = emojis;
+    }
+    return result;
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Musiques du mode « Musique » : data/music/<universeId>.json
+ * (`{ "tracks": { "<characterId>": "<fichier>" } }`, fichiers dans public/universes/<id>/music/).
+ * Renvoie l'URL publique de l'extrait par id de personnage. Server-only.
+ */
+export function getUniverseMusic(universeId: string): Record<string, string> {
+  if (typeof window !== "undefined") return {};
+  try {
+    const filePath = path.join(DATA_DIR, "music", `${universeId}.json`);
+    if (!fs.existsSync(filePath)) return {};
+    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as { tracks?: unknown };
+    if (!data.tracks || typeof data.tracks !== "object") return {};
+    const result: Record<string, string> = {};
+    for (const [id, file] of Object.entries(data.tracks as Record<string, unknown>)) {
+      if (typeof file !== "string" || file.trim() === "") continue;
+      if (!fs.existsSync(path.join(PUBLIC_UNIVERSES_DIR, universeId, "music", file))) continue;
+      result[id] = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/universes/${universeId}/music/${file}`;
     }
     return result;
   } catch {
