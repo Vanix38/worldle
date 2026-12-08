@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaAppleAlt, FaCalendarDay, FaEye, FaGem, FaImage, FaInfinity, FaMagic, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
+import { FaAppleAlt, FaCalendarDay, FaEye, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -27,6 +27,7 @@ export const GAME_MODE_KINDS: Record<
   fruit: { label: "Fruit du démon", icon: FaAppleAlt, suggestion: (n) => `Fruit du démon ${n}`, daily: true },
   musique: { label: "Musique", icon: FaMusic, suggestion: (n) => `Musique ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}` },
+  implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
   grille: { label: "Grille", icon: FaTh, suggestion: (n) => `Grille ${n}` },
   logo: { label: "Logos", icon: FaShieldAlt, suggestion: (n) => `Logo Quiz ${n}` },
 };
