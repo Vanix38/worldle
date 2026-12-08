@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { FaFlag, FaLock, FaQuoteLeft, FaRedo } from "react-icons/fa";
+import { FaFlag, FaQuoteLeft, FaRedo } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
@@ -14,16 +14,12 @@ import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
 
-/** Mauvaises réponses avant chaque indice : 2e citation, puis portrait flouté. */
-export const QUOTE_HINT_STEPS = { secondQuote: 3, blurredImage: 6 } as const;
-
 const STORAGE_KEY = "worlddle-citation";
 
 interface QuoteGameState {
   targetId: string;
-  /** Index de la citation affichée, puis de la citation donnée en indice (-1 si aucune autre). */
+  /** Index de la citation affichée (une seule, pas d'indice). */
   quoteIndex: number;
-  hintQuoteIndex: number;
   guessIds: string[];
   won: boolean;
   gaveUp: boolean;
@@ -48,17 +44,11 @@ function saveState(universeId: string, state: QuoteGameState) {
   }
 }
 
-function QuoteCard({ text, muted }: { text: string; muted?: boolean }) {
+function QuoteCard({ text }: { text: string }) {
   return (
-    <figure
-      className={`relative w-full rounded-2xl border-2 px-6 py-6 text-center shadow-2xl shadow-black/50 sm:px-10 sm:py-8 ${
-        muted ? "border-white/10 bg-gray-900/70" : "border-white/15 bg-gray-950/85"
-      }`}
-    >
+    <figure className="relative w-full rounded-2xl border-2 border-white/15 bg-gray-950/85 px-6 py-6 text-center shadow-2xl shadow-black/50 sm:px-10 sm:py-8">
       <FaQuoteLeft className="absolute left-3 top-3 h-5 w-5 text-[var(--acc-link,#a99bff)] opacity-60" aria-hidden />
-      <blockquote
-        className={`font-serif italic leading-relaxed text-white ${muted ? "text-base sm:text-lg" : "text-lg sm:text-2xl"}`}
-      >
+      <blockquote className="font-serif text-lg italic leading-relaxed text-white sm:text-2xl">
         « {stripAccents(text)} »
       </blockquote>
     </figure>
@@ -88,14 +78,10 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
       if (candidates.length === 0) return;
       const pool = candidates.length > 1 ? candidates.filter((c) => c.id !== previousId) : candidates;
       const target = pool[Math.floor(Math.random() * pool.length)];
-      const count = quotes[target.id].length;
-      const quoteIndex = Math.floor(Math.random() * count);
-      const hintQuoteIndex =
-        count > 1 ? (quoteIndex + 1 + Math.floor(Math.random() * (count - 1))) % count : -1;
+      const quoteIndex = Math.floor(Math.random() * quotes[target.id].length);
       const next: QuoteGameState = {
         targetId: target.id,
         quoteIndex,
-        hintQuoteIndex,
         guessIds: [],
         won: false,
         gaveUp: false,
@@ -115,8 +101,7 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
       saved &&
       list &&
       candidates.some((c) => c.id === saved.targetId) &&
-      saved.quoteIndex < list.length &&
-      saved.hintQuoteIndex < list.length
+      saved.quoteIndex < list.length
     )
       setState(saved);
     else newGame();
@@ -126,12 +111,8 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
   const target = state ? byId.get(state.targetId) : undefined;
   const imageSrc = useCharacterImage(universeId, target?.id);
 
-  const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
   const targetQuotes = state ? quotes[state.targetId] ?? [] : [];
-  const hasSecondQuote = Boolean(state && state.hintQuoteIndex >= 0);
-  const secondQuoteOpen = hasSecondQuote && (finished || wrongCount >= QUOTE_HINT_STEPS.secondQuote);
-  const imageOpen = finished || wrongCount >= QUOTE_HINT_STEPS.blurredImage;
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -159,10 +140,6 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
     );
   }
 
-  const hints = [
-    ...(hasSecondQuote ? [{ label: "Autre citation", at: QUOTE_HINT_STEPS.secondQuote, open: secondQuoteOpen }] : []),
-    { label: "Portrait flouté", at: QUOTE_HINT_STEPS.blurredImage, open: imageOpen },
-  ];
 
   return (
     <div className="flex flex-col items-center gap-5">
@@ -179,37 +156,14 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
 
       <div className="flex w-full max-w-xl flex-col gap-3">
         <QuoteCard text={targetQuotes[state.quoteIndex]} />
-        {secondQuoteOpen ? <QuoteCard text={targetQuotes[state.hintQuoteIndex]} muted /> : null}
       </div>
 
-      {!finished ? (
-        <ul className="flex flex-wrap justify-center gap-2" aria-label={stripAccents("Indices")}>
-          {hints.map((h) => {
-            const left = h.at - wrongCount;
-            return (
-              <li
-                key={h.label}
-                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold ${
-                  h.open
-                    ? "border-[var(--acc-link,#a99bff)] bg-white/10 text-white"
-                    : "border-white/10 bg-gray-950/60 text-gray-400"
-                }`}
-              >
-                {h.open ? null : <FaLock className="h-3 w-3" aria-hidden />}
-                {stripAccents(
-                  h.open ? h.label : `${h.label} dans ${left} essai${left > 1 ? "s" : ""}`
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      ) : null}
 
-      {imageOpen ? (
+      {finished ? (
         <div
           className="relative aspect-square w-40 overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-xl shadow-black/50 sm:w-48"
           role="img"
-          aria-label={stripAccents(finished ? target.name : "Portrait flouté du personnage à deviner")}
+          aria-label={stripAccents(target.name)}
         >
           {imageSrc ? (
             // eslint-disable-next-line @next/next/no-img-element
@@ -217,8 +171,7 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
               src={imageSrc}
               alt=""
               draggable={false}
-              className="pointer-events-none h-full w-full select-none object-cover object-top transition-[filter] duration-700 ease-out"
-              style={{ filter: finished ? undefined : "blur(10px)", transform: finished ? undefined : "scale(1.12)" }}
+              className="pointer-events-none h-full w-full select-none object-cover object-top"
             />
           ) : null}
         </div>
