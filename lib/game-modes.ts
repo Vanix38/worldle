@@ -63,6 +63,19 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  puzzle: () => {
+    // Même données que le mode « Splash art » : un univers qui a des splash arts a aussi le puzzle.
+    const ids = new Set(getSplashUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "puzzle",
+        id: u.id,
+        name: u.name,
+        href: `/puzzle/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   citation: () =>
     getUniverses()
       .filter((u) => u.quoteMode)
@@ -100,7 +113,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "citation", "emoji", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

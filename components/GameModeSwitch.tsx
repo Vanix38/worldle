@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaEye, FaImage, FaMagic, FaQuoteLeft, FaShieldAlt, FaSmile, FaUserAlt } from "react-icons/fa";
+import { FaEye, FaImage, FaMagic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaUserAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -15,6 +15,7 @@ const GAME_MODE_KINDS: Record<
   flou: { label: "Photo pixelisée", icon: FaEye, suggestion: (n) => `Photo pixelisée ${n}` },
   competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}` },
   splash: { label: "Splash art", icon: FaImage, suggestion: (n) => `Splash art ${n}` },
+  puzzle: { label: "Puzzle", icon: FaPuzzlePiece, suggestion: (n) => `Puzzle splash art ${n}` },
   citation: { label: "Citation", icon: FaQuoteLeft, suggestion: (n) => `Citation ${n}` },
   emoji: { label: "Emoji", icon: FaSmile, suggestion: (n) => `Emoji ${n}` },
   logo: { label: "Logos", icon: FaShieldAlt, suggestion: (n) => `Logo Quiz ${n}` },
