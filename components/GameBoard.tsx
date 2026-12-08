@@ -19,7 +19,7 @@ import { CharacterSearch, getFirstDisplayAlias } from "./CharacterSearch";
 import { AttributeCell } from "./AttributeCell";
 import { ShareResult } from "./ShareResult";
 import { GameModeSuggestions } from "./GameModeSwitch";
-import { DailyModeBar, NextGameButton } from "./DailyModeBar";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "./DailyModeBar";
 import type { GameModes } from "@/types/game-modes";
 import { GameHintsBar } from "./GameHintsBar";
 import { CharacterAvatar } from "./CharacterAvatar";
@@ -320,6 +320,7 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
                 else openNewGameModal();
               }}
             />
+            <DailyRankingCard daily={daily} />
             <GameModeSuggestions modes={modes} />
           </div>
         ) : null}

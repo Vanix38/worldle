@@ -13,7 +13,7 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
-import { DailyModeBar, NextGameButton } from "@/components/DailyModeBar";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
 
 /**
@@ -80,6 +80,7 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
     isValid: (s) => Boolean(splashes[s.targetId]?.some((x) => x.num === s.skinNum)),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
   });
 
   useEffect(() => setVictoryDismissed(true), [daily?.mode]);
@@ -281,6 +282,7 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(skin.name)}</p>
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>

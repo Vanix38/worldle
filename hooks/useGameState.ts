@@ -43,6 +43,7 @@ export function useGameState(universeId: UniverseId) {
     create: (targetId) => ({ universeId, targetId, guesses: [], won: false }),
     isFinished: (s) => s.won || Boolean(s.gaveUp),
     isWon: (s) => s.won,
+    getAttempts: (s) => s.guesses.length,
   });
 
   const target = state ? getCharacterById(characters, state.targetId) : undefined;

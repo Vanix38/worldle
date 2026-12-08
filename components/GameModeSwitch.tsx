@@ -98,3 +98,13 @@ export function GameModeSuggestions({ modes }: { modes?: GameModes | null }) {
     </div>
   );
 }
+
+/** Libellé d'un type de mode (« Photo pixelisée »...). */
+export function gameModeLabel(kind: GameModeKind): string {
+  return GAME_MODE_KINDS[kind]?.label ?? kind;
+}
+
+/** Icône d'un type de mode. */
+export function GameModeIcon({ kind }: { kind: GameModeKind }) {
+  return <ModeIcon kind={kind} />;
+}

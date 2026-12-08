@@ -2,6 +2,15 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { dailySeed, getParisDateKey, pickDailyId, seededRandom } from "@/lib/daily";
+import {
+  getLocalPlayer,
+  leaderboardEnabled,
+  registerPlayer,
+  startDaily,
+  submitDailyResult,
+  type DailyRank,
+  type LocalPlayer,
+} from "@/lib/leaderboard";
 
 /** « daily » = défi du jour ; « infinite » = parties aléatoires, débloquées une fois le défi terminé. */
 export type PlayMode = "daily" | "infinite";
@@ -17,12 +26,31 @@ export interface DailyInfo {
   /** Début du défi (première ouverture) et fin, en ms : temps de résolution. */
   startedAt: number | null;
   finishedAt: number | null;
+  /** Classement du défi (pseudo + envoi du résultat), null si le classement est désactivé. */
+  ranking: DailyRanking | null;
+}
+
+export interface DailyRanking {
+  player: LocalPlayer | null;
+  /** Place obtenue, une fois le résultat envoyé. */
+  result: DailyRank | null;
+  /** Défi commencé sans chrono serveur (hors ligne...) : il ne peut pas être classé. */
+  unranked: boolean;
+  pending: boolean;
+  error: string | null;
+  /** Envoie le résultat ; avec un pseudo, crée d'abord le joueur. */
+  submit: (pseudo?: string) => void;
+  themeId: string;
 }
 
 interface DailyMeta {
   date: string;
   startedAt: number;
   finishedAt?: number;
+  /** Début du chrono serveur (classement). */
+  startId?: string;
+  /** Place obtenue au classement. */
+  rank?: DailyRank;
 }
 
 interface Options<S extends { targetId: string }> {
@@ -44,6 +72,8 @@ interface Options<S extends { targetId: string }> {
   isValid?: (state: S) => boolean;
   isFinished: (state: S) => boolean;
   isWon: (state: S) => boolean;
+  /** Nombre d'essais (classement). */
+  getAttempts: (state: S) => number;
 }
 
 function readEntry<T>(key: string, themeId: string): T | null {
@@ -112,9 +142,9 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
     if (saved && saved.date === dateKey && (isValid?.(saved) ?? true)) {
       // Un défi déjà terminé le reste même si les réglages ont changé depuis.
       if (isFinished(saved) || candidateSet.has(saved.targetId)) {
-        const { date, startedAt, finishedAt, ...rest } = saved;
+        const { date, startedAt, finishedAt, startId, rank, ...rest } = saved;
         next = rest as unknown as S;
-        nextMeta = { date, startedAt: startedAt ?? Date.now(), finishedAt };
+        nextMeta = { date, startedAt: startedAt ?? Date.now(), finishedAt, startId, rank };
       }
     }
     if (!next) {
@@ -161,7 +191,8 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
 
   const setMode = useCallback(
     (next: PlayMode) => {
-      if (next === "infinite" && !dailyDone) return;
+      // Défi du jour d'abord ; une fois terminé, on ne revient plus dessus avant minuit.
+      if (next === "infinite" ? !dailyDone : dailyDone) return;
       setModeState(next);
     },
     [dailyDone]
@@ -196,6 +227,83 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
     [mode, newInfiniteGame]
   );
 
+  // --- Classement ---------------------------------------------------------------------------
+  const saveMeta = useCallback(
+    (patch: Partial<DailyMeta>) => {
+      setMeta((prev) => {
+        if (!prev || !daily) return prev;
+        const merged = { ...prev, ...patch };
+        writeEntry(dailyKey, themeId, { ...daily, ...merged });
+        return merged;
+      });
+    },
+    [daily, dailyKey, themeId]
+  );
+
+  // Chrono serveur lancé dès que le défi du jour est affiché (une seule fois).
+  const startRequested = useRef<string | null>(null);
+  useEffect(() => {
+    if (!leaderboardEnabled || mode !== "daily" || !daily || !meta || meta.startId) return;
+    if (meta.date !== getParisDateKey() || fns.current.isFinished(daily)) return;
+    const key = `${themeId}|${meta.date}`;
+    if (startRequested.current === key) return;
+    startRequested.current = key;
+    startDaily(themeId, kind)
+      .then((startId) => saveMeta({ startId }))
+      .catch(() => {
+        startRequested.current = null;
+      });
+  }, [mode, daily, meta, themeId, kind, saveMeta]);
+
+  const [player, setPlayer] = useState<LocalPlayer | null>(null);
+  useEffect(() => setPlayer(getLocalPlayer()), []);
+  const [rankPending, setRankPending] = useState(false);
+  const [rankError, setRankError] = useState<string | null>(null);
+
+  const submitRank = useCallback(
+    async (pseudo?: string) => {
+      if (!daily || !meta?.startId || meta.rank || rankPending) return;
+      setRankPending(true);
+      setRankError(null);
+      try {
+        let current = getLocalPlayer();
+        if (pseudo !== undefined) {
+          current = await registerPlayer(pseudo);
+          setPlayer(current);
+        }
+        if (!current) return;
+        const rank = await submitDailyResult(current, meta.startId, fns.current.getAttempts(daily), daily.targetId);
+        saveMeta({ rank });
+      } catch (e) {
+        setRankError(e instanceof Error ? e.message : "Erreur du classement.");
+        setPlayer(getLocalPlayer());
+      } finally {
+        setRankPending(false);
+      }
+    },
+    [daily, meta, rankPending, saveMeta]
+  );
+
+  // Joueur déjà connu : le résultat part tout seul quand le défi est réussi.
+  const autoSubmitted = useRef(false);
+  useEffect(() => {
+    if (!leaderboardEnabled || !dailyWon || !player || !meta?.startId || meta.rank || autoSubmitted.current) return;
+    autoSubmitted.current = true;
+    void submitRank();
+  }, [dailyWon, player, meta, submitRank]);
+
+  const ranking: DailyRanking | null = leaderboardEnabled
+    ? {
+        player,
+        result: meta?.rank ?? null,
+        unranked: !meta?.startId,
+        pending: rankPending,
+        error: rankError,
+        submit: (pseudo?: string) => void submitRank(pseudo),
+        themeId,
+      }
+    : null;
+
   const info: DailyInfo | null = mode
     ? {
         mode,
@@ -205,6 +313,7 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
         dailyWon,
         startedAt: meta?.startedAt ?? null,
         finishedAt: meta?.finishedAt ?? null,
+        ranking,
       }
     : null;
 

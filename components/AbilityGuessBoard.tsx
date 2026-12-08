@@ -13,7 +13,7 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
-import { DailyModeBar, NextGameButton } from "@/components/DailyModeBar";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
 
 /**
@@ -78,6 +78,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
     isValid: (s) => Boolean(abilities[s.targetId]?.some((a) => a.key === s.abilityKey)),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
   });
 
   useEffect(() => setVictoryDismissed(true), [daily?.mode]);
@@ -277,6 +278,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>

@@ -13,7 +13,7 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
-import { DailyModeBar, NextGameButton } from "@/components/DailyModeBar";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
 import { PixelatedImage } from "@/components/PixelatedImage";
 
@@ -62,6 +62,7 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
   });
 
   useEffect(() => setVictoryDismissed(true), [daily?.mode]);
@@ -197,6 +198,7 @@ export function BlurGuessBoard({ universeId, imageIds, modes }: BlurGuessBoardPr
             )}
           </p>
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>

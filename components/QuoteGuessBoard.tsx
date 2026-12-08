@@ -13,7 +13,7 @@ import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { CharacterAvatar } from "@/components/CharacterAvatar";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
-import { DailyModeBar, NextGameButton } from "@/components/DailyModeBar";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
 
 const STORAGE_KEY = "worlddle-citation";
@@ -75,6 +75,7 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
     isValid: (s) => s.quoteIndex < (quotes[s.targetId]?.length ?? 0),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
   });
 
   useEffect(() => setVictoryDismissed(true), [daily?.mode]);
@@ -210,6 +211,7 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
             )}
           </p>
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>
