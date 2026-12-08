@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FaFlag, FaRedo } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
-import { abilityImageSrc, abilitySlotLabel, type AbilityData } from "@/types/abilities";
+import { ABILITY_KEYS, abilityImageSrc, abilitySlotLabel, type AbilityData } from "@/types/abilities";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
@@ -33,6 +33,8 @@ interface AbilityGameState {
   guessIds: string[];
   won: boolean;
   gaveUp: boolean;
+  /** Manche bonus après la victoire : touche proposée (une seule tentative). */
+  bonusGuess?: string;
 }
 
 function loadState(universeId: string): AbilityGameState | null {
@@ -148,6 +150,9 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
 
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
+  /** Champion trouvé, touche du sort pas encore proposée. */
+  const bonusPending = Boolean(state?.won && !state.bonusGuess);
+  const bonusOk = Boolean(state?.bonusGuess && state.bonusGuess === state.abilityKey);
   const blocks = finished ? null : PIXEL_STEPS[wrongCount] ?? null;
   const clearAfter = Math.max(0, PIXEL_STEPS.length - wrongCount);
 
@@ -158,6 +163,13 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
       guessIds: [character.id, ...state.guessIds],
       won: character.id === state.targetId,
     };
+    setState(next);
+    saveState(universeId, next);
+  };
+
+  const handleBonus = (key: string) => {
+    if (!state || !bonusPending) return;
+    const next = { ...state, bonusGuess: key };
     setState(next);
     saveState(universeId, next);
   };
@@ -202,7 +214,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
         className="relative aspect-square w-full max-w-[16rem] overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50 sm:max-w-[20rem]"
         role="img"
         aria-label={stripAccents(
-          finished ? `${abilityLabel}, ${target.name}` : "Icône pixelisée de la compétence à deviner"
+          finished ? (bonusPending ? target.name : `${abilityLabel}, ${target.name}`) : "Icône pixelisée de la compétence à deviner"
         )}
       >
         <div
@@ -230,7 +242,33 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
             {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
             <strong className="text-white">{stripAccents(target.name)}</strong>
           </p>
-          <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>
+          {bonusPending ? (
+            <div className="flex flex-col items-center gap-2 rounded-2xl border border-white/10 bg-gray-950/70 px-4 py-3">
+              <p className="text-center text-sm font-semibold text-gray-100">
+                {stripAccents("Bonus : à quelle touche correspond ce sort ?")}
+              </p>
+              <div className="flex flex-wrap justify-center gap-2" role="group" aria-label={stripAccents("Touche du sort")}>
+                {ABILITY_KEYS.map((key) => (
+                  <Button key={key} type="button" variant="secondary" size="sm" onClick={() => handleBonus(key)}>
+                    <span className="min-w-[1.5rem]">{stripAccents(abilitySlotLabel(key))}</span>
+                  </Button>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <>
+              {state.won ? (
+                <p className={`text-center text-sm font-semibold ${bonusOk ? "text-emerald-300" : "text-red-300"}`}>
+                  {stripAccents(
+                    bonusOk
+                      ? "Bonus réussi !"
+                      : `Bonus raté : tu as dit ${abilitySlotLabel(state.bonusGuess ?? "")}`
+                  )}
+                </p>
+              ) : null}
+              <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>
+            </>
+          )}
           <Button type="button" variant="primary" onClick={() => newGame(target.id)}>
             <span className="inline-flex items-center gap-2">
               <FaRedo className="h-3.5 w-3.5" aria-hidden />
@@ -278,7 +316,7 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
       ) : null}
 
       <Modal
-        isOpen={Boolean(state.won && !victoryDismissed)}
+        isOpen={Boolean(state.won && state.bonusGuess && !victoryDismissed)}
         onClose={() => setVictoryDismissed(true)}
         title={stripAccents("Bravo !")}
         closeLabel={stripAccents("Fermer la boîte de dialogue")}
@@ -288,6 +326,13 @@ export function AbilityGuessBoard({ universeId, abilities, modes }: AbilityGuess
           <p className="text-center">
             {stripAccents(
               `Tu as trouvé ${target.name} en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
+            )}
+          </p>
+          <p className={`text-center text-sm font-semibold ${bonusOk ? "text-emerald-300" : "text-red-300"}`}>
+            {stripAccents(
+              bonusOk
+                ? "Bonus réussi : bonne touche !"
+                : `Bonus raté : tu as dit ${abilitySlotLabel(state.bonusGuess ?? "")}`
             )}
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>

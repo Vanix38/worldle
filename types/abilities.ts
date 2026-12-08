@@ -17,7 +17,11 @@ export function abilityImageSrc(universeId: string, characterId: string, key: st
   return `${basePath}/universes/${universeId}/abilities/${characterId}-${key}.webp`.replace(/^\/+/, "/");
 }
 
-/** Libellé de la touche : « Passif », « Q »... */
+/** Touches dans l'ordre du jeu ; données en QWER, affichées en AZERTY (client FR). */
+export const ABILITY_KEYS = ["P", "Q", "W", "E", "R"] as const;
+const SLOT_LABELS: Record<string, string> = { P: "Passif", Q: "A", W: "Z", E: "E", R: "R" };
+
+/** Libellé de la touche : « Passif », « A », « Z », « E », « R ». */
 export function abilitySlotLabel(key: string): string {
-  return key === "P" ? "Passif" : key;
+  return SLOT_LABELS[key] ?? key;
 }
