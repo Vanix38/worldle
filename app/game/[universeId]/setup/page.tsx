@@ -1,6 +1,7 @@
 import { notFound, redirect } from "next/navigation";
 import { getUniverses, getUniverseData } from "@/lib/universes-data";
 import { universeNeedsSetup } from "@/lib/spoiler-progress";
+import { getGameModes } from "@/lib/game-modes";
 import { SetupPageClient } from "./SetupPageClient";
 
 export function generateStaticParams() {
@@ -18,5 +19,11 @@ export default async function SetupPage({
   if (!universeNeedsSetup(universeData)) {
     redirect(`/game/${universeId}`);
   }
-  return <SetupPageClient universeId={universeId} universeData={universeData} />;
+  return (
+    <SetupPageClient
+      universeId={universeId}
+      universeData={universeData}
+      modes={getGameModes("dle", universeId)}
+    />
+  );
 }
