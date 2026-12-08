@@ -2,6 +2,7 @@ import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { getUniverses } from "@/lib/universes-data";
 import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
+import { getSplashUniverseIds } from "@/lib/splashes-data";
 
 /**
  * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
@@ -50,6 +51,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  splash: () => {
+    const ids = new Set(getSplashUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "splash",
+        id: u.id,
+        name: u.name,
+        href: `/splash/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   citation: () =>
     getUniverses()
       .filter((u) => u.quoteMode)
@@ -77,7 +90,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "citation", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "citation", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
