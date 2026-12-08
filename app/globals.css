@@ -1738,6 +1738,130 @@ body {
   background: transparent;
 }
 
+/* ---------- My Hero Academia : affiche de héros, vert Yuei, jaune « Plus Ultra », traits de comics ---------- */
+[data-skin="mha"] {
+  --acc: #ffd21f;
+  --acc-ink: #0b1a12;
+  --acc-soft: rgba(255, 210, 31, 0.13);
+  --acc-link: #7ee0a8;
+}
+[data-skin="mha"] .wd-skin-bg {
+  background:
+    radial-gradient(rgba(255, 210, 31, 0.13) 1.4px, transparent 1.8px) 0 0 / 12px 12px,
+    repeating-conic-gradient(from 0deg at 50% -20%, rgba(255, 255, 255, 0.045) 0 4deg, transparent 4deg 12deg),
+    radial-gradient(900px 420px at 50% -8%, rgba(46, 160, 98, 0.55), transparent 70%),
+    linear-gradient(180deg, #0f3d2a, #0a1f17 55%, #07100c);
+}
+[data-skin="mha"] .wd-title,
+[data-skin="mha"] .wd-modal-title {
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+[data-skin="mha"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #ffd21f;
+  transform: skewX(-8deg);
+  -webkit-text-stroke: 2px #0b0b0b;
+  text-shadow: 3px 3px 0 #0b0b0b, 6px 6px 0 #2ea062;
+}
+[data-skin="mha"] .wd-modal-title {
+  color: #ffd21f;
+  text-shadow: 2px 2px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-panel {
+  border: 3px solid #0b0b0b;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(18, 52, 37, 0.95), rgba(8, 22, 16, 0.95));
+  box-shadow: 0 0 0 2px #2ea062, 6px 6px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-cell {
+  border-width: 2px;
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.75);
+}
+[data-skin="mha"] .wd-th {
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: #ffd21f;
+}
+[data-skin="mha"] .wd-av {
+  border: 3px solid #0b0b0b;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #ffd21f;
+}
+[data-skin="mha"] .wd-hint,
+[data-skin="mha"] .wd-hint-reveal {
+  border: 2px solid #0b0b0b;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.7);
+}
+[data-skin="mha"] .wd-srch {
+  border: 3px solid #0b0b0b;
+  border-radius: 12px;
+  background: #0d2219;
+  box-shadow: 0 0 0 2px #2ea062, 5px 5px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 3px #ffd21f, 5px 5px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-sug-box {
+  border: 3px solid #0b0b0b;
+  border-radius: 10px;
+  background: #0d2219;
+  box-shadow: 5px 5px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-modal {
+  border: 3px solid #0b0b0b;
+  border-radius: 14px;
+  background:
+    radial-gradient(rgba(255, 210, 31, 0.1) 1.4px, transparent 1.8px) 0 0 / 12px 12px,
+    linear-gradient(180deg, #123425, #08160f);
+  box-shadow: 0 0 0 3px #2ea062, 8px 8px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-modal-icon {
+  border: 3px solid #0b0b0b;
+  background: #ffd21f;
+  color: #0b0b0b;
+}
+[data-skin="mha"] .wd-reveal {
+  border: 3px solid #0b0b0b;
+  box-shadow: 0 0 0 3px #ffd21f, 6px 6px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-name-tag {
+  font-family: var(--font-luckiest), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="mha"] .wd-btn {
+  border: 3px solid #0b0b0b;
+  border-radius: 10px;
+  background: #ffd21f;
+  color: #0b0b0b;
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 #0b0b0b;
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+[data-skin="mha"] .wd-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #2ea062;
+}
+[data-skin="mha"] .wd-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #0b0b0b;
+}
+[data-skin="mha"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffd21f;
+  box-shadow: none;
+  border-color: transparent;
+}
+
 /* ---------- Mobile ---------- */
 /* Les barres avec marges latérales (rouleaux, biseau) ne doivent pas déborder. */
 [data-skin="op"] .wd-search-wrap,

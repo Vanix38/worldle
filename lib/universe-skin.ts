@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -17,6 +17,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "dead-by-daylight": "db",
   invincible: "iv",
   "league-of-legends": "lol",
+  "my-hero-academia": "mha",
   "demon-slayer": "ds",
 };
 
@@ -46,6 +47,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   db: { searchPlaceholder: "Qui rôde dans le brouillard ?", enterLabel: "Entrée" },
   iv: { searchPlaceholder: "Quel héros (ou vilain) ?", enterLabel: "Entrée" },
   lol: { searchPlaceholder: "Quel champion cherches-tu ?", enterLabel: "Entrée" },
+  mha: { searchPlaceholder: "Quel héros (ou vilain) cherches-tu ?", enterLabel: "Plus Ultra !" },
   ds: { searchPlaceholder: "Pourfendeur ou démon ?", enterLabel: "Entrée", deco: "滅" },
 };
 
