@@ -182,6 +182,8 @@ export interface UniverseListItem {
   quoteMode?: boolean;
   /** Mode « Emoji » activé (fichier data/emojis/<id>.json avec au moins un personnage). */
   emojiMode?: boolean;
+  /** Mode « Fruit du démon » activé (colonne `devilFruit` avec au moins un fruit nommé). */
+  fruitMode?: boolean;
   /** Mode « Grille » : colonnes du jeu utilisées comme critères (JSON `"gridFields": [...]`). */
   gridFields?: string[];
   /** Écran de setup (progression et/ou difficulté) avant de jouer. */
@@ -227,6 +229,7 @@ export function getUniverses(): UniverseListItem[] {
           }
           if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
           if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
+          if (Object.keys(buildFruitClues(data as unknown as UniverseData)).length > 0) item.fruitMode = true;
           const gridFields = (data as Record<string, unknown>).gridFields;
           if (Array.isArray(gridFields) && gridFields.length >= 2 && gridFields.every((f) => typeof f === "string")) {
             item.gridFields = gridFields as string[];
@@ -242,6 +245,50 @@ export function getUniverses(): UniverseListItem[] {
     // no data dir or read error
   }
   return result;
+}
+
+/** Indices du mode « Fruit du démon » pour un personnage. */
+export interface FruitClue {
+  /** Nom(s) japonais du ou des fruits (ex. « Gomu Gomu no Mi », « Ryu Ryu no Mi modèle Ptéranodon »). */
+  fruits: string[];
+  /** Type de fruit (Paramecia, Logia...). */
+  type?: string;
+  /** Pouvoir du fruit, en français (indice 2 des données One Piece). */
+  power?: string;
+  affiliation?: string;
+}
+
+/** Fruits sans vrai nom : « ? » (pas encore révélé) et les SMILE (tous le même nom). */
+function isNamedFruit(name: string): boolean {
+  const n = name.trim();
+  return n !== "" && n !== "?" && !/^smile\b/i.test(n);
+}
+
+function buildFruitClues(data: UniverseData): Record<string, FruitClue> {
+  if (!data.fieldMapping?.devilFruit) return {};
+  const result: Record<string, FruitClue> = {};
+  for (const c of data.characters ?? []) {
+    const raw = c.devilFruit;
+    const list = (Array.isArray(raw) ? raw : typeof raw === "string" ? [raw] : []).filter(
+      (f): f is string => typeof f === "string" && isNamedFruit(f)
+    );
+    if (list.length === 0) continue;
+    const clue: FruitClue = { fruits: list };
+    if (typeof c.devilFruitType === "string" && c.devilFruitType.trim()) clue.type = c.devilFruitType.trim();
+    if (typeof c.hint2 === "string" && c.hint2.trim()) clue.power = c.hint2.trim();
+    if (typeof c.affiliation === "string" && c.affiliation.trim()) clue.affiliation = c.affiliation.trim();
+    result[c.id] = clue;
+  }
+  return result;
+}
+
+/**
+ * Indices du mode « Fruit du démon », par id de personnage : seulement les persos qui ont un fruit
+ * nommé (ni « ? » ni SMILE). Server-only.
+ */
+export function getUniverseFruits(universeId: string): Record<string, FruitClue> {
+  const data = getUniverseData(universeId);
+  return data ? buildFruitClues(data) : {};
 }
 
 /**
