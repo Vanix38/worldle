@@ -176,6 +176,8 @@ export interface UniverseListItem {
   blurMode?: boolean;
   /** Mode « Citation » activé (fichier data/quotes/<id>.json avec au moins une citation). */
   quoteMode?: boolean;
+  /** Mode « Emoji » activé (fichier data/emojis/<id>.json avec au moins un personnage). */
+  emojiMode?: boolean;
 }
 
 /**
@@ -211,6 +213,7 @@ export function getUniverses(): UniverseListItem[] {
             item.blurMode = true;
           }
           if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
+          if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
           result.push(item);
         }
       } catch {
@@ -221,6 +224,29 @@ export function getUniverses(): UniverseListItem[] {
     // no data dir or read error
   }
   return result;
+}
+
+/**
+ * Emojis du mode « Emoji » : data/emojis/<universeId>.json
+ * (`{ "emojis": { "<characterId>": ["😀", "…"] } }`, du plus vague au plus précis). Server-only.
+ */
+export function getUniverseEmojis(universeId: string): Record<string, string[]> {
+  if (typeof window !== "undefined") return {};
+  try {
+    const filePath = path.join(DATA_DIR, "emojis", `${universeId}.json`);
+    if (!fs.existsSync(filePath)) return {};
+    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as { emojis?: unknown };
+    if (!data.emojis || typeof data.emojis !== "object") return {};
+    const result: Record<string, string[]> = {};
+    for (const [id, list] of Object.entries(data.emojis as Record<string, unknown>)) {
+      if (!Array.isArray(list)) continue;
+      const emojis = list.filter((e): e is string => typeof e === "string" && e.trim() !== "");
+      if (emojis.length > 0) result[id] = emojis;
+    }
+    return result;
+  } catch {
+    return {};
+  }
 }
 
 /**
