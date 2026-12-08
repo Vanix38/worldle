@@ -41,6 +41,17 @@ function findImage(group, file) {
 }
 
 const KEYS = ["Q", "W", "E", "R"];
+
+/**
+ * Passifs dont l'icône montre la tête / le visage du champion (Vanix 12-08 : retirés,
+ * trop faciles). Les silhouettes sans visage reconnaissable et les gros plans d'œil sont gardés.
+ */
+const PASSIVE_WITH_FACE = new Set([
+  "aatrox", "alistar", "aphelios", "cho-gath", "draven", "evelynn", "garen", "gnar", "jinx",
+  "kai-sa", "karthus", "katarina", "kha-zix", "kled", "kog-maw", "leblanc", "malphite", "pyke",
+  "renekton", "sion", "talon", "teemo", "tryndamere", "udyr", "vayne", "viktor", "vladimir",
+  "yorick", "zaahen", "zed", "zilean",
+]);
 const characters = {};
 const problems = [];
 
@@ -51,7 +62,7 @@ for (const champ of Object.values(full.data)) {
     continue;
   }
   const abilities = [
-    { key: "P", name: champ.passive.name, group: "passive", file: champ.passive.image.full },
+    ...(PASSIVE_WITH_FACE.has(id) ? [] : [{ key: "P", name: champ.passive.name, group: "passive", file: champ.passive.image.full }]),
     ...champ.spells.map((s, i) => ({ key: KEYS[i], name: s.name, group: "spell", file: s.image.full })),
   ];
   characters[id] = [];
@@ -66,6 +77,7 @@ for (const champ of Object.values(full.data)) {
   }
 }
 
+for (const id of PASSIVE_WITH_FACE) if (!characters[id]) problems.push(`PASSIVE_WITH_FACE : ${id} inconnu`);
 for (const c of universe.characters)
   if (!characters[c.id]) problems.push(`${c.name} : aucune compétence dans Data Dragon`);
 
