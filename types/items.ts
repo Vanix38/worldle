@@ -1,4 +1,4 @@
-/** Un objet du jeu (mode « Objets »). Client-safe. */
+/** Un objet ou une arme du jeu (modes « Objets » et « Armes »). Client-safe. */
 export interface GameItem {
   /** Id de l'objet. Icône : /universes/<univers>/items/<id>.webp */
   id: string;
@@ -13,7 +13,8 @@ export interface ItemData {
   items: GameItem[];
 }
 
-export function itemImageSrc(universeId: string, itemId: string): string {
+/** Icône d'un objet (dossier « items ») ou d'une arme (dossier « weapons »). */
+export function itemImageSrc(universeId: string, itemId: string, dir = "items"): string {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
-  return `${basePath}/universes/${universeId}/items/${itemId}.webp`.replace(/^\/+/, "/");
+  return `${basePath}/universes/${universeId}/${dir}/${itemId}.webp`.replace(/^\/+/, "/");
 }

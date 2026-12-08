@@ -6,6 +6,7 @@ import { getSplashUniverseIds } from "@/lib/splashes-data";
 import { getItemUniverseIds } from "@/lib/items-data";
 import { getImplantUniverseIds } from "@/lib/implants-data";
 import { getTitanUniverseIds } from "@/lib/titans-data";
+import { getArenaUniverseIds } from "@/lib/arenas-data";
 
 /**
  * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
@@ -42,6 +43,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/flou/${u.id}`,
         themes: [u.id],
       })),
+  arene: () => {
+    const ids = new Set(getArenaUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "arene",
+        id: u.id,
+        name: u.name,
+        href: `/arene/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   competence: () => {
     const ids = new Set(getAbilityUniverseIds());
     return getUniverses()
@@ -155,6 +168,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  arme: () => {
+    const ids = new Set(getItemUniverseIds("arme"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "arme",
+        id: u.id,
+        name: u.name,
+        href: `/arme/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   grille: () =>
     getUniverses()
       .filter((u) => u.gridFields)
@@ -182,7 +207,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "splash", "puzzle", "citation", "emoji", "titan", "musique", "fruit", "objet", "implant", "grille", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "splash", "puzzle", "citation", "emoji", "titan", "musique", "fruit", "objet", "arme", "implant", "grille", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

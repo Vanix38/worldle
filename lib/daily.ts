@@ -27,6 +27,7 @@ export const DAILY_SLOTS: Record<string, number> = {
   musique: 8,
   implant: 9,
   titan: 10,
+  arene: 11,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
