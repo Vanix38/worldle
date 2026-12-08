@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { FaAppleAlt, FaCalendarDay, FaEye, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
-import { FaCalendarDay, FaInfinity, FaEye, FaGem, FaImage, FaMagic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
 import { GiGiant } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
