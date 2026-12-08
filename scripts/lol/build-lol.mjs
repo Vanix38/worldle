@@ -220,6 +220,8 @@ const out = {
   id: "league-of-legends",
   name: "League of Legends",
   hintInterval: 5,
+  // Mode « Grille » : colonnes utilisées comme critères (pas Origine, trop proche de Faction)
+  gridFields: ["faction", "species", "class", "position", "range", "resource", "damage", "gender", "releaseYear"],
   fieldMapping,
   fieldPrevalence,
   characters,
