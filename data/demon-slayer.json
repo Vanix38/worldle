@@ -1,0 +1,2188 @@
+{
+  "id": "demon-slayer",
+  "name": "Demon Slayer",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Humain ou Démon."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Corps des pourfendeurs, Douze Lunes démoniaques, Domaine des papillons, Village des forgerons, familles (Kamado, Rengoku, Tokito, Ubuyashiki, famille araignée)… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "rank": {
+      "header": "Rang",
+      "fonction": "Classique",
+      "description": "Pilier, Ancien Pilier, Pourfendeur, Kakushi, Kunoichi, Forgeron, Maître, Lune supérieure, Lune inférieure, Démon, Roi des démons, Civil…"
+    },
+    "breathing": {
+      "header": "Souffle",
+      "fonction": "Multivalue",
+      "description": "Style de souffle utilisé (Eau, Flamme, Tonnerre, Soleil…). « Aucun » pour ceux qui n'en utilisent pas. Orange si un souffle est commun."
+    },
+    "age": {
+      "header": "Âge",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Âge à sa 1ʳᵉ apparition d'après le wiki ; « ? » si inconnu."
+    },
+    "size": {
+      "header": "Taille",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Taille en cm d'après le wiki ; « ? » si inconnue."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Premier épisode de l'anime où le perso apparaît (flèche avant/après).",
+      "order": {
+        "Saison 1": [
+          "Saison 1, ép. 1",
+          "Saison 1, ép. 2",
+          "Saison 1, ép. 3",
+          "Saison 1, ép. 4",
+          "Saison 1, ép. 5",
+          "Saison 1, ép. 6",
+          "Saison 1, ép. 7",
+          "Saison 1, ép. 8",
+          "Saison 1, ép. 9",
+          "Saison 1, ép. 10",
+          "Saison 1, ép. 11",
+          "Saison 1, ép. 12",
+          "Saison 1, ép. 13",
+          "Saison 1, ép. 14",
+          "Saison 1, ép. 15",
+          "Saison 1, ép. 16",
+          "Saison 1, ép. 17",
+          "Saison 1, ép. 18",
+          "Saison 1, ép. 19",
+          "Saison 1, ép. 20",
+          "Saison 1, ép. 21",
+          "Saison 1, ép. 22",
+          "Saison 1, ép. 23",
+          "Saison 1, ép. 24",
+          "Saison 1, ép. 25",
+          "Saison 1, ép. 26"
+        ],
+        "Train de l'infini": [
+          "Train de l'infini, ép. 1",
+          "Train de l'infini, ép. 2",
+          "Train de l'infini, ép. 3",
+          "Train de l'infini, ép. 4",
+          "Train de l'infini, ép. 5",
+          "Train de l'infini, ép. 6",
+          "Train de l'infini, ép. 7"
+        ],
+        "Quartier des plaisirs": [
+          "Quartier des plaisirs, ép. 1",
+          "Quartier des plaisirs, ép. 2",
+          "Quartier des plaisirs, ép. 3",
+          "Quartier des plaisirs, ép. 4",
+          "Quartier des plaisirs, ép. 5",
+          "Quartier des plaisirs, ép. 6",
+          "Quartier des plaisirs, ép. 7",
+          "Quartier des plaisirs, ép. 8",
+          "Quartier des plaisirs, ép. 9",
+          "Quartier des plaisirs, ép. 10",
+          "Quartier des plaisirs, ép. 11"
+        ],
+        "Village des forgerons": [
+          "Village des forgerons, ép. 1",
+          "Village des forgerons, ép. 2",
+          "Village des forgerons, ép. 3",
+          "Village des forgerons, ép. 4",
+          "Village des forgerons, ép. 5",
+          "Village des forgerons, ép. 6",
+          "Village des forgerons, ép. 7",
+          "Village des forgerons, ép. 8",
+          "Village des forgerons, ép. 9",
+          "Village des forgerons, ép. 10",
+          "Village des forgerons, ép. 11"
+        ],
+        "Entraînement des Piliers": [
+          "Entraînement des Piliers, ép. 1",
+          "Entraînement des Piliers, ép. 2",
+          "Entraînement des Piliers, ép. 3",
+          "Entraînement des Piliers, ép. 4",
+          "Entraînement des Piliers, ép. 5",
+          "Entraînement des Piliers, ép. 6",
+          "Entraînement des Piliers, ép. 7",
+          "Entraînement des Piliers, ép. 8"
+        ],
+        "Château infini": [
+          "Film Château infini, partie 1"
+        ]
+      }
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort. Sans spoiler : une mort n'apparaît qu'une fois l'arc où elle arrive coché dans ta progression."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "technique": {
+      "header": "Technique",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Technique",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "arc": {
+      "header": "Arc",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Arc de sa 1ʳᵉ apparition",
+        "icon": "FaBookOpen",
+        "order": 3
+      },
+      "order": [
+        "Sélection finale",
+        "Premières missions",
+        "Mont Natagumo",
+        "Procès et rééducation",
+        "Train de l'infini",
+        "Quartier des plaisirs",
+        "Village des forgerons",
+        "Entraînement des Piliers",
+        "Château infini (film, partie 1)"
+      ]
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche"
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "species": 1,
+    "affiliation": 1,
+    "rank": 1,
+    "breathing": 1,
+    "age": 0,
+    "size": 0,
+    "firstAppearance": 1,
+    "status": 1,
+    "role": 1,
+    "technique": 1,
+    "arc": 1,
+    "difficulty": 1,
+    "aliases": 0.651
+  },
+  "characters": [
+    {
+      "id": "aizetsu",
+      "name": "Aizetsu",
+      "aliases": [
+        "Chagrin"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Émanation du chagrin d'une Lune supérieure",
+      "technique": "Lance cruciforme",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "akaza",
+      "name": "Akaza",
+      "aliases": [
+        "Lune supérieure 3",
+        "Hakuji"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Train de l'infini, ép. 1",
+      "status": "Mort",
+      "role": "Démon combattant qui méprise les faibles",
+      "technique": "Art de destruction : arts martiaux et radar de combat",
+      "arc": "Train de l'infini",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Film Château infini, partie 1"
+        }
+      ]
+    },
+    {
+      "id": "amane-ubuyashiki",
+      "name": "Amane Ubuyashiki",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Clan Ubuyashiki",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Entraînement des Piliers, ép. 1",
+      "status": "Mort",
+      "role": "Épouse du chef du Corps, issue d'une famille de prêtres",
+      "technique": "Aucune",
+      "arc": "Entraînement des Piliers",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Film Château infini, partie 1"
+        }
+      ]
+    },
+    {
+      "id": "aoi-kanzaki",
+      "name": "Aoi Kanzaki",
+      "aliases": [
+        "Aoi"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Domaine des papillons"
+      ],
+      "rank": "Pourfendeur",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Soigneuse stricte du domaine des papillons",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "daki",
+      "name": "Daki",
+      "aliases": [
+        "Lune supérieure 6",
+        "Ume",
+        "Warabihime",
+        "Oiran"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Quartier des plaisirs, ép. 1",
+      "status": "Mort",
+      "role": "Démone cachée en courtisane dans le quartier des plaisirs",
+      "technique": "Ceintures obi tranchantes",
+      "arc": "Quartier des plaisirs",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Quartier des plaisirs, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "demon-aux-mains",
+      "name": "Démon aux mains",
+      "aliases": [
+        "Te Oni"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Démon enfermé depuis des décennies sur la montagne de la Sélection finale",
+      "technique": "Corps couvert de bras",
+      "arc": "Sélection finale",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 5"
+        }
+      ]
+    },
+    {
+      "id": "demon-du-marais",
+      "name": "Démon du marais",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Mort",
+      "role": "Démon qui enlève des jeunes filles en se divisant",
+      "technique": "Nage dans le sol comme dans un marais",
+      "arc": "Premières missions",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 14"
+        }
+      ]
+    },
+    {
+      "id": "doma",
+      "name": "Doma",
+      "aliases": [
+        "Douma",
+        "Lune supérieure 2"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Quartier des plaisirs, ép. 1",
+      "status": "Vivant",
+      "role": "Démon gourou d'une secte, toujours souriant",
+      "technique": "Art du sang démoniaque : glace et éventails dorés",
+      "arc": "Quartier des plaisirs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "enmu",
+      "name": "Enmu",
+      "aliases": [
+        "Lune inférieure 1"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Démon qui piège ses victimes dans des rêves",
+      "technique": "Sommeil et rêves, fusion avec un train",
+      "arc": "Procès et rééducation",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Train de l'infini, ép. 7"
+        }
+      ]
+    },
+    {
+      "id": "frere-araignee",
+      "name": "Frère araignée",
+      "aliases": [
+        "Frère de Rui"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Famille araignée",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Démon qui transforme les humains en araignées",
+      "technique": "Venin transformant en araignée",
+      "arc": "Mont Natagumo",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 21"
+        }
+      ]
+    },
+    {
+      "id": "genya-shinazugawa",
+      "name": "Genya Shinazugawa",
+      "aliases": [
+        "Genya"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pourfendeur",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Pourfendeur incapable d'utiliser un souffle, frère cadet d'un Pilier",
+      "technique": "Mange des démons pour gagner leurs pouvoirs, fusil",
+      "arc": "Sélection finale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "giyu-tomioka",
+      "name": "Giyu Tomioka",
+      "aliases": [
+        "Giyû",
+        "Pilier de l'Eau"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pilier",
+      "breathing": "Eau",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Premier pourfendeur rencontré, épargne la sœur démon",
+      "technique": "Onzième forme : le calme plat",
+      "arc": "Sélection finale",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "goto",
+      "name": "Goto",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Kakushi",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Membre de l'équipe de soutien qui transporte les blessés",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gyokko",
+      "name": "Gyokko",
+      "aliases": [
+        "Lune supérieure 5"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Démon « artiste » qui vit dans des vases",
+      "technique": "Vases, poissons et aiguilles empoisonnées",
+      "arc": "Village des forgerons",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "gyomei-himejima",
+      "name": "Gyomei Himejima",
+      "aliases": [
+        "Gyômei",
+        "Pilier de la Pierre"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pilier",
+      "breathing": "Pierre",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Moine aveugle, considéré comme le plus fort des pourfendeurs",
+      "technique": "Hache et boule à pointes reliées par une chaîne",
+      "arc": "Procès et rééducation",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gyutaro",
+      "name": "Gyutaro",
+      "aliases": [
+        "Lune supérieure 6"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Quartier des plaisirs, ép. 1",
+      "status": "Mort",
+      "role": "Démon décharné qui protège sa petite sœur",
+      "technique": "Faucilles de sang empoisonnées",
+      "arc": "Quartier des plaisirs",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Quartier des plaisirs, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "hanako-kamado",
+      "name": "Hanako Kamado",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Famille Kamado",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Petite sœur du héros",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hantengu",
+      "name": "Hantengu",
+      "aliases": [
+        "Lune supérieure 4"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Démon peureux qui se divise en émotions",
+      "technique": "Se divise en clones incarnant ses émotions",
+      "arc": "Village des forgerons",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "hinatsuru",
+      "name": "Hinatsuru",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Kunoichi",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Quartier des plaisirs, ép. 1",
+      "status": "Vivant",
+      "role": "Épouse calme d'un Pilier, infiltrée dans une maison close",
+      "technique": "Kunaï empoisonnés",
+      "arc": "Quartier des plaisirs",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hotaru-haganezuka",
+      "name": "Hotaru Haganezuka",
+      "aliases": [
+        "Haganezuka"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Village des forgerons",
+      "rank": "Forgeron",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Forgeron colérique au masque de hyottoko qui forge les sabres du héros",
+      "technique": "Polissage de sabre",
+      "arc": "Sélection finale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "inosuke-hashibira",
+      "name": "Inosuke Hashibira",
+      "aliases": [
+        "Inosuke"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pourfendeur",
+      "breathing": "Bête",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Élevé par des sangliers, porte une tête de sanglier",
+      "technique": "Deux sabres ébréchés, toucher surdéveloppé, corps désarticulable",
+      "arc": "Premières missions",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jigoro-kuwajima",
+      "name": "Jigoro Kuwajima",
+      "aliases": [
+        "Jigorô Kuwajima"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Ancien Pilier",
+      "breathing": "Tonnerre",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Mort",
+      "role": "Ancien Pilier à la jambe de bois, maître de deux disciples",
+      "technique": "Souffle du tonnerre",
+      "arc": "Premières missions",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Film Château infini, partie 1"
+        }
+      ]
+    },
+    {
+      "id": "kagaya-ubuyashiki",
+      "name": "Kagaya Ubuyashiki",
+      "aliases": [
+        "Oyakata-sama",
+        "le Maître"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Clan Ubuyashiki"
+      ],
+      "rank": "Maître",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Chef malade du Corps dont la voix apaise tout le monde",
+      "technique": "Voix 1/f, prémonition",
+      "arc": "Procès et rééducation",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Film Château infini, partie 1"
+        }
+      ]
+    },
+    {
+      "id": "kaigaku",
+      "name": "Kaigaku",
+      "aliases": [
+        "Lune supérieure 6"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Tonnerre",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Château infini, partie 1",
+      "status": "Mort",
+      "role": "Ancien condisciple du héros peureux devenu démon",
+      "technique": "Foudre noire",
+      "arc": "Château infini (film, partie 1)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kamanue",
+      "name": "Kamanue",
+      "aliases": [
+        "Lune inférieure 6"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Lune inférieure exécutée lors d'une réunion",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 26"
+        }
+      ]
+    },
+    {
+      "id": "kanae-kocho",
+      "name": "Kanae Kocho",
+      "aliases": [
+        "Pilier de la Fleur"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Domaine des papillons"
+      ],
+      "rank": "Ancien Pilier",
+      "breathing": "Fleur",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Ancienne Pilier qui rêvait d'amitié entre humains et démons",
+      "technique": "Souffle de la fleur",
+      "arc": "Procès et rééducation",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kanao-tsuyuri",
+      "name": "Kanao Tsuyuri",
+      "aliases": [
+        "Kanao"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Domaine des papillons"
+      ],
+      "rank": "Pourfendeur",
+      "breathing": "Fleur",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Disciple silencieuse qui décide en lançant une pièce",
+      "technique": "Vision surdéveloppée, souffle de la fleur",
+      "arc": "Sélection finale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kanata-ubuyashiki",
+      "name": "Kanata Ubuyashiki",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Clan Ubuyashiki",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Une des jumelles du clan qui accompagne le maître",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "karaku",
+      "name": "Karaku",
+      "aliases": [
+        "Joie"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Émanation de la joie d'une Lune supérieure",
+      "technique": "Éventail qui crée des bourrasques",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "keizo",
+      "name": "Keizo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Château infini, partie 1",
+      "status": "Mort",
+      "role": "Maître d'arts martiaux qui recueille un jeune voleur",
+      "technique": "Arts martiaux Soryu",
+      "arc": "Château infini (film, partie 1)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kie-kamado",
+      "name": "Kie Kamado",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Famille Kamado",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Mère d'une famille de vendeurs de charbon",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kiriya-ubuyashiki",
+      "name": "Kiriya Ubuyashiki",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Clan Ubuyashiki"
+      ],
+      "rank": "Maître",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Enfant qui prend la tête du Corps pendant la bataille finale",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kiyo-terauchi",
+      "name": "Kiyo Terauchi",
+      "aliases": [
+        "Kiyo"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Domaine des papillons",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Une des trois petites infirmières aux nœuds papillon",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kiyoshi",
+      "name": "Kiyoshi",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Garçon au sang rare enlevé dans la maison aux tambours",
+      "technique": "Aucune",
+      "arc": "Premières missions",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kokushibo",
+      "name": "Kokushibo",
+      "aliases": [
+        "Lune supérieure 1",
+        "Michikatsu Tsugikuni"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Lune",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Vivant",
+      "role": "Démon à six yeux, ancien pourfendeur",
+      "technique": "Sabre de chair, croissants de lune tranchants",
+      "arc": "Village des forgerons",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kotetsu",
+      "name": "Kotetsu",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Village des forgerons",
+      "rank": "Forgeron",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Vivant",
+      "role": "Jeune forgeron qui garde la poupée d'entraînement à six bras",
+      "technique": "Aucune",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "koyuki",
+      "name": "Koyuki",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Château infini, partie 1",
+      "status": "Mort",
+      "role": "Fiancée malade d'un démon quand il était encore humain",
+      "technique": "Aucune",
+      "arc": "Château infini (film, partie 1)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kozo-kanamori",
+      "name": "Kozo Kanamori",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Village des forgerons",
+      "rank": "Forgeron",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Vivant",
+      "role": "Forgeron du plus jeune Pilier, torturé par un démon",
+      "technique": "Aucune",
+      "arc": "Village des forgerons",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kyogai",
+      "name": "Kyogai",
+      "aliases": [
+        "Ancienne Lune inférieure 6"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Ancienne Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Mort",
+      "role": "Démon écrivain raté au tambour incrusté dans le corps",
+      "technique": "Tambours qui font pivoter les pièces",
+      "arc": "Premières missions",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 14"
+        }
+      ]
+    },
+    {
+      "id": "kyojuro-rengoku",
+      "name": "Kyojuro Rengoku",
+      "aliases": [
+        "Kyôjurô",
+        "Pilier de la Flamme"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Famille Rengoku"
+      ],
+      "rank": "Pilier",
+      "breathing": "Flamme",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Pilier enthousiaste qui protège les passagers d'un train",
+      "technique": "Neuvième forme : Rengoku",
+      "arc": "Procès et rééducation",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Train de l'infini, ép. 7"
+        }
+      ]
+    },
+    {
+      "id": "makio",
+      "name": "Makio",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Kunoichi",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Quartier des plaisirs, ép. 1",
+      "status": "Vivant",
+      "role": "Épouse au caractère explosif d'un Pilier",
+      "technique": "Kunaï",
+      "arc": "Quartier des plaisirs",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "makomo",
+      "name": "Makomo",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Apprenti",
+      "breathing": "Eau",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Esprit qui guide le héros, morte à la Sélection finale",
+      "technique": "Souffle de l'eau",
+      "arc": "Sélection finale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mere-araignee",
+      "name": "Mère araignée",
+      "aliases": [
+        "Mère de Rui"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Famille araignée",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Démone qui manipule les pourfendeurs comme des marionnettes",
+      "technique": "Fils de marionnettiste",
+      "arc": "Mont Natagumo",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 21"
+        }
+      ]
+    },
+    {
+      "id": "mitsuri-kanroji",
+      "name": "Mitsuri Kanroji",
+      "aliases": [
+        "Pilier de l'Amour"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pilier",
+      "breathing": "Amour",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Pilier qui cherche un mari, aux cheveux roses et verts",
+      "technique": "Lame souple comme un fouet, muscles huit fois plus denses",
+      "arc": "Procès et rééducation",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "muichiro-tokito",
+      "name": "Muichiro Tokito",
+      "aliases": [
+        "Muichirô",
+        "Pilier de la Brume"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Famille Tokito"
+      ],
+      "rank": "Pilier",
+      "breathing": "Brume",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Plus jeune Pilier, devenu Pilier deux mois après avoir pris le sabre",
+      "technique": "Septième forme : nuages obscurcissants",
+      "arc": "Procès et rééducation",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "mukago",
+      "name": "Mukago",
+      "aliases": [
+        "Lune inférieure 4"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Lune inférieure exécutée lors d'une réunion",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 26"
+        }
+      ]
+    },
+    {
+      "id": "murata",
+      "name": "Murata",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pourfendeur",
+      "breathing": "Eau",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Vivant",
+      "role": "Pourfendeur ordinaire qui survit à toutes les batailles",
+      "technique": "Souffle de l'eau",
+      "arc": "Mont Natagumo",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "muzan-kibutsuji",
+      "name": "Muzan Kibutsuji",
+      "aliases": [
+        "Muzan",
+        "Tsukihiko"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Roi des démons",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Premier démon, créateur de tous les autres",
+      "technique": "Métamorphose, bras et fouets à crocs",
+      "arc": "Premières missions",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "naho-takada",
+      "name": "Naho Takada",
+      "aliases": [
+        "Naho"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Domaine des papillons",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Une des trois petites infirmières aux nœuds papillon",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "nakime",
+      "name": "Nakime",
+      "aliases": [
+        "Lune supérieure 4"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune supérieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Démone à un œil qui joue du biwa",
+      "technique": "Contrôle et transforme le Château infini",
+      "arc": "Procès et rééducation",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nezuko-kamado",
+      "name": "Nezuko Kamado",
+      "aliases": [
+        "Nezuko"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Famille Kamado",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Sœur transformée en démon qui refuse de manger des humains",
+      "technique": "Art du sang démoniaque : sang explosif, change de taille",
+      "arc": "Sélection finale",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "obanai-iguro",
+      "name": "Obanai Iguro",
+      "aliases": [
+        "Pilier du Serpent"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pilier",
+      "breathing": "Serpent",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Pilier aux yeux vairons accompagné d'un serpent blanc",
+      "technique": "Lame sinueuse qui frappe comme un serpent",
+      "arc": "Procès et rééducation",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pere-araignee",
+      "name": "Père araignée",
+      "aliases": [
+        "Père de Rui"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Famille araignée",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Démon géant à tête d'araignée",
+      "technique": "Force colossale, carapace",
+      "arc": "Mont Natagumo",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 21"
+        }
+      ]
+    },
+    {
+      "id": "rokuro",
+      "name": "Rokuro",
+      "aliases": [
+        "Lune inférieure 3"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Lune inférieure exécutée après avoir demandé plus de sang",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 26"
+        }
+      ]
+    },
+    {
+      "id": "rokuta-kamado",
+      "name": "Rokuta Kamado",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Famille Kamado",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Le plus jeune frère du héros",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rui",
+      "name": "Rui",
+      "aliases": [
+        "Lune inférieure 5"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": [
+        "Douze Lunes démoniaques",
+        "Famille araignée"
+      ],
+      "rank": "Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Enfant démon qui se fabrique une fausse famille",
+      "technique": "Fils d'araignée tranchants",
+      "arc": "Mont Natagumo",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 21"
+        }
+      ]
+    },
+    {
+      "id": "ruka-rengoku",
+      "name": "Ruka Rengoku",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Famille Rengoku",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Train de l'infini, ép. 1",
+      "status": "Mort",
+      "role": "Mère d'un Pilier, morte de maladie, qui lui a appris le devoir des forts",
+      "technique": "Aucune",
+      "arc": "Train de l'infini",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sabito",
+      "name": "Sabito",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Apprenti",
+      "breathing": "Eau",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Esprit masqué qui entraîne le héros à fendre un rocher",
+      "technique": "Souffle de l'eau",
+      "arc": "Sélection finale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "saburo",
+      "name": "Saburo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Vieil homme qui héberge le héros la nuit du drame",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sakonji-urokodaki",
+      "name": "Sakonji Urokodaki",
+      "aliases": [
+        "Urokodaki"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Ancien Pilier",
+      "breathing": "Eau",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Maître masqué qui forme le héros sur le mont Sagiri",
+      "technique": "Souffle de l'eau, masque de tengu",
+      "arc": "Sélection finale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sanemi-shinazugawa",
+      "name": "Sanemi Shinazugawa",
+      "aliases": [
+        "Pilier du Vent"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pilier",
+      "breathing": "Vent",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Pilier couvert de cicatrices qui méprise les démons",
+      "technique": "Sang rare qui enivre les démons",
+      "arc": "Procès et rééducation",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sekido",
+      "name": "Sekido",
+      "aliases": [
+        "Colère"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Émanation de la colère d'une Lune supérieure",
+      "technique": "Bâton de foudre",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "senjuro-rengoku",
+      "name": "Senjuro Rengoku",
+      "aliases": [
+        "Senjurô"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Famille Rengoku",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Train de l'infini, ép. 1",
+      "status": "Vivant",
+      "role": "Petit frère d'un Pilier qui n'a pas pu changer la couleur de son sabre",
+      "technique": "Aucune",
+      "arc": "Train de l'infini",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "shigeru-kamado",
+      "name": "Shigeru Kamado",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Famille Kamado",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Petit frère du héros",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shinjuro-rengoku",
+      "name": "Shinjuro Rengoku",
+      "aliases": [
+        "Shinjurô"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Famille Rengoku"
+      ],
+      "rank": "Ancien Pilier",
+      "breathing": "Flamme",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Train de l'infini, ép. 1",
+      "status": "Vivant",
+      "role": "Ancien Pilier devenu alcoolique, père d'un Pilier",
+      "technique": "Souffle de la flamme",
+      "arc": "Train de l'infini",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "shinobu-kocho",
+      "name": "Shinobu Kocho",
+      "aliases": [
+        "Shinobu",
+        "Pilier de l'Insecte"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Domaine des papillons"
+      ],
+      "rank": "Pilier",
+      "breathing": "Insecte",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Pilier souriante qui soigne les blessés au domaine des papillons",
+      "technique": "Ne peut pas trancher les têtes : injecte du poison de glycine",
+      "arc": "Mont Natagumo",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Film Château infini, partie 1"
+        }
+      ]
+    },
+    {
+      "id": "shoichi",
+      "name": "Shoichi",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Petit frère protégé par le garçon peureux dans la maison aux tambours",
+      "technique": "Aucune",
+      "arc": "Premières missions",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "soeur-araignee",
+      "name": "Sœur araignée",
+      "aliases": [
+        "Sœur de Rui"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Famille araignée",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Démone qui enferme ses proies dans des cocons",
+      "technique": "Cocons de fils dissolvants",
+      "arc": "Mont Natagumo",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 21"
+        }
+      ]
+    },
+    {
+      "id": "suma",
+      "name": "Suma",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Kunoichi",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Quartier des plaisirs, ép. 1",
+      "status": "Vivant",
+      "role": "Épouse pleurnicharde d'un Pilier",
+      "technique": "Kunaï",
+      "arc": "Quartier des plaisirs",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sumi-nakahara",
+      "name": "Sumi Nakahara",
+      "aliases": [
+        "Sumi"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Domaine des papillons",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Une des trois petites infirmières aux nœuds papillon",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "susamaru",
+      "name": "Susamaru",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Mort",
+      "role": "Démone joueuse envoyée par le roi des démons",
+      "technique": "Balles temari",
+      "arc": "Premières missions",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 14"
+        }
+      ]
+    },
+    {
+      "id": "takeo-kamado",
+      "name": "Takeo Kamado",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Famille Kamado",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Frère cadet du héros",
+      "technique": "Aucune",
+      "arc": "Sélection finale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tamayo",
+      "name": "Tamayo",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Démone médecin qui veut tuer son créateur",
+      "technique": "Art du sang démoniaque : parfums hypnotiques, remèdes",
+      "arc": "Premières missions",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "tanjiro-kamado",
+      "name": "Tanjiro Kamado",
+      "aliases": [
+        "Tanjirô",
+        "Tanjiro"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Corps des pourfendeurs",
+        "Famille Kamado"
+      ],
+      "rank": "Pourfendeur",
+      "breathing": [
+        "Eau",
+        "Soleil"
+      ],
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Vendeur de charbon devenu pourfendeur pour rendre sa sœur humaine",
+      "technique": "Danse du dieu du feu et souffle de l'eau, odorat surdéveloppé",
+      "arc": "Sélection finale",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "tanjuro-kamado",
+      "name": "Tanjuro Kamado",
+      "aliases": [
+        "Tanjûrô"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Famille Kamado",
+      "rank": "Civil",
+      "breathing": "Soleil",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 15",
+      "status": "Mort",
+      "role": "Père malade qui dansait toute la nuit pour le dieu du feu",
+      "technique": "Danse du dieu du feu, monde transparent",
+      "arc": "Mont Natagumo",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tecchin-tecchikawahara",
+      "name": "Tecchin Tecchikawahara",
+      "aliases": [
+        "Tecchin"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Village des forgerons",
+      "rank": "Forgeron",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Vivant",
+      "role": "Petit chef du village des forgerons",
+      "technique": "Aucune",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tengen-uzui",
+      "name": "Tengen Uzui",
+      "aliases": [
+        "Pilier du Son"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pilier",
+      "breathing": "Son",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Ancien shinobi « flamboyant » qui a trois épouses",
+      "technique": "Deux sabres reliés par une chaîne, explosifs, partition de combat",
+      "arc": "Procès et rééducation",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "teruko",
+      "name": "Teruko",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Petite fille qui part chercher son frère dans la maison aux tambours",
+      "technique": "Aucune",
+      "arc": "Premières missions",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "urogi",
+      "name": "Urogi",
+      "aliases": [
+        "Plaisir"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Émanation du plaisir d'une Lune supérieure",
+      "technique": "Ailes et ondes soniques",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "wakuraba",
+      "name": "Wakuraba",
+      "aliases": [
+        "Lune inférieure 2"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Lune inférieure",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Lune inférieure exécutée en tentant de fuir",
+      "technique": "Aucune",
+      "arc": "Procès et rééducation",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 26"
+        }
+      ]
+    },
+    {
+      "id": "yahaba",
+      "name": "Yahaba",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Mort",
+      "role": "Démon aux yeux dans les mains, allié d'une joueuse de balle",
+      "technique": "Flèches qui contrôlent les directions",
+      "arc": "Premières missions",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 14"
+        }
+      ]
+    },
+    {
+      "id": "yoriichi-tsugikuni",
+      "name": "Yoriichi Tsugikuni",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pourfendeur",
+      "breathing": "Soleil",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Légendaire créateur du premier souffle",
+      "technique": "Souffle du soleil, monde transparent",
+      "arc": "Village des forgerons",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yuichiro-tokito",
+      "name": "Yuichiro Tokito",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Famille Tokito",
+      "rank": "Civil",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Jumeau au caractère dur mort pendant une attaque de démon",
+      "technique": "Aucune",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "yushiro",
+      "name": "Yushiro",
+      "aliases": [
+        "Yushirô"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Démon dévoué à la femme qui l'a transformé",
+      "technique": "Talismans en papier qui rendent invisible",
+      "arc": "Premières missions",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "zenitsu-agatsuma",
+      "name": "Zenitsu Agatsuma",
+      "aliases": [
+        "Zenitsu"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Corps des pourfendeurs",
+      "rank": "Pourfendeur",
+      "breathing": "Tonnerre",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Peureux qui ne se bat bien qu'en dormant",
+      "technique": "Première forme du tonnerre uniquement, ouïe surdéveloppée",
+      "arc": "Premières missions",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "zohakuten",
+      "name": "Zohakuten",
+      "aliases": [
+        "Haine"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Douze Lunes démoniaques",
+      "rank": "Démon",
+      "breathing": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Village des forgerons, ép. 1",
+      "status": "Mort",
+      "role": "Émanation de la haine d'une Lune supérieure",
+      "technique": "Dragons de bois",
+      "arc": "Village des forgerons",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Village des forgerons, ép. 11"
+        }
+      ]
+    }
+  ]
+}
