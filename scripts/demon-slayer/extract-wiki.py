@@ -14,7 +14,7 @@ def field(w, k):
     return m.group(1).strip() if m else ""
 
 # Âges retouchés à la main (âge pendant l'anime) ; les démons ont « ? » (âge humain ou chronologique sans intérêt)
-AGE = {"tanjiro-kamado": "15", "giyu-tomioka": "21", "kanae-kocho": "17", "sabito": "13", "kiriya-ubuyashiki": "8",
+AGE = {"tanjiro-kamado": "15", "nezuko-kamado": "14", "giyu-tomioka": "21", "kanae-kocho": "17", "sabito": "13", "kiriya-ubuyashiki": "8",
        "kanata-ubuyashiki": "8", "kuina-ubuyashiki": "8", "sayo": "14", "kotoha-hashibira": "17"}
 NO_AGE = {"aoi-kanzaki", "sakonji-urokodaki", "jigoro-kuwajima", "yoriichi-tsugikuni", "kaburamaru"}
 # Persos vus d'abord dans le film Train de l'infini (≈ épisode 30, le rêve du Pilier de la Flamme)
