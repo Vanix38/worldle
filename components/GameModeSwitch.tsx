@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaAppleAlt, FaCalendarDay, FaEye, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
+import { FaAppleAlt, FaCalendarDay, FaEye, FaFire, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
 import { GiCrossedSwords, GiGiant, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
@@ -22,6 +22,7 @@ export const GAME_MODE_KINDS: Record<
   flou: { label: "Photo pixelisée", icon: FaEye, suggestion: (n) => `Photo pixelisée ${n}`, daily: true },
   arene: { label: "Arène", icon: GiStoneTower, suggestion: (n) => `Arène des boss ${n}`, daily: true },
   competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}`, daily: true },
+  technique: { label: "Technique", icon: FaFire, suggestion: (n) => `Technique ${n}`, daily: true },
   splash: { label: "Splash art", icon: FaImage, suggestion: (n) => `Splash art ${n}`, daily: true },
   puzzle: { label: "Puzzle", icon: FaPuzzlePiece, suggestion: (n) => `Puzzle splash art ${n}` },
   citation: { label: "Citation", icon: FaQuoteLeft, suggestion: (n) => `Citation ${n}`, daily: true },
