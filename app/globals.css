@@ -2424,3 +2424,163 @@ body {
 }
 .wd-emoji-pop { display: inline-block; animation: wd-emoji-pop 0.35s ease-out; }
 @media (prefers-reduced-motion: reduce) { .wd-emoji-pop { animation: none; } }
+
+/* ---------- Black Clover : anti-magie, noir et rouge du Taureau Noir, griffures du démon d'Asta ---------- */
+[data-skin="bc"] {
+  --acc: #e8222e;
+  --acc-ink: #0a0606;
+  --acc-soft: rgba(232, 34, 46, 0.15);
+  --acc-link: #ff7a80;
+  --bc-red: #e8222e;
+  --bc-cut: polygon(0 6px, 14px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 14px) 100%, 0 100%);
+}
+[data-skin="bc"] .wd-skin-bg {
+  background:
+    linear-gradient(115deg, transparent 0 46%, rgba(232, 34, 46, 0.22) 46.4% 47%, transparent 47.6% 100%),
+    linear-gradient(118deg, transparent 0 58%, rgba(232, 34, 46, 0.14) 58.3% 58.8%, transparent 59.2% 100%),
+    linear-gradient(112deg, transparent 0 63%, rgba(0, 0, 0, 0.5) 63.2% 64.4%, transparent 64.8% 100%),
+    radial-gradient(800px 420px at 50% -6%, rgba(160, 10, 20, 0.5), transparent 70%),
+    radial-gradient(600px 600px at 100% 100%, rgba(120, 0, 10, 0.35), transparent 65%),
+    radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1.5px) 0 0 / 6px 6px,
+    linear-gradient(180deg, #140708, #080506 55%, #040303);
+}
+[data-skin="bc"] .wd-title,
+[data-skin="bc"] .wd-modal-title {
+  font-family: var(--font-bangers), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="bc"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: #fff;
+  transform: skewX(-6deg);
+  -webkit-text-stroke: 1.5px #0a0606;
+  text-shadow: 3px 3px 0 var(--bc-red), 6px 6px 0 #000, 0 0 26px rgba(232, 34, 46, 0.55);
+}
+[data-skin="bc"] .wd-modal-title {
+  color: #fff;
+  text-shadow: 2px 2px 0 var(--bc-red), 4px 4px 0 #000;
+}
+/* Panneaux : grimoire usé, coin arraché + bande rouge du Taureau Noir */
+[data-skin="bc"] .wd-panel {
+  border: 0;
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 18px, 100% 100%, 22px 100%, 0 calc(100% - 14px));
+  background:
+    linear-gradient(90deg, var(--bc-red), var(--bc-red)) left top / 5px 100% no-repeat,
+    repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.015) 0 2px, transparent 2px 7px),
+    linear-gradient(180deg, rgba(26, 14, 15, 0.97), rgba(10, 7, 8, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(232, 34, 46, 0.35);
+}
+/* Cases taillées en biseau, comme une griffure d'anti-magie */
+[data-skin="bc"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--bc-cut);
+}
+[data-skin="bc"] .wd-th {
+  font-family: var(--font-bangers), var(--font-display);
+  font-weight: 400;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  color: #fff;
+  text-shadow: 1px 1px 0 var(--bc-red);
+}
+[data-skin="bc"] .wd-av {
+  border: 2px solid var(--bc-red);
+  border-radius: 0;
+  clip-path: var(--bc-cut);
+  box-shadow: inset 0 0 0 2px #0a0606;
+}
+[data-skin="bc"] .wd-hint,
+[data-skin="bc"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--bc-cut);
+  border-color: rgba(232, 34, 46, 0.5);
+}
+[data-skin="bc"] .wd-srch {
+  border: 2px solid #2a0d10;
+  border-left: 5px solid var(--bc-red);
+  border-radius: 0;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+  background: linear-gradient(180deg, #1a0c0e, #0b0607);
+  padding-left: 0.55rem;
+}
+[data-skin="bc"] .wd-srch:focus-within {
+  border-color: var(--bc-red);
+  box-shadow: 0 0 20px rgba(232, 34, 46, 0.45);
+}
+[data-skin="bc"] .wd-srch input::placeholder {
+  color: #b9a1a3;
+}
+[data-skin="bc"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  clip-path: var(--bc-cut);
+  background: #0a0606;
+  color: var(--bc-red);
+  font-size: 1.5rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px var(--bc-red);
+  text-shadow: 0 0 10px rgba(232, 34, 46, 0.9);
+}
+[data-skin="bc"] .wd-sug-box {
+  border: 1px solid rgba(232, 34, 46, 0.5);
+  border-radius: 0;
+  background: #120809;
+}
+[data-skin="bc"] .wd-opt[aria-selected="true"] {
+  background: rgba(232, 34, 46, 0.2);
+}
+[data-skin="bc"] .wd-modal {
+  border: 0;
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 22px, 100% 100%, 26px 100%, 0 calc(100% - 18px));
+  background:
+    linear-gradient(90deg, var(--bc-red), var(--bc-red)) left top / 6px 100% no-repeat,
+    radial-gradient(420px 200px at 50% 0%, rgba(232, 34, 46, 0.22), transparent 70%),
+    linear-gradient(180deg, #1c0d0f, #0a0607);
+  box-shadow: inset 0 0 0 1px rgba(232, 34, 46, 0.4);
+}
+[data-skin="bc"] .wd-modal-icon {
+  border: 0;
+  clip-path: var(--bc-cut);
+  background: var(--bc-red);
+  color: #fff;
+}
+[data-skin="bc"] .wd-reveal {
+  border: 3px solid var(--bc-red);
+  clip-path: var(--bc-cut);
+  box-shadow: 0 0 24px rgba(232, 34, 46, 0.55);
+}
+[data-skin="bc"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-bangers), var(--font-display);
+  letter-spacing: 0.05em;
+}
+[data-skin="bc"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  clip-path: var(--bc-cut);
+  background: linear-gradient(180deg, #ff3540, #b3121c);
+  color: #fff;
+  font-family: var(--font-bangers), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 0 #000;
+}
+[data-skin="bc"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff4d56, #d01722);
+  box-shadow: 0 0 16px rgba(232, 34, 46, 0.6);
+}
+[data-skin="bc"] .wd-btn-ghost {
+  background: transparent;
+  color: #ff7a80;
+  clip-path: none;
+  text-shadow: none;
+}
