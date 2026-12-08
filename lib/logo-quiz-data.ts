@@ -254,9 +254,12 @@ function parsePack(raw: unknown, enrichImages: boolean): LogoQuizPack | null {
   if (typeof raw.description === "string" && raw.description.trim()) {
     pack.description = raw.description.trim();
   }
-  if (typeof raw.relatedUniverseId === "string" && raw.relatedUniverseId.trim()) {
-    pack.relatedUniverseId = raw.relatedUniverseId.trim();
-  }
+  const related = (
+    Array.isArray(raw.relatedUniverseId) ? raw.relatedUniverseId : [raw.relatedUniverseId]
+  )
+    .filter((v): v is string => typeof v === "string" && v.trim() !== "")
+    .map((v) => v.trim());
+  if (related.length > 0) pack.relatedUniverseIds = related;
   if (decoyLetterCount !== undefined) pack.decoyLetterCount = decoyLetterCount;
 
   if (enrichImages) {

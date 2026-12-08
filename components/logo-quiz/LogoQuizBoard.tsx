@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import type { GameModes } from "@/types/game-modes";
+import { GameModeSuggestions } from "@/components/GameModeSwitch";
 import { useRouter } from "next/navigation";
 import { stripAccents } from "@/lib/utils";
 import { resolveLogoDisplayUrl } from "@/lib/logo-quiz-display";
@@ -22,9 +24,11 @@ import { LogoLetterTileButton } from "./LogoLetterTile";
 interface LogoQuizBoardProps {
   pack: LogoQuizPack;
   logoId: string;
+  /** Autres modes du même thème, proposés dans la fenêtre de victoire. */
+  modes?: GameModes | null;
 }
 
-export function LogoQuizBoard({ pack, logoId }: LogoQuizBoardProps) {
+export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
   const router = useRouter();
   const {
     state,
@@ -292,6 +296,7 @@ export function LogoQuizBoard({ pack, logoId }: LogoQuizBoardProps) {
           >
             {stripAccents("Retour a la liste")}
           </Button>
+          <GameModeSuggestions modes={modes} />
         </div>
       </Modal>
     </div>

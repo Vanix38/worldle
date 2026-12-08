@@ -3,6 +3,7 @@ import { stripAccents } from "@/lib/utils";
 import { CHARACTER_IMAGE_EXTENSIONS } from "@/lib/character-image";
 import fs from "fs";
 import path from "path";
+import { universeNeedsSetup } from "@/lib/spoiler-progress";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 const PUBLIC_UNIVERSES_DIR = path.join(process.cwd(), "public", "universes");
@@ -82,6 +83,25 @@ function detectImageInDir(dir: string, baseName: string, universeId: string): st
  * Vrai si public/universes/<id>/characters/ contient au moins une image :
  * la silhouette floutée est alors proposée comme dernier indice.
  */
+/** Ids of characters that have an image in public/universes/<id>/characters/. Server-only. */
+export function getCharacterImageIds(universeId: string): string[] {
+  try {
+    const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
+    if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return [];
+    const exts = new Set<string>(CHARACTER_IMAGE_EXTENSIONS.map((e) => `.${e}`));
+    return Array.from(
+      new Set(
+        fs
+          .readdirSync(dir)
+          .filter((f) => exts.has(path.extname(f).toLowerCase()))
+          .map((f) => path.basename(f, path.extname(f)))
+      )
+    );
+  } catch {
+    return [];
+  }
+}
+
 function hasCharacterImages(universeId: string): boolean {
   try {
     const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
@@ -153,6 +173,19 @@ export interface UniverseListItem {
   icon?: string;
   banner?: string;
   logo?: string;
+  /** Mode « photo floutée » activé (JSON `"blurMode": true` + images de persos). */
+  blurMode?: boolean;
+  /** Mode « Citation » activé (fichier data/quotes/<id>.json avec au moins une citation). */
+  quoteMode?: boolean;
+  /** Mode « Emoji » activé (fichier data/emojis/<id>.json avec au moins un personnage). */
+  emojiMode?: boolean;
+  /** Écran de setup (progression et/ou difficulté) avant de jouer. */
+  needsSetup?: boolean;
+}
+
+/** Lien d'entrée du mode dle : le setup seulement si l'univers en a un, sinon le jeu directement. */
+export function getUniverseEntryHref(u: Pick<UniverseListItem, "id" | "needsSetup">): string {
+  return u.needsSetup ? `/game/${u.id}/setup` : `/game/${u.id}`;
 }
 
 /**
@@ -184,6 +217,12 @@ export function getUniverses(): UniverseListItem[] {
           if (banner) item.banner = banner;
           const logo = detectLogo(data.id);
           if (logo) item.logo = logo;
+          if ((data as Record<string, unknown>).blurMode === true && hasCharacterImages(data.id)) {
+            item.blurMode = true;
+          }
+          if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
+          if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
+          if (universeNeedsSetup(data as unknown as UniverseData)) item.needsSetup = true;
           result.push(item);
         }
       } catch {
@@ -194,6 +233,52 @@ export function getUniverses(): UniverseListItem[] {
     // no data dir or read error
   }
   return result;
+}
+
+/**
+ * Emojis du mode « Emoji » : data/emojis/<universeId>.json
+ * (`{ "emojis": { "<characterId>": ["😀", "…"] } }`, du plus vague au plus précis). Server-only.
+ */
+export function getUniverseEmojis(universeId: string): Record<string, string[]> {
+  if (typeof window !== "undefined") return {};
+  try {
+    const filePath = path.join(DATA_DIR, "emojis", `${universeId}.json`);
+    if (!fs.existsSync(filePath)) return {};
+    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as { emojis?: unknown };
+    if (!data.emojis || typeof data.emojis !== "object") return {};
+    const result: Record<string, string[]> = {};
+    for (const [id, list] of Object.entries(data.emojis as Record<string, unknown>)) {
+      if (!Array.isArray(list)) continue;
+      const emojis = list.filter((e): e is string => typeof e === "string" && e.trim() !== "");
+      if (emojis.length > 0) result[id] = emojis;
+    }
+    return result;
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Citations du mode « Citation » : data/quotes/<universeId>.json
+ * (`{ "quotes": { "<characterId>": ["…", "…"] } }`). Server-only.
+ */
+export function getUniverseQuotes(universeId: string): Record<string, string[]> {
+  if (typeof window !== "undefined") return {};
+  try {
+    const filePath = path.join(DATA_DIR, "quotes", `${universeId}.json`);
+    if (!fs.existsSync(filePath)) return {};
+    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as { quotes?: unknown };
+    if (!data.quotes || typeof data.quotes !== "object") return {};
+    const result: Record<string, string[]> = {};
+    for (const [id, list] of Object.entries(data.quotes as Record<string, unknown>)) {
+      if (!Array.isArray(list)) continue;
+      const quotes = list.filter((q): q is string => typeof q === "string" && q.trim() !== "");
+      if (quotes.length > 0) result[id] = quotes;
+    }
+    return result;
+  } catch {
+    return {};
+  }
 }
 
 /**

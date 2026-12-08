@@ -38,8 +38,11 @@ export interface LogoQuizPack {
   name: string;
   description?: string;
   kind: LogoQuizKind;
-  /** Optional link to a Worlddle universe id when kind is "universe". */
-  relatedUniverseId?: string;
+  /**
+   * Universe(s) of the character game linked to this pack (JSON: string or string[]).
+   * Drives the "switch mode" links between the dle and the Logo Quiz.
+   */
+  relatedUniverseIds?: string[];
   /** Extra random letters in the bank (default 8). */
   decoyLetterCount?: number;
   /**

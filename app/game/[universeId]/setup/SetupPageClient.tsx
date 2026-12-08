@@ -4,14 +4,17 @@ import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
 import type { UniverseData } from "@/types/game";
 import { UniverseDataProvider } from "@/contexts/UniverseDataContext";
+import type { GameModes } from "@/types/game-modes";
+import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { SetupProgressForm } from "@/components/SetupProgressForm";
 
 interface SetupPageClientProps {
   universeId: string;
   universeData: UniverseData;
+  modes?: GameModes | null;
 }
 
-export function SetupPageClient({ universeId, universeData }: SetupPageClientProps) {
+export function SetupPageClient({ universeId, universeData, modes }: SetupPageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
 
   return (
@@ -47,6 +50,8 @@ export function SetupPageClient({ universeId, universeData }: SetupPageClientPro
             </h1>
             <div className="flex min-w-0 flex-1 justify-end" aria-hidden />
           </header>
+
+          <GameModeSwitch modes={modes} className="-mt-4 mb-8" />
 
           <SetupProgressForm universeId={universeId} />
         </div>

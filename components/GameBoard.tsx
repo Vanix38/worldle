@@ -18,6 +18,8 @@ import type { Character, FieldColumnWidth, UniverseId } from "@/types/game";
 import { CharacterSearch, getFirstDisplayAlias } from "./CharacterSearch";
 import { AttributeCell } from "./AttributeCell";
 import { ShareResult } from "./ShareResult";
+import { GameModeSuggestions } from "./GameModeSwitch";
+import type { GameModes } from "@/types/game-modes";
 import { GameHintsBar } from "./GameHintsBar";
 import { CharacterAvatar } from "./CharacterAvatar";
 import { stripAccents } from "@/lib/utils";
@@ -103,9 +105,11 @@ function useScrollOverflowFade(scrollRef: RefObject<HTMLDivElement | null>) {
 
 interface GameBoardProps {
   universeId: UniverseId;
+  /** Autres modes du même thème, proposés dans la fenêtre de victoire. */
+  modes?: GameModes | null;
 }
 
-export function GameBoard({ universeId }: GameBoardProps) {
+export function GameBoard({ universeId, modes }: GameBoardProps) {
   const { hintTiers } = useUniverseData();
   const {
     state,
@@ -279,14 +283,17 @@ export function GameBoard({ universeId }: GameBoardProps) {
         contentClassName="text-gray-100"
       >
         {target ? (
-          <ShareResult
-            character={target}
-            guessCount={guessRows.length}
-            onNewGame={() => {
-              setVictoryModalDismissed(true);
-              openNewGameModal();
-            }}
-          />
+          <div className="space-y-4">
+            <ShareResult
+              character={target}
+              guessCount={guessRows.length}
+              onNewGame={() => {
+                setVictoryModalDismissed(true);
+                openNewGameModal();
+              }}
+            />
+            <GameModeSuggestions modes={modes} />
+          </div>
         ) : null}
       </Modal>
 
