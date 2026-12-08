@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaCalendarDay, FaInfinity, FaEye, FaGem, FaImage, FaMagic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
+import { FaCalendarDay, FaInfinity, FaEye, FaFire, FaGem, FaImage, FaMagic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -20,6 +20,7 @@ export const GAME_MODE_KINDS: Record<
   dle: { label: "Personnages", icon: FaUserAlt, suggestion: (n) => `Deviner les personnages de ${n}`, daily: true },
   flou: { label: "Photo pixelisée", icon: FaEye, suggestion: (n) => `Photo pixelisée ${n}`, daily: true },
   competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}`, daily: true },
+  technique: { label: "Technique", icon: FaFire, suggestion: (n) => `Technique ${n}`, daily: true },
   splash: { label: "Splash art", icon: FaImage, suggestion: (n) => `Splash art ${n}`, daily: true },
   puzzle: { label: "Puzzle", icon: FaPuzzlePiece, suggestion: (n) => `Puzzle splash art ${n}` },
   citation: { label: "Citation", icon: FaQuoteLeft, suggestion: (n) => `Citation ${n}`, daily: true },
