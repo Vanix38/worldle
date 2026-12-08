@@ -182,7 +182,7 @@ export function LeaderboardPageClient({ universeId, name, backgroundImage, kinds
                   return (
                     <tr
                       key={`${r.pseudo}-${i}`}
-                      className={mine ? "bg-[var(--acc-link,#a99bff)]/20 text-white" : "bg-gray-950/60 text-gray-200"}
+                      className={mine ? "bg-white/20 font-bold text-white" : "bg-gray-950/60 text-gray-200"}
                     >
                       <td className="rounded-l-lg px-2 py-2 text-center font-bold">
                         {r.rank <= 3 ? MEDALS[r.rank - 1] : r.rank}
