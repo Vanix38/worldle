@@ -1862,6 +1862,143 @@ body {
   border-color: transparent;
 }
 
+/* ---------- L'Attaque des Titans : Bataillon d'exploration, pierre des Murs, cuir et sang ---------- */
+[data-skin="aot"] {
+  --acc: #c9b48a;
+  --acc-ink: #15130f;
+  --acc-soft: rgba(201, 180, 138, 0.14);
+  --acc-link: #e6d7b4;
+}
+[data-skin="aot"] .wd-skin-bg {
+  background:
+    radial-gradient(900px 360px at 50% -10%, rgba(155, 28, 28, 0.18), transparent 70%),
+    radial-gradient(700px 320px at 10% 100%, rgba(74, 90, 52, 0.22), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 46px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.014) 0 2px, transparent 2px 92px),
+    linear-gradient(180deg, #1b1c1d, #0d0d0e);
+}
+[data-skin="aot"] .wd-title,
+[data-skin="aot"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e6e1d6;
+}
+[data-skin="aot"] .wd-title {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  background: linear-gradient(180deg, #f2efe8 0%, #b9b4aa 55%, #6f6a62 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 1px rgba(155, 28, 28, 0.6));
+}
+[data-skin="aot"] .wd-panel {
+  border-radius: 4px;
+  border: 1px solid #4a5a34;
+  border-top: 3px solid #4a5a34;
+  background: linear-gradient(180deg, rgba(34, 33, 30, 0.95), rgba(18, 18, 17, 0.95));
+  box-shadow: inset 0 0 0 1px rgba(201, 180, 138, 0.08), 0 14px 40px -18px rgba(0, 0, 0, 0.9);
+}
+[data-skin="aot"] .wd-cell {
+  border-radius: 2px;
+  border-width: 2px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+[data-skin="aot"] .wd-th {
+  font-family: var(--font-elite), monospace;
+  font-weight: 400;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: #c9b48a;
+}
+[data-skin="aot"] .wd-av {
+  border: 2px solid #c9b48a;
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px #15130f, 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+[data-skin="aot"] .wd-hint,
+[data-skin="aot"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: #5c4a32;
+  font-family: var(--font-elite), monospace;
+}
+[data-skin="aot"] .wd-srch {
+  border: 2px solid #5c4a32;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #24211c, #171512);
+  box-shadow: inset 0 1px 0 rgba(201, 180, 138, 0.12);
+}
+[data-skin="aot"] .wd-srch:focus-within {
+  border-color: #c9b48a;
+  box-shadow: inset 0 1px 0 rgba(201, 180, 138, 0.2), 0 0 0 3px rgba(155, 28, 28, 0.35);
+}
+[data-skin="aot"] .wd-srch input::placeholder {
+  color: #9d9380;
+}
+[data-skin="aot"] .wd-deco {
+  display: flex;
+  flex: none;
+  height: 2.4rem;
+  padding: 0 0.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background: #9b1c1c;
+  color: #f2efe8;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.4);
+}
+[data-skin="aot"] .wd-sug-box {
+  border: 1px solid #5c4a32;
+  border-radius: 3px;
+  background: #1b1a17;
+}
+[data-skin="aot"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 #9b1c1c;
+}
+[data-skin="aot"] .wd-modal {
+  border: 2px solid #4a5a34;
+  border-top: 4px solid #9b1c1c;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #24221e, #141311);
+}
+[data-skin="aot"] .wd-modal-icon {
+  border: 2px solid #c9b48a;
+  border-radius: 50%;
+  background: #4a5a34;
+  color: #f2efe8;
+}
+[data-skin="aot"] .wd-reveal {
+  border: 3px solid #c9b48a;
+  border-radius: 3px;
+  box-shadow: 0 0 0 4px #4a5a34, 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+[data-skin="aot"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+[data-skin="aot"] .wd-btn {
+  border: 1px solid #c9b48a;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #56683c, #3a4729);
+  color: #f2efe8;
+  font-family: var(--font-bebas), var(--font-display);
+  font-size: 1.05em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+[data-skin="aot"] .wd-btn:hover {
+  background: linear-gradient(180deg, #9b1c1c, #6e1414);
+  border-color: #e6d7b4;
+}
+[data-skin="aot"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
 /* ---------- Mobile ---------- */
 /* Les barres avec marges latérales (rouleaux, biseau) ne doivent pas déborder. */
 [data-skin="op"] .wd-search-wrap,
