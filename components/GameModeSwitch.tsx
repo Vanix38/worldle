@@ -7,7 +7,7 @@ import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
 
 /** Display of each mode kind. Add an entry here when a new mode is created. */
-const GAME_MODE_KINDS: Record<
+export const GAME_MODE_KINDS: Record<
   GameModeKind,
   { label: string; icon: IconType; suggestion: (name: string) => string }
 > = {
