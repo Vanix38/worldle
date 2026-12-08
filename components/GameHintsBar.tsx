@@ -1,5 +1,6 @@
 "use client";
 
+import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { useState, useEffect } from "react";
 import type { Character } from "@/types/game";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
@@ -11,30 +12,6 @@ import {
   getHintUnlockAfter,
 } from "@/lib/schemas";
 import { stripAccents } from "@/lib/utils";
-import { CHARACTER_IMAGE_EXTENSIONS, characterImageSrc } from "@/lib/character-image";
-
-/** Charge la première image existante du perso (webp, png, jpg…) ; null s'il n'en a pas. */
-function useCharacterImage(universeId: string, characterId: string, enabled: boolean): string | null {
-  const [src, setSrc] = useState<string | null>(null);
-  useEffect(() => {
-    setSrc(null);
-    if (!enabled) return;
-    let cancelled = false;
-    const tryExt = (i: number) => {
-      if (cancelled || i >= CHARACTER_IMAGE_EXTENSIONS.length) return;
-      const url = characterImageSrc(universeId, characterId, i);
-      const img = new Image();
-      img.onload = () => !cancelled && setSrc(url);
-      img.onerror = () => tryExt(i + 1);
-      img.src = url;
-    };
-    tryExt(0);
-    return () => {
-      cancelled = true;
-    };
-  }, [universeId, characterId, enabled]);
-  return src;
-}
 
 const SILHOUETTE_KEY = "__silhouette";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaShieldAlt, FaUserAlt } from "react-icons/fa";
+import { FaEye, FaShieldAlt, FaUserAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -12,6 +12,7 @@ const GAME_MODE_KINDS: Record<
   { label: string; icon: IconType; suggestion: (name: string) => string }
 > = {
   dle: { label: "Personnages", icon: FaUserAlt, suggestion: (n) => `Deviner les personnages de ${n}` },
+  flou: { label: "Photo floutée", icon: FaEye, suggestion: (n) => `Photo floutée ${n}` },
   logo: { label: "Logos", icon: FaShieldAlt, suggestion: (n) => `Logo Quiz ${n}` },
 };
 const KIND_ORDER = Object.keys(GAME_MODE_KINDS) as GameModeKind[];

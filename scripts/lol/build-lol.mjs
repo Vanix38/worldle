@@ -220,6 +220,7 @@ const out = {
   id: "league-of-legends",
   name: "League of Legends",
   hintInterval: 5,
+  blurMode: true,
   fieldMapping,
   fieldPrevalence,
   characters,
