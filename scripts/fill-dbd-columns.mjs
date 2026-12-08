@@ -50,6 +50,9 @@ const K = {
   "l-animatronique": ["États-Unis", "Mort-vivant|Robot", "Ingénierie", 4.4, 24, "Moyen", "Couteau", "Téléportation|Distance"],
   "le-krasue": ["Thaïlande", "Esprit", "Musique", 4.6, 32, "Moyen", "Couteau", "Mobilité|Effet de statut"],
   "le-premier": ["États-Unis", "Humain", "Aucun", 4.4, 32, "Moyen", "Mains", "Distance|Téléportation"],
+  "le-slasher": ["États-Unis", "Mort-vivant", "Aucun", 4.4, 32, "Moyen", "Machette", "Mobilité"],
+  "le-jugement": ["Autre monde", "Céleste", "Justice", 4.4, 32, "Grand", "Bâton", "Distance|Effet de statut"],
+  "le-terrifier": ["États-Unis", "Mort-vivant", "Aucun", 4.6, 32, "Moyen", "Pied de table", "Distance|Effet de statut"],
 };
 
 // id: [nationalité, métier]   (nature = Humain, vitesse 4.0, pas de rayon/taille/arme/pouvoir)
@@ -105,6 +108,10 @@ const S = {
   "vee-boonyasak": ["Thaïlande", "Musique"],
   "dustin-henderson": ["États-Unis", "Études"],
   "onze": ["États-Unis", "Aucun"],
+  "kwon-tae-young": ["Corée du Sud", "Ingénierie"],
+  "shane-wiigwaas": ["Canada", "Justice"],
+  "aurora-stardotter": ["Autre monde", "Aucun"],
+  "sienna-shaw": ["États-Unis", "Aucun"],
 };
 
 // Sortie : Jeu de base (16 juin 2016), sinon DLC regroupé par date de sortie.
@@ -157,7 +164,7 @@ for (const c of chars) {
 
 const FIELDS = {
   nationality: { header: "Nationalité", fonction: "Classique", description: "Pays d'origine (infobox « Origin » du wiki DBD). « Autre monde » : monde fictif ou autre planète ; « Aucune » : créature fabriquée ; « Inconnue » : jamais révélée." },
-  nature: { header: "Nature", fonction: "Multivalue", description: "Nature du personnage (Humain, Mutant, Mort-vivant, Esprit, Démon, Monstre, Extraterrestre, Robot, Vampire, Poupée, Goule). Orange si une valeur est commune." },
+  nature: { header: "Nature", fonction: "Multivalue", description: "Nature du personnage (Humain, Mutant, Mort-vivant, Esprit, Démon, Monstre, Extraterrestre, Robot, Vampire, Poupée, Goule, Céleste). Orange si une valeur est commune." },
   occupation: { header: "Métier", fonction: "Classique", description: "Domaine du métier ou de l'activité avant l'Entité (Santé, Police, Études, Musique…). « Aucun » si le wiki n'en donne pas." },
   releaseType: { header: "Type de sortie", fonction: "Classique", description: "Jeu de base, Chapitre (tueur + survivant), DLC tueur seul ou DLC survivant seul." },
   speed: { header: "Vitesse", fonction: "ComparaisonChiffre", columnWidth: "small", description: "Vitesse de déplacement de base en m/s (wiki DBD). Survivants : 4.0." },
