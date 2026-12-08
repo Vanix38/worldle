@@ -23,6 +23,12 @@ export const DAILY_SLOTS: Record<string, number> = {
   citation: 4,
   emoji: 5,
   objet: 6,
+  fruit: 7,
+  musique: 8,
+  implant: 9,
+  titan: 10,
+  arene: 11,
+  // Partage le créneau de « fruit » : aucun univers n'a les deux modes (fruit = One Piece ; technique = Naruto, Demon Slayer, MHA, Black Clover).
   technique: 7,
 };
 

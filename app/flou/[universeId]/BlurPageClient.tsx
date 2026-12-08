@@ -7,6 +7,7 @@ import type { GameModes } from "@/types/game-modes";
 import { UniverseDataProvider } from "@/contexts/UniverseDataContext";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { BlurGuessBoard } from "@/components/BlurGuessBoard";
+import type { BossArena } from "@/types/arenas";
 import { getUniverseSkin } from "@/lib/universe-skin";
 
 interface BlurPageClientProps {
@@ -14,9 +15,10 @@ interface BlurPageClientProps {
   universeData: UniverseData;
   imageIds: string[];
   modes?: GameModes | null;
+  arenas?: BossArena[];
 }
 
-export function BlurPageClient({ universeId, universeData, imageIds, modes }: BlurPageClientProps) {
+export function BlurPageClient({ universeId, universeData, imageIds, modes, arenas }: BlurPageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
   const skin = getUniverseSkin(universeId);
 
@@ -56,7 +58,7 @@ export function BlurPageClient({ universeId, universeData, imageIds, modes }: Bl
 
           <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
 
-          <BlurGuessBoard universeId={universeId} imageIds={imageIds} modes={modes} />
+          <BlurGuessBoard universeId={universeId} imageIds={imageIds} modes={modes} arenas={arenas} />
         </div>
       </div>
     </UniverseDataProvider>

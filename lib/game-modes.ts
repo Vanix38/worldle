@@ -4,6 +4,9 @@ import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
 import { getSplashUniverseIds } from "@/lib/splashes-data";
 import { getItemUniverseIds } from "@/lib/items-data";
+import { getImplantUniverseIds } from "@/lib/implants-data";
+import { getTitanUniverseIds } from "@/lib/titans-data";
+import { getArenaUniverseIds } from "@/lib/arenas-data";
 import { getTechniqueUniverseIds } from "@/lib/techniques-data";
 
 /**
@@ -41,6 +44,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/flou/${u.id}`,
         themes: [u.id],
       })),
+  arene: () => {
+    const ids = new Set(getArenaUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "arene",
+        id: u.id,
+        name: u.name,
+        href: `/arene/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   competence: () => {
     const ids = new Set(getAbilityUniverseIds());
     return getUniverses()
@@ -110,6 +125,26 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/emoji/${u.id}`,
         themes: [u.id],
       })),
+  fruit: () =>
+    getUniverses()
+      .filter((u) => u.fruitMode)
+      .map((u) => ({
+        kind: "fruit",
+        id: u.id,
+        name: u.name,
+        href: `/fruit/${u.id}`,
+        themes: [u.id],
+      })),
+  musique: () =>
+    getUniverses()
+      .filter((u) => u.musicMode)
+      .map((u) => ({
+        kind: "musique",
+        id: u.id,
+        name: u.name,
+        href: `/musique/${u.id}`,
+        themes: [u.id],
+      })),
   objet: () => {
     const ids = new Set(getItemUniverseIds());
     return getUniverses()
@@ -119,6 +154,42 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         id: u.id,
         name: u.name,
         href: `/objet/${u.id}`,
+        themes: [u.id],
+      }));
+  },
+  implant: () => {
+    const ids = new Set(getImplantUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "implant",
+        id: u.id,
+        name: u.name,
+        href: `/implant/${u.id}`,
+        themes: [u.id],
+      }));
+  },
+  titan: () => {
+    const ids = new Set(getTitanUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "titan",
+        id: u.id,
+        name: u.name,
+        href: `/titan/${u.id}`,
+        themes: [u.id],
+      }));
+  },
+  arme: () => {
+    const ids = new Set(getItemUniverseIds("arme"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "arme",
+        id: u.id,
+        name: u.name,
+        href: `/arme/${u.id}`,
         themes: [u.id],
       }));
   },
@@ -149,7 +220,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "competence", "technique", "splash", "puzzle", "citation", "emoji", "objet", "grille", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "musique", "fruit", "objet", "arme", "implant", "grille", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
