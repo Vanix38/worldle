@@ -22,7 +22,7 @@ export default async function ImplantPage({ params }: { params: Promise<{ univer
     <ImplantPageClient
       universeId={universeId}
       universeData={universeData}
-      implants={implants.characters}
+      implants={implants}
       modes={getGameModes("implant", universeId)}
     />
   );

@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { FaFlag, FaMicrochip } from "react-icons/fa";
+import { FaFlag, FaLock, FaMicrochip } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
-import { implantImageSrc, type ImplantData } from "@/types/implants";
+import type { ImplantModeData } from "@/types/implants";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
@@ -16,11 +16,6 @@ import { GameModeSuggestions } from "@/components/GameModeSwitch";
 import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
 import { useDailyGame } from "@/hooks/useDailyGame";
 
-/** Nombre de mauvaises réponses avant de voir l'image entière (dézoom progressif). */
-export const IMPLANT_STEPS = 8;
-/** Le nom de l'implant est donné en indice après ce nombre de mauvaises réponses. */
-export const IMPLANT_NAME_AFTER = 3;
-
 const STORAGE_KEY = "worlddle-implant";
 
 interface ImplantGameState {
@@ -30,38 +25,33 @@ interface ImplantGameState {
   gaveUp: boolean;
 }
 
-/** Zoom après `wrong` erreurs : du zoom de départ vers 1 (image entière), en progression géométrique. */
-export function implantZoom(startZoom: number, wrong: number): number {
-  if (wrong >= IMPLANT_STEPS) return 1;
-  return Math.pow(Math.max(1, startZoom), 1 - wrong / IMPLANT_STEPS);
-}
-
-/**
- * Origine du zoom pour que le point (x, y) soit au centre de la vue, sans sortir de l'image :
- * avec scale(z) autour de O, la vue montre [O - O/z, O + (1 - O)/z].
- */
-function zoomOrigin(center: number, zoom: number): number {
-  if (zoom <= 1.001) return 0.5;
-  return Math.min(1, Math.max(0, (center * zoom - 0.5) / (zoom - 1)));
+function fieldText(value: unknown): string {
+  if (Array.isArray(value)) return value.filter((v) => typeof v === "string").join(", ");
+  return typeof value === "string" || typeof value === "number" ? String(value) : "";
 }
 
 interface ImplantGuessBoardProps {
   universeId: string;
-  implants: ImplantData["characters"];
+  implants: ImplantModeData;
   modes?: GameModes | null;
 }
 
-export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessBoardProps) {
+/**
+ * Mode « Implant » : la fiche du charcudoc liste les implants du perso à deviner ; chaque
+ * erreur révèle un indice de plus (rôle, faction...). Chaque proposition montre ses propres
+ * implants, en vert ceux qu'elle a en commun avec la cible.
+ */
+export function ImplantGuessBoard({ universeId, implants: data, modes }: ImplantGuessBoardProps) {
   const { characters } = useUniverseData();
   const { playableCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
-  /** Proportions de l'image (largeur / hauteur), lues au chargement. */
-  const [ratio, setRatio] = useState<number | null>(null);
+  const { implants, hints } = data;
+  const targetSet = useMemo(() => new Set(data.targetIds), [data.targetIds]);
 
   const candidates = useMemo(
-    () => playableCharacters.filter((c) => Boolean(implants[c.id])),
-    [playableCharacters, implants]
+    () => playableCharacters.filter((c) => targetSet.has(c.id)),
+    [playableCharacters, targetSet]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -74,7 +64,7 @@ export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessB
     rankingIds,
     candidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
-    isValid: (s) => Boolean(implants[s.targetId]),
+    isValid: (s) => targetSet.has(s.targetId),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
     getAttempts: (s) => s.guessIds.length,
@@ -84,16 +74,11 @@ export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessB
 
   const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
   const target = state ? byId.get(state.targetId) : undefined;
-  const entry = state ? implants[state.targetId] : undefined;
-  const src = entry ? implantImageSrc(universeId, entry.image) : "";
-  useEffect(() => setRatio(null), [src]);
+  const targetImplants = state ? implants[state.targetId] ?? [] : [];
 
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);
-  const zoom = finished || !entry ? 1 : implantZoom(entry.zoom, wrongCount);
-  const fullAfter = Math.max(0, IMPLANT_STEPS - wrongCount);
-  const showName = finished || wrongCount >= IMPLANT_NAME_AFTER;
-  const nameAfter = IMPLANT_NAME_AFTER - wrongCount;
+  const shownHints = finished ? hints.length : Math.min(hints.length, wrongCount);
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -111,10 +96,10 @@ export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessB
     update({ ...state, gaveUp: true });
   };
 
-  if (!state || !target || !entry) {
+  if (!state || !target) {
     return (
       <p className="py-16 text-center text-gray-400">
-        {stripAccents(hydrated && candidates.length === 0 ? "Aucun implant disponible." : "Chargement…")}
+        {stripAccents(hydrated && candidates.length === 0 ? "Aucun perso disponible." : "Chargement…")}
       </p>
     );
   }
@@ -123,76 +108,75 @@ export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessB
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
-        {stripAccents("À qui appartient cet implant ? Chaque erreur dézoome la photo.")}
+        {stripAccents("Fiche du charcudoc : à qui appartiennent ces implants ? Chaque erreur révèle un indice.")}
       </p>
 
-      <div className="flex w-full max-w-md items-center justify-between gap-2 text-sm text-gray-300">
-        <span>
-          {stripAccents("Essais :")} <strong className="text-white">{state.guessIds.length}</strong>
-        </span>
-        <span className="text-right">
-          {finished
-            ? stripAccents(state.won ? "Trouvé !" : "Réponse révélée")
-            : fullAfter > 0
-              ? stripAccents(`Photo entière dans ${fullAfter} essai${fullAfter > 1 ? "s" : ""}`)
-              : stripAccents("Photo entière")}
-        </span>
-      </div>
-
-      <div
-        className="relative max-w-sm overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-2xl shadow-black/50"
-        // Hauteur limitée à 60 % de l'écran (mobile) : la largeur suit les proportions de l'image.
-        style={{ aspectRatio: String(ratio ?? 3 / 4), width: `min(100%, calc(60vh * ${ratio ?? 3 / 4}))` }}
-        role="img"
-        aria-label={stripAccents(finished ? `${entry.implant}, ${target.name}` : "Implant à deviner")}
+      <section
+        className="w-full max-w-md rounded-2xl border-2 border-white/15 bg-gray-950/80 p-4 shadow-2xl shadow-black/50"
+        aria-label={stripAccents("Fiche du charcudoc")}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          key={src}
-          src={src}
-          alt=""
-          draggable={false}
-          onLoad={(e) => {
-            const img = e.currentTarget;
-            if (img.naturalWidth && img.naturalHeight) setRatio(img.naturalWidth / img.naturalHeight);
-          }}
-          className="absolute inset-0 h-full w-full select-none object-cover transition-[transform,transform-origin] duration-700 ease-out"
-          style={{
-            transform: `scale(${zoom})`,
-            transformOrigin: `${zoomOrigin(entry.x, zoom) * 100}% ${zoomOrigin(entry.y, zoom) * 100}%`,
-          }}
-        />
-        {!finished ? (
-          <div className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40" aria-hidden>
-            <div
-              className="h-full bg-[var(--acc-link,#a99bff)] transition-all duration-700"
-              style={{ width: `${Math.min(100, (wrongCount / IMPLANT_STEPS) * 100)}%` }}
-            />
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--acc-link,#a99bff)]">
+            {stripAccents("Fiche patient")}
+          </h2>
+          <span className="text-xs text-gray-400">
+            {stripAccents("Essais :")} <strong className="text-white">{state.guessIds.length}</strong>
+          </span>
+        </div>
+
+        {finished ? (
+          <div className="mb-4 flex items-center gap-3">
+            <CharacterAvatar character={target} size="lg" />
+            <p className="text-lg text-gray-200">
+              {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
+              <strong className="text-white">{stripAccents(target.name)}</strong>
+            </p>
           </div>
         ) : null}
-      </div>
 
-      <p className="flex items-center gap-2 text-center text-sm text-gray-300">
-        <FaMicrochip className="h-3.5 w-3.5 shrink-0 text-[var(--acc-link,#a99bff)]" aria-hidden />
-        {showName ? (
-          <span>
-            {stripAccents("Implant :")} <strong className="text-white">{stripAccents(entry.implant)}</strong>
-          </span>
-        ) : (
-          <span>
-            {stripAccents(`Nom de l'implant dans ${nameAfter} essai${nameAfter > 1 ? "s" : ""}`)}
-          </span>
-        )}
-      </p>
+        <p className="mb-2 text-xs uppercase tracking-wider text-gray-400">
+          {stripAccents(targetImplants.length > 1 ? `Implants (${targetImplants.length})` : "Implant")}
+        </p>
+        <ul className="mb-4 flex flex-wrap gap-2">
+          {targetImplants.map((name) => (
+            <li
+              key={name}
+              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--acc-link,#a99bff)] bg-white/10 px-3 py-1 text-sm font-medium text-white"
+            >
+              <FaMicrochip className="h-3.5 w-3.5 text-[var(--acc-link,#a99bff)]" aria-hidden />
+              {stripAccents(name)}
+            </li>
+          ))}
+        </ul>
+
+        <dl className="flex flex-col gap-1.5 text-sm">
+          {hints.map((hint, i) => {
+            const shown = i < shownHints;
+            const left = i + 1 - wrongCount;
+            return (
+              <div
+                key={hint.key}
+                className="flex items-baseline justify-between gap-3 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5"
+              >
+                <dt className="shrink-0 text-gray-400">{stripAccents(hint.label)}</dt>
+                <dd className={`text-right ${shown ? "font-semibold text-white" : "text-gray-500"}`}>
+                  {shown ? (
+                    stripAccents(fieldText(target[hint.key]) || "?")
+                  ) : (
+                    <span className="inline-flex items-center gap-1.5">
+                      <FaLock className="h-3 w-3" aria-hidden />
+                      {stripAccents(`dans ${left} essai${left > 1 ? "s" : ""}`)}
+                    </span>
+                  )}
+                </dd>
+              </div>
+            );
+          })}
+        </dl>
+      </section>
 
       {finished ? (
-        <div className="flex w-full max-w-md flex-col items-center gap-3">
-          <p className="text-center text-lg text-gray-200">
-            {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
-            <strong className="text-white">{stripAccents(target.name)}</strong>
-          </p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
-        </div>
+        <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
       ) : (
         <div className="flex w-full max-w-md flex-col items-center gap-3">
           <CharacterSearch
@@ -217,15 +201,39 @@ export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessB
             const c = byId.get(id);
             if (!c) return null;
             const ok = id === state.targetId;
+            const own = implants[id] ?? [];
             return (
               <li
                 key={id}
-                className={`flex items-center gap-3 rounded-xl border px-3 py-2 ${
+                className={`flex flex-col gap-2 rounded-xl border px-3 py-2 ${
                   ok ? "border-emerald-400 bg-emerald-900/50" : "border-red-400/60 bg-red-950/50"
                 }`}
               >
-                <CharacterAvatar character={c} size="sm" />
-                <span className="font-medium text-white">{stripAccents(c.name)}</span>
+                <div className="flex items-center gap-3">
+                  <CharacterAvatar character={c} size="sm" />
+                  <span className="font-medium text-white">{stripAccents(c.name)}</span>
+                </div>
+                {!ok ? (
+                  <div className="flex flex-wrap gap-1.5" aria-label={stripAccents("Ses implants")}>
+                    {own.length === 0 ? (
+                      <span className="text-xs text-gray-400">{stripAccents("Aucun implant connu")}</span>
+                    ) : (
+                      // En vert : implants en commun avec la cible.
+                      own.map((name) => (
+                        <span
+                          key={name}
+                          className={`rounded-full border px-2 py-0.5 text-xs ${
+                            targetImplants.includes(name)
+                              ? "border-emerald-400 bg-emerald-700/60 text-white"
+                              : "border-white/15 bg-black/30 text-gray-400"
+                          }`}
+                        >
+                          {stripAccents(name)}
+                        </span>
+                      ))
+                    )}
+                  </div>
+                ) : null}
               </li>
             );
           })}
@@ -245,7 +253,6 @@ export function ImplantGuessBoard({ universeId, implants, modes }: ImplantGuessB
               `Tu as reconnu ${target.name} en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
             )}
           </p>
-          <p className="text-center text-sm text-gray-300">{stripAccents(entry.implant)}</p>
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />

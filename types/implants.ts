@@ -1,26 +1,39 @@
 /**
- * Mode « Implant » : deviner un personnage à partir d'une photo zoomée sur son implant.
- * Données : data/implants/<universeId>.json. Client-safe.
+ * Mode « Implant » (fiche de charcudoc) : deviner un perso d'après la liste de ses implants,
+ * un indice de plus à chaque erreur. Config : data/implants/<universeId>.json. Client-safe.
  */
-export interface ImplantEntry {
-  /** Nom de l'implant (FR), donné en indice après quelques erreurs. */
-  implant: string;
-  /** Image, relative à public/universes/<universeId>/ (ex. "characters/faraday.webp"). */
-  image: string;
-  /** Centre de l'implant, en fraction de la largeur / hauteur de l'image. */
-  x: number;
-  y: number;
-  /** Zoom de départ (4 = on voit 1/4 de la largeur et de la hauteur). */
-  zoom: number;
+export interface ImplantConfig {
+  description?: string;
+  /** Champ du perso qui liste ses implants (valeurs séparées par « , »). */
+  field: string;
+  /** Valeurs qui ne comptent pas comme implant (« Aucun »...). */
+  exclude?: string[];
+  /**
+   * Un perso avec un seul implant n'est gardé que si cet implant seul est porté par au plus
+   * ce nombre de persos (sinon sa fiche ne dit presque rien : « Cyberdeck » seul...).
+   */
+  maxSharedSingle?: number;
+  /** Champs révélés un par un à chaque erreur, dans l'ordre. */
+  hints: string[];
 }
 
-export interface ImplantData {
-  source?: string;
-  /** Une photo d'implant par id de perso. */
-  characters: Record<string, ImplantEntry>;
+export interface ImplantHint {
+  key: string;
+  label: string;
 }
 
-export function implantImageSrc(universeId: string, image: string): string {
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
-  return `${basePath}/universes/${universeId}/${image}`.replace(/^\/+/, "/");
+/** Données du mode passées à la page (calculées côté serveur). */
+export interface ImplantModeData {
+  /** Implants de chaque perso qui en a (pour comparer les propositions). */
+  implants: Record<string, string[]>;
+  /** Persos qui peuvent être à deviner (fiche assez parlante). */
+  targetIds: string[];
+  hints: ImplantHint[];
+}
+
+export function splitImplants(value: unknown, exclude: string[] = []): string[] {
+  const raw = Array.isArray(value) ? value : typeof value === "string" ? value.split(",") : [];
+  return raw
+    .map((v) => (typeof v === "string" ? v.trim() : ""))
+    .filter((v) => v && !exclude.includes(v));
 }

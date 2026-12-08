@@ -4,7 +4,7 @@ import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
 import type { UniverseData } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
-import type { ImplantData } from "@/types/implants";
+import type { ImplantModeData } from "@/types/implants";
 import { UniverseDataProvider } from "@/contexts/UniverseDataContext";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { ImplantGuessBoard } from "@/components/ImplantGuessBoard";
@@ -13,7 +13,7 @@ import { getUniverseSkin } from "@/lib/universe-skin";
 interface ImplantPageClientProps {
   universeId: string;
   universeData: UniverseData;
-  implants: ImplantData["characters"];
+  implants: ImplantModeData;
   modes?: GameModes | null;
 }
 
