@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaEye, FaQuoteLeft, FaShieldAlt, FaUserAlt } from "react-icons/fa";
+import { FaEye, FaMagic, FaQuoteLeft, FaShieldAlt, FaUserAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -13,6 +13,7 @@ const GAME_MODE_KINDS: Record<
 > = {
   dle: { label: "Personnages", icon: FaUserAlt, suggestion: (n) => `Deviner les personnages de ${n}` },
   flou: { label: "Photo floutée", icon: FaEye, suggestion: (n) => `Photo floutée ${n}` },
+  competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}` },
   citation: { label: "Citation", icon: FaQuoteLeft, suggestion: (n) => `Citation ${n}` },
   logo: { label: "Logos", icon: FaShieldAlt, suggestion: (n) => `Logo Quiz ${n}` },
 };
