@@ -37,7 +37,9 @@ function ModeIcon({ kind }: { kind: GameModeLink["kind"] }) {
 }
 
 /**
- * Onglets entre les modes de jeu d'un même thème (dle personnages <-> Logo Quiz).
+ * Boutons ronds (icône seule) entre les modes de jeu d'un même thème.
+ * Le nom du mode s'affiche en bulle au survol / focus clavier ; le nom du mode
+ * actif est écrit sous la rangée (utile sur mobile, sans survol).
  * N'affiche rien quand aucun autre mode n'existe.
  */
 export function GameModeSwitch({ modes, className }: { modes?: GameModes | null; className?: string }) {
@@ -45,36 +47,51 @@ export function GameModeSwitch({ modes, className }: { modes?: GameModes | null;
   const ordered = [modes.current, ...modes.others].sort(
     (a, b) => KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind)
   );
+  const currentLabel = stripAccents(modeLabel(modes.current, modes));
   return (
-    <nav aria-label={stripAccents("Modes de jeu")} className={`flex justify-center ${className ?? ""}`}>
-      <ul className="inline-flex max-w-full flex-wrap justify-center gap-1 rounded-full border border-white/10 bg-gray-950/70 p-1 shadow-lg shadow-black/30 backdrop-blur">
+    <nav
+      aria-label={stripAccents("Modes de jeu")}
+      className={`flex flex-col items-center gap-1.5 ${className ?? ""}`}
+    >
+      <ul className="flex max-w-full flex-wrap justify-center gap-2 sm:gap-2.5">
         {ordered.map((link) => {
           const isCurrent = link.kind === modes.current.kind && link.id === modes.current.id;
           const label = stripAccents(modeLabel(link, modes));
+          const Icon = GAME_MODE_KINDS[link.kind].icon;
+          const circle =
+            "flex h-11 w-11 items-center justify-center rounded-full border transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-950";
           return (
-            <li key={`${link.kind}:${link.id}`}>
+            <li key={`${link.kind}:${link.id}`} className="group relative">
               {isCurrent ? (
                 <span
                   aria-current="page"
-                  className="wd-btn-primary inline-flex min-h-[2.25rem] items-center gap-1.5 rounded-full px-4 text-sm font-semibold"
+                  aria-label={label}
+                  className={`wd-btn-primary ${circle} border-transparent shadow-lg shadow-black/40`}
                 >
-                  <ModeIcon kind={link.kind} />
-                  {label}
+                  <Icon className="h-[1.1rem] w-[1.1rem]" aria-hidden />
                 </span>
               ) : (
                 <Link
                   href={link.href}
-                  title={stripAccents(GAME_MODE_KINDS[link.kind].suggestion(link.name))}
-                  className="inline-flex min-h-[2.25rem] items-center gap-1.5 rounded-full px-4 text-sm font-medium text-gray-300 transition hover:bg-white/10 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500"
+                  aria-label={label}
+                  className={`${circle} border-white/15 bg-gray-950/75 text-gray-300 shadow-md shadow-black/30 backdrop-blur hover:-translate-y-0.5 hover:border-white/40 hover:bg-gray-800/90 hover:text-white`}
                 >
-                  <ModeIcon kind={link.kind} />
-                  {label}
+                  <Icon className="h-[1.1rem] w-[1.1rem]" aria-hidden />
                 </Link>
               )}
+              <span
+                role="tooltip"
+                className="pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 -translate-x-1/2 translate-y-1 whitespace-nowrap rounded-md border border-white/10 bg-gray-950/95 px-2.5 py-1 text-xs font-semibold text-white opacity-0 shadow-lg shadow-black/50 transition duration-150 group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100"
+              >
+                {label}
+              </span>
             </li>
           );
         })}
       </ul>
+      <p className="text-xs font-semibold uppercase tracking-[0.08em] text-gray-300" aria-hidden>
+        {currentLabel}
+      </p>
     </nav>
   );
 }
