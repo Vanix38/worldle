@@ -1999,6 +1999,184 @@ body {
   background: transparent;
 }
 
+/* ---------- Elden Ring : or de la Grâce, cadres ciselés, cases taillées en octogone ---------- */
+[data-skin="er"] {
+  --acc: #d4b45f;
+  --acc-ink: #14110a;
+  --acc-soft: rgba(212, 180, 95, 0.14);
+  --acc-link: #f1e2b0;
+  --er-gold: #c9a95a;
+  --er-pale: #efe0ae;
+  --er-cut: 9px;
+}
+[data-skin="er"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 420px at 50% -6%, rgba(255, 214, 120, 0.22), transparent 70%),
+    radial-gradient(160px 700px at 50% 0%, rgba(255, 220, 140, 0.08), transparent 75%),
+    radial-gradient(900px 420px at 50% 115%, rgba(70, 60, 30, 0.35), transparent 70%),
+    linear-gradient(180deg, #17150f, #0c0b08 60%, #080705);
+}
+[data-skin="er"] .wd-title,
+[data-skin="er"] .wd-modal-title {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--er-pale);
+}
+[data-skin="er"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  background: linear-gradient(180deg, #fff6d6 0%, #e3c77a 45%, #9b7a35 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 14px rgba(255, 205, 110, 0.35)) drop-shadow(0 2px 0 #000);
+}
+[data-skin="er"] .wd-panel {
+  border-radius: 0;
+  border: 1px solid rgba(201, 169, 90, 0.55);
+  background:
+    linear-gradient(var(--er-gold), var(--er-gold)) top left / 18px 1px no-repeat,
+    linear-gradient(var(--er-gold), var(--er-gold)) top left / 1px 18px no-repeat,
+    linear-gradient(var(--er-gold), var(--er-gold)) bottom right / 18px 1px no-repeat,
+    linear-gradient(var(--er-gold), var(--er-gold)) bottom right / 1px 18px no-repeat,
+    linear-gradient(180deg, rgba(28, 25, 18, 0.94), rgba(14, 13, 10, 0.95));
+  outline: 1px solid rgba(201, 169, 90, 0.18);
+  outline-offset: 4px;
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+}
+/* Cases taillées : coins coupés en biseau, filet d'or intérieur et losange de Grâce en bas. */
+[data-skin="er"] .wd-cell {
+  border-radius: 0;
+  border-width: 1.5px;
+  clip-path: polygon(
+    var(--er-cut) 0, calc(100% - var(--er-cut)) 0, 100% var(--er-cut), 100% calc(100% - var(--er-cut)),
+    calc(100% - var(--er-cut)) 100%, var(--er-cut) 100%, 0 calc(100% - var(--er-cut)), 0 var(--er-cut)
+  );
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.35), inset 0 0 0 4px rgba(239, 224, 174, 0.12);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+[data-skin="er"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  transform: translateX(-50%) rotate(45deg);
+  background: rgba(239, 224, 174, 0.45);
+  box-shadow: 0 0 6px rgba(255, 210, 120, 0.6);
+}
+[data-skin="er"] .wd-ok {
+  box-shadow: inset 0 0 18px rgba(255, 214, 120, 0.25), inset 0 0 0 4px rgba(239, 224, 174, 0.16);
+}
+[data-skin="er"] .wd-th {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: #d9c68f;
+}
+[data-skin="er"] .wd-av {
+  border: 1.5px solid var(--er-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #0c0b08, 0 0 12px rgba(255, 205, 110, 0.45);
+}
+[data-skin="er"] .wd-hint,
+[data-skin="er"] .wd-hint-reveal {
+  border-radius: 0;
+  border-color: rgba(201, 169, 90, 0.45);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 600;
+}
+[data-skin="er"] .wd-hint[data-state="available"],
+[data-skin="er"] .wd-hint[data-state="open"] {
+  box-shadow: 0 0 14px rgba(255, 205, 110, 0.25);
+}
+[data-skin="er"] .wd-srch {
+  border: 1px solid rgba(201, 169, 90, 0.6);
+  border-radius: 0;
+  background: linear-gradient(180deg, #1c1912, #110f0b);
+  box-shadow: inset 0 0 0 3px #110f0b, inset 0 0 0 4px rgba(201, 169, 90, 0.18);
+}
+[data-skin="er"] .wd-srch:focus-within {
+  border-color: var(--er-pale);
+  box-shadow: inset 0 0 0 3px #110f0b, inset 0 0 0 4px rgba(239, 224, 174, 0.3), 0 0 22px rgba(255, 205, 110, 0.3);
+}
+[data-skin="er"] .wd-srch input {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+[data-skin="er"] .wd-srch input::placeholder {
+  color: #a39472;
+  font-style: italic;
+}
+[data-skin="er"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: #ffe3a0;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(255, 205, 110, 0.9);
+}
+[data-skin="er"] .wd-sug-box {
+  border: 1px solid rgba(201, 169, 90, 0.45);
+  border-radius: 0;
+  background: #14120d;
+}
+[data-skin="er"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 2px 0 0 var(--er-gold);
+  background: rgba(212, 180, 95, 0.08);
+}
+[data-skin="er"] .wd-modal {
+  border: 1px solid rgba(201, 169, 90, 0.7);
+  border-radius: 0;
+  outline: 1px solid rgba(201, 169, 90, 0.25);
+  outline-offset: -6px;
+  background: radial-gradient(500px 220px at 50% 0%, rgba(255, 214, 120, 0.12), transparent 70%), linear-gradient(180deg, #1c1912, #0e0d0a);
+}
+[data-skin="er"] .wd-modal-icon {
+  border: 1px solid var(--er-gold);
+  border-radius: 50%;
+  background: #1c1912;
+  color: #ffe3a0;
+  box-shadow: 0 0 16px rgba(255, 205, 110, 0.45);
+}
+[data-skin="er"] .wd-reveal {
+  border: 1.5px solid var(--er-gold);
+  border-radius: 0;
+  box-shadow: 0 0 0 5px #0c0b08, 0 0 0 6px rgba(201, 169, 90, 0.4), 0 0 30px rgba(255, 205, 110, 0.3);
+}
+[data-skin="er"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+[data-skin="er"] .wd-btn {
+  border: 1px solid rgba(201, 169, 90, 0.7);
+  border-radius: 0;
+  background: linear-gradient(180deg, #2a2416, #17140d);
+  color: var(--er-pale);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  font-size: 1.05em;
+  letter-spacing: 0.1em;
+}
+[data-skin="er"] .wd-btn:hover {
+  border-color: var(--er-pale);
+  background: linear-gradient(180deg, #3a311c, #211c11);
+  box-shadow: 0 0 16px rgba(255, 205, 110, 0.3);
+}
+[data-skin="er"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
 /* ---------- Mobile ---------- */
 /* Les barres avec marges latérales (rouleaux, biseau) ne doivent pas déborder. */
 [data-skin="op"] .wd-search-wrap,
