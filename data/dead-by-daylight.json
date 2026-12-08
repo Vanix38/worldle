@@ -30,7 +30,7 @@
     "nature": {
       "header": "Nature",
       "fonction": "Multivalue",
-      "description": "Nature du personnage (Humain, Mutant, Mort-vivant, Esprit, Démon, Monstre, Extraterrestre, Robot, Vampire, Poupée, Goule). Orange si une valeur est commune."
+      "description": "Nature du personnage (Humain, Mutant, Mort-vivant, Esprit, Démon, Monstre, Extraterrestre, Robot, Vampire, Poupée, Goule, Céleste). Orange si une valeur est commune."
     },
     "occupation": {
       "header": "Métier",
@@ -84,28 +84,28 @@
       "header": "Indice 1",
       "fonction": "Indice",
       "hint": {
-        "prompt": "Rôle (survivant / tueur)",
-        "icon": "FaUserSecret"
+        "prompt": "Un de ses talents",
+        "icon": "FaStar"
       },
-      "description": "Indice sur le type de rôle (survivant / tueur), débloqué après plusieurs tentatives."
+      "description": "Un talent unique du personnage (nom français du jeu)."
     },
     "hint2": {
       "header": "Indice 2",
       "fonction": "Indice",
       "hint": {
-        "prompt": "Licence d'origine",
-        "icon": "FaCopyright"
+        "prompt": "Son pouvoir (tueur) ou un autre talent (survivant)",
+        "icon": "FaMagic"
       },
-      "description": "Indice sur la licence d'origine, débloqué après plusieurs tentatives."
+      "description": "Tueur : nom du pouvoir. Survivant : un 2e talent unique."
     },
     "hint3": {
       "header": "Indice 3",
       "fonction": "Indice",
       "hint": {
-        "prompt": "Date de sortie (piste)",
-        "icon": "FaCalendarAlt"
+        "prompt": "Chapitre / DLC",
+        "icon": "FaBookOpen"
       },
-      "description": "Indice sur la date de sortie, débloqué après plusieurs tentatives."
+      "description": "Chapitre ou DLC de sortie (« Jeu de base » pour les persos de 2016)."
     }
   },
   "characters": [
@@ -128,9 +128,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Lien",
+      "hint2": "Meneur",
+      "hint3": "Jeu de base"
     },
     {
       "id": "meg-thomas",
@@ -151,9 +151,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Rapide et Silencieux",
+      "hint2": "Adrénaline",
+      "hint3": "Jeu de base"
     },
     {
       "id": "claudette-morel",
@@ -174,9 +174,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Empathie",
+      "hint2": "Auto-Traitement",
+      "hint3": "Jeu de base"
     },
     {
       "id": "jake-park",
@@ -197,9 +197,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Volonté de Fer",
+      "hint2": "Saboteur",
+      "hint3": "Jeu de base"
     },
     {
       "id": "nea-karlsson",
@@ -220,9 +220,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Évasion Urbaine",
+      "hint2": "Débrouillardise",
+      "hint3": "The Last Breath"
     },
     {
       "id": "laurie-strode",
@@ -243,9 +243,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Coup Décisif",
+      "hint2": "Objet d'Obsession",
+      "hint3": "Halloween"
     },
     {
       "id": "ace-visconti",
@@ -266,9 +266,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Atout dans la Manche",
+      "hint2": "Le Cœur sur la Main",
+      "hint3": "Of Flesh and Mud"
     },
     {
       "id": "william-bill-overbeck",
@@ -291,9 +291,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Abandonné",
+      "hint2": "Indéfectible",
+      "hint3": "Left Behind"
     },
     {
       "id": "feng-min",
@@ -314,9 +314,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Technicien",
+      "hint2": "Vigilant",
+      "hint3": "Spark of Madness"
     },
     {
       "id": "david-king",
@@ -337,9 +337,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Même Pas Mal",
+      "hint2": "Dur à Cuire",
+      "hint3": "A Lullaby for the Dark"
     },
     {
       "id": "quentin-smith",
@@ -360,9 +360,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Pharmacie",
+      "hint2": "Veillée",
+      "hint3": "A Nightmare on Elm Street"
     },
     {
       "id": "david-tapp",
@@ -385,9 +385,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Ténacité",
+      "hint2": "En Planque",
+      "hint3": "Saw"
     },
     {
       "id": "kate-denson",
@@ -408,9 +408,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Danse Avec Moi",
+      "hint2": "Effusion",
+      "hint3": "Curtain Call"
     },
     {
       "id": "adam-francis",
@@ -431,9 +431,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Diversion",
+      "hint2": "Autodidacte",
+      "hint3": "Shattered Bloodline"
     },
     {
       "id": "jeff-johansen",
@@ -454,9 +454,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Distorsion",
+      "hint2": "Suivi des Soins",
+      "hint3": "Darkness Among Us"
     },
     {
       "id": "jane-romero",
@@ -477,9 +477,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "De Front",
+      "hint2": "Solidarité",
+      "hint3": "Demise of the Faithful"
     },
     {
       "id": "ash-williams",
@@ -502,9 +502,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Accrochez-Vous",
+      "hint2": "Force de Caractère",
+      "hint3": "Ash vs Evil Dead"
     },
     {
       "id": "nancy-wheeler",
@@ -525,9 +525,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Force Intérieure",
+      "hint2": "Mieux Ensemble",
+      "hint3": "Stranger Things"
     },
     {
       "id": "steve-harrington",
@@ -548,9 +548,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Baby-Sitter",
+      "hint2": "Second Souffle",
+      "hint3": "Stranger Things"
     },
     {
       "id": "yui-kimura",
@@ -571,9 +571,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Coup de Chance",
+      "hint2": "Par Tous les Moyens",
+      "hint3": "Cursed Legacy"
     },
     {
       "id": "zarina-kassir",
@@ -594,9 +594,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Pour le Peuple",
+      "hint2": "Leurre",
+      "hint3": "Chains of Hate"
     },
     {
       "id": "cheryl-mason",
@@ -619,9 +619,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Pacte de Sang",
+      "hint2": "Alliance Refoulée",
+      "hint3": "Silent Hill"
     },
     {
       "id": "felix-richter",
@@ -642,9 +642,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Visionnaire",
+      "hint2": "Conçu pour Durer",
+      "hint3": "Descend Beyond"
     },
     {
       "id": "elodie-rakoto",
@@ -665,9 +665,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Bras de Fer",
+      "hint2": "Estimation",
+      "hint3": "A Binding of Kin"
     },
     {
       "id": "yun-jin-lee",
@@ -688,9 +688,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Voie Rapide",
+      "hint2": "Instinct de Survie",
+      "hint3": "All-Kill"
     },
     {
       "id": "jill-valentine",
@@ -711,9 +711,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Mine Explosive",
+      "hint2": "Contre-Force",
+      "hint3": "Resident Evil"
     },
     {
       "id": "leon-s-kennedy",
@@ -736,9 +736,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Grenade Aveuglante",
+      "hint2": "Serrer les Dents",
+      "hint3": "Resident Evil"
     },
     {
       "id": "mikaela-reid",
@@ -759,9 +759,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Clairvoyance",
+      "hint2": "Bénédiction : Cercle de Soins",
+      "hint3": "Hour of the Witch"
     },
     {
       "id": "jonah-vasquez",
@@ -782,9 +782,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Surmonter",
+      "hint2": "Bénédiction : Exponentiel",
+      "hint3": "Portrait of a Murder"
     },
     {
       "id": "yoichi-asakawa",
@@ -805,9 +805,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Conseils Parentaux",
+      "hint2": "Connexion Empathique",
+      "hint3": "Sadako Rising"
     },
     {
       "id": "haddie-kaur",
@@ -828,9 +828,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Concentration Intérieure",
+      "hint2": "Excès de Zèle",
+      "hint3": "Roots of Dread"
     },
     {
       "id": "ada-wong",
@@ -851,9 +851,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Profil Bas",
+      "hint2": "Micro Caché",
+      "hint3": "Resident Evil: Project W"
     },
     {
       "id": "rebecca-chambers",
@@ -874,9 +874,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Hyperconcentration",
+      "hint2": "Mieux que Neuf",
+      "hint3": "Resident Evil: Project W"
     },
     {
       "id": "vittorio-toscano",
@@ -897,9 +897,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Énergie Potentielle",
+      "hint2": "Gambit Prompt",
+      "hint3": "Forged in Fog"
     },
     {
       "id": "thalita-lyra",
@@ -920,9 +920,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Compétition Amicale",
+      "hint2": "Hors de Contrôle",
+      "hint3": "Tools of Torment"
     },
     {
       "id": "renato-lyra",
@@ -943,9 +943,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Coup de Collier",
+      "hint2": "Joueur Arrière",
+      "hint3": "Tools of Torment"
     },
     {
       "id": "gabriel-soma",
@@ -966,9 +966,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Récupérateur",
+      "hint2": "Fait Pour Ça",
+      "hint3": "End Transmission"
     },
     {
       "id": "nicolas-cage",
@@ -989,9 +989,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Dramaturgie",
+      "hint2": "Partenaire de Scène",
+      "hint3": "Nicolas Cage"
     },
     {
       "id": "ellen-ripley",
@@ -1014,9 +1014,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Bonne Étoile",
+      "hint2": "À Pas de Chat",
+      "hint3": "Alien"
     },
     {
       "id": "alan-wake",
@@ -1037,9 +1037,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Champion de la Lumière",
+      "hint2": "Échéance",
+      "hint3": "Alan Wake"
     },
     {
       "id": "sable-ward",
@@ -1060,9 +1060,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "L'Ombre Fait la Force",
+      "hint2": "Malice",
+      "hint3": "All Things Wicked"
     },
     {
       "id": "la-troupe",
@@ -1086,9 +1086,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Inspiration Bardique",
+      "hint2": "Illusion du Miroir",
+      "hint3": "Dungeons & Dragons"
     },
     {
       "id": "lara-croft",
@@ -1109,9 +1109,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Finesse",
+      "hint2": "Endurcie",
+      "hint3": "Tomb Raider"
     },
     {
       "id": "trevor-belmont",
@@ -1132,9 +1132,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Exultation",
+      "hint2": "Moment de Gloire",
+      "hint3": "Castlevania"
     },
     {
       "id": "taurie-cain",
@@ -1155,9 +1155,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Endosse le Fardeau",
+      "hint2": "Rupture Nette",
+      "hint3": "Doomed Course"
     },
     {
       "id": "orela-rose",
@@ -1178,9 +1178,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Ne Pas Nuire",
+      "hint2": "Réaction Rapide",
+      "hint3": "Steady Pulse"
     },
     {
       "id": "rick-grimes",
@@ -1201,9 +1201,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Viens Me Chercher !",
+      "hint2": "Ingéniosité Apocalyptique",
+      "hint3": "The Walking Dead"
     },
     {
       "id": "michonne-grimes",
@@ -1226,9 +1226,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Conviction",
+      "hint2": "Baroud d'Honneur",
+      "hint3": "The Walking Dead"
     },
     {
       "id": "vee-boonyasak",
@@ -1249,9 +1249,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Vie sur la Route",
+      "hint2": "Un-Deux-Trois-Quatre !",
+      "hint3": "Sinister Grace"
     },
     {
       "id": "dustin-henderson",
@@ -1272,9 +1272,9 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Changement de Plan",
+      "hint2": "Bada Bada Boum",
+      "hint3": "Stranger Things Chapitre 2"
     },
     {
       "id": "onze",
@@ -1299,9 +1299,103 @@
       "height": "Survivant",
       "weapon": "Aucune",
       "powerType": [],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Nous Te Voyons",
+      "hint2": "Perception Extrasensorielle",
+      "hint3": "Stranger Things Chapitre 2"
+    },
+    {
+      "id": "kwon-tae-young",
+      "name": "Kwon Tae-young",
+      "aliases": [
+        "Tae-young"
+      ],
+      "gender": "Homme",
+      "role": "Survivant",
+      "license": "Personnage Original",
+      "releaseDate": "17 mars 2026",
+      "nationality": "Corée du Sud",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Ingénierie",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
+      "hint1": "État de Flux",
+      "hint2": "Cinq Coups d'Avance",
+      "hint3": "All-Kill: Comeback"
+    },
+    {
+      "id": "shane-wiigwaas",
+      "name": "Shane Wiigwaas",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Survivant",
+      "license": "Personnage Original",
+      "releaseDate": "25 juin 2026",
+      "nationality": "Canada",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Justice",
+      "releaseType": "DLC survivant seul",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
+      "hint1": "Contre-Interrogatoire",
+      "hint2": "Coup de Main",
+      "hint3": "The Life Road"
+    },
+    {
+      "id": "aurora-stardotter",
+      "name": "Aurora Stardotter",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Survivant",
+      "license": "Personnage Original",
+      "releaseDate": "25 août 2026",
+      "nationality": "Autre monde",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
+      "hint1": "Bénédiction : Inébranlable",
+      "hint2": "Cri du Salut",
+      "hint3": "Chorus of Sin"
+    },
+    {
+      "id": "sienna-shaw",
+      "name": "Sienna Shaw",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Survivant",
+      "license": "Terrifier",
+      "releaseDate": "24 novembre 2026",
+      "nationality": "États-Unis",
+      "nature": [
+        "Humain"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.0",
+      "terrorRadius": "Aucun",
+      "height": "Survivant",
+      "weapon": "Aucune",
+      "powerType": [],
+      "hint1": "Rage de la Valkyrie",
+      "hint2": "Traumatisme Partagé",
+      "hint3": "Terrifier"
     },
     {
       "id": "le-piegeur",
@@ -1327,9 +1421,9 @@
       "powerType": [
         "Piège"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Agitation",
+      "hint2": "Pièges à Ours",
+      "hint3": "Jeu de base"
     },
     {
       "id": "le-spectre",
@@ -1356,9 +1450,9 @@
         "Furtivité",
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Limier",
+      "hint2": "Cloche des Lamentations",
+      "hint3": "Jeu de base"
     },
     {
       "id": "le-montagnard",
@@ -1384,9 +1478,9 @@
       "powerType": [
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Tenace",
+      "hint2": "Tronçonneuse",
+      "hint3": "Jeu de base"
     },
     {
       "id": "l-infirmiere",
@@ -1412,9 +1506,9 @@
       "powerType": [
         "Téléportation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Stridor",
+      "hint2": "Dernier Souffle de Spencer",
+      "hint3": "The Last Breath"
     },
     {
       "id": "la-silhouette",
@@ -1440,9 +1534,9 @@
       "powerType": [
         "Furtivité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Jouer avec la Nourriture",
+      "hint2": "Mal Intérieur",
+      "hint3": "Halloween"
     },
     {
       "id": "la-harpie",
@@ -1469,9 +1563,9 @@
         "Piège",
         "Téléportation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Sort : Le Troisième Sceau",
+      "hint2": "Catalyseur Noirci",
+      "hint3": "Of Flesh and Mud"
     },
     {
       "id": "le-docteur",
@@ -1498,9 +1592,9 @@
         "Effet de statut",
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Surcharge",
+      "hint2": "Étincelle de Carter",
+      "hint3": "Spark of Madness"
     },
     {
       "id": "la-chasseuse",
@@ -1526,9 +1620,9 @@
       "powerType": [
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Instinct Territorial",
+      "hint2": "Hachettes de Chasse",
+      "hint3": "A Lullaby for the Dark"
     },
     {
       "id": "le-cannibale",
@@ -1555,9 +1649,9 @@
       "powerType": [
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Chili et Barbecue",
+      "hint2": "Tronçonneuse de Beauf",
+      "hint3": "Leatherface"
     },
     {
       "id": "le-cauchemar",
@@ -1585,9 +1679,9 @@
         "Téléportation",
         "Piège"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Souviens-Toi de Moi",
+      "hint2": "Démon des Rêves",
+      "hint3": "A Nightmare on Elm Street"
     },
     {
       "id": "le-cochon",
@@ -1614,14 +1708,15 @@
         "Piège",
         "Furtivité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Fais ton Choix",
+      "hint2": "Baptême de Jigsaw",
+      "hint3": "Saw"
     },
     {
       "id": "le-clown",
       "name": "Le Clown",
       "aliases": [
+        "Kenneth Chase",
         "Jeffrey Hawk",
         "The Clown"
       ],
@@ -1643,9 +1738,9 @@
         "Distance",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Coulrophobie",
+      "hint2": "Tonique Afterpiece",
+      "hint3": "Curtain Call"
     },
     {
       "id": "l-esprit",
@@ -1672,9 +1767,9 @@
         "Furtivité",
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Rancœur",
+      "hint2": "Hantise de Yamaoka",
+      "hint3": "Shattered Bloodline"
     },
     {
       "id": "la-legion",
@@ -1704,9 +1799,9 @@
         "Mobilité",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Discordance",
+      "hint2": "Frénésie Animale",
+      "hint3": "Darkness Among Us"
     },
     {
       "id": "l-epidemie",
@@ -1733,9 +1828,9 @@
         "Distance",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Peur Contagieuse",
+      "hint2": "Purge d'Infamie",
+      "hint3": "Demise of the Faithful"
     },
     {
       "id": "ghostface",
@@ -1761,9 +1856,9 @@
       "powerType": [
         "Furtivité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Je Vous Écoute",
+      "hint2": "Linceul Nocturne",
+      "hint3": "Ghost Face"
     },
     {
       "id": "le-demogorgon",
@@ -1789,9 +1884,9 @@
         "Téléportation",
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Surtension",
+      "hint2": "Né de l'Abîme",
+      "hint3": "Stranger Things"
     },
     {
       "id": "l-oni",
@@ -1817,9 +1912,9 @@
       "powerType": [
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Tactiques de Zanshin",
+      "hint2": "Colère de Yamaoka",
+      "hint3": "Cursed Legacy"
     },
     {
       "id": "le-lance-mort",
@@ -1845,9 +1940,9 @@
       "powerType": [
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Dispositif de l'Homme Mort",
+      "hint2": "L'Expiateur",
+      "hint3": "Chains of Hate"
     },
     {
       "id": "le-bourreau",
@@ -1874,9 +1969,9 @@
         "Distance",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Pénitence Forcée",
+      "hint2": "Rites du Jugement",
+      "hint3": "Silent Hill"
     },
     {
       "id": "le-fleau",
@@ -1903,9 +1998,9 @@
       "powerType": [
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Prise du Dragon",
+      "hint2": "Corruption du Fléau",
+      "hint3": "Descend Beyond"
     },
     {
       "id": "les-jumeaux",
@@ -1933,9 +2028,9 @@
       "powerType": [
         "Invocation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Oppression",
+      "hint2": "Lien du Sang",
+      "hint3": "A Binding of Kin"
     },
     {
       "id": "le-farceur",
@@ -1961,9 +2056,9 @@
       "powerType": [
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Aucune Issue",
+      "hint2": "Succès Fou",
+      "hint3": "All-Kill"
     },
     {
       "id": "le-nemesis",
@@ -1991,9 +2086,9 @@
         "Effet de statut",
         "Invocation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Éruption",
+      "hint2": "Virus-T",
+      "hint3": "Resident Evil"
     },
     {
       "id": "le-cenobite",
@@ -2021,9 +2116,9 @@
         "Distance",
         "Téléportation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Impasse",
+      "hint2": "Invocations Douloureuses",
+      "hint3": "Hellraiser"
     },
     {
       "id": "l-artiste",
@@ -2051,9 +2146,9 @@
         "Distance",
         "Invocation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Sombre Étreinte",
+      "hint2": "Oiseaux de Souffrance",
+      "hint3": "Portrait of a Murder"
     },
     {
       "id": "l-onryo",
@@ -2081,9 +2176,9 @@
         "Furtivité",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Appel de la Mer",
+      "hint2": "Déluge de Peur",
+      "hint3": "Sadako Rising"
     },
     {
       "id": "le-dragage",
@@ -2108,9 +2203,9 @@
       "powerType": [
         "Téléportation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Dissolution",
+      "hint2": "Règne des Ténèbres",
+      "hint3": "Roots of Dread"
     },
     {
       "id": "le-mastermind",
@@ -2138,9 +2233,9 @@
         "Mobilité",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Terminus",
+      "hint2": "Bond Virulent",
+      "hint3": "Resident Evil: Project W"
     },
     {
       "id": "le-chevalier",
@@ -2166,9 +2261,9 @@
       "powerType": [
         "Invocation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Hubris",
+      "hint2": "Guardia Compagnia",
+      "hint3": "Forged in Fog"
     },
     {
       "id": "la-marchande-de-cranes",
@@ -2195,9 +2290,9 @@
         "Piège",
         "Invocation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Effet de Levier",
+      "hint2": "Yeux dans le Ciel",
+      "hint3": "Tools of Torment"
     },
     {
       "id": "la-singularite",
@@ -2223,9 +2318,9 @@
         "Téléportation",
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Apprentissage Automatique",
+      "hint2": "Instanciation Quantique",
+      "hint3": "End Transmission"
     },
     {
       "id": "le-xenomorphe",
@@ -2251,9 +2346,9 @@
         "Mobilité",
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Arme Ultime",
+      "hint2": "Poursuite Cachée",
+      "hint3": "Alien"
     },
     {
       "id": "le-brave-gars",
@@ -2281,9 +2376,9 @@
         "Furtivité",
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Piles Incluses",
+      "hint2": "Fini de Jouer",
+      "hint3": "Chucky"
     },
     {
       "id": "l-inconnu",
@@ -2310,9 +2405,9 @@
         "Téléportation",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Inexorable",
+      "hint2": "VIX",
+      "hint3": "All Things Wicked"
     },
     {
       "id": "la-liche",
@@ -2339,9 +2434,9 @@
         "Distance",
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Lien avec la Trame",
+      "hint2": "Viles Ténèbres",
+      "hint3": "Dungeons & Dragons"
     },
     {
       "id": "le-seigneur-des-tenebres",
@@ -2369,9 +2464,9 @@
         "Mobilité",
         "Téléportation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Domination",
+      "hint2": "Transformation Vampirique",
+      "hint3": "Castlevania"
     },
     {
       "id": "la-maitresse-des-molosses",
@@ -2396,9 +2491,9 @@
       "powerType": [
         "Invocation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Pas de Quartier",
+      "hint2": "Fumet du Sang",
+      "hint3": "Doomed Course"
     },
     {
       "id": "la-goule",
@@ -2425,9 +2520,9 @@
       "powerType": [
         "Mobilité"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Personne N'est Libre",
+      "hint2": "Œil de la Terreur",
+      "hint3": "Tokyo Ghoul"
     },
     {
       "id": "l-animatronique",
@@ -2456,9 +2551,9 @@
         "Téléportation",
         "Distance"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "On Embauche",
+      "hint2": "Frousse de Fazbear",
+      "hint3": "Five Nights at Freddy's"
     },
     {
       "id": "le-krasue",
@@ -2484,9 +2579,9 @@
         "Mobilité",
         "Effet de statut"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Vorace",
+      "hint2": "Chair Décorporée",
+      "hint3": "Sinister Grace"
     },
     {
       "id": "le-premier",
@@ -2515,9 +2610,97 @@
         "Distance",
         "Téléportation"
       ],
-      "hint1": "",
-      "hint2": "",
-      "hint3": ""
+      "hint1": "Projet Secret",
+      "hint2": "Sujet de Test N° 001",
+      "hint3": "Stranger Things Chapitre 2"
+    },
+    {
+      "id": "le-slasher",
+      "name": "Le Slasher",
+      "aliases": [
+        "Jason Voorhees",
+        "Jason",
+        "The Slasher"
+      ],
+      "gender": "Homme",
+      "role": "Tueur",
+      "license": "Vendredi 13",
+      "releaseDate": "16 juin 2026",
+      "nationality": "États-Unis",
+      "nature": [
+        "Mort-vivant"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "DLC tueur seul",
+      "speed": "4.4",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Machette",
+      "powerType": [
+        "Mobilité"
+      ],
+      "hint1": "Saccage",
+      "hint2": "Mal Omniprésent",
+      "hint3": "Jason"
+    },
+    {
+      "id": "le-jugement",
+      "name": "Le Jugement",
+      "aliases": [
+        "The Judgment",
+        "Judgment"
+      ],
+      "gender": "Non défini",
+      "role": "Tueur",
+      "license": "Personnage Original",
+      "releaseDate": "25 août 2026",
+      "nationality": "Autre monde",
+      "nature": [
+        "Céleste"
+      ],
+      "occupation": "Justice",
+      "releaseType": "Chapitre",
+      "speed": "4.4",
+      "terrorRadius": "32",
+      "height": "Grand",
+      "weapon": "Bâton",
+      "powerType": [
+        "Distance",
+        "Effet de statut"
+      ],
+      "hint1": "Témoin Céleste",
+      "hint2": "Volonté des Dieux",
+      "hint3": "Chorus of Sin"
+    },
+    {
+      "id": "le-terrifier",
+      "name": "Le Terrifier",
+      "aliases": [
+        "Art le Clown",
+        "Art the Clown",
+        "The Terrifier"
+      ],
+      "gender": "Homme",
+      "role": "Tueur",
+      "license": "Terrifier",
+      "releaseDate": "24 novembre 2026",
+      "nationality": "États-Unis",
+      "nature": [
+        "Mort-vivant"
+      ],
+      "occupation": "Aucun",
+      "releaseType": "Chapitre",
+      "speed": "4.6",
+      "terrorRadius": "32",
+      "height": "Moyen",
+      "weapon": "Pied de table",
+      "powerType": [
+        "Distance",
+        "Effet de statut"
+      ],
+      "hint1": "Clownerie",
+      "hint2": "Sac à Jouets",
+      "hint3": "Terrifier"
     }
   ]
 }
