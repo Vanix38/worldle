@@ -69,7 +69,7 @@ export function DailyModeBar({ daily, className }: { daily: DailyInfo | null; cl
           </>
         ) : null}
       </p>
-      {mode === "daily" || (dailyWon && !daily.ranking?.result) ? (
+      {mode === "daily" || (dailyWon && daily.ranking?.player && !daily.ranking.result) ? (
         <DailyRankingCard daily={daily} className="mt-2" />
       ) : null}
     </div>
@@ -110,11 +110,10 @@ export function NextGameButton({
 }
 
 /**
- * Après un défi du jour réussi : demande un pseudo (une seule fois, gardé ensuite), envoie le
- * résultat et affiche la place obtenue. Rien si le classement est désactivé.
+ * Après un défi du jour réussi : place obtenue au classement (résultat envoyé tout seul si le
+ * joueur a un pseudo). Rien si le classement est désactivé.
  */
 export function DailyRankingCard({ daily, className }: { daily: DailyInfo | null; className?: string }) {
-  const [pseudo, setPseudo] = useState("");
   const ranking = daily?.ranking;
   if (!daily || !daily.dailyWon || !ranking) return null;
   const href = `/classement/${ranking.themeId}`;
@@ -147,32 +146,9 @@ export function DailyRankingCard({ daily, className }: { daily: DailyInfo | null
     );
   } else if (!ranking.player) {
     body = (
-      <form
-        className="flex w-full flex-col gap-2"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (pseudo.trim().length >= 3) ranking.submit(pseudo);
-        }}
-      >
-        <label htmlFor="daily-pseudo" className="text-center text-sm text-gray-200">
-          {stripAccents("Choisis un pseudo pour entrer dans le classement du jour")}
-        </label>
-        <div className="flex gap-2">
-          <input
-            id="daily-pseudo"
-            value={pseudo}
-            onChange={(e) => setPseudo(e.target.value)}
-            maxLength={20}
-            minLength={3}
-            autoComplete="nickname"
-            placeholder={stripAccents("Ton pseudo")}
-            className="min-h-[2.75rem] min-w-0 flex-1 rounded-xl border border-white/15 bg-gray-950/80 px-3 text-white placeholder:text-gray-500 focus:border-ocean-500 focus:outline-none"
-          />
-          <Button type="submit" variant="primary" disabled={ranking.pending || pseudo.trim().length < 3}>
-            {stripAccents(ranking.pending ? "Envoi…" : "Valider")}
-          </Button>
-        </div>
-      </form>
+      <p className="text-center text-sm text-gray-400">
+        {stripAccents("Résultat non enregistré : pas de pseudo (bouton Pseudo en haut pour être classé).")}
+      </p>
     );
   } else {
     body = (

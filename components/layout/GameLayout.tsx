@@ -11,6 +11,7 @@ import {
 import { Button } from "@/components/ui/Button";
 import { RulesModal } from "@/components/RulesModal";
 import { OnboardingModal } from "@/components/OnboardingModal";
+import { PlayerPseudoButton } from "@/components/PlayerPseudo";
 import { ColumnsModal } from "@/components/ColumnsModal";
 import { SpecificSymbolsLegendModal } from "@/components/SpecificSymbolsLegendModal";
 import { PageTransition } from "./PageTransition";
@@ -130,6 +131,7 @@ export function GameLayout({ children }: GameLayoutProps) {
                 <span className="hidden sm:inline">{stripAccents("Colonnes")}</span>
               </Button>
             ) : null}
+            <PlayerPseudoButton />
             <Button
               variant="ghost"
               size="sm"

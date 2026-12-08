@@ -5,7 +5,7 @@ import { dailySeed, getParisDateKey, pickDailyId, seededRandom } from "@/lib/dai
 import {
   getLocalPlayer,
   leaderboardEnabled,
-  registerPlayer,
+  PLAYER_CHANGE_EVENT,
   startDaily,
   submitDailyResult,
   type DailyRank,
@@ -38,8 +38,8 @@ export interface DailyRanking {
   unranked: boolean;
   pending: boolean;
   error: string | null;
-  /** Envoie le résultat ; avec un pseudo, crée d'abord le joueur. */
-  submit: (pseudo?: string) => void;
+  /** Renvoie le résultat (après une erreur). */
+  submit: () => void;
   themeId: string;
 }
 
@@ -256,21 +256,22 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
   }, [mode, daily, meta, themeId, kind, saveMeta]);
 
   const [player, setPlayer] = useState<LocalPlayer | null>(null);
-  useEffect(() => setPlayer(getLocalPlayer()), []);
+  useEffect(() => {
+    const sync = () => setPlayer(getLocalPlayer());
+    sync();
+    window.addEventListener(PLAYER_CHANGE_EVENT, sync);
+    return () => window.removeEventListener(PLAYER_CHANGE_EVENT, sync);
+  }, []);
   const [rankPending, setRankPending] = useState(false);
   const [rankError, setRankError] = useState<string | null>(null);
 
   const submitRank = useCallback(
-    async (pseudo?: string) => {
+    async () => {
       if (!daily || !meta?.startId || meta.rank || rankPending) return;
       setRankPending(true);
       setRankError(null);
       try {
-        let current = getLocalPlayer();
-        if (pseudo !== undefined) {
-          current = await registerPlayer(pseudo);
-          setPlayer(current);
-        }
+        const current = getLocalPlayer();
         if (!current) return;
         const rank = await submitDailyResult(current, meta.startId, fns.current.getAttempts(daily), daily.targetId);
         saveMeta({ rank });
@@ -284,11 +285,13 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
     [daily, meta, rankPending, saveMeta]
   );
 
-  // Joueur déjà connu : le résultat part tout seul quand le défi est réussi.
-  const autoSubmitted = useRef(false);
+  // Avec un pseudo, le résultat part tout seul quand le défi est réussi (ou quand le pseudo
+  // est donné après coup, le jour même).
+  const autoSubmitted = useRef<string | null>(null);
   useEffect(() => {
-    if (!leaderboardEnabled || !dailyWon || !player || !meta?.startId || meta.rank || autoSubmitted.current) return;
-    autoSubmitted.current = true;
+    if (!leaderboardEnabled || !dailyWon || !player || !meta?.startId || meta.rank) return;
+    if (autoSubmitted.current === player.id) return;
+    autoSubmitted.current = player.id;
     void submitRank();
   }, [dailyWon, player, meta, submitRank]);
 
@@ -299,7 +302,7 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
         unranked: !meta?.startId,
         pending: rankPending,
         error: rankError,
-        submit: (pseudo?: string) => void submitRank(pseudo),
+        submit: () => void submitRank(),
         themeId,
       }
     : null;

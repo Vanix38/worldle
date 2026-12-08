@@ -11,6 +11,10 @@ const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "";
 export const leaderboardEnabled = Boolean(URL && KEY);
 
 const PLAYER_KEY = "worlddle-player";
+/** « declined » : le joueur a refusé de donner un pseudo (résultats non enregistrés). */
+const CHOICE_KEY = "worlddle-player-choice";
+/** Événement envoyé quand le joueur change (pseudo donné, changé ou retiré). */
+export const PLAYER_CHANGE_EVENT = "worlddle-player-change";
 
 export interface LocalPlayer {
   id: string;
@@ -73,11 +77,33 @@ export function getLocalPlayer(): LocalPlayer | null {
 
 function setLocalPlayer(player: LocalPlayer | null) {
   try {
-    if (player) localStorage.setItem(PLAYER_KEY, JSON.stringify(player));
-    else localStorage.removeItem(PLAYER_KEY);
+    if (player) {
+      localStorage.setItem(PLAYER_KEY, JSON.stringify(player));
+      localStorage.removeItem(CHOICE_KEY);
+    } else localStorage.removeItem(PLAYER_KEY);
   } catch {
     // stockage indisponible
   }
+  if (typeof window !== "undefined") window.dispatchEvent(new Event(PLAYER_CHANGE_EVENT));
+}
+
+/** Le joueur a déjà répondu (pseudo donné ou refusé) : on ne lui redemande pas. */
+export function hasAnsweredPseudo(): boolean {
+  try {
+    return Boolean(getLocalPlayer()) || localStorage.getItem(CHOICE_KEY) === "declined";
+  } catch {
+    return true;
+  }
+}
+
+/** Refuse ou retire le pseudo : les résultats ne sont plus enregistrés. */
+export function declinePseudo() {
+  try {
+    localStorage.setItem(CHOICE_KEY, "declined");
+  } catch {
+    // stockage indisponible
+  }
+  setLocalPlayer(null);
 }
 
 export async function registerPlayer(pseudo: string): Promise<LocalPlayer> {
