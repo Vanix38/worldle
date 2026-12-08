@@ -179,6 +179,8 @@ export interface UniverseListItem {
   quoteMode?: boolean;
   /** Mode « Emoji » activé (fichier data/emojis/<id>.json avec au moins un personnage). */
   emojiMode?: boolean;
+  /** Mode « Grille » : colonnes du jeu utilisées comme critères (JSON `"gridFields": [...]`). */
+  gridFields?: string[];
   /** Écran de setup (progression et/ou difficulté) avant de jouer. */
   needsSetup?: boolean;
 }
@@ -222,6 +224,10 @@ export function getUniverses(): UniverseListItem[] {
           }
           if (Object.keys(getUniverseQuotes(data.id)).length > 0) item.quoteMode = true;
           if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
+          const gridFields = (data as Record<string, unknown>).gridFields;
+          if (Array.isArray(gridFields) && gridFields.length >= 2 && gridFields.every((f) => typeof f === "string")) {
+            item.gridFields = gridFields as string[];
+          }
           if (universeNeedsSetup(data as unknown as UniverseData)) item.needsSetup = true;
           result.push(item);
         }
