@@ -63,6 +63,10 @@ for line in open(os.path.join(DIR, "roster.txt"), encoding="utf8"):
     else:
         missing.append(cid)
 
+# Images récupérées à part (telecharger-demon-slayer-2.html : échecs du 1er zip)
+images["kyojuro-rengoku"] = {"file": "Kyojuro anime right face.png (2e zip)", "anime": True}
+images["kotoha-hashibira"] = {"file": "Kotoha.png (2e zip)", "anime": False}
+missing = [m for m in missing if m not in images]
 open(os.path.join(DIR, "wiki.csv"), "w", encoding="utf8").write("id;age;taille;episode\n" + "\n".join(rows) + "\n")
 json.dump(images, open(os.path.join(DIR, "images.json"), "w"), ensure_ascii=False, indent=1)
 print(len(rows), "persos ;", len(images), "images ;", "sans image :", missing)
