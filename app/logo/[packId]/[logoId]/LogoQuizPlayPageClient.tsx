@@ -3,14 +3,17 @@
 import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
 import type { LogoQuizPack } from "@/types/logo-quiz";
+import type { GameModes } from "@/types/game-modes";
+import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { LogoQuizBoard } from "@/components/logo-quiz/LogoQuizBoard";
 
 interface LogoQuizPlayPageClientProps {
   pack: LogoQuizPack;
   logoId: string;
+  modes?: GameModes | null;
 }
 
-export function LogoQuizPlayPageClient({ pack, logoId }: LogoQuizPlayPageClientProps) {
+export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPageClientProps) {
   const hasBackground = Boolean(pack.backgroundImage?.trim());
   const section = pack.sections?.find((s) => s.logos.some((l) => l.id === logoId));
   const sectionLogos = section?.logos ?? pack.logos;
@@ -53,7 +56,9 @@ export function LogoQuizPlayPageClient({ pack, logoId }: LogoQuizPlayPageClientP
           <div className="flex min-w-0 flex-1 justify-end" aria-hidden />
         </header>
 
-        <LogoQuizBoard pack={pack} logoId={logoId} />
+        <GameModeSwitch modes={modes} className="-mt-3 mb-5" />
+
+        <LogoQuizBoard pack={pack} logoId={logoId} modes={modes} />
       </div>
     </div>
   );

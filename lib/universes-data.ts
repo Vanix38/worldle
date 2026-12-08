@@ -82,6 +82,25 @@ function detectImageInDir(dir: string, baseName: string, universeId: string): st
  * Vrai si public/universes/<id>/characters/ contient au moins une image :
  * la silhouette floutée est alors proposée comme dernier indice.
  */
+/** Ids of characters that have an image in public/universes/<id>/characters/. Server-only. */
+export function getCharacterImageIds(universeId: string): string[] {
+  try {
+    const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
+    if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return [];
+    const exts = new Set<string>(CHARACTER_IMAGE_EXTENSIONS.map((e) => `.${e}`));
+    return Array.from(
+      new Set(
+        fs
+          .readdirSync(dir)
+          .filter((f) => exts.has(path.extname(f).toLowerCase()))
+          .map((f) => path.basename(f, path.extname(f)))
+      )
+    );
+  } catch {
+    return [];
+  }
+}
+
 function hasCharacterImages(universeId: string): boolean {
   try {
     const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
@@ -153,6 +172,8 @@ export interface UniverseListItem {
   icon?: string;
   banner?: string;
   logo?: string;
+  /** Mode « photo floutée » activé (JSON `"blurMode": true` + images de persos). */
+  blurMode?: boolean;
 }
 
 /**
@@ -184,6 +205,9 @@ export function getUniverses(): UniverseListItem[] {
           if (banner) item.banner = banner;
           const logo = detectLogo(data.id);
           if (logo) item.logo = logo;
+          if ((data as Record<string, unknown>).blurMode === true && hasCharacterImages(data.id)) {
+            item.blurMode = true;
+          }
           result.push(item);
         }
       } catch {

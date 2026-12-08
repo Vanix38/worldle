@@ -8,13 +8,16 @@ import { GameBoard } from "@/components/GameBoard";
 import { SpoilerProgressGate } from "@/components/SpoilerProgressGate";
 import { ProgressSettingsLink } from "@/components/ProgressSettingsLink";
 import { getUniverseSkin } from "@/lib/universe-skin";
+import type { GameModes } from "@/types/game-modes";
+import { GameModeSwitch } from "@/components/GameModeSwitch";
 
 interface GamePageClientProps {
   universeId: string;
   universeData: UniverseData;
+  modes?: GameModes | null;
 }
 
-export function GamePageClient({ universeId, universeData }: GamePageClientProps) {
+export function GamePageClient({ universeId, universeData, modes }: GamePageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
   const skin = getUniverseSkin(universeId);
 
@@ -55,8 +58,10 @@ export function GamePageClient({ universeId, universeData }: GamePageClientProps
             </div>
           </header>
 
+          <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
+
           <SpoilerProgressGate universeId={universeId}>
-            <GameBoard universeId={universeId} />
+            <GameBoard universeId={universeId} modes={modes} />
           </SpoilerProgressGate>
         </div>
       </div>

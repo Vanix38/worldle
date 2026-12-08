@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getUniverses, getUniverseData } from "@/lib/universes-data";
+import { getGameModes } from "@/lib/game-modes";
 import { GamePageClient } from "./GamePageClient";
 
 export function generateStaticParams() {
@@ -14,5 +15,11 @@ export default async function GamePage({
   const { universeId } = await params;
   const universeData = getUniverseData(universeId);
   if (!universeData) notFound();
-  return <GamePageClient universeId={universeId} universeData={universeData} />;
+  return (
+    <GamePageClient
+      universeId={universeId}
+      universeData={universeData}
+      modes={getGameModes("dle", universeId)}
+    />
+  );
 }

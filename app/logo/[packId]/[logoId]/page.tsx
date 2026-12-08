@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
+import { getGameModes } from "@/lib/game-modes";
 import { LogoQuizPlayPageClient } from "./LogoQuizPlayPageClient";
 
 export function generateStaticParams() {
@@ -26,5 +27,7 @@ export default async function LogoQuizPlayPage({
   const pack = getLogoQuizPack(packId);
   if (!pack) notFound();
   if (!pack.logos.some((l) => l.id === logoId)) notFound();
-  return <LogoQuizPlayPageClient pack={pack} logoId={logoId} />;
+  return (
+    <LogoQuizPlayPageClient pack={pack} logoId={logoId} modes={getGameModes("logo", pack.id)} />
+  );
 }

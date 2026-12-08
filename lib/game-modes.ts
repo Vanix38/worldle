@@ -1,0 +1,77 @@
+import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
+import { getUniverses } from "@/lib/universes-data";
+import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
+
+/**
+ * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
+ *
+ * Each mode has a provider that lists its entries and the theme(s) of each entry.
+ * A theme is a dle universe id: a universe is its own theme, a logo pack declares
+ * its universe(s) with `relatedUniverseId` (string or string[]) in its JSON.
+ * Two entries are linked when they share a theme, so a link only exists when both
+ * modes exist, in both directions. Server-only.
+ */
+
+interface GameModeEntry extends GameModeLink {
+  themes: string[];
+}
+
+type GameModeProvider = () => GameModeEntry[];
+
+const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
+  dle: () =>
+    getUniverses().map((u) => ({
+      kind: "dle",
+      id: u.id,
+      name: u.name,
+      href: `/game/${u.id}/setup`,
+      themes: [u.id],
+    })),
+  flou: () =>
+    getUniverses()
+      .filter((u) => u.blurMode)
+      .map((u) => ({
+        kind: "flou",
+        id: u.id,
+        name: u.name,
+        href: `/flou/${u.id}`,
+        themes: [u.id],
+      })),
+  logo: () =>
+    getLogoQuizPacks().flatMap((item) => {
+      const pack = getLogoQuizPack(item.id);
+      if (!pack) return [];
+      return [
+        {
+          kind: "logo" as const,
+          id: pack.id,
+          name: pack.name,
+          href: `/logo/${pack.id}`,
+          themes: pack.relatedUniverseIds ?? [],
+        },
+      ];
+    }),
+};
+
+/** Mode order in the switch (also the order of the kinds). */
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "logo"];
+
+let cache: GameModeEntry[] | null = null;
+function allEntries(): GameModeEntry[] {
+  if (!cache) cache = GAME_MODE_ORDER.flatMap((kind) => PROVIDERS[kind]());
+  return cache;
+}
+
+const strip = ({ themes: _themes, ...link }: GameModeEntry): GameModeLink => link;
+
+/** Current mode + the other modes sharing a theme with it, or null if there are none. */
+export function getGameModes(kind: GameModeKind, id: string): GameModes | null {
+  const entries = allEntries();
+  const current = entries.find((e) => e.kind === kind && e.id === id);
+  if (!current) return null;
+  const others = entries.filter(
+    (e) => e !== current && e.themes.some((t) => current.themes.includes(t))
+  );
+  if (others.length === 0) return null;
+  return { current: strip(current), others: others.map(strip) };
+}
