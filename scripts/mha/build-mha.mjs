@@ -73,28 +73,36 @@ order.Films = Object.values(FILMS);
 
 // --- Morts (épisode où la mort a lieu ou est révélée) -----------------------------------------
 // Les persos morts avant leur 1ʳᵉ apparition (anciens détenteurs du One For All, famille Shimura…) restent « Mort ».
+// Épisode de la mort À L'ÉCRAN dans l'anime (vérifié 12-08 sur les tableaux « Anime Appearances » du wiki,
+// marque d = mort, et les {{Ref|ep=…}} des pages persos / résumés d'épisodes).
 const DEATHS = {
   "Kenji Hikiishi": 65,
   "Mirai Sasaki": 77,
   "Sajin Higawara": 77,
-  Hood: 90,
+  Hood: 88,
   "Chitose Kizuki": 109,
-  Johnny: 115, Mocha: 115, Woman: 115, Robot: 115, Chubs: 115, Eleph: 115, Ribby: 115,
+  Johnny: 114,
+  Mocha: 115, Robot: 115,
   "Jin Bubaigawara": 116,
-  Crust: 118,
+  "Eel Boy": 116,
+  Crust: 118, Ribby: 118, Woman: 118, Chubs: 118, Eleph: 118, "X-Less": 118,
   "Nemuri Kayama": 120,
+  Native: 122, "Enma Kannagi": 122,
   "Master Driller": 126,
-  Native: 127, "X-Less": 127, "Enma Kannagi": 127, Funkman: 127,
+  "Madam President": 127,
   Briareos: 128, Gyges: 128,
-  "Cathleen Bate": 140, "Madam President": 140, "Kashiko Kashi": 140,
-  "Eel Boy": 157,
-  "Himiko Toga": 158,
+  "Cathleen Bate": 140, "Kashiko Kashi": 140,
+  "Himiko Toga": 159,
   "Chizome Akaguro": 161,
-  "All For One": 164,
-  Gigantomachia: 164,
+  "All For One": 163,
   "Tomura Shigaraki": 167,
-  Dabi: 168,
-  Kurogiri: 169,
+  Kurogiri: 167,
+  Dabi: 171, // vivant à l'hôpital ép. 168 et 170, autel de Toya à l'ép. 171
+};
+// Funkman : vu seulement mort (ép. 127) → « Mort » simple.
+// Morts sur le wiki mais jamais montrées dans l'anime → statut vu dans l'anime.
+const STATUS_OVERRIDES = {
+  Gigantomachia: "Vivant", // mort seulement dans le manga (chap. 385), toujours en vie dans l'anime
 };
 // Valeurs qui changent en cours de série (sans spoiler) : [valeur de départ, [épisode, valeur]…]
 const VALUE_TIMELINES = {
@@ -206,7 +214,7 @@ for (const line of fs.readFileSync(path.join(DIR, "roster.txt"), "utf8").split("
     age: parseAge(en.age),
     height: parseHeight(en.height),
     firstAppearance: firstAppearance(en),
-    status: status(en),
+    status: STATUS_OVERRIDES[title] ?? status(en),
     hint1: hintRole,
     hint2: hintEffect === "Inconnu" ? "Effet de l'Alter inconnu" : hintEffect,
     hint3: quirkName(en, fr),
