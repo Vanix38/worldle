@@ -65,6 +65,12 @@ interface CharacterSearchProps {
   size?: "sm" | "lg";
   /** Masquer les portraits dans la liste de suggestions (ex. mode défloutage). */
   hideSuggestionAvatars?: boolean;
+  /** Liste à proposer à la place des personnages (ex. objets du mode « Objets »). */
+  options?: Character[];
+  /** Texte du champ (par défaut celui du skin de l'univers). */
+  placeholder?: string;
+  /** Étiquette du champ et de la liste, ex. « personnage », « objet ». */
+  noun?: string;
 }
 
 export function CharacterSearch({
@@ -75,6 +81,9 @@ export function CharacterSearch({
   className = "",
   size = "sm",
   hideSuggestionAvatars = false,
+  options,
+  placeholder,
+  noun = "personnage",
 }: CharacterSearchProps) {
   const { searchFieldKeys } = useUniverseData();
   const skinCopy = getSkinCopy(getUniverseSkin(universeId));
@@ -92,13 +101,13 @@ export function CharacterSearch({
       setOpen(false);
       return;
     }
-    const list = searchCharacters(playableCharacters, query, searchFieldKeys).filter(
+    const list = searchCharacters(options ?? playableCharacters, query, options ? [] : searchFieldKeys).filter(
       (c) => !guessedIds.includes(c.id)
     );
     setResults(list);
     setSelectedIndex(0);
     setOpen(list.length > 0);
-  }, [query, playableCharacters, guessedIds, searchFieldKeys]);
+  }, [query, options, playableCharacters, guessedIds, searchFieldKeys]);
 
   useEffect(() => {
     if (!open || !listRef.current) return;
@@ -145,7 +154,7 @@ export function CharacterSearch({
     onBlur: () => setTimeout(() => setOpen(false), 150),
     disabled,
     autoComplete: "off",
-    "aria-label": stripAccents("Rechercher un personnage"),
+    "aria-label": stripAccents(`Rechercher un ${noun}`),
     "aria-expanded": open,
     "aria-autocomplete": "list" as const,
     "aria-controls": open ? "character-listbox" : undefined,
@@ -158,7 +167,7 @@ export function CharacterSearch({
       {size === "lg" ? (
         <>
           <span className="wd-qtag" aria-hidden>
-            QUERY://PERSONNAGE
+            {`QUERY://${stripAccents(noun).toUpperCase()}`}
           </span>
           <span className="wd-rod" style={{ left: -8 }} aria-hidden />
           <span className="wd-rod" style={{ right: -8 }} aria-hidden />
@@ -190,7 +199,7 @@ export function CharacterSearch({
             </svg>
             <input
               {...inputProps}
-              placeholder={disabled ? stripAccents("Partie terminée") : stripAccents(skinCopy.searchPlaceholder)}
+              placeholder={disabled ? stripAccents("Partie terminée") : stripAccents(placeholder ?? skinCopy.searchPlaceholder)}
             />
             <span className="wd-kbd hidden sm:inline" aria-hidden>
               {stripAccents(skinCopy.enterLabel)}
@@ -203,7 +212,7 @@ export function CharacterSearch({
       ) : (
         <input
           {...inputProps}
-          placeholder={stripAccents("Rechercher un personnage...")}
+          placeholder={stripAccents(placeholder ?? `Rechercher un ${noun}...`)}
           className="min-h-[44px] w-full rounded-lg border border-gray-600 bg-gray-800 px-3 py-3 text-base text-white placeholder-gray-400 focus:border-ocean-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800 disabled:opacity-50 sm:py-2"
         />
       )}
@@ -213,7 +222,7 @@ export function CharacterSearch({
           id="character-listbox"
           role="listbox"
           className={`wd-sug-box absolute top-full left-0 right-0 z-20 mt-2 overflow-auto p-1.5 ${size === "lg" ? "max-h-80" : "max-h-56"}`}
-          aria-label={stripAccents("Suggestions de personnages")}
+          aria-label={stripAccents(`Suggestions de ${noun}s`)}
         >
           {results.map((char, i) => {
             const firstAlias = getFirstDisplayAlias(char);
