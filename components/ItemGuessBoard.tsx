@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { FaFlag, FaRedo } from "react-icons/fa";
+import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { itemImageSrc, type GameItem } from "@/types/items";
@@ -10,6 +10,8 @@ import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { CharacterSearch } from "@/components/CharacterSearch";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
+import { useDailyGame, type DailyInfo } from "@/hooks/useDailyGame";
 
 /**
  * Flou (px, sur l'icône affichée) selon le nombre de mauvaises réponses ;
@@ -22,7 +24,16 @@ export type ItemModeVariant = "objet" | "arme";
 
 const VARIANTS: Record<
   ItemModeVariant,
-  { storageKey: string; dir: string; question: string; noun: string; placeholder: string; blurLabel: string }
+  {
+    storageKey: string;
+    dir: string;
+    question: string;
+    noun: string;
+    placeholder: string;
+    blurLabel: string;
+    /** Défi du jour + classement (sinon mode libre). */
+    daily: boolean;
+  }
 > = {
   objet: {
     storageKey: "worlddle-objet",
@@ -31,6 +42,7 @@ const VARIANTS: Record<
     noun: "objet",
     placeholder: "Quel objet cherches-tu ?",
     blurLabel: "Icône floutée de l'objet à deviner",
+    daily: true,
   },
   arme: {
     storageKey: "worlddle-arme",
@@ -39,6 +51,7 @@ const VARIANTS: Record<
     noun: "arme",
     placeholder: "Quelle arme cherches-tu ?",
     blurLabel: "Icône floutée de l'arme à deviner",
+    daily: false,
   },
 };
 
@@ -97,18 +110,17 @@ interface ItemGuessBoardProps {
   variant?: ItemModeVariant;
 }
 
-export function ItemGuessBoard({ universeId, items, modes, variant = "objet" }: ItemGuessBoardProps) {
-  const v = VARIANTS[variant];
-  const STORAGE_KEY = v.storageKey;
-  const [state, setState] = useState<ItemGameState | null>(null);
-  const [victoryDismissed, setVictoryDismissed] = useState(false);
+interface ItemGame {
+  state: ItemGameState | null;
+  update: (next: ItemGameState) => void;
+  newGame: (previousId?: string) => void;
+  daily: DailyInfo | null;
+}
 
+/** Mode libre : une partie aléatoire après l'autre (Armes). */
+function useFreeItemGame(universeId: string, items: GameItem[], storageKey: string): ItemGame {
+  const [state, setState] = useState<ItemGameState | null>(null);
   const byId = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
-  /** Les objets au format attendu par la recherche (id, nom, alias). */
-  const options = useMemo<Character[]>(
-    () => items.map((i) => ({ id: i.id, name: i.name, aliases: i.aliases })),
-    [items]
-  );
 
   const newGame = useCallback(
     (previousId?: string) => {
@@ -117,18 +129,75 @@ export function ItemGuessBoard({ universeId, items, modes, variant = "objet" }: 
       const target = pool[Math.floor(Math.random() * pool.length)];
       const next: ItemGameState = { targetId: target.id, guessIds: [], won: false, gaveUp: false };
       setState(next);
-      setVictoryDismissed(false);
-      saveState(STORAGE_KEY, universeId, next);
+      saveState(storageKey, universeId, next);
     },
-    [items, universeId, STORAGE_KEY]
+    [items, universeId, storageKey]
   );
 
   useEffect(() => {
     if (state) return;
-    const saved = loadState(STORAGE_KEY, universeId);
+    const saved = loadState(storageKey, universeId);
     if (saved && byId.has(saved.targetId)) setState(saved);
     else newGame();
-  }, [state, universeId, byId, newGame, STORAGE_KEY]);
+  }, [state, universeId, byId, newGame, storageKey]);
+
+  const update = useCallback(
+    (next: ItemGameState) => {
+      setState(next);
+      saveState(storageKey, universeId, next);
+    },
+    [storageKey, universeId]
+  );
+
+  return { state, update, newGame, daily: null };
+}
+
+/** Défi du jour puis mode infini, avec classement (Objets). */
+function useDailyItemGame(universeId: string, items: GameItem[], storageKey: string): ItemGame {
+  const ids = useMemo(() => items.map((i) => i.id), [items]);
+  const idSet = useMemo(() => new Set(ids), [ids]);
+  return useDailyGame<ItemGameState>({
+    kind: "objet",
+    themeId: universeId,
+    storageKey,
+    ready: true,
+    rankingIds: ids,
+    candidateIds: ids,
+    create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
+    isValid: (s) => idSet.has(s.targetId),
+    isFinished: (s) => s.won || s.gaveUp,
+    isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
+  });
+}
+
+export function ItemGuessBoard(props: ItemGuessBoardProps) {
+  return VARIANTS[props.variant ?? "objet"].daily ? <DailyItemBoard {...props} /> : <FreeItemBoard {...props} />;
+}
+
+function DailyItemBoard(props: ItemGuessBoardProps) {
+  const game = useDailyItemGame(props.universeId, props.items, VARIANTS[props.variant ?? "objet"].storageKey);
+  return <ItemBoardView {...props} game={game} />;
+}
+
+function FreeItemBoard(props: ItemGuessBoardProps) {
+  const game = useFreeItemGame(props.universeId, props.items, VARIANTS[props.variant ?? "objet"].storageKey);
+  return <ItemBoardView {...props} game={game} />;
+}
+
+function ItemBoardView({ universeId, items, modes, variant = "objet", game }: ItemGuessBoardProps & { game: ItemGame }) {
+  const v = VARIANTS[variant];
+  const { state, update, newGame, daily } = game;
+  // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
+  const [victoryDismissed, setVictoryDismissed] = useState(true);
+  useEffect(() => setVictoryDismissed(true), [daily?.mode]);
+
+  const byId = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
+  /** Les objets au format attendu par la recherche (id, nom, alias). */
+  const options = useMemo<Character[]>(
+    () => items.map((i) => ({ id: i.id, name: i.name, aliases: i.aliases })),
+    [items]
+  );
 
   const target = state ? byId.get(state.targetId) : undefined;
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
@@ -143,15 +212,14 @@ export function ItemGuessBoard({ universeId, items, modes, variant = "objet" }: 
       guessIds: [guess.id, ...state.guessIds],
       won: guess.id === state.targetId,
     };
-    setState(next);
-    saveState(STORAGE_KEY, universeId, next);
+    update(next);
+    if (next.won) setVictoryDismissed(false);
   };
 
   const handleGiveUp = () => {
     if (!state || finished) return;
     const next = { ...state, gaveUp: true };
-    setState(next);
-    saveState(STORAGE_KEY, universeId, next);
+    update(next);
   };
 
   if (!state || !target) {
@@ -160,6 +228,7 @@ export function ItemGuessBoard({ universeId, items, modes, variant = "objet" }: 
 
   return (
     <div className="flex flex-col items-center gap-5">
+      <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
         {stripAccents(v.question)}
       </p>
@@ -206,12 +275,7 @@ export function ItemGuessBoard({ universeId, items, modes, variant = "objet" }: 
             {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
             <strong className="text-white">{stripAccents(target.name)}</strong>
           </p>
-          <Button type="button" variant="primary" onClick={() => newGame(target.id)}>
-            <span className="inline-flex items-center gap-2">
-              <FaRedo className="h-3.5 w-3.5" aria-hidden />
-              {stripAccents("Nouvelle partie")}
-            </span>
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       ) : (
         <div className="flex w-full max-w-xl flex-col items-center gap-3">
@@ -272,9 +336,8 @@ export function ItemGuessBoard({ universeId, items, modes, variant = "objet" }: 
               `Tu as trouvé ${target.name} en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
             )}
           </p>
-          <Button type="button" variant="primary" className="w-full" onClick={() => newGame(target.id)}>
-            {stripAccents("Nouvelle partie")}
-          </Button>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>
