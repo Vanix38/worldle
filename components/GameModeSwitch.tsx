@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { FaAppleAlt, FaCalendarDay, FaEye, FaFire, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
-import { GiCrossedSwords, GiGiant, GiMonsterGrasp, GiStoneTower } from "react-icons/gi";
+import { GiCrossedSwords, GiGiant, GiMonsterGrasp, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -29,6 +29,7 @@ export const GAME_MODE_KINDS: Record<
   emoji: { label: "Emoji", icon: FaSmile, suggestion: (n) => `Emoji ${n}`, daily: true },
   fruit: { label: "Fruit du démon", icon: FaAppleAlt, suggestion: (n) => `Fruit du démon ${n}`, daily: true },
   musique: { label: "Musique", icon: FaMusic, suggestion: (n) => `Musique ${n}`, daily: true },
+  perk: { label: "Perk", icon: GiRuneStone, suggestion: (n) => `Perk ${n}`, daily: true },
   titan: { label: "Titan", icon: GiGiant, suggestion: (n) => `Titan ${n}`, daily: true },
   nevron: { label: "Nevrons", icon: GiMonsterGrasp, suggestion: (n) => `Nevrons ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}`, daily: true },
