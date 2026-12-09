@@ -176,6 +176,16 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  opening: () =>
+    getUniverses()
+      .filter((u) => u.openingMode)
+      .map((u) => ({
+        kind: "opening",
+        id: u.id,
+        name: u.name,
+        href: `/opening/${u.id}`,
+        themes: [u.id],
+      })),
   objet: () => {
     const ids = new Set(getItemUniverseIds());
     return getUniverses()
@@ -311,7 +321,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "musique", "perk", "fruit", "rire", "nen", "objet", "arme", "implant", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "implant", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
