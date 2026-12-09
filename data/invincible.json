@@ -3,7 +3,7 @@
   "name": "Invincible",
   "fieldMapping": {
     "firstAppearance": {
-      "header": "Première apparition",
+      "header": "1ʳᵉ apparition",
       "fonction": "Comparaison",
       "order": {
         "Saison 1": [
@@ -15,6 +15,9 @@
           "Saison 1, Episode 6",
           "Saison 1, Episode 7",
           "Saison 1, Episode 8"
+        ],
+        "Épisode spécial": [
+          "Spécial Atom Eve"
         ],
         "Saison 2": [
           "Saison 2, Episode 1",
@@ -47,523 +50,509 @@
           "Saison 4, Episode 8"
         ]
       },
-      "description": "Premier épisode d'apparition dans la série Invincible, au format saison x épisode."
+      "description": "Épisode de la 1ʳᵉ apparition dans la série animée (saisons 1 à 4 + épisode spécial Atom Eve, diffusé entre les saisons 1 et 2). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
     },
     "gender": {
       "header": "Genre",
       "fonction": "Classique",
-      "description": "Genre du personnage."
+      "description": "Genre du personnage.",
+      "columnWidth": "small"
     },
     "species": {
       "header": "Espèce",
       "fonction": "Multivalue",
-      "description": "Espèce ou race du personnage. Orange si au moins une entrée est commune avec la cible."
+      "description": "Espèce(s) du personnage. Orange si au moins une entrée est commune avec la cible."
     },
     "status": {
       "header": "Statut",
       "fonction": "Classique",
-      "description": "Statut actuel du personnage."
+      "columnWidth": "small",
+      "description": "Vivant, Mort, Mort-vivant ou Inconnu à la fin de la saison 4. Sans spoiler : un perso mort après sa 1ʳᵉ apparition reste Vivant tant que l'épisode de sa mort n'est pas coché."
     },
     "home": {
       "header": "Lieu",
       "fonction": "Multivalue",
-      "description": "Lieu de résidence, planète, monde ou univers associé au personnage."
+      "description": "Planète, pays ou dimension où vit le personnage."
     },
     "occupation": {
-      "header": "Occupation actuelle",
+      "header": "Occupation",
       "fonction": "Multivalue",
-      "description": "Occupations actuelles du personnage."
+      "description": "Occupation(s) du personnage dans la série."
     },
     "affiliation": {
       "header": "Affiliation",
       "fonction": "Multivalue",
-      "description": "Affiliation actuelle du personnage (équipe, organisation, faction). Orange si au moins une entrée est commune avec la cible."
+      "description": "Équipe ou organisation actuelle (au moment de sa mort pour un perso mort). Orange si au moins une entrée est commune avec la cible."
     },
     "formerAffiliation": {
       "header": "Ancienne affiliation",
       "fonction": "Multivalue",
-      "description": "Anciennes affiliations connues du personnage. Orange si au moins une entrée est commune avec la cible."
+      "description": "Anciennes équipes ou organisations. Orange si au moins une entrée est commune avec la cible."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
     },
     "aliases": {
       "header": "Alias",
       "fonction": "Recherche",
-      "description": "Alias et autres noms, utilisés pour la recherche."
+      "description": "Noms civils, noms VO et surnoms, utilisés pour la recherche."
     },
     "hint1": {
       "header": "Indice 1",
       "fonction": "Indice",
       "hint": {
-        "prompt": "Ennemis",
-        "icon": "FaSkull"
+        "prompt": "Pouvoirs",
+        "icon": "FaBolt"
       },
-      "description": "Ennemis listés sur la fiche wiki. Débloqué après plusieurs tentatives."
+      "description": "Pouvoirs ou capacités principales (« Aucun » pour un civil)."
     },
     "hint2": {
       "header": "Indice 2",
       "fonction": "Indice",
       "hint": {
-        "prompt": "Anciennes occupations",
-        "icon": "FaBriefcase"
+        "prompt": "Doubleur VO",
+        "icon": "FaMicrophone"
       },
-      "description": "Anciennes occupations connues du personnage. Débloqué après plusieurs tentatives."
+      "description": "Doubleur ou doubleuse en version originale (wiki de la série). « Inconnu » si non crédité."
     }
   },
   "fieldPrevalence": {
-    "firstAppearance": 1,
-    "gender": 1,
-    "species": 1,
-    "status": 1,
-    "home": 1,
-    "occupation": 1,
-    "affiliation": 1,
-    "hint1": 1,
-    "aliases": 0.7837837837837838,
-    "hint2": 0.5,
-    "formerAffiliation": 0.1891891891891892
+    "firstAppearance": 1.0,
+    "gender": 1.0,
+    "species": 1.0,
+    "status": 1.0,
+    "home": 1.0,
+    "occupation": 0.989,
+    "affiliation": 1.0,
+    "formerAffiliation": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.543,
+    "hint1": 1.0,
+    "hint2": 1.0
   },
   "characters": [
     {
-      "id": "iguana",
-      "name": "Iguana",
-      "aliases": [],
-      "firstAppearance": "Saison 2, Episode 5",
+      "id": "invincible",
+      "name": "Invincible",
+      "aliases": [
+        "Mark Grayson",
+        "Markus Sebastian Grayson",
+        "Sujet viltrumite 2"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite",
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros",
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Coalition des Planètes",
+        "Invincible Inc."
+      ],
+      "formerAffiliation": [
+        "Agence de Défense Globale",
+        "Gardiens du Globe"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Force, vol, invulnérabilité, guérison rapide (viltrumite)",
+      "hint2": "Steven Yeun"
+    },
+    {
+      "id": "omni-man",
+      "name": "Omni-Man",
+      "aliases": [
+        "Nolan Grayson",
+        "Nolan",
+        "Sujet viltrumite 1"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Empire Viltrumite",
+        "Gardiens du Globe",
+        "Agence de Défense Globale",
+        "Thraxa"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Force, vol, invulnérabilité, longévité (viltrumite)",
+      "hint2": "J.K. Simmons"
+    },
+    {
+      "id": "atom-eve",
+      "name": "Atom Eve",
+      "aliases": [
+        "Samantha Eve Wilkins",
+        "Eve",
+        "Phase One"
+      ],
+      "firstAppearance": "Saison 1, Episode 2",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "Décédé(e)",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Ligue Lézard",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros",
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Invincible Inc."
+      ],
+      "formerAffiliation": [
+        "Teen Team"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Transmutation de la matière, champs de force roses, vol",
+      "hint2": "Gillian Jacobs"
     },
     {
-      "id": "argall",
-      "name": "Argall",
+      "id": "debbie-grayson",
+      "name": "Debbie Grayson",
       "aliases": [
-        "Empereur Argall"
+        "Deborah Grayson",
+        "Debbie"
       ],
-      "firstAppearance": "Saison 4, Episode 2",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "Décédé",
-      "home": "Viltrum",
-      "occupation": "Souverain",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Thaedus",
-      "hint2": ""
-    },
-    {
-      "id": "ed-thompson",
-      "name": "Ed Thompson",
-      "aliases": [
-        "Ed",
-        "Edward Thompson"
-      ],
-      "firstAppearance": "Saison 4, Episode 5",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite",
-      "hint2": ""
-    },
-    {
-      "id": "domina",
-      "name": "Domina",
-      "aliases": [
-        "Domina Darkblood"
-      ],
-      "firstAppearance": "Saison 4, Episode 4",
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Femme",
-      "species": "Démon",
-      "status": "En vie",
-      "home": "Enfer",
-      "occupation": "Guerrier",
-      "affiliation": "Clan Darkblood, Forces de l'Enfer",
-      "formerAffiliation": "",
-      "hint1": "Forces de l'Enfer",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Agent immobilier"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Aucun",
+      "hint2": "Sandra Oh"
     },
     {
-      "id": "volcanikka",
-      "name": "Volcanikka",
-      "aliases": [],
-      "firstAppearance": "Saison 4, Episode 4",
+      "id": "cecil-stedman",
+      "name": "Cecil Stedman",
+      "aliases": [
+        "Directeur Stedman"
+      ],
+      "firstAppearance": "Saison 1, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Directeur de l'A.D.G."
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Aucun (téléporteur, gadgets de l'A.D.G.)",
+      "hint2": "Walton Goggins"
+    },
+    {
+      "id": "allen-l-extraterrestre",
+      "name": "Allen l’Extraterrestre",
+      "aliases": [
+        "Allen the Alien",
+        "Allen d'Unopa",
+        "Grand Allen"
+      ],
+      "firstAppearance": "Saison 1, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Unopan"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Chef de la Coalition"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Force et résistance hors normes (Unopan amélioré)",
+      "hint2": "Seth Rogen"
+    },
+    {
+      "id": "william-clockwell",
+      "name": "William Clockwell",
+      "aliases": [
+        "William Francis Clockwell",
+        "William"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Aucun",
+      "hint2": "Brandon Scott Jones"
+    },
+    {
+      "id": "robot",
+      "name": "Robot",
+      "aliases": [
+        "Rudolph Connors",
+        "Rudy",
+        "Rex Connors"
+      ],
+      "firstAppearance": "Saison 1, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis",
+        "Dimension flaxane"
+      ],
+      "occupation": [
+        "Super-héros",
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Gardiens du Globe",
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Teen Team"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Génie, contrôle de robots, corps cloné",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "rex-splode",
+      "name": "Rex Splode",
+      "aliases": [
+        "Rex Sloan"
+      ],
+      "firstAppearance": "Saison 1, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, Episode 7"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Teen Team"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Charge les objets pour les faire exploser",
+      "hint2": "Jason Mantzoukas"
+    },
+    {
+      "id": "dupli-kate",
+      "name": "Dupli-Kate",
+      "aliases": [
+        "Katherine Cha",
+        "Kate"
+      ],
+      "firstAppearance": "Saison 1, Episode 2",
       "gender": "Femme",
-      "species": "Monstre de lave",
-      "status": "En vie",
-      "home": "Enfer",
-      "occupation": "Super-vilain, Directeur/Chef",
-      "affiliation": "Magmanites",
-      "formerAffiliation": "",
-      "hint1": "Forces de l'Enfer, Invincible, Damien Darkblood",
-      "hint2": "Souverain"
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Gardiens du Globe",
+        "Teen Team"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Se dupliquer à volonté",
+      "hint2": "Malese Jow"
     },
     {
-      "id": "capitaine-pikell",
-      "name": "Capitaine Pikell",
+      "id": "monster-girl",
+      "name": "Monster Girl",
       "aliases": [
-        "Le Capitaine",
-        "Pikell"
+        "Amanda",
+        "Monster Woman"
       ],
-      "firstAppearance": "Saison 4, Episode 2",
-      "gender": "Homme",
-      "species": "Inconnu(e)",
-      "status": "En vie",
-      "home": "Talescria",
-      "occupation": "Soldat",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite",
-      "hint2": ""
-    },
-    {
-      "id": "thragg",
-      "name": "Thragg",
-      "aliases": [
-        "Grand régent Thragg",
-        "Le Viltrumite le plus fort"
-      ],
-      "firstAppearance": "Saison 4, Episode 2",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "En vie",
-      "home": "Viltrum",
-      "occupation": "Souverain",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Coalition des Planètes, Nolan, Invincible, Oliver Grayson",
-      "hint2": "Souverain"
-    },
-    {
-      "id": "universa",
-      "name": "Universa",
-      "aliases": [
-        "Reine guerrière"
-      ],
-      "firstAppearance": "Saison 4, Episode 1",
+      "firstAppearance": "Saison 1, Episode 3",
       "gender": "Femme",
-      "species": "Inconnu(e)",
-      "status": "En vie",
-      "home": "Inconnu(e)",
-      "occupation": "Souverain, Super-vilain",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "Coalition des Planètes",
-      "hint1": "Invincible, Atom Eve, Agence de Défence Globale (A.D.G.)",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Teen Team"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Se transforme en monstre (rajeunit à chaque fois)",
+      "hint2": "Grey Griffin"
     },
     {
-      "id": "satan",
-      "name": "Satan",
+      "id": "shrinking-rae",
+      "name": "Shrinking Rae",
       "aliases": [
-        "La Grande Bête"
+        "Rachel",
+        "Rae"
       ],
-      "firstAppearance": "Saison 3, Episode 8",
-      "gender": "Homme",
-      "species": "Démon",
-      "status": "En vie",
-      "home": "Enfer",
-      "occupation": "Souverain",
-      "affiliation": "Forces de l'Enfer",
-      "formerAffiliation": "",
-      "hint1": "Forces de l'Enfer",
-      "hint2": "Souverain"
-    },
-    {
-      "id": "brit",
-      "name": "Brit",
-      "aliases": [
-        "Brit Sr.",
-        "Brittany"
-      ],
-      "firstAppearance": "Saison 3, Episode 7",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, Royaume-Uni",
-      "occupation": "Super-héros, Agent",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "Gardiens du Globe",
-      "hint1": "Équipe des Invincibles maléfiques, Angstrom Levy, Powerplex",
-      "hint2": "Soldat"
-    },
-    {
-      "id": "tech-jacket",
-      "name": "Tech Jacket",
-      "aliases": [
-        "Zoe Thompson"
-      ],
-      "firstAppearance": "Saison 3, Episode 7",
+      "firstAppearance": "Saison 1, Episode 3",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite, Divers ennemis, Équipe des Invincibles maléfiques, L'ordre",
-      "hint2": "Agent"
-    },
-    {
-      "id": "powerplex",
-      "name": "Powerplex",
-      "aliases": [
-        "Scott Duvall"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 3, Episode 6",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "Agence de Défence Globale (A.D.G.)",
-      "hint1": "Agence de Défence Globale (A.D.G.), Gardiens du Globe, Invincible, Omni-Man, Atom Eve, Équipe des Invincibles maléfiques, Kid Omni-Man, Angstrom Levy",
-      "hint2": "Scientifique"
-    },
-    {
-      "id": "radcliffe",
-      "name": "Radcliffe",
-      "aliases": [
-        "Directeur Radcliffe"
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 3, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Inconnu",
-      "home": "Terre, États-Unis",
-      "occupation": "Directeur/Chef",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "",
-      "hint1": "Ligue Lézard",
-      "hint2": ""
-    },
-    {
-      "id": "anissa",
-      "name": "Anissa",
-      "aliases": [
-        "Sujet viltrumite 3 (titre G.D.A.)",
-        "Viltrumite femelle la plus forte"
+      "occupation": [
+        "Super-héros"
       ],
-      "firstAppearance": "Saison 2, Episode 7",
-      "gender": "Femme",
-      "species": "Viltrumite",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Soldat",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Agence de Défence Globale (A.D.G.), Coalition des Planètes, Nolan, Invincible, Kid Omni-Man, Amis d'Invincible",
-      "hint2": ""
-    },
-    {
-      "id": "april-howsam",
-      "name": "April Howsam",
-      "aliases": [],
-      "firstAppearance": "Saison 2, Episode 6",
-      "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil, Agent",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "",
-      "hint1": "Aucun(e)",
-      "hint2": "Civil"
-    },
-    {
-      "id": "space-racer",
-      "name": "Space Racer",
-      "aliases": [
-        "Cavalier spatial",
-        "L'homme au pistolet invincible"
+      "affiliation": [
+        "Aucune"
       ],
-      "firstAppearance": "Saison 2, Episode 6",
-      "gender": "Homme",
-      "species": "Inconnu(e)",
-      "status": "En vie",
-      "home": "Espace",
-      "occupation": "Soldat",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite",
-      "hint2": "Nomade spatial"
-    },
-    {
-      "id": "komodo-dragon",
-      "name": "Komodo Dragon",
-      "aliases": [],
-      "firstAppearance": "Saison 2, Episode 5",
-      "gender": "Homme",
-      "species": "Humain(e), Reptilien",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Ligue Lézard",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe, Knuckle Buster, Force Fist, Agence de Défence Globale (A.D.G.)",
-      "hint2": ""
-    },
-    {
-      "id": "andressa",
-      "name": "Andressa",
-      "aliases": [
-        "Impératrice de Thraxa"
+      "formerAffiliation": [
+        "Gardiens du Globe",
+        "Teen Team"
       ],
-      "firstAppearance": "Saison 2, Episode 4",
-      "gender": "Femme",
-      "species": "Thraxan",
-      "status": "Décédée",
-      "home": "Thraxa",
-      "occupation": "Souverain",
-      "affiliation": "Thraxa",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite",
-      "hint2": ""
+      "difficulty": "Facile",
+      "hint1": "Rétrécir à volonté",
+      "hint2": "Grey Griffin"
     },
     {
-      "id": "oliver-grayson-ii",
-      "name": "Oliver Grayson II",
+      "id": "black-samson",
+      "name": "Black Samson",
       "aliases": [
-        "Kid Omni-Man",
-        "Sujet viltrumite 2A (titre G.D.A.)",
-        "Oliver Grayson II (nommé d'après son grand-père adoptif)"
+        "Markus Grimshaw"
       ],
-      "firstAppearance": "Saison 2, Episode 4",
+      "firstAppearance": "Saison 1, Episode 3",
       "gender": "Homme",
-      "species": "Viltrumite, Thraxan",
-      "status": "En vie (comateux)",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite, Angstrom Levy, Équipe des Invincibles maléfiques, Jumeaux Mauler, Powerplex, L'ordre",
-      "hint2": ""
-    },
-    {
-      "id": "lucan",
-      "name": "Lucan",
-      "aliases": [],
-      "firstAppearance": "Saison 2, Episode 3",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Soldat, Civil",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Thraxa, Coalition des Planètes, Nolan, Invincible, Oliver Grayson",
-      "hint2": ""
-    },
-    {
-      "id": "telia",
-      "name": "Telia",
-      "aliases": [
-        "Générale Telia"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 2, Episode 3",
-      "gender": "Femme",
-      "species": "Inconnu(e)",
-      "status": "En vie",
-      "home": "Talescria",
-      "occupation": "Général",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite",
-      "hint2": ""
-    },
-    {
-      "id": "thaedus",
-      "name": "Thaedus",
-      "aliases": [
-        "Grand Thaedus",
-        "Sage Thaedus",
-        "Le Traître"
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 2, Episode 3",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "Décédé",
-      "home": "Talescria",
-      "occupation": "Directeur/Chef",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "Empire Viltrumite",
-      "hint1": "Empire Viltrumite",
-      "hint2": "Guerrier"
-    },
-    {
-      "id": "darkwing-ii",
-      "name": "Darkwing II",
-      "aliases": [
-        "Nightboy (ancien alter ego)",
-        "Darkwing (alter ego actuel)",
-        "Benjamin Taylor"
+      "occupation": [
+        "Super-héros"
       ],
-      "firstAppearance": "Saison 2, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Omni-Man, Doc Seismic, Jumeaux Mauler, Équipe des Invincibles maléfiques",
-      "hint2": "Super-vilain"
-    },
-    {
-      "id": "paul",
-      "name": "Paul",
-      "aliases": [],
-      "firstAppearance": "Saison 2, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "Aucun(e)",
-      "hint2": "Civil"
-    },
-    {
-      "id": "supreme-lizard",
-      "name": "Lézard Suprême",
-      "aliases": [
-        "Supreme Lizard"
+      "affiliation": [
+        "Gardiens du Globe",
+        "Agence de Défense Globale"
       ],
-      "firstAppearance": "Saison 2, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Ligue Lézard",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe",
-      "hint2": "Directeur/Chef"
-    },
-    {
-      "id": "angstrom-levy",
-      "name": "Angstrom Levy",
-      "aliases": [
-        "Peacemaker",
-        "Pacificateur"
+      "formerAffiliation": [
+        "Aucune"
       ],
-      "firstAppearance": "Saison 2, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain, Esclave",
-      "affiliation": "Équipe des Invincibles maléfiques",
-      "formerAffiliation": "",
-      "hint1": "Famille Grayson, Invincible, Atom Eve, Équipe des Invincibles maléfiques, Gardiens du Globe, Agence de Défence Globale (A.D.G.)",
-      "hint2": "Scientifique"
+      "difficulty": "Facile",
+      "hint1": "Force et résistance, armure",
+      "hint2": "Khary Payton"
     },
     {
       "id": "bulletproof",
@@ -573,131 +562,294 @@
       ],
       "firstAppearance": "Saison 2, Episode 1",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Teen Team",
-      "formerAffiliation": "Gardiens du Globe",
-      "hint1": "Ligue Lézard, Sequids, Équipe des Invincibles maléfiques",
-      "hint2": ""
-    },
-    {
-      "id": "conquest",
-      "name": "Conquest",
-      "aliases": [
-        "Sujet viltrumite 4 (titre G.D.A.)",
-        "Deuxième Viltrumite le plus fort (titre de la BO)",
-        "Mr. Ten Times Worse"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 8",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "Décédé",
-      "home": "Viltrum",
-      "occupation": "Soldat",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Agence de Défence Globale (A.D.G.), Coalition des Planètes, Nolan, Invincible, Oliver Grayson, Atom Eve",
-      "hint2": ""
-    },
-    {
-      "id": "great-wall",
-      "name": "Great Wall",
-      "aliases": [],
-      "firstAppearance": "Saison 1, Episode 8",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, Chine",
-      "occupation": "Homme de main",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "L'ordre",
-      "hint2": ""
-    },
-    {
-      "id": "kregg",
-      "name": "Kregg",
-      "aliases": [
-        "Général Kregg",
-        "General Kregg"
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 1, Episode 8",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Général, Guerrier",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Thraxa, Coalition des Planètes, Oliver Grayson, Nolan, Invincible",
-      "hint2": ""
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Teen Team"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Invulnérabilité, force, vol",
+      "hint2": "Jay Pharoah"
     },
     {
-      "id": "thula",
-      "name": "Thula",
-      "aliases": [],
-      "firstAppearance": "Saison 1, Episode 8",
+      "id": "shapesmith",
+      "name": "Shapesmith",
+      "aliases": [
+        "Le Grand Traître"
+      ],
+      "firstAppearance": "Saison 1, Episode 4",
+      "gender": "Homme",
+      "species": [
+        "Martien"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Mars"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Métamorphose (corps martien)",
+      "hint2": "Ben Schwartz"
+    },
+    {
+      "id": "l-immortel",
+      "name": "L’Immortel",
+      "aliases": [
+        "The Immortal",
+        "Abraham Lincoln"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Gardiens du Globe"
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Immortalité, force, vol, régénération",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "darkwing",
+      "name": "Darkwing",
+      "aliases": [
+        "Darkwing I"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Gadgets, accès à l'Ombre-verse",
+      "hint2": "Lennie James"
+    },
+    {
+      "id": "darkwing-ii",
+      "name": "Darkwing II",
+      "aliases": [
+        "Benjamin Taylor",
+        "Nightboy"
+      ],
+      "firstAppearance": "Saison 2, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis",
+        "Ombre-verse"
+      ],
+      "occupation": [
+        "Justicier"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Contrôle de l'Ombre-verse, arts martiaux",
+      "hint2": "Cleveland Berto"
+    },
+    {
+      "id": "green-ghost-ii",
+      "name": "Fantôme Vert",
+      "aliases": [
+        "Green Ghost",
+        "Alana",
+        "Green Ghost II"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Femme",
-      "species": "Viltrumite",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Soldat",
-      "affiliation": "Empire Viltrumite",
-      "formerAffiliation": "",
-      "hint1": "Thraxa, Coalition des Planètes, Nolan, Invincible, Kid Omni-Man",
-      "hint2": ""
-    },
-    {
-      "id": "d-a-sinclair",
-      "name": "D.A. Sinclair",
-      "aliases": [
-        "D.A Sinclair",
-        "David Anderson Sinclair"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 6",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Scientifique, Agent",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "",
-      "hint1": "Famille Grayson, Invincible, Amis d'Invincible, Omni-Man",
-      "hint2": "Civil"
-    },
-    {
-      "id": "rick-sheridan",
-      "name": "Rick Sheridan",
-      "aliases": [
-        "RéAniman"
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 1, Episode 6",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "RéAnimen",
-      "hint2": "Civil"
+      "occupation": [
+        "Super-héros",
+        "Photographe"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Intangibilité, vol (cristal)",
+      "hint2": "Sonequa Martin-Green"
     },
     {
-      "id": "adam-wilkins",
-      "name": "Adam Wilkins",
-      "aliases": [],
-      "firstAppearance": "Saison 1, Episode 5",
+      "id": "war-woman",
+      "name": "War Woman",
+      "aliases": [
+        "Holly"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Force, vol, masse de combat",
+      "hint2": "Lauren Cohan"
+    },
+    {
+      "id": "red-rush",
+      "name": "Red Rush",
+      "aliases": [
+        "Josef"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "Aucun(e)",
-      "hint2": "Civil"
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "Russie"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Super-vitesse",
+      "hint2": "Michael Cudlitz"
+    },
+    {
+      "id": "aquarus",
+      "name": "Aquarus",
+      "aliases": [
+        "Roi d'Atlantis"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Atlante"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "Atlantis"
+      ],
+      "occupation": [
+        "Super-héros",
+        "Souverain"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Hydrokinésie, respiration aquatique",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "martian-man",
+      "name": "Homme martien",
+      "aliases": [
+        "Martian Man"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Martien"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "Mars"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Gardiens du Globe"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Métamorphose, force (corps martien)",
+      "hint2": "Chad L. Coleman"
     },
     {
       "id": "battle-beast",
@@ -707,63 +859,83 @@
       ],
       "firstAppearance": "Saison 1, Episode 5",
       "gender": "Homme",
-      "species": "Dornian",
-      "status": "En vie",
-      "home": "Dornin",
-      "occupation": "Guerrier",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe, Empire Viltrumite, L'ordre",
-      "hint2": ""
-    },
-    {
-      "id": "betsy-wilkins",
-      "name": "Betsy Wilkins",
-      "aliases": [
-        "Elizabeth Wilkins"
+      "species": [
+        "Dornien"
       ],
-      "firstAppearance": "Saison 1, Episode 5",
-      "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "Aucun(e)",
-      "hint2": ""
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Guerrier",
+        "Mercenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Force colossale, maîtrise de la masse d'armes",
+      "hint2": "Michael Dorn"
     },
     {
-      "id": "isotope",
-      "name": "Isotope",
+      "id": "titan",
+      "name": "Titan",
       "aliases": [],
-      "firstAppearance": "Saison 1, Episode 5",
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain, Lieutenant",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "Titan",
-      "hint1": "Gardiens du Globe, L'ordre",
-      "hint2": "Homme de main"
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Seigneur du crime"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Équipe de Machine Head"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Peau de pierre, force",
+      "hint2": "Mahershala Ali"
     },
     {
-      "id": "king-lizard",
-      "name": "Roi Lézard",
+      "id": "mister-liu",
+      "name": "Mister Liu",
       "aliases": [
-        "Prince Lézard"
+        "Liu",
+        "Monsieur Liu"
       ],
-      "firstAppearance": "Saison 1, Episode 5",
+      "firstAppearance": "Saison 1, Episode 4",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain, Directeur/Chef",
-      "affiliation": "Ligue Lézard",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe",
-      "hint2": "Souverain"
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Chine"
+      ],
+      "occupation": [
+        "Seigneur du crime"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Projection astrale, magie",
+      "hint2": "Tzi Ma"
     },
     {
       "id": "machine-head",
@@ -771,14 +943,55 @@
       "aliases": [],
       "firstAppearance": "Saison 1, Episode 5",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Directeur/Chef",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "Invincible, L'ordre, Gardiens du Globe",
-      "hint2": ""
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Seigneur du crime"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Tête robotique, calcul des probabilités",
+      "hint2": "Jeffrey Donovan"
+    },
+    {
+      "id": "isotope",
+      "name": "Isotope",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain",
+        "Homme de main"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Équipe de Machine Head"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Téléportation",
+      "hint2": "Chris Diamantopoulos"
     },
     {
       "id": "tether-tyrant",
@@ -786,14 +999,410 @@
       "aliases": [],
       "firstAppearance": "Saison 1, Episode 5",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain, Homme de main",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "Invincible, L'ordre, Gardiens du Globe",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Équipe de Machine Head"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Armure à tentacules extensibles",
+      "hint2": "Reginald VelJohnson"
+    },
+    {
+      "id": "magmaniac",
+      "name": "Magmaniac",
+      "aliases": [
+        "James"
+      ],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Équipe de Machine Head"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Armure de magma, jets de lave",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "furnace",
+      "name": "Furnace",
+      "aliases": [
+        "Brad"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Équipe de Machine Head"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Canons à plasma",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "kursk",
+      "name": "Kursk",
+      "aliases": [
+        "Курск"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Russie"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Électrokinésie, transformation en électricité",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "multi-paul",
+      "name": "Multi-Paul",
+      "aliases": [
+        "Paul Cha"
+      ],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Chine"
+      ],
+      "occupation": [
+        "Super-vilain",
+        "Homme de main"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Se dupliquer à volonté",
+      "hint2": "Simu Liu"
+    },
+    {
+      "id": "great-wall",
+      "name": "Great Wall",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 8",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Chine"
+      ],
+      "occupation": [
+        "Garde du corps"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force et résistance (magie)",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "war-woman-ii",
+      "name": "War Woman II",
+      "aliases": [
+        "Connie"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force, vol, masse de combat",
+      "hint2": "Mae Whitman"
+    },
+    {
+      "id": "embrace",
+      "name": "Embrace",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Vol, possession, intangibilité",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "the-face",
+      "name": "The Face",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Seigneur du crime"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Visage modifié",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "red-eye",
+      "name": "Red Eye",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Brésil"
+      ],
+      "occupation": [
+        "Seigneur du crime"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun connu",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "insomniac",
+      "name": "Insomniac",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Seigneur du crime"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun connu",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "slaying-mantis",
+      "name": "Slaying Mantis",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Griffes de mante",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "the-walking-dread",
+      "name": "The Walking Dread",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Absorption d'énergie",
+      "hint2": "Phil LaMarr"
+    },
+    {
+      "id": "magnattack",
+      "name": "Magnattack",
+      "aliases": [],
+      "firstAppearance": "Saison 4, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Assassin"
+      ],
+      "affiliation": [
+        "L'Ordre"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Magnétisme, combat, tir",
+      "hint2": "Eric Bauza"
+    },
+    {
+      "id": "doc-seismic",
+      "name": "Doc Seismic",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain",
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Armure sismique, contrôle de monstres de terre",
+      "hint2": "Chris Diamantopoulos"
     },
     {
       "id": "the-elephant",
@@ -804,210 +1413,358 @@
       ],
       "firstAppearance": "Saison 1, Episode 5",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "",
-      "hint1": "Invincible, Omni-Man, Atom Eve, Oliver Grayson",
-      "hint2": ""
-    },
-    {
-      "id": "ka-hor",
-      "name": "Ka-Hor",
-      "aliases": [
-        "Maître"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 4",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Mort-vivant",
-      "home": "Terre, Égypte",
-      "occupation": "Super-vilain",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "",
-      "hint1": "Équipe des Invincibles maléfiques, Invincible",
-      "hint2": "Souverain"
-    },
-    {
-      "id": "mister-liu",
-      "name": "Mister Liu",
-      "aliases": [
-        "刘",
-        "Liú"
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 1, Episode 4",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, Chine",
-      "occupation": "Super-vilain",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "Famille Grayson, L'ordre, Invincible, Atom Eve, Omni-Man",
-      "hint2": "Directeur/Chef"
-    },
-    {
-      "id": "shapesmith",
-      "name": "Shapesmith",
-      "aliases": [
-        "Rus Livingston",
-        "Le Grand Traître"
+      "occupation": [
+        "Super-vilain"
       ],
-      "firstAppearance": "Saison 1, Episode 4",
-      "gender": "Homme",
-      "species": "Martien",
-      "status": "En vie",
-      "home": "Mars",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Sequids, Ligue Lézard, Powerplex, Équipe des Invincibles maléfiques",
-      "hint2": "Soldat"
-    },
-    {
-      "id": "black-samson",
-      "name": "Black Samson",
-      "aliases": [
-        "Markus Grimshaw"
+      "affiliation": [
+        "Aucune"
       ],
-      "firstAppearance": "Saison 1, Episode 3",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Ligue Lézard, L'ordre, Battle Beast, Omni-Man, Équipe des Invincibles maléfiques",
-      "hint2": "Super-héros"
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Force et résistance (corps d'éléphant)",
+      "hint2": "John DiMaggio"
     },
     {
-      "id": "doc-seismic",
-      "name": "Doc Seismic",
+      "id": "killcannon",
+      "name": "Killcannon",
       "aliases": [],
-      "firstAppearance": "Saison 1, Episode 3",
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe, RéAnimen, Invincible, Atom Eve",
-      "hint2": "Scientifique"
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Bras-canon",
+      "hint2": "Fred Tatasciore"
     },
     {
-      "id": "monster-girl",
-      "name": "Monster Girl",
-      "aliases": [
-        "Monster Woman",
-        "Amanda"
+      "id": "bi-plane",
+      "name": "Bi-Plane",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 3",
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Avion à deux ailes, mitrailleuses",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "jumeaux-mauler",
+      "name": "Jumeaux Mauler",
+      "aliases": [
+        "Mauler Twins",
+        "Maulers"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, Episode 3"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Scientifique",
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Force, résistance, génie, clonage",
+      "hint2": "Kevin Michael Richardson"
+    },
+    {
+      "id": "d-a-sinclair",
+      "name": "D.A. Sinclair",
+      "aliases": [
+        "David Anderson Sinclair",
+        "Sinclair"
+      ],
+      "firstAppearance": "Saison 1, Episode 6",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Université d'Upstate"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Génie (crée les RéAnimen)",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "rick-sheridan",
+      "name": "Rick Sheridan",
+      "aliases": [
+        "RéAniman"
+      ],
+      "firstAppearance": "Saison 1, Episode 6",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Corps cybernétique",
+      "hint2": "Luke Macfarlane"
+    },
+    {
+      "id": "doug-cheston",
+      "name": "Doug Cheston",
+      "aliases": [
+        "RéAniman"
+      ],
+      "firstAppearance": "Saison 1, Episode 6",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Corps cybernétique (RéAniman)",
+      "hint2": "Justin Roiland"
+    },
+    {
+      "id": "amber-bennett",
+      "name": "Amber Bennett",
+      "aliases": [
+        "Amber Justine Bennett",
+        "Amber"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "Teen Team",
-      "hint1": "L'ordre, Battle Beast, Équipe des Invincibles maléfiques",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Aucun",
+      "hint2": "Zazie Beetz"
     },
     {
-      "id": "multi-paul",
-      "name": "Multi-Paul",
+      "id": "art-rosenbaum",
+      "name": "Art Rosenbaum",
       "aliases": [
-        "Paul Cha",
-        "查保罗"
+        "Arthur Rosenbaum",
+        "Art"
       ],
-      "firstAppearance": "Saison 1, Episode 3",
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Homme de main, Super-vilain",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "Rex Splode, Invincible, Atom Eve",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Tailleur"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Aucun",
+      "hint2": "Mark Hamill"
     },
     {
-      "id": "shrinking-rae",
-      "name": "Shrinking Rae",
-      "aliases": [
-        "Rachel"
+      "id": "adam-wilkins",
+      "name": "Adam Wilkins",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 3",
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Employé"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Aucun",
+      "hint2": "Fred Tatasciore"
+    },
+    {
+      "id": "betsy-wilkins",
+      "name": "Betsy Wilkins",
+      "aliases": [
+        "Elizabeth Wilkins"
+      ],
+      "firstAppearance": "Saison 1, Episode 5",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "Teen Team",
-      "hint1": "Ligue Lézard, L'ordre, Battle Beast, Jumeaux Mauler",
-      "hint2": "Super-héros"
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Aucun",
+      "hint2": "Grey Griffin"
     },
     {
-      "id": "allen-l-extraterrestre",
-      "name": "Allen l’Extraterrestre",
+      "id": "donald-ferguson",
+      "name": "Donald Ferguson",
       "aliases": [
-        "Allen d’Unopa",
-        "Le Puissant Allen",
-        "Grand Allen"
+        "Donnie",
+        "Agent Ferguson"
       ],
-      "firstAppearance": "Saison 1, Episode 2",
+      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Homme",
-      "species": "Unopan",
-      "status": "En vie",
-      "home": "Talescria",
-      "occupation": "Directeur/Chef",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "",
-      "hint1": "Empire Viltrumite, Divers ennemis",
-      "hint2": "Guerrier"
-    },
-    {
-      "id": "atom-eve",
-      "name": "Atom Eve",
-      "aliases": [
-        "Phase One (désignation)",
-        "Stéréotype de genre",
-        "Chaton",
-        "Sorcière",
-        "Petite amie magique (par Conquest)",
-        "Samantha Eve Wilkins"
+      "species": [
+        "Humain",
+        "Cyborg"
       ],
-      "firstAppearance": "Saison 1, Episode 2",
-      "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie (ressuscitée)",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "Teen Team",
-      "hint1": "Flaxans, Ligue Lézard, Omni-Man, Empire Viltrumite, Équipe des Invincibles maléfiques, Doc Seismic, Sequids, Powerplex, L'ordre, Universa",
-      "hint2": "Civil"
-    },
-    {
-      "id": "cecil-stedman",
-      "name": "Cecil Stedman",
-      "aliases": [
-        "Directeur Stedman (titre)"
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 1, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Directeur/Chef",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "",
-      "hint1": "Ligue Lézard, Omni-Man, Flaxans, Damien Darkblood, L'ordre, Powerplex, Force Fist, Knuckle Buster, Équipe des Invincibles maléfiques",
-      "hint2": ""
+      "occupation": [
+        "Agent de l'A.D.G."
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Corps cybernétique",
+      "hint2": "Chris Diamantopoulos"
     },
     {
       "id": "damien-darkblood",
@@ -1017,387 +1774,3488 @@
       ],
       "firstAppearance": "Saison 1, Episode 2",
       "gender": "Homme",
-      "species": "Démon",
-      "status": "En vie",
-      "home": "Enfer",
-      "occupation": "Guerrier, Détective",
-      "affiliation": "Clan Darkblood",
-      "formerAffiliation": "Agence de Défence Globale (A.D.G.)",
-      "hint1": "Forces de l'Enfer, Agence de Défence Globale (A.D.G.)",
-      "hint2": "Agent"
+      "species": [
+        "Démon"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis",
+        "Enfer"
+      ],
+      "occupation": [
+        "Détective",
+        "Sorcier"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Agence de Défense Globale"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Magie, enquête",
+      "hint2": "Clancy Brown"
     },
     {
-      "id": "donald-ferguson",
-      "name": "Donald Ferguson",
-      "aliases": [
-        "Donnie",
-        "Agent Ferguson"
-      ],
-      "firstAppearance": "Saison 1, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Agent",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "",
-      "hint1": "Omni-Man, Équipe des Invincibles maléfiques",
-      "hint2": ""
-    },
-    {
-      "id": "dupli-kate",
-      "name": "Dupli-Kate",
-      "aliases": [
-        "Katherine Cha",
-        "查凯瑟琳"
-      ],
-      "firstAppearance": "Saison 1, Episode 2",
+      "id": "april-howsam",
+      "name": "April Howsam",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 6",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "Teen Team",
-      "hint1": "L'ordre, Flaxans, Battle Beast, Ligue Lézard, Équipe des Invincibles maléfiques",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Nounou"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Calista Flockhart"
+    },
+    {
+      "id": "daphne",
+      "name": "Daphne",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Grey Griffin"
+    },
+    {
+      "id": "radcliffe",
+      "name": "Radcliffe",
+      "aliases": [
+        "Directeur Radcliffe"
+      ],
+      "firstAppearance": "Saison 3, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Directeur de l'A.D.G."
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Bokeem Woodbine"
+    },
+    {
+      "id": "pete",
+      "name": "Pete",
+      "aliases": [
+        "Peter"
+      ],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Gardien de prison"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Chris Diamantopoulos"
+    },
+    {
+      "id": "force-fist",
+      "name": "Force Fist",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ordre du Poing Libérateur"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Poings surpuissants",
+      "hint2": "Chris Diamantopoulos"
+    },
+    {
+      "id": "knuckle-buster",
+      "name": "Knuckle Buster",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ordre du Poing Libérateur"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Poings surpuissants",
+      "hint2": "Kari Wahlgren"
+    },
+    {
+      "id": "brit",
+      "name": "Brit",
+      "aliases": [
+        "Brittany",
+        "Brit Sr."
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros",
+        "Agent de l'A.D.G."
+      ],
+      "affiliation": [
+        "Gardiens du Globe",
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Armée des États-Unis"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Invulnérabilité",
+      "hint2": "Jonathan Banks"
+    },
+    {
+      "id": "tech-jacket",
+      "name": "Tech Jacket",
+      "aliases": [
+        "Zoe Thompson"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Armure extraterrestre (vol, force, armes)",
+      "hint2": "Zoey Deutch"
+    },
+    {
+      "id": "ed-thompson",
+      "name": "Ed Thompson",
+      "aliases": [
+        "Edward Thompson",
+        "Ed"
+      ],
+      "firstAppearance": "Saison 4, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Bobby Moynihan"
+    },
+    {
+      "id": "kid-thor",
+      "name": "Kid Thor",
+      "aliases": [
+        "Mason"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Capes Inc."
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Marteau magique, éclairs",
+      "hint2": "Tara Strong"
+    },
+    {
+      "id": "knockout",
+      "name": "Knockout",
+      "aliases": [
+        "Sarah"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Capes Inc."
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Gants de boxe surpuissants",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "aliases": [
+        "Bruce"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Capes Inc."
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Électricité",
+      "hint2": "Cleveland Berto"
+    },
+    {
+      "id": "cast-iron",
+      "name": "Cast Iron",
+      "aliases": [
+        "Milos Stojakovic"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Russie"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Transformation en acier",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "best-tiger",
+      "name": "Best Tiger",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Justicier"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Arts martiaux",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "el-chupacabra",
+      "name": "El Chupacabra",
+      "aliases": [
+        "Francisco Vasquez"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Agilité, griffes",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "pangea",
+      "name": "Pangea",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Inconnu",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "two-punch-man",
+      "name": "Two Punch Man",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Coups de poing surpuissants",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "business-baby",
+      "name": "Business Baby",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Inconnu",
+      "hint2": "Grey Griffin "
+    },
+    {
+      "id": "big-mildew",
+      "name": "Big Mildew",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force et résistance",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "bug-eye",
+      "name": "Bug-Eye",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Inconnu",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "burly",
+      "name": "Burly",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force",
+      "hint2": "Team Evil Invincible"
+    },
+    {
+      "id": "throwbolt",
+      "name": "Throwbolt",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Projectiles d'énergie",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "shrapnel",
+      "name": "Shrapnel",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, Episode 7"
+        }
+      ],
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Inconnu",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "the-hunk",
+      "name": "The Hunk",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, Episode 7"
+        }
+      ],
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force",
+      "hint2": "Clancy Brown"
+    },
+    {
+      "id": "british-knight",
+      "name": "British Knight",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, Episode 7"
+        }
+      ],
+      "home": [
+        "Terre",
+        "Royaume-Uni"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Agence de Défense Globale"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Armure, résistance",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "demi-god",
+      "name": "Demi-God",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Magie",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "man-kong",
+      "name": "Man Kong",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Corps de gorille",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "wolf-man",
+      "name": "Wolf-Man",
+      "aliases": [
+        "Gary Hampton"
+      ],
+      "firstAppearance": "Saison 3, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Loup-garou"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-héros",
+        "Homme d'affaires"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Transformation en loup-garou",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "hail-mary",
+      "name": "Hail Mary",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Kaiju"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Aucune"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Taille gigantesque",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "powerplex",
+      "name": "Powerplex",
+      "aliases": [
+        "Scott Duvall"
+      ],
+      "firstAppearance": "Saison 3, Episode 6",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Agence de Défense Globale"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Convertit l'énergie cinétique en électricité",
+      "hint2": "Aaron Paul"
+    },
+    {
+      "id": "angstrom-levy",
+      "name": "Angstrom Levy",
+      "aliases": [
+        "Peacemaker"
+      ],
+      "firstAppearance": "Saison 2, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Cyborg"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Multivers"
+      ],
+      "occupation": [
+        "Scientifique",
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Portails vers d'autres dimensions, génie",
+      "hint2": "Sterling K. Brown"
+    },
+    {
+      "id": "conquest",
+      "name": "Conquest",
+      "aliases": [
+        "Sujet viltrumite 4",
+        "Mr. Ten Times Worse"
+      ],
+      "firstAppearance": "Saison 1, Episode 8",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite",
+        "Cyborg"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, Episode 5"
+        }
+      ],
+      "home": [
+        "Viltrum"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Jeffrey Dean Morgan"
+    },
+    {
+      "id": "anissa",
+      "name": "Anissa",
+      "aliases": [
+        "Sujet viltrumite 3"
+      ],
+      "firstAppearance": "Saison 2, Episode 7",
+      "gender": "Femme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Royaume-Uni"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Shantel VanSanten"
+    },
+    {
+      "id": "thragg",
+      "name": "Thragg",
+      "aliases": [
+        "Grand Régent Thragg"
+      ],
+      "firstAppearance": "Saison 4, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Viltrum",
+        "Lune"
+      ],
+      "occupation": [
+        "Grand Régent"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Viltrumite le plus fort",
+      "hint2": "Lee Pace"
+    },
+    {
+      "id": "kregg",
+      "name": "Kregg",
+      "aliases": [
+        "Général Kregg"
+      ],
+      "firstAppearance": "Saison 1, Episode 8",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis",
+        "Viltrum"
+      ],
+      "occupation": [
+        "Général"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Clancy Brown"
+    },
+    {
+      "id": "lucan",
+      "name": "Lucan",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis",
+        "Viltrum"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Phil LaMarr"
+    },
+    {
+      "id": "thula",
+      "name": "Thula",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 8",
+      "gender": "Femme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Viltrum"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Grey Griffin"
+    },
+    {
+      "id": "vidor",
+      "name": "Vidor",
+      "aliases": [
+        "Biclop"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 4"
+        }
+      ],
+      "home": [
+        "Viltrum"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Chris Diamantopoulos"
+    },
+    {
+      "id": "kradd",
+      "name": "Kradd",
+      "aliases": [],
+      "firstAppearance": "Saison 4, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, Episode 6"
+        }
+      ],
+      "home": [
+        "Viltrum"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Andrew Morgado"
+    },
+    {
+      "id": "elix",
+      "name": "Elix",
+      "aliases": [],
+      "firstAppearance": "Saison 4, Episode 6",
+      "gender": "Femme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Viltrum"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "argall",
+      "name": "Argall",
+      "aliases": [
+        "Empereur Argall"
+      ],
+      "firstAppearance": "Saison 4, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Mort",
+      "home": [
+        "Viltrum"
+      ],
+      "occupation": [
+        "Souverain"
+      ],
+      "affiliation": [
+        "Empire Viltrumite"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Frank Welker"
+    },
+    {
+      "id": "thaedus",
+      "name": "Thaedus",
+      "aliases": [
+        "Grand Thaedus",
+        "Le Traître"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, Episode 7"
+        }
+      ],
+      "home": [
+        "Talescria",
+        "Viltrum"
+      ],
+      "occupation": [
+        "Chef de la Coalition"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Empire Viltrumite"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Force, vol, invulnérabilité (viltrumite)",
+      "hint2": "Peter Cullen"
+    },
+    {
+      "id": "oliver-grayson-ii",
+      "name": "Oliver Grayson",
+      "aliases": [
+        "Kid Omni-Man",
+        "Oliver",
+        "Sujet viltrumite 2A",
+        "Oliver Grayson II"
+      ],
+      "firstAppearance": "Saison 2, Episode 4",
+      "gender": "Homme",
+      "species": [
+        "Viltrumite",
+        "Thraxan"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-héros"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Force, vol, croissance accélérée (viltrumite-thraxan)",
+      "hint2": "Christian Convery"
+    },
+    {
+      "id": "andressa",
+      "name": "Andressa",
+      "aliases": [
+        "Impératrice de Thraxa"
+      ],
+      "firstAppearance": "Saison 2, Episode 4",
+      "gender": "Femme",
+      "species": [
+        "Thraxan"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 5"
+        }
+      ],
+      "home": [
+        "Thraxa"
+      ],
+      "occupation": [
+        "Souveraine"
+      ],
+      "affiliation": [
+        "Thraxa"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Rhea Seehorn"
+    },
+    {
+      "id": "nuolzot",
+      "name": "Nuolzot",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Thraxan"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 5"
+        }
+      ],
+      "home": [
+        "Thraxa"
+      ],
+      "occupation": [
+        "Diplomate",
+        "Espion"
+      ],
+      "affiliation": [
+        "Thraxa"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Métamorphose, lévitation",
+      "hint2": "Rob Delaney"
+    },
+    {
+      "id": "telia",
+      "name": "Telia",
+      "aliases": [
+        "Générale Telia"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Général"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Aucun",
+      "hint2": "Tatiana Maslany"
+    },
+    {
+      "id": "space-racer",
+      "name": "Space Racer",
+      "aliases": [
+        "Space Rider",
+        "L'homme au pistolet invincible"
+      ],
+      "firstAppearance": "Saison 2, Episode 6",
+      "gender": "Homme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Vaisseau et pistolet (Rayon infini), force",
+      "hint2": "Winston Duke"
+    },
+    {
+      "id": "capitaine-pikell",
+      "name": "Capitaine Pikell",
+      "aliases": [
+        "Pikell",
+        "Le Capitaine",
+        "Captain Pikell"
+      ],
+      "firstAppearance": "Saison 4, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Scott Aukerman"
+    },
+    {
+      "id": "mokk",
+      "name": "Mokk",
+      "aliases": [
+        "Ambassadeur Mokk"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Dornien"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Dornin"
+      ],
+      "occupation": [
+        "Ambassadeur"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force (dornien)",
+      "hint2": "Jay Pharoah"
+    },
+    {
+      "id": "marvin",
+      "name": "Marvin",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Unopan"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Génie",
+      "hint2": "Fred Tatasciore"
+    },
+    {
+      "id": "gelderian-emperor",
+      "name": "Empereur gelderien",
+      "aliases": [
+        "Gelderian Emperor"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Gelderien"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Gelderia"
+      ],
+      "occupation": [
+        "Souverain"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Phil LaMarr"
+    },
+    {
+      "id": "data-twins",
+      "name": "Jumeaux Data",
+      "aliases": [
+        "Data Twins"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Analyste"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Jay Pharoah"
+    },
+    {
+      "id": "elia",
+      "name": "Elia",
+      "aliases": [
+        "Représentante Elia"
+      ],
+      "firstAppearance": "Saison 4, Episode 6",
+      "gender": "Femme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Représentant"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Tatiana Maslany"
+    },
+    {
+      "id": "councilor-tuva",
+      "name": "Tuva",
+      "aliases": [
+        "Conseillère Tuva",
+        "Councilor Tuva"
+      ],
+      "firstAppearance": "Saison 4, Episode 2",
+      "gender": "Femme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Équipage"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Invincible (series)"
+    },
+    {
+      "id": "download",
+      "name": "Download",
+      "aliases": [],
+      "firstAppearance": "Saison 4, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Équipage"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Invincible (series)"
+    },
+    {
+      "id": "worg",
+      "name": "Worg",
+      "aliases": [],
+      "firstAppearance": "Saison 4, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Équipage"
+      ],
+      "affiliation": [
+        "Coalition des Planètes"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Invincible (series)"
+    },
+    {
+      "id": "vorg",
+      "name": "Vorg",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Extraterrestre"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Talescria"
+      ],
+      "occupation": [
+        "Animal de compagnie"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "universa",
+      "name": "Universa",
+      "aliases": [
+        "Reine guerrière"
+      ],
+      "firstAppearance": "Saison 4, Episode 1",
+      "gender": "Femme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Espace"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force, vol",
+      "hint2": "Danai Gurira"
     },
     {
       "id": "flaxan-leader",
       "name": "Chef flaxan",
       "aliases": [
-        "Flaxan Leader",
-        "Chef des Flaxans"
+        "Flaxan Leader"
       ],
       "firstAppearance": "Saison 1, Episode 2",
       "gender": "Homme",
-      "species": "Flaxan",
-      "status": "Décédé",
-      "home": "Dimension flaxane",
-      "occupation": "Soldat, Directeur/Chef",
-      "affiliation": "Flaxans",
-      "formerAffiliation": "",
-      "hint1": "Invincible, Omni-Man, Teen Team",
-      "hint2": ""
+      "species": [
+        "Flaxan"
+      ],
+      "status": "Mort",
+      "home": [
+        "Dimension flaxane"
+      ],
+      "occupation": [
+        "Souverain",
+        "Soldat"
+      ],
+      "affiliation": [
+        "Flaxans"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Armure, armes flaxanes",
+      "hint2": "Djimon Hounsou"
     },
     {
-      "id": "rex-splode",
-      "name": "Rex Splode",
+      "id": "martian-emperor",
+      "name": "Empereur martien",
       "aliases": [
-        "Rex Sloan"
+        "Martian Emperor"
+      ],
+      "firstAppearance": "Saison 1, Episode 4",
+      "gender": "Homme",
+      "species": [
+        "Martien"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Mars"
+      ],
+      "occupation": [
+        "Souverain"
+      ],
+      "affiliation": [
+        "Martiens"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Métamorphose (corps martien)",
+      "hint2": "Djimon Hounsou"
+    },
+    {
+      "id": "rus-livingston",
+      "name": "Rus Livingston",
+      "aliases": [
+        "Russell Livingston"
+      ],
+      "firstAppearance": "Saison 1, Episode 4",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, Episode 1"
+        }
+      ],
+      "home": [
+        "Terre",
+        "Mars"
+      ],
+      "occupation": [
+        "Astronaute"
+      ],
+      "affiliation": [
+        "Sequids"
+      ],
+      "formerAffiliation": [
+        "NASA"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Aucun (contrôlé par les Sequids)",
+      "hint2": "Ben Schwartz"
+    },
+    {
+      "id": "aquaria",
+      "name": "Aquaria",
+      "aliases": [
+        "Reine d'Atlantis"
+      ],
+      "firstAppearance": "Saison 1, Episode 3",
+      "gender": "Femme",
+      "species": [
+        "Atlante"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Atlantis"
+      ],
+      "occupation": [
+        "Souveraine"
+      ],
+      "affiliation": [
+        "Atlantis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Respiration aquatique",
+      "hint2": "Tatiana Maslany"
+    },
+    {
+      "id": "satan",
+      "name": "Satan",
+      "aliases": [
+        "La Grande Bête"
+      ],
+      "firstAppearance": "Saison 3, Episode 8",
+      "gender": "Homme",
+      "species": [
+        "Démon"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Enfer"
+      ],
+      "occupation": [
+        "Souverain"
+      ],
+      "affiliation": [
+        "Enfer"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Magie, immortalité",
+      "hint2": "Bruce Campbell"
+    },
+    {
+      "id": "volcanikka",
+      "name": "Volcanikka",
+      "aliases": [],
+      "firstAppearance": "Saison 4, Episode 4",
+      "gender": "Femme",
+      "species": [
+        "Démon"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Enfer"
+      ],
+      "occupation": [
+        "Destructrice"
+      ],
+      "affiliation": [
+        "Enfer"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Corps de magma, contrôle de la lave",
+      "hint2": "Indira Varma"
+    },
+    {
+      "id": "domina",
+      "name": "Domina",
+      "aliases": [
+        "Domina Darkblood"
+      ],
+      "firstAppearance": "Saison 4, Episode 4",
+      "gender": "Femme",
+      "species": [
+        "Démon"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Enfer"
+      ],
+      "occupation": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Enfer"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Magie",
+      "hint2": "Kate Mulgrew"
+    },
+    {
+      "id": "ka-hor",
+      "name": "Ka-Hor",
+      "aliases": [
+        "Maître"
+      ],
+      "firstAppearance": "Saison 1, Episode 4",
+      "gender": "Homme",
+      "species": [
+        "Mort-vivant"
+      ],
+      "status": "Mort-vivant",
+      "home": [
+        "Terre",
+        "Égypte"
+      ],
+      "occupation": [
+        "Souverain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Magie, possession de corps",
+      "hint2": "Clancy Brown"
+    },
+    {
+      "id": "bryant",
+      "name": "Bryant",
+      "aliases": [
+        "Zaeim"
+      ],
+      "firstAppearance": "Saison 1, Episode 4",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 8"
+        }
+      ],
+      "home": [
+        "Terre",
+        "Égypte"
+      ],
+      "occupation": [
+        "Archéologue"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Clancy Brown"
+    },
+    {
+      "id": "riley",
+      "name": "Riley",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Archéologue"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun (possédée par Ka-Hor)",
+      "hint2": "Chloe Bennet"
+    },
+    {
+      "id": "jane",
+      "name": "Jane",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Archéologue"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Ella Purnell"
+    },
+    {
+      "id": "dinosaurus",
+      "name": "Dinosaurus",
+      "aliases": [
+        "David Anders"
+      ],
+      "firstAppearance": "Saison 4, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Scientifique",
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint1": "Transformation en dinosaure, génie",
+      "hint2": "Matthew Rhys"
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "aliases": [
+        "Le Géant",
+        "The Giant"
+      ],
+      "firstAppearance": "Saison 2, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Cyclope"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Aucune"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Taille gigantesque",
+      "hint2": "Fred Tatasciore"
+    },
+    {
+      "id": "octoboss",
+      "name": "Octoboss",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Homme-calmar"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Corps amphibie à tentacules",
+      "hint2": "Fred Tatasciore"
+    },
+    {
+      "id": "omnipotus",
+      "name": "Omnipotus",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Force",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "roarface",
+      "name": "Roarface",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Inconnu",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "king-lizard",
+      "name": "Roi Lézard",
+      "aliases": [
+        "King Lizard",
+        "Prince Lézard"
+      ],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 6"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Tir au pistolet",
+      "hint2": "Scoot McNairy"
+    },
+    {
+      "id": "queen-lizard",
+      "name": "Reine Lézard",
+      "aliases": [
+        "Queen Lizard"
+      ],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Reptilien"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Inconnu",
+      "hint2": "Tatiana Maslany"
+    },
+    {
+      "id": "supreme-lizard",
+      "name": "Lézard Suprême",
+      "aliases": [
+        "Supreme Lizard"
+      ],
+      "firstAppearance": "Saison 2, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Inconnu",
+      "hint2": "Fred Tatasciore"
+    },
+    {
+      "id": "komodo-dragon",
+      "name": "Komodo Dragon",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Reptilien"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 5"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Force, régénération (hybride reptilien)",
+      "hint2": "Jay Pharoah"
+    },
+    {
+      "id": "iguana",
+      "name": "Iguana",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Griffes",
+      "hint2": "Malese Jow"
+    },
+    {
+      "id": "salamander",
+      "name": "Salamandre",
+      "aliases": [
+        "Salamander"
+      ],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 5"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Arts martiaux",
+      "hint2": "Phil LaMarr"
+    },
+    {
+      "id": "gila-monster",
+      "name": "Gila Monster",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Reptilien"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Force, vitesse",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "gecko",
+      "name": "Gecko",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Super-vilain"
+      ],
+      "affiliation": [
+        "Ligue Lézard"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Vitesse",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "elias-brandyworth",
+      "name": "Elias Brandyworth",
+      "aliases": [
+        "Dr. Brandyworth"
+      ],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Gouvernement des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Stephen Root"
+    },
+    {
+      "id": "steven-erickson",
+      "name": "Steven Erickson",
+      "aliases": [
+        "Steve Erickson"
+      ],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Agent du gouvernement"
+      ],
+      "affiliation": [
+        "Gouvernement des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Lance Reddick"
+    },
+    {
+      "id": "rodgers",
+      "name": "Rodgers",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Scientifique"
+      ],
+      "affiliation": [
+        "Gouvernement des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Chris Diamantopoulos"
+    },
+    {
+      "id": "phase-two",
+      "name": "Phase Two",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Cobaye"
+      ],
+      "affiliation": [
+        "Gouvernement des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Pouvoirs génétiques instables",
+      "hint2": "Jacob Tremblay"
+    },
+    {
+      "id": "polly",
+      "name": "Polly",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Cobaye"
+      ],
+      "affiliation": [
+        "Gouvernement des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Grey Griffin"
+    },
+    {
+      "id": "zak",
+      "name": "Zak",
+      "aliases": [],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Philip Soloman"
+    },
+    {
+      "id": "val",
+      "name": "Val",
+      "aliases": [
+        "Valerie"
+      ],
+      "firstAppearance": "Spécial Atom Eve",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, Episode 7"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Madison Calderon"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Agent immobilier"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Aucun",
+      "hint2": "Cliff Curtis"
+    },
+    {
+      "id": "olga",
+      "name": "Olga",
+      "aliases": [
+        "Ольга"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Grey Griffin"
+    },
+    {
+      "id": "nikki",
+      "name": "Nikki",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Nickie Bryar"
+    },
+    {
+      "id": "todd-williams",
+      "name": "Todd Williams",
+      "aliases": [
+        "Todd"
+      ],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Chris Diamantopoulos"
+    },
+    {
+      "id": "steve",
+      "name": "Steve",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Agent de sécurité"
+      ],
+      "affiliation": [
+        "Services secrets des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Jon Hamm"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, Episode 2"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Criminel"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Fred Tatasciore"
+    },
+    {
+      "id": "matt",
+      "name": "Matt",
+      "aliases": [
+        "Matthew"
       ],
       "firstAppearance": "Saison 1, Episode 2",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "Teen Team",
-      "hint1": "Ligue Lézard, L'ordre, Flaxans, Battle Beast, RéAnimen, Équipe des Invincibles maléfiques",
-      "hint2": ""
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Max Burkholder"
     },
     {
-      "id": "robot",
-      "name": "Robot",
-      "aliases": [
-        "Rudolph Connors (nom de naissance)",
-        "Rudy",
-        "Rex",
-        "Robo-Buddy",
-        "Rex Connors"
-      ],
+      "id": "maya",
+      "name": "Maya",
+      "aliases": [],
       "firstAppearance": "Saison 1, Episode 2",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie (clone)",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "Teen Team",
-      "hint1": "L'ordre, Flaxans, Battle Beast, Jumeaux Mauler, Ligue Lézard, Sequids, Équipe des Invincibles maléfiques",
-      "hint2": "Directeur/Chef"
-    },
-    {
-      "id": "amber-bennett",
-      "name": "Amber Bennett",
-      "aliases": [
-        "Amber Justine Bennet"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "RéAnimen",
-      "hint2": "Civil"
-    },
-    {
-      "id": "aquarus",
-      "name": "Aquarus",
-      "aliases": [
-        "Roi d'Atlantis"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Atlante",
-      "status": "Décédé",
-      "home": "Terre, Atlantis",
-      "occupation": "Souverain, Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Ligue Lézard, Jumeaux Mauler, Omni-Man",
-      "hint2": ""
-    },
-    {
-      "id": "art-rosenbaum",
-      "name": "Art Rosenbaum",
-      "aliases": [
-        "Art",
-        "Arthur Rosenbaum"
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "Aucun(e)",
-      "hint2": "Civil"
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
     },
     {
-      "id": "darkwing",
-      "name": "Darkwing",
+      "id": "kyle",
+      "name": "Kyle",
       "aliases": [],
-      "firstAppearance": "Saison 1, Episode 1",
+      "firstAppearance": "Saison 1, Episode 6",
       "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Jumeaux Mauler, Omni-Man",
-      "hint2": ""
-    },
-    {
-      "id": "debbie-grayson",
-      "name": "Debbie Grayson",
-      "aliases": [
-        "Debbie",
-        "Deborah Grayson"
+      "species": [
+        "Humain"
       ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil",
-      "affiliation": "Civil",
-      "formerAffiliation": "",
-      "hint1": "Aucun(e)",
-      "hint2": "Civil"
-    },
-    {
-      "id": "green-ghost-ii",
-      "name": "Fantôme Vert II",
-      "aliases": [
-        "Alana"
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
       ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Civil, Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Jumeaux Mauler, Omni-Man",
-      "hint2": "Civil"
-    },
-    {
-      "id": "l-immortel",
-      "name": "L’Immortel",
-      "aliases": [
-        "Abraham Lincoln"
+      "occupation": [
+        "Étudiant"
       ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Ligue Lézard, Équipe des Invincibles maléfiques, Omni-Man, Jumeaux Mauler, Powerplex",
-      "hint2": "Guerrier"
-    },
-    {
-      "id": "invincible",
-      "name": "Invincible",
-      "aliases": [
-        "Sujet viltrumite 2 (titre G.D.A.)",
-        "Invinciboy (surnom médiatique moqueur)",
-        "Boy Scout",
-        "Token Diversity",
-        "Brah-Brah",
-        "Boy",
-        "Markus Sebastian Grayson"
+      "affiliation": [
+        "Aucune"
       ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e), Viltrumite",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Agence de Défence Globale (A.D.G.)",
-      "formerAffiliation": "",
-      "hint1": "Forces de l'Enfer, RéAnimen, Flaxans, L'ordre, Empire Viltrumite, Équipe des Invincibles maléfiques, Angstrom Levy, Powerplex, L’Immortel, Sequids, Jumeaux Mauler, Doc Seismic, Universa",
-      "hint2": "Civil"
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Khary Payton"
     },
     {
-      "id": "killcannon",
-      "name": "Killcannon",
+      "id": "helen",
+      "name": "Helen",
       "aliases": [],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "",
-      "hint1": "Invincible, Atom Eve",
-      "hint2": ""
-    },
-    {
-      "id": "kursk",
-      "name": "Kursk",
-      "aliases": [
-        "Курск"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "Gardiens du Globe, Invincible, L'ordre",
-      "hint2": ""
-    },
-    {
-      "id": "martian-man",
-      "name": "Homme martien",
-      "aliases": [
-        "Martian Man"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Martien",
-      "status": "Décédé",
-      "home": "Mars",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Jumeaux Mauler, Omni-Man",
-      "hint2": ""
-    },
-    {
-      "id": "jumeaux-mauler",
-      "name": "Jumeaux Mauler",
-      "aliases": [
-        "Maulers"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Inconnu(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-vilain, Scientifique",
-      "affiliation": "Indépendant",
-      "formerAffiliation": "",
-      "hint1": "Teen Team, Gardiens du Globe, Invincible, Omni-Man, Kid Omni-Man",
-      "hint2": ""
-    },
-    {
-      "id": "omni-man",
-      "name": "Omni-Man",
-      "aliases": [
-        "Le Grand Nolan (premier titre)",
-        "Nolan Grayson",
-        "Sujet viltrumite 1 (titre G.D.A.)",
-        "Le Monarque (deuxième titre)",
-        "Le Réserviste",
-        "Le Bon Viltrumite",
-        "Le traître préféré de tous"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Viltrumite",
-      "status": "En vie",
-      "home": "Talescria, Cité centrale de Talescria",
-      "occupation": "Soldat",
-      "affiliation": "Coalition des Planètes",
-      "formerAffiliation": "Empire Viltrumite",
-      "hint1": "Agence de Défence Globale (A.D.G.), Gardiens du Globe, Empire Viltrumite, RéAnimen, Flaxans, Jumeaux Mauler, Amis d'Invincible",
-      "hint2": "Scientifique, Soldat, Super-héros, Super-vilain"
-    },
-    {
-      "id": "red-rush",
-      "name": "Red Rush",
-      "aliases": [
-        "Йозеф",
-        "Josef"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "L'ordre, Jumeaux Mauler, Ligue Lézard, Omni-Man",
-      "hint2": ""
-    },
-    {
-      "id": "titan",
-      "name": "Titan",
-      "aliases": [],
-      "firstAppearance": "Saison 1, Episode 1",
-      "gender": "Homme",
-      "species": "Humain(e)",
-      "status": "En vie",
-      "home": "Terre, États-Unis",
-      "occupation": "Directeur/Chef",
-      "affiliation": "L'ordre",
-      "formerAffiliation": "",
-      "hint1": "L'ordre, Battle Beast",
-      "hint2": "Homme de main, Super-héros"
-    },
-    {
-      "id": "war-woman",
-      "name": "War Woman",
-      "aliases": [
-        "Holly Haven"
-      ],
-      "firstAppearance": "Saison 1, Episode 1",
+      "firstAppearance": "Saison 3, Episode 2",
       "gender": "Femme",
-      "species": "Humain(e)",
-      "status": "Décédé",
-      "home": "Terre, États-Unis",
-      "occupation": "Super-héros, Civil",
-      "affiliation": "Gardiens du Globe",
-      "formerAffiliation": "",
-      "hint1": "Jumeaux Mauler, Ligue Lézard, Omni-Man",
-      "hint2": "Civil"
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Étudiant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Kari Wahlgren"
+    },
+    {
+      "id": "fiona",
+      "name": "Fiona",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Somali Rose"
+    },
+    {
+      "id": "vanessa",
+      "name": "Vanessa",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Femme d'affaires"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Nicole Byer"
+    },
+    {
+      "id": "gary",
+      "name": "Gary",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, Episode 8"
+        }
+      ],
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Khary Payton"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "mr-sayer",
+      "name": "M. Sayer",
+      "aliases": [
+        "Mr. Sayer",
+        "Sayer"
+      ],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Gérant de Burger Mart"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Kevin Michael Richardson"
+    },
+    {
+      "id": "b-n-winslow",
+      "name": "B.N. Winslow",
+      "aliases": [
+        "Byles Nigel Winslow",
+        "Doyen Winslow"
+      ],
+      "firstAppearance": "Saison 1, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Doyen d'université"
+      ],
+      "affiliation": [
+        "Université d'Upstate"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Aucun",
+      "hint2": "Reginald VelJohnson"
+    },
+    {
+      "id": "louise",
+      "name": "Louise",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Zehra Fazal"
+    },
+    {
+      "id": "jessica-duvall",
+      "name": "Jessica Duvall",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "gretchen-duvall",
+      "name": "Gretchen Duvall",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Grey Griffin"
+    },
+    {
+      "id": "becky-duvall",
+      "name": "Becky Duvall",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 6",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Femme au foyer"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Kate Mara"
+    },
+    {
+      "id": "jack-duvall",
+      "name": "Jack Duvall",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 6",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "barnett",
+      "name": "Barnett",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 6",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Procureur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Patrice Covington"
+    },
+    {
+      "id": "theo",
+      "name": "Theo",
+      "aliases": [
+        "Theodore"
+      ],
+      "firstAppearance": "Saison 2, Episode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Conjoints de super-héros"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Daveed Diggs"
+    },
+    {
+      "id": "taylor",
+      "name": "Taylor",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 8",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Josh Keaton"
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Soldat"
+      ],
+      "affiliation": [
+        "Armée des États-Unis"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Chris Diamantopoulos"
+    },
+    {
+      "id": "filip-schaff",
+      "name": "Filip Schaff",
+      "aliases": [],
+      "firstAppearance": "Saison 2, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Auteur de comics"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Tim Robinson"
+    },
+    {
+      "id": "john-wilkes-booth",
+      "name": "John Wilkes Booth",
+      "aliases": [],
+      "firstAppearance": "Saison 1, Episode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Mort",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Acteur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "payton-warden",
+      "name": "Directrice de Payton",
+      "aliases": [
+        "Payton Warden"
+      ],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Inconnu",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Directeur de prison"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucun",
+      "hint2": "Inconnu"
+    },
+    {
+      "id": "three-eyes",
+      "name": "Three-Eyes",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 2",
+      "gender": "Homme",
+      "species": [
+        "Inconnu"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "États-Unis"
+      ],
+      "occupation": [
+        "Criminel"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Inconnu",
+      "hint2": "Ross Marquand"
+    },
+    {
+      "id": "tsing-cha",
+      "name": "Tsing Cha",
+      "aliases": [],
+      "firstAppearance": "Saison 3, Episode 5",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "status": "Vivant",
+      "home": [
+        "Terre",
+        "Chine"
+      ],
+      "occupation": [
+        "Civil"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "formerAffiliation": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Magie (malédiction des Cha)",
+      "hint2": "Inconnu"
     }
   ]
 }
