@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useCallback } from "react";
+import { useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface ModalProps {
@@ -22,26 +22,26 @@ export function Modal({
   contentClassName = "text-gray-300",
 }: ModalProps) {
   const previousActiveRef = useRef<HTMLElement | null>(null);
-
-  const handleKeyDown = useCallback(
-    (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    },
-    [onClose]
-  );
+  // onClose est souvent une fonction recréée à chaque rendu : on la garde dans une ref pour que
+  // l'effet ne dépende que de isOpen. Sinon, chaque frappe dans un champ relançait l'effet, dont
+  // le nettoyage redonne le focus à l'élément d'avant l'ouverture (le champ perdait le focus).
+  const onCloseRef = useRef(onClose);
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
 
   useEffect(() => {
-    if (isOpen) {
-      previousActiveRef.current = document.activeElement as HTMLElement | null;
-      document.addEventListener("keydown", handleKeyDown);
-    }
+    if (!isOpen) return;
+    previousActiveRef.current = document.activeElement as HTMLElement | null;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onCloseRef.current();
+    };
+    document.addEventListener("keydown", handleKeyDown);
     return () => {
       document.removeEventListener("keydown", handleKeyDown);
-      if (previousActiveRef.current) {
-        previousActiveRef.current.focus();
-      }
+      previousActiveRef.current?.focus();
     };
-  }, [isOpen, handleKeyDown]);
+  }, [isOpen]);
 
   return (
     <AnimatePresence>
