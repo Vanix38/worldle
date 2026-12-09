@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaAppleAlt, FaCalendarDay, FaEye, FaFire, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
+import { FaAppleAlt, FaCalendarDay, FaEye, FaFilm, FaFire, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
 import { GiCrossedSwords, GiGiant, GiMonsterGrasp, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
@@ -31,6 +31,7 @@ export const GAME_MODE_KINDS: Record<
   musique: { label: "Musique", icon: FaMusic, suggestion: (n) => `Musique ${n}`, daily: true },
   titan: { label: "Titan", icon: GiGiant, suggestion: (n) => `Titan ${n}`, daily: true },
   nevron: { label: "Nevrons", icon: GiMonsterGrasp, suggestion: (n) => `Nevrons ${n}`, daily: true },
+  affiche: { label: "Affiche", icon: FaFilm, suggestion: (n) => `Affiche ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}`, daily: true },
   implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
   arme: { label: "Armes", icon: GiCrossedSwords, suggestion: (n) => `Armes ${n}` },
