@@ -240,20 +240,34 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
     [daily, dailyKey, themeId]
   );
 
-  // Chrono serveur lancé dès que le défi du jour est affiché (une seule fois).
+  // Chrono serveur : (re)lancé à chaque affichage du défi du jour tant qu'aucun essai n'est
+  // fait. Ouvrir un mode sans jouer (ou le laisser dans un onglet en arrière-plan) ne compte
+  // donc pas : le temps part du dernier affichage avant le premier essai.
   const startRequested = useRef<string | null>(null);
+  const [shownAt, setShownAt] = useState(0);
   useEffect(() => {
-    if (!leaderboardEnabled || mode !== "daily" || !daily || !meta || meta.startId) return;
+    const onVisible = () => {
+      if (document.visibilityState === "visible") setShownAt(Date.now());
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => document.removeEventListener("visibilitychange", onVisible);
+  }, []);
+  useEffect(() => {
+    if (!leaderboardEnabled || mode !== "daily" || !daily || !meta) return;
+    if (typeof document !== "undefined" && document.visibilityState === "hidden") return;
     if (meta.date !== getParisDateKey() || fns.current.isFinished(daily)) return;
-    const key = `${themeId}|${meta.date}`;
+    const untouched = fns.current.getAttempts(daily) === 0;
+    if (meta.startId && !untouched) return;
+    const key = `${themeId}|${meta.date}|${shownAt}`;
     if (startRequested.current === key) return;
     startRequested.current = key;
+    const requestedAt = Date.now();
     startDaily(themeId, kind)
-      .then((startId) => saveMeta({ startId }))
+      .then((startId) => saveMeta({ startId, startedAt: requestedAt }))
       .catch(() => {
         startRequested.current = null;
       });
-  }, [mode, daily, meta, themeId, kind, saveMeta]);
+  }, [mode, daily, meta, themeId, kind, saveMeta, shownAt]);
 
   const [player, setPlayer] = useState<LocalPlayer | null>(null);
   useEffect(() => {
