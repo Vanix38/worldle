@@ -159,10 +159,10 @@ function AccountStats() {
       </section>
       <section className="space-y-2">
         <h3 className="text-sm font-semibold uppercase tracking-wide text-gray-400">
-          {stripAccents("Logo Quiz")}
+          {stripAccents("Icônes")}
         </h3>
         {packs.length === 0 ? (
-          <p className="text-sm text-gray-500">{stripAccents("Aucun logo trouvé pour l'instant.")}</p>
+          <p className="text-sm text-gray-500">{stripAccents("Aucune icône trouvée pour l'instant.")}</p>
         ) : (
           <ul className="flex flex-wrap gap-2 text-sm">
             {packs.map(([id, ids]) => {
@@ -249,8 +249,8 @@ function PseudoModal({ isOpen, onClose, player }: { isOpen: boolean; onClose: ()
         <p className="text-[15px] leading-relaxed text-gray-300">
           {stripAccents(
             anonymous
-              ? `Connecte-toi pour retrouver tes défis du jour et tes logos. Les défis réussis sous « ${anonymous.pseudo} » sur cet appareil passeront sur ton compte.`
-              : "Connecte-toi pour retrouver tes défis du jour et tes logos trouvés."
+              ? `Connecte-toi pour retrouver tes défis du jour et tes icônes. Les défis réussis sous « ${anonymous.pseudo} » sur cet appareil passeront sur ton compte.`
+              : "Connecte-toi pour retrouver tes défis du jour et tes icônes trouvées."
           )}
         </p>
         <Field
@@ -301,7 +301,7 @@ function PseudoModal({ isOpen, onClose, player }: { isOpen: boolean; onClose: ()
         <p className="text-[15px] leading-relaxed text-gray-300">
           {stripAccents(
             account
-              ? "Ton compte garde ses résultats et ses logos. Le nouveau pseudo sert aussi pour te connecter."
+              ? "Ton compte garde ses résultats et ses icônes. Le nouveau pseudo sert aussi pour te connecter."
               : "Un nouveau pseudo repart de zéro : tes résultats restent sous l'ancien."
           )}
         </p>
@@ -398,7 +398,7 @@ function PseudoModal({ isOpen, onClose, player }: { isOpen: boolean; onClose: ()
         <p className="text-[15px] leading-relaxed text-gray-300">
           {stripAccents("Connecté en tant que ")}
           <strong className="text-white">{stripAccents(account.pseudo)}</strong>
-          {stripAccents(". Tes défis du jour et tes logos trouvés sont enregistrés sur ton compte.")}
+          {stripAccents(". Tes défis du jour et tes icônes trouvées sont enregistrés sur ton compte.")}
           <span className="mt-1 block text-sm text-gray-400">
             {stripAccents(account.email ? `Email : ${account.email}` : "Pas d'email (facultatif).")}{" "}
             <LinkButton
@@ -442,7 +442,7 @@ function PseudoModal({ isOpen, onClose, player }: { isOpen: boolean; onClose: ()
         <div className="space-y-3 rounded-xl border border-ocean-500/30 bg-ocean-500/5 p-3">
           <p className="text-sm text-gray-200">
             {stripAccents(
-              "Ajoute un mot de passe pour en faire un compte : tu retrouveras tes défis du jour et tes logos trouvés sur tous tes appareils."
+              "Ajoute un mot de passe pour en faire un compte : tu retrouveras tes défis du jour et tes icônes trouvées sur tous tes appareils."
             )}
           </p>
           <Field
@@ -517,7 +517,7 @@ function PseudoModal({ isOpen, onClose, player }: { isOpen: boolean; onClose: ()
         ) : null}
         <p className="-mt-2 text-xs text-gray-500">
           {stripAccents(
-            "Sans mot de passe, ton pseudo suffit pour être classé. Avec un mot de passe, tu crées un compte : tes défis du jour et tes logos trouvés te suivent sur tous tes appareils."
+            "Sans mot de passe, ton pseudo suffit pour être classé. Avec un mot de passe, tu crées un compte : tes défis du jour et tes icônes trouvées te suivent sur tous tes appareils."
           )}
         </p>
         {error ? <p className="text-sm text-red-300">{stripAccents(error)}</p> : null}

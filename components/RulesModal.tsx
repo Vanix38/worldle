@@ -23,7 +23,7 @@ export function RulesModal({ isOpen, onClose }: RulesModalProps) {
         <ul className="space-y-3 text-left">
           <li>
             {stripAccents(
-              "Choisis un pack, puis un logo dans la liste (eventuellement par section)."
+              "Choisis un pack, puis une icone dans la liste (eventuellement par section)."
             )}
           </li>
           <li>
@@ -38,7 +38,7 @@ export function RulesModal({ isOpen, onClose }: RulesModalProps) {
           </li>
           <li>
             {stripAccents(
-              "Les logos trouves sont marques dans la liste. Un badge indique la difficulte (TF a I)."
+              "Les icones trouvees sont marquees dans la liste. Un badge indique la difficulte (TF a I)."
             )}
           </li>
         </ul>

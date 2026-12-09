@@ -34,7 +34,7 @@ export const GAME_MODE_KINDS: Record<
   implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
   arme: { label: "Armes", icon: GiCrossedSwords, suggestion: (n) => `Armes ${n}` },
   grille: { label: "Grille", icon: FaTh, suggestion: (n) => `Grille ${n}` },
-  logo: { label: "Logos", icon: FaShieldAlt, suggestion: (n) => `Logo Quiz ${n}` },
+  logo: { label: "Icônes", icon: FaShieldAlt, suggestion: (n) => `Icônes ${n}` },
 };
 const KIND_ORDER = Object.keys(GAME_MODE_KINDS) as GameModeKind[];
 

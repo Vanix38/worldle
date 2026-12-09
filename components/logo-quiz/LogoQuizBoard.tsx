@@ -105,7 +105,7 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
   if (isMissingLogo) {
     return (
       <div className="space-y-4 text-center">
-        <p className="text-gray-400">{stripAccents("Logo introuvable dans ce pack.")}</p>
+        <p className="text-gray-400">{stripAccents("Icône introuvable dans ce pack.")}</p>
         <Link
           href={listHref}
           className="inline-flex text-sm font-medium text-ocean-500 hover:text-ocean-400"
@@ -146,7 +146,7 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
             variant="ghost"
             size="sm"
             onClick={handleReset}
-            aria-label={stripAccents("Recommencer ce logo")}
+            aria-label={stripAccents("Recommencer cette icône")}
           >
             {stripAccents("Recommencer")}
           </Button>
@@ -157,7 +157,7 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
             onClick={handleNext}
             aria-label={
               nextLogoId
-                ? stripAccents("Logo suivant")
+                ? stripAccents("Icône suivante")
                 : stripAccents("Retour a la liste")
             }
           >
@@ -178,8 +178,8 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
         className="flex aspect-square w-full max-w-[16rem] items-center justify-center overflow-hidden rounded-xl border border-gray-700 bg-white p-4 sm:max-w-[18rem]"
         aria-label={
           showFullLogo
-            ? stripAccents(`Logo ${target.name}`)
-            : stripAccents("Logo à deviner")
+            ? stripAccents(`Icône ${target.name}`)
+            : stripAccents("Icône à deviner")
         }
       >
         {displayUrl ? (
@@ -285,7 +285,7 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
           </p>
           {nextLogoId ? (
             <Button type="button" variant="primary" onClick={handleNext} className="w-full">
-              {stripAccents("Logo suivant")}
+              {stripAccents("Icône suivante")}
             </Button>
           ) : null}
           <Button
