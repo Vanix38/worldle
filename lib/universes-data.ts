@@ -18,47 +18,82 @@ function extPriority(ext: string): number {
 }
 
 /**
- * Liste les fichiers image dans public/universes/{id}/specific-symbols/
- * (nom du fichier sans extension = mot à remplacer, insensible aux accents / espaces → tirets).
+ * Univers qui affichent les symboles d'un autre univers (même dossier d'images).
+ * Les symboles propres à l'univers (s'il en a) passent avant ceux de la source.
+ */
+const SPECIFIC_SYMBOLS_SHARED_FROM: Record<string, string> = {
+  "one-piece-manga": "one-piece-anime",
+};
+
+/** Aligné sur `normalizeComparable` dans specific-symbols-display (accents retirés, espaces → tirets). */
+function symbolStem(filename: string): string {
+  const ext = path.extname(filename);
+  return stripAccents(path.basename(filename, ext))
+    .toLowerCase()
+    .trim()
+    .replace(/\s+/g, "-");
+}
+
+/**
+ * Liste les images de public/universes/{id}/specific-symbols/ :
+ * - à la racine : nom du fichier sans extension = mot remplacé dans toutes les colonnes ;
+ * - dans un sous-dossier `{clé du champ}/` (ex. `haki/`, `affiliation/`) : seulement dans cette colonne.
+ * Insensible aux accents et aux majuscules, espaces → tirets.
  */
 export function readSpecificSymbols(universeId: string): SpecificSymbolEntry[] {
-  try {
-    const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "specific-symbols");
-    if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return [];
-    const allowedExt = new Set<string>(SPECIFIC_SYMBOL_EXTENSIONS);
-    const files = fs.readdirSync(dir).filter((f) => {
-      if (f.startsWith(".") || f.toLowerCase() === "manifest.json") return false;
-      const ext = path.extname(f).toLowerCase();
-      return allowedExt.has(ext);
-    });
-    const mapped = files.map((filename) => {
-      const ext = path.extname(filename).toLowerCase();
-      /** Aligné sur `normalizeComparable` dans specific-symbols-display (accents retirés, espaces → tirets). */
-      const stem = stripAccents(path.basename(filename, ext))
-        .toLowerCase()
-        .trim()
-        .replace(/\s+/g, "-");
-      return { stem, filename, ext };
-    });
-    mapped.sort((a, b) => {
-      if (a.stem !== b.stem) return a.stem.localeCompare(b.stem, "fr");
-      return extPriority(a.ext) - extPriority(b.ext);
-    });
-    const seen = new Set<string>();
-    const out: SpecificSymbolEntry[] = [];
-    for (const m of mapped) {
-      if (!m.stem || seen.has(m.stem)) continue;
-      seen.add(m.stem);
-      out.push({
-        stem: m.stem,
-        filename: m.filename,
-        url: assetPath(`/universes/${universeId}/specific-symbols/${m.filename}`),
+  const out: SpecificSymbolEntry[] = [];
+  const seen = new Set<string>();
+  const sources = [universeId];
+  const shared = SPECIFIC_SYMBOLS_SHARED_FROM[universeId];
+  if (shared) sources.push(shared);
+  for (const sourceId of sources) {
+    try {
+      const dir = path.join(PUBLIC_UNIVERSES_DIR, sourceId, "specific-symbols");
+      if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) continue;
+      const allowedExt = new Set<string>(SPECIFIC_SYMBOL_EXTENSIONS);
+      const files: { filename: string; field?: string }[] = [];
+      for (const f of fs.readdirSync(dir)) {
+        if (f.startsWith(".")) continue;
+        const full = path.join(dir, f);
+        if (fs.statSync(full).isDirectory()) {
+          for (const g of fs.readdirSync(full)) {
+            if (!g.startsWith(".") && allowedExt.has(path.extname(g).toLowerCase())) {
+              files.push({ filename: g, field: f });
+            }
+          }
+        } else if (allowedExt.has(path.extname(f).toLowerCase())) {
+          files.push({ filename: f });
+        }
+      }
+      const mapped = files.map((x) => ({
+        ...x,
+        stem: symbolStem(x.filename),
+        ext: path.extname(x.filename).toLowerCase(),
+      }));
+      mapped.sort((a, b) => {
+        const fa = a.field ?? "";
+        const fb = b.field ?? "";
+        if (fa !== fb) return fa.localeCompare(fb, "fr");
+        if (a.stem !== b.stem) return a.stem.localeCompare(b.stem, "fr");
+        return extPriority(a.ext) - extPriority(b.ext);
       });
+      for (const m of mapped) {
+        const key = `${m.field ?? ""}/${m.stem}`;
+        if (!m.stem || seen.has(key)) continue;
+        seen.add(key);
+        const rel = m.field ? `${m.field}/${m.filename}` : m.filename;
+        out.push({
+          stem: m.stem,
+          filename: m.filename,
+          url: assetPath(`/universes/${sourceId}/specific-symbols/${rel}`),
+          ...(m.field && { field: m.field }),
+        });
+      }
+    } catch {
+      /* dossier illisible : on ignore */
     }
-    return out;
-  } catch {
-    return [];
   }
+  return out;
 }
 
 function getBasePath(): string {

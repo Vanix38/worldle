@@ -38,7 +38,8 @@ function SpecificSymbolIcon({
 }) {
   const { openStem, toggleStem } = useSpecificSymbolTap();
   const label = labelFromSymbolFilename(entry.filename);
-  const isOpen = openStem === entry.stem;
+  const tapKey = `${entry.field ?? ""}/${entry.stem}`;
+  const isOpen = openStem === tapKey;
 
   return (
     <button
@@ -46,7 +47,7 @@ function SpecificSymbolIcon({
       data-specific-symbol-trigger
       onClick={(e) => {
         e.stopPropagation();
-        toggleStem(entry.stem);
+        toggleStem(tapKey);
       }}
       aria-label={stripAccents(label)}
       aria-expanded={isOpen}
@@ -123,15 +124,27 @@ function PartOrWords({
   );
 }
 
+/** Icônes valables pour une colonne : celles de la racine + celles du sous-dossier de ce champ. */
+export function symbolsForField(
+  specificSymbols: SpecificSymbolEntry[],
+  fieldKey?: string,
+): SpecificSymbolEntry[] {
+  return specificSymbols.filter((s) => !s.field || s.field === fieldKey);
+}
+
 export function SpecificSymbolsMixedDisplay({
   value,
-  specificSymbols,
+  specificSymbols: allSymbols,
+  fieldKey,
   iconClassName = "h-7 w-7 shrink-0 rounded-sm object-contain",
 }: {
   value: string;
   specificSymbols: SpecificSymbolEntry[];
+  /** Clé du champ affiché : filtre les icônes réservées à une autre colonne. */
+  fieldKey?: string;
   iconClassName?: string;
 }) {
+  const specificSymbols = symbolsForField(allSymbols, fieldKey);
   const trimmed = value.trim();
   if (!trimmed || specificSymbols.length === 0) {
     return <>{stripAccents(trimmed)}</>;
@@ -141,7 +154,10 @@ export function SpecificSymbolsMixedDisplay({
     return <>{stripAccents(trimmed)}</>;
   }
 
-  const stemsSorted = [...specificSymbols].sort((a, b) => b.stem.length - a.stem.length);
+  /** Plus long d'abord ; à égalité, l'icône propre à la colonne passe avant celle de la racine. */
+  const stemsSorted = [...specificSymbols].sort(
+    (a, b) => b.stem.length - a.stem.length || Number(Boolean(b.field)) - Number(Boolean(a.field)),
+  );
   const hasComma = trimmed.includes(",");
   const parts = hasComma
     ? trimmed

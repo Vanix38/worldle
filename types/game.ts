@@ -128,6 +128,10 @@ export interface SpecificSymbolEntry {
   filename: string;
   /** URL absolue avec basePath pour <img src>. */
   url: string;
+  /** Sous-dossier `specific-symbols/{field}/` : l'icône ne s'affiche que dans cette colonne. */
+  field?: string;
+  /** Rempli par l'API de légende : en-tête de la colonne. */
+  fieldLabel?: string;
 }
 
 export interface UniverseData {

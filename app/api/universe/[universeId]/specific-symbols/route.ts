@@ -18,7 +18,9 @@ export async function GET(
     return NextResponse.json({ error: "Univers inconnu" }, { status: 404 });
   }
 
-  const symbols = readSpecificSymbols(universeId);
+  const symbols = readSpecificSymbols(universeId).map((s) =>
+    s.field ? { ...s, fieldLabel: data.fieldMapping?.[s.field]?.header ?? s.field } : s,
+  );
 
   return NextResponse.json({
     universeId: data.id,

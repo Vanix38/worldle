@@ -5,7 +5,7 @@ import { TbArrowBigDownFilled, TbArrowBigUpFilled } from "react-icons/tb";
 import type { FeedbackStatus } from "@/types/game";
 import { resolveGenderDisplay } from "@/lib/gender-display";
 import { resolveVitalityDisplay } from "@/lib/vitality-display";
-import { SpecificSymbolsMixedDisplay } from "@/lib/specific-symbols-display";
+import { SpecificSymbolsMixedDisplay, symbolsForField } from "@/lib/specific-symbols-display";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { stripAccents } from "@/lib/utils";
 
@@ -54,10 +54,11 @@ export function AttributeCell({ label, fieldKey, value, status }: AttributeCellP
   const stringForSymbols =
     typeof value === "string" ? value : typeof value === "number" ? String(value) : "";
   const symbolNode =
-    specificSymbols.length > 0 && stringForSymbols !== "" ? (
+    symbolsForField(specificSymbols, fieldKey).length > 0 && stringForSymbols !== "" ? (
       <SpecificSymbolsMixedDisplay
         value={stringForSymbols}
         specificSymbols={specificSymbols}
+        fieldKey={fieldKey}
         iconClassName="h-6 w-6 shrink-0 rounded-sm object-contain sm:h-7 sm:w-7"
       />
     ) : null;
