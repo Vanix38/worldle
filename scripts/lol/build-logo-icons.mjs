@@ -62,12 +62,15 @@ for (const it of items) {
 }
 
 const byName = (a, b) => a.name.localeCompare(b.name, "fr");
-const others = pack.sections.filter((s) => s.id !== "champions" && s.id !== "objets");
-pack.description = "Régions, champions et objets";
+const others = pack.sections.filter((s) => !["champions", "objets", "anciens-objets"].includes(s.id));
+// Section « Anciens objets » (build-old-items.mjs) gardée telle quelle, après « Objets ».
+const oldItems = pack.sections.filter((s) => s.id === "anciens-objets");
+pack.description = oldItems.length ? "Régions, champions, objets et anciens objets" : "Régions, champions et objets";
 pack.sections = [
   ...others,
   { id: "champions", name: "Champions", logos: championLogos.sort(byName) },
   { id: "objets", name: "Objets", logos: itemLogos.sort(byName) },
+  ...oldItems,
 ];
 
 // Format compact : un logo par ligne, comme le fichier d'origine.
