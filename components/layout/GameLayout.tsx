@@ -156,7 +156,7 @@ export function GameLayout({ children }: GameLayoutProps) {
 
           <footer className="border-t border-white/[0.08] bg-gray-950/80 py-5">
         <div className="mx-auto max-w-5xl px-4 text-center text-sm text-gray-500 sm:px-6">
-          {stripAccents("Worlddle – Devine le personnage ou le logo")}
+          {stripAccents("Worlddle – Devine le personnage ou l'icône")}
         </div>
       </footer>
 
