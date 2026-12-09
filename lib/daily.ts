@@ -34,6 +34,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   nevron: 10,
   // Partage le créneau de « fruit » : Hunter × Hunter n'a ni fruit, ni technique, ni musique, ni implant.
   nen: 7,
+  // Partage le créneau d'« implant » : aucun univers n'a les deux modes (implant = Cyberpunk ; rire = One Piece).
+  rire: 9,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
