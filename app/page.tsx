@@ -15,7 +15,7 @@ export default function Home() {
           Worlddle
         </h1>
         <p className="mt-3 text-base text-gray-400 sm:text-lg">
-          {stripAccents("Choisis un univers ou un quiz logo.")}
+          {stripAccents("Choisis un univers ou un quiz d'icônes.")}
         </p>
       </header>
 
@@ -69,10 +69,10 @@ export default function Home() {
           id="logo-quiz-heading"
           className="mb-2 text-center font-display text-xl font-bold uppercase tracking-[0.08em] text-white sm:text-2xl"
         >
-          {stripAccents("Logo Quiz")}
+          {stripAccents("Icônes")}
         </h2>
         <p className="mb-4 text-center text-sm text-gray-400 sm:mb-5">
-          {stripAccents("Devine le nom à partir du logo, lettre par lettre.")}
+          {stripAccents("Devine le nom à partir de l'icône (logo, personnage, objet…), lettre par lettre.")}
         </p>
         {logoPacks.length === 0 ? (
           <p className="rounded-2xl border-2 border-dashed border-gray-700 bg-gray-900/60 px-4 py-8 text-center text-gray-400">
@@ -94,7 +94,7 @@ export default function Home() {
                       }),
                       ...(!pack.banner && { backgroundColor: "rgba(16, 18, 27, 0.95)" }),
                     }}
-                    aria-label={stripAccents(`Jouer au Logo Quiz ${pack.name}`)}
+                    aria-label={stripAccents(`Jouer aux Icônes ${pack.name}`)}
                   >
                     {pack.logo ? (
                       <span className="relative z-10 flex min-h-0 max-h-10 items-center justify-center sm:max-h-12">

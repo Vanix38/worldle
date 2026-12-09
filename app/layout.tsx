@@ -20,9 +20,9 @@ import "./globals.css";
 import { stripAccents } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: stripAccents("Worlddle – Devine le personnage ou le logo"),
+  title: stripAccents("Worlddle – Devine le personnage ou l'icône"),
   description: stripAccents(
-    "Jeu de devinette de personnages par univers et quiz logos. Joue à l'infini."
+    "Jeu de devinette de personnages par univers et quiz d'icônes. Joue à l'infini."
   ),
 };
 
