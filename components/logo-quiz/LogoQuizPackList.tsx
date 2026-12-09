@@ -80,7 +80,7 @@ function LogoTile({
                 `${logo.name}${logo.difficulty ? `, ${logo.difficulty}` : ""}, deja trouve. Rejouer`
               )
             : stripAccents(
-                `Logo ${displayIndex}${logo.difficulty ? `, difficulté ${logo.difficulty}` : ""}, jouer`
+                `Icône ${displayIndex}${logo.difficulty ? `, difficulté ${logo.difficulty}` : ""}, jouer`
               )
         }
       >
@@ -155,7 +155,7 @@ function LogoGrid({
   if (logos.length === 0) {
     return (
       <p className="rounded-xl border border-dashed border-gray-700 bg-gray-900/40 px-4 py-8 text-center text-sm text-gray-400">
-        {stripAccents("Aucun logo pour ce filtre.")}
+        {stripAccents("Aucune icône pour ce filtre.")}
       </p>
     );
   }
@@ -261,7 +261,7 @@ export function LogoQuizPackList({ pack }: LogoQuizPackListProps) {
   if (pack.logos.length === 0) {
     return (
       <p className="rounded-xl border border-dashed border-gray-700 bg-gray-900/50 px-4 py-8 text-center text-gray-400">
-        {stripAccents("Ce pack ne contient aucun logo pour le moment.")}
+        {stripAccents("Ce pack ne contient aucune icône pour le moment.")}
       </p>
     );
   }
@@ -279,7 +279,7 @@ export function LogoQuizPackList({ pack }: LogoQuizPackListProps) {
           <span className="tabular-nums text-gray-400" aria-live="polite">
             {hydrated
               ? stripAccents(`${completedCount} / ${pack.logos.length} trouves`)
-              : stripAccents(`${pack.logos.length} logos`)}
+              : stripAccents(`${pack.logos.length} icônes`)}
           </span>
         </div>
         <ProgressBar value={hydrated ? completedCount : 0} max={pack.logos.length} />
