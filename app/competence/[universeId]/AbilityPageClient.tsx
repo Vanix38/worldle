@@ -4,7 +4,7 @@ import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
 import type { UniverseData } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
-import type { AbilityData } from "@/types/abilities";
+import type { AbilityData, AbilityKeyOption } from "@/types/abilities";
 import { UniverseDataProvider } from "@/contexts/UniverseDataContext";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { AbilityGuessBoard } from "@/components/AbilityGuessBoard";
@@ -14,10 +14,13 @@ interface AbilityPageClientProps {
   universeId: string;
   universeData: UniverseData;
   abilities: AbilityData["characters"];
+  abilityKeys?: AbilityKeyOption[];
+  noun?: string;
+  glyph?: boolean;
   modes?: GameModes | null;
 }
 
-export function AbilityPageClient({ universeId, universeData, abilities, modes }: AbilityPageClientProps) {
+export function AbilityPageClient({ universeId, universeData, abilities, abilityKeys, noun, glyph, modes }: AbilityPageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
   const skin = getUniverseSkin(universeId);
 
@@ -57,7 +60,7 @@ export function AbilityPageClient({ universeId, universeData, abilities, modes }
 
           <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
 
-          <AbilityGuessBoard universeId={universeId} abilities={abilities} modes={modes} />
+          <AbilityGuessBoard universeId={universeId} abilities={abilities} keys={abilityKeys} noun={noun} glyph={glyph} modes={modes} />
         </div>
       </div>
     </UniverseDataProvider>

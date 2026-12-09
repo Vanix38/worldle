@@ -23,6 +23,9 @@ export default async function AbilityPage({ params }: { params: Promise<{ univer
       universeId={universeId}
       universeData={universeData}
       abilities={abilities.characters}
+      abilityKeys={abilities.keys}
+      noun={abilities.noun}
+      glyph={abilities.glyph}
       modes={getGameModes("competence", universeId)}
     />
   );
