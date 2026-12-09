@@ -1,9 +1,11 @@
+import { resolveUniverseCategory, type UniverseCategory } from "@/lib/universe-categories";
 import type { Character, FieldMapping, SpecificSymbolEntry, UniverseData } from "@/types/game";
 import { stripAccents } from "@/lib/utils";
 import { CHARACTER_IMAGE_EXTENSIONS } from "@/lib/character-image";
 import fs from "fs";
 import path from "path";
 import { universeNeedsSetup } from "@/lib/spoiler-progress";
+import { defaultGridFields } from "@/lib/grid";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 const PUBLIC_UNIVERSES_DIR = path.join(process.cwd(), "public", "universes");
@@ -186,10 +188,12 @@ export interface UniverseListItem {
   fruitMode?: boolean;
   /** Mode « Musique » activé (fichier data/music/<id>.json avec au moins une musique). */
   musicMode?: boolean;
-  /** Mode « Grille » : colonnes du jeu utilisées comme critères (JSON `"gridFields": [...]`). */
+  /** Mode « Grille » : colonnes utilisées comme critères (JSON `"gridFields"`, sinon colonnes par défaut). */
   gridFields?: string[];
   /** Écran de setup (progression et/ou difficulté) avant de jouer. */
   needsSetup?: boolean;
+  /** Type d'univers (section de l'accueil), voir lib/universe-categories.ts. */
+  category: UniverseCategory;
 }
 
 /** Lien d'entrée du mode dle : le setup seulement si l'univers en a un, sinon le jeu directement. */
@@ -219,6 +223,7 @@ export function getUniverses(): UniverseListItem[] {
           const item: UniverseListItem = {
             id: data.id,
             name: data.name,
+            category: resolveUniverseCategory(data.id, (data as Record<string, unknown>).category),
           };
           const icon = detectIcon(data.id);
           if (icon) item.icon = icon;
@@ -233,10 +238,16 @@ export function getUniverses(): UniverseListItem[] {
           if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
           if (Object.keys(buildFruitClues(data as unknown as UniverseData)).length > 0) item.fruitMode = true;
           if (Object.keys(getUniverseMusic(data.id)).length > 0) item.musicMode = true;
-          const gridFields = (data as Record<string, unknown>).gridFields;
-          if (Array.isArray(gridFields) && gridFields.length >= 2 && gridFields.every((f) => typeof f === "string")) {
-            item.gridFields = gridFields as string[];
-          }
+          // Mode « Grille » : présent partout ; `"gridFields": [...]` choisit les colonnes,
+          // `"gridFields": false` le désactive, sinon colonnes du jeu par défaut.
+          const rawGridFields = (data as Record<string, unknown>).gridFields;
+          const gridFields =
+            Array.isArray(rawGridFields) && rawGridFields.every((f) => typeof f === "string")
+              ? (rawGridFields as string[])
+              : rawGridFields === false
+                ? []
+                : defaultGridFields((data as unknown as UniverseData).fieldMapping);
+          if (gridFields.length >= 2) item.gridFields = gridFields;
           if (universeNeedsSetup(data as unknown as UniverseData)) item.needsSetup = true;
           result.push(item);
         }

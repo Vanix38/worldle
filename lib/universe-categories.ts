@@ -1,0 +1,43 @@
+/**
+ * Types d'univers affichés en sections sur la page d'accueil.
+ * Pour classer un nouvel univers : l'ajouter dans UNIVERSE_CATEGORY_BY_ID,
+ * ou mettre `"category": "anime" | "jeux-video" | "films-series"` dans son JSON (prioritaire).
+ * Un univers non classé tombe dans « Autres ».
+ */
+export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "autres";
+
+export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
+  { id: "anime", label: "Anime / Manga" },
+  { id: "jeux-video", label: "Jeux vidéo" },
+  { id: "films-series", label: "Films & séries" },
+  { id: "autres", label: "Autres" },
+];
+
+export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
+  "one-piece-manga": "anime",
+  "one-piece-anime": "anime",
+  naruto: "anime",
+  hunterxhunter: "anime",
+  "demon-slayer": "anime",
+  "my-hero-academia": "anime",
+  "attack-on-titan": "anime",
+  "black-clover": "anime",
+  cyberpunk: "jeux-video",
+  "league-of-legends": "jeux-video",
+  "dead-by-daylight": "jeux-video",
+  "elden-ring": "jeux-video",
+  "clair-obscur": "jeux-video",
+  "marvel-rivals": "jeux-video",
+  "marvel-cineverse": "films-series",
+  xmen: "films-series",
+  invincible: "films-series",
+};
+
+export function isUniverseCategory(value: unknown): value is UniverseCategory {
+  return typeof value === "string" && UNIVERSE_CATEGORIES.some((c) => c.id === value);
+}
+
+export function resolveUniverseCategory(id: string, jsonCategory?: unknown): UniverseCategory {
+  if (isUniverseCategory(jsonCategory)) return jsonCategory;
+  return UNIVERSE_CATEGORY_BY_ID[id] ?? "autres";
+}

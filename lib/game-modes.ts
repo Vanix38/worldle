@@ -9,6 +9,9 @@ import { getTitanUniverseIds } from "@/lib/titans-data";
 import { getArenaUniverseIds } from "@/lib/arenas-data";
 import { getTechniqueUniverseIds } from "@/lib/techniques-data";
 import { getNevronUniverseIds } from "@/lib/nevrons-data";
+import { getNenUniverseIds } from "@/lib/nen-data";
+import { getIntrusUniverseIds } from "@/lib/intrus-data";
+import { getLaughUniverseIds } from "@/lib/laughs-data";
 import { getInspirationUniverseIds } from "@/lib/inspirations-data";
 
 /**
@@ -137,6 +140,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/fruit/${u.id}`,
         themes: [u.id],
       })),
+  nen: () => {
+    const ids = new Set(getNenUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "nen",
+        id: u.id,
+        name: u.name,
+        href: `/nen/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   musique: () =>
     getUniverses()
       .filter((u) => u.musicMode)
@@ -180,6 +195,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         id: u.id,
         name: u.name,
         href: `/titan/${u.id}`,
+        themes: [u.id],
+      }));
+  },
+  rire: () => {
+    const ids = new Set(getLaughUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "rire",
+        id: u.id,
+        name: u.name,
+        href: `/rire/${u.id}`,
         themes: [u.id],
       }));
   },
@@ -229,6 +256,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/grille/${u.id}`,
         themes: [u.id],
       })),
+  intrus: () => {
+    const ids = new Set(getIntrusUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "intrus",
+        id: u.id,
+        name: u.name,
+        href: `/intrus/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   logo: () =>
     getLogoQuizPacks().flatMap((item) => {
       const pack = getLogoQuizPack(item.id);
@@ -246,7 +285,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "inspiration", "musique", "fruit", "objet", "arme", "implant", "grille", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "inspiration", "musique", "fruit", "rire", "nen", "objet", "arme", "implant", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
