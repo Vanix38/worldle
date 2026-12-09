@@ -29,7 +29,8 @@ export function CharacterAvatar({
   const [extensionIndex, setExtensionIndex] = useState(0);
   const [failed, setFailed] = useState(false);
 
-  const src = characterImageSrc(universeId, character.id, extensionIndex);
+  // Image propre au perso (ex. boss de l'Arène qui n'est plus dans le jeu de base), sinon characters/<id>.
+  const src = character.imageUrl || characterImageSrc(universeId, character.id, extensionIndex);
 
   const sizeClass =
     size === "sm"
