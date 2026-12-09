@@ -30,6 +30,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   arene: 11,
   // Partage le créneau de « fruit » : aucun univers n'a les deux modes (fruit = One Piece ; technique = Naruto, Demon Slayer, MHA, Black Clover).
   technique: 7,
+  // Partage le créneau de « titan » : aucun univers n'a les deux modes (titan = L'Attaque des Titans ; nevron = Clair Obscur).
+  nevron: 10,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */

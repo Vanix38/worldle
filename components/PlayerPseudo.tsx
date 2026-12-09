@@ -471,7 +471,7 @@ function PseudoModal({ isOpen, onClose, player }: { isOpen: boolean; onClose: ()
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
           <LinkButton onClick={() => reset("login")}>J&apos;ai déjà un compte</LinkButton>
           <LinkButton onClick={() => reset("rename")}>Changer de pseudo</LinkButton>
-          <LinkButton onClick={decline}>Ne plus être classé</LinkButton>
+          <LinkButton onClick={decline}>Retirer mon pseudo</LinkButton>
         </div>
       </form>
     );
