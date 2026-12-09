@@ -424,12 +424,74 @@ body {
 .wd-hint[data-state="open"] {
   background: var(--acc-soft);
 }
-.wd-hint[data-state="available"]:hover {
-  background: var(--acc-soft);
-}
 .wd-hint[data-state="available"] .wd-hint-icon,
 .wd-hint[data-state="open"] .wd-hint-icon {
   color: var(--acc);
+}
+/* Indice pas encore dispo : sa propre icone, simplement grisee (pas de cadenas). */
+.wd-hint[data-state="locked"] .wd-hint-icon {
+  color: currentColor;
+  opacity: 0.55;
+  filter: grayscale(1);
+}
+/* Carte d'indice qui se retourne (recto : icone/nom/essais, verso : valeur). */
+.wd-hint-card {
+  display: block;
+  perspective: 900px;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+.wd-hint-inner {
+  display: grid;
+  height: 100%;
+  min-height: 6.5rem;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+.wd-hint-inner[data-flipped="true"] {
+  transform: rotateY(180deg);
+}
+.wd-hint-face {
+  grid-area: 1 / 1;
+  min-width: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.wd-hint-back {
+  transform: rotateY(180deg);
+  overflow-wrap: anywhere;
+}
+.wd-hint-card[data-state="available"]:hover .wd-hint-face:not(.wd-hint-back) {
+  background: var(--acc-soft);
+}
+.wd-hint-card:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+/* Deblocage : petit rebond + halo, l'icone reprend sa couleur. */
+@keyframes wd-hint-unlock {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 var(--acc); }
+  35% { transform: scale(1.07); box-shadow: 0 0 0 6px var(--acc-soft), 0 0 22px var(--acc); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 transparent; }
+}
+@keyframes wd-hint-icon-pop {
+  0% { transform: scale(0.6) rotate(-12deg); }
+  50% { transform: scale(1.3) rotate(6deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+.wd-hint-face[data-just-unlocked="true"] {
+  animation: wd-hint-unlock 0.8s ease-out;
+}
+.wd-hint-face[data-just-unlocked="true"] .wd-hint-icon {
+  animation: wd-hint-icon-pop 0.6s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wd-hint-inner { transition: none; }
+  .wd-hint-face[data-just-unlocked="true"],
+  .wd-hint-face[data-just-unlocked="true"] .wd-hint-icon { animation: none; }
 }
 .wd-hint-reveal {
   border: 1.5px solid var(--acc);
