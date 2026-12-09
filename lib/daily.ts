@@ -32,6 +32,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   technique: 7,
   // Partage le créneau de « titan » : aucun univers n'a les deux modes (titan = L'Attaque des Titans ; nevron = Clair Obscur).
   nevron: 10,
+  // Partage le créneau d'« implant » : aucun univers n'a les deux modes (implant = Cyberpunk ; rire = One Piece).
+  rire: 9,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
