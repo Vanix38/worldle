@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaAppleAlt, FaCalendarDay, FaEye, FaFire, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt } from "react-icons/fa";
+import { FaAppleAlt, FaCalendarDay, FaEye, FaFire, FaGem, FaImage, FaInfinity, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt, FaUserSecret } from "react-icons/fa";
 import { GiCrossedSwords, GiGiant, GiMonsterGrasp, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
@@ -35,6 +35,7 @@ export const GAME_MODE_KINDS: Record<
   implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
   arme: { label: "Armes", icon: GiCrossedSwords, suggestion: (n) => `Armes ${n}` },
   grille: { label: "Grille", icon: FaTh, suggestion: (n) => `Grille ${n}` },
+  intrus: { label: "Qui est l'intrus ?", icon: FaUserSecret, suggestion: (n) => `Qui est l'intrus ? ${n}` },
   logo: { label: "Icônes", icon: FaShieldAlt, suggestion: (n) => `Icônes ${n}` },
 };
 const KIND_ORDER = Object.keys(GAME_MODE_KINDS) as GameModeKind[];
