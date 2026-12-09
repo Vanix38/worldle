@@ -252,10 +252,6 @@ export function getUniverses(): UniverseListItem[] {
                 : defaultGridFields((data as unknown as UniverseData).fieldMapping);
           if (gridFields.length >= 2) item.gridFields = gridFields;
           if ((getUniverseOpenings(data.id)?.tracks.length ?? 0) > 0) item.openingMode = true;
-          const gridFields = (data as Record<string, unknown>).gridFields;
-          if (Array.isArray(gridFields) && gridFields.length >= 2 && gridFields.every((f) => typeof f === "string")) {
-            item.gridFields = gridFields as string[];
-          }
           if (universeNeedsSetup(data as unknown as UniverseData)) item.needsSetup = true;
           result.push(item);
         }
