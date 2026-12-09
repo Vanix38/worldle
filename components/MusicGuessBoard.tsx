@@ -19,7 +19,7 @@ import { useDailyGame } from "@/hooks/useDailyGame";
 const STORAGE_KEY = "worlddle-musique";
 
 /** Durée écoutable (s) : 1 s au début, puis plus à chaque mauvaise réponse ou « Écouter plus ». */
-const CLIP_STEPS = [1, 2, 4, 7, 11, 16];
+export const CLIP_STEPS = [1, 2, 4, 7, 11, 16];
 
 interface MusicGameState {
   targetId: string;
@@ -34,7 +34,7 @@ function wrongCount(s: MusicGameState): number {
   return s.guessIds.filter((id) => id !== s.targetId).length + s.skips;
 }
 
-interface AudioClipPlayerProps {
+export interface AudioClipPlayerProps {
   src: string;
   /** Limite d'écoute en secondes, null = tout l'extrait. */
   limit: number | null;
@@ -44,7 +44,7 @@ interface AudioClipPlayerProps {
   steps: number[];
 }
 
-function AudioClipPlayer({ src, limit, barSeconds, steps }: AudioClipPlayerProps) {
+export function AudioClipPlayer({ src, limit, barSeconds, steps }: AudioClipPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const frameRef = useRef<number | null>(null);
   const [playing, setPlaying] = useState(false);

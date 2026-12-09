@@ -3,7 +3,7 @@
  * colonnes du jeu (JSON `"gridFields": [...]` de l'univers). Chaque case se remplit
  * avec un personnage qui coche les deux critères ; un personnage ne sert qu'une fois.
  *
- * Le générateur garantit que chaque case a au moins MIN_CELL_ANSWERS réponses et
+ * Le générateur garantit que chaque case a au moins une réponse (deux dès que possible) et
  * que la grille entière est résoluble avec 9 personnages différents (couplage).
  * Client-safe (logique pure).
  */
@@ -28,27 +28,79 @@ export interface GridPuzzle {
   answers: string[][];
 }
 
-/** Un critère doit concerner au moins ce nombre de personnages. */
-const MIN_VALUE_COUNT = 5;
-/** …et pas plus de cette part des personnages (sinon trop facile, ex. Mana). */
-const MAX_VALUE_SHARE = 0.6;
+/** Un critère doit concerner au moins ce nombre de personnages (niveau le plus souple). */
+const MIN_VALUE_COUNT = 3;
+/** …et pas plus de cette part des personnages (niveau le plus souple). */
+const MAX_VALUE_SHARE = 0.85;
 /** Critère « précis » (faction, espèce…) : au plus cette part des personnages. */
 const NARROW_SHARE = 0.15;
-/** Critères précis minimum dans une grille (dont au moins un en ligne et un en colonne). */
-const MIN_NARROW = 3;
-/** Réponses minimum par case. */
-export const MIN_CELL_ANSWERS = 2;
-/** Réponses maximum par case (au-delà, la case est trop facile). */
-export const MAX_CELL_ANSWERS = 30;
+/**
+ * Exigences de la grille, de la plus stricte à la plus souple. Le générateur essaie
+ * chaque niveau dans l'ordre : les grands univers (LoL, One Piece…) restent au premier,
+ * les petits ou ceux avec peu de colonnes (Marvel Rivals, Clair Obscur…) descendent.
+ * - minCount / maxShare : taille d'un critère (sinon trop rare / trop facile, ex. Mana) ;
+ * - minNarrow : critères précis minimum (dont au moins un en ligne et un en colonne) ;
+ * - minCell / maxCell : réponses minimum / maximum par case.
+ */
+const LEVELS = [
+  { minCount: 5, maxShare: 0.6, minNarrow: 3, minCell: 2, maxCell: 30 },
+  { minCount: 3, maxShare: 0.75, minNarrow: 2, minCell: 2, maxCell: 30 },
+  { minCount: 3, maxShare: MAX_VALUE_SHARE, minNarrow: 1, minCell: 1, maxCell: 60 },
+];
+/** Réponses minimum par case au niveau le plus strict. */
+export const MIN_CELL_ANSWERS = LEVELS[0].minCell;
+/** Réponses maximum par case au niveau le plus strict (au-delà, la case est trop facile). */
+export const MAX_CELL_ANSWERS = LEVELS[0].maxCell;
 /** Valeurs jamais utilisées comme critère. */
-const IGNORED_VALUES = new Set(["inconnu", "inconnue", "?", ""]);
+const IGNORED_VALUES = new Set([
+  "inconnu",
+  "inconnue",
+  "?",
+  "",
+  "aucun",
+  "aucune",
+  "aucun(e)",
+  "non précisé",
+  "non défini",
+  "non applicable",
+  "indéterminé",
+]);
 /** Tranches pour les colonnes chiffrées (ex. année de sortie). */
 const NUMBER_BUCKETS = 3;
 
-function valuesOf(c: Character, field: string): unknown[] {
+function valuesOf(c: Character, field: string, multivalue = false): unknown[] {
   const v = (c as unknown as Record<string, unknown>)[field];
   if (v === undefined || v === null) return [];
-  return Array.isArray(v) ? v : [v];
+  const list = Array.isArray(v) ? v : [v];
+  // Colonnes multi-valeurs écrites en texte (« Homme, Femme ») : une valeur par élément.
+  if (!multivalue) return list;
+  return list.flatMap((x) => (typeof x === "string" ? x.split(",").map((s) => s.trim()) : [x]));
+}
+
+function numberOf(c: Character, field: string): number {
+  const v = valuesOf(c, field)[0];
+  if (typeof v === "string" && v.trim() === "") return NaN;
+  return typeof v === "number" || typeof v === "string" ? Number(v) : NaN;
+}
+
+/** Colonnes jamais prises par défaut : méta (difficulté), spoiler (statut) ou trop fines (épisode). */
+const DEFAULT_EXCLUDED_FIELDS = new Set(["difficulty", "status", "firstAppearance"]);
+/** Types de colonnes prises par défaut (pas les chiffres : tranches « 27–42 » peu parlantes). */
+const GRID_FONCTIONS = new Set(["Classique", "Multivalue", "Comparaison"]);
+
+/**
+ * Colonnes de la grille quand l'univers n'a pas de `"gridFields"` : toutes les colonnes
+ * du jeu (texte, multi-valeurs, ordonnées), sauf difficulté,
+ * statut et 1ʳᵉ apparition.
+ */
+export function defaultGridFields(fieldMapping: FieldMapping | undefined): string[] {
+  if (!fieldMapping) return [];
+  const out: string[] = [];
+  for (const [field, meta] of Object.entries(fieldMapping)) {
+    if (DEFAULT_EXCLUDED_FIELDS.has(field) || !GRID_FONCTIONS.has(meta.fonction)) continue;
+    out.push(field);
+  }
+  return out;
 }
 
 /** Tous les critères possibles d'un univers. */
@@ -64,7 +116,7 @@ export function buildGridCriteria(
     const isNumber = fieldMapping?.[field]?.fonction === "ComparaisonChiffre";
     if (isNumber) {
       const nums = characters
-        .map((c) => ({ id: c.id, n: Number(valuesOf(c, field)[0]) }))
+        .map((c) => ({ id: c.id, n: numberOf(c, field) }))
         .filter((x) => Number.isFinite(x.n))
         .sort((a, b) => a.n - b.n);
       if (nums.length === 0) continue;
@@ -89,9 +141,10 @@ export function buildGridCriteria(
       }
       continue;
     }
+    const multivalue = fieldMapping?.[field]?.fonction === "Multivalue";
     const byValue = new Map<string, Set<string>>();
     for (const c of characters) {
-      for (const raw of valuesOf(c, field)) {
+      for (const raw of valuesOf(c, field, multivalue)) {
         const value = String(raw).trim();
         if (IGNORED_VALUES.has(value.toLowerCase())) continue;
         if (!byValue.has(value)) byValue.set(value, new Set());
@@ -159,7 +212,7 @@ export function buildGridPuzzle(
 
 /**
  * Tire une grille au hasard : lignes et colonnes sur des colonnes du jeu différentes,
- * au plus 2 critères par colonne du jeu, au moins MIN_NARROW critères précis, chaque case avec MIN_CELL_ANSWERS à MAX_CELL_ANSWERS
+ * au plus 2 critères par colonne du jeu, assez de critères précis, chaque case avec ni trop ni trop peu de
  * réponses, et 9 personnages différents possibles pour toute la grille.
  */
 export function generateGridPuzzle(
@@ -168,23 +221,45 @@ export function generateGridPuzzle(
   random: () => number = Math.random,
   avoid?: { rows: string[]; cols: string[] }
 ): GridPuzzle | null {
+  for (const level of LEVELS) {
+    const maxCount = characters.length * level.maxShare;
+    const usable = criteria.filter((c) => c.matches.size >= level.minCount && c.matches.size <= maxCount);
+    const puzzle = generateAtLevel(usable, criteria, characters, random, avoid, level);
+    if (puzzle) return puzzle;
+  }
+  return null;
+}
+
+function generateAtLevel(
+  usable: GridCriterion[],
+  criteria: GridCriterion[],
+  characters: Character[],
+  random: () => number,
+  avoid: { rows: string[]; cols: string[] } | undefined,
+  level: (typeof LEVELS)[number]
+): GridPuzzle | null {
   const avoidKey = avoid ? [...avoid.rows, ...avoid.cols].sort().join("|") : "";
+  // Colonne à 2 valeurs (Genre Homme/Femme, Portée…) : une seule fois par grille, sinon
+  // la grille ne fait que trier « Homme » et « Femme ».
+  const valuesPerField = new Map<string, number>();
+  for (const c of usable) valuesPerField.set(c.field, (valuesPerField.get(c.field) ?? 0) + 1);
+  const maxPerField = (field: string) => ((valuesPerField.get(field) ?? 0) <= 2 ? 1 : 2);
   for (let attempt = 0; attempt < 4000; attempt++) {
-    const pool = shuffle(criteria, random);
+    const pool = shuffle(usable, random);
     const rows: GridCriterion[] = [];
     const cols: GridCriterion[] = [];
     const perField = new Map<string, number>();
     const rowFields = new Set<string>();
     const colFields = new Set<string>();
     for (const c of pool) {
-      if ((perField.get(c.field) ?? 0) >= 2) continue;
+      if ((perField.get(c.field) ?? 0) >= maxPerField(c.field)) continue;
       const canRow = rows.length < 3 && !colFields.has(c.field);
       const canCol = cols.length < 3 && !rowFields.has(c.field);
       const fits = (other: GridCriterion[]) =>
         other.every((o) => {
           const n = [...c.matches].filter((id) => o.matches.has(id)).length;
           // même valeur dans deux colonnes (ex. Faction Darkin × Espèce Darkin) : trop évident
-          return n >= MIN_CELL_ANSWERS && o.label !== c.label;
+          return n >= level.minCell && o.label !== c.label;
         });
       let put: "row" | "col" | null = null;
       const preferRow = random() < 0.5;
@@ -201,7 +276,7 @@ export function generateGridPuzzle(
     const isNarrow = (c: GridCriterion) => c.matches.size <= narrowMax;
     const narrowRows = rows.filter(isNarrow).length;
     const narrowCols = cols.filter(isNarrow).length;
-    if (narrowRows + narrowCols < MIN_NARROW || narrowRows === 0 || narrowCols === 0) continue;
+    if (narrowRows + narrowCols < level.minNarrow || narrowRows === 0 || narrowCols === 0) continue;
     const key = [...rows, ...cols].map((c) => c.id).sort().join("|");
     if (key === avoidKey) continue;
     const puzzle = buildGridPuzzle(
@@ -211,7 +286,7 @@ export function generateGridPuzzle(
       characters
     );
     if (!puzzle) continue;
-    if (puzzle.answers.some((a) => a.length < MIN_CELL_ANSWERS || a.length > MAX_CELL_ANSWERS)) continue;
+    if (puzzle.answers.some((a) => a.length < level.minCell || a.length > level.maxCell)) continue;
     if (!hasDistinctSolution(puzzle.answers)) continue;
     return puzzle;
   }
