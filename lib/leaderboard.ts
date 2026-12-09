@@ -75,7 +75,9 @@ async function rpc<T>(fn: string, args: Record<string, unknown>): Promise<T> {
     const code = body?.message ?? "";
     throw new LeaderboardError(ERROR_MESSAGES[code] ?? "Erreur du classement, réessaie plus tard.");
   }
-  return (await res.json()) as T;
+  // Une fonction SQL « returns void » répond 204 sans corps : res.json() planterait.
+  const text = await res.text();
+  return (text ? JSON.parse(text) : null) as T;
 }
 
 export function getLocalPlayer(): LocalPlayer | null {
