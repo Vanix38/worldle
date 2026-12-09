@@ -1,5 +1,9 @@
 """Construit data/clair-obscur.json + images + CSV de relecture.
 
+Les monstres (Nevrons et Créations de Renoir, sauf les Nevrons qui parlent : KEEP_NEVRONS)
+ne sont plus dans le jeu de base (Vanix, 12-09) : ils vont dans data/nevrons/clair-obscur.json
+(mode « Nevrons », image dans public/universes/clair-obscur/nevrons/).
+
 Usage : python3 scripts/clair-obscur/build.py <dossier du zip textes (en.json)> <dossier du zip images> [csv]
 Sources : clair-obscur.fandom.com (EN, dump via la page téléphone), roster.tsv saisi à la main.
 """
@@ -42,6 +46,9 @@ LOC = {
 MULTI_HOSTS = {"Tour Sans Fin", "Manoir Suspendu"}  # lieux de défi qui réunissent presque tous les ennemis
 ELEM = {"Fire": "Feu", "Ice": "Glace", "Lightning": "Foudre", "Earth": "Terre", "Light": "Clair", "Dark": "Obscur", "Physical": "Physique", "Void": "Néant"}
 WEAK_OVERRIDE = {"Mask Keeper": ["Obscur"]}
+# Nevrons qui parlent : restent dans le jeu de base. Les autres monstres vont au mode « Nevrons ».
+KEEP_NEVRONS = {"amphorien-inacheve", "bruleur-inacheve", "cruleur-inacheve"}
+MONSTER_SPECIES = {"Nevron", "Création de Renoir"}
 
 
 def slug(s):
@@ -107,7 +114,7 @@ def timeline(spec):
     return steps
 
 
-chars, csvrows, problems = [], [], []
+chars, monsters, csvrows, problems = [], [], [], []
 seen_ids = set()
 for line in open(os.path.join(HERE, 'roster.tsv'), encoding='utf-8'):
     if line.startswith('#') or not line.strip():
@@ -141,17 +148,22 @@ for line in open(os.path.join(HERE, 'roster.tsv'), encoding='utf-8'):
     if not os.path.exists(src):
         problems.append(f'{name}: pas d\'image ({wiki}) → retiré')
         continue
+    monster = species in MONSTER_SPECIES and cid not in KEEP_NEVRONS
+    folder = 'public/universes/clair-obscur/' + ('nevrons' if monster else 'characters')
     im = Image.open(src).convert('RGBA')
     im.thumbnail((512, 512))
-    os.makedirs(os.path.join(ROOT, 'public/universes/clair-obscur/characters'), exist_ok=True)
-    im.save(os.path.join(ROOT, 'public/universes/clair-obscur/characters', cid + '.webp'), 'WEBP', quality=86)
+    os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
+    im.save(os.path.join(ROOT, folder, cid + '.webp'), 'WEBP', quality=86)
+    if monster:
+        monsters.append(c)
+        continue
     chars.append(c)
     csvrows.append([name, ' / '.join(c['aliases']), gender, species, cat, ', '.join(affl), ', '.join(c['zone']), ', '.join(c['weakness']),
                     status, stl, atl, first, h1, h2, h3, diff, wiki])
 
 FM = {
     "gender": {"header": "Genre", "fonction": "Classique", "columnWidth": "small", "description": "Homme ou Femme d'après le wiki ; « Aucun » pour les Nevrons et quand le wiki ne dit rien."},
-    "species": {"header": "Espèce", "fonction": "Classique", "description": "Humain, Gestral, Nevron, Axon, Grandis, Créature (Esquie, François), Création de Renoir ou Entité (la Peintresse)."},
+    "species": {"header": "Espèce", "fonction": "Classique", "description": "Humain, Gestral, Axon, Nevron (seulement ceux qui parlent : Amphorien, Bruleur et Cruleur inachevés), Grandis, Créature (Esquie, François) ou Entité (la Peintresse)."},
     "category": {"header": "Catégorie", "fonction": "Classique", "description": "Personnage jouable, Allié, PNJ, Marchand, Boss, Boss optionnel ou Ennemi."},
     "affiliation": {"header": "Affiliation", "fonction": "Multivalue", "description": "Expédition 33, Expédition Zéro, Lumière, Famille Dessendre, Gestrals, Nevrons, Axons, Grandis… Orange si une affiliation est commune. Sans spoiler : une affiliation révélée plus tard n'apparaît qu'une fois la zone cochée."},
     "zone": {"header": "Zone", "fonction": "Multivalue", "description": "Zones où on le croise (noms VF du jeu). Orange si une zone est commune."},
@@ -177,5 +189,9 @@ if CSV_OUT:
         w.writerow(['Nom', 'Alias', 'Genre', 'Espèce', 'Catégorie', 'Affiliation', 'Zones', 'Faiblesse', 'Statut', 'Statut sans spoiler',
                     'Affiliation sans spoiler', '1re apparition', 'Indice 1 Rôle', 'Indice 2 Capacité', 'Indice 3 Signe', 'Difficulté', 'Page wiki EN'])
         w.writerows(sorted(csvrows))
-print(len(chars), 'persos')
+os.makedirs(os.path.join(ROOT, 'data/nevrons'), exist_ok=True)
+json.dump({"source": "Wiki Fandom Clair Obscur (rendus des ennemis), noms VF : clairobscurdle.fr / monster-soluce",
+           "nevrons": sorted(monsters, key=lambda c: c['name'])},
+          open(os.path.join(ROOT, 'data/nevrons/clair-obscur.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+print(len(chars), 'persos,', len(monsters), 'monstres (mode Nevrons)')
 print('\n'.join(problems))
