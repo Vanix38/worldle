@@ -2,26 +2,21 @@
   "id": "hunterxhunter",
   "name": "Hunter × Hunter",
   "fieldMapping": {
-    "affiliation": {
-      "header": "Affiliation",
-      "fonction": "Classique",
-      "description": "Champ infobox wiki « affiliation » (hunterxhunter.fandom.com)."
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms VF/manga, noms anglais (Killua, Chrollo…), romaji et surnoms (recherche uniquement)."
     },
     "gender": {
       "header": "Genre",
       "fonction": "Classique",
-      "description": "Homme, Femme, Variable ou Inconnu (libellés wiki normalisés). Symboles ♂ / ♀ dans la grille.",
+      "description": "Homme ou Femme. Symboles ♂ / ♀ dans la grille.",
       "columnWidth": "small"
-    },
-    "occupation": {
-      "header": "Occupation",
-      "fonction": "Classique",
-      "description": "Champ infobox wiki « occupation » (hunterxhunter.fandom.com)."
     },
     "status": {
       "header": "Statut",
       "fonction": "Classique",
-      "description": "Vivant, Mort ou Inconnu (décédé, arrêté, statuts spéciaux wiki regroupés).",
+      "description": "Vivant, Mort ou Inconnu à la fin de l'anime 2011 (épisode 148). Sans spoiler : Pokkle, Ponzu, Netero et Gotô restent Vivants tant que l'arc de leur mort n'est pas coché.",
       "columnWidth": "small"
     },
     "role": {
@@ -54,36 +49,35 @@
     "type": {
       "header": "Type Nen",
       "fonction": "Classique",
-      "description": "Catégorie Nen (Renforcement, Transformation, Matérialisation, Émission, Manipulation, Spécialisation, Inconnu)."
+      "description": "Catégorie Nen (wiki EN) : Renforcement, Transformation, Matérialisation, Émission, Manipulation, Spécialisation ; Inconnu = utilise le Nen mais type jamais dit ; Aucun = n'utilise pas le Nen."
     },
     "eyes": {
       "header": "Yeux",
       "fonction": "Classique",
-      "description": "Champ infobox wiki « yeux » (hunterxhunter.fandom.com)."
+      "description": "Couleur des yeux dans l'anime 2011 (wiki EN), regroupée : Noirs, Marron, Verts, Bleus, Gris, Roses, Rouges, Violets, Jaunes, Orange, Blancs."
     },
-    "aliases": {
-      "header": "Alias",
-      "fonction": "Recherche",
-      "description": "Fusion de connu, aussi connu sous le nom, surnom et romaji (recherche / autocomplete uniquement)."
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Classique",
+      "description": "Groupes (actuels et passés) : Association Hunter, Zodiaques, Brigade Fantôme, Famille Zoldik, Fourmis-chimères, Famille Nostrad, Mafia, Bêtes de l'Ombre, Greed Island (staff), Joueurs de Greed Island, Bombers, Équipe Tsezugera, Équipe de Kaito, Tour de la Ruse, Arène Céleste, Clan Kuruta, École Shingen-ryû… ; Aucune sinon."
     },
-    "hint2": {
-      "header": "Indice 2",
-      "fonction": "Indice",
-      "hint": {
-        "prompt": "Capacités Nen",
-        "icon": "FaBolt"
-      },
-      "description": "Techniques / capacités (infobox wiki)."
+    "occupation": {
+      "header": "Occupation",
+      "fonction": "Classique",
+      "description": "Occupation principale, version courte (Hunter, Voleur, Assassin, Joueur de Greed Island, Candidat à l'examen Hunter, Chef d'escadron…)."
     },
-    "hint3": {
-      "header": "Indice 3",
-      "fonction": "Indice",
-      "hint": {
-        "prompt": "Relations",
-        "icon": "FaUsers"
-      },
-      "includeInSearch": true,
-      "description": "Liens familiaux et relations (infobox wiki)."
+    "arc": {
+      "header": "Arc",
+      "fonction": "Comparaison",
+      "order": [
+        "Examen Hunter",
+        "Arène du Ciel",
+        "Yorknew",
+        "Greed Island",
+        "Fourmis chimère",
+        "Élection 13e président"
+      ],
+      "description": "Arc de la 1ʳᵉ apparition dans l'anime 2011 (épisode, bornes dans data/hunterxhunter-chapitres-arcs.json). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
     },
     "hint1": {
       "header": "Indice 1",
@@ -92,2584 +86,4303 @@
         "prompt": "Cheveux",
         "icon": "FaPalette"
       },
-      "description": "Couleur / style des cheveux (version 2011, infobox wiki)."
+      "description": "Couleur des cheveux (anime 2011, wiki EN)."
     },
-    "arc": {
-      "header": "Arc",
-      "fonction": "Comparaison",
-      "order": [
-        "Inconnu",
-        "Examen Hunter",
-        "Arène du Ciel",
-        "Yorknew",
-        "Greed Island",
-        "Fourmis chimère",
-        "Élection 13e président"
-      ],
-      "description": "Arc anime 2011 au premier chapitre manga d’apparition (ordre chronologique). ↑ = plus tôt ; ↓ = plus tard. Bornes : data/hunterxhunter-chapitres-arcs.json."
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Capacités Nen",
+        "icon": "FaBolt"
+      },
+      "description": "Capacités Nen (noms du wiki EN, 3 max). « Aucune » = n'utilise pas le Nen ; « Inconnue » = Nen sans capacité connue."
+    },
+    "firstAppearance": {
+      "header": "Indice 3",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "1ʳᵉ apparition",
+        "icon": "FaTv"
+      },
+      "description": "Épisode de l'anime 2011 où le perso apparaît pour la première fois (wiki EN)."
     }
   },
-  "fieldPrevalence": {
-    "gender": 1,
-    "status": 1,
-    "role": 1,
-    "difficulty": 1,
-    "arc": 1,
-    "occupation": 0.9005847953216374,
-    "hint1": 0.8654970760233918,
-    "eyes": 0.8070175438596491,
-    "aliases": 0.5497076023391813,
-    "type": 0.42105263157894735,
-    "hint2": 0.38011695906432746,
-    "affiliation": 0.3684210526315789,
-    "hint3": 0.3508771929824561
-  },
-  "wikiInfoboxKeys": [
-    "affiliation",
-    "anime debut",
-    "capacites",
-    "cheveux",
-    "galerie",
-    "genre",
-    "image",
-    "manga debut",
-    "numero pendant l’exam",
-    "occupation",
-    "relations",
-    "statut",
-    "type",
-    "yeux"
-  ],
   "characters": [
     {
       "id": "abe-freecss",
       "name": "Abe",
+      "aliases": [
+        "Ging and Mito's Grandmother"
+      ],
       "gender": "Femme",
       "status": "Vivant",
-      "hint1": "Gris",
-      "hint3": "Mito, Jin, Gon",
-      "firstAppearance": "Épisode 1",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 1",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Inconnu",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "hint1": "Gris",
+      "hint2": "Aucune"
     },
     {
       "id": "abengane",
-      "name": "Abe",
+      "name": "Abengane",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Exorciste",
-      "type": "Matérialisation",
-      "hint1": "Noirs",
-      "hint2": "Exorcisme",
-      "firstAppearance": "Épisode 60",
-      "aliases": [
-        "Abengane"
-      ],
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Matérialisation",
+      "eyes": "Marron",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Exorciste",
+      "hint1": "Noirs",
+      "hint2": "Exorcism"
     },
     {
       "id": "agon",
       "name": "Agon",
       "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Inconnu",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Gris",
+      "status": "Mort",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Gris",
+      "hint2": "Aucune"
     },
     {
       "id": "amana",
       "name": "Amana",
       "gender": "Femme",
-      "eyes": "Marrons",
-      "status": "Inconnu",
-      "occupation": "Joueuse de Greed Island",
-      "hint1": "Noirs",
+      "status": "Mort",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 67",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "amane",
       "name": "Amane",
       "gender": "Femme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Zoldik",
-      "hint3": "Tsubone",
-      "hint1": "Noirs",
       "arc": "Élection 13e président",
       "firstAppearance": "Épisode 140",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Majordome",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "amori",
       "name": "Amori",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Bruns Clairs",
-      "firstAppearance": "Épisode 3",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Frères Amori",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "aruka-zoldik",
       "name": "Aruka Zoldik",
-      "gender": "Féminin",
-      "eyes": "Bleu",
-      "status": "Vivant",
-      "type": "Spécialisation",
       "aliases": [
         "Aruka Zorudikku",
         "Chose (Par les Zoldik)",
-        "Monstre (Par les Zoldik)"
+        "Monstre (Par les Zoldik)",
+        "Alluka Zoldyck"
       ],
-      "hint2": "Voeux infinis",
-      "hint3": "Maha, Zeno, Silva, Kikyo, Irumi, Miruki, Kirua, Karuto, Nanika",
-      "hint1": "Noir",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Élection 13e président",
       "firstAppearance": "Épisode 138",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Spécialisation",
+      "eyes": "Bleus",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Aucune",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "assam",
+      "name": "Assam",
+      "aliases": [
+        "Assamu"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 61",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "asuta",
       "name": "Asuta",
+      "aliases": [
+        "Asta"
+      ],
       "gender": "Femme",
-      "eyes": "Noir",
-      "status": "Inconnu",
-      "occupation": "Joueuse de Greed Island",
-      "hint1": "Oranges",
+      "status": "Mort",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 62",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Roux",
+      "hint2": "Inconnue"
     },
     {
       "id": "banana-kavaro",
       "name": "Banana Kavaro",
+      "aliases": [
+        "Banana Kavāo"
+      ],
       "gender": "Femme",
-      "eyes": "Verts forêts",
       "status": "Vivant",
-      "occupation": "Hunter amateur",
-      "hint1": "Pêche",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 77",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Équipe de Kaito",
+      "occupation": "Hunter amateur",
+      "hint1": "Pêche",
+      "hint2": "Aucune"
     },
     {
       "id": "bara",
       "name": "Bara",
       "gender": "Homme",
       "status": "Vivant",
-      "affiliation": "Boomer",
-      "occupation": "Joueur de Greed Island;Boomer",
-      "hint3": "Genthru, Sabu",
-      "hint1": "brun",
       "arc": "Greed Island",
-      "firstAppearance": "Épisode 63",
-      "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "firstAppearance": "Épisode 64",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Bombers",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Bleus",
+      "hint2": "Inconnue"
     },
     {
       "id": "barbon",
       "name": "Barbon",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Mort",
-      "occupation": "Charmeur de serpents / Candidat à l'examen Hunter",
-      "hint1": "Noirs",
-      "firstAppearance": "Épisode 3",
       "aliases": [
-        "Bābon"
+        "Bābon",
+        "Bourbon"
       ],
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "bari",
+      "name": "Bari",
+      "aliases": [
+        "Barry",
+        "Barī"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 66",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Équipe Tsezugera"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "baruda",
+      "name": "Baruda",
+      "aliases": [
+        "Balda",
+        "Barudā"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 78",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "basho",
+      "name": "Bashô",
+      "aliases": [
+        "Basho",
+        "Bashō"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 39",
+      "role": "Tritagoniste",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Famille Nostrad"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Bruns",
+      "hint2": "Great Hiker"
+    },
+    {
+      "id": "battera",
+      "name": "Battera",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 59",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Gris",
+      "affiliation": "Aucune",
+      "occupation": "Milliardaire",
+      "hint1": "Gris",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "bean",
+      "name": "Bean",
+      "aliases": [
+        "Bīn"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 51",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Bleus",
+      "affiliation": "Mafia",
+      "occupation": "Mafieux",
+      "hint1": "Blonds",
+      "hint2": "Aucune"
     },
     {
       "id": "beans",
-      "name": "Beans Maamen",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "affiliation": "Association Hunter",
-      "occupation": "Isaac Netero",
+      "name": "Beans",
       "aliases": [
-        "Bīnzu"
+        "Bīnzu",
+        "Mamen Beans",
+        "Māmen Bīnzu"
       ],
-      "hint3": "Isaac Netero",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Facile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Association Hunter",
+      "occupation": "Secrétaire",
+      "hint1": "Chauve",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "bendotto",
+      "name": "Bendotto",
+      "aliases": [
+        "Bendot"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 8",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Tour de la Ruse",
+      "occupation": "Prisonnier",
+      "hint1": "Chauve",
+      "hint2": "Aucune"
     },
     {
       "id": "binolt",
       "name": "Binolt",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "occupation": "Greed Island",
-      "type": "Spécialisation",
       "aliases": [
-        "Binoruto"
+        "Binoruto",
+        "Binōruto"
       ],
-      "hint2": "Scissor Hands",
-      "hint1": "Rouges",
+      "gender": "Homme",
+      "status": "Inconnu",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 63",
-      "role": "Antagoniste Majeur",
-      "difficulty": "Moyen"
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Rouges",
+      "hint2": "Scissor Hands"
     },
     {
       "id": "biscuit-kruger",
-      "name": "Biscuits Krueger",
-      "gender": "Femme",
-      "eyes": "Roses",
-      "status": "Vivant",
-      "affiliation": "Société Hunter",
-      "occupation": "Greed Island",
-      "type": "Transformation",
+      "name": "Biscuit Krueger",
       "aliases": [
         "Biske",
         "Bisuketto Kurūgā"
       ],
-      "hint2": "Kukki l'esthéticienne magicienne",
-      "hint1": "Blonds",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 60",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
+      "difficulty": "Très facile",
+      "type": "Transformation",
+      "eyes": "Roses",
+      "affiliation": [
+        "Association Hunter",
+        "École Shingen-ryû"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blonds",
+      "hint2": "Magical Esthetician"
+    },
+    {
+      "id": "bizev",
+      "name": "Bizev",
+      "aliases": [
+        "Bizeff",
+        "Bizefu"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 105",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Gorteau-Est",
+      "occupation": "Homme politique",
+      "hint1": "Gris",
+      "hint2": "Aucune"
     },
     {
       "id": "bodoro",
       "name": "Bodoro",
       "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Inconnu",
-      "occupation": "Artiste Martial / Candidat à l'examen Hunter",
-      "hint1": "Gris",
+      "status": "Mort",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Gris",
+      "hint2": "Aucune"
     },
     {
       "id": "boki",
       "name": "Boki",
+      "aliases": [
+        "Small Beetle",
+        "Shōkōchū-gata"
+      ],
       "gender": "Homme",
-      "eyes": "Violets",
       "status": "Mort",
-      "occupation": "Soldat Kimera Ant",
-      "type": "Manipulation",
-      "firstAppearance": "Épisode 96",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 96",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Manipulation",
+      "eyes": "Violets",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Chauve",
+      "hint2": "Joystick Manipulation"
     },
     {
       "id": "bonorenof-ndongo",
       "name": "Bonorenof Ndongo",
+      "aliases": [
+        "Bonorenofu",
+        "Bonolenov Ndongo",
+        "Bonorenofu Ndongo"
+      ],
       "gender": "Homme",
       "status": "Vivant",
-      "affiliation": "Brigade Fantôme, Gyudondondo",
-      "occupation": "Brigade Fantôme",
-      "type": "Matérialisation",
-      "aliases": [
-        "Bonorenofu"
-      ],
-      "hint2": "Battle Cantabile : Prologue / Battle Cantabile : Jupiter",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Chauve",
+      "hint2": "Battle Cantabile"
+    },
+    {
+      "id": "bopobo",
+      "name": "Bopobo",
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 67",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Greed Island",
+      "occupation": "Prisonnier",
+      "hint1": "Chauve",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "botobai-gigante",
+      "name": "Botobai Gigante",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
     },
     {
       "id": "buhara",
       "name": "Buhara",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Hunter Gourmet",
-      "hint1": "Noirs",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 6",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "burovuta",
       "name": "Burovûta",
+      "aliases": [
+        "Bloster",
+        "Burovūda"
+      ],
       "gender": "Homme",
       "status": "Vivant",
-      "affiliation": "soldat kimera ant",
-      "type": "Émission",
-      "hint2": "mitraillettes aux poings",
-      "hint1": "chauve",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 78",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Émission",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Chauve",
+      "hint2": "Aura Blasts"
     },
     {
       "id": "bushidora-ambitious",
       "name": "Bushidora Ambitious",
-      "gender": "Homme",
-      "eyes": "Bleu",
-      "status": "Inconnu",
-      "affiliation": "Groupe Seirin",
-      "occupation": "Single Hunter, Black List",
       "aliases": [
         "Bushidora Anbishasu"
       ],
-      "hint3": "Teradin, Loupe",
-      "hint1": "Marron",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Élection 13e président",
       "firstAppearance": "Épisode 141",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "cheadle-yorkshire",
+      "name": "Cheadle Yorkshire",
+      "aliases": [
+        "Chīdoru Yōkushā"
+      ],
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Tritagoniste",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Verts",
+      "hint2": "Inconnue"
     },
     {
       "id": "cherry",
       "name": "Cherry",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Mort",
-      "occupation": "Artiste martial",
-      "hint1": "Noirs",
-      "firstAppearance": "Épisode 5",
       "aliases": [
-        "Cheri"
+        "Cheri",
+        "Cherī"
       ],
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
     },
     {
       "id": "cocco",
       "name": "Cocco",
-      "gender": "Femme",
-      "eyes": "Marrons",
-      "status": "Vivant",
-      "occupation": "Pésentatrice de la Tour Céleste",
-      "hint1": "Orange",
-      "firstAppearance": "Épisode 27",
       "aliases": [
-        "kokko"
+        "kokko",
+        "Kokko"
       ],
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Arène du Ciel",
+      "firstAppearance": "Épisode 27",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Arène Céleste",
+      "occupation": "Présentatrice",
+      "hint1": "Roux",
+      "hint2": "Aucune"
     },
     {
       "id": "coco-chan",
       "name": "Coco Loo",
-      "gender": "Femme",
-      "eyes": "Verts",
-      "status": "Vivant",
-      "occupation": "Cri d'effroi",
       "aliases": [
-        "Kokoru"
+        "Kokoru",
+        "Koko Rū"
       ],
-      "hint1": "Oranges clairs",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 22",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Aucune",
+      "occupation": "Guide touristique",
+      "hint1": "Roux",
+      "hint2": "Aucune"
     },
     {
       "id": "darzolne",
       "name": "Darzolne",
-      "gender": "Homme",
-      "status": "Inconnu",
       "aliases": [
-        "Darutsorune"
+        "Darutsorune",
+        "Dalzollene"
       ],
-      "affiliation": "Clan Nostrad",
-      "occupation": "Chef des gardes du corps de Neon",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 39",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Garde du corps",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "djido",
       "name": "Djido",
-      "gender": "Homme",
-      "eyes": "Vert",
-      "status": "Inconnu",
-      "occupation": "Commandant d'escadron Chimera Ant",
-      "type": "Matérialisation",
       "aliases": [
-        "Jittu"
+        "Jittu",
+        "Cheetu",
+        "Jītu"
       ],
-      "hint2": "Arbalète à griffes / Monroe Walk",
-      "hint1": "Violet",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 78",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Matérialisation",
+      "eyes": "Verts",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Violets",
+      "hint2": [
+        "Tag",
+        "Conjured Crossbow and Claws",
+        "Monroe Walk"
+      ]
+    },
+    {
+      "id": "dwun",
+      "name": "Dwun",
+      "aliases": [
+        "Dūn"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 75",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Greed Island"
+      ],
+      "occupation": "Game Master",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "eather",
       "name": "Eather",
-      "gender": "Femme",
-      "eyes": "Bleus",
-      "status": "Vivant",
-      "occupation": "Hacker Hunter ; Game Master de Greed Island",
       "aliases": [
-        "Īta"
+        "Īta",
+        "Eta"
       ],
-      "hint3": "Elena (Soeur jumelle)",
-      "hint1": "Blancs",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 60",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": "Greed Island",
+      "occupation": "Game Master",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
     },
     {
       "id": "elena",
       "name": "Elena",
-      "gender": "Femme",
-      "eyes": "Roses",
-      "status": "Vivant",
-      "occupation": "Game Master",
-      "hint1": "Blancs",
-      "hint3": "Eather(Soeur jumelle)",
-      "firstAppearance": "Épisode 65",
       "aliases": [
         "Erena"
       ],
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 65",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Rouges",
+      "affiliation": "Greed Island",
+      "occupation": "Game Master",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
     },
     {
       "id": "elisa",
       "name": "Elisa",
-      "gender": "Femme",
-      "eyes": "Violets",
-      "status": "Vivant",
-      "affiliation": "clan nostrad",
       "aliases": [
-        "Eriza"
+        "Eriza",
+        "Eliza"
       ],
-      "hint3": "Sukuwara",
-      "hint1": "Violets",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Violets",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Domestique",
+      "hint1": "Violets",
+      "hint2": "Aucune"
     },
     {
       "id": "feitan-portor",
       "name": "Feitan Portor",
-      "gender": "Homme",
-      "eyes": "Violet",
-      "status": "Vivant",
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "type": "Transformation",
       "aliases": [
         "Feitan Pōtoo"
       ],
-      "hint2": "Pain Packer / Rising Sun",
-      "hint1": "Noir",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Transformation",
+      "eyes": "Gris",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Noirs",
+      "hint2": [
+        "Pain Packer",
+        "Rising Sun"
+      ]
     },
     {
       "id": "franklin-bordeaux",
       "name": "Franklin Bordeaux",
-      "gender": "Homme",
-      "eyes": "Violets",
-      "status": "Vivant",
-      "occupation": "Brigade Fantôme",
-      "type": "Émission",
       "aliases": [
-        "Furankurin"
+        "Furankurin",
+        "Franklin Bordeau",
+        "Furankurin Borudō"
       ],
-      "hint2": "Double Machine Gun",
-      "hint1": "Bruns",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Émission",
+      "eyes": "Marron",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Violets",
+      "hint2": "Double Machine Gun"
     },
     {
       "id": "frere-oroso",
       "name": "Frère Oroso",
-      "gender": "Homme",
-      "eyes": "Jaunes",
-      "status": "Mort",
-      "affiliation": "Fourmis chimères, Escouade de Léol",
-      "occupation": "Capitaine Fourmi chimère",
-      "type": "Inconnu",
       "aliases": [
         "Oroso (frère)",
         "Ortho Brother",
-        "オロソ兄"
+        "Ortho Siblings",
+        "Oroso Kyōdai"
       ],
-      "hint2": "Darts De Darts (lancer de fléchettes)",
-      "hint3": "Sœur Oroso, Kobarn, Kirua Zoldik, Furatta, Léol",
-      "hint1": "Blonds",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 101",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Jaunes",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Blonds",
+      "hint2": "Dart De Darts"
     },
     {
       "id": "fukuro",
       "name": "Fukuro",
-      "gender": "Homme",
-      "status": "Vivant",
-      "type": "Matérialisation",
       "aliases": [
         "Fukurō",
-        "La Chouette"
+        "La Chouette",
+        "Owl"
       ],
-      "affiliation": "Bêtes de l'Ombre, Dix parrains",
-      "occupation": "Garde du corps",
-      "hint2": "Fun Fun Cloth",
+      "gender": "Homme",
+      "status": "Inconnu",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 43",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Matérialisation",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Mafia",
+        "Bêtes de l'Ombre"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Bruns",
+      "hint2": "Fun Fun Cloth"
     },
     {
       "id": "furatta",
       "name": "Furatta",
+      "aliases": [
+        "Flutter"
+      ],
       "gender": "Homme",
-      "status": "Inconnu",
-      "affiliation": "Fourmi-chimère",
-      "type": "Matérialisation",
-      "occupation": "Membre de l'armée du Roi / Soldat",
-      "hint2": "Libellule Satellites",
-      "hint3": "Léol, Hirin, Djido",
-      "hint1": "Noirs",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 81",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Noirs",
+      "hint2": [
+        "Satellitonbo",
+        "Super Eye"
+      ]
     },
     {
       "id": "gashita-bellam",
       "name": "Gashita Bellam",
+      "aliases": [
+        "Gashta Bellam",
+        "Gashita Beramu"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Hunter",
-      "hint3": "Zetsuku Bellam",
-      "hint1": "Noirs",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 60",
-      "role": "Tritagoniste",
-      "difficulty": "Difficile"
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "genthru",
+      "name": "Genthru",
+      "aliases": [
+        "Gensurū"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 61",
+      "role": "Antagoniste Majeur",
+      "difficulty": "Facile",
+      "type": "Matérialisation",
+      "eyes": "Orange",
+      "affiliation": "Bombers",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Blonds",
+      "hint2": [
+        "Little Flower",
+        "Countdown"
+      ]
     },
     {
       "id": "gereta",
       "name": "Gereta",
+      "aliases": [
+        "Geretta"
+      ],
       "gender": "Homme",
-      "eyes": "Marrons",
-      "status": "Inconnu",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Noirs",
+      "status": "Mort",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
-      "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
     },
     {
       "id": "geru",
       "name": "Geru",
-      "gender": "Femme",
-      "eyes": "Violets",
-      "status": "Vivant",
-      "affiliation": "Association Hunter, Zodiaques",
-      "occupation": "Zodiaque",
       "aliases": [
-        "Serpent (Par les Zodiaques)"
+        "Serpent (Par les Zodiaques)",
+        "Gel"
       ],
-      "hint1": "Noirs",
-      "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 137",
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Snake Arm"
+    },
+    {
+      "id": "gido",
+      "name": "Gido",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Arène du Ciel",
+      "firstAppearance": "Épisode 29",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Renforcement",
+      "eyes": "Inconnu",
+      "affiliation": "Arène Céleste",
+      "occupation": "Combattant",
+      "hint1": "Inconnu",
+      "hint2": [
+        "Battle Waltz",
+        "Tornado Top",
+        "Shotgun Blues"
+      ]
     },
     {
       "id": "ging-freecss",
       "name": "Ging Freecss",
-      "gender": "Homme",
-      "eyes": "Cafe",
-      "status": "Vivant",
-      "affiliation": "Association Hunter, Greed Island, Beyond Netero, Zodiaques",
-      "occupation": "Hunter",
-      "type": "Inconnu",
       "aliases": [
         "Jin Furīkusu"
       ],
-      "hint2": "Warping Punch* / Ultrasons* / *(copie amélioré des techniques de Leolio)",
-      "hint3": "Gon Freecss, Mito Freecss, Abe Freecss",
-      "hint1": "Noir",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
-      "firstAppearance": "Épisode 37",
+      "firstAppearance": "Épisode 1",
       "role": "Tritagoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques",
+        "Greed Island"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": [
+        "Remote Punch",
+        "Ultrasound",
+        "Phasing Bullets"
+      ]
+    },
+    {
+      "id": "ginta",
+      "name": "Ginta",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "gon-freecss",
       "name": "Gon Freecss",
-      "gender": "Homme",
-      "eyes": "Marrons",
-      "status": "Vivant",
-      "occupation": "Hunter",
-      "type": "Renforcement",
       "aliases": [
         "Gon Furīkusu"
       ],
-      "hint2": "Jajanken : / Pierre / Papier / Ciseaux /",
-      "hint3": "Jin Freecss, Mito Freecss, Abe Freecss",
-      "hint1": "Noir verdâtre",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
-      "firstAppearance": "Épisode 0",
+      "firstAppearance": "Épisode 1",
       "role": "Protagoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Renforcement",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Jajanken"
     },
     {
       "id": "goto",
       "name": "Gotô",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Inconnu",
-      "type": "Renforcement",
       "aliases": [
-        "Gotō"
+        "Gotō",
+        "Gotoh"
       ],
-      "affiliation": "La Famille Zoldik",
-      "occupation": "Employé de la famille Zoldik",
-      "hint2": "Balles de pièces de monnaie",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Élection 13e président"
+        }
+      ],
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 22",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Noirs",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Majordome",
+      "hint1": "Noirs",
+      "hint2": "Coin Gatling"
     },
     {
       "id": "gozu",
       "name": "Gozu",
+      "aliases": [
+        "Goz"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Inconnu",
-      "occupation": "Guerrier de Bianu, Mercenaire",
-      "hint1": "Noirs",
+      "status": "Mort",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "hanse",
+      "name": "Hanse",
+      "aliases": [
+        "Hanze"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 67",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Blonds",
+      "hint2": "Inconnue"
     },
     {
       "id": "hanzo",
       "name": "Hanzo",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "occupation": "Ninja / Information Hunter",
       "aliases": [
         "Hanzō"
       ],
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Transformation",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Ninja",
+      "hint1": "Chauve",
+      "hint2": "Hanzo Skill 4"
     },
     {
       "id": "haruna",
       "name": "Haruna",
       "gender": "Femme",
-      "eyes": "Verts olives",
       "status": "Vivant",
-      "occupation": "Mère",
-      "hint1": "Prunes",
-      "hint3": "Reina(fille) / Kuruto(Fils) / Shidore(Reincarnation de Reina) / Koruto(Reincarnation de Kuruto)",
-      "firstAppearance": "Épisode 77",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "hint1": "Prune",
+      "hint2": "Aucune"
     },
     {
       "id": "hina",
-      "name": "Hirin",
-      "gender": "Femme",
-      "eyes": "Marrons",
-      "status": "Vivant",
-      "occupation": "Kimera ant Capitaine de troupe",
+      "name": "Hina",
       "aliases": [
-        "Hina",
-        "Hirin(Ancien prénom)"
+        "Hirin"
       ],
-      "hint2": "Exorcisme",
-      "hint1": "Blonds",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 81",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Spécialisation",
+      "eyes": "Marron",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Blonds",
+      "hint2": "Exorcism"
+    },
+    {
+      "id": "hiru",
+      "name": "Hiru",
+      "aliases": [
+        "Leech"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 43",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Manipulation",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Mafia",
+        "Bêtes de l'Ombre"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Noirs",
+      "hint2": "Leech Manipulation"
     },
     {
       "id": "hisaku",
       "name": "Hisaku",
+      "aliases": [
+        "Pisaku",
+        "Pisac"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
       "occupation": "Joueur de Greed Island",
       "hint1": "Noirs",
-      "firstAppearance": "Épisode 60",
-      "aliases": [
-        "Pisaku"
-      ],
-      "arc": "Greed Island",
-      "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "hint2": "Inconnue"
     },
     {
       "id": "hisoka-morow",
-      "name": "Hisoka Morrow",
-      "gender": "Homme",
-      "eyes": "Jaune",
-      "status": "Vivant",
-      "affiliation": "Association Hunter, Brigade Fantôme",
-      "occupation": "Hunter, Brigade Fantôme",
-      "type": "Transformation",
+      "name": "Hisoka",
       "aliases": [
         "Hisoka le magicien",
-        "Hisoka Morou"
+        "Hisoka Morou",
+        "Hisoka Morow",
+        "Hisoka Morō"
       ],
-      "hint2": "Bungie Gum / Texture trompeuse",
-      "hint1": "Rouge orangé",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Deuteragoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Transformation",
+      "eyes": "Jaunes",
+      "affiliation": [
+        "Association Hunter",
+        "Brigade Fantôme"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Rouges",
+      "hint2": [
+        "Bungee Gum",
+        "Texture Surprise"
+      ]
+    },
+    {
+      "id": "ickshonpe-katocha",
+      "name": "Ickshonpe Katocha",
+      "aliases": [
+        "Ikkushonpe Kattūcha"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 141",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Inconnu",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Inconnu",
+      "hint2": "Inconnue"
     },
     {
       "id": "ikarugo",
       "name": "Ikarugo",
-      "gender": "Homme",
-      "eyes": "Turquoise",
-      "status": "Vivant",
-      "affiliation": "Équipe d'extermination des Fourmis chimères",
-      "occupation": "Soldat Kimera Ant, Ex-capitaine",
-      "type": "Renforcement",
       "aliases": [
-        "Ikalgo",
-        "イカルゴ"
+        "Ikalgo"
       ],
-      "hint2": "Poupées vivantes / Fleadom",
-      "hint3": "Kirua Zoldik, Koruto, Reine des Fourmis chimères",
-      "hint1": "Aucun",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 100",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Bleus",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Aucun",
+      "hint2": [
+        "Fleadom",
+        "Living Dead Dolls"
+      ]
     },
     {
       "id": "imori",
       "name": "Imori",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Bruns clairs",
-      "firstAppearance": "Épisode 3",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Frères Amori",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Châtains",
+      "hint2": "Aucune"
     },
     {
       "id": "irumi-zoldik",
       "name": "Irumi Zoldik",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "affiliation": "Famille Zoldik, Brigade Fantôme, Association Hunter",
-      "occupation": "Assassin Zoldik, Hunter, Membre n°11 Brigade Fantôme",
-      "type": "Manipulation",
       "aliases": [
         "Illumi Zoldyck",
         "Gitarakuru",
         "Illu",
-        "イルミゾルディック"
+        "Irumi Zorudikku"
       ],
-      "hint2": "Needle Men / Déguisement / Regard hypnotique",
-      "hint3": "Silva Zoldik, Kikyô Zoldik, Kirua Zoldik, Miruki Zoldik, Kuroro Lucifer, Hisoka",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
-      "firstAppearance": "Épisode 15",
+      "firstAppearance": "Épisode 3",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Manipulation",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Famille Zoldik",
+        "Brigade Fantôme"
+      ],
+      "occupation": "Assassin",
+      "hint1": "Noirs",
+      "hint2": [
+        "Body Alteration",
+        "Hypnotic Spell",
+        "Corpse Control"
+      ]
     },
     {
       "id": "isaac-netero",
       "name": "Isaac Netero",
-      "gender": "Homme",
-      "eyes": "Bruns",
-      "status": "Inconnu",
-      "type": "Renforcement",
       "aliases": [
         "Aizakku Netero",
         "Président"
       ],
-      "affiliation": "Association Hunter, Groupe Seirin",
-      "occupation": "Association Hunter",
-      "hint2": "Hyakushiki Kannon",
-      "hint3": "Beyond Netero",
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Fourmis chimère"
+        }
+      ],
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 6",
       "role": "Deuteragoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Renforcement",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Président de l'Association",
+      "hint1": "Blancs",
+      "hint2": "100-Type Guanyin Bodhisattva"
     },
     {
       "id": "isaku",
       "name": "Isaku",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 61",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
       "occupation": "Joueur de Greed Island",
       "hint1": "Gris",
-      "firstAppearance": "Épisode 61",
-      "arc": "Greed Island",
-      "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "hint2": "Aucune"
     },
     {
       "id": "iwalenkov",
       "name": "Iwalenkov",
-      "gender": "Homme",
-      "eyes": "Verts",
-      "status": "Mort",
-      "occupation": "Hunter / Garde du corps",
-      "hint1": "Bruns",
-      "firstAppearance": "Épisode 41",
       "aliases": [
-        "Iwarenkofu"
+        "Iwarenkofu",
+        "Ivlenkov"
       ],
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Yorknew",
+      "firstAppearance": "Épisode 41",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Garde du corps",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "jeitosari",
       "name": "Jeitosari",
+      "aliases": [
+        "Jeitsari"
+      ],
       "gender": "Homme",
-      "eyes": "Verts foncés",
-      "status": "Inconnu",
-      "hint1": "Noirs",
-      "firstAppearance": "Épisode 59",
+      "status": "Vivant",
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 59",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "jisper",
+      "name": "Jisper",
+      "aliases": [
+        "Jispa",
+        "Jisupā"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 61",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Violets",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Blonds et bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "jito",
       "name": "Jito",
-      "gender": "Homme",
-      "status": "Mort",
-      "occupation": "Joueur de Greed Island",
-      "hint1": "Noirs",
-      "firstAppearance": "Épisode 60",
       "aliases": [
         "Jiito"
       ],
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "jones",
+      "name": "Jonès",
+      "aliases": [
+        "Johness",
+        "Jonesu"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 8",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Bleus",
+      "affiliation": "Tour de la Ruse",
+      "occupation": "Prisonnier",
+      "hint1": "Blonds",
+      "hint2": "Aucune"
     },
     {
       "id": "kaito",
       "name": "Kaito",
-      "gender": "Homme",
-      "status": "Inconnu",
-      "occupation": "Hunter",
-      "type": "Matérialisation",
       "aliases": [
-        "Baleinosse"
+        "Baleinosse",
+        "Kite"
       ],
-      "hint2": "Crazy Slot",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
-      "firstAppearance": "Épisode 76",
+      "firstAppearance": "Épisode 1",
       "role": "Deuteragoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Matérialisation",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Équipe de Kaito"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blancs",
+      "hint2": "Crazy Slots"
     },
     {
       "id": "kanaria",
       "name": "Kanaria",
+      "aliases": [
+        "Canary"
+      ],
       "gender": "Femme",
       "status": "Vivant",
-      "occupation": "Apprentie Majordome des Zoldiks",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 23",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Gris",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Majordome",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "kanzai",
+      "name": "Kanzai",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Roux et noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "kara",
       "name": "Kara",
+      "aliases": [
+        "Khara"
+      ],
       "gender": "Femme",
-      "eyes": "Jaunes",
       "status": "Vivant",
-      "occupation": "Hunter",
-      "hint1": "Rouges",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 14",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Jaunes",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Rouges",
+      "hint2": "Inconnue"
     },
     {
       "id": "karuto-zoldik",
       "name": "Karuto Zoldik",
-      "gender": "Homme",
-      "eyes": "Roses",
-      "status": "Vivant",
-      "affiliation": "Famille Zoldik",
-      "occupation": "Assassin Zoldik / Membre n°4 de la Brigade Fantôme",
-      "type": "Manipulation",
       "aliases": [
         "Caltt",
-        "Caltt (1999)",
-        "Karuto Zorudikku"
+        "Karuto Zorudikku",
+        "Kalluto Zoldyck"
       ],
-      "hint2": "Paper Manipulation / Surveillance Paper Dolls / Paper Fan Blade / Dancing Serpent's Bite",
-      "hint3": "Maha Zoldik, Zzigg Zoldik, Zeno Zoldik, Silva Zoldik, Kikyô Zoldik, Irumi Zoldik, Miruki Zoldik, Kirua Zoldik, Aruka Zoldik",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 23",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Roses",
+      "affiliation": [
+        "Famille Zoldik",
+        "Brigade Fantôme"
+      ],
+      "occupation": "Assassin",
+      "hint1": "Noirs",
+      "hint2": [
+        "Surveillance Paper Dolls",
+        "Dance of the Serpent's Bite"
+      ]
     },
     {
       "id": "kastro",
       "name": "Kastro",
-      "gender": "Homme",
-      "eyes": "Bleus",
-      "status": "Inconnu",
-      "occupation": "Tour céleste",
-      "type": "Renforcement",
       "aliases": [
         "Kasutoro"
       ],
-      "hint2": "Morsure du tigre, DoppelGanger, Véritable morsure du tigre",
-      "hint1": "Blancs",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Arène du Ciel",
       "firstAppearance": "Épisode 31",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Bleus",
+      "affiliation": "Arène Céleste",
+      "occupation": "Combattant",
+      "hint1": "Blancs",
+      "hint2": [
+        "Tiger Bite Fist",
+        "Double",
+        "True Tiger Bite Fist"
+      ]
     },
     {
       "id": "kasuga",
       "name": "Kasuga",
       "gender": "Femme",
-      "eyes": "Violets clairs",
       "status": "Mort",
-      "occupation": "Zoldik",
-      "hint1": "Verts-gris",
-      "firstAppearance": "Épisode 138",
       "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 138",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Domestique",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "kazusoul",
+      "name": "Kazusoul",
+      "aliases": [
+        "Kazsule",
+        "Kazusūru"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 62",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Gris",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "kenmi",
       "name": "Kenmi",
       "gender": "Homme",
       "status": "Vivant",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 5",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Inconnu",
+      "affiliation": "Aucune",
       "occupation": "Candidat à l'examen Hunter",
       "hint1": "Noirs",
-      "firstAppearance": "Épisode 26",
-      "arc": "Examen Hunter",
-      "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "hint2": "Aucune"
     },
     {
-      "id": "kenzaki",
-      "name": "Kenzaki",
+      "id": "kesu",
+      "name": "Kesû",
+      "aliases": [
+        "Kess",
+        "Kesū"
+      ],
       "gender": "Homme",
-      "status": "Mort",
-      "firstAppearance": "Épisode 143",
-      "arc": "Élection 13e président",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 66",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Équipe Tsezugera"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Châtains",
+      "hint2": "Silent Worker"
     },
     {
       "id": "kikyo-zoldik",
       "name": "Kikyô Zoldik",
+      "aliases": [
+        "Kikyô Zorudikku",
+        "Kikyo Zoldyck",
+        "Kikyō Zorudikku"
+      ],
       "gender": "Femme",
       "status": "Vivant",
-      "affiliation": "Famille Zoldik",
-      "occupation": "Assassin à gages",
-      "type": "Manipulation",
-      "aliases": [
-        "Kikyô Zorudikku"
-      ],
-      "hint2": "Nom inconnu",
-      "hint3": "Maha, Zeno, Silva, Irumi, Miruki, Kirua, Aruka, Karuto",
-      "hint1": "Noir",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 23",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Inconnu",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Assassin",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "kirua-zoldik",
       "name": "Kirua Zoldik",
-      "gender": "Homme",
-      "eyes": "2011)",
-      "status": "Vivant",
-      "affiliation": "Famille Zoldik",
-      "occupation": "Hunter, Famille Zoldik",
-      "type": "Transformation",
       "aliases": [
-        "Kikyô Zoldik)",
-        "Kiru (par Irumi",
-        "Kirua Zorudikku"
+        "Kirua Zorudikku",
+        "Killua Zoldyck",
+        "Killua"
       ],
-      "hint2": "Foudre de Paume (Manga) / Paume de Foudre (2011) (雷掌) / La Foudre (落雷) / Vitesse Divine (神速)",
-      "hint3": "Maha, Zzigg, Zeno, Silva, Kikyo, Irumi, Miruki, Aruka, Karuto",
-      "hint1": "Blanc gris",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Protagoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Transformation",
+      "eyes": "Bleus",
+      "affiliation": [
+        "Association Hunter",
+        "Famille Zoldik"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blancs",
+      "hint2": [
+        "Lightning Palm",
+        "Thunderbolt",
+        "Godspeed"
+      ]
     },
     {
       "id": "knuckle-bine",
-      "name": "Knuckle Bain",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "occupation": "Beast Hunter",
-      "type": "Matérialisation",
+      "name": "Knuckle Bine",
       "aliases": [
         "Nakkuru Bain"
       ],
-      "hint2": "Hakoware",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 86",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Matérialisation",
+      "eyes": "Noirs",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Verts",
+      "hint2": "Hakoware"
     },
     {
       "id": "koala",
       "name": "Koala",
+      "aliases": [
+        "Koara-gata"
+      ],
       "gender": "Homme",
-      "eyes": "Marrons",
       "status": "Vivant",
-      "occupation": "Au service de Kaito / Anciennement soldat Kimera Ant",
-      "hint1": "Rose (son pelage)",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 79",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Fourmis-chimères",
+        "Équipe de Kaito"
+      ],
+      "occupation": "Soldat fourmi",
+      "hint1": "Roses",
+      "hint2": "Inconnue"
     },
     {
       "id": "komugi",
       "name": "Komugi",
-      "gender": "Femme",
-      "eyes": "Bleus clairs",
-      "status": "Inconnu",
-      "affiliation": "Inconnue, 150",
-      "occupation": "Joueuse de gungi",
-      "type": "Renforcement",
       "aliases": [
         "Grande joueuse de gungi"
       ],
-      "hint2": "Augmentation constante de la capacité à jouer au gungi",
-      "hint3": "Meruem (petit ami)",
-      "hint1": "Blancs",
+      "gender": "Femme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 102",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
-    },
-    {
-      "id": "koruko",
-      "name": "Koruko",
-      "gender": "Femme",
-      "status": "Mort",
-      "occupation": "Reine",
-      "firstAppearance": "Épisode 42",
-      "arc": "Yorknew",
-      "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Marron",
+      "affiliation": "Aucune",
+      "occupation": "Joueuse de gungi",
+      "hint1": "Bruns",
+      "hint2": "Rapidly Evolving Gungi Playing Skills"
     },
     {
       "id": "koruto",
       "name": "Koruto",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "affiliation": "Fourmis chimères, NGL",
-      "occupation": "Chef d'escadron Kimera Ant, Gardien de Kaito",
-      "type": "Inconnu",
       "aliases": [
         "Colt",
         "Kuruto",
-        "Kurt",
-        "コルト"
+        "Kurt"
       ],
-      "hint3": "Haruna, Reina, Shidore, Kuruto, Reine des Fourmis chimères, Pegui, Ramotto",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 77",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "korutopi-tonofumeiru",
-      "name": "Korutopi Tonofumeiru",
-      "gender": "Homme",
-      "eyes": "Bleu",
-      "status": "Inconnu",
-      "occupation": "Brigade Fantôme",
-      "type": "Matérialisation",
+      "name": "Korutopi",
       "aliases": [
-        "Korutopi"
+        "Kortopi"
       ],
-      "hint2": "''Gallery Fake''",
-      "hint1": "Bleu pâle",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Matérialisation",
+      "eyes": "Bleus",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Gris",
+      "hint2": "Gallery Fake"
     },
     {
       "id": "kurapika",
       "name": "Kurapika",
-      "gender": "Homme",
-      "eyes": "Gris (2011) / Rouges (pupilles écarlates)",
-      "status": "Vivant",
-      "affiliation": "Association Hunter, Zodiaques, Clan Kuruta, Division du renseignement",
-      "occupation": "Blacklist Hunter, Zodiaque (Rat), Chef du Clan Nostrad",
-      "type": "Matérialisation",
       "aliases": [
         "Le type à la chaîne",
-        "Pupille écarlate",
-        "クラピカ"
+        "Pupille écarlate"
       ],
-      "hint2": "Holy Chain / Steal Chain / Chain Jail / Judgment Chain / Emperor Time",
-      "hint3": "Gon Freecss, Kirua Zoldik, Leolio Paradinaito, Pairo, Clan Kuruta, Kuroro Lucifer",
-      "hint1": "Blonds",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 1",
       "role": "Protagoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": [
+        "Matérialisation",
+        "Spécialisation"
+      ],
+      "eyes": "Gris",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques",
+        "Famille Nostrad",
+        "Clan Kuruta"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blonds",
+      "hint2": [
+        "Holy Chain",
+        "Chain Jail",
+        "Emperor Time"
+      ]
     },
     {
       "id": "kuroro-lucifer",
       "name": "Kuroro Lucifer",
-      "status": "Vivant",
-      "gender": "Homme",
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "type": "Spécialisation",
       "aliases": [
         "Boss (par la Brigade Fantôme)",
-        "Kuroro Rushirufuru"
+        "Kuroro Rushirufuru",
+        "Chrollo Lucilfer"
       ],
-      "hint2": "'''Skill Hunter'''",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Majeur",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Spécialisation",
+      "eyes": "Gris",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Violets",
+      "hint2": "Skill Hunter"
+    },
+    {
+      "id": "kurukku",
+      "name": "Kurukku",
+      "aliases": [
+        "Cluck"
+      ],
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Roses",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Bleus",
+      "hint2": "Bird Manipulation"
+    },
+    {
+      "id": "kuroto",
+      "name": "Kuruto",
+      "aliases": [
+        "Kurt"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Gris",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
     },
     {
       "id": "kyu",
       "name": "Kyû",
-      "status": "Vivant",
+      "aliases": [
+        "Kyu",
+        "Kyū"
+      ],
       "gender": "Homme",
-      "eyes": "Bleus",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Bordeaux",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Bleus",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Bordeaux",
+      "hint2": "Aucune"
     },
     {
       "id": "leolio-paradinaito",
       "name": "Leolio Paradinaito",
-      "gender": "Homme",
-      "eyes": "Brun",
-      "status": "Vivant",
-      "affiliation": "Zodiaques de l’Association Hunter (équipe scientifique)",
-      "occupation": "Rookie Hunter / Étudiant en médecine / Zodiaque (Sanglier)",
-      "type": "Émission",
       "aliases": [
         "Loradio (par Kirua)",
         "Reorio Paradinaito",
         "Rioleo (par Kurapika)",
-        "Sanglier (chez les Zodiaques)"
+        "Sanglier (chez les Zodiaques)",
+        "Leorio Paradinight"
       ],
-      "hint2": "Warping Punch / Ultrasons",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 1",
       "role": "Protagoniste",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Émission",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Remote Punch"
     },
     {
       "id": "leoru",
       "name": "Leoru",
-      "gender": "Homme",
-      "eyes": "Blancs",
-      "status": "Mort",
-      "affiliation": "Fourmis chimères, Division d'attaque de Leoru",
-      "occupation": "Chef d'escadron, Commandant de division",
-      "type": "Spécialisation",
       "aliases": [
         "Hagya",
-        "レオル"
+        "Leol",
+        "Reoru"
       ],
-      "hint2": "Rental Pod",
-      "hint3": "Furatta, Hirin, Djido, Neferupito, Reine des Fourmis chimères",
-      "hint1": "Blancs",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 81",
-      "role": "Antagoniste Majeur",
-      "difficulty": "Moyen"
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Spécialisation",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Blancs",
+      "hint2": "Rental Pod"
+    },
+    {
+      "id": "loupe-highland",
+      "name": "Loupe Highland",
+      "aliases": [
+        "Rūpe Hairando"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 141",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "machi-komachine",
+      "name": "Machi Komachine",
+      "aliases": [
+        "Machi Komacine"
+      ],
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Arène du Ciel",
+      "firstAppearance": "Épisode 32",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Facile",
+      "type": "Transformation",
+      "eyes": "Bleus",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Roses",
+      "hint2": "Nen Stitches"
     },
     {
       "id": "maenore",
       "name": "Maenore",
+      "aliases": [
+        "Maenole"
+      ],
       "gender": "Homme",
       "status": "Mort",
-      "occupation": "Soldat Kimera Ant",
-      "firstAppearance": "Épisode 105",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 105",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Bleus",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Soldat fourmi",
+      "hint1": "Aucun",
+      "hint2": "Aucune"
     },
     {
       "id": "maha-zoldik",
-      "name": "Maha Zoldiku",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "occupation": "Assassin",
-      "type": "Renforcement",
-      "affiliation": "Brigade Fantôme, Famille Zoldik",
-      "hint3": "Zeno Zoldik, Silva Zoldik, Kikyô Zoldik, Irumi Zoldik, Miruki Zoldik, Kirua Zoldik, Aruka Zoldik, Karuto Zoldik",
-      "firstAppearance": "Épisode 141",
+      "name": "Maha Zoldik",
       "aliases": [
-        "Maha Zorudikku"
+        "Maha Zorudikku",
+        "Maha Zoldyck"
       ],
-      "arc": "Yorknew",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 141",
       "role": "Fonctionnel",
-      "difficulty": "Facile"
+      "difficulty": "Moyen",
+      "type": "Renforcement",
+      "eyes": "Noirs",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Assassin",
+      "hint1": "Chauve",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "majitani",
+      "name": "Majitani",
+      "aliases": [
+        "Majtani"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 8",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Tour de la Ruse",
+      "occupation": "Prisonnier",
+      "hint1": "Verts",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "manheim",
+      "name": "Manheim",
+      "aliases": [
+        "Manheimu"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 67",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "masuta",
       "name": "Masuta",
+      "aliases": [
+        "Masta"
+      ],
       "gender": "Homme",
-      "occupation": "Examinateur Hunter",
-      "hint1": "Noirs",
-      "firstAppearance": "Épisode 17",
+      "status": "Vivant",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 19",
       "role": "Fonctionnel",
       "difficulty": "Impossible",
-      "status": "Inconnu"
+      "type": "Inconnu",
+      "eyes": "Inconnu",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "meleolon",
       "name": "Meleolon",
-      "gender": "Homme",
-      "eyes": "Verts",
-      "status": "Vivant",
-      "type": "Spécialisation",
       "aliases": [
-        "Jail (ジェイル",
-        "Jeiru)",
-        "Mereoron"
+        "Mereoron",
+        "Meleoron"
       ],
-      "affiliation": "Kimera Ants",
-      "occupation": "Kimera Ants",
-      "hint2": "Plan infaillible / Le Complice de Dieu",
-      "hint1": "Blonds",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 79",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Spécialisation",
+      "eyes": "Verts",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Verts",
+      "hint2": [
+        "Perfect Plan",
+        "God's Accomplice"
+      ]
     },
     {
       "id": "menchi",
       "name": "Menchi",
-      "status": "Vivant",
       "gender": "Femme",
-      "eyes": "Verts",
-      "occupation": "Hunter",
-      "hint1": "Turquins",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 6",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Verts",
+      "hint2": "Inconnue"
     },
     {
       "id": "meruem",
       "name": "Meruem",
-      "gender": "Homme",
-      "status": "Inconnu",
-      "affiliation": "Kimera Ants",
-      "type": "Émission",
       "aliases": [
         "Le Roi",
         "Majesté",
         "Meruemu"
       ],
-      "hint2": "Nen Eater / Metamorphose / Rage Blast / Photon",
-      "hint3": "Reine, Neferupito, Shauapufu, Montutyupi",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 91",
+      "firstAppearance": "Épisode 84",
       "role": "Antagoniste Majeur",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Émission",
+      "eyes": "Violets",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Roi",
+      "hint1": "Aucun",
+      "hint2": [
+        "Aura Synthesis",
+        "Metamorphosis",
+        "Rage Blast"
+      ]
     },
     {
       "id": "mike",
       "name": "Mike",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Inconnu",
-      "affiliation": "Famille Zoldik",
       "aliases": [
         "Mi-ke"
       ],
-      "hint1": "Mauves",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 22",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Chien de garde",
+      "hint1": "Violets",
+      "hint2": "Aucune"
     },
     {
       "id": "mikuri",
       "name": "Mikuri",
+      "aliases": [
+        "Mikli",
+        "Mikurī"
+      ],
       "gender": "Femme",
-      "eyes": "Gris",
       "status": "Mort",
-      "occupation": "Joueuse de Greed Island",
-      "hint1": "Rouges",
-      "firstAppearance": "Épisode 60",
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Gris",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Bordeaux",
+      "hint2": "Inconnue"
     },
     {
       "id": "mimizu",
       "name": "Mimizu",
-      "gender": "Homme",
-      "status": "Inconnu",
-      "type": "Transformation",
       "aliases": [
-        "Ver de Terre"
+        "Ver de Terre",
+        "Worm"
       ],
-      "affiliation": "Bêtes de l'Ombre, Dix parrains",
-      "occupation": "Garde du corps",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 43",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Transformation",
+      "eyes": "Jaunes",
+      "affiliation": [
+        "Mafia",
+        "Bêtes de l'Ombre"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Chauve",
+      "hint2": "Burrowing"
     },
     {
       "id": "miruki-zoldik",
       "name": "Miruki Zoldik",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "occupation": "Famille Zoldik",
-      "type": "Manipulation",
       "aliases": [
-        "Miruki Zorudikku"
+        "Miruki Zorudikku",
+        "Milluki Zoldyck"
       ],
-      "hint2": "Inconnues",
-      "hint3": "Maha Zoldik, Zeno Zoldik, Silva Zoldik, Kikyo Zoldik, Irumi Zoldik, Kirua Zoldik, Aruka Zoldik, Karuto Zoldik",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 23",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Noirs",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Assassin",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "mito-freecss",
       "name": "Mito",
-      "gender": "Femme",
-      "eyes": "Jaunes",
-      "status": "Vivant",
-      "occupation": "Poissonnière (2011)",
       "aliases": [
         "Mito Furīkusu",
-        "Tante Mito (Par Gon)"
+        "Tante Mito (Par Gon)",
+        "Mito Freecss"
       ],
-      "hint3": "Abe, Gon, Jin",
-      "hint1": "Orange",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 1",
       "role": "Fonctionnel",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Aucune",
+      "occupation": "Poissonnière",
+      "hint1": "Roux",
+      "hint2": "Aucune"
     },
     {
       "id": "mitsuba",
       "name": "Mitsuba",
       "gender": "Femme",
-      "eyes": "Verts",
       "status": "Mort",
-      "occupation": "Zoldik",
-      "hint1": "Blonds",
-      "hint3": "Hasama",
-      "firstAppearance": "Épisode 138",
       "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 138",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Domestique",
+      "hint1": "Blonds",
+      "hint2": "Inconnue"
     },
     {
       "id": "mizaisutomu-nana",
       "name": "Mizaisutomu Nana",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "affiliation": "Zodiaques",
-      "occupation": "Crime Hunter (2 étoiles) / Zodiaques (Vache) / Sécurité privée / Directeur d'entreprise / Avocat / Equipe d'intelligence",
       "aliases": [
-        "Vache"
+        "Vache",
+        "Mizaistom Nana"
       ],
-      "hint2": "Cross Game",
-      "hint1": "Noirs",
-      "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 137",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Cross Game"
     },
     {
       "id": "mizuken",
       "name": "Mizuken",
+      "aliases": [
+        "Izunavi",
+        "Izunabi"
+      ],
       "gender": "Homme",
-      "eyes": "Marrons",
       "status": "Vivant",
-      "occupation": "Kurapika",
-      "type": "Émission",
-      "hint1": "Bruns foncés",
-      "arc": "Yorknew",
+      "arc": "Arène du Ciel",
       "firstAppearance": "Épisode 30",
       "role": "Tritagoniste",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "monta",
+      "name": "Monta",
+      "aliases": [
+        "Monta Yuras",
+        "Monta Yūrasu"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Équipe de Kaito",
+      "occupation": "Hunter amateur",
+      "hint1": "Blancs",
+      "hint2": "Aucune"
     },
     {
       "id": "montutyupi",
       "name": "Montutuyupi",
-      "gender": "Homme",
-      "eyes": "Pourpre",
-      "status": "Mort",
-      "type": "Transformation",
       "aliases": [
         "Le Sabre Fatal",
         "Montutuyupī",
-        "Yupi"
+        "Yupi",
+        "Menthuthuyoupi"
       ],
-      "affiliation": "Kimera Ant",
-      "occupation": "Garde Royal du Roi",
-      "hint2": "Métamorphose ;Rage Blast ;Rage Incarné",
-      "hint3": "Reine, Neferupito, Shaupfufu, Meruem, Kaito(Kimera Ant)",
-      "hint1": "Violets foncés",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 88",
       "role": "Antagoniste Majeur",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Transformation",
+      "eyes": "Verts",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Garde royal",
+      "hint1": "Bruns",
+      "hint2": [
+        "Metamorphosis",
+        "Rage Blast",
+        "Rage Incarnate"
+      ]
+    },
+    {
+      "id": "montoru",
+      "name": "Montôru",
+      "aliases": [
+        "Montreux",
+        "Montōru"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 67",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Émission",
+      "eyes": "Marron",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Blonds",
+      "hint2": "Projectile Punches"
     },
     {
       "id": "morau-mccarnathy",
       "name": "Morau McCarnathy",
+      "aliases": [
+        "Morel Mackernasey",
+        "Morau Makkānāshi"
+      ],
       "gender": "Homme",
       "status": "Vivant",
-      "affiliation": "Société Hunter",
-      "occupation": "Hunter",
-      "type": "Manipulation",
-      "hint2": "Deep Purple",
-      "hint3": "Knuckle, Shoot",
-      "hint1": "Argentés",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 85",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Inconnu",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Argentés",
+      "hint2": [
+        "Deep Purple",
+        "Smoky Jail"
+      ]
+    },
+    {
+      "id": "motarike",
+      "name": "Motarike",
+      "aliases": [
+        "Motaricke"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 62",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "muuna",
       "name": "Muuna",
+      "aliases": [
+        "Muna",
+        "Mūna"
+      ],
       "gender": "Homme",
       "status": "Mort",
-      "occupation": "Touriste",
-      "hint1": "Noir",
-      "firstAppearance": "Épisode 139",
       "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 139",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Gris",
+      "affiliation": "Aucune",
+      "occupation": "Touriste",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "neferupito",
-      "name": "Neferupitō",
-      "gender": "Homme",
-      "eyes": "rouge / jaune",
-      "status": "Mort",
-      "affiliation": "Garde royal(e) Kimera Ant, Humain et autres espèces",
-      "occupation": "garde royal",
-      "type": "Spécialisation",
+      "name": "Neferupitô",
       "aliases": [
-        "Pitō)",
-        "Pitou (ピトー"
+        "Neferpitou",
+        "Neferupitō"
       ],
-      "hint2": "Terpishora / Docteur Blythe / Marionnetiste",
-      "hint3": "Reine, Shaupfufu, Montutyupi, Meruem, Kaito",
-      "hint1": "Blancs",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 84",
+      "firstAppearance": "Épisode 78",
       "role": "Antagoniste Majeur",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "type": "Spécialisation",
+      "eyes": "Rouges",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Garde royal",
+      "hint1": "Blancs",
+      "hint2": [
+        "Terpsichora",
+        "Doctor Blythe",
+        "Puppeteering"
+      ]
     },
     {
       "id": "neon-nostrad",
       "name": "Neon Nostrad",
-      "gender": "Femme",
-      "eyes": "et 2011)",
-      "status": "Vivant",
-      "occupation": "Voyante",
-      "type": "Spécialisation",
       "aliases": [
-        "Neon Nosutorādo"
+        "Neon Nosutorādo",
+        "Neon Nostrade"
       ],
-      "hint2": "Lovely Ghost Writer",
-      "hint3": "Right Nostrad",
-      "hint1": "Bleu électrique",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Spécialisation",
+      "eyes": "Verts",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Voyante",
+      "hint1": "Bleus",
+      "hint2": "Lovely Ghostwriter"
+    },
+    {
+      "id": "nichol",
+      "name": "Nichol",
+      "aliases": [
+        "Nicholas",
+        "Nikoru"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "nick-kyu",
+      "name": "Nick Kyu",
+      "aliases": [
+        "Nick Cue",
+        "Nikku Kyū"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 66",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Gris",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Blonds",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "nikkes",
+      "name": "Nikkes",
+      "aliases": [
+        "Nickes",
+        "Nikkesu"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 61",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Bordeaux",
+      "hint2": "Inconnue"
     },
     {
       "id": "nobunaga-hazama",
       "name": "Nobunaga Hazama",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "type": "Renforcement",
-      "hint1": "Noirs",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Noirs",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "noko",
       "name": "Nokô",
-      "gender": "Femme",
-      "eyes": "Verts",
-      "status": "Vivant",
-      "occupation": "Résidente de l'île de la Baleine",
-      "hint1": "Oranges",
-      "firstAppearance": "Épisode 1",
       "aliases": [
-        "Nouko"
+        "Nouko",
+        "Noko",
+        "Nōko"
       ],
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 1",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "hint1": "Roux",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "nomdieu",
+      "name": "Nomdieu",
+      "aliases": [
+        "Nōmudyū"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 61",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Violets",
+      "hint2": "Inconnue"
     },
     {
       "id": "novu",
       "name": "Nov",
-      "gender": "Homme",
-      "eyes": "Marron clair",
-      "status": "Vivant",
-      "affiliation": "Société Hunter",
-      "occupation": "Hunter",
-      "type": "Émission",
       "aliases": [
-        "Novu"
+        "Novu",
+        "Knov"
       ],
-      "hint2": "Cache-cache / Scream",
-      "hint3": "Société Hunter, Pâmu Shiberia",
-      "hint1": "Noirs (anciennement) / Blancs (actuellement)",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 85",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Émission",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Chauve",
+      "hint2": [
+        "Hide and Seek",
+        "Scream"
+      ]
     },
     {
       "id": "pairo",
       "name": "Pairo",
       "gender": "Homme",
-      "eyes": "Marrons / Rouges (Quand il est énervé)",
       "status": "Mort",
-      "hint1": "Bruns",
-      "hint3": "Clan Kuruta",
-      "firstAppearance": "Épisode 58",
       "arc": "Yorknew",
+      "firstAppearance": "Épisode 58",
       "role": "Fonctionnel",
-      "difficulty": "Facile"
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Rouges",
+      "affiliation": "Clan Kuruta",
+      "occupation": "Civil",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "pakunoda",
       "name": "Pakunoda",
-      "gender": "Femme",
-      "eyes": "Marrons",
-      "status": "Mort",
-      "type": "Spécialisation",
       "aliases": [
-        "Paku",
-        "Paku (membres de la Brigade Fantôme)"
+        "Paku"
       ],
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "hint2": "'''Analyse des souvenirs''' / '''Memory Bomb'''",
-      "hint1": "Blonds",
+      "gender": "Femme",
+      "status": "Mort",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
-    },
-    {
-      "id": "pamu-shiberia",
-      "name": "Pâmu Shiberia",
-      "gender": "Femme",
-      "eyes": "Fuchsias (Humaine) / Fuchsias (Fourmi-chimère)",
-      "status": "Vivant",
-      "occupation": "Hunter, Voyante, Hunter Professionnelle",
-      "type": "Renforcement",
-      "affiliation": "Association Hunter",
-      "hint2": "Merman Clairvoyance, Black Widow, Wink Blue",
-      "hint1": "Noirs",
-      "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 86",
-      "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Spécialisation",
+      "eyes": "Marron",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Blonds",
+      "hint2": [
+        "Psychometry",
+        "Memory Bomb"
+      ]
     },
     {
       "id": "parisuton-hill",
       "name": "Parisuton Hill",
-      "gender": "Homme",
-      "eyes": "Bruns",
-      "status": "Vivant",
-      "affiliation": "Association des Hunters, Zodiaques",
-      "occupation": "Triple Hunter",
-      "type": "Inconnu",
       "aliases": [
         "Le Rat",
-        "Parisuton Hirū"
+        "Parisuton Hirū",
+        "Pariston Hill",
+        "Parisuton Hiru"
       ],
-      "hint2": "Inconnu",
-      "hint3": "Beyond, Zodiaques",
-      "hint1": "Blonds",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Élection 13e président",
       "firstAppearance": "Épisode 137",
       "role": "Antagoniste Majeur",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blonds",
+      "hint2": "Inconnue"
     },
     {
       "id": "pegui",
       "name": "Pegui",
-      "gender": "Homme",
-      "eyes": "Marrons",
-      "status": "Mort",
-      "affiliation": "Fourmis chimères, Reine des Fourmis chimères",
-      "occupation": "Chef d'escadron des Fourmis chimères",
-      "type": "Inconnu",
       "aliases": [
         "Peggy",
-        "Pegī",
-        "ペギー"
+        "Pegī"
       ],
-      "hint3": "Reine des Fourmis chimères, Koruto, Ramotto, Meleolon (Jail)",
-      "hint1": "Blancs",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 78",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
     },
     {
       "id": "pekuba",
       "name": "Pekuba",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
-      "hint1": "Blancs",
-      "firstAppearance": "Épisode 78",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 78",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "hint1": "Blancs",
+      "hint2": "Aucune"
     },
     {
       "id": "phinks-magkav",
       "name": "Phinks Magkav",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "type": "Renforcement",
       "aliases": [
-        "Finkusu"
+        "Finkusu",
+        "Phinks Magcub",
+        "Finkusu Magukabu"
       ],
-      "hint2": "Ripper Cyclotron",
-      "hint1": "Blonds",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Jaunes",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Blonds",
+      "hint2": "Ripper Cyclotron"
     },
     {
-      "id": "piedro",
-      "name": "Piedro",
+      "id": "pike",
+      "name": "Pike",
+      "aliases": [
+        "Paiku"
+      ],
       "gender": "Homme",
       "status": "Mort",
-      "firstAppearance": "Épisode 4",
-      "aliases": [
-        "Pietoro"
-      ],
-      "arc": "Examen Hunter",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 80",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Jaunes",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Blancs",
+      "hint2": "Love Shower"
     },
     {
       "id": "piyon",
       "name": "Piyon",
-      "gender": "Femme",
-      "eyes": "Roses",
-      "status": "Vivant",
-      "affiliation": "Les zodiaques",
-      "occupation": "Chapitre 346",
       "aliases": [
-        "Lapin"
+        "Lapin",
+        "Pyon"
       ],
-      "hint1": "Roux",
-      "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 137",
-      "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Roses",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Blonds",
+      "hint2": "Inconnue"
     },
     {
       "id": "pokkuru",
       "name": "Pokkuru",
-      "gender": "Homme",
-      "eyes": "Marrons",
-      "status": "Mort",
-      "type": "Émission",
-      "affiliation": "Association Hunter, Équipe d'expédition NGL",
-      "occupation": "Beast Hunter, Candidat n°53 (287e examen Hunter)",
       "aliases": [
-        "Pokkle",
-        "ポックル"
+        "Pokkle"
       ],
-      "hint2": "Rainbow / Flèche rouge / Flèche orange",
-      "hint3": "Gon Freecss, Leolio Paradinaito, Ponzu, NGL",
-      "hint1": "Orange-pêche",
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Fourmis chimère"
+        }
+      ],
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Émission",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Pêche",
+      "hint2": [
+        "Rainbow",
+        "Red Arrow",
+        "Orange Arrow"
+      ]
     },
     {
       "id": "podongo-lapoy",
       "name": "Pondongo Lapoy",
+      "aliases": [
+        "Podungo Lapoy",
+        "Podongo Rapoi"
+      ],
       "gender": "Femme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Hunter amateur",
-      "hint1": "Gris",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 77",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Équipe de Kaito",
+      "occupation": "Hunter amateur",
+      "hint1": "Gris",
+      "hint2": "Aucune"
     },
     {
       "id": "ponzu",
       "name": "Ponzu",
       "gender": "Femme",
-      "eyes": "Vert-forestier",
       "status": "Mort",
-      "occupation": "Hunter amateur",
-      "hint1": "Vert clair",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Fourmis chimère"
+        }
+      ],
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Manipulation",
+      "eyes": "Verts",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Verts",
+      "hint2": "Bee Manipulation"
     },
     {
       "id": "poorhatto",
       "name": "Poorhatto",
-      "gender": "Homme",
-      "eyes": "Verts",
-      "status": "Mort",
-      "hint1": "Bruns-Blonds",
-      "affiliation": "Nikkes",
-      "firstAppearance": "Épisode 60",
       "aliases": [
-        "Puhatto"
+        "Puhatto",
+        "Puhat",
+        "Pūhatto"
       ],
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Châtains",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "pamu-shiberia",
+      "name": "Pâmu Shiberia",
+      "aliases": [
+        "Palm Siberia",
+        "Pāmu Shiberia"
+      ],
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 86",
+      "role": "Tritagoniste",
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Roses",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": [
+        "Merman Clairvoyance",
+        "Wink Blue",
+        "Black Widow"
+      ]
     },
     {
       "id": "ramotto",
       "name": "Ramotto",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Mort",
-      "affiliation": "Fourmis chimères, Reine des Fourmis chimères",
-      "occupation": "Chef d'escadron des Fourmis chimères",
-      "type": "Renforcement",
       "aliases": [
-        "Rammot",
-        "ラモット"
+        "Rammot"
       ],
-      "hint2": "Lames de plumes (Feather Blades)",
-      "hint3": "Koruto, Neferupito, Pegui, Reine des Fourmis chimères",
-      "hint1": "Verts",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 79",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Renforcement",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Verts",
+      "hint2": "Feather Blades"
     },
     {
       "id": "rataza",
       "name": "Rataza",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Mort",
       "aliases": [
-        "Ratāza"
+        "Ratāza",
+        "Latarza"
       ],
-      "hint1": "Violets",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 61",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Violets",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "lazer",
+      "name": "Razor",
+      "aliases": [
+        "Reizā"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 65",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Facile",
+      "type": "Émission",
+      "eyes": "Noirs",
+      "affiliation": "Greed Island",
+      "occupation": "Game Master",
+      "hint1": "Violets",
+      "hint2": [
+        "Aura Ball",
+        "14 Devils"
+      ]
     },
     {
       "id": "redwood",
       "name": "Redwood",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Mort",
-      "occupation": "Joueur de Greed Island",
-      "hint1": "Bruns",
-      "firstAppearance": "Épisode 60",
       "aliases": [
         "Redouddo"
       ],
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "reina",
       "name": "Reina",
       "gender": "Femme",
-      "eyes": "Verts",
       "status": "Mort",
-      "hint1": "Violets fushia",
-      "hint3": "Haruna",
-      "firstAppearance": "Épisode 77",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "hint1": "Bordeaux",
+      "hint2": "Aucune"
     },
     {
       "id": "reine-fourmis-chimere",
       "name": "Reine des Fourmis chimères",
-      "gender": "Femme",
-      "eyes": "Noirs",
-      "status": "Mort",
-      "affiliation": "Colonie de Fourmis chimères",
-      "occupation": "Reine Kimera Ant",
-      "type": "Inconnu",
       "aliases": [
         "Reine Kimera Ant",
         "Reine",
         "Chimera Ant Queen",
-        "キメラ＝アントの女王"
+        "Kimera Anto no Joō"
       ],
-      "hint2": "Phagogenèse (摂食交配)",
-      "hint3": "Meruem, Neferupito, Shauapufu, Montutyupi, Kaito (Kimera Ant)",
-      "hint1": "Aucun",
+      "gender": "Femme",
+      "status": "Mort",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 76",
       "role": "Antagoniste Majeur",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Reine",
+      "hint1": "Aucun",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "reruto",
+      "name": "Reruto",
+      "aliases": [
+        "Leroute",
+        "Rerūto"
+      ],
+      "gender": "Femme",
+      "status": "Vivant",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 8",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Roses",
+      "affiliation": "Tour de la Ruse",
+      "occupation": "Prisonnier",
+      "hint1": "Roses",
+      "hint2": "Aucune"
     },
     {
       "id": "rhino",
       "name": "Rhino",
+      "aliases": [
+        "Sai-gata"
+      ],
       "gender": "Homme",
-      "eyes": "Noir",
       "status": "Mort",
-      "occupation": "Soldat Kimera Ant",
-      "hint1": "Bleu",
-      "firstAppearance": "Épisode 93",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 83",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Soldat fourmi",
+      "hint1": "Bleus",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "right-nostrad",
+      "name": "Right Nostrad",
+      "aliases": [
+        "Light Nostrade",
+        "Raito Nosutorādo"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 41",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Bleus",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Mafieux",
+      "hint1": "Lavande",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "riluberto",
+      "name": "Riluberto",
+      "aliases": [
+        "Riehlvelt",
+        "Rīruberuto"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Arène du Ciel",
+      "firstAppearance": "Épisode 29",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Émission",
+      "eyes": "Gris",
+      "affiliation": "Arène Céleste",
+      "occupation": "Combattant",
+      "hint1": "Violets",
+      "hint2": "Aura Burst"
+    },
+    {
+      "id": "rin-koshi",
+      "name": "Rin Kôshi",
+      "aliases": [
+        "Lin Koshi",
+        "Rin Kōshi"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Équipe de Kaito",
+      "occupation": "Hunter amateur",
+      "hint1": "Noirs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "rinsen",
+      "name": "Rinsen",
+      "aliases": [
+        "Linssen"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 41",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Famille Nostrad"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "rippo",
       "name": "Rippô",
-      "gender": "Homme",
-      "eyes": "Orange",
-      "status": "Vivant",
-      "affiliation": "Association Hunter",
-      "occupation": "liste noire, Tour aux astuces",
       "aliases": [
-        "Rippō"
+        "Rippō",
+        "Lippo"
       ],
-      "hint3": "Prisonniers de la tour aux astuces",
-      "hint1": "Violets",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 8",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Tour de la Ruse"
+      ],
+      "occupation": "Directeur de prison",
+      "hint1": "Violets",
+      "hint2": "Inconnue"
     },
     {
       "id": "rist",
       "name": "Rist",
-      "gender": "Homme",
-      "eyes": "Verts",
-      "status": "Vivant",
-      "affiliation": "Greed Island",
-      "occupation": "Game Masters, Greed Island",
-      "type": "Inconnu",
       "aliases": [
-        "Risuto"
+        "Risuto",
+        "List"
       ],
-      "hint1": "Blonds",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 75",
       "role": "Tritagoniste",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Greed Island",
+      "occupation": "Game Master",
+      "hint1": "Blonds",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "rodoriotto",
+      "name": "Rodoriotto",
+      "aliases": [
+        "Rodriot"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 66",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Équipe Tsezugera"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs et blonds",
+      "hint2": "Inconnue"
     },
     {
       "id": "rover",
       "name": "Rover",
+      "aliases": [
+        "Koro"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
-      "occupation": "Chien-humain",
-      "hint1": "Blancs",
-      "firstAppearance": "Épisode 82",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 82",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chien humain",
+      "hint1": "Blancs",
+      "hint2": "Aucune"
     },
     {
       "id": "sabazushi",
       "name": "Sabazushi",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 72",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Joueurs de Greed Island",
       "occupation": "Mercenaire",
       "hint1": "Bruns",
-      "firstAppearance": "Épisode 72",
-      "arc": "Greed Island",
-      "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "hint2": "Aucune"
     },
     {
       "id": "sabu",
       "name": "Sabu",
+      "aliases": [
+        "Sub"
+      ],
       "gender": "Homme",
       "status": "Vivant",
-      "affiliation": "Boomer",
-      "occupation": "Joueur de Greed Island;Boomer",
-      "hint3": "Genthru, Bara",
-      "hint1": "Rouge",
       "arc": "Greed Island",
-      "firstAppearance": "Épisode 63",
-      "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "firstAppearance": "Épisode 64",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Inconnu",
+      "affiliation": "Bombers",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Rouges",
+      "hint2": "Inconnue"
     },
     {
       "id": "saccho-kobayakawa",
       "name": "Saccho Kobayakawa",
-      "gender": "Homme",
-      "status": "Vivant",
-      "affiliation": "Zodiaques",
-      "occupation": "Trouble Hunter 2 étoiles",
       "aliases": [
         "Cheval",
         "le conseiller du junishin",
-        "Satchou Kobayakawa"
+        "Satchou Kobayakawa",
+        "Satchō Kobayakawa"
       ],
-      "hint3": "Zodiaques",
-      "arc": "Fourmis chimère",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
       "firstAppearance": "Épisode 136",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "saccimonno-tocinno",
       "name": "Saccimono Tocinno",
-      "gender": "Homme",
-      "eyes": "Gris",
-      "status": "Mort",
-      "occupation": "Hunter",
-      "type": "Émission",
       "aliases": [
-        "Shacchimōno Tochīno"
+        "Shacchimōno Tochīno",
+        "Shachmono Tocino"
       ],
-      "hint2": "Eleven black children",
-      "hint1": "Orange",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 39",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Émission",
+      "eyes": "Marron",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Garde du corps",
+      "hint1": "Roux",
+      "hint2": "Eleven Black Children"
     },
     {
       "id": "sadaso",
       "name": "Sadaso",
-      "gender": "Homme",
-      "eyes": "Blancs",
-      "status": "Vivant",
-      "type": "Transformation",
       "aliases": [
         "Le destructeur des nouveaux"
       ],
-      "occupation": "Combattants de la tour céleste",
-      "hint2": "Bras de nen",
-      "hint3": "Guido, Riluberto",
-      "hint1": "Blancs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Arène du Ciel",
       "firstAppearance": "Épisode 29",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Transformation",
+      "eyes": "Blancs",
+      "affiliation": "Arène Céleste",
+      "occupation": "Combattant",
+      "hint1": "Blancs",
+      "hint2": "Aura Arm"
+    },
+    {
+      "id": "saiyu",
+      "name": "Saiyu",
+      "aliases": [
+        "Saiyū"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 136",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Zodiaques"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Jaunes",
+      "hint2": [
+        "Priest Staff",
+        "Three Monkeys"
+      ]
     },
     {
       "id": "satotsu",
       "name": "Satotsu",
+      "aliases": [
+        "Satotz"
+      ],
       "gender": "Homme",
-      "eyes": "Bleus",
       "status": "Vivant",
-      "occupation": "Hunter Archéologue",
-      "hint1": "Lavande",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Inconnu",
+      "eyes": "Bleus",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Lavande",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "secant",
+      "name": "Secant",
+      "aliases": [
+        "Seaquant",
+        "Shīkuanto"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 23",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Association Hunter",
+        "Famille Zoldik"
+      ],
+      "occupation": "Gardien",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
     },
     {
       "id": "sedokan",
       "name": "Sedokan",
       "gender": "Homme",
-      "eyes": "Marrons",
       "status": "Vivant",
-      "occupation": "Prisonnier, Poseur de bombes en séries",
-      "hint1": "Bruns",
       "arc": "Examen Hunter",
-      "firstAppearance": "Épisode 9",
+      "firstAppearance": "Épisode 8",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Tour de la Ruse",
+      "occupation": "Prisonnier",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "senritsu",
       "name": "Senritsu",
+      "aliases": [
+        "Melody"
+      ],
       "gender": "Femme",
-      "eyes": "Verts olive",
       "status": "Vivant",
-      "occupation": "Neon",
-      "type": "Émission",
-      "hint2": "Un champ au printemps",
-      "hint1": "Gris",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 39",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Émission",
+      "eyes": "Orange",
+      "affiliation": [
+        "Association Hunter",
+        "Famille Nostrad"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Gris",
+      "hint2": "Enchanting Music"
     },
     {
       "id": "sharnalk",
-      "name": "Sharnalk Ryûsei",
-      "gender": "Homme",
-      "eyes": "Verts",
-      "status": "Mort",
-      "occupation": "Brigade Fantôme",
-      "type": "Manipulation",
+      "name": "Sharnalk",
       "aliases": [
-        "Sharunāku"
+        "Sharunāku",
+        "Shalnark"
       ],
-      "hint2": "Black voice / Autopilote",
-      "hint1": "Blonds platines",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Verts",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Blonds",
+      "hint2": [
+        "Black Voice",
+        "Autopilot"
+      ]
     },
     {
       "id": "shaupfufu",
       "name": "Shauapufu",
+      "aliases": [
+        "Shaiapouf"
+      ],
       "gender": "Homme",
-      "eyes": "Ambre",
       "status": "Mort",
-      "occupation": "Garde Royal des Fourmis-Chimères",
-      "type": "Manipulation",
-      "hint2": "Spiritual Message / Beelzebut / Reconstruction du corps",
-      "hint3": "Neferupito, Reine Kimera Ants, Montutyupi, Meruem, Kaito (Kimera Ant)",
-      "hint1": "Blond foncé",
       "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 86",
+      "firstAppearance": "Épisode 78",
       "role": "Antagoniste Majeur",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Jaunes",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Garde royal",
+      "hint1": "Blonds",
+      "hint2": [
+        "Spiritual Message",
+        "Beelzebub",
+        "Cocoon"
+      ]
     },
     {
       "id": "shidore",
       "name": "Shidore",
       "gender": "Femme",
       "status": "Vivant",
-      "occupation": "Soldat Kimera Ant",
-      "hint3": "Haruna, Koruto, Kuruto, Reina",
-      "firstAppearance": "Épisode 105",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 105",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Soldat fourmi",
+      "hint1": "Aucun",
+      "hint2": "Aucune"
     },
     {
       "id": "shishito",
       "name": "Shishitô",
-      "gender": "Homme",
-      "eyes": "Marrons",
-      "status": "Vivant",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Bleu nuit",
-      "firstAppearance": "Épisode 3",
       "aliases": [
-        "Shishitō"
+        "Shishitō",
+        "Shishito"
       ],
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Marron",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Bleus",
+      "hint2": "Aucune"
     },
     {
       "id": "shizuku-murasaki",
       "name": "Shizuku Murasaki",
-      "gender": "Femme",
-      "eyes": "Violets",
-      "status": "Vivant",
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "type": "Matérialisation",
       "aliases": [
         "Shizuku"
       ],
-      "hint2": "Vacuum Cleaner (Démé-chan)",
-      "hint1": "Noirs",
+      "gender": "Femme",
+      "status": "Vivant",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
       "role": "Antagoniste Secondaire",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Matérialisation",
+      "eyes": "Violets",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Noirs",
+      "hint2": "Blinky"
     },
     {
       "id": "shoot-macmahon",
       "name": "Shoot MacMahon",
+      "aliases": [
+        "Shoot McMahon",
+        "Shūto Makumahon"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "UMA Hunter",
-      "type": "Manipulation",
-      "hint2": "Hôtel Rafflesia",
-      "hint1": "Violets",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 86",
       "role": "Deuteragoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Manipulation",
+      "eyes": "Noirs",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Roses",
+      "hint2": [
+        "Imprint Conversion",
+        "Disembodied Hands",
+        "Hotel Rafflesia"
+      ]
     },
     {
       "id": "silva-zoldik",
       "name": "Silva Zoldik",
+      "aliases": [
+        "Silva Zoldyck",
+        "Shiruba Zorudikku"
+      ],
       "gender": "Homme",
-      "eyes": "Bleus",
       "status": "Vivant",
-      "affiliation": "Famille Zoldik",
-      "occupation": "Assassin",
-      "type": "Émission",
-      "hint2": "Nen Orbes Explosives",
-      "hint3": "Maha Zoldik, Zeno Zoldik, Kikyô Zoldik, Irumi Zoldik, Miruki Zoldik, Kirua Zoldik, Aruka Zoldik, Karuto Zoldik",
-      "hint1": "Blond",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 24",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
-    },
-    {
-      "id": "soeur-oroso",
-      "name": "Sœur Oroso",
-      "gender": "Femme",
-      "eyes": "Verts",
-      "status": "Mort",
-      "affiliation": "Fourmis chimères, Escouade de Léol",
-      "occupation": "Capitaine Fourmi chimère",
-      "type": "Inconnu",
-      "aliases": [
-        "Oroso (sœur)",
-        "Ortho Sister",
-        "オロソ妹"
-      ],
-      "hint2": "Darts De Darts (badge Bar Double Bull)",
-      "hint3": "Frère Oroso, Kobarn, Kirua Zoldik, Furatta, Léol",
+      "difficulty": "Facile",
+      "type": "Émission",
+      "eyes": "Bleus",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Assassin",
       "hint1": "Blonds",
-      "arc": "Fourmis chimère",
-      "firstAppearance": "Épisode 101",
-      "role": "Antagoniste Secondaire",
-      "difficulty": "Moyen"
+      "hint2": "Explosive Orbs"
     },
     {
       "id": "somi",
       "name": "Somi",
+      "aliases": [
+        "Sommy",
+        "Somī"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Bruns",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Verts",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "spinna-cro",
       "name": "Spinna Crô",
+      "aliases": [
+        "Spinner Clow",
+        "Supīna Kurō"
+      ],
       "gender": "Femme",
       "status": "Vivant",
-      "occupation": "Hunter amateur",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 77",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Bleus",
+      "affiliation": "Équipe de Kaito",
+      "occupation": "Hunter amateur",
+      "hint1": "Roses",
+      "hint2": "Aucune"
     },
     {
       "id": "spot",
       "name": "Spot",
+      "aliases": [
+        "Pochi"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
-      "occupation": "Chien-humain de Yunju",
-      "hint1": "Blancs",
-      "firstAppearance": "Épisode 82",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 82",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chien humain",
+      "hint1": "Blancs",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "stick-dinner",
+      "name": "Stick Dinner",
+      "aliases": [
+        "Sutikku Dinā"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Inconnu",
+      "affiliation": "Équipe de Kaito",
+      "occupation": "Hunter amateur",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "sukuwara",
+      "name": "Sukuwara",
+      "aliases": [
+        "Squala"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 39",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Manipulation",
+      "eyes": "Verts",
+      "affiliation": "Famille Nostrad",
+      "occupation": "Garde du corps",
+      "hint1": "Noirs",
+      "hint2": "Dog Manipulation"
     },
     {
       "id": "supar",
       "name": "Supar",
-      "gender": "Femme",
-      "status": "Mort",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Rouges",
-      "firstAppearance": "Épisode 3",
       "aliases": [
         "Supā"
       ],
+      "gender": "Femme",
+      "status": "Mort",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Inconnu",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Rouges",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "suheiru",
+      "name": "Sûheiru",
+      "aliases": [
+        "Souheil",
+        "Sūheiru"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 66",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "soeur-oroso",
+      "name": "Sœur Oroso",
+      "aliases": [
+        "Oroso (sœur)",
+        "Ortho Sister",
+        "Ortho Siblings",
+        "Oroso Kyōdai"
+      ],
+      "gender": "Femme",
+      "status": "Mort",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 101",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Officier fourmi",
+      "hint1": "Blonds",
+      "hint2": "Dart De Darts"
     },
     {
       "id": "taragette",
       "name": "Taragette",
+      "aliases": [
+        "Taragetter"
+      ],
       "gender": "Homme",
-      "eyes": "Gris",
       "status": "Mort",
-      "occupation": "Soldat Kimera Ant",
-      "hint1": "Chauve",
-      "hint3": "Reine",
-      "firstAppearance": "Épisode 105",
       "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 105",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Gris",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Soldat fourmi",
+      "hint1": "Chauve",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "teradein-neutral",
+      "name": "Teradein Neutral",
+      "aliases": [
+        "Teradein Nyūtoraru"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Élection 13e président",
+      "firstAppearance": "Épisode 141",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Association Hunter",
+      "occupation": "Hunter",
+      "hint1": "Gris",
+      "hint2": "Inconnue"
     },
     {
       "id": "todo",
       "name": "Todo",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "occupation": "Catcheur / Candidat à l'examen Hunter",
       "aliases": [
         "Tōdō"
       ],
-      "hint1": "Blonds et bruns",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
-      "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Blonds et bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "togari",
       "name": "Togari",
       "gender": "Homme",
-      "eyes": "Verts",
       "status": "Mort",
+      "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 8",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Verts",
+      "affiliation": "Association Hunter",
       "occupation": "Hunter",
       "hint1": "Bleus",
-      "arc": "Examen Hunter",
-      "firstAppearance": "Épisode 10",
-      "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "hint2": "Inconnue"
     },
     {
       "id": "tompa",
       "name": "Tompa",
-      "status": "Vivant",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "affiliation": "Examen Hunter",
-      "occupation": "Examen Hunter",
       "aliases": [
         "Le broyeur de nouvelle recrue",
         "Le casseur de nouveau",
-        "Ou",
         "Tonpa"
       ],
-      "hint1": "Bruns",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 3",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Facile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Aucune",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
+    },
+    {
+      "id": "tortue",
+      "name": "Tortue",
+      "aliases": [
+        "Turtle",
+        "Kame-gata"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 78",
       "role": "Fonctionnel",
-      "difficulty": "Facile"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "Tsezugera",
+      "name": "Tsezugera",
+      "aliases": [
+        "Tsezguerra"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 59",
+      "role": "Tritagoniste",
+      "difficulty": "Facile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "Équipe Tsezugera"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs et gris",
+      "hint2": "Inconnue"
     },
     {
       "id": "tsubone",
       "name": "Tsubone",
       "gender": "Femme",
-      "eyes": "Marrons",
       "status": "Vivant",
-      "occupation": "Zoldik",
-      "type": "Matérialisation",
-      "hint2": "Rider High",
-      "hint3": "Amane",
-      "hint1": "Gris",
       "arc": "Élection 13e président",
       "firstAppearance": "Épisode 140",
       "role": "Tritagoniste",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Matérialisation",
+      "eyes": "Noirs",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Majordome",
+      "hint1": "Lavande",
+      "hint2": "Rider's High"
     },
     {
       "id": "umori",
       "name": "Umori",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
-      "occupation": "Candidat à l'examen Hunter",
-      "hint1": "Châtains",
-      "firstAppearance": "Épisode 3",
       "arc": "Examen Hunter",
+      "firstAppearance": "Épisode 3",
       "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "difficulty": "Impossible",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Frères Amori",
+      "occupation": "Candidat à l'examen Hunter",
+      "hint1": "Bruns",
+      "hint2": "Aucune"
     },
     {
       "id": "uvoguine",
       "name": "Uvôguine",
-      "gender": "Homme",
-      "status": "Mort",
       "aliases": [
         "Ubōgin",
-        "Uvô (par la Brigade Fantôme)"
+        "Uvô (par la Brigade Fantôme)",
+        "Uvogin"
       ],
-      "affiliation": "Brigade Fantôme",
-      "occupation": "Brigade Fantôme",
-      "hint2": "'''Big Bang Impact'''",
-      "hint1": "Bruns",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 41",
-      "role": "Antagoniste Majeur",
-      "difficulty": "Facile"
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Verts",
+      "affiliation": "Brigade Fantôme",
+      "occupation": "Voleur",
+      "hint1": "Gris",
+      "hint2": "Big Bang Impact"
+    },
+    {
+      "id": "vezze",
+      "name": "Vezze",
+      "aliases": [
+        "Baise",
+        "Vēze"
+      ],
+      "gender": "Femme",
+      "status": "Mort",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 39",
+      "role": "Fonctionnel",
+      "difficulty": "Moyen",
+      "type": "Manipulation",
+      "eyes": "Verts",
+      "affiliation": [
+        "Association Hunter",
+        "Famille Nostrad"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Roses",
+      "hint2": "Instant Lover"
     },
     {
       "id": "werefin",
       "name": "Werefin",
-      "gender": "Masculin",
-      "eyes": "Noir",
-      "status": "Vivant",
-      "type": "Matérialisation",
       "aliases": [
-        "Werufin"
+        "Werufin",
+        "Welfin"
       ],
-      "affiliation": "Kimera Ants",
-      "occupation": "Chef d'escadron",
-      "hint2": "Missileman",
-      "hint3": "Inconnu",
-      "hint1": "Blond (Début) / Chauve (Fin)",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 85",
       "role": "Tritagoniste",
-      "difficulty": "Difficile"
+      "difficulty": "Moyen",
+      "type": "Matérialisation",
+      "eyes": "Noirs",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Blonds",
+      "hint2": "Missileman"
     },
     {
       "id": "wing",
       "name": "Wing",
-      "gender": "Homme",
-      "eyes": "Marrons",
-      "status": "Vivant",
-      "occupation": "Hunter",
-      "type": "Renforcement",
       "aliases": [
         "Maître Wing",
         "Uingu"
       ],
-      "hint3": "Biscuit Kruger, Zuchi, Kirua Zoldik, Gon Freecss",
-      "hint1": "Noirs",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Arène du Ciel",
       "firstAppearance": "Épisode 27",
       "role": "Deuteragoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Renforcement",
+      "eyes": "Marron",
+      "affiliation": [
+        "Association Hunter",
+        "École Shingen-ryû"
+      ],
+      "occupation": "Hunter",
+      "hint1": "Noirs",
+      "hint2": "Inconnue"
     },
     {
       "id": "won",
       "name": "Won",
+      "aliases": [
+        "Wong"
+      ],
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Vivant",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 77",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Empire Kakin",
       "occupation": "Zoologiste",
       "hint1": "Bruns",
-      "firstAppearance": "Épisode 77",
-      "arc": "Fourmis chimère",
-      "role": "Fonctionnel",
-      "difficulty": "Difficile"
+      "hint2": "Aucune"
     },
     {
       "id": "yabibi",
       "name": "Yabibi",
       "gender": "Homme",
-      "eyes": "Noirs",
       "status": "Mort",
-      "occupation": "Joueur de Greed Island",
-      "hint1": "Gris",
       "arc": "Greed Island",
       "firstAppearance": "Épisode 67",
-      "role": "Antagoniste Secondaire",
-      "difficulty": "Impossible"
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Blancs",
+      "hint2": "Inconnue"
     },
     {
       "id": "yama-arashi",
       "name": "Yama Arashi",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Mort",
-      "type": "Transformation",
       "aliases": [
-        "Porc-Epic"
+        "Porc-Epic",
+        "Porcupine",
+        "Yamārashi"
       ],
-      "affiliation": "Bêtes de l'ombre",
-      "occupation": "Sanglier(Bêtes de l'ombre)",
-      "hint2": "Poils de corps",
-      "hint3": "Bêtes de l'ombre",
-      "hint1": "Bruns",
+      "gender": "Homme",
+      "status": "Mort",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 43",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Transformation",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Mafia",
+        "Bêtes de l'Ombre"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Noirs",
+      "hint2": "Needling Body Hairs"
+    },
+    {
+      "id": "yama-inu",
+      "name": "Yama Inu",
+      "aliases": [
+        "Rabid Dog",
+        "Yamainu"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 43",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Renforcement",
+      "eyes": "Noirs",
+      "affiliation": [
+        "Mafia",
+        "Bêtes de l'Ombre"
+      ],
+      "occupation": "Garde du corps",
+      "hint1": "Auburn",
+      "hint2": "Poisonous Fangs"
+    },
+    {
+      "id": "yunju",
+      "name": "Yunju",
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Fourmis chimère",
+      "firstAppearance": "Épisode 79",
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Aucun",
+      "eyes": "Rouges",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Bleus",
+      "hint2": "Aucune"
     },
     {
       "id": "zazan",
       "name": "Zazan",
       "gender": "Femme",
-      "eyes": "Or",
       "status": "Mort",
-      "affiliation": "Armée de Zazan, Armée de la Reine",
-      "type": "Transformation",
-      "hint2": "Queen Shot / Reine des monstres",
-      "hint3": "Pike",
-      "hint1": "Violets",
       "arc": "Fourmis chimère",
       "firstAppearance": "Épisode 78",
-      "role": "Antagoniste Majeur",
-      "difficulty": "Moyen"
+      "role": "Antagoniste Secondaire",
+      "difficulty": "Moyen",
+      "type": "Manipulation",
+      "eyes": "Jaunes",
+      "affiliation": "Fourmis-chimères",
+      "occupation": "Chef d'escadron",
+      "hint1": "Roses",
+      "hint2": [
+        "Queen Shot",
+        "Monster Queen Form"
+      ]
     },
     {
       "id": "zebulo",
       "name": "Zebulo",
-      "gender": "Homme",
-      "eyes": "Noirs",
-      "status": "Vivant",
-      "affiliation": "Famille Zoldik",
-      "occupation": "Jardinier, Gardien de la Porte de vérification",
-      "type": "Inconnu",
       "aliases": [
         "Zebro",
-        "ゼブロ"
+        "Zeburo"
       ],
-      "hint3": "Mike, Kirua Zoldik, Gon Freecss, Seaquant",
-      "hint1": "Gris (2011) / Noirs (1999)",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 22",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Gardien",
+      "hint1": "Gris",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "zeho",
+      "name": "Zeho",
+      "gender": "Homme",
+      "status": "Mort",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 62",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Renforcement",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Chauve",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "zenji",
+      "name": "Zenji",
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Yorknew",
+      "firstAppearance": "Épisode 51",
+      "role": "Fonctionnel",
+      "difficulty": "Difficile",
+      "type": "Aucun",
+      "eyes": "Noirs",
+      "affiliation": "Mafia",
+      "occupation": "Mafieux",
+      "hint1": "Chauve",
+      "hint2": "Aucune"
     },
     {
       "id": "zeno-zoldik",
       "name": "Zeno Zoldik",
-      "gender": "Homme",
-      "eyes": "Gris",
-      "status": "Vivant",
-      "affiliation": "Famille Zoldik",
-      "occupation": "Assassin",
-      "type": "Émission",
       "aliases": [
-        "Zeno Zorudikku"
+        "Zeno Zorudikku",
+        "Zeno Zoldyck"
       ],
-      "hint2": "'''Dragon Head''' : / Dragon Lance / Dragon Dive",
-      "hint3": "Zzigg Zoldik, Maha Zoldik, Silva Zoldik, Kikyô Zoldik, Irumi Zoldik, Miruki Zoldik, Kirua Zoldik, Aruka Zoldik, Karuto Zoldik",
-      "hint1": "Blanc",
+      "gender": "Homme",
+      "status": "Vivant",
       "arc": "Examen Hunter",
       "firstAppearance": "Épisode 24",
       "role": "Tritagoniste",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "type": "Émission",
+      "eyes": "Gris",
+      "affiliation": "Famille Zoldik",
+      "occupation": "Assassin",
+      "hint1": "Blancs",
+      "hint2": [
+        "Aura Blast",
+        "Dragon Head",
+        "Dragon Lance"
+      ]
     },
     {
       "id": "zepairu",
       "name": "Zepairu",
+      "aliases": [
+        "Zepile"
+      ],
       "gender": "Homme",
-      "eyes": "Bruns",
       "status": "Vivant",
-      "occupation": "Chercheur d'Antiquités / Candidat à l'examen Hunter",
-      "hint1": "Bruns",
       "arc": "Yorknew",
       "firstAppearance": "Épisode 48",
       "role": "Fonctionnel",
-      "difficulty": "Impossible"
+      "difficulty": "Difficile",
+      "type": "Inconnu",
+      "eyes": "Marron",
+      "affiliation": "Aucune",
+      "occupation": "Antiquaire",
+      "hint1": "Bruns",
+      "hint2": "Inconnue"
+    },
+    {
+      "id": "zetsuku-bellam",
+      "name": "Zetsuku Bellam",
+      "aliases": [
+        "Zetsk Bellam",
+        "Zetsuku Beramu"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "arc": "Greed Island",
+      "firstAppearance": "Épisode 60",
+      "role": "Fonctionnel",
+      "difficulty": "Impossible",
+      "type": "Inconnu",
+      "eyes": "Noirs",
+      "affiliation": "Joueurs de Greed Island",
+      "occupation": "Joueur de Greed Island",
+      "hint1": "Violets",
+      "hint2": "Inconnue"
     },
     {
       "id": "zushi",
       "name": "Zushi",
       "gender": "Homme",
-      "eyes": "Marrons (2012)",
       "status": "Vivant",
-      "occupation": "Élève de l'école Shingen-Ryu",
-      "type": "Manipulation",
-      "hint3": "Wing",
-      "hint1": "Marron clair",
       "arc": "Arène du Ciel",
       "firstAppearance": "Épisode 27",
       "role": "Fonctionnel",
-      "difficulty": "Moyen"
+      "difficulty": "Facile",
+      "type": "Manipulation",
+      "eyes": "Marron",
+      "affiliation": "École Shingen-ryû",
+      "occupation": "Combattant",
+      "hint1": "Châtains",
+      "hint2": "Inconnue"
     }
   ]
 }

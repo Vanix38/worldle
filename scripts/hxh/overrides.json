@@ -1,0 +1,2571 @@
+{
+ "fieldMapping": {
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche",
+   "description": "Noms VF/manga, noms anglais (Killua, Chrollo…), romaji et surnoms (recherche uniquement)."
+  },
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "description": "Homme ou Femme. Symboles ♂ / ♀ dans la grille.",
+   "columnWidth": "small"
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "description": "Vivant, Mort ou Inconnu à la fin de l'anime 2011 (épisode 148). Sans spoiler : Pokkle, Ponzu, Netero et Gotô restent Vivants tant que l'arc de leur mort n'est pas coché.",
+   "columnWidth": "small"
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "order": [
+    "Protagoniste",
+    "Deuteragoniste",
+    "Tritagoniste",
+    "Antagoniste Majeur",
+    "Antagoniste Secondaire",
+    "Fonctionnel"
+   ],
+   "description": "Importance narrative : Protagoniste, Deuteragoniste, Tritagoniste, Antagoniste Majeur, Antagoniste Secondaire, Fonctionnel."
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ],
+   "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+  },
+  "type": {
+   "header": "Type Nen",
+   "fonction": "Classique",
+   "description": "Catégorie Nen (wiki EN) : Renforcement, Transformation, Matérialisation, Émission, Manipulation, Spécialisation ; Inconnu = utilise le Nen mais type jamais dit ; Aucun = n'utilise pas le Nen."
+  },
+  "eyes": {
+   "header": "Yeux",
+   "fonction": "Classique",
+   "description": "Couleur des yeux dans l'anime 2011 (wiki EN), regroupée : Noirs, Marron, Verts, Bleus, Gris, Roses, Rouges, Violets, Jaunes, Orange, Blancs."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Classique",
+   "description": "Groupes (actuels et passés) : Association Hunter, Zodiaques, Brigade Fantôme, Famille Zoldik, Fourmis-chimères, Famille Nostrad, Mafia, Bêtes de l'Ombre, Greed Island (staff), Joueurs de Greed Island, Bombers, Équipe Tsezugera, Équipe de Kaito, Tour de la Ruse, Arène Céleste, Clan Kuruta, École Shingen-ryû… ; Aucune sinon."
+  },
+  "occupation": {
+   "header": "Occupation",
+   "fonction": "Classique",
+   "description": "Occupation principale, version courte (Hunter, Voleur, Assassin, Joueur de Greed Island, Candidat à l'examen Hunter, Chef d'escadron…)."
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Comparaison",
+   "order": [
+    "Examen Hunter",
+    "Arène du Ciel",
+    "Yorknew",
+    "Greed Island",
+    "Fourmis chimère",
+    "Élection 13e président"
+   ],
+   "description": "Arc de la 1ʳᵉ apparition dans l'anime 2011 (épisode, bornes dans data/hunterxhunter-chapitres-arcs.json). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+  },
+  "hint1": {
+   "header": "Indice 1",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Cheveux",
+    "icon": "FaPalette"
+   },
+   "description": "Couleur des cheveux (anime 2011, wiki EN)."
+  },
+  "hint2": {
+   "header": "Indice 2",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Capacités Nen",
+    "icon": "FaBolt"
+   },
+   "description": "Capacités Nen (noms du wiki EN, 3 max). « Aucune » = n'utilise pas le Nen ; « Inconnue » = Nen sans capacité connue."
+  },
+  "firstAppearance": {
+   "header": "Indice 3",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "1ʳᵉ apparition",
+    "icon": "FaTv"
+   },
+   "description": "Épisode de l'anime 2011 où le perso apparaît pour la première fois (wiki EN)."
+  }
+ },
+ "roster": [
+  {
+   "id": "abe-freecss",
+   "name": "Abe",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Civil",
+   "en": "Ging and Mito's Grandmother"
+  },
+  {
+   "id": "abengane",
+   "name": "Abengane",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Exorciste",
+   "en": "Abengane"
+  },
+  {
+   "id": "agon",
+   "name": "Agon",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Agon"
+  },
+  {
+   "id": "amana",
+   "name": "Amana",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Amana"
+  },
+  {
+   "id": "amane",
+   "name": "Amane",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Majordome",
+   "en": "Amane"
+  },
+  {
+   "id": "amori",
+   "name": "Amori",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Frères Amori"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Amori"
+  },
+  {
+   "id": "aruka-zoldik",
+   "name": "Aruka Zoldik",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Aucune",
+   "en": "Alluka Zoldyck",
+   "episode": 138,
+   "doubt": "Flashback ép. 97, vraie apparition ép. 138"
+  },
+  {
+   "id": "asuta",
+   "name": "Asuta",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Asta"
+  },
+  {
+   "id": "banana-kavaro",
+   "name": "Banana Kavaro",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter amateur",
+   "en": "Banana Kavaro"
+  },
+  {
+   "id": "bara",
+   "name": "Bara",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Bombers"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Bara",
+   "abilities": [
+    "Inconnue"
+   ]
+  },
+  {
+   "id": "barbon",
+   "name": "Barbon",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Bourbon"
+  },
+  {
+   "id": "beans",
+   "name": "Beans",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Secrétaire",
+   "en": "Mamen Beans"
+  },
+  {
+   "id": "binolt",
+   "name": "Binolt",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Binolt"
+  },
+  {
+   "id": "biscuit-kruger",
+   "name": "Biscuit Krueger",
+   "role": "Deuteragoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "École Shingen-ryû"
+   ],
+   "occupation": "Hunter",
+   "en": "Biscuit Krueger",
+   "abilities": [
+    "Magical Esthetician"
+   ]
+  },
+  {
+   "id": "bodoro",
+   "name": "Bodoro",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Bodoro"
+  },
+  {
+   "id": "boki",
+   "name": "Boki",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Small Beetle"
+  },
+  {
+   "id": "bonorenof-ndongo",
+   "name": "Bonorenof Ndongo",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Bonolenov Ndongo",
+   "abilities": [
+    "Battle Cantabile"
+   ]
+  },
+  {
+   "id": "buhara",
+   "name": "Buhara",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Buhara"
+  },
+  {
+   "id": "burovuta",
+   "name": "Burovûta",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Bloster"
+  },
+  {
+   "id": "bushidora-ambitious",
+   "name": "Bushidora Ambitious",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Bushidora Ambitious"
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Cherry"
+  },
+  {
+   "id": "cocco",
+   "name": "Cocco",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Arène Céleste"
+   ],
+   "occupation": "Présentatrice",
+   "en": "Cocco"
+  },
+  {
+   "id": "coco-chan",
+   "name": "Coco Loo",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Guide touristique",
+   "en": "Coco Loo"
+  },
+  {
+   "id": "darzolne",
+   "name": "Darzolne",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Dalzollene"
+  },
+  {
+   "id": "djido",
+   "name": "Djido",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Cheetu"
+  },
+  {
+   "id": "eather",
+   "name": "Eather",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Greed Island"
+   ],
+   "occupation": "Game Master",
+   "en": "Eta"
+  },
+  {
+   "id": "elena",
+   "name": "Elena",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Greed Island"
+   ],
+   "occupation": "Game Master",
+   "en": "Elena"
+  },
+  {
+   "id": "elisa",
+   "name": "Elisa",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Domestique",
+   "en": "Eliza"
+  },
+  {
+   "id": "feitan-portor",
+   "name": "Feitan Portor",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Feitan Portor"
+  },
+  {
+   "id": "franklin-bordeaux",
+   "name": "Franklin Bordeaux",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Franklin Bordeau"
+  },
+  {
+   "id": "frere-oroso",
+   "name": "Frère Oroso",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Ortho Siblings",
+   "gender": "Homme",
+   "eyes": "Jaunes"
+  },
+  {
+   "id": "fukuro",
+   "name": "Fukuro",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia",
+    "Bêtes de l'Ombre"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Owl"
+  },
+  {
+   "id": "furatta",
+   "name": "Furatta",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Flutter"
+  },
+  {
+   "id": "gashita-bellam",
+   "name": "Gashita Bellam",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Gashta Bellam"
+  },
+  {
+   "id": "gereta",
+   "name": "Gereta",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Geretta"
+  },
+  {
+   "id": "geru",
+   "name": "Geru",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Gel",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "ging-freecss",
+   "name": "Ging Freecss",
+   "role": "Tritagoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques",
+    "Greed Island"
+   ],
+   "occupation": "Hunter",
+   "en": "Ging Freecss",
+   "doubt": "Photo dès l'ép. 1, vu en vrai ép. 37 : gardé dans l'arc Examen Hunter"
+  },
+  {
+   "id": "gon-freecss",
+   "name": "Gon Freecss",
+   "role": "Protagoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Gon Freecss",
+   "abilities": [
+    "Jajanken"
+   ]
+  },
+  {
+   "id": "goto",
+   "name": "Gotô",
+   "role": "Fonctionnel",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Majordome",
+   "en": "Gotoh",
+   "death": "Élection 13e président"
+  },
+  {
+   "id": "gozu",
+   "name": "Gozu",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Goz"
+  },
+  {
+   "id": "hanzo",
+   "name": "Hanzo",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Ninja",
+   "en": "Hanzo"
+  },
+  {
+   "id": "haruna",
+   "name": "Haruna",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Civil",
+   "en": "Haruna"
+  },
+  {
+   "id": "hina",
+   "name": "Hina",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Hina",
+   "aliases": [
+    "Hirin"
+   ],
+   "dropAliases": [
+    "Hirin(Ancien prénom)"
+   ]
+  },
+  {
+   "id": "hisaku",
+   "name": "Hisaku",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Pisac"
+  },
+  {
+   "id": "hisoka-morow",
+   "name": "Hisoka",
+   "role": "Deuteragoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "Brigade Fantôme"
+   ],
+   "occupation": "Hunter",
+   "en": "Hisoka Morow"
+  },
+  {
+   "id": "ikarugo",
+   "name": "Ikarugo",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Ikalgo",
+   "abilities": [
+    "Fleadom",
+    "Living Dead Dolls"
+   ]
+  },
+  {
+   "id": "imori",
+   "name": "Imori",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Frères Amori"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Imori"
+  },
+  {
+   "id": "irumi-zoldik",
+   "name": "Irumi Zoldik",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Famille Zoldik",
+    "Brigade Fantôme"
+   ],
+   "occupation": "Assassin",
+   "en": "Illumi Zoldyck"
+  },
+  {
+   "id": "isaac-netero",
+   "name": "Isaac Netero",
+   "role": "Deuteragoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Président de l'Association",
+   "en": "Isaac Netero",
+   "death": "Fourmis chimère",
+   "abilities": [
+    "100-Type Guanyin Bodhisattva"
+   ]
+  },
+  {
+   "id": "isaku",
+   "name": "Isaku",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "data": {
+    "gender": "Homme",
+    "status": "Mort",
+    "episode": 61,
+    "eyes": "Noirs",
+    "hair": "Gris"
+   }
+  },
+  {
+   "id": "iwalenkov",
+   "name": "Iwalenkov",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Ivlenkov"
+  },
+  {
+   "id": "jeitosari",
+   "name": "Jeitosari",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Jeitsari"
+  },
+  {
+   "id": "jito",
+   "name": "Jito",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "data": {
+    "gender": "Homme",
+    "status": "Mort",
+    "episode": 60,
+    "eyes": "Noirs",
+    "hair": "Noirs"
+   }
+  },
+  {
+   "id": "kaito",
+   "name": "Kaito",
+   "role": "Deuteragoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter",
+   "en": "Kite",
+   "status": "Vivant",
+   "gender": "Homme",
+   "doubt": "Meurt puis se réincarne en fourmi (fille) : mis Vivant, Homme",
+   "abilities": [
+    "Crazy Slots"
+   ]
+  },
+  {
+   "id": "kanaria",
+   "name": "Kanaria",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Majordome",
+   "en": "Canary"
+  },
+  {
+   "id": "kara",
+   "name": "Kara",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Khara"
+  },
+  {
+   "id": "karuto-zoldik",
+   "name": "Karuto Zoldik",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik",
+    "Brigade Fantôme"
+   ],
+   "occupation": "Assassin",
+   "en": "Kalluto Zoldyck",
+   "dropAliases": [
+    "Caltt (1999)"
+   ]
+  },
+  {
+   "id": "kastro",
+   "name": "Kastro",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Arène Céleste"
+   ],
+   "occupation": "Combattant",
+   "en": "Kastro"
+  },
+  {
+   "id": "kasuga",
+   "name": "Kasuga",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Domestique",
+   "en": "Kasuga"
+  },
+  {
+   "id": "kenmi",
+   "name": "Kenmi",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Kenmi"
+  },
+  {
+   "id": "kikyo-zoldik",
+   "name": "Kikyô Zoldik",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Assassin",
+   "en": "Kikyo Zoldyck",
+   "doubt": "Yeux jamais visibles (visière) : Inconnu"
+  },
+  {
+   "id": "kirua-zoldik",
+   "name": "Kirua Zoldik",
+   "role": "Protagoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "Famille Zoldik"
+   ],
+   "occupation": "Hunter",
+   "en": "Killua Zoldyck",
+   "dropAliases": [
+    "Kikyô Zoldik)",
+    "Kiru (par Irumi"
+   ],
+   "aliases": [
+    "Killua"
+   ]
+  },
+  {
+   "id": "knuckle-bine",
+   "name": "Knuckle Bine",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Knuckle Bine"
+  },
+  {
+   "id": "koala",
+   "name": "Koala",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères",
+    "Équipe de Kaito"
+   ],
+   "occupation": "Soldat fourmi",
+   "en": "Koala"
+  },
+  {
+   "id": "komugi",
+   "name": "Komugi",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Joueuse de gungi",
+   "en": "Komugi"
+  },
+  {
+   "id": "koruto",
+   "name": "Koruto",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Colt"
+  },
+  {
+   "id": "korutopi-tonofumeiru",
+   "name": "Korutopi",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Kortopi",
+   "status": "Vivant",
+   "doubt": "Meurt seulement dans la suite du manga (ch. 357)"
+  },
+  {
+   "id": "kurapika",
+   "name": "Kurapika",
+   "role": "Protagoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques",
+    "Famille Nostrad",
+    "Clan Kuruta"
+   ],
+   "occupation": "Hunter",
+   "en": "Kurapika",
+   "abilities": [
+    "Holy Chain",
+    "Chain Jail",
+    "Emperor Time"
+   ]
+  },
+  {
+   "id": "kuroro-lucifer",
+   "name": "Kuroro Lucifer",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Chrollo Lucilfer",
+   "abilities": [
+    "Skill Hunter"
+   ]
+  },
+  {
+   "id": "kyu",
+   "name": "Kyû",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Kyu"
+  },
+  {
+   "id": "leolio-paradinaito",
+   "name": "Leolio Paradinaito",
+   "role": "Protagoniste",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Leorio Paradinight"
+  },
+  {
+   "id": "leoru",
+   "name": "Leoru",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Leol",
+   "abilities": [
+    "Rental Pod"
+   ]
+  },
+  {
+   "id": "maenore",
+   "name": "Maenore",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Soldat fourmi",
+   "en": "Maenole"
+  },
+  {
+   "id": "maha-zoldik",
+   "name": "Maha Zoldik",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Assassin",
+   "en": "Maha Zoldyck"
+  },
+  {
+   "id": "masuta",
+   "name": "Masuta",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Masta"
+  },
+  {
+   "id": "meleolon",
+   "name": "Meleolon",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Meleoron"
+  },
+  {
+   "id": "menchi",
+   "name": "Menchi",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Menchi"
+  },
+  {
+   "id": "meruem",
+   "name": "Meruem",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Roi",
+   "en": "Meruem"
+  },
+  {
+   "id": "mike",
+   "name": "Mike",
+   "role": "Fonctionnel",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Chien de garde",
+   "en": "Mike"
+  },
+  {
+   "id": "mikuri",
+   "name": "Mikuri",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Mikli"
+  },
+  {
+   "id": "mimizu",
+   "name": "Mimizu",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia",
+    "Bêtes de l'Ombre"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Worm"
+  },
+  {
+   "id": "miruki-zoldik",
+   "name": "Miruki Zoldik",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Assassin",
+   "en": "Milluki Zoldyck"
+  },
+  {
+   "id": "mito-freecss",
+   "name": "Mito",
+   "role": "Fonctionnel",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Poissonnière",
+   "en": "Mito Freecss"
+  },
+  {
+   "id": "mitsuba",
+   "name": "Mitsuba",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Domestique",
+   "en": "Mitsuba"
+  },
+  {
+   "id": "mizaisutomu-nana",
+   "name": "Mizaisutomu Nana",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Mizaistom Nana",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "mizuken",
+   "name": "Mizuken",
+   "role": "Tritagoniste",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Izunavi"
+  },
+  {
+   "id": "montutyupi",
+   "name": "Montutuyupi",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Garde royal",
+   "en": "Menthuthuyoupi"
+  },
+  {
+   "id": "morau-mccarnathy",
+   "name": "Morau McCarnathy",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Morel Mackernasey"
+  },
+  {
+   "id": "muuna",
+   "name": "Muuna",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Touriste",
+   "en": "Muna"
+  },
+  {
+   "id": "neferupito",
+   "name": "Neferupitô",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Très facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Garde royal",
+   "en": "Neferpitou"
+  },
+  {
+   "id": "neon-nostrad",
+   "name": "Neon Nostrad",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Voyante",
+   "en": "Neon Nostrade",
+   "status": "Vivant",
+   "doubt": "Wiki : « présumée morte » (suite du manga) ; vivante à la fin de l'anime"
+  },
+  {
+   "id": "nobunaga-hazama",
+   "name": "Nobunaga Hazama",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Nobunaga Hazama"
+  },
+  {
+   "id": "noko",
+   "name": "Nokô",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Civil",
+   "en": "Noko"
+  },
+  {
+   "id": "novu",
+   "name": "Nov",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Knov"
+  },
+  {
+   "id": "pairo",
+   "name": "Pairo",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Clan Kuruta"
+   ],
+   "occupation": "Civil",
+   "en": "Pairo"
+  },
+  {
+   "id": "pakunoda",
+   "name": "Pakunoda",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Pakunoda",
+   "dropAliases": [
+    "Paku (membres de la Brigade Fantôme)"
+   ]
+  },
+  {
+   "id": "pamu-shiberia",
+   "name": "Pâmu Shiberia",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Palm Siberia"
+  },
+  {
+   "id": "parisuton-hill",
+   "name": "Parisuton Hill",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Pariston Hill"
+  },
+  {
+   "id": "pegui",
+   "name": "Pegui",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Peggy"
+  },
+  {
+   "id": "pekuba",
+   "name": "Pekuba",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Civil",
+   "en": "Pekuba"
+  },
+  {
+   "id": "phinks-magkav",
+   "name": "Phinks Magkav",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Phinks Magcub"
+  },
+  {
+   "id": "piyon",
+   "name": "Piyon",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Pyon",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "pokkuru",
+   "name": "Pokkuru",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Pokkle",
+   "death": "Fourmis chimère"
+  },
+  {
+   "id": "podongo-lapoy",
+   "name": "Pondongo Lapoy",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter amateur",
+   "en": "Podungo Lapoy"
+  },
+  {
+   "id": "ponzu",
+   "name": "Ponzu",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Ponzu",
+   "death": "Fourmis chimère"
+  },
+  {
+   "id": "poorhatto",
+   "name": "Poorhatto",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Puhat"
+  },
+  {
+   "id": "ramotto",
+   "name": "Ramotto",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Rammot"
+  },
+  {
+   "id": "rataza",
+   "name": "Rataza",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Latarza"
+  },
+  {
+   "id": "redwood",
+   "name": "Redwood",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Redwood"
+  },
+  {
+   "id": "reina",
+   "name": "Reina",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Civil",
+   "en": "Reina"
+  },
+  {
+   "id": "reine-fourmis-chimere",
+   "name": "Reine des Fourmis chimères",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Reine",
+   "en": "Chimera Ant Queen"
+  },
+  {
+   "id": "rhino",
+   "name": "Rhino",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Soldat fourmi",
+   "en": "Rhino"
+  },
+  {
+   "id": "rippo",
+   "name": "Rippô",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Tour de la Ruse"
+   ],
+   "occupation": "Directeur de prison",
+   "en": "Lippo"
+  },
+  {
+   "id": "rist",
+   "name": "Rist",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Greed Island"
+   ],
+   "occupation": "Game Master",
+   "en": "List"
+  },
+  {
+   "id": "rover",
+   "name": "Rover",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chien humain",
+   "en": "Rover"
+  },
+  {
+   "id": "sabazushi",
+   "name": "Sabazushi",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Mercenaire",
+   "en": "Sabazushi",
+   "doubt": "Ancienne image fausse (un enfant) remplacée par celle du wiki"
+  },
+  {
+   "id": "sabu",
+   "name": "Sabu",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Bombers"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Sub",
+   "abilities": [
+    "Inconnue"
+   ]
+  },
+  {
+   "id": "saccho-kobayakawa",
+   "name": "Saccho Kobayakawa",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Saccho Kobayakawa",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "saccimonno-tocinno",
+   "name": "Saccimono Tocinno",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Shachmono Tocino"
+  },
+  {
+   "id": "sadaso",
+   "name": "Sadaso",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Arène Céleste"
+   ],
+   "occupation": "Combattant",
+   "en": "Sadaso"
+  },
+  {
+   "id": "satotsu",
+   "name": "Satotsu",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Satotz"
+  },
+  {
+   "id": "sedokan",
+   "name": "Sedokan",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Tour de la Ruse"
+   ],
+   "occupation": "Prisonnier",
+   "en": "Sedokan"
+  },
+  {
+   "id": "senritsu",
+   "name": "Senritsu",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter",
+    "Famille Nostrad"
+   ],
+   "occupation": "Hunter",
+   "en": "Melody"
+  },
+  {
+   "id": "sharnalk",
+   "name": "Sharnalk",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Shalnark",
+   "status": "Vivant",
+   "doubt": "Meurt seulement dans la suite du manga (ch. 357)"
+  },
+  {
+   "id": "shaupfufu",
+   "name": "Shauapufu",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Garde royal",
+   "en": "Shaiapouf"
+  },
+  {
+   "id": "shidore",
+   "name": "Shidore",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Soldat fourmi",
+   "en": "Shidore",
+   "hair": "Aucun"
+  },
+  {
+   "id": "shishito",
+   "name": "Shishitô",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Shishito"
+  },
+  {
+   "id": "shizuku-murasaki",
+   "name": "Shizuku Murasaki",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Shizuku Murasaki"
+  },
+  {
+   "id": "shoot-macmahon",
+   "name": "Shoot MacMahon",
+   "role": "Deuteragoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Shoot McMahon"
+  },
+  {
+   "id": "silva-zoldik",
+   "name": "Silva Zoldik",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Assassin",
+   "en": "Silva Zoldyck"
+  },
+  {
+   "id": "soeur-oroso",
+   "name": "Sœur Oroso",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Ortho Siblings",
+   "gender": "Femme",
+   "eyes": "Verts"
+  },
+  {
+   "id": "somi",
+   "name": "Somi",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Sommy"
+  },
+  {
+   "id": "spinna-cro",
+   "name": "Spinna Crô",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter amateur",
+   "en": "Spinner Clow"
+  },
+  {
+   "id": "spot",
+   "name": "Spot",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chien humain",
+   "en": "Spot"
+  },
+  {
+   "id": "supar",
+   "name": "Supar",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "data": {
+    "gender": "Femme",
+    "status": "Mort",
+    "episode": 3,
+    "hair": "Rouges"
+   }
+  },
+  {
+   "id": "taragette",
+   "name": "Taragette",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Soldat fourmi",
+   "en": "Taragetter"
+  },
+  {
+   "id": "todo",
+   "name": "Todo",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Todo"
+  },
+  {
+   "id": "togari",
+   "name": "Togari",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Togari"
+  },
+  {
+   "id": "tompa",
+   "name": "Tompa",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Tonpa"
+  },
+  {
+   "id": "tsubone",
+   "name": "Tsubone",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Majordome",
+   "en": "Tsubone"
+  },
+  {
+   "id": "umori",
+   "name": "Umori",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Frères Amori"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Umori"
+  },
+  {
+   "id": "uvoguine",
+   "name": "Uvôguine",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Uvogin"
+  },
+  {
+   "id": "werefin",
+   "name": "Werefin",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Welfin",
+   "hair": "Blonds"
+  },
+  {
+   "id": "wing",
+   "name": "Wing",
+   "role": "Deuteragoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter",
+    "École Shingen-ryû"
+   ],
+   "occupation": "Hunter",
+   "en": "Wing"
+  },
+  {
+   "id": "won",
+   "name": "Won",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Empire Kakin"
+   ],
+   "occupation": "Zoologiste",
+   "en": "Wong"
+  },
+  {
+   "id": "yabibi",
+   "name": "Yabibi",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Yabibi"
+  },
+  {
+   "id": "yama-arashi",
+   "name": "Yama Arashi",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia",
+    "Bêtes de l'Ombre"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Porcupine"
+  },
+  {
+   "id": "zazan",
+   "name": "Zazan",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Zazan"
+  },
+  {
+   "id": "zebulo",
+   "name": "Zebulo",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Gardien",
+   "en": "Zebro"
+  },
+  {
+   "id": "zeno-zoldik",
+   "name": "Zeno Zoldik",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Famille Zoldik"
+   ],
+   "occupation": "Assassin",
+   "en": "Zeno Zoldyck"
+  },
+  {
+   "id": "zepairu",
+   "name": "Zepairu",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Antiquaire",
+   "en": "Zepile"
+  },
+  {
+   "id": "zushi",
+   "name": "Zushi",
+   "role": "Fonctionnel",
+   "difficulty": "Facile",
+   "affiliation": [
+    "École Shingen-ryû"
+   ],
+   "occupation": "Combattant",
+   "en": "Zushi"
+  },
+  {
+   "id": "Tsezugera",
+   "name": "Tsezugera",
+   "role": "Tritagoniste",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Association Hunter",
+    "Équipe Tsezugera"
+   ],
+   "occupation": "Hunter",
+   "en": "Tsezguerra"
+  },
+  {
+   "id": "assam",
+   "name": "Assam",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Assam"
+  },
+  {
+   "id": "bari",
+   "name": "Bari",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Association Hunter",
+    "Équipe Tsezugera"
+   ],
+   "occupation": "Hunter",
+   "en": "Barry"
+  },
+  {
+   "id": "baruda",
+   "name": "Baruda",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Balda"
+  },
+  {
+   "id": "basho",
+   "name": "Bashô",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Basho"
+  },
+  {
+   "id": "battera",
+   "name": "Battera",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Milliardaire",
+   "en": "Battera"
+  },
+  {
+   "id": "bean",
+   "name": "Bean",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia"
+   ],
+   "occupation": "Mafieux",
+   "en": "Bean"
+  },
+  {
+   "id": "bendotto",
+   "name": "Bendotto",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Tour de la Ruse"
+   ],
+   "occupation": "Prisonnier",
+   "en": "Bendot"
+  },
+  {
+   "id": "bizev",
+   "name": "Bizev",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Gorteau-Est"
+   ],
+   "occupation": "Homme politique",
+   "en": "Bizeff"
+  },
+  {
+   "id": "bopobo",
+   "name": "Bopobo",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Greed Island"
+   ],
+   "occupation": "Prisonnier",
+   "en": "Bopobo"
+  },
+  {
+   "id": "dwun",
+   "name": "Dwun",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Greed Island"
+   ],
+   "occupation": "Game Master",
+   "en": "Dwun"
+  },
+  {
+   "id": "genthru",
+   "name": "Genthru",
+   "role": "Antagoniste Majeur",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Bombers"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Genthru"
+  },
+  {
+   "id": "gido",
+   "name": "Gido",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Arène Céleste"
+   ],
+   "occupation": "Combattant",
+   "en": "Gido",
+   "hair": "Inconnu"
+  },
+  {
+   "id": "hanse",
+   "name": "Hanse",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Hanse"
+  },
+  {
+   "id": "hiru",
+   "name": "Hiru",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia",
+    "Bêtes de l'Ombre"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Leech"
+  },
+  {
+   "id": "jisper",
+   "name": "Jisper",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Jispa"
+  },
+  {
+   "id": "jones",
+   "name": "Jonès",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Tour de la Ruse"
+   ],
+   "occupation": "Prisonnier",
+   "en": "Johness"
+  },
+  {
+   "id": "kazusoul",
+   "name": "Kazusoul",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Kazsule"
+  },
+  {
+   "id": "kesu",
+   "name": "Kesû",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Association Hunter",
+    "Équipe Tsezugera"
+   ],
+   "occupation": "Hunter",
+   "en": "Kess"
+  },
+  {
+   "id": "kuroto",
+   "name": "Kuruto",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Civil",
+   "en": "Kurt"
+  },
+  {
+   "id": "lazer",
+   "name": "Razor",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Greed Island"
+   ],
+   "occupation": "Game Master",
+   "en": "Razor"
+  },
+  {
+   "id": "machi-komachine",
+   "name": "Machi Komachine",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Facile",
+   "affiliation": [
+    "Brigade Fantôme"
+   ],
+   "occupation": "Voleur",
+   "en": "Machi Komacine"
+  },
+  {
+   "id": "majitani",
+   "name": "Majitani",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Tour de la Ruse"
+   ],
+   "occupation": "Prisonnier",
+   "en": "Majtani"
+  },
+  {
+   "id": "manheim",
+   "name": "Manheim",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Manheim"
+  },
+  {
+   "id": "monta",
+   "name": "Monta",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter amateur",
+   "en": "Monta Yuras"
+  },
+  {
+   "id": "montoru",
+   "name": "Montôru",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Montreux"
+  },
+  {
+   "id": "motarike",
+   "name": "Motarike",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Motaricke"
+  },
+  {
+   "id": "nichol",
+   "name": "Nichol",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Aucune"
+   ],
+   "occupation": "Candidat à l'examen Hunter",
+   "en": "Nicholas"
+  },
+  {
+   "id": "nick-kyu",
+   "name": "Nick Kyu",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Nick Cue"
+  },
+  {
+   "id": "nikkes",
+   "name": "Nikkes",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Nickes"
+  },
+  {
+   "id": "nomdieu",
+   "name": "Nomdieu",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Nomdieu"
+  },
+  {
+   "id": "reruto",
+   "name": "Reruto",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Tour de la Ruse"
+   ],
+   "occupation": "Prisonnier",
+   "en": "Leroute"
+  },
+  {
+   "id": "right-nostrad",
+   "name": "Right Nostrad",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Mafieux",
+   "en": "Light Nostrade"
+  },
+  {
+   "id": "riluberto",
+   "name": "Riluberto",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Arène Céleste"
+   ],
+   "occupation": "Combattant",
+   "en": "Riehlvelt"
+  },
+  {
+   "id": "rin-koshi",
+   "name": "Rin Kôshi",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter amateur",
+   "en": "Lin Koshi"
+  },
+  {
+   "id": "rinsen",
+   "name": "Rinsen",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Linssen"
+  },
+  {
+   "id": "rodoriotto",
+   "name": "Rodoriotto",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Association Hunter",
+    "Équipe Tsezugera"
+   ],
+   "occupation": "Hunter",
+   "en": "Rodriot"
+  },
+  {
+   "id": "secant",
+   "name": "Secant",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Famille Zoldik"
+   ],
+   "occupation": "Gardien",
+   "en": "Seaquant"
+  },
+  {
+   "id": "stick-dinner",
+   "name": "Stick Dinner",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Équipe de Kaito"
+   ],
+   "occupation": "Hunter amateur",
+   "en": "Stick Dinner"
+  },
+  {
+   "id": "suheiru",
+   "name": "Sûheiru",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Souheil"
+  },
+  {
+   "id": "sukuwara",
+   "name": "Sukuwara",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Squala"
+  },
+  {
+   "id": "vezze",
+   "name": "Vezze",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Famille Nostrad"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Baise"
+  },
+  {
+   "id": "yama-inu",
+   "name": "Yama Inu",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia",
+    "Bêtes de l'Ombre"
+   ],
+   "occupation": "Garde du corps",
+   "en": "Rabid Dog"
+  },
+  {
+   "id": "zeho",
+   "name": "Zeho",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Zeho"
+  },
+  {
+   "id": "zenji",
+   "name": "Zenji",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Mafia"
+   ],
+   "occupation": "Mafieux",
+   "en": "Zenji"
+  },
+  {
+   "id": "zetsuku-bellam",
+   "name": "Zetsuku Bellam",
+   "role": "Fonctionnel",
+   "difficulty": "Impossible",
+   "affiliation": [
+    "Joueurs de Greed Island"
+   ],
+   "occupation": "Joueur de Greed Island",
+   "en": "Zetsk Bellam"
+  },
+  {
+   "id": "cheadle-yorkshire",
+   "name": "Cheadle Yorkshire",
+   "role": "Tritagoniste",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Cheadle Yorkshire",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "ginta",
+   "name": "Ginta",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Ginta",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "botobai-gigante",
+   "name": "Botobai Gigante",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Botobai Gigante",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "kanzai",
+   "name": "Kanzai",
+   "role": "Fonctionnel",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Kanzai",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "kurukku",
+   "name": "Kurukku",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Cluck",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "saiyu",
+   "name": "Saiyu",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter",
+    "Zodiaques"
+   ],
+   "occupation": "Hunter",
+   "en": "Saiyu",
+   "arc": "Élection 13e président"
+  },
+  {
+   "id": "teradein-neutral",
+   "name": "Teradein Neutral",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Teradein Neutral",
+   "status": "Vivant",
+   "doubt": "Meurt seulement dans la suite du manga"
+  },
+  {
+   "id": "loupe-highland",
+   "name": "Loupe Highland",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Loupe Highland",
+   "status": "Vivant"
+  },
+  {
+   "id": "ickshonpe-katocha",
+   "name": "Ickshonpe Katocha",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Association Hunter"
+   ],
+   "occupation": "Hunter",
+   "en": "Ickshonpe Katocha"
+  },
+  {
+   "id": "pike",
+   "name": "Pike",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Officier fourmi",
+   "en": "Pike"
+  },
+  {
+   "id": "yunju",
+   "name": "Yunju",
+   "role": "Antagoniste Secondaire",
+   "difficulty": "Moyen",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Yunju"
+  },
+  {
+   "id": "tortue",
+   "name": "Tortue",
+   "role": "Fonctionnel",
+   "difficulty": "Difficile",
+   "affiliation": [
+    "Fourmis-chimères"
+   ],
+   "occupation": "Chef d'escadron",
+   "en": "Turtle"
+  }
+ ]
+}
