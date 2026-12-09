@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { FaAppleAlt, FaCalendarDay, FaEye, FaFilm, FaFire, FaGem, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt, FaUserSecret } from "react-icons/fa";
-import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiStoneTower } from "react-icons/gi";
+import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -31,6 +31,7 @@ export const GAME_MODE_KINDS: Record<
   nen: { label: "Type de Nen", icon: GiAura, suggestion: (n) => `Type de Nen ${n}`, daily: true },
   rire: { label: "Rire", icon: FaLaughSquint, suggestion: (n) => `Rire ${n}`, daily: true },
   musique: { label: "Musique", icon: FaMusic, suggestion: (n) => `Musique ${n}`, daily: true },
+  perk: { label: "Perk", icon: GiRuneStone, suggestion: (n) => `Perk ${n}`, daily: true },
   titan: { label: "Titan", icon: GiGiant, suggestion: (n) => `Titan ${n}`, daily: true },
   nevron: { label: "Nevrons", icon: GiMonsterGrasp, suggestion: (n) => `Nevrons ${n}`, daily: true },
   inspiration: { label: "Inspiration", icon: FaLightbulb, suggestion: (n) => `Inspiration ${n}`, daily: true },

@@ -40,6 +40,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   inspiration: 9,
   // Partage le créneau de « compétence » : aucun univers n'a les deux modes (compétence = League of Legends ; affiche = Marvel Cinéverse).
   affiche: 2,
+  // Partage le créneau de « competence » : aucun univers n'a les deux modes (competence = League of Legends ; perk = Dead by Daylight).
+  perk: 2,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
