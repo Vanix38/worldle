@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { FaFlag, FaLock, FaMicrochip } from "react-icons/fa";
+import { FaFlag, FaMicrochip } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import type { ImplantModeData } from "@/types/implants";
@@ -163,10 +163,7 @@ export function ImplantGuessBoard({ universeId, implants: data, modes }: Implant
                   {shown ? (
                     stripAccents(fieldText(target[hint.key]) || "?")
                   ) : (
-                    <span className="inline-flex items-center gap-1.5">
-                      <FaLock className="h-3 w-3" aria-hidden />
-                      {stripAccents(`dans ${left} essai${left > 1 ? "s" : ""}`)}
-                    </span>
+                    stripAccents(`dans ${left} essai${left > 1 ? "s" : ""}`)
                   )}
                 </dd>
               </div>
