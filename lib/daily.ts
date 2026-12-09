@@ -38,6 +38,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   rire: 9,
   // Partage le créneau d'« implant » : aucun univers n'a les deux modes (implant = Cyberpunk ; inspiration = Invincible).
   inspiration: 9,
+  // Partage le créneau de « compétence » : aucun univers n'a les deux modes (compétence = League of Legends ; affiche = Marvel Cinéverse).
+  affiche: 2,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
