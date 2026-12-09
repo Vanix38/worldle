@@ -186,6 +186,8 @@ export interface UniverseListItem {
   fruitMode?: boolean;
   /** Mode « Musique » activé (fichier data/music/<id>.json avec au moins une musique). */
   musicMode?: boolean;
+  /** Mode « Opening » activé (fichier data/openings/<id>.json avec au moins un extrait). */
+  openingMode?: boolean;
   /** Mode « Grille » : colonnes du jeu utilisées comme critères (JSON `"gridFields": [...]`). */
   gridFields?: string[];
   /** Écran de setup (progression et/ou difficulté) avant de jouer. */
@@ -233,6 +235,7 @@ export function getUniverses(): UniverseListItem[] {
           if (Object.keys(getUniverseEmojis(data.id)).length > 0) item.emojiMode = true;
           if (Object.keys(buildFruitClues(data as unknown as UniverseData)).length > 0) item.fruitMode = true;
           if (Object.keys(getUniverseMusic(data.id)).length > 0) item.musicMode = true;
+          if ((getUniverseOpenings(data.id)?.tracks.length ?? 0) > 0) item.openingMode = true;
           const gridFields = (data as Record<string, unknown>).gridFields;
           if (Array.isArray(gridFields) && gridFields.length >= 2 && gridFields.every((f) => typeof f === "string")) {
             item.gridFields = gridFields as string[];
@@ -322,6 +325,64 @@ export function getUniverseEmojis(universeId: string): Record<string, string[]> 
  * (`{ "tracks": { "<characterId>": "<fichier>" } }`, fichiers dans public/universes/<id>/music/).
  * Renvoie l'URL publique de l'extrait par id de personnage. Server-only.
  */
+export interface OpeningAnswer {
+  label: string;
+  /** Saga / saison, pour grouper les boutons. */
+  group?: string;
+}
+
+export interface OpeningTrack {
+  id: string;
+  /** « Opening 3 », « Shippuden Opening 5 », « Ending 2 »… */
+  label: string;
+  title: string;
+  /** Réponses acceptées (arcs ou saisons couverts par le générique). */
+  accepted: string[];
+  src: string;
+}
+
+export interface UniverseOpenings {
+  /** « arc » ou « saison ». */
+  answerLabel: string;
+  note?: string;
+  answers: OpeningAnswer[];
+  tracks: OpeningTrack[];
+}
+
+/** Mode « Opening » : data/openings/<id>.json (scripts/openings/build-openings.mjs). */
+export function getUniverseOpenings(universeId: string): UniverseOpenings | null {
+  if (typeof window !== "undefined") return null;
+  try {
+    const filePath = path.join(DATA_DIR, "openings", `${universeId}.json`);
+    if (!fs.existsSync(filePath)) return null;
+    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as {
+      answerLabel?: string;
+      note?: string;
+      answers?: OpeningAnswer[];
+      tracks?: { id: string; label: string; title: string; accepted: string[]; file: string }[];
+    };
+    const tracks: OpeningTrack[] = [];
+    for (const t of data.tracks ?? []) {
+      if (!t.file || !fs.existsSync(path.join(PUBLIC_UNIVERSES_DIR, universeId, "openings", t.file))) continue;
+      tracks.push({
+        id: t.id,
+        label: t.label,
+        title: t.title,
+        accepted: t.accepted,
+        src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/universes/${universeId}/openings/${t.file}`,
+      });
+    }
+    return {
+      answerLabel: data.answerLabel ?? "arc",
+      ...(data.note ? { note: data.note } : {}),
+      answers: data.answers ?? [],
+      tracks,
+    };
+  } catch {
+    return null;
+  }
+}
+
 export function getUniverseMusic(universeId: string): Record<string, string> {
   if (typeof window !== "undefined") return {};
   try {
