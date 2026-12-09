@@ -1,0 +1,290 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { FaFlag } from "react-icons/fa";
+import type { Character } from "@/types/game";
+import type { GameModes } from "@/types/game-modes";
+import { useUniverseData } from "@/contexts/UniverseDataContext";
+import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { useCharacterImage } from "@/hooks/useCharacterImage";
+import { stripAccents } from "@/lib/utils";
+import { Button } from "@/components/ui/Button";
+import { Modal } from "@/components/ui/Modal";
+import { CharacterSearch } from "@/components/CharacterSearch";
+import { CharacterAvatar } from "@/components/CharacterAvatar";
+import { GameModeSuggestions } from "@/components/GameModeSwitch";
+import { DailyModeBar, DailyRankingCard, NextGameButton } from "@/components/DailyModeBar";
+import { useDailyGame } from "@/hooks/useDailyGame";
+
+const STORAGE_KEY = "worlddle-rire";
+
+interface LaughGameState {
+  targetId: string;
+  guessIds: string[];
+  won: boolean;
+  gaveUp: boolean;
+}
+
+/** « Ka-ka-ka » et « Kakaka » sont le même rire. */
+function laughKey(laugh: string): string {
+  return stripAccents(laugh).toLowerCase().replace(/[^a-z]/g, "");
+}
+
+function fieldText(value: Character[string]): string {
+  if (Array.isArray(value)) {
+    const list = value.filter((v): v is string => typeof v === "string" && v.trim() !== "" && v !== "?");
+    return list.join(", ");
+  }
+  return typeof value === "string" || typeof value === "number" ? String(value) : "";
+}
+
+/** Indices révélés : un de plus toutes les 2 mauvaises réponses. */
+const CLUE_STEP = 2;
+
+function LaughCard({
+  laugh,
+  target,
+  revealed,
+  wrong,
+}: {
+  laugh: string;
+  target: Character;
+  revealed: number;
+  wrong: number;
+}) {
+  const extra: { label: string; value: string }[] = [
+    { label: "Arc d'apparition", value: fieldText(target.arc) },
+    { label: "Affiliation", value: fieldText(target.affiliation) },
+    { label: "Fruit du démon", value: fieldText(target.devilFruit) || (JSON.stringify(target.devilFruit ?? "").includes("?") ? "Inconnu" : "Aucun") },
+  ];
+  return (
+    <div className="flex w-full flex-col items-center gap-4 rounded-2xl border-2 border-white/15 bg-gray-950/85 px-4 py-6 shadow-2xl shadow-black/50 sm:px-8 sm:py-8">
+      <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-400">{stripAccents("Qui rit comme ça ?")}</span>
+      <p className="wd-title break-words text-center text-3xl leading-tight sm:text-5xl">
+        {stripAccents(`${laugh} !`)}
+      </p>
+      <dl className="grid w-full max-w-md grid-cols-[auto_1fr] gap-x-3 gap-y-2 text-sm">
+        {extra.map((e, i) => {
+          const visible = i < revealed;
+          return (
+            <div key={e.label} className="contents">
+              <dt className="text-right text-gray-400">{stripAccents(e.label)}</dt>
+              <dd
+                className={`rounded-lg border px-2 py-0.5 ${
+                  visible ? "border-white/20 bg-white/5 font-medium text-white" : "border-dashed border-white/15 text-gray-500"
+                }`}
+              >
+                {visible
+                  ? stripAccents(e.value || "—")
+                  : (() => {
+                      const left = CLUE_STEP * (i + 1) - wrong;
+                      return stripAccents(`Dans ${left} erreur${left > 1 ? "s" : ""}`);
+                    })()}
+              </dd>
+            </div>
+          );
+        })}
+      </dl>
+    </div>
+  );
+}
+
+interface LaughGuessBoardProps {
+  universeId: string;
+  /** Rire écrit par id de personnage (seuls ces persos peuvent être à deviner). */
+  laughs: Record<string, string>;
+  modes?: GameModes | null;
+}
+
+export function LaughGuessBoard({ universeId, laughs, modes }: LaughGuessBoardProps) {
+  const { characters } = useUniverseData();
+  const { playableCharacters, hydrated } = useSpoilerProgress();
+  // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
+  const [victoryDismissed, setVictoryDismissed] = useState(true);
+
+  const candidates = useMemo(
+    () => playableCharacters.filter((c) => Boolean(laughs[c.id])),
+    [playableCharacters, laughs]
+  );
+
+  const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
+  const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
+  const { state, update, newGame, daily } = useDailyGame<LaughGameState>({
+    kind: "rire",
+    themeId: universeId,
+    storageKey: STORAGE_KEY,
+    ready: hydrated,
+    rankingIds,
+    candidateIds,
+    create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
+    isValid: (s) => Boolean(laughs[s.targetId]),
+    isFinished: (s) => s.won || s.gaveUp,
+    isWon: (s) => s.won,
+    getAttempts: (s) => s.guessIds.length,
+  });
+
+  useEffect(() => setVictoryDismissed(true), [daily?.mode]);
+
+  const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
+  const target = state ? byId.get(state.targetId) : undefined;
+  const imageSrc = useCharacterImage(universeId, target?.id);
+
+  const finished = Boolean(state?.won || state?.gaveUp);
+  const laugh = state ? laughs[state.targetId] : undefined;
+  const wrongGuesses = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
+  const revealed = finished ? 3 : Math.min(3, Math.floor(wrongGuesses / CLUE_STEP));
+
+  /** Bonne réponse : le perso a le même rire (ex. « Fafafa » : Lao G ou Charlotte Opera). */
+  const isCorrect = (id: string) => {
+    if (!state) return false;
+    if (id === state.targetId) return true;
+    const own = laughs[id];
+    return Boolean(laugh && own) && laughKey(own) === laughKey(laugh!);
+  };
+
+  /** Autres persos qui ont le même rire (affichés avec la réponse). */
+  const otherHolders = useMemo(() => {
+    if (!laugh || !state) return [];
+    return playableCharacters.filter(
+      (c) => c.id !== state.targetId && laughs[c.id] && laughKey(laughs[c.id]) === laughKey(laugh)
+    );
+  }, [laugh, state, playableCharacters, laughs]);
+
+  const handleGuess = (character: Character) => {
+    if (!state || finished) return;
+    const next: LaughGameState = {
+      ...state,
+      guessIds: [character.id, ...state.guessIds],
+      won: isCorrect(character.id),
+    };
+    update(next);
+    if (next.won) setVictoryDismissed(false);
+  };
+
+  const handleGiveUp = () => {
+    if (!state || finished) return;
+    const next = { ...state, gaveUp: true };
+    update(next);
+  };
+
+  if (!state || !target) {
+    return (
+      <p className="py-16 text-center text-gray-400">
+        {stripAccents(hydrated && candidates.length === 0 ? "Aucun rire disponible." : "Chargement…")}
+      </p>
+    );
+  }
+
+
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <DailyModeBar daily={daily} />
+      <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
+        <span>
+          {stripAccents("Essais :")} <strong className="text-white">{state.guessIds.length}</strong>
+        </span>
+        <span className="text-right">
+          {finished
+            ? stripAccents(state.won ? "Trouvé !" : "Réponse révélée")
+            : revealed < 3
+              ? stripAccents("Un indice toutes les 2 erreurs")
+              : stripAccents("Tous les indices sont révélés")}
+        </span>
+      </div>
+
+      <div className="flex w-full max-w-xl flex-col gap-3">
+        {laugh ? <LaughCard laugh={laugh} target={target} revealed={revealed} wrong={wrongGuesses} /> : null}
+      </div>
+
+
+      {finished ? (
+        <div
+          className="relative aspect-square w-40 overflow-hidden rounded-2xl border-2 border-white/15 bg-gray-900 shadow-xl shadow-black/50 sm:w-48"
+          role="img"
+          aria-label={stripAccents(target.name)}
+        >
+          {imageSrc ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={imageSrc}
+              alt=""
+              draggable={false}
+              className="pointer-events-none h-full w-full select-none object-cover object-top"
+            />
+          ) : null}
+        </div>
+      ) : null}
+
+      {finished ? (
+        <div className="flex flex-col items-center gap-3">
+          <p className="text-center text-lg text-gray-200">
+            {stripAccents(state.won ? "Bravo, c'était" : "C'était")}{" "}
+            <strong className="text-white">{stripAccents(target.name)}</strong>
+          </p>
+          {otherHolders.length > 0 ? (
+            <p className="text-center text-sm text-gray-400">
+              {stripAccents(`Aussi accepté : ${otherHolders.map((c) => c.name).join(", ")}`)}
+            </p>
+          ) : null}
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
+        </div>
+      ) : (
+        <div className="flex w-full max-w-xl flex-col items-center gap-3">
+          <CharacterSearch
+            universeId={universeId}
+            onSubmit={handleGuess}
+            guessedIds={state.guessIds}
+            size="lg"
+            className="w-full"
+          />
+          <Button type="button" variant="ghost" size="sm" onClick={handleGiveUp}>
+            <span className="inline-flex items-center gap-2">
+              <FaFlag className="h-3.5 w-3.5" aria-hidden />
+              {stripAccents("Abandonner")}
+            </span>
+          </Button>
+        </div>
+      )}
+
+      {state.guessIds.length > 0 ? (
+        <ul className="flex w-full max-w-md flex-col gap-2" aria-label={stripAccents("Propositions")}>
+          {state.guessIds.map((id) => {
+            const c = byId.get(id);
+            if (!c) return null;
+            const ok = isCorrect(id);
+            return (
+              <li
+                key={id}
+                className={`flex items-center gap-3 rounded-xl border px-3 py-2 ${
+                  ok ? "border-emerald-400 bg-emerald-900/50" : "border-red-400/60 bg-red-950/50"
+                }`}
+              >
+                <CharacterAvatar character={c} size="sm" />
+                <span className="font-medium text-white">{stripAccents(c.name)}</span>
+              </li>
+            );
+          })}
+        </ul>
+      ) : null}
+
+      <Modal
+        isOpen={Boolean(state.won && !victoryDismissed)}
+        onClose={() => setVictoryDismissed(true)}
+        title={stripAccents("Bravo !")}
+        closeLabel={stripAccents("Fermer la boîte de dialogue")}
+        contentClassName="text-gray-100"
+      >
+        <div className="space-y-4">
+          <p className="text-center">
+            {stripAccents(
+              `Tu as trouvé ${target.name} en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
+            )}
+          </p>
+          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
+          <DailyRankingCard daily={daily} />
+          <GameModeSuggestions modes={modes} />
+        </div>
+      </Modal>
+    </div>
+  );
+}

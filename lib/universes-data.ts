@@ -1,3 +1,4 @@
+import { resolveUniverseCategory, type UniverseCategory } from "@/lib/universe-categories";
 import type { Character, FieldMapping, SpecificSymbolEntry, UniverseData } from "@/types/game";
 import { stripAccents } from "@/lib/utils";
 import { CHARACTER_IMAGE_EXTENSIONS } from "@/lib/character-image";
@@ -191,6 +192,8 @@ export interface UniverseListItem {
   gridFields?: string[];
   /** Écran de setup (progression et/ou difficulté) avant de jouer. */
   needsSetup?: boolean;
+  /** Type d'univers (section de l'accueil), voir lib/universe-categories.ts. */
+  category: UniverseCategory;
 }
 
 /** Lien d'entrée du mode dle : le setup seulement si l'univers en a un, sinon le jeu directement. */
@@ -220,6 +223,7 @@ export function getUniverses(): UniverseListItem[] {
           const item: UniverseListItem = {
             id: data.id,
             name: data.name,
+            category: resolveUniverseCategory(data.id, (data as Record<string, unknown>).category),
           };
           const icon = detectIcon(data.id);
           if (icon) item.icon = icon;
