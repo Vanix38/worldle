@@ -22,16 +22,23 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "my-hero-academia": "anime",
   "attack-on-titan": "anime",
   "black-clover": "anime",
+  "chainsaw-man": "anime",
+  bleach: "anime",
+  "jujutsu-kaisen": "anime",
   cyberpunk: "jeux-video",
   "league-of-legends": "jeux-video",
   "dead-by-daylight": "jeux-video",
   "elden-ring": "jeux-video",
   "clair-obscur": "jeux-video",
   "marvel-rivals": "jeux-video",
+  overwatch: "jeux-video",
   "apex-legends": "jeux-video",
+  valorant: "jeux-video",
   "marvel-cineverse": "films-series",
   xmen: "films-series",
   invincible: "films-series",
+  arcane: "films-series",
+  "the-boys": "films-series",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {

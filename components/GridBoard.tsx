@@ -81,7 +81,7 @@ interface GridBoardProps {
 export function GridBoard({ universeId, fields, modes }: GridBoardProps) {
   const { characters, fieldMapping } = useUniverseData();
   const skin = getUniverseSkin(universeId);
-  const noun = skin === "lol" ? "champion" : skin === "ap" ? "légende" : "personnage";
+  const noun = skin === "lol" ? "champion" : skin === "ow" ? "héros" : skin === "ap" ? "légende" : "personnage";
   const [state, setState] = useState<GridGameState | null>(null);
   const [activeCell, setActiveCell] = useState<number | null>(null);
   const [wrongMessage, setWrongMessage] = useState<string | null>(null);
