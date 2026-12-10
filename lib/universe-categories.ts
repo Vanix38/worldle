@@ -27,6 +27,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   bleach: "anime",
   "dragon-ball": "anime",
   "jujutsu-kaisen": "anime",
+  "solo-leveling": "anime",
   "cyberpunk-edgerunners": "anime",
   cyberpunk: "divers",
   "cyberpunk-2077": "jeux-video",
