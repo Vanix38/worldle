@@ -23,6 +23,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "attack-on-titan": "anime",
   "black-clover": "anime",
   "chainsaw-man": "anime",
+  bleach: "anime",
   cyberpunk: "jeux-video",
   "league-of-legends": "jeux-video",
   "dead-by-daylight": "jeux-video",
