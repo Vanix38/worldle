@@ -8592,3 +8592,177 @@ body {
   color: #ff8a2a;
   box-shadow: inset 0 0 0 1px rgba(209,26,31,0.16);
 }
+
+/* ---------- Dr. Stone : pierre de pétrification fissurée, vert des mèches de Senku, titre orange-lave du logo, carnet de sciences quadrillé ----------
+   Fissures de pétrification en SVG inline (fines lignes ramifiées comme sur le visage de Senku), papier millimétré
+   du labo du Royaume de la Science, titres Russo One façon lettres de pierre orange du logo. */
+[data-skin="drs"] {
+  --acc: #a8e63a;
+  --acc-ink: #10160a;
+  --acc-soft: rgba(168, 230, 58, 0.13);
+  --acc-link: #c6f56b;
+  --drs-lime: #a8e63a;
+  --drs-stone: #9aa093;
+  --drs-stone-dk: #4b5047;
+  --drs-slate: #171a15;
+  /* quadrillage du carnet de sciences */
+  --drs-grid:
+    repeating-linear-gradient(0deg, rgba(168, 230, 58, 0.06) 0 1px, transparent 1px 16px),
+    repeating-linear-gradient(90deg, rgba(168, 230, 58, 0.06) 0 1px, transparent 1px 16px);
+  /* fissures de pétrification */
+  --drs-cracks: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='160' viewBox='0 0 220 160'><g fill='none' stroke='%23c9cfbf' stroke-opacity='0.16' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'><path d='M0 38 L26 44 L40 30 L62 41 L78 36 L96 52 L120 47'/><path d='M40 30 L44 14 L58 6'/><path d='M96 52 L102 74 L95 92 L108 112 L104 134 L116 160'/><path d='M102 74 L124 80 L140 72'/><path d='M150 0 L156 20 L176 28 L184 52 L210 58 L220 54'/><path d='M176 28 L198 18'/><path d='M0 120 L18 116 L30 128 L52 124 L60 140'/><path d='M30 128 L34 146'/><path d='M150 110 L170 118 L184 108 L206 120 L220 116'/></g></svg>");
+}
+[data-skin="drs"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 300px at 80% 8%, rgba(168, 230, 58, 0.14), transparent 70%),
+    radial-gradient(700px 380px at 12% 100%, rgba(120, 132, 110, 0.22), transparent 70%),
+    var(--drs-cracks),
+    var(--drs-grid),
+    linear-gradient(180deg, #232821, #141713 60%, #0c0e0b);
+}
+[data-skin="drs"] .wd-title,
+[data-skin="drs"] .wd-modal-title {
+  font-family: var(--font-russo), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+/* Titre : lettres de pierre orange-lave cerclées de gris, comme le logo */
+[data-skin="drs"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: transparent;
+  background: linear-gradient(180deg, #ffe066 0%, #ffab2e 40%, #f26a1b 70%, #c8361a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-stroke: 1px #3a3a36;
+  filter: drop-shadow(0 0 0 #6d6f68) drop-shadow(2px 3px 0 #2a2c27) drop-shadow(0 0 14px rgba(242, 106, 27, 0.3));
+}
+[data-skin="drs"] .wd-modal-title {
+  color: #eef3e2;
+  text-shadow: 0 2px 0 #1b2016, 0 0 10px rgba(168, 230, 58, 0.4);
+}
+/* Panneaux : bloc de pierre fissuré, liseré vert sur le dessus */
+[data-skin="drs"] .wd-panel {
+  border: 1px solid #3b4136;
+  border-top: 3px solid var(--drs-lime);
+  border-radius: 4px;
+  background: var(--drs-cracks), var(--drs-grid), linear-gradient(180deg, rgba(40, 45, 37, 0.96), rgba(22, 25, 20, 0.97));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), inset 0 -10px 24px rgba(0, 0, 0, 0.35), 0 10px 24px rgba(0, 0, 0, 0.55);
+}
+/* Cases : éclats de pierre (pans coupés irréguliers) */
+[data-skin="drs"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(0 4px, 5px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 4px) 100%, 0 100%);
+}
+[data-skin="drs"] .wd-th {
+  font-family: var(--font-russo), var(--font-display);
+  font-weight: 400;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--drs-lime);
+}
+/* Avatars : statue en cours de dépétrification (bord de pierre, lueur verte) */
+[data-skin="drs"] .wd-av {
+  border: 2px solid var(--drs-stone);
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px #20251d, 0 0 10px rgba(168, 230, 58, 0.35);
+}
+[data-skin="drs"] .wd-hint,
+[data-skin="drs"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(168, 230, 58, 0.35);
+  background-image: var(--drs-grid);
+}
+/* Recherche : éprouvette / paillasse du labo */
+[data-skin="drs"] .wd-srch {
+  border: 1px solid #454b40;
+  border-bottom: 2px solid var(--drs-lime);
+  border-radius: 4px;
+  background: var(--drs-grid), linear-gradient(180deg, #20241d, #151813);
+}
+[data-skin="drs"] .wd-srch:focus-within {
+  border-color: var(--drs-lime);
+  box-shadow: 0 0 0 3px rgba(168, 230, 58, 0.18), 0 8px 20px -10px rgba(168, 230, 58, 0.6);
+}
+[data-skin="drs"] .wd-srch input::placeholder {
+  color: #8f9686;
+}
+[data-skin="drs"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 46% 46%;
+  background: radial-gradient(circle at 50% 70%, rgba(168, 230, 58, 0.55), #1e2a10 70%);
+  color: #f1fbe0;
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(168, 230, 58, 0.8), 0 0 12px rgba(168, 230, 58, 0.4);
+}
+[data-skin="drs"] .wd-sug-box {
+  border: 1px solid #454b40;
+  border-radius: 4px;
+  background: var(--drs-grid), #171a15;
+}
+[data-skin="drs"] .wd-opt[aria-selected="true"] {
+  background: rgba(168, 230, 58, 0.16);
+}
+[data-skin="drs"] .wd-modal {
+  border: 1px solid #3b4136;
+  border-top: 4px solid var(--drs-lime);
+  border-radius: 6px;
+  background:
+    var(--drs-cracks),
+    var(--drs-grid),
+    radial-gradient(300px 180px at 90% 0%, rgba(168, 230, 58, 0.18), transparent 70%),
+    linear-gradient(180deg, #252a22, #121411);
+}
+[data-skin="drs"] .wd-modal-icon {
+  border: 1px solid var(--drs-lime);
+  border-radius: 50%;
+  background: #1e2a10;
+  color: var(--drs-lime);
+}
+/* Révélation : la statue se fissure et libère le perso */
+[data-skin="drs"] .wd-reveal {
+  border: 3px solid var(--drs-stone);
+  border-radius: 6px;
+  box-shadow: 0 0 0 3px #1b2016, 0 0 0 5px var(--drs-lime), 0 0 30px rgba(168, 230, 58, 0.45);
+}
+[data-skin="drs"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-russo), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="drs"] .wd-btn {
+  border: 1px solid #5b6254;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #3a4035, #262a22);
+  color: #e9eedd;
+  font-family: var(--font-russo), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 3px 0 #10130e;
+}
+[data-skin="drs"] .wd-btn:hover {
+  border-color: var(--drs-lime);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 3px 0 #10130e, 0 0 12px rgba(168, 230, 58, 0.35);
+}
+[data-skin="drs"] .wd-btn-primary {
+  border-color: #c6f56b;
+  background: linear-gradient(180deg, #c6f56b, #8fcf26);
+  color: #10160a;
+}
+[data-skin="drs"] .wd-btn-primary:hover {
+  background: linear-gradient(180deg, #d6fb88, #9ddc33);
+}
+[data-skin="drs"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--drs-lime);
+  box-shadow: none;
+}
