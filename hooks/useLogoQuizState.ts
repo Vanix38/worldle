@@ -271,3 +271,42 @@ export function getNextLogoId(pack: LogoQuizPack, currentLogoId: string): string
   if (index >= pack.logos.length - 1) return null;
   return pack.logos[index + 1]!.id;
 }
+
+/**
+ * Prochaine icône encore à trouver dans la même section (ou le pack sans sections),
+ * en repartant du début de la section si besoin. null = section terminée.
+ */
+export function getNextUnfoundLogoId(
+  pack: LogoQuizPack,
+  currentLogoId: string,
+  completedIds: readonly string[]
+): string | null {
+  const section = pack.sections?.find((s) => s.logos.some((l) => l.id === currentLogoId));
+  const logos = section?.logos ?? pack.logos;
+  const index = logos.findIndex((l) => l.id === currentLogoId);
+  if (index === -1) return null;
+  const done = new Set(completedIds);
+  for (let step = 1; step < logos.length; step += 1) {
+    const candidate = logos[(index + step) % logos.length]!;
+    if (!done.has(candidate.id)) return candidate.id;
+  }
+  return null;
+}
+
+/** Première icône pas encore trouvée du pack, hors section donnée (sections suivantes d'abord). */
+export function getFirstUnfoundLogoInOtherSection(
+  pack: LogoQuizPack,
+  currentLogoId: string,
+  completedIds: readonly string[]
+): { logoId: string; sectionName: string } | null {
+  const sections = pack.sections;
+  if (!sections || sections.length < 2) return null;
+  const current = sections.findIndex((s) => s.logos.some((l) => l.id === currentLogoId));
+  const done = new Set(completedIds);
+  for (let step = 1; step < sections.length; step += 1) {
+    const section = sections[(Math.max(current, 0) + step) % sections.length]!;
+    const logo = section.logos.find((l) => !done.has(l.id));
+    if (logo) return { logoId: logo.id, sectionName: section.name };
+  }
+  return null;
+}

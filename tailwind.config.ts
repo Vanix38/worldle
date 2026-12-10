@@ -52,6 +52,7 @@ const config: Config = {
       animation: {
         "fade-in": "fadeIn 0.2s ease-in-out",
         "logo-shake": "logoShake 0.45s ease-in-out",
+        "logo-toast": "logoToast 2.6s ease-in-out forwards",
       },
       keyframes: {
         fadeIn: {
@@ -64,6 +65,11 @@ const config: Config = {
           "40%": { transform: "translateX(6px)" },
           "60%": { transform: "translateX(-4px)" },
           "80%": { transform: "translateX(4px)" },
+        },
+        logoToast: {
+          "0%": { opacity: "0", transform: "translate(-50%, 1rem) scale(0.95)" },
+          "10%, 80%": { opacity: "1", transform: "translate(-50%, 0) scale(1)" },
+          "100%": { opacity: "0", transform: "translate(-50%, 0.5rem) scale(0.98)" },
         },
       },
       transitionDuration: {
