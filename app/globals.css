@@ -4228,3 +4228,165 @@ body {
   border-color: transparent;
   background: transparent;
 }
+
+/* ---------- Dark Souls : feu de camp — pierre cendrée, braises orangées, lettres gravées ---------- */
+[data-skin="dks"] {
+  --acc: #e8762c;
+  --acc-ink: #120a05;
+  --acc-soft: rgba(232, 118, 44, 0.14);
+  --acc-link: #f4c08f;
+  --dks-ash: #8d877d;
+  --dks-ember: #e8762c;
+  --dks-stone: #1a1917;
+}
+[data-skin="dks"] .wd-skin-bg {
+  background:
+    radial-gradient(600px 380px at 50% 112%, rgba(232, 118, 44, 0.32), transparent 70%),
+    radial-gradient(260px 220px at 50% 104%, rgba(255, 190, 90, 0.22), transparent 75%),
+    radial-gradient(1200px 600px at 50% -20%, rgba(120, 120, 120, 0.08), transparent 70%),
+    linear-gradient(180deg, #121211, #0b0b0a 55%, #0d0805);
+}
+[data-skin="dks"] .wd-title,
+[data-skin="dks"] .wd-modal-title {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #d9d4c9;
+}
+[data-skin="dks"] .wd-title {
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  color: #e6e1d6;
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.9), 0 0 18px rgba(232, 118, 44, 0.35), 0 3px 0 #000;
+}
+[data-skin="dks"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid rgba(141, 135, 125, 0.35);
+  border-bottom-color: rgba(232, 118, 44, 0.45);
+  background:
+    radial-gradient(420px 120px at 50% 100%, rgba(232, 118, 44, 0.1), transparent 75%),
+    linear-gradient(180deg, rgba(30, 29, 27, 0.95), rgba(16, 15, 14, 0.96));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 20px 40px -22px rgba(0, 0, 0, 0.95);
+}
+/* Cases : dalles de pierre aux bords rongés, braise qui couve en bas. */
+[data-skin="dks"] .wd-cell {
+  border-radius: 1px;
+  border-width: 1px;
+  clip-path: polygon(0 3px, 3px 0, 46% 0, 50% 2px, 54% 0, calc(100% - 3px) 0, 100% 3px, 100% calc(100% - 3px), calc(100% - 3px) 100%, 3px 100%, 0 calc(100% - 3px));
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.45), inset 0 -10px 14px -8px rgba(232, 118, 44, 0.35);
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+[data-skin="dks"] .wd-ok {
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.35), inset 0 -12px 18px -6px rgba(255, 200, 120, 0.45);
+}
+[data-skin="dks"] .wd-th {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dks-ash);
+}
+[data-skin="dks"] .wd-av {
+  border: 1px solid #5c574f;
+  border-radius: 2px;
+  filter: saturate(0.85);
+  box-shadow: 0 0 0 2px #0b0b0a, 0 6px 14px -4px rgba(232, 118, 44, 0.45);
+}
+[data-skin="dks"] .wd-hint,
+[data-skin="dks"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(141, 135, 125, 0.4);
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 600;
+}
+[data-skin="dks"] .wd-hint[data-state="available"],
+[data-skin="dks"] .wd-hint[data-state="open"] {
+  border-color: rgba(232, 118, 44, 0.7);
+  box-shadow: 0 6px 18px -6px rgba(232, 118, 44, 0.55);
+}
+[data-skin="dks"] .wd-srch {
+  border: 1px solid rgba(141, 135, 125, 0.45);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #1d1c1a, #121110);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+[data-skin="dks"] .wd-srch:focus-within {
+  border-color: var(--dks-ember);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6), 0 8px 26px -8px rgba(232, 118, 44, 0.6);
+}
+[data-skin="dks"] .wd-srch input {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+[data-skin="dks"] .wd-srch input::placeholder {
+  color: #77726a;
+}
+[data-skin="dks"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: #ffb35c;
+  font-size: 1.05rem;
+  text-shadow: 0 0 8px rgba(232, 118, 44, 0.95), 0 -2px 10px rgba(255, 180, 90, 0.6);
+}
+[data-skin="dks"] .wd-sug-box {
+  border: 1px solid rgba(141, 135, 125, 0.4);
+  border-radius: 2px;
+  background: #151413;
+}
+[data-skin="dks"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 2px 0 0 var(--dks-ember);
+  background: rgba(232, 118, 44, 0.09);
+}
+[data-skin="dks"] .wd-modal {
+  border: 1px solid rgba(141, 135, 125, 0.5);
+  border-radius: 2px;
+  background:
+    radial-gradient(420px 200px at 50% 110%, rgba(232, 118, 44, 0.22), transparent 70%),
+    linear-gradient(180deg, #1c1b19, #0e0d0c);
+}
+[data-skin="dks"] .wd-modal-icon {
+  border: 1px solid var(--dks-ember);
+  border-radius: 2px;
+  background: #1a1917;
+  color: #ffb35c;
+  box-shadow: 0 0 16px rgba(232, 118, 44, 0.5);
+}
+[data-skin="dks"] .wd-reveal {
+  border: 1px solid #5c574f;
+  border-radius: 2px;
+  box-shadow: 0 0 0 5px #0b0b0a, 0 0 0 6px rgba(141, 135, 125, 0.35), 0 14px 36px -6px rgba(232, 118, 44, 0.55);
+}
+[data-skin="dks"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-skin="dks"] .wd-btn {
+  border: 1px solid rgba(141, 135, 125, 0.55);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #25231f, #151412);
+  color: #e6e1d6;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+[data-skin="dks"] .wd-btn:hover {
+  border-color: var(--dks-ember);
+  color: #ffd7ad;
+  box-shadow: 0 8px 22px -8px rgba(232, 118, 44, 0.65);
+}
+[data-skin="dks"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
