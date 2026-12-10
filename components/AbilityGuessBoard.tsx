@@ -138,7 +138,7 @@ export function AbilityGuessBoard({ universeId, abilities, keys = LOL_ABILITY_KE
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
-        {stripAccents(`À quel ${noun} appartient cette compétence ?`)}
+        {stripAccents(`À ${/^(légende|héroïne)$/.test(noun) ? "quelle" : "quel"} ${noun} appartient cette compétence ?`)}
       </p>
 
       <div className="flex w-full max-w-md items-center justify-between gap-2 text-sm text-gray-300">
