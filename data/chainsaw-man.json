@@ -1,0 +1,1223 @@
+{
+  "id": "chainsaw-man",
+  "name": "Chainsaw Man",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Inconnu (la plupart des démons)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Humain, Démon, Hominidémon (démon dans un cadavre humain), Hybride (humain qui se transforme) ou Chat."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Sécurité publique (4ᵉ section spéciale, 2ᵉ division de Tokyo, 1ʳᵉ division de Kyoto), Devil Hunters privés, Yakuza, Police, Union soviétique… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "contract": {
+      "header": "Contrat",
+      "fonction": "Multivalue",
+      "description": "Démons avec qui le perso a passé un contrat (Démon-Renard, Démon-Futur…). « Aucun » sinon. Orange si un contrat est commun."
+    },
+    "size": {
+      "header": "Taille",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Taille en cm d'après le wiki ; « ? » si inconnue."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Premier épisode de l'anime (ou le film) où le perso apparaît (flèche avant/après).",
+      "order": {
+        "Saison 1": [
+          "Épisode 1",
+          "Épisode 2",
+          "Épisode 3",
+          "Épisode 4",
+          "Épisode 5",
+          "Épisode 6",
+          "Épisode 7",
+          "Épisode 8",
+          "Épisode 9",
+          "Épisode 10",
+          "Épisode 11",
+          "Épisode 12"
+        ],
+        "Film": [
+          "Film : L'arc de Reze"
+        ]
+      }
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort. Sans spoiler : une mort n'apparaît qu'une fois l'épisode (ou le film) où elle arrive coché dans ta progression."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "power": {
+      "header": "Pouvoir",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Pouvoir",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "arc": {
+      "header": "Arc",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Arc de sa 1ʳᵉ apparition",
+        "icon": "FaBookOpen",
+        "order": 3
+      },
+      "order": [
+        "Arc d'introduction",
+        "Arc du Démon-Chauve-Souris",
+        "Arc du Démon-Éternité",
+        "Arc de Samouraï Sword",
+        "Arc de Reze (film)"
+      ]
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche"
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "species": 1,
+    "affiliation": 1,
+    "contract": 1,
+    "size": 0.308,
+    "firstAppearance": 1,
+    "status": 1,
+    "role": 1,
+    "power": 1,
+    "arc": 1,
+    "difficulty": 1,
+    "aliases": 0.75
+  },
+  "characters": [
+    {
+      "id": "akane-sawatari",
+      "name": "Akane Sawatari",
+      "aliases": [
+        "Sawatari"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Devil Hunters privés",
+        "Yakuza"
+      ],
+      "contract": "Démon-Serpent",
+      "size": 165,
+      "firstAppearance": "Épisode 8",
+      "status": "Mort",
+      "role": "Chasseuse privée à capuche qui attaque la 4ᵉ section",
+      "power": "Fait surgir le Démon-Serpent pour avaler ses ennemis",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 12"
+        }
+      ]
+    },
+    {
+      "id": "aki-hayakawa",
+      "name": "Aki Hayakawa",
+      "aliases": [
+        "Aki"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": [
+        "Démon-Renard",
+        "Démon-Malédiction",
+        "Démon-Futur"
+      ],
+      "size": 182,
+      "firstAppearance": "Épisode 2",
+      "status": "Vivant",
+      "role": "Chasseur sérieux au chignon qui veut venger sa famille",
+      "power": "Sabre, contrats avec trois démons",
+      "arc": "Arc d'introduction",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "beam",
+      "name": "Beam",
+      "aliases": [
+        "Démon-Requin",
+        "Shark Fiend"
+      ],
+      "gender": "Homme",
+      "species": "Hominidémon",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": 176,
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Hominidémon-requin fan absolu de Chainsaw Man",
+      "power": "Nage dans le sol et les murs comme un requin",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "division-4-male-member",
+      "name": "Chasseur de la 4ᵉ section",
+      "aliases": [
+        "Membre de la 4ᵉ section (homme)"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Inconnu",
+      "size": "?",
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "role": "Chasseur prêt à sacrifier un coéquipier dans l'hôtel",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 8"
+        }
+      ]
+    },
+    {
+      "id": "division-4-female-member",
+      "name": "Chasseuse de la 4ᵉ section",
+      "aliases": [
+        "Membre de la 4ᵉ section (femme)"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Inconnu",
+      "size": "?",
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "role": "Chasseuse prise au piège de l'hôtel",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 8"
+        }
+      ]
+    },
+    {
+      "id": "angel-devil",
+      "name": "Démon-Ange",
+      "aliases": [
+        "Angel",
+        "Angel Devil"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": 155,
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Démon ailé paresseux qui ne veut pas travailler",
+      "power": "Vole la durée de vie de ceux qu'il touche",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "bat-devil",
+      "name": "Démon-Chauve-Souris",
+      "aliases": [
+        "Bat Devil"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 3",
+      "status": "Mort",
+      "role": "Démon géant qui retient un chat en otage",
+      "power": "Vole et crache du sang, grandit en buvant du sang humain",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pig-devil",
+      "name": "Démon-Cochon",
+      "aliases": [
+        "Pig Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Démon à groin vaincu au début du film",
+      "power": "Aucun",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "eternity-devil",
+      "name": "Démon-Éternité",
+      "aliases": [
+        "Eternity Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 5",
+      "status": "Mort",
+      "role": "Démon qui piège les chasseurs dans une boucle d'hôtel",
+      "power": "Enferme un étage dans un espace sans fin",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 7"
+        }
+      ]
+    },
+    {
+      "id": "ghost-devil",
+      "name": "Démon-Fantôme",
+      "aliases": [
+        "Ghost Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Sécurité publique",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 5",
+      "status": "Mort",
+      "role": "Démon contracté en uniforme sans tête",
+      "power": "Mains invisibles, voit la peur",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 12"
+        }
+      ]
+    },
+    {
+      "id": "future-devil",
+      "name": "Démon-Futur",
+      "aliases": [
+        "Future Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Sécurité publique",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 10",
+      "status": "Vivant",
+      "role": "Démon qui vit dans l'œil de son contractant et répète sa devise",
+      "power": "Voit ce qui va arriver quelques secondes en avance",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "marshmallow-devil",
+      "name": "Démon-Guimauve",
+      "aliases": [
+        "Marshmallow Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "role": "Petit démon tué pour se faire embaucher",
+      "power": "Aucun",
+      "arc": "Arc d'introduction",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sea-cucumber-devil",
+      "name": "Démon-Holothurie",
+      "aliases": [
+        "Sea Cucumber Devil",
+        "Démon-Concombre de mer"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 2",
+      "status": "Mort",
+      "role": "Démon tué par une hominidémone qui s'en attribue le mérite",
+      "power": "Aucun",
+      "arc": "Arc d'introduction",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "curse-devil",
+      "name": "Démon-Malédiction",
+      "aliases": [
+        "Curse Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Sécurité publique",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 8",
+      "status": "Vivant",
+      "role": "Démon squelettique qui frappe après trois coups de clou",
+      "power": "Tue la cible plantée trois fois par le clou",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "fish-devil",
+      "name": "Démon-Poisson",
+      "aliases": [
+        "Fish Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 5",
+      "status": "Mort",
+      "role": "Démon tué pour récupérer un morceau du Démon-Flingue",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "fox-devil",
+      "name": "Démon-Renard",
+      "aliases": [
+        "Fox Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Sécurité publique",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "role": "Démon contracté qui n'apparaît qu'en tête géante",
+      "power": "Gueule géante qui dévore les démons",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "leech-devil",
+      "name": "Démon-Sangsue",
+      "aliases": [
+        "Leech Devil"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 4",
+      "status": "Mort",
+      "role": "Démone venue venger son amoureux chauve-souris",
+      "power": "Corps de sangsue géante qui aspire le sang",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "snake-devil",
+      "name": "Démon-Serpent",
+      "aliases": [
+        "Snake Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 8",
+      "status": "Vivant",
+      "role": "Reptile géant au service d'une chasseuse privée",
+      "power": "Avale ses ennemis et d'autres démons",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tomato-devil",
+      "name": "Démon-Tomate",
+      "aliases": [
+        "Tomato Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "role": "Premier démon tué au tout début de l'histoire",
+      "power": "Gros fruit rouge avec des dents",
+      "arc": "Arc d'introduction",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "typhoon-devil",
+      "name": "Démon-Typhon",
+      "aliases": [
+        "Typhoon Devil"
+      ],
+      "gender": "Inconnu",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Démon déchaîné en pleine ville pendant le combat contre la bombe",
+      "power": "Tempête dévastatrice",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "zombie-devil",
+      "name": "Démon-Zombie",
+      "aliases": [
+        "Zombie Devil"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Yakuza",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "role": "Démon qui pactise avec les yakuzas pour tuer le héros",
+      "power": "Change les humains en morts-vivants à ses ordres",
+      "arc": "Arc d'introduction",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "denji",
+      "name": "Denji",
+      "aliases": [
+        "Chainsaw Man",
+        "Homme-tronçonneuse"
+      ],
+      "gender": "Homme",
+      "species": "Hybride",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Pochita",
+      "size": 173,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Ado criblé de dettes qui fusionne avec son chien-démon",
+      "power": "Fait sortir des tronçonneuses de sa tête et de ses bras en tirant sur une corde",
+      "arc": "Arc d'introduction",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "furuno",
+      "name": "Furuno",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "2ᵉ division de Tokyo"
+      ],
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Chasseur de la 2ᵉ division qui fait le raid contre les yakuzas",
+      "power": "Aucun",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "fushi",
+      "name": "Fushi",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "role": "Chasseur coincé avec les héros dans l'hôtel",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 8"
+        }
+      ]
+    },
+    {
+      "id": "galgali",
+      "name": "Galgali",
+      "aliases": [
+        "Démon-Violence",
+        "Violence Fiend"
+      ],
+      "gender": "Homme",
+      "species": "Hominidémon",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": 178,
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Hominidémon gentil qui porte un masque à gaz",
+      "power": "Force énorme bridée par un masque à poison",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "himeno",
+      "name": "Himeno",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Démon-Fantôme",
+      "size": 175,
+      "firstAppearance": "Épisode 4",
+      "status": "Mort",
+      "role": "Mentor au cache-œil qui a perdu beaucoup de partenaires",
+      "power": "Une main invisible de fantôme qui étrangle ou retient",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 8"
+        }
+      ]
+    },
+    {
+      "id": "hirokazu-arai",
+      "name": "Hirokazu Arai",
+      "aliases": [
+        "Arai"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Démon-Renard",
+      "size": 178,
+      "firstAppearance": "Épisode 4",
+      "status": "Mort",
+      "role": "Coéquipier strict de la 4ᵉ section, collé à Kobeni",
+      "power": "Invoque le Démon-Renard",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 8"
+        }
+      ]
+    },
+    {
+      "id": "mysterious-man",
+      "name": "Homme à la crête",
+      "aliases": [
+        "Mysterious Man",
+        "Mohawk Man",
+        "Homme mystérieux"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Devil Hunters privés",
+      "contract": "Démon-Typhon",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Mercenaire étranger venu traquer le cœur de tronçonneuse",
+      "power": "Libère le Démon-Typhon",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kato",
+      "name": "Kato",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "2ᵉ division de Tokyo"
+      ],
+      "contract": "Démon-Moisissure",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Chasseur de la 2ᵉ division posté en surveillance",
+      "power": "Aucun",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kenzo",
+      "name": "Kenzo",
+      "aliases": [
+        "Grand-père"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Devil Hunters privés",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 2",
+      "status": "Vivant",
+      "role": "Chasseur privé à qui Power vole un démon",
+      "power": "Aucun",
+      "arc": "Arc d'introduction",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kishibe",
+      "name": "Kishibe",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": [
+        "Démon-Griffe",
+        "Démon-Couteau",
+        "Démon-Aiguille"
+      ],
+      "size": 194,
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Chasseur alcoolique, « le plus fort », qui entraîne les héros en les tuant",
+      "power": "Couteaux et arts martiaux, réflexes hors norme",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "kobeni-higashiyama",
+      "name": "Kobeni Higashiyama",
+      "aliases": [
+        "Kobeni"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Démon inconnu",
+      "size": 155,
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "role": "Chasseuse terrifiée qui fait ce métier pour payer les études de son frère",
+      "power": "Esquive surhumaine, couteau",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "madoka",
+      "name": "Madoka",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 7",
+      "status": "Vivant",
+      "role": "Chasseur qui démissionne après l'attaque de l'hôtel",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "makima",
+      "name": "Makima",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": 168,
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Cheffe mystérieuse qui tient les démons en laisse",
+      "power": "Tue à distance d'un geste de la main, sait où sont ses ennemis",
+      "arc": "Arc d'introduction",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "masaki-ando",
+      "name": "Masaki Ando",
+      "aliases": [
+        "Ando"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "2ᵉ division de Tokyo"
+      ],
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Chasseur de la 2ᵉ division posté en surveillance",
+      "power": "Aucun",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "michiko-tendo",
+      "name": "Michiko Tendo",
+      "aliases": [
+        "Tendo"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "1ʳᵉ division de Kyoto"
+      ],
+      "contract": "Aucun",
+      "size": 175,
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "role": "Chasseuse de Kyoto aux paupières tombantes",
+      "power": "Aucun",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nomo",
+      "name": "Nomo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "2ᵉ division de Tokyo"
+      ],
+      "contract": "Démon-Renard",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Chasseur de la 2ᵉ division chargé de protéger le héros",
+      "power": "Invoque le Démon-Renard",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "nyaako",
+      "name": "Nyaako",
+      "aliases": [
+        "Miaouche",
+        "Meowy"
+      ],
+      "gender": "Inconnu",
+      "species": "Chat",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "role": "Chat adoré d'une hominidémone",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Chauve-Souris",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "denji-s-father",
+      "name": "Père de Denji",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Yakuza",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "role": "Père dont la dette retombe sur son fils",
+      "power": "Aucun",
+      "arc": "Arc d'introduction",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "pochita",
+      "name": "Pochita",
+      "aliases": [
+        "Démon-Tronçonneuse",
+        "Chainsaw Devil"
+      ],
+      "gender": "Homme",
+      "species": "Démon",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Petit chien-démon qui devient le cœur de son ami",
+      "power": "Une tronçonneuse plantée sur la tête",
+      "arc": "Arc d'introduction",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "power",
+      "name": "Power",
+      "aliases": [
+        "Démon-Sang",
+        "Blood Fiend"
+      ],
+      "gender": "Femme",
+      "species": "Hominidémon",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": 170,
+      "firstAppearance": "Épisode 2",
+      "status": "Vivant",
+      "role": "Hominidémone menteuse et égocentrique aux cornes rouges",
+      "power": "Manipule son propre sang en armes",
+      "arc": "Arc d'introduction",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "princi",
+      "name": "Princi",
+      "aliases": [
+        "Démon-Araignée",
+        "Spider Devil"
+      ],
+      "gender": "Femme",
+      "species": "Démon",
+      "affiliation": [
+        "Sécurité publique",
+        "4ᵉ section spéciale"
+      ],
+      "contract": "Aucun",
+      "size": 180,
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Démone au corps de femme sous une tête d'araignée",
+      "power": "Corps d'araignée géante caché dans une tête humaine",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "debt-collector",
+      "name": "Recouvreur de dettes",
+      "aliases": [
+        "Chef yakuza",
+        "Debt Collector",
+        "Mob boss"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Yakuza",
+      "contract": "Démon-Zombie",
+      "size": "?",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "role": "Vieux yakuza qui exploite le héros pour sa dette",
+      "power": "Devient un zombie",
+      "arc": "Arc d'introduction",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "reze",
+      "name": "Reze",
+      "aliases": [
+        "Démon-Bombe",
+        "Bomb Girl"
+      ],
+      "gender": "Femme",
+      "species": "Hybride",
+      "affiliation": "Union soviétique",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 12",
+      "status": "Mort",
+      "role": "Serveuse charmante rencontrée sous la pluie dans une cabine téléphonique",
+      "power": "Explose en tirant la goupille à son cou",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Film : L'arc de Reze"
+        }
+      ]
+    },
+    {
+      "id": "katana-man",
+      "name": "Samouraï Sword",
+      "aliases": [
+        "Katana Man",
+        "Sword Man",
+        "Homme-katana"
+      ],
+      "gender": "Homme",
+      "species": "Hybride",
+      "affiliation": "Yakuza",
+      "contract": "Aucun",
+      "size": 195,
+      "firstAppearance": "Épisode 8",
+      "status": "Vivant",
+      "role": "Petit-fils d'un yakuza qui veut venger son grand-père",
+      "power": "Des lames sortent de ses bras et de son crâne",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "shiina",
+      "name": "Shiina",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Police",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Policier anti-émeute qui accompagne le raid",
+      "power": "Aucun",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "shuzo-mishima",
+      "name": "Shuzo Mishima",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 9",
+      "status": "Mort",
+      "role": "Civil tué par le Démon-Malédiction à la place d'un autre",
+      "power": "Aucun",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "taiyo-hayakawa",
+      "name": "Taiyô Hayakawa",
+      "aliases": [
+        "Taiyo"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 5",
+      "status": "Mort",
+      "role": "Petit frère tué lors de l'attaque du Démon-Flingue",
+      "power": "Aucun",
+      "arc": "Arc du Démon-Éternité",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "takashi-inoue",
+      "name": "Takashi Inoue",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "contract": "Aucun",
+      "size": "?",
+      "firstAppearance": "Épisode 9",
+      "status": "Mort",
+      "role": "Civil sacrifié lors de l'attaque des yakuzas",
+      "power": "Aucun",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tanabe",
+      "name": "Tanabe",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "2ᵉ division de Tokyo"
+      ],
+      "contract": "Démon-Moisissure",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Chasseur de la 2ᵉ division posté en surveillance",
+      "power": "Aucun",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "division-2-vice-captain",
+      "name": "Vice-capitaine de la 2ᵉ division",
+      "aliases": [
+        "Vice-capitaine",
+        "Vice Captain"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "2ᵉ division de Tokyo"
+      ],
+      "contract": "Démon-Renard",
+      "size": "?",
+      "firstAppearance": "Film : L'arc de Reze",
+      "status": "Mort",
+      "role": "Chef de l'équipe de protection du héros",
+      "power": "Invoque le Démon-Renard",
+      "arc": "Arc de Reze (film)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "yutaro-kurose",
+      "name": "Yutaro Kurose",
+      "aliases": [
+        "Kurose"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Sécurité publique",
+        "1ʳᵉ division de Kyoto"
+      ],
+      "contract": "Aucun",
+      "size": 165,
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "role": "Chasseur de Kyoto venu entraîner les survivants",
+      "power": "Aucun",
+      "arc": "Arc de Samouraï Sword",
+      "difficulty": "Moyen"
+    }
+  ]
+}
