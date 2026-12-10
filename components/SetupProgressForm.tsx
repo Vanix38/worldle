@@ -386,13 +386,14 @@ export function SetupProgressForm({ universeId }: SetupProgressFormProps) {
         <>
           <div className="space-y-2 text-center">
             <h2 className="text-xl font-semibold text-white">
-              {stripAccents("Qu'as-tu déjà vu ?")}
+              {stripAccents(progressField.texts?.title ?? "Qu'as-tu déjà vu ?")}
             </h2>
             <p className="text-sm text-gray-400">
               {stripAccents(
-                progressField.groups?.length
+                progressField.texts?.description ??
+                (progressField.groups?.length
                   ? "Coche ce que tu as vu. Seuls les personnages correspondants pourront être à deviner."
-                  : `Coche les ${progressField.label.toLowerCase()} que tu as vus. Seuls les personnages correspondants pourront être à deviner.`,
+                  : `Coche les ${progressField.label.toLowerCase()} que tu as vus. Seuls les personnages correspondants pourront être à deviner.`),
               )}
             </p>
           </div>
@@ -408,7 +409,7 @@ export function SetupProgressForm({ universeId }: SetupProgressFormProps) {
               className="size-4 shrink-0 rounded border-gray-500 bg-gray-900 text-ocean-500 focus:ring-ocean-500"
             />
             <span className="text-sm font-medium text-white">
-              {stripAccents("J'ai tout vu (sans limite)")}
+              {stripAccents(progressField.texts?.allLabel ?? "J'ai tout vu (sans limite)")}
             </span>
           </label>
 
