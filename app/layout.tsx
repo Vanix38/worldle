@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  Anton,
   Bangers,
   Bebas_Neue,
   Bungee,
@@ -49,6 +50,7 @@ const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "700"], variable: "-
 const shippori = Shippori_Mincho_B1({ subsets: ["latin"], weight: ["700", "800"], variable: "--font-shippori", display: "swap" });
 const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-cormorant", display: "swap" });
 const rubikDirt = Rubik_Dirt({ subsets: ["latin"], weight: "400", variable: "--font-rubik-dirt", display: "swap" });
+const anton = Anton({ subsets: ["latin"], weight: "400", variable: "--font-anton", display: "swap" });
 const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
@@ -59,7 +61,7 @@ const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", v
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 

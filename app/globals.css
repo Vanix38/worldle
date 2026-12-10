@@ -3141,3 +3141,140 @@ body {
   clip-path: none;
   box-shadow: none;
 }
+
+/* ---------- Valorant : bleu nuit tactique, rouge #ff4655, coins coupés et liseré décalé des boutons du jeu ---------- */
+[data-skin="va"] {
+  --acc: #ff4655;
+  --acc-ink: #0f1923;
+  --acc-soft: rgba(255, 70, 85, 0.14);
+  --acc-link: #ff8a94;
+  --va-red: #ff4655;
+  --va-bone: #ece8e1;
+  --va-cut: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+[data-skin="va"] .wd-skin-bg {
+  background:
+    linear-gradient(90deg, rgba(236, 232, 225, 0.035) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(0deg, rgba(236, 232, 225, 0.035) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(135deg, transparent 0 62%, rgba(255, 70, 85, 0.16) 62% 66%, transparent 66% 100%),
+    radial-gradient(900px 420px at 15% -10%, rgba(255, 70, 85, 0.18), transparent 70%),
+    linear-gradient(180deg, #16232f, #0f1923 60%, #0b131b);
+}
+[data-skin="va"] .wd-title,
+[data-skin="va"] .wd-modal-title {
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  color: var(--va-bone);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+[data-skin="va"] .wd-title {
+  font-size: clamp(2.2rem, 5.2vw, 3.6rem);
+  line-height: 1;
+  text-shadow: 4px 4px 0 rgba(255, 70, 85, 0.85);
+}
+[data-skin="va"] .wd-panel {
+  border: 1px solid rgba(236, 232, 225, 0.14);
+  border-top: 3px solid var(--va-red);
+  border-radius: 0;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
+  background: linear-gradient(180deg, rgba(22, 35, 47, 0.95), rgba(15, 25, 35, 0.95));
+}
+[data-skin="va"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--va-cut);
+}
+[data-skin="va"] .wd-th {
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--va-bone);
+  border-bottom: 2px solid var(--va-red);
+}
+[data-skin="va"] .wd-av {
+  border: 0;
+  border-bottom: 3px solid var(--va-red);
+  border-radius: 0;
+  background: #1f2e3b;
+  clip-path: var(--va-cut);
+}
+[data-skin="va"] .wd-hint,
+[data-skin="va"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--va-cut);
+  border-color: rgba(236, 232, 225, 0.2);
+}
+[data-skin="va"] .wd-srch {
+  border: 1px solid rgba(236, 232, 225, 0.25);
+  border-left: 4px solid var(--va-red);
+  border-radius: 0;
+  background: #0b131b;
+}
+[data-skin="va"] .wd-srch:focus-within {
+  border-color: var(--va-bone);
+  border-left-color: var(--va-red);
+  box-shadow: 0 0 0 1px rgba(236, 232, 225, 0.35);
+}
+[data-skin="va"] .wd-srch input::placeholder {
+  color: #8b978f;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+[data-skin="va"] .wd-sug-box {
+  border: 1px solid rgba(236, 232, 225, 0.25);
+  border-radius: 0;
+  background: #111d28;
+}
+[data-skin="va"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 70, 85, 0.2);
+}
+[data-skin="va"] .wd-modal {
+  border: 1px solid rgba(236, 232, 225, 0.2);
+  border-top: 4px solid var(--va-red);
+  border-radius: 0;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%);
+  background: linear-gradient(180deg, #16232f, #0f1923);
+}
+[data-skin="va"] .wd-modal-icon {
+  border: 0;
+  border-radius: 0;
+  background: var(--va-red);
+  color: var(--va-bone);
+  clip-path: var(--va-cut);
+}
+[data-skin="va"] .wd-reveal {
+  border: 2px solid var(--va-bone);
+  border-radius: 0;
+  clip-path: var(--va-cut);
+  box-shadow: 0 0 0 4px rgba(255, 70, 85, 0.6);
+}
+[data-skin="va"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-anton), var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+/* Bouton du jeu : rouge plein, liseré clair décalé autour */
+[data-skin="va"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  background: var(--va-red);
+  color: var(--va-bone);
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  outline: 1px solid rgba(236, 232, 225, 0.45);
+  outline-offset: 3px;
+}
+[data-skin="va"] .wd-btn:hover {
+  background: var(--va-bone);
+  color: #0f1923;
+}
+[data-skin="va"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--va-bone);
+  outline: 0;
+}
