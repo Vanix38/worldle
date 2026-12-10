@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -40,6 +40,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   sekiro: "sk",
   "dark-souls-3": "d3",
   "from-software": "fs",
+  "dragon-ball": "dgb",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -90,6 +91,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   d3: { searchPlaceholder: "Quelle âme croises-tu à Lothric ?", enterLabel: "Entrée", deco: "✧" },
   bb: { searchPlaceholder: "Qui hante Yharnam cette nuit ?", enterLabel: "Chasser", deco: "☽" },
   fs: { searchPlaceholder: "Quelle âme se cache derrière la brume ?", enterLabel: "Traverser", deco: "◈" },
+  dgb: { searchPlaceholder: "Quel guerrier cherches-tu ?", enterLabel: "Kaméhaméha !", deco: "★" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {

@@ -5236,3 +5236,154 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ---------- Dragon Ball : gi orange et bleu de Goku, Dragon Ball (sphère orange à étoiles rouges), ciel de Namek ---------- */
+[data-skin="dgb"] {
+  --acc: #ff8a1f;
+  --acc-ink: #1a0d02;
+  --acc-soft: rgba(255, 138, 31, 0.16);
+  --acc-link: #ffb76b;
+  --dgb-org: #ff8a1f;
+  --dgb-blue: #1e4fb8;
+  --dgb-gold: #ffd23f;
+  --dgb-red: #e4262b;
+}
+[data-skin="dgb"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 88% 14%, #ffe49a 0 2px, transparent 3px),
+    radial-gradient(140px 140px at 88% 14%, rgba(255, 170, 40, 0.28), transparent 70%),
+    radial-gradient(900px 480px at 50% -12%, rgba(255, 138, 31, 0.26), transparent 70%),
+    radial-gradient(700px 520px at 0% 110%, rgba(30, 79, 184, 0.32), transparent 70%),
+    repeating-conic-gradient(from 0deg at 50% 120%, rgba(255, 210, 63, 0.035) 0 4deg, transparent 4deg 12deg),
+    linear-gradient(180deg, #0f1a3a, #0a1128 55%, #060a18);
+}
+[data-skin="dgb"] .wd-title,
+[data-skin="dgb"] .wd-modal-title {
+  font-family: var(--font-bungee), var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+[data-skin="dgb"] .wd-title {
+  font-size: clamp(1.9rem, 4.4vw, 2.9rem);
+  letter-spacing: 0.04em;
+  color: var(--dgb-gold);
+  -webkit-text-stroke: 1px #7a2a00;
+  text-shadow: 0 3px 0 #c2410c, 0 6px 0 #7a2a00, 0 0 24px rgba(255, 170, 40, 0.55);
+}
+[data-skin="dgb"] .wd-modal-title {
+  color: var(--dgb-gold);
+  text-shadow: 0 2px 0 #c2410c;
+}
+/* Panneaux : gi orange, ceinture bleue en bas */
+[data-skin="dgb"] .wd-panel {
+  border: 2px solid rgba(255, 138, 31, 0.55);
+  border-radius: 14px;
+  background:
+    linear-gradient(var(--dgb-blue), var(--dgb-blue)) left bottom / 100% 4px no-repeat,
+    linear-gradient(180deg, rgba(24, 34, 70, 0.96), rgba(10, 16, 38, 0.97));
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6), 0 16px 36px -18px rgba(0, 0, 0, 0.9), 0 0 26px -12px rgba(255, 138, 31, 0.6);
+}
+[data-skin="dgb"] .wd-cell {
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.35), inset 0 3px 0 rgba(255, 255, 255, 0.14);
+}
+[data-skin="dgb"] .wd-th {
+  font-family: var(--font-bungee), var(--font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dgb-gold);
+  border-bottom: 2px solid var(--dgb-blue);
+}
+/* Avatars : Dragon Ball (sphère orange brillante) */
+[data-skin="dgb"] .wd-av {
+  border: 3px solid var(--dgb-org);
+  border-radius: 9999px;
+  box-shadow: 0 0 0 2px #7a2a00, 0 0 14px rgba(255, 138, 31, 0.55), inset 0 0 0 2px rgba(255, 230, 160, 0.35);
+}
+[data-skin="dgb"] .wd-hint,
+[data-skin="dgb"] .wd-hint-reveal {
+  border-radius: 14px;
+  border-color: rgba(255, 138, 31, 0.45);
+}
+[data-skin="dgb"] .wd-srch {
+  border: 2px solid var(--dgb-org);
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #16234d, #0c1430);
+  padding-left: 0.4rem;
+}
+[data-skin="dgb"] .wd-srch:focus-within {
+  border-color: var(--dgb-gold);
+  box-shadow: 0 0 0 3px rgba(30, 79, 184, 0.6), 0 0 26px rgba(255, 170, 40, 0.5);
+}
+[data-skin="dgb"] .wd-srch input::placeholder {
+  color: #9fb0d8;
+}
+/* Pastille : la Dragon Ball à étoile rouge */
+[data-skin="dgb"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 34% 30%, #fff3c4 0 10%, #ffc34d 24%, #ff8a1f 58%, #c2410c 100%);
+  color: var(--dgb-red);
+  font-size: 1.05rem;
+  line-height: 1;
+  text-shadow: 0 0 1px #7a0d0d;
+  box-shadow: 0 0 0 1px #7a2a00, 0 0 14px rgba(255, 170, 40, 0.6);
+}
+[data-skin="dgb"] .wd-sug-box {
+  border: 2px solid rgba(255, 138, 31, 0.5);
+  border-radius: 14px;
+  background: #0d1533;
+}
+[data-skin="dgb"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 138, 31, 0.18);
+  box-shadow: inset 4px 0 0 var(--dgb-org);
+}
+[data-skin="dgb"] .wd-modal {
+  border: 2px solid var(--dgb-org);
+  border-radius: 18px;
+  background:
+    linear-gradient(var(--dgb-blue), var(--dgb-blue)) left bottom / 100% 5px no-repeat,
+    radial-gradient(420px 220px at 50% 0%, rgba(255, 170, 40, 0.18), transparent 70%),
+    linear-gradient(180deg, #16234d, #0a1128);
+}
+[data-skin="dgb"] .wd-modal-icon {
+  border: 0;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 34% 30%, #fff3c4 0 10%, #ffc34d 24%, #ff8a1f 58%, #c2410c 100%);
+  color: var(--dgb-red);
+}
+[data-skin="dgb"] .wd-reveal {
+  border: 4px solid var(--dgb-org);
+  box-shadow: 0 0 0 3px var(--dgb-blue), 0 0 34px rgba(255, 170, 40, 0.55);
+}
+[data-skin="dgb"] .wd-name-tag {
+  font-family: var(--font-bungee), var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+[data-skin="dgb"] .wd-btn {
+  border: 0;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #ffa53d, #f06a0c);
+  color: #1a0d02;
+  font-family: var(--font-bungee), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: inset 0 -3px 0 #a33a05, 0 0 0 2px var(--dgb-blue);
+}
+[data-skin="dgb"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffbe5c, #ff7a18);
+  box-shadow: inset 0 -3px 0 #a33a05, 0 0 0 2px var(--dgb-blue), 0 0 22px rgba(255, 170, 40, 0.6);
+}
+[data-skin="dgb"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--dgb-gold);
+  box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
+}
