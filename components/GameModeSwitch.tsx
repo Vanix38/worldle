@@ -1,11 +1,17 @@
 "use client";
 
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaCalendarDay, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaShieldAlt, FaSmile, FaTh, FaUserAlt, FaUserSecret } from "react-icons/fa";
+import { FaAppleAlt, FaArrowRight, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaUserAlt, FaUserSecret } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
+import { getParisDateKey } from "@/lib/daily";
+import { isDailyDoneToday } from "@/lib/daily-progress";
+import type { DailyInfo } from "@/hooks/useDailyGame";
+import { useCountdown } from "@/components/DailyModeBar";
+import { Button } from "@/components/ui/Button";
 
 /** Display of each mode kind. Add an entry here when a new mode is created. */
 export const GAME_MODE_KINDS: Record<
@@ -153,24 +159,201 @@ export function GameModeSwitch({ modes, className }: { modes?: GameModes | null;
   );
 }
 
-/** Boutons « Essaie aussi » pour les fenêtres de victoire. */
-export function GameModeSuggestions({ modes }: { modes?: GameModes | null }) {
-  if (!modes || modes.others.length === 0) return null;
+/** Défis du jour terminés aujourd'hui dans ce thème (relu quand on revient sur l'onglet). */
+function useDailyDoneKinds(links: GameModeLink[]): Set<string> {
+  const [done, setDone] = useState<Set<string>>(() => new Set());
+  const signature = links.map((l) => `${l.kind}:${l.id}`).join("|");
+  useEffect(() => {
+    const read = () => {
+      const dateKey = getParisDateKey();
+      setDone(new Set(links.filter((l) => isDailyDoneToday(l.kind, l.id, dateKey)).map((l) => `${l.kind}:${l.id}`)));
+    };
+    read();
+    const onVisible = () => {
+      if (document.visibilityState === "visible") read();
+    };
+    window.addEventListener("storage", read);
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      window.removeEventListener("storage", read);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [signature]);
+  return done;
+}
+
+const SECTION_TITLE = "flex items-center justify-center gap-1.5 text-xs font-bold uppercase tracking-[0.1em]";
+const FREE_LINK =
+  "flex min-h-[2.5rem] w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-gray-900/70 px-3 py-1.5 text-sm font-medium text-gray-200 transition hover:border-white/30 hover:bg-gray-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500";
+
+/**
+ * Fin de partie (fenêtres de victoire) : d'abord les défis du jour du thème, avec leur progression
+ * (« 3/6 ») et un gros bouton vers le prochain défi pas encore fait (le but : les enchaîner un par
+ * un), puis, à part, les modes libres (mode infini du mode actuel, Puzzle, Grille, Icônes...).
+ * `onNewGame` (+ `daily`) : le bouton « Jouer en mode infini » / « Nouvelle partie » du mode actuel
+ * est rangé dans « Libre » (ou reste en tête quand il n'y a plus de défi à faire).
+ */
+export function GameModeSuggestions({
+  modes,
+  daily,
+  onNewGame,
+  onDismiss,
+}: {
+  modes?: GameModes | null;
+  daily?: DailyInfo | null;
+  onNewGame?: () => void;
+  /** Ferme la fenêtre avant de lancer la partie suivante (si le plateau ne le fait pas tout seul). */
+  onDismiss?: () => void;
+}) {
+  const all = useMemo(
+    () =>
+      modes
+        ? [modes.current, ...modes.others].sort((a, b) => KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind))
+        : [],
+    [modes]
+  );
+  const dailyLinks = useMemo(() => all.filter((l) => GAME_MODE_KINDS[l.kind].daily), [all]);
+  const storedDone = useDailyDoneKinds(dailyLinks);
+  const countdown = useCountdown();
+
+  const current = modes?.current;
+  const isCurrent = (l: GameModeLink) => Boolean(current && l.kind === current.kind && l.id === current.id);
+  const isDone = (l: GameModeLink) =>
+    isCurrent(l) && daily ? daily.dailyDone : storedDone.has(`${l.kind}:${l.id}`);
+
+  const doneCount = dailyLinks.filter(isDone).length;
+  // Prochain défi : le premier pas fait après le mode actuel (dans l'ordre des modes), en bouclant.
+  const currentIndex = current ? dailyLinks.findIndex(isCurrent) : -1;
+  const rotated =
+    currentIndex >= 0 ? [...dailyLinks.slice(currentIndex + 1), ...dailyLinks.slice(0, currentIndex)] : dailyLinks;
+  const nextDaily = rotated.find((l) => !isDone(l) && !isCurrent(l));
+  const freeLinks = all.filter((l) => !GAME_MODE_KINDS[l.kind].daily && !isCurrent(l));
+
+  const showNewGame = Boolean(onNewGame);
+  const fromDaily = daily?.mode === "daily";
+  const newGameLabel = fromDaily ? "Jouer en mode infini" : "Nouvelle partie";
+  const NewGameIcon = fromDaily ? FaInfinity : FaRedo;
+  const runNewGame = () => {
+    onDismiss?.();
+    if (fromDaily) daily!.setMode("infinite");
+    else onNewGame?.();
+  };
+
+  const hasDailySection = dailyLinks.length > 0 && (nextDaily || (current && GAME_MODE_KINDS[current.kind].daily));
+  if (!hasDailySection && freeLinks.length === 0 && !showNewGame) return null;
+
+  // Plus aucun défi à faire : le bouton du mode infini reprend la place principale.
+  const newGameIsMain = showNewGame && !nextDaily;
+
   return (
-    <div className="space-y-2 border-t border-white/10 pt-3">
-      <p className="text-center text-xs font-semibold uppercase tracking-[0.08em] text-gray-400">
-        {stripAccents("Essaie aussi")}
-      </p>
-      {modes.others.map((link) => (
-        <Link
-          key={`${link.kind}:${link.id}`}
-          href={link.href}
-          className="flex min-h-[2.75rem] w-full items-center justify-center gap-2 rounded-xl border-[1.5px] border-gray-600 bg-gray-800/90 px-4 py-2 text-sm font-semibold text-gray-100 transition hover:border-ocean-500 hover:bg-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500"
-        >
-          <ModeIcon kind={link.kind} />
-          {stripAccents(GAME_MODE_KINDS[link.kind].suggestion(link.name))}
-        </Link>
-      ))}
+    <div className="space-y-4 border-t border-white/10 pt-4">
+      {hasDailySection ? (
+        <section aria-label={stripAccents("Défis du jour")} className="space-y-3 rounded-2xl border border-white/15 bg-white/[0.04] p-3">
+          <div className="flex items-center justify-between gap-3">
+            <p className={`${SECTION_TITLE} text-gray-100`}>
+              <FaCalendarDay className="h-3.5 w-3.5" aria-hidden />
+              {stripAccents("Défis du jour")}
+            </p>
+            <p className="text-sm font-bold tabular-nums text-gray-100">
+              {doneCount}/{dailyLinks.length}
+            </p>
+          </div>
+          <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/10" aria-hidden>
+            <div
+              className="wd-btn-primary h-full rounded-full transition-[width] duration-500"
+              style={{ width: `${(doneCount / dailyLinks.length) * 100}%` }}
+            />
+          </div>
+          <ul className="flex flex-wrap justify-center gap-1.5 sm:gap-2" aria-label={stripAccents(`${doneCount} défis du jour terminés sur ${dailyLinks.length}`)}>
+            {dailyLinks.map((l) => {
+              const Icon = GAME_MODE_KINDS[l.kind].icon;
+              const done = isDone(l);
+              const here = isCurrent(l);
+              const label = stripAccents(`${modeLabel(l, modes!)} : ${done ? "fait" : "à faire"}`);
+              const cls = `relative flex h-9 w-9 items-center sm:h-10 sm:w-10 justify-center rounded-full border transition ${
+                done
+                  ? "border-emerald-400/70 bg-emerald-900/50 text-emerald-200"
+                  : "border-white/20 bg-gray-950/70 text-gray-300 hover:border-white/50 hover:text-white"
+              } ${here ? "ring-2 ring-white/70 ring-offset-2 ring-offset-gray-900" : ""}`;
+              const content = (
+                <>
+                  <Icon className="h-4 w-4" aria-hidden />
+                  {done ? (
+                    <span className="absolute -bottom-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500 text-gray-950">
+                      <FaCheck className="h-2.5 w-2.5" aria-hidden />
+                    </span>
+                  ) : null}
+                </>
+              );
+              return (
+                <li key={`${l.kind}:${l.id}`} title={label}>
+                  {here ? (
+                    <span aria-label={label} aria-current="page" className={cls}>
+                      {content}
+                    </span>
+                  ) : (
+                    <Link href={l.href} aria-label={label} className={cls}>
+                      {content}
+                    </Link>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          {nextDaily ? (
+            <Link
+              href={nextDaily.href}
+              className="wd-btn-primary flex min-h-[3.25rem] w-full items-center justify-center gap-2.5 rounded-xl px-4 py-2 text-base font-bold shadow-lg shadow-black/40 transition-transform hover:scale-[1.02] active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900"
+            >
+              <ModeIcon kind={nextDaily.kind} />
+              <span>
+                {stripAccents("Défi suivant : ")}
+                {stripAccents(modeLabel(nextDaily, modes!))}
+              </span>
+              <FaArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden />
+            </Link>
+          ) : (
+            <p className="text-center text-sm font-semibold text-emerald-300">
+              {stripAccents(
+                `Tous les défis du jour sont faits !${countdown ? ` Nouveaux défis dans ${countdown}.` : ""}`
+              )}
+            </p>
+          )}
+        </section>
+      ) : null}
+
+      {newGameIsMain ? (
+        <Button type="button" variant="primary" className="w-full" onClick={runNewGame}>
+          <span className="inline-flex items-center gap-2">
+            <NewGameIcon className="h-3.5 w-3.5" aria-hidden />
+            {stripAccents(newGameLabel)}
+          </span>
+        </Button>
+      ) : null}
+
+      {(showNewGame && !newGameIsMain) || freeLinks.length > 0 ? (
+        <section aria-label={stripAccents("Modes libres")} className="space-y-2">
+          <p className={`${SECTION_TITLE} text-gray-400`}>
+            <FaInfinity className="h-3 w-3" aria-hidden />
+            {stripAccents("Libre, à volonté")}
+          </p>
+          <div className="grid grid-cols-2 gap-2">
+            {showNewGame && !newGameIsMain ? (
+              <button type="button" onClick={runNewGame} className={`${FREE_LINK} col-span-2`}>
+                <NewGameIcon className="h-3.5 w-3.5 shrink-0 opacity-90" aria-hidden />
+                {stripAccents(fromDaily && current ? `${GAME_MODE_KINDS[current.kind].label} en mode infini` : newGameLabel)}
+              </button>
+            ) : null}
+            {freeLinks.map((link) => (
+              <Link key={`${link.kind}:${link.id}`} href={link.href} className={FREE_LINK}>
+                <ModeIcon kind={link.kind} />
+                {stripAccents(modeLabel(link, modes!))}
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
     </div>
   );
 }
