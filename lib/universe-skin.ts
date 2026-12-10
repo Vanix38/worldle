@@ -63,7 +63,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   cp: { searchPlaceholder: "saisir un nom…", enterLabel: "⏎ ENTRÉE" },
   xm: { searchPlaceholder: "Qui est ce mutant ?!", enterLabel: "Entrée" },
   nr: { searchPlaceholder: "Quel ninja cherches-tu ?", enterLabel: "Entrée", deco: "忍" },
-  hx: { searchPlaceholder: "Quel Hunter cherches-tu ?", enterLabel: "Entrée", deco: " " },
+  hx: { searchPlaceholder: "Quel Hunter cherches-tu ?", enterLabel: "Entrée", deco: "×" },
   mc: { searchPlaceholder: "Quel personnage du MCU ?", enterLabel: "Entrée", deco: "Recherche" },
   mr: { searchPlaceholder: "Choisis un héros…", enterLabel: "Entrée" },
   db: { searchPlaceholder: "Qui rôde dans le brouillard ?", enterLabel: "Entrée" },
