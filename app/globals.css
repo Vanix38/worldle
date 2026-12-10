@@ -2697,6 +2697,129 @@ body {
   text-shadow: none;
 }
 
+/* ---------- Overwatch : ardoise et orange, titres italiques, formes en pilule, anneau du logo ---------- */
+[data-skin="ow"] {
+  --acc: #f99e1a;
+  --acc-ink: #1d222b;
+  --acc-soft: rgba(249, 158, 26, 0.14);
+  --acc-link: #ffc46b;
+}
+[data-skin="ow"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 88% 12%, transparent 150px, rgba(255, 255, 255, 0.07) 151px 176px, transparent 177px),
+    radial-gradient(circle at 88% 12%, transparent 196px, rgba(249, 158, 26, 0.1) 197px 203px, transparent 204px),
+    repeating-linear-gradient(-60deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px 26px),
+    radial-gradient(900px 380px at 15% -10%, rgba(249, 158, 26, 0.2), transparent 70%),
+    radial-gradient(700px 360px at 100% 100%, rgba(65, 140, 210, 0.16), transparent 70%),
+    linear-gradient(180deg, #3a4352, #232933 55%, #171b22);
+}
+[data-skin="ow"] .wd-title,
+[data-skin="ow"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display), sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+[data-skin="ow"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+  border-bottom: 4px solid #f99e1a;
+  padding-inline: 0.3em;
+  line-height: 1.05;
+}
+[data-skin="ow"] .wd-modal-title {
+  font-size: 2.4rem;
+  color: #f99e1a;
+}
+[data-skin="ow"] .wd-panel {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 3px solid #f99e1a;
+  background: linear-gradient(180deg, rgba(52, 60, 74, 0.9), rgba(29, 34, 43, 0.94));
+  box-shadow: 0 16px 34px -20px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+}
+[data-skin="ow"] .wd-cell {
+  border-radius: 12px;
+  border-width: 2px;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.22), 0 3px 0 rgba(0, 0, 0, 0.3);
+  font-style: italic;
+}
+[data-skin="ow"] .wd-th {
+  font-family: var(--font-bebas), sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: #f99e1a;
+}
+[data-skin="ow"] .wd-av {
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #f99e1a, 0 4px 10px rgba(0, 0, 0, 0.45);
+}
+[data-skin="ow"] .wd-hint,
+[data-skin="ow"] .wd-hint-reveal {
+  border-radius: 14px;
+}
+[data-skin="ow"] .wd-srch {
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(23, 27, 34, 0.92);
+}
+[data-skin="ow"] .wd-srch:focus-within {
+  border-color: #f99e1a;
+  box-shadow: 0 0 0 3px rgba(249, 158, 26, 0.25);
+}
+[data-skin="ow"] .wd-sug-box {
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  background: #232933;
+}
+[data-skin="ow"] .wd-modal {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 4px solid #f99e1a;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #3a4352, #1d222b);
+}
+[data-skin="ow"] .wd-modal-icon {
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #f99e1a;
+  color: #1d222b;
+}
+[data-skin="ow"] .wd-reveal {
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #f99e1a, 0 10px 24px rgba(0, 0, 0, 0.5);
+}
+[data-skin="ow"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-bebas), sans-serif;
+  font-style: italic;
+  letter-spacing: 0.05em;
+}
+[data-skin="ow"] .wd-btn {
+  border-radius: 999px;
+  font-family: var(--font-bebas), sans-serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="ow"] .wd-btn-primary {
+  border-color: transparent;
+  background: #f99e1a;
+  color: #1d222b;
+  box-shadow: 0 3px 0 #b86c00;
+}
+[data-skin="ow"] .wd-btn-primary:hover {
+  background: #ffb547;
+}
+
 /* ---------- Apex Legends : acier bleu-gris, rouge Apex, cartes topographiques de l'arène, formes en parallélogramme ---------- */
 [data-skin="ap"] {
   --acc: #da292a;

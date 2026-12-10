@@ -1,0 +1,1149 @@
+{
+  "id": "overwatch",
+  "name": "Overwatch",
+  "category": "jeux-video",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme, Non-binaire (Venture) ou Aucun (Bastion)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Rôle dans Overwatch : Tank, Dégâts ou Soutien (Sombra est Soutien depuis octobre 2026)."
+    },
+    "subRole": {
+      "header": "Sous-rôle",
+      "fonction": "Classique",
+      "description": "Sous-rôle officiel (2026). Tank : Indéfectible, Engagement, Colosse. Dégâts : Spécialiste en précision, Attaque par les flancs, Spécialiste, Reconnaissance. Soutien : Tactique, Secouriste, Survie."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "description": "Humain, Omniaque, Cyborg (Genji, Sojourn, Emre), IA (Écho) ou Animal (Winston, Bouldozer, Jetpack Cat)."
+    },
+    "origin": {
+      "header": "Origine",
+      "fonction": "Classique",
+      "description": "Pays d'origine d'après la fiche officielle Blizzard (Lune pour Winston et Bouldozer, Mars pour Juno)."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Organisations auxquelles le héros appartient ou a appartenu (Overwatch, Blackwatch, La Griffe, Junkers, Vishkar, Clan Shimada…). Orange si une affiliation est commune."
+    },
+    "age": {
+      "header": "Âge",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Âge officiel (fiche Blizzard) ; la flèche indique si le héros est plus vieux ou plus jeune. « ? » si inconnu."
+    },
+    "releaseYear": {
+      "header": "Sortie",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année d'arrivée du héros dans le jeu ; la flèche indique s'il est sorti avant ou après.",
+      "progressFilter": {
+        "title": "Quelles années de sortie ?",
+        "description": "Coche les années de sortie des héros à deviner. Seuls les héros sortis ces années-là pourront être à deviner.",
+        "allLabel": "Toutes les années (sans limite)",
+        "allSelectedSummary": "Toutes les années"
+      }
+    },
+    "occupation": {
+      "header": "Métier",
+      "fonction": "Indice",
+      "description": "Indice 1 : métier ou fonction d'après la fiche officielle (sans le nom du héros).",
+      "hint": {
+        "prompt": "Métier",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "weapon": {
+      "header": "Arme",
+      "fonction": "Indice",
+      "description": "Indice 2 : nom français de l'arme principale.",
+      "hint": {
+        "prompt": "Arme",
+        "icon": "FaCrosshairs",
+        "order": 2
+      }
+    },
+    "ultimate": {
+      "header": "Capacité ultime",
+      "fonction": "Indice",
+      "description": "Indice 3 : nom français de la capacité ultime.",
+      "hint": {
+        "prompt": "Capacité ultime",
+        "icon": "FaBolt",
+        "order": 3
+      }
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais et vrai nom (recherche uniquement)."
+    }
+  },
+  "characters": [
+    {
+      "id": "tracer",
+      "name": "Tracer",
+      "aliases": [
+        "Lena Oxton"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Humain",
+      "origin": "Royaume-Uni",
+      "affiliation": "Overwatch",
+      "age": 28,
+      "releaseYear": 2016,
+      "occupation": "Aventurière",
+      "weapon": "Pulseurs",
+      "ultimate": "Bombe à impulsion"
+    },
+    {
+      "id": "faucheur",
+      "name": "Faucheur",
+      "aliases": [
+        "Reaper",
+        "Gabriel Reyes"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Humain",
+      "origin": "États-Unis",
+      "affiliation": [
+        "Overwatch",
+        "Blackwatch",
+        "La Griffe"
+      ],
+      "age": 60,
+      "releaseYear": 2016,
+      "occupation": "Mercenaire",
+      "weapon": "Pompes funèbres",
+      "ultimate": "Éclosion mortelle"
+    },
+    {
+      "id": "fatale",
+      "name": "Fatale",
+      "aliases": [
+        "Widowmaker",
+        "Amélie Lacroix"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste en précision",
+      "species": "Humain",
+      "origin": "France",
+      "affiliation": "La Griffe",
+      "age": 35,
+      "releaseYear": 2016,
+      "occupation": "Assassin",
+      "weapon": "Baiser de la veuve",
+      "ultimate": "Infravision"
+    },
+    {
+      "id": "pharah",
+      "name": "Pharah",
+      "aliases": [
+        "Fareeha Amari"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Reconnaissance",
+      "species": "Humain",
+      "origin": "Égypte",
+      "affiliation": [
+        "Overwatch",
+        "Helix Security"
+      ],
+      "age": 34,
+      "releaseYear": 2016,
+      "occupation": "Officier militaire",
+      "weapon": "Lance-roquettes",
+      "ultimate": "Barrage"
+    },
+    {
+      "id": "reinhardt",
+      "name": "Reinhardt",
+      "aliases": [
+        "Reinhardt Wilhelm"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Indéfectible",
+      "species": "Humain",
+      "origin": "Allemagne",
+      "affiliation": [
+        "Overwatch",
+        "Croisés"
+      ],
+      "age": 63,
+      "releaseYear": 2016,
+      "occupation": "Soldat",
+      "weapon": "Marteau à réaction",
+      "ultimate": "Choc sismique"
+    },
+    {
+      "id": "ange",
+      "name": "Ange",
+      "aliases": [
+        "Mercy",
+        "Angela Ziegler"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Secouriste",
+      "species": "Humain",
+      "origin": "Suisse",
+      "affiliation": "Overwatch",
+      "age": 39,
+      "releaseYear": 2016,
+      "occupation": "Soignante et scientifique",
+      "weapon": "Caducée",
+      "ultimate": "Valkyrie"
+    },
+    {
+      "id": "torbjorn",
+      "name": "Torbjörn",
+      "aliases": [
+        "Torbjorn",
+        "Torbjörn Lindholm"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Humain",
+      "origin": "Suède",
+      "affiliation": "Overwatch",
+      "age": 59,
+      "releaseYear": 2016,
+      "occupation": "Ingénieur",
+      "weapon": "Pistolet à rivets",
+      "ultimate": "Cœur de magma"
+    },
+    {
+      "id": "hanzo",
+      "name": "Hanzo",
+      "aliases": [
+        "Hanzo Shimada"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste en précision",
+      "species": "Humain",
+      "origin": "Japon",
+      "affiliation": "Clan Shimada",
+      "age": 40,
+      "releaseYear": 2016,
+      "occupation": "Archer et assassin",
+      "weapon": "Arc tempête",
+      "ultimate": "Frappe du dragon"
+    },
+    {
+      "id": "winston",
+      "name": "Winston",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Engagement",
+      "species": "Animal",
+      "origin": "Lune",
+      "affiliation": "Overwatch",
+      "age": 31,
+      "releaseYear": 2016,
+      "occupation": "Chercheur",
+      "weapon": "Canon Tesla",
+      "ultimate": "Rage primordiale"
+    },
+    {
+      "id": "zenyatta",
+      "name": "Zenyatta",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Tactique",
+      "species": "Omniaque",
+      "origin": "Népal",
+      "affiliation": "Shambali",
+      "age": 33,
+      "releaseYear": 2016,
+      "occupation": "Moine errant",
+      "weapon": "Orbe de destruction",
+      "ultimate": "Transcendance"
+    },
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "aliases": [],
+      "gender": "Aucun",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Omniaque",
+      "origin": "Suède",
+      "affiliation": "Overwatch",
+      "age": 32,
+      "releaseYear": 2016,
+      "occupation": "Assistant dans l'atelier de Torbjörn",
+      "weapon": "Configuration : reconnaissance",
+      "ultimate": "Configuration : artillerie"
+    },
+    {
+      "id": "symmetra",
+      "name": "Symmetra",
+      "aliases": [
+        "Satya Vaswani"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Humain",
+      "origin": "Inde",
+      "affiliation": "Vishkar",
+      "age": 30,
+      "releaseYear": 2016,
+      "occupation": "Architecte",
+      "weapon": "Projecteur à photons",
+      "ultimate": "Écran photonique"
+    },
+    {
+      "id": "zarya",
+      "name": "Zarya",
+      "aliases": [
+        "Aleksandra Zaryanova"
+      ],
+      "gender": "Femme",
+      "role": "Tank",
+      "subRole": "Colosse",
+      "species": "Humain",
+      "origin": "Russie",
+      "affiliation": [
+        "Overwatch",
+        "Forces de défense russes"
+      ],
+      "age": 30,
+      "releaseYear": 2016,
+      "occupation": "Sergente des Forces de défense russes",
+      "weapon": "Canon à particules",
+      "ultimate": "Orbe à gravitons"
+    },
+    {
+      "id": "cassidy",
+      "name": "Cassidy",
+      "aliases": [
+        "McCree",
+        "Cole Cassidy"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste en précision",
+      "species": "Humain",
+      "origin": "États-Unis",
+      "affiliation": [
+        "Overwatch",
+        "Blackwatch",
+        "Deadlock Rebels"
+      ],
+      "age": 39,
+      "releaseYear": 2016,
+      "occupation": "Pistolero mercenaire",
+      "weapon": "Pacificateur",
+      "ultimate": "Implacable"
+    },
+    {
+      "id": "soldat-76",
+      "name": "Soldat : 76",
+      "aliases": [
+        "Soldier: 76",
+        "Soldat 76",
+        "Soldier 76",
+        "Jack Morrison"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Humain",
+      "origin": "États-Unis",
+      "affiliation": "Overwatch",
+      "age": 58,
+      "releaseYear": 2016,
+      "occupation": "Justicier",
+      "weapon": "Fusil à impulsions",
+      "ultimate": "Visière tactique"
+    },
+    {
+      "id": "lucio",
+      "name": "Lúcio",
+      "aliases": [
+        "Lucio",
+        "Lúcio Correia dos Santos"
+      ],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Tactique",
+      "species": "Humain",
+      "origin": "Brésil",
+      "affiliation": "Overwatch",
+      "age": 28,
+      "releaseYear": 2016,
+      "occupation": "DJ",
+      "weapon": "Ampli",
+      "ultimate": "Mur de son"
+    },
+    {
+      "id": "chopper",
+      "name": "Chopper",
+      "aliases": [
+        "Roadhog",
+        "Mako Rutledge"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Colosse",
+      "species": "Humain",
+      "origin": "Australie",
+      "affiliation": "Junkers",
+      "age": 50,
+      "releaseYear": 2016,
+      "occupation": "Homme de main",
+      "weapon": "Déferrailleur",
+      "ultimate": "Équarrisseur"
+    },
+    {
+      "id": "chacal",
+      "name": "Chacal",
+      "aliases": [
+        "Junkrat",
+        "Jamison Fawkes"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Humain",
+      "origin": "Australie",
+      "affiliation": "Junkers",
+      "age": 27,
+      "releaseYear": 2016,
+      "occupation": "Démolisseur",
+      "weapon": "Lance-grenades",
+      "ultimate": "Pneumastic"
+    },
+    {
+      "id": "dva",
+      "name": "D.Va",
+      "aliases": [
+        "DVa",
+        "Hana Song"
+      ],
+      "gender": "Femme",
+      "role": "Tank",
+      "subRole": "Engagement",
+      "species": "Humain",
+      "origin": "Corée du Sud",
+      "affiliation": [
+        "Overwatch",
+        "Escouade MEKA"
+      ],
+      "age": 21,
+      "releaseYear": 2016,
+      "occupation": "Pilote de méca",
+      "weapon": "Fusio-canons",
+      "ultimate": "Autodestruction"
+    },
+    {
+      "id": "mei",
+      "name": "Mei",
+      "aliases": [
+        "Mei-Ling Zhou"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Humain",
+      "origin": "Chine",
+      "affiliation": "Overwatch",
+      "age": 33,
+      "releaseYear": 2016,
+      "occupation": "Climatologue",
+      "weapon": "Canon endothermique",
+      "ultimate": "Blizzard"
+    },
+    {
+      "id": "genji",
+      "name": "Genji",
+      "aliases": [
+        "Genji Shimada"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Cyborg",
+      "origin": "Japon",
+      "affiliation": [
+        "Overwatch",
+        "Blackwatch",
+        "Clan Shimada"
+      ],
+      "age": 37,
+      "releaseYear": 2016,
+      "occupation": "Ninja",
+      "weapon": "Shuriken",
+      "ultimate": "Lame du dragon"
+    },
+    {
+      "id": "ana",
+      "name": "Ana",
+      "aliases": [
+        "Ana Amari"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Tactique",
+      "species": "Humain",
+      "origin": "Égypte",
+      "affiliation": "Overwatch",
+      "age": 62,
+      "releaseYear": 2016,
+      "occupation": "Tireuse d'élite",
+      "weapon": "Fusil biotique",
+      "ultimate": "Nanoboost"
+    },
+    {
+      "id": "sombra",
+      "name": "Sombra",
+      "aliases": [
+        "Olivia Colomar"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Tactique",
+      "species": "Humain",
+      "origin": "Mexique",
+      "affiliation": [
+        "Los Muertos",
+        "La Griffe"
+      ],
+      "age": 32,
+      "releaseYear": 2016,
+      "occupation": "Pirate informatique",
+      "weapon": "Pistolet mitrailleur",
+      "ultimate": "IEM"
+    },
+    {
+      "id": "orisa",
+      "name": "Orisa",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Tank",
+      "subRole": "Colosse",
+      "species": "Omniaque",
+      "origin": "Numbani",
+      "affiliation": "Overwatch",
+      "age": 1,
+      "releaseYear": 2017,
+      "occupation": "Protectrice de Numbani",
+      "weapon": "Canon à fusion amélioré",
+      "ultimate": "Vague Terra"
+    },
+    {
+      "id": "doomfist",
+      "name": "Doomfist",
+      "aliases": [
+        "Akande Ogundimu"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Engagement",
+      "species": "Humain",
+      "origin": "Nigéria",
+      "affiliation": "La Griffe",
+      "age": 47,
+      "releaseYear": 2017,
+      "occupation": "Chef de la Griffe",
+      "weapon": "Calibre prosthétique",
+      "ultimate": "Frappe météore"
+    },
+    {
+      "id": "moira",
+      "name": "Moira",
+      "aliases": [
+        "Moira O'Deorain"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Secouriste",
+      "species": "Humain",
+      "origin": "Irlande",
+      "affiliation": [
+        "Blackwatch",
+        "La Griffe",
+        "Oasis"
+      ],
+      "age": 50,
+      "releaseYear": 2017,
+      "occupation": "Généticienne",
+      "weapon": "Emprise biotique",
+      "ultimate": "Coalescence"
+    },
+    {
+      "id": "brigitte",
+      "name": "Brigitte",
+      "aliases": [
+        "Brigitte Lindholm"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Survie",
+      "species": "Humain",
+      "origin": "Suède",
+      "affiliation": "Overwatch",
+      "age": 25,
+      "releaseYear": 2018,
+      "occupation": "Écuyère",
+      "weapon": "Fléau à réaction",
+      "ultimate": "Ralliement"
+    },
+    {
+      "id": "bouldozer",
+      "name": "Bouldozer",
+      "aliases": [
+        "Wrecking Ball",
+        "Hammond"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Engagement",
+      "species": "Animal",
+      "origin": "Lune",
+      "affiliation": "Junkers",
+      "age": 16,
+      "releaseYear": 2018,
+      "occupation": "Mécanicien et champion du Laminoir",
+      "weapon": "Batterie de canons",
+      "ultimate": "Champ de mines"
+    },
+    {
+      "id": "ashe",
+      "name": "Ashe",
+      "aliases": [
+        "Elizabeth Caledonia Ashe"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste en précision",
+      "species": "Humain",
+      "origin": "États-Unis",
+      "affiliation": "Deadlock Rebels",
+      "age": 41,
+      "releaseYear": 2018,
+      "occupation": "Cheffe de gang",
+      "weapon": "Le Cobra",
+      "ultimate": "B.O.B."
+    },
+    {
+      "id": "baptiste",
+      "name": "Baptiste",
+      "aliases": [
+        "Jean-Baptiste Augustin"
+      ],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Tactique",
+      "species": "Humain",
+      "origin": "Haïti",
+      "affiliation": [
+        "Overwatch",
+        "La Griffe",
+        "Coalition caribéenne"
+      ],
+      "age": 38,
+      "releaseYear": 2019,
+      "occupation": "Secouriste militaire d'élite",
+      "weapon": "Bio-lanceur",
+      "ultimate": "Matrice amplificatrice"
+    },
+    {
+      "id": "sigma",
+      "name": "Sigma",
+      "aliases": [
+        "Siebren de Kuiper"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Indéfectible",
+      "species": "Humain",
+      "origin": "Pays-Bas",
+      "affiliation": "La Griffe",
+      "age": 64,
+      "releaseYear": 2019,
+      "occupation": "Astrophysicien",
+      "weapon": "Hypersphères",
+      "ultimate": "Flux gravitationnel"
+    },
+    {
+      "id": "echo",
+      "name": "Écho",
+      "aliases": [
+        "Echo"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Reconnaissance",
+      "species": "IA",
+      "origin": "Suisse",
+      "affiliation": "Overwatch",
+      "age": 14,
+      "releaseYear": 2020,
+      "occupation": "Robot expérimental",
+      "weapon": "Tir triangulaire",
+      "ultimate": "Duplication"
+    },
+    {
+      "id": "sojourn",
+      "name": "Sojourn",
+      "aliases": [
+        "Vivian Chase"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste en précision",
+      "species": "Cyborg",
+      "origin": "Canada",
+      "affiliation": [
+        "Overwatch",
+        "Forces armées canadiennes"
+      ],
+      "age": 51,
+      "releaseYear": 2022,
+      "occupation": "Tacticienne",
+      "weapon": "Canon électrique",
+      "ultimate": "Surcadençage"
+    },
+    {
+      "id": "reine-des-junkers",
+      "name": "Reine des Junkers",
+      "aliases": [
+        "Junker Queen",
+        "Odessa Stone",
+        "Dez"
+      ],
+      "gender": "Femme",
+      "role": "Tank",
+      "subRole": "Indéfectible",
+      "species": "Humain",
+      "origin": "Australie",
+      "affiliation": "Junkers",
+      "age": 31,
+      "releaseYear": 2022,
+      "occupation": "Dirigeante de Junkertown",
+      "weapon": "Fusil à dispersion",
+      "ultimate": "Massacre"
+    },
+    {
+      "id": "kiriko",
+      "name": "Kiriko",
+      "aliases": [
+        "Kiriko Kamori"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Secouriste",
+      "species": "Humain",
+      "origin": "Japon",
+      "affiliation": "Overwatch",
+      "age": 21,
+      "releaseYear": 2022,
+      "occupation": "Miko du sanctuaire de Kanezaka",
+      "weapon": "O-fuda de guérison",
+      "ultimate": "Ruée de kitsune"
+    },
+    {
+      "id": "ramattra",
+      "name": "Ramattra",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Indéfectible",
+      "species": "Omniaque",
+      "origin": "Népal",
+      "affiliation": [
+        "Shambali",
+        "Secteur zéro"
+      ],
+      "age": 28,
+      "releaseYear": 2022,
+      "occupation": "Chef du Secteur zéro",
+      "weapon": "Accélérateur du vide",
+      "ultimate": "Annihilation"
+    },
+    {
+      "id": "vital",
+      "name": "Vital",
+      "aliases": [
+        "Lifeweaver",
+        "Niran Pruksamanee"
+      ],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Secouriste",
+      "species": "Humain",
+      "origin": "Thaïlande",
+      "affiliation": "Vishkar",
+      "age": 31,
+      "releaseYear": 2023,
+      "occupation": "Inventeur et artiste",
+      "weapon": "Fleur de soins",
+      "ultimate": "Arbre de vie"
+    },
+    {
+      "id": "illari",
+      "name": "Illari",
+      "aliases": [
+        "Illari Quispe Ruiz"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Survie",
+      "species": "Humain",
+      "origin": "Pérou",
+      "affiliation": "Guerriers d'Inti",
+      "age": 18,
+      "releaseYear": 2023,
+      "occupation": "Dernière guerrière d'Inti",
+      "weapon": "Fusil solaire",
+      "ultimate": "Soleil accablant"
+    },
+    {
+      "id": "mauga",
+      "name": "Mauga",
+      "aliases": [
+        "Maugaloa Malosi"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Colosse",
+      "species": "Humain",
+      "origin": "Samoa",
+      "affiliation": "La Griffe",
+      "age": 37,
+      "releaseYear": 2023,
+      "occupation": "Mercenaire",
+      "weapon": "Deux mitrailleuses",
+      "ultimate": "Combat en cage"
+    },
+    {
+      "id": "venture",
+      "name": "Venture",
+      "aliases": [
+        "Sloan Cameron"
+      ],
+      "gender": "Non-binaire",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Humain",
+      "origin": "Canada",
+      "affiliation": "Wayfinder Society",
+      "age": 26,
+      "releaseYear": 2024,
+      "occupation": "Archéologue",
+      "weapon": "Excavateur FUTÉ",
+      "ultimate": "Secousse sismique"
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "aliases": [
+        "Juno Teo Minh"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Survie",
+      "species": "Humain",
+      "origin": "Mars",
+      "affiliation": "Promesse rouge",
+      "age": 19,
+      "releaseYear": 2024,
+      "occupation": "Navigatrice",
+      "weapon": "Médiblaster",
+      "ultimate": "Rayon orbital"
+    },
+    {
+      "id": "danger",
+      "name": "Danger",
+      "aliases": [
+        "Hazard",
+        "Findlay Docherty"
+      ],
+      "gender": "Homme",
+      "role": "Tank",
+      "subRole": "Engagement",
+      "species": "Humain",
+      "origin": "Royaume-Uni",
+      "affiliation": "Phreaks",
+      "age": 24,
+      "releaseYear": 2025,
+      "occupation": "Agitateur radical",
+      "weapon": "Éperon osseux",
+      "ultimate": "Déluge"
+    },
+    {
+      "id": "freja",
+      "name": "Freja",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Reconnaissance",
+      "species": "Humain",
+      "origin": "Danemark",
+      "affiliation": [
+        "Overwatch",
+        "La Griffe"
+      ],
+      "age": 34,
+      "releaseYear": 2025,
+      "occupation": "Chasseuse de primes",
+      "weapon": "Arbalète",
+      "ultimate": "Tir de bolas"
+    },
+    {
+      "id": "wuyang",
+      "name": "Wuyang",
+      "aliases": [
+        "Wuyang Ye"
+      ],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Survie",
+      "species": "Humain",
+      "origin": "Chine",
+      "affiliation": [
+        "Overwatch",
+        "Université de Wuxing"
+      ],
+      "age": 19,
+      "releaseYear": 2025,
+      "occupation": "Étudiant à l'école de l'eau",
+      "weapon": "Bâton de Xuanwu",
+      "ultimate": "Vague détonante"
+    },
+    {
+      "id": "domina",
+      "name": "Domina",
+      "aliases": [
+        "Vaira Singhania"
+      ],
+      "gender": "Femme",
+      "role": "Tank",
+      "subRole": "Indéfectible",
+      "species": "Humain",
+      "origin": "Inde",
+      "affiliation": "Vishkar",
+      "age": 32,
+      "releaseYear": 2026,
+      "occupation": "Vice-présidente de Vishkar",
+      "weapon": "Magnum à photons",
+      "ultimate": "Panoptique"
+    },
+    {
+      "id": "emre",
+      "name": "Emre",
+      "aliases": [
+        "Emre Sarioglu"
+      ],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Cyborg",
+      "origin": "Turquie",
+      "affiliation": [
+        "Overwatch",
+        "La Griffe"
+      ],
+      "age": 44,
+      "releaseYear": 2026,
+      "occupation": "Agent de combat de la Griffe",
+      "weapon": "Fusil à rafales synthétique",
+      "ultimate": "Protocole de remplacement"
+    },
+    {
+      "id": "anran",
+      "name": "Anran",
+      "aliases": [
+        "Anran Ye"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Humain",
+      "origin": "Chine",
+      "affiliation": [
+        "Overwatch",
+        "Université de Wuxing"
+      ],
+      "age": 22,
+      "releaseYear": 2026,
+      "occupation": "Combattante pour la liberté",
+      "weapon": "Éventails du Zhuque",
+      "ultimate": "Embrasement"
+    },
+    {
+      "id": "vendetta",
+      "name": "Vendetta",
+      "aliases": [
+        "Marzia Bartalotti"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Humain",
+      "origin": "Italie",
+      "affiliation": [
+        "La Griffe",
+        "Colosseo"
+      ],
+      "age": 29,
+      "releaseYear": 2026,
+      "occupation": "Gladiatrice, championne du Colosseo",
+      "weapon": "Crocs palatins",
+      "ultimate": "Équarrisseuse"
+    },
+    {
+      "id": "mizuki",
+      "name": "Mizuki",
+      "aliases": [
+        "Mizuki Kawano"
+      ],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Survie",
+      "species": "Humain",
+      "origin": "Japon",
+      "affiliation": [
+        "Overwatch",
+        "Clan Hashimoto"
+      ],
+      "age": 22,
+      "releaseYear": 2026,
+      "occupation": "Ancien infiltrateur des Yōkai",
+      "weapon": "Glaive spirituel",
+      "ultimate": "Sanctuaire kekkai"
+    },
+    {
+      "id": "jetpack-cat",
+      "name": "Jetpack Cat",
+      "aliases": [
+        "Fika"
+      ],
+      "gender": "Femme",
+      "role": "Soutien",
+      "subRole": "Tactique",
+      "species": "Animal",
+      "origin": "Inconnue",
+      "affiliation": "Overwatch",
+      "age": "?",
+      "releaseYear": 2026,
+      "occupation": "Pilote",
+      "weapon": "Coussinets biotiques",
+      "ultimate": "Chat perché"
+    },
+    {
+      "id": "sierra",
+      "name": "Sierra",
+      "aliases": [
+        "Sierra Turner Woods"
+      ],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Reconnaissance",
+      "species": "Humain",
+      "origin": "États-Unis",
+      "affiliation": [
+        "Overwatch",
+        "Helix Security"
+      ],
+      "age": 25,
+      "releaseYear": 2026,
+      "occupation": "Responsable de la sécurité de Grand Mesa",
+      "weapon": "Fusil LX",
+      "ultimate": "Défricheur"
+    },
+    {
+      "id": "shion",
+      "name": "Shion",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Dégâts",
+      "subRole": "Attaque par les flancs",
+      "species": "Omniaque",
+      "origin": "Japon",
+      "affiliation": "Clan Hashimoto",
+      "age": 28,
+      "releaseYear": 2026,
+      "occupation": "Aînée du clan Hashimoto",
+      "weapon": "Pistolets kira",
+      "ultimate": "Satsuriku"
+    },
+    {
+      "id": "dmon",
+      "name": "D.Mon",
+      "aliases": [
+        "DMon",
+        "Yuna Lee"
+      ],
+      "gender": "Femme",
+      "role": "Tank",
+      "subRole": "Indéfectible",
+      "species": "Humain",
+      "origin": "Corée du Sud",
+      "affiliation": "Escouade MEKA",
+      "age": 28,
+      "releaseYear": 2026,
+      "occupation": "Cheffe de l'escouade MEKA",
+      "weapon": "Sabre à plasma",
+      "ultimate": "Point de rupture"
+    },
+    {
+      "id": "doctrine",
+      "name": "Doctrine",
+      "aliases": [
+        "Tamuka Yeukai"
+      ],
+      "gender": "Homme",
+      "role": "Soutien",
+      "subRole": "Survie",
+      "species": "Humain",
+      "origin": "Inconnue",
+      "affiliation": "La Griffe",
+      "age": 77,
+      "releaseYear": 2026,
+      "occupation": "Cybernéticien",
+      "weapon": "Sceptre éternel",
+      "ultimate": "Délivrance"
+    },
+    {
+      "id": "hudson",
+      "name": "Hudson",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Dégâts",
+      "subRole": "Spécialiste",
+      "species": "Omniaque",
+      "origin": "États-Unis",
+      "affiliation": "Aucune",
+      "age": 46,
+      "releaseYear": 2026,
+      "occupation": "Détective privé",
+      "weapon": "Interrogateur",
+      "ultimate": "Extinction des feux"
+    }
+  ]
+}
