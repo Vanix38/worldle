@@ -13,6 +13,7 @@ import {
   Luckiest_Guy,
   Marcellus,
   Dela_Gothic_One,
+  Libre_Baskerville,
   Lilita_One,
   Orbitron,
   Permanent_Marker,
@@ -63,6 +64,7 @@ const marcellus = Marcellus({ subsets: ["latin"], weight: "400", variable: "--fo
 const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
 const fell = IM_Fell_English_SC({ subsets: ["latin"], weight: "400", variable: "--font-fell", display: "swap" });
 const lilita = Lilita_One({ subsets: ["latin"], weight: "400", variable: "--font-lilita", display: "swap" });
+const baskerville = Libre_Baskerville({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-baskerville", display: "swap" });
 const dela = Dela_Gothic_One({ subsets: ["latin"], weight: "400", variable: "--font-dela", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
@@ -73,7 +75,7 @@ const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", v
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, baskerville,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 

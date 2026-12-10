@@ -51,6 +51,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   invincible: "films-series",
   arcane: "films-series",
   "the-boys": "films-series",
+  "stranger-things": "films-series",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {
