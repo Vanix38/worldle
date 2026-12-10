@@ -1,0 +1,2633 @@
+{
+  "id": "jujutsu-kaisen",
+  "name": "Jujutsu Kaisen",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Inconnu."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "columnWidth": "small",
+      "description": "Humain, Fléau, Fœtus maudit (Peintures de la Mort), Cadavre maudit (poupées vivantes) ; « Réincarné » s'ajoute pour un exorciste du passé revenu dans un corps d'aujourd'hui. Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "École d'exorcisme de Tokyo ou de Kyoto, clans (Zenin, Gojo, Kamo, Inumaki), Alliance de Kenjaku (fléaux et exorcistes renégats alliés), Faction de Geto, Jeu d'extermination (joueurs)… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "occupation": {
+      "header": "Occupation",
+      "fonction": "Classique",
+      "description": "Élève exorciste, Exorciste, Professeur, Directeur, Assistant, Médecin, Exorciste renégat, Fléau, Civil…"
+    },
+    "grade": {
+      "header": "Grade",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Grade d'exorciste ou de fléau (Classe S, Classe 1 spéciale, Classe 1, Semi-classe 1, Classe 2, Semi-classe 2, Classe 3, Classe 4). « Aucun » si pas de grade connu."
+    },
+    "age": {
+      "header": "Âge",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Âge à sa 1ʳᵉ apparition d'après le wiki ; « ? » si inconnu."
+    },
+    "size": {
+      "header": "Taille",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Taille en cm d'après le wiki ; « ? » si inconnue, « ~ » si approximative."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Premier épisode de l'anime (ou le film Jujutsu Kaisen 0) où le perso apparaît (flèche avant/après).",
+      "order": {
+        "Saison 1": [
+          "Saison 1, ép. 1",
+          "Saison 1, ép. 2",
+          "Saison 1, ép. 3",
+          "Saison 1, ép. 4",
+          "Saison 1, ép. 5",
+          "Saison 1, ép. 6",
+          "Saison 1, ép. 7",
+          "Saison 1, ép. 8",
+          "Saison 1, ép. 9",
+          "Saison 1, ép. 10",
+          "Saison 1, ép. 11",
+          "Saison 1, ép. 12",
+          "Saison 1, ép. 13",
+          "Saison 1, ép. 14",
+          "Saison 1, ép. 15",
+          "Saison 1, ép. 16",
+          "Saison 1, ép. 17",
+          "Saison 1, ép. 18",
+          "Saison 1, ép. 19",
+          "Saison 1, ép. 20",
+          "Saison 1, ép. 21",
+          "Saison 1, ép. 22",
+          "Saison 1, ép. 23",
+          "Saison 1, ép. 24"
+        ],
+        "Film Jujutsu Kaisen 0": [
+          "Film Jujutsu Kaisen 0"
+        ],
+        "Saison 2": [
+          "Saison 2, ép. 1",
+          "Saison 2, ép. 2",
+          "Saison 2, ép. 3",
+          "Saison 2, ép. 4",
+          "Saison 2, ép. 5",
+          "Saison 2, ép. 6",
+          "Saison 2, ép. 7",
+          "Saison 2, ép. 8",
+          "Saison 2, ép. 9",
+          "Saison 2, ép. 10",
+          "Saison 2, ép. 11",
+          "Saison 2, ép. 12",
+          "Saison 2, ép. 13",
+          "Saison 2, ép. 14",
+          "Saison 2, ép. 15",
+          "Saison 2, ép. 16",
+          "Saison 2, ép. 17",
+          "Saison 2, ép. 18",
+          "Saison 2, ép. 19",
+          "Saison 2, ép. 20",
+          "Saison 2, ép. 21",
+          "Saison 2, ép. 22",
+          "Saison 2, ép. 23"
+        ],
+        "Saison 3": [
+          "Saison 3, ép. 1",
+          "Saison 3, ép. 2",
+          "Saison 3, ép. 3",
+          "Saison 3, ép. 4",
+          "Saison 3, ép. 5",
+          "Saison 3, ép. 6",
+          "Saison 3, ép. 7",
+          "Saison 3, ép. 8",
+          "Saison 3, ép. 9",
+          "Saison 3, ép. 10",
+          "Saison 3, ép. 11",
+          "Saison 3, ép. 12"
+        ]
+      }
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort dans l'anime. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "technique": {
+      "header": "Technique",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Technique",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "arc": {
+      "header": "Arc",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Arc de sa 1ʳᵉ apparition",
+        "icon": "FaBookOpen",
+        "order": 3
+      },
+      "order": [
+        "Naissance de la Matrice",
+        "Petit Poisson et Retour de Bâton",
+        "Tournoi d'échange avec Kyoto",
+        "Instinct Grégaire",
+        "Jujutsu Kaisen 0",
+        "Trésor Caché / Mort Prématurée",
+        "Drame de Shibuya",
+        "Traque Meurtrière"
+      ]
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche"
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "species": 1,
+    "affiliation": 1,
+    "occupation": 1,
+    "grade": 1,
+    "age": 0.385,
+    "size": 0.165,
+    "firstAppearance": 1,
+    "status": 1,
+    "role": 1,
+    "technique": 1,
+    "arc": 1,
+    "difficulty": 1,
+    "aliases": 0.752
+  },
+  "characters": [
+    {
+      "id": "akari-nitta",
+      "name": "Akari Nitta",
+      "aliases": [
+        "Akari"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Assistant",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Assistante qui accompagne les élèves en mission",
+      "technique": "Pose des voiles (rideaux) autour des missions",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "aoi-todo",
+      "name": "Aoi Todo",
+      "aliases": [
+        "Todo",
+        "Aoi",
+        "Best friend"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Élève exorciste",
+      "grade": "Classe 1",
+      "age": 18,
+      "size": "~190",
+      "firstAppearance": "Saison 1, ép. 8",
+      "status": "Vivant",
+      "role": "Colosse qui demande à tout le monde son genre de fille",
+      "technique": "Boogie Woogie : échange de place en tapant des mains",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "arata-nitta",
+      "name": "Arata Nitta",
+      "aliases": [
+        "Arata"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Élève exorciste",
+      "grade": "Aucun",
+      "age": 16,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 16",
+      "status": "Vivant",
+      "role": "Élève de Kyoto qui stoppe l'aggravation des blessures",
+      "technique": "Empêche les blessures d'empirer",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "atsuya-kusakabe",
+      "name": "Atsuya Kusakabe",
+      "aliases": [
+        "Kusakabe"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Professeur",
+      "grade": "Classe 1",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Vivant",
+      "role": "Professeur blasé, le plus fort des exorcistes sans technique",
+      "technique": "Aucune technique : style Nouvelle Ombre au sabre",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bayer",
+      "name": "Bayer",
+      "aliases": [
+        "Vayer"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Q",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 1",
+      "status": "Vivant",
+      "role": "Exorciste renégat massif d'un groupe terroriste",
+      "technique": "Aucune technique montrée",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "charles-bernard",
+      "name": "Charles Bernard",
+      "aliases": [
+        "Charles"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Mangaka",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 12",
+      "status": "Vivant",
+      "role": "Joueur français qui veut devenir mangaka",
+      "technique": "Plume G d'Hast : voit l'avenir proche",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chizuru-hari",
+      "name": "Chizuru Hari",
+      "aliases": [
+        "Hari"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 10",
+      "status": "Mort",
+      "role": "Joueur allié d'un chef de colonie",
+      "technique": "Aucune technique montrée",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chojuro-zenin",
+      "name": "Chojuro Zenin",
+      "aliases": [
+        "Chojuro"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Classe 1 spéciale",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 4",
+      "status": "Mort",
+      "role": "Membre des Flamboyants d'un grand clan",
+      "technique": "Technique inconnue, tuée avant de la montrer",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "choso",
+      "name": "Choso",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Fœtus maudit",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Classe S",
+      "age": 150,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 24",
+      "status": "Vivant",
+      "role": "Aîné de neuf frères nés d'un objet maudit",
+      "technique": "Manipulation des Hématies : son sang devient une arme",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "dagon",
+      "name": "Dagon",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Fléau",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Mort",
+      "role": "Fléau à tête de poulpe né de la peur de la mer",
+      "technique": "Marées de la catastrophe : nuée de shikigami marins",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 15"
+        }
+      ]
+    },
+    {
+      "id": "dhruv-lakdawalla",
+      "name": "Dhruv Lakdawalla",
+      "aliases": [
+        "Dhruv"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 11",
+      "status": "Mort",
+      "role": "Joueur réincarné ancien de plus de 2000 ans",
+      "technique": "Shikigami qui tracent des frontières sur le sol",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 12"
+        }
+      ]
+    },
+    {
+      "id": "eso",
+      "name": "Eso",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Fœtus maudit",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Classe S",
+      "age": 150,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 23",
+      "status": "Mort",
+      "role": "Frère au dos couvert d'un visage, qui cache sa laideur",
+      "technique": "Putréfaction : sang qui ronge comme un poison",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "fujinuma",
+      "name": "Fujinuma",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Lycéenne qui a survécu à une visite nocturne sur un pont maudit",
+      "technique": "Aucune",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "fumi",
+      "name": "Fumi",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": 15,
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 19",
+      "status": "Vivant",
+      "role": "Amie d'enfance d'une élève restée au village",
+      "technique": "Aucune",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "fumihiko-takaba",
+      "name": "Fumihiko Takaba",
+      "aliases": [
+        "Takaba"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Humoriste",
+      "grade": "Aucun",
+      "age": 35,
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 3",
+      "status": "Vivant",
+      "role": "Humoriste raté qui rend réel tout ce qu'il trouve drôle",
+      "technique": "Comedian : ce qui le fait rire devient réalité",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "furudate",
+      "name": "Furudate",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 1",
+      "status": "Vivant",
+      "role": "Serviteur d'un grand clan qui annonce le testament du chef",
+      "technique": "Aucune",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "haba",
+      "name": "Haba",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 7",
+      "status": "Mort",
+      "role": "Joueur aux cheveux qui tournent comme un hélicoptère",
+      "technique": "Cheveux-hélicoptère",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hajime-kashimo",
+      "name": "Hajime Kashimo",
+      "aliases": [
+        "Kashimo",
+        "Dieu de la Foudre"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 6",
+      "status": "Vivant",
+      "role": "Exorciste d'il y a 400 ans qui cherche un adversaire à sa taille",
+      "technique": "Énergie occulte électrique, Ambre Chimérique",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hana-kurusu",
+      "name": "Hana Kurusu",
+      "aliases": [
+        "Angel",
+        "Ange"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 3",
+      "status": "Vivant",
+      "role": "Joueuse qui abrite un ange chasseur de techniques",
+      "technique": "Échelle de Jacob : annule toutes les techniques",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hanami",
+      "name": "Hanami",
+      "aliases": [],
+      "gender": "Inconnu",
+      "species": "Fléau",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Mort",
+      "role": "Fléau né de la peur de la forêt, aux yeux de branches",
+      "technique": "Plantes de la catastrophe : racines et graines qui aspirent l'énergie",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 9"
+        }
+      ]
+    },
+    {
+      "id": "hanyu",
+      "name": "Hanyu",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 7",
+      "status": "Vivant",
+      "role": "Joueuse aux cheveux en forme d'avion",
+      "technique": "Cheveux-avion",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "haruta-shigemo",
+      "name": "Haruta Shigemo",
+      "aliases": [
+        "Shigemo"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 20",
+      "status": "Mort",
+      "role": "Exorciste renégat qui stocke des miracles",
+      "technique": "Stocke des « miracles » pour survivre",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 17"
+        }
+      ]
+    },
+    {
+      "id": "hiromi-higuruma",
+      "name": "Hiromi Higuruma",
+      "aliases": [
+        "Higuruma"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Avocat",
+      "grade": "Aucun",
+      "age": 36,
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 2",
+      "status": "Vivant",
+      "role": "Avocat désabusé devenu joueur d'un jeu mortel",
+      "technique": "Extension « Sentence Fatale » : un procès dans son territoire",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "iori-hazenoki",
+      "name": "Iori Hazenoki",
+      "aliases": [
+        "Hazenoki"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 10",
+      "status": "Vivant",
+      "role": "Joueur réincarné qui fait exploser ses crachats",
+      "technique": "Explosions de salive et de cheveux",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jin-itadori",
+      "name": "Jin Itadori",
+      "aliases": [
+        "Jin"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 2",
+      "status": "Vivant",
+      "role": "Père du héros, vu dans un souvenir",
+      "technique": "Aucune",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jinichi-zenin",
+      "name": "Jinichi Zenin",
+      "aliases": [
+        "Jinichi"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Classe 1 spéciale",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 1",
+      "status": "Mort",
+      "role": "Aîné costaud d'un grand clan, oncle de deux jumelles",
+      "technique": "Mains géantes d'énergie qui écrasent",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 4"
+        }
+      ]
+    },
+    {
+      "id": "jiro-awasaka",
+      "name": "Jiro Awasaka",
+      "aliases": [
+        "Awasaka"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": 61,
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 10",
+      "status": "Vivant",
+      "role": "Exorciste renégat qui inverse la force des attaques",
+      "technique": "Inversion : les coups faibles font mal",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jogo",
+      "name": "Jogo",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Fléau",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Mort",
+      "role": "Fléau à tête de volcan né de la peur de la terre",
+      "technique": "Flammes de la catastrophe, extension « Cercueil de la Montagne de Fer »",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 16"
+        }
+      ]
+    },
+    {
+      "id": "junpei-yoshino",
+      "name": "Junpei Yoshino",
+      "aliases": [
+        "Junpei"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": 17,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 8",
+      "status": "Mort",
+      "role": "Lycéen harcelé manipulé par un fléau",
+      "technique": "Méduse shikigami au poison",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 12"
+        }
+      ]
+    },
+    {
+      "id": "juzo-kumiya",
+      "name": "Juzo Kumiya",
+      "aliases": [
+        "Juzo"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 18",
+      "status": "Vivant",
+      "role": "Exorciste renégat qui attaque pendant le tournoi",
+      "technique": "Aucune technique montrée",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kaori-itadori",
+      "name": "Kaori Itadori",
+      "aliases": [
+        "Kaori"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 2",
+      "status": "Mort",
+      "role": "Mère du héros, vue dans un souvenir avec une cicatrice au front",
+      "technique": "Aucune",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kasumi-miwa",
+      "name": "Kasumi Miwa",
+      "aliases": [
+        "Miwa",
+        "Kasumi"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Élève exorciste",
+      "grade": "Classe 3",
+      "age": 17,
+      "size": "~170",
+      "firstAppearance": "Saison 1, ép. 8",
+      "status": "Vivant",
+      "role": "Élève de Kyoto fauchée, fan du plus fort",
+      "technique": "Aucune technique : style Nouvelle Ombre, dégainage rapide",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kechizu",
+      "name": "Kechizu",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Fœtus maudit",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Classe S",
+      "age": 150,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Petit frère difforme qui crache du sang empoisonné",
+      "technique": "Putréfaction : sang qui ronge comme un poison",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, ép. 23"
+        }
+      ]
+    },
+    {
+      "id": "keita-oe",
+      "name": "Keita Oe",
+      "aliases": [
+        "Oe"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 8",
+      "status": "Vivant",
+      "role": "Accusé défendu par un avocat qui a perdu foi en la justice",
+      "technique": "Aucune",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kenjaku",
+      "name": "Kenjaku",
+      "aliases": [
+        "Pseudo-Geto"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "Alliance de Kenjaku",
+        "Clan Kamo"
+      ],
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Vivant",
+      "role": "Cerveau millénaire qui change de corps",
+      "technique": "Vole le corps des morts et utilise leurs techniques",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kento-nanami",
+      "name": "Kento Nanami",
+      "aliases": [
+        "Nanami",
+        "Kento",
+        "Nanamin"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Exorciste",
+      "grade": "Classe 1",
+      "age": 27,
+      "size": 184,
+      "firstAppearance": "Saison 1, ép. 8",
+      "status": "Mort",
+      "role": "Ancien employé de bureau qui déteste les heures supplémentaires",
+      "technique": "Division par Dix : point faible au ratio 7:3",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 18"
+        }
+      ]
+    },
+    {
+      "id": "kinji-hakari",
+      "name": "Kinji Hakari",
+      "aliases": [
+        "Hakari"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Élève suspendu qui organise des combats clandestins",
+      "technique": "Technique liée aux jeux d'argent (pachinko)",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kirara-hoshi",
+      "name": "Kirara Hoshi",
+      "aliases": [
+        "Kirara"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 5",
+      "status": "Vivant",
+      "role": "Élève suspendu(e) qui fait équipe avec un parieur",
+      "technique": "Love Rendez-vous : constellations qui attirent et repoussent",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kiyotaka-ijichi",
+      "name": "Kiyotaka Ijichi",
+      "aliases": [
+        "Ijichi"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Assistant",
+      "grade": "Aucun",
+      "age": 26,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 3",
+      "status": "Vivant",
+      "role": "Assistant à lunettes qui conduit les élèves et pose les voiles",
+      "technique": "Pose des voiles (rideaux) autour des missions",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ko-guy",
+      "name": "Ko-Guy",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Fléau",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Fléau",
+      "grade": "Classe 2",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 8",
+      "status": "Mort",
+      "role": "Fléau à cornes au service d'un fléau supérieur",
+      "technique": "Aucune technique montrée",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kokichi-muta",
+      "name": "Kokichi Muta",
+      "aliases": [
+        "Mechamaru",
+        "Ultra Mechamaru"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Élève exorciste",
+      "grade": "Semi-classe 1",
+      "age": 17,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 14",
+      "status": "Mort",
+      "role": "Élève au corps fragile qui se bat avec un robot",
+      "technique": "Manipulation de marionnettes à distance (Mechamaru)",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 7"
+        }
+      ]
+    },
+    {
+      "id": "kokun",
+      "name": "Kokun",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Q",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 1",
+      "status": "Vivant",
+      "role": "Exorciste renégat d'un groupe terroriste, utilise une pierre de feu",
+      "technique": "Aucune technique montrée",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kurourushi",
+      "name": "Kurourushi",
+      "aliases": [],
+      "gender": "Inconnu",
+      "species": "Fléau",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 11",
+      "status": "Mort",
+      "role": "Fléau insecte qui fait naître des cafards",
+      "technique": "Nuée d'insectes et absorption des techniques",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 12"
+        }
+      ]
+    },
+    {
+      "id": "larue",
+      "name": "Larue",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "~28",
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Vivant",
+      "role": "Membre d'une secte au manteau de fourrure",
+      "technique": "Technique qui fait déborder le cœur de l'adversaire",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mahito",
+      "name": "Mahito",
+      "aliases": [
+        "Le Rapiécé"
+      ],
+      "gender": "Homme",
+      "species": "Fléau",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "~180",
+      "firstAppearance": "Saison 1, ép. 7",
+      "status": "Mort",
+      "role": "Fléau né de la haine des humains les uns envers les autres",
+      "technique": "Altération Absolue : remodèle les âmes et les corps",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 23"
+        }
+      ]
+    },
+    {
+      "id": "mai-zenin",
+      "name": "Mai Zenin",
+      "aliases": [
+        "Mai"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "École d'exorcisme de Kyoto",
+        "Clan Zenin"
+      ],
+      "occupation": "Élève exorciste",
+      "grade": "Classe 3",
+      "age": 16,
+      "size": 170,
+      "firstAppearance": "Saison 1, ép. 8",
+      "status": "Mort",
+      "role": "Jumelle qui en veut à sa sœur d'avoir quitté le clan",
+      "technique": "Construction : crée de la matière (une balle par jour)",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 4"
+        }
+      ]
+    },
+    {
+      "id": "maki-zenin",
+      "name": "Maki Zenin",
+      "aliases": [
+        "Maki",
+        "Zen'in Maki"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": [
+        "École d'exorcisme de Tokyo",
+        "Clan Zenin"
+      ],
+      "occupation": "Élève exorciste",
+      "grade": "Classe 4",
+      "age": 16,
+      "size": 170,
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Vivant",
+      "role": "Élève à lunettes née sans énergie occulte, experte en armes",
+      "technique": "Aucune technique : armes maudites et force physique",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "manami-suda",
+      "name": "Manami Suda",
+      "aliases": [
+        "Suda"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Vivant",
+      "role": "Membre d'une secte en tenue de soirée",
+      "technique": "Aucune technique montrée",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "masamichi-yaga",
+      "name": "Masamichi Yaga",
+      "aliases": [
+        "Yaga"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Directeur",
+      "grade": "Classe 1",
+      "age": 47,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 2",
+      "status": "Mort",
+      "role": "Directeur bourru qui fabrique des poupées vivantes",
+      "technique": "Marionnettiste Occulte : crée des cadavres maudits",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 5"
+        }
+      ]
+    },
+    {
+      "id": "megumi-fushiguro",
+      "name": "Megumi Fushiguro",
+      "aliases": [
+        "Megumi",
+        "Fushiguro"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "École d'exorcisme de Tokyo",
+        "Clan Zenin"
+      ],
+      "occupation": "Élève exorciste",
+      "grade": "Classe 2",
+      "age": 16,
+      "size": 175,
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Élève calme qui a sauvé le héros de l'exécution",
+      "technique": "Technique des Dix Ombres : invoque des shikigami avec les ombres de ses mains",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "mei-mei",
+      "name": "Mei Mei",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Exorciste",
+      "grade": "Classe 1",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 17",
+      "status": "Vivant",
+      "role": "Exorciste mercenaire qui ne pense qu'à l'argent",
+      "technique": "Manipulation des Corbeaux et hache de combat",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "miguel-oduol",
+      "name": "Miguel Oduol",
+      "aliases": [
+        "Miguel"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Vivant",
+      "role": "Combattant venu d'Afrique, garde du corps d'un chef de secte",
+      "technique": "Corde tissée capable d'annuler les techniques",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mimiko-hasaba",
+      "name": "Mimiko Hasaba",
+      "aliases": [
+        "Mimiko"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": 15,
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Mort",
+      "role": "Jumelle sauvée d'un village, aux cheveux noirs et poupée",
+      "technique": "Technique à la corde (poupée)",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 15"
+        }
+      ]
+    },
+    {
+      "id": "misato-kuroi",
+      "name": "Misato Kuroi",
+      "aliases": [
+        "Kuroi"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 1",
+      "status": "Vivant",
+      "role": "Servante dévouée d'une collégienne à protéger",
+      "technique": "Aucune",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "momo-nishimiya",
+      "name": "Momo Nishimiya",
+      "aliases": [
+        "Momo",
+        "Nishimiya"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Élève exorciste",
+      "grade": "Semi-classe 2",
+      "age": 18,
+      "size": 150,
+      "firstAppearance": "Saison 1, ép. 14",
+      "status": "Vivant",
+      "role": "Petite élève de Kyoto qui vole sur un balai",
+      "technique": "Objets Hantés : vole sur un balai, bourrasques",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nagi-yoshino",
+      "name": "Nagi Yoshino",
+      "aliases": [
+        "Nagi"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 11",
+      "status": "Mort",
+      "role": "Mère célibataire joyeuse d'un lycéen harcelé",
+      "technique": "Aucune",
+      "arc": "Petit Poisson et Retour de Bâton",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nanako-hasaba",
+      "name": "Nanako Hasaba",
+      "aliases": [
+        "Nanako"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": 15,
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Mort",
+      "role": "Jumelle sauvée d'un village, blonde avec un téléphone",
+      "technique": "Technique liée à son téléphone",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 15"
+        }
+      ]
+    },
+    {
+      "id": "naobito-zenin",
+      "name": "Naobito Zenin",
+      "aliases": [
+        "Naobito"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Classe 1 spéciale",
+      "age": 71,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 17",
+      "status": "Mort",
+      "role": "Vieux chef de clan alcoolique, l'exorciste le plus rapide",
+      "technique": "Technique de Projection : 24 images par seconde",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 1"
+        }
+      ]
+    },
+    {
+      "id": "naoya-zenin",
+      "name": "Naoya Zenin",
+      "aliases": [
+        "Naoya"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Classe 1 spéciale",
+      "age": 28,
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 1",
+      "status": "Mort",
+      "role": "Héritier arrogant d'un grand clan, méprise les femmes",
+      "technique": "Technique de Projection : 24 images par seconde",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 4"
+        }
+      ]
+    },
+    {
+      "id": "niji-ebina",
+      "name": "Niji Ebina",
+      "aliases": [
+        "Ebina"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 10",
+      "status": "Mort",
+      "role": "Exorciste renégat qui se battait contre une mercenaire",
+      "technique": "Aucune technique montrée",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 12"
+        }
+      ]
+    },
+    {
+      "id": "nobara-kugisaki",
+      "name": "Nobara Kugisaki",
+      "aliases": [
+        "Nobara",
+        "Kugisaki"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Classe 3",
+      "age": 16,
+      "size": 160,
+      "firstAppearance": "Saison 1, ép. 2",
+      "status": "Vivant",
+      "role": "Élève venue de la campagne, fière et sans peur",
+      "technique": "Technique Vaudou : marteau, clous et poupée de paille",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "nobuaki-zenin",
+      "name": "Nobuaki Zenin",
+      "aliases": [
+        "Nobuaki"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 4",
+      "status": "Mort",
+      "role": "Capitaine de l'unité Kukuru d'un grand clan",
+      "technique": "Aucune technique : armes",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "nobuko-takada",
+      "name": "Nobuko Takada",
+      "aliases": [
+        "Takada-chan"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Idole",
+      "grade": "Aucun",
+      "age": "?",
+      "size": 180,
+      "firstAppearance": "Saison 1, ép. 8",
+      "status": "Vivant",
+      "role": "Idole très grande dont un colosse est fan",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "noritoshi-kamo",
+      "name": "Noritoshi Kamo",
+      "aliases": [
+        "Kamo"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "École d'exorcisme de Kyoto",
+        "Clan Kamo"
+      ],
+      "occupation": "Élève exorciste",
+      "grade": "Semi-classe 1",
+      "age": 18,
+      "size": "~175",
+      "firstAppearance": "Saison 1, ép. 14",
+      "status": "Vivant",
+      "role": "Héritier d'un grand clan, élève à l'arc",
+      "technique": "Manipulation des Hématies : flèches de sang",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "noritoshi-kamo-ancetre",
+      "name": "Noritoshi Kamo (ancêtre)",
+      "aliases": [
+        "Le pire exorciste de l'histoire"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Kamo",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 24",
+      "status": "Vivant",
+      "role": "Exorciste de l'ère Meiji connu comme le pire de l'histoire",
+      "technique": "Expériences sur des fœtus maudits",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ogami",
+      "name": "Ogami",
+      "aliases": [
+        "Mamie Ogami"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": 87,
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 10",
+      "status": "Mort",
+      "role": "Vieille exorciste renégate qui ramène un mort dans le corps de son petit-fils",
+      "technique": "Séance : fait renaître un mort dans un corps",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 12"
+        }
+      ]
+    },
+    {
+      "id": "ogi-zenin",
+      "name": "Ogi Zenin",
+      "aliases": [
+        "Ogi"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Classe 1 spéciale",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 1",
+      "status": "Mort",
+      "role": "Père de deux jumelles qui les considère comme des ratées",
+      "technique": "Bravoure Impérieuse : lame enflammée",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 4"
+        }
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Cadavre maudit",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Semi-classe 2",
+      "age": "?",
+      "size": "~190",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Vivant",
+      "role": "Élève qui ressemble à un panda et n'est pas un panda",
+      "technique": "Trois noyaux : change de mode (Gorille…)",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "ogami-petit-fils",
+      "name": "Petit-fils d'Ogami",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Alliance de Kenjaku",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 10",
+      "status": "Mort",
+      "role": "Petit-fils dont le corps sert de réceptacle à un mort",
+      "technique": "Aucune",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 16"
+        }
+      ]
+    },
+    {
+      "id": "ranta-zenin",
+      "name": "Ranta Zenin",
+      "aliases": [
+        "Ranta"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Exorciste",
+      "grade": "Classe 1 spéciale",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 4",
+      "status": "Mort",
+      "role": "Membre des Flamboyants aux yeux qui paralysent",
+      "technique": "Immobilise ceux qu'il regarde",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "reggie-star",
+      "name": "Reggie Star",
+      "aliases": [
+        "Reggie"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 8",
+      "status": "Mort",
+      "role": "Joueur réincarné qui règne sur une colonie",
+      "technique": "Rematérialise ce qu'indiquent des reçus",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, ép. 11"
+        }
+      ]
+    },
+    {
+      "id": "remi",
+      "name": "Remi",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 7",
+      "status": "Vivant",
+      "role": "Joueuse qui piège ceux qui lui font confiance",
+      "technique": "Aucune technique montrée",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rika-orimoto",
+      "name": "Rika Orimoto",
+      "aliases": [
+        "Rika",
+        "Reine des Fléaux"
+      ],
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Fléau"
+      ],
+      "affiliation": "Aucune",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": 11,
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Mort",
+      "role": "Amie d'enfance morte, devenue un fléau qui protège celui qu'elle aime",
+      "technique": "Énergie occulte presque illimitée",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "riko-amanai",
+      "name": "Riko Amanai",
+      "aliases": [
+        "Plasma stellaire"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": 14,
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 1",
+      "status": "Mort",
+      "role": "Collégienne destinée à fusionner avec un être immortel",
+      "technique": "Aucune",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 4"
+        }
+      ]
+    },
+    {
+      "id": "rin-amai",
+      "name": "Rin Amai",
+      "aliases": [
+        "Amai"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 7",
+      "status": "Vivant",
+      "role": "Joueur lycéen qui aide les exorcistes dans une colonie",
+      "technique": "Technique inconnue",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ryu-ishigori",
+      "name": "Ryu Ishigori",
+      "aliases": [
+        "Ryu"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 11",
+      "status": "Vivant",
+      "role": "Joueur réincarné à la coiffure banane qui cherche le combat",
+      "technique": "Projection d'Énergie Occulte : rayon géant",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "saori",
+      "name": "Saori",
+      "aliases": [],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 3",
+      "status": "Vivant",
+      "role": "Amie d'enfance d'une élève, rejetée par son village",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "satoru-gojo",
+      "name": "Satoru Gojo",
+      "aliases": [
+        "Gojo",
+        "Satoru",
+        "Le Plus Fort"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "École d'exorcisme de Tokyo",
+        "Clan Gojo"
+      ],
+      "occupation": "Professeur",
+      "grade": "Classe S",
+      "age": 28,
+      "size": "~190",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Professeur aux yeux bandés, considéré comme le plus fort",
+      "technique": "Pouvoir de l'Infini et Six Yeux : Bleu, Rouge, Violet",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "setsuko-sasaki",
+      "name": "Setsuko Sasaki",
+      "aliases": [
+        "Sasaki"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Présidente du club de spiritisme d'un lycée",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shigeru-sonoda",
+      "name": "Shigeru Sonoda",
+      "aliases": [
+        "Sonoda"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Culte Astral",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 4",
+      "status": "Vivant",
+      "role": "Chef d'une secte qui veut empêcher une fusion sacrée",
+      "technique": "Aucune",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "shiu-kong",
+      "name": "Shiu Kong",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Intermédiaire",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 1",
+      "status": "Vivant",
+      "role": "Intermédiaire qui négocie les contrats d'un tueur",
+      "technique": "Aucune",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shoko-ieiri",
+      "name": "Shoko Ieiri",
+      "aliases": [
+        "Shoko",
+        "Ieiri"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Médecin",
+      "grade": "Aucun",
+      "age": 28,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 2",
+      "status": "Vivant",
+      "role": "Médecin de l'école, ancienne camarade du plus fort",
+      "technique": "Technique inversée : soigne les blessures des autres",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "shota-ito",
+      "name": "Shota Ito",
+      "aliases": [
+        "Ito"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 10",
+      "status": "Vivant",
+      "role": "Lycéen qui harcèle un camarade",
+      "technique": "Aucune",
+      "arc": "Petit Poisson et Retour de Bâton",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sotomura",
+      "name": "Sotomura",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 9",
+      "status": "Vivant",
+      "role": "Professeur de lycée qui défend un élève absent",
+      "technique": "Aucune",
+      "arc": "Petit Poisson et Retour de Bâton",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "suguru-geto",
+      "name": "Suguru Geto",
+      "aliases": [
+        "Geto",
+        "Suguru"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Classe S",
+      "age": 27,
+      "size": "~180",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Mort",
+      "role": "Ancien meilleur ami du plus fort, devenu chef de secte",
+      "technique": "Manipulation des Esprits : absorbe et contrôle les fléaux",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sukuna",
+      "name": "Sukuna",
+      "aliases": [
+        "Ryomen Sukuna",
+        "Roi des fléaux"
+      ],
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Aucune",
+      "occupation": "Fléau",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Roi des fléaux dont les doigts sont des objets maudits",
+      "technique": "Coupure et Démantèlement, extension « Sanctuaire Malveillant »",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "tadashi-okazaki",
+      "name": "Tadashi Okazaki",
+      "aliases": [
+        "Okazaki"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": 17,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 3",
+      "status": "Mort",
+      "role": "Jeune détenu tué par un fléau dans un centre de détention",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "taichi-kanada",
+      "name": "Taichi Kanada",
+      "aliases": [
+        "Kanada"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": 34,
+      "size": 175,
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Mort",
+      "role": "Victime d'un pont maudit près d'un collège",
+      "technique": "Aucune",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takagi",
+      "name": "Takagi",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Prof de sport qui veut recruter le héros en athlétisme",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takako-uro",
+      "name": "Takako Uro",
+      "aliases": [
+        "Uro"
+      ],
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Jeu d'extermination",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 11",
+      "status": "Vivant",
+      "role": "Joueuse réincarnée, ancienne chef d'assassins",
+      "technique": "Manipule le ciel comme une surface",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "takeda",
+      "name": "Takeda",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 22",
+      "status": "Vivant",
+      "role": "Employé d'un collège qui renseigne les exorcistes",
+      "technique": "Aucune",
+      "arc": "Instinct Grégaire",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takeru",
+      "name": "Takeru",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Cadavre maudit",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 3, ép. 5",
+      "status": "Vivant",
+      "role": "Petite poupée vivante créée à partir d'un neveu disparu",
+      "technique": "Aucune",
+      "arc": "Traque Meurtrière",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "takeshi-iguchi",
+      "name": "Takeshi Iguchi",
+      "aliases": [
+        "Iguchi"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Membre du club de spiritisme d'un lycée",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "takuma-ino",
+      "name": "Takuma Ino",
+      "aliases": [
+        "Ino"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Exorciste",
+      "grade": "Classe 2",
+      "age": 20,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 12",
+      "status": "Vivant",
+      "role": "Jeune exorciste qui admire son aîné en costume",
+      "technique": "Talismans des Quatre Bêtes sacrées : invoque des esprits avec un masque",
+      "arc": "Petit Poisson et Retour de Bâton",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tengen",
+      "name": "Tengen",
+      "aliases": [],
+      "gender": "Inconnu",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 18",
+      "status": "Vivant",
+      "role": "Être immortel qui entretient les barrières du Japon",
+      "technique": "Barrières et voiles, immortalité",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "toge-inumaki",
+      "name": "Toge Inumaki",
+      "aliases": [
+        "Toge",
+        "Inumaki"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": [
+        "École d'exorcisme de Tokyo",
+        "Clan Inumaki"
+      ],
+      "occupation": "Élève exorciste",
+      "grade": "Semi-classe 1",
+      "age": 17,
+      "size": "~170",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Vivant",
+      "role": "Élève qui ne parle qu'avec des ingrédients d'onigiri",
+      "technique": "Incantation : ses paroles deviennent des ordres",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "toji-fushiguro",
+      "name": "Toji Fushiguro",
+      "aliases": [
+        "Toji",
+        "Toji Zenin",
+        "Tueur d'exorcistes"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Clan Zenin",
+      "occupation": "Tueur à gages",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 1",
+      "status": "Mort",
+      "role": "Tueur d'exorcistes né sans énergie occulte",
+      "technique": "Contrainte céleste : force surhumaine et armes maudites",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Très facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 4"
+        }
+      ]
+    },
+    {
+      "id": "toshihisa-negi",
+      "name": "Toshihisa Negi",
+      "aliases": [
+        "Negi"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Faction de Geto",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Film Jujutsu Kaisen 0",
+      "status": "Vivant",
+      "role": "Membre d'une secte au crâne rasé",
+      "technique": "Aucune technique montrée",
+      "arc": "Jujutsu Kaisen 0",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tsumiki-fushiguro",
+      "name": "Tsumiki Fushiguro",
+      "aliases": [
+        "Tsumiki"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 5",
+      "status": "Vivant",
+      "role": "Grande sœur adoptive gentille, plongée dans le coma par une malédiction",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ui-ui",
+      "name": "Ui Ui",
+      "aliases": [],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Exorciste",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 8",
+      "status": "Vivant",
+      "role": "Petit frère dévoué d'une exorciste mercenaire",
+      "technique": "Téléportation",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "uraume",
+      "name": "Uraume",
+      "aliases": [
+        "Étoile de l'Hiver"
+      ],
+      "gender": "Inconnu",
+      "species": [
+        "Humain",
+        "Réincarné"
+      ],
+      "affiliation": "Aucune",
+      "occupation": "Exorciste renégat",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 21",
+      "status": "Vivant",
+      "role": "Fidèle serviteur d'un roi des fléaux depuis mille ans",
+      "technique": "Technique de Glace",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "utahime-iori",
+      "name": "Utahime Iori",
+      "aliases": [
+        "Utahime"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Professeur",
+      "grade": "Semi-classe 1",
+      "age": 31,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 14",
+      "status": "Vivant",
+      "role": "Professeure à la cicatrice, souvent taquinée par le plus fort",
+      "technique": "Zone Interdite Individuelle : renforce ses alliés en chantant",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "wasuke-itadori",
+      "name": "Wasuke Itadori",
+      "aliases": [
+        "Wasuke"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Mort",
+      "role": "Grand-père bougon qui laisse une dernière volonté",
+      "technique": "Aucune",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yoshinobu-gakuganji",
+      "name": "Yoshinobu Gakuganji",
+      "aliases": [
+        "Gakuganji"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Kyoto",
+      "occupation": "Directeur",
+      "grade": "Aucun",
+      "age": 76,
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 2",
+      "status": "Vivant",
+      "role": "Vieux directeur conservateur qui veut éliminer le réceptacle",
+      "technique": "Joue de la guitare électrique pour lancer des ondes d'énergie",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yu-haibara",
+      "name": "Yu Haibara",
+      "aliases": [
+        "Haibara"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Aucun",
+      "age": 17,
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 3",
+      "status": "Mort",
+      "role": "Élève joyeux, camarade de promo de l'homme en costume",
+      "technique": "Aucune technique montrée",
+      "arc": "Trésor Caché / Mort Prématurée",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, ép. 5"
+        }
+      ]
+    },
+    {
+      "id": "yuji-itadori",
+      "name": "Yuji Itadori",
+      "aliases": [
+        "Yuji",
+        "Itadori",
+        "Réceptacle de Sukuna"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Aucun",
+      "age": 15,
+      "size": 173,
+      "firstAppearance": "Saison 1, ép. 1",
+      "status": "Vivant",
+      "role": "Lycéen très sportif devenu le réceptacle d'un roi des fléaux",
+      "technique": "Force surhumaine, Divergent Fist et Black Flash",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "yuki-tsukumo",
+      "name": "Yuki Tsukumo",
+      "aliases": [
+        "Yuki",
+        "Tsukumo"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Exorciste",
+      "grade": "Classe S",
+      "age": "?",
+      "size": "?",
+      "firstAppearance": "Saison 1, ép. 20",
+      "status": "Vivant",
+      "role": "Exorciste de classe S qui voyage et demande le genre de chacun",
+      "technique": "Bom-ba-ye, la Colère de l'Étoile : donne une masse virtuelle",
+      "arc": "Tournoi d'échange avec Kyoto",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "yuko-ozawa",
+      "name": "Yuko Ozawa",
+      "aliases": [
+        "Ozawa"
+      ],
+      "gender": "Femme",
+      "species": "Humain",
+      "affiliation": "Aucune",
+      "occupation": "Civil",
+      "grade": "Aucun",
+      "age": 15,
+      "size": "?",
+      "firstAppearance": "Saison 2, ép. 6",
+      "status": "Vivant",
+      "role": "Ancienne camarade de collège du héros, amoureuse de lui",
+      "technique": "Aucune",
+      "arc": "Drame de Shibuya",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "yuta-okkotsu",
+      "name": "Yuta Okkotsu",
+      "aliases": [
+        "Yuta",
+        "Okkotsu"
+      ],
+      "gender": "Homme",
+      "species": "Humain",
+      "affiliation": "École d'exorcisme de Tokyo",
+      "occupation": "Élève exorciste",
+      "grade": "Classe S",
+      "age": 17,
+      "size": "~180",
+      "firstAppearance": "Saison 1, ép. 6",
+      "status": "Vivant",
+      "role": "Élève hanté par son amie d'enfance devenue un fléau",
+      "technique": "Rika et copie des techniques des autres",
+      "arc": "Naissance de la Matrice",
+      "difficulty": "Très facile"
+    }
+  ]
+}
