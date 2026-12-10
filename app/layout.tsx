@@ -10,6 +10,7 @@ import {
   Chakra_Petch,
   IM_Fell_English_SC,
   Inter,
+  Kanit,
   Luckiest_Guy,
   Marcellus,
   Dela_Gothic_One,
@@ -74,8 +75,10 @@ const uRivals = localFont({ src: "../public/universes/marvel-rivals/font.ttf", v
 const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", variable: "--font-u-dbd", display: "swap" });
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
+const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
+
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, baskerville,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, baskerville, kanit,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
