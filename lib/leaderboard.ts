@@ -318,7 +318,7 @@ export async function getDailyLeaderboard(universeId: string, day: string): Prom
 export interface AggregateRankingRow {
   rank: number;
   pseudo: string;
-  /** Défis réussis (classement d'un univers) ou univers réussis (classement général). */
+  /** Défis du jour réussis dans l'univers. */
   count: number;
   attempts: number;
   durationMs: number;
@@ -342,21 +342,29 @@ export async function getUniverseRanking(universeId: string, day: string, modes:
   }));
 }
 
+export interface GeneralResultRow {
+  rank: number;
+  pseudo: string;
+  universeId: string;
+  attempts: number;
+  durationMs: number;
+}
+
 /**
  * Classement général d'un mode (Personnages par défaut), tous univers confondus, pour un jour :
- * univers réussis (le plus haut d'abord), puis essais au total, puis temps total.
+ * chaque résultat (joueur × univers) est une ligne, classée par essais puis par temps.
  */
-export async function getGeneralRanking(day: string, mode = "dle"): Promise<AggregateRankingRow[]> {
-  const rows = await rpc<{ rank: number; pseudo: string; universes: number; attempts: number; duration_ms: number }[]>(
-    "get_general_daily_ranking",
+export async function getGeneralResults(day: string, mode = "dle"): Promise<GeneralResultRow[]> {
+  const rows = await rpc<{ rank: number; pseudo: string; universe_id: string; attempts: number; duration_ms: number }[]>(
+    "get_general_daily_results",
     { p_day: day, p_mode: mode }
   );
   return rows.map((r) => ({
     rank: Number(r.rank),
     pseudo: r.pseudo,
-    count: r.universes,
+    universeId: r.universe_id,
     attempts: r.attempts,
-    durationMs: Number(r.duration_ms),
+    durationMs: r.duration_ms,
   }));
 }
 

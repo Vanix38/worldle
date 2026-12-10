@@ -86,7 +86,7 @@ export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPage
 
         <GameModeSwitch modes={modes} className="-mt-3 mb-5" />
 
-        <LogoQuizBoard pack={pack} logoId={logoId} modes={modes} />
+        <LogoQuizBoard key={logoId} pack={pack} logoId={logoId} modes={modes} />
       </div>
     </div>
   );

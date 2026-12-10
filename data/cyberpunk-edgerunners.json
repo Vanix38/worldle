@@ -1,0 +1,1065 @@
+{
+  "id": "cyberpunk-edgerunners",
+  "name": "Cyberpunk: Edgerunners",
+  "category": "anime",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Multivalue",
+      "columnWidth": "small",
+      "description": "Homme et/ou Femme (Inconnu pour les IA sans genre) (Male/Female wiki normalisés). Orange si au moins une valeur est commune. « Homme, Femme » pour les personnages au genre Dependent (ex. V)."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu (sans spoiler : « Mort » seulement à partir de l'épisode de la mort si tu as réglé ta progression)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Multivalue",
+      "description": "Rôle(s) Cyberpunk : Solo, Netrunner, Techie, Nomad, Medtech, Fixer, Corpo, Rockerboy… plus des classes non officielles (Gangster, IA). Orange si au moins un rôle est commun."
+    },
+    "cyberware": {
+      "header": "Cyberware",
+      "fonction": "Indice",
+      "description": "Indice 1 : cyberware notable (Sandevistan, Kiroshi, bras cybernétique, cyberdeck…). « Aucun » quand le wiki n'en cite pas.",
+      "hint": {
+        "prompt": "Cyberware",
+        "icon": "FaMicrochip",
+        "order": 1
+      }
+    },
+    "occupation": {
+      "header": "Occupation",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Occupation",
+        "icon": "FaBriefcase",
+        "order": 2
+      },
+      "description": "Indice 2 : occupation(s) du perso."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Affiliation(s) (gangs, corps, crews… ; « Civil » pour les civils sans faction). Orange si au moins une entrée est commune avec la cible."
+    },
+    "affiliationType": {
+      "header": "Type de faction",
+      "fonction": "Multivalue",
+      "description": "Type des affiliations : Gang, Corpo, Nomades, Mercenaires, Forces de l'ordre, Gouvernement & armée, Médias & musique, Civils. Orange si au moins un type est commun."
+    },
+    "district": {
+      "header": "Quartier",
+      "fonction": "Multivalue",
+      "description": "Quartier de Night City (Watson, Westbrook, City Center, Heywood, Santo Domingo, Pacifica, Dogtown), « Toute la ville » pour les persos sans territoire précis, « Hors de Night City » pour les autres. Orange si au moins une valeur est commune."
+    },
+    "work": {
+      "header": "Saison",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Saison 1",
+        "Saison 2"
+      ],
+      "description": "Saison où le perso apparaît pour la première fois."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Indice",
+      "order": {
+        "Saison 1": [
+          "Saison 1, épisode 1 : Let You Down",
+          "Saison 1, épisode 2 : Like A Boy",
+          "Saison 1, épisode 3 : Smooth Criminal",
+          "Saison 1, épisode 4 : Lucky You",
+          "Saison 1, épisode 5 : All Eyez On Me",
+          "Saison 1, épisode 6 : Girl on Fire",
+          "Saison 1, épisode 7 : Stronger",
+          "Saison 1, épisode 8 : Stay",
+          "Saison 1, épisode 9 : Humanity",
+          "Saison 1, épisode 10 : My Moon My Man"
+        ],
+        "Saison 2": [
+          "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+          "Saison 2, épisode 2 : Give Me Another Day",
+          "Saison 2, épisode 3 : 0+2=1",
+          "Saison 2, épisode 4 : Someone That I Used To Know",
+          "Saison 2, épisode 5 : Fades (Pass the Distance)",
+          "Saison 2, épisode 6 : Everything Hate",
+          "Saison 2, épisode 7 : To the Depths With You",
+          "Saison 2, épisode 8 : Serce",
+          "Saison 2, épisode 9 : Strictly Reserved For You",
+          "Saison 2, épisode 10 : Then Everyone Went Home"
+        ]
+      },
+      "description": "Indice 3 : épisode où le perso apparaît pour la première fois. Sert aussi au filtre « Qu'as-tu déjà vu ? » : le joueur coche les épisodes vus.",
+      "hint": {
+        "prompt": "1ʳᵉ apparition",
+        "icon": "FaMapMarkerAlt",
+        "order": 3
+      }
+    },
+    "importance": {
+      "header": "Importance",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Principal",
+        "Secondaire",
+        "Figurant"
+      ],
+      "description": "Place du personnage dans l’histoire : Principal (crew de David, Team King, grands méchants), Secondaire (rôle récurrent) ou Figurant."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Surnoms et autres noms (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "status": 0.563,
+    "role": 0.575,
+    "cyberware": 0.106,
+    "occupation": 0.435,
+    "affiliation": 0.685,
+    "affiliationType": 0.685,
+    "district": 0.197,
+    "work": 1,
+    "firstAppearance": 1,
+    "aliases": 0.233,
+    "importance": 1,
+    "difficulty": 1
+  },
+  "hintInterval": 5,
+  "characters": [
+    {
+      "id": "adam-smasher",
+      "name": "Adam Smasher",
+      "aliases": [
+        "NC boogeyman",
+        "Chrome-dome"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Solo",
+      "cyberware": "Corps intégral, Sandevistan, Berserk",
+      "occupation": "Chef de la sécurité, Mercenaire",
+      "affiliation": "NUSA Armed Forces, Arasaka",
+      "affiliationType": "Gouvernement & armée, Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 10 : My Moon My Man",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "aldo",
+      "name": "Aldo",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Techie",
+      "cyberware": "Bras cybernétique",
+      "occupation": "Technicien",
+      "affiliation": "Technicien",
+      "affiliationType": "Civils",
+      "district": "Santo Domingo",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 4 : Lucky You",
+      "difficulty": "Moyen",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "arthur-cormac",
+      "name": "Arthur Cormac",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "role": "Fixer",
+      "cyberware": "Armure sous-cutanée",
+      "occupation": "Intermédiaire",
+      "affiliation": "Fixer",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 8 : Stay",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "avida-yang",
+      "name": "Avida Yang",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Corpo, Rockerboy",
+      "cyberware": "Mains cybernétiques",
+      "occupation": "Chanteuse de jazz, Saxophoniste",
+      "affiliation": "Kang Tao",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "aliases": [
+        "Capri",
+        "Project Capricorn"
+      ],
+      "gender": "Femme",
+      "status": "Inconnu",
+      "role": "IA",
+      "cyberware": "Aucun",
+      "occupation": "Inconnu",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 2 : Give Me Another Day",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "aliases": [
+        "D."
+      ],
+      "gender": "Homme",
+      "status": "Inconnu",
+      "role": "Nomad, Netrunner",
+      "cyberware": "Cyberdeck",
+      "occupation": "Netrunner",
+      "affiliation": "Snake Nation",
+      "affiliationType": "Nomades",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "david-martinez",
+      "name": "David Martinez",
+      "aliases": [
+        "Dee",
+        "Davey",
+        "Sandevistan from Santo"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 10 : My Moon My Man"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Sandevistan, Cybersquelette, Lance-projectiles, Yeux cybernétiques, Neuroport",
+      "occupation": "Étudiant, Mercenaire",
+      "affiliation": "Arasaka, Crew de Maine",
+      "affiliationType": "Corpo, Mercenaires",
+      "district": "Santo Domingo",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 1 : Let You Down",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "doc",
+      "name": "Doc",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Medtech",
+      "cyberware": "Aucun",
+      "occupation": "Charcudoc",
+      "affiliation": "Charcudoc",
+      "affiliationType": "Civils",
+      "district": "Santo Domingo",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 2 : Like A Boy",
+      "difficulty": "Moyen",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "dorio-gunnarsdottir",
+      "name": "Dorio Gunnarsdóttir",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 6 : Girl on Fire"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Bras Gorilla, Jambes cybernétiques, Neuroport",
+      "occupation": "Mercenaire",
+      "affiliation": "Crew de Maine",
+      "affiliationType": "Mercenaires",
+      "district": "Watson",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 2 : Like A Boy",
+      "difficulty": "Facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "emily",
+      "name": "Emily",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Aucun",
+      "occupation": "Mercenaire",
+      "affiliation": "Team King",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Moyen",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "falco",
+      "name": "Falco",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Nomad",
+      "cyberware": "Bras cybernétique, Neuroport",
+      "occupation": "Chauffeur, Mercenaire",
+      "affiliation": "Crew de Maine",
+      "affiliationType": "Mercenaires",
+      "district": "Watson",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 3 : Smooth Criminal",
+      "difficulty": "Facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "faraday",
+      "name": "Faraday",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 10 : My Moon My Man"
+        }
+      ],
+      "role": "Corpo, Fixer",
+      "cyberware": "Yeux cybernétiques, Neuroport",
+      "occupation": "Intermédiaire",
+      "affiliation": "Militech, Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 3 : Smooth Criminal",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "gloria-martinez",
+      "name": "Gloria Martinez",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "role": "Medtech",
+      "cyberware": "Neuroport",
+      "occupation": "Ambulancière, Vendeuse d'implants au marché noir",
+      "affiliation": "REO Meatwagon",
+      "affiliationType": "Corpo",
+      "district": "Santo Domingo",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 1 : Let You Down",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "hank",
+      "name": "Hank",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Aucun",
+      "occupation": "Mercenaire",
+      "affiliation": "King's Crew",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 8 : Serce",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "hark",
+      "name": "Hark",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Netrunner",
+      "cyberware": "Cyberdeck",
+      "occupation": "Netrunner",
+      "affiliation": "Kang Tao",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 3 : 0+2=1",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "helio",
+      "name": "Helio",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Gangster",
+      "cyberware": "Yeux cybernétiques",
+      "occupation": "Gangster",
+      "affiliation": "Maelstrom",
+      "affiliationType": "Gang",
+      "district": "Watson",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 2 : Give Me Another Day",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "james-norris",
+      "name": "James Norris",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "role": "Solo",
+      "cyberware": "Lames Mantis, Lance-projectiles, Sandevistan, Yeux cybernétiques, Jambes cybernétiques, Armure sous-cutanée",
+      "occupation": "Lieutenant-colonel",
+      "affiliation": "NUSA Armed Forces",
+      "affiliationType": "Gouvernement & armée",
+      "district": "Toute la ville",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 1 : Let You Down",
+      "difficulty": "Facile",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "jessie",
+      "name": "Jessie",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Vivant",
+      "role": "Techie",
+      "cyberware": "Aucun",
+      "occupation": "Technicienne braindance",
+      "affiliation": "Sal Bigelow's Braindance Paradise",
+      "affiliationType": "Corpo",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "jimmy-kurosaki",
+      "name": "Jimmy Kurosaki",
+      "aliases": [
+        "JK"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "role": "Techie",
+      "cyberware": "Yeux cybernétiques, Bras cybernétique",
+      "occupation": "Technicien braindance",
+      "affiliation": "Technicien",
+      "affiliationType": "Civils",
+      "district": "Toute la ville",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 5 : All Eyez On Me",
+      "difficulty": "Moyen",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "julio",
+      "name": "Julio",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "role": "Solo",
+      "cyberware": "Bras cybernétique, Neuroport",
+      "occupation": "Mercenaire",
+      "affiliation": "Crew de Maine",
+      "affiliationType": "Mercenaires",
+      "district": "Watson",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 7 : Stronger",
+      "difficulty": "Facile",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "kate-miller",
+      "name": "Kate Miller",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Corpo",
+      "cyberware": "Yeux cybernétiques",
+      "occupation": "Agente de sécurité",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 8 : Stay",
+      "difficulty": "Facile",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "katsuo-tanaka",
+      "name": "Katsuo Tanaka",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Corpo",
+      "cyberware": "Bras cybernétique, Neuroport",
+      "occupation": "Étudiant",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 1 : Let You Down",
+      "difficulty": "Moyen",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "kiril-yang",
+      "name": "Kiril Yang",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Corpo",
+      "cyberware": "Yeux cybernétiques, Mâchoire cybernétique, Bras Gorilla",
+      "occupation": "Cadre",
+      "affiliation": "Kang Tao",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 2 : Give Me Another Day",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "kitano",
+      "name": "Kitano",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Corpo",
+      "cyberware": "Aucun",
+      "occupation": "Cadre",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 4 : Someone That I Used To Know",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 10 : My Moon My Man"
+        }
+      ],
+      "role": "Netrunner",
+      "cyberware": "Cyberdeck, Neuroport",
+      "occupation": "Mercenaire, Joytoy",
+      "affiliation": "Crew de Maine",
+      "affiliationType": "Mercenaires",
+      "district": "Watson",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 3 : Smooth Criminal",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "kyoko-tanaami",
+      "name": "Kyoko Tanaami",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Medtech, Netrunner",
+      "cyberware": "Cyberdeck, Yeux cybernétiques, Bras cybernétique",
+      "occupation": "Technicienne médicale",
+      "affiliation": "Arasaka, Kang Tao",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 3 : 0+2=1",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "lucyna-kushinada",
+      "name": "Lucyna Kushinada",
+      "aliases": [
+        "Lucy",
+        "Luce"
+      ],
+      "gender": "Femme",
+      "status": "Vivant",
+      "role": "Netrunner",
+      "cyberware": "Monofil, Cyberdeck, Neuroport",
+      "occupation": "Mercenaire, Netrunneuse",
+      "affiliation": "Arasaka, Crew de Maine",
+      "affiliationType": "Corpo, Mercenaires",
+      "district": "Westbrook",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 1 : Let You Down",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "maine",
+      "name": "Maine",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 6 : Girl on Fire"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Bras cybernétique",
+      "occupation": "Mercenaire",
+      "affiliation": "NUSA SpecOps",
+      "affiliationType": "Gouvernement & armée",
+      "district": "Toute la ville",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 2 : Like A Boy",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "maxim-kuznetsov",
+      "name": "Maxim Kuznetsov",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Solo",
+      "cyberware": "Aucun",
+      "occupation": "Chauffeur, Garde du corps",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 3 : Smooth Criminal",
+      "difficulty": "Facile",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "meshuga",
+      "name": "Meshuga",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Netrunner",
+      "cyberware": "Cyberdeck, Bras cybernétique",
+      "occupation": "Mercenaire",
+      "affiliation": "Team King",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Moyen",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "miguel-serrano",
+      "name": "Miguel Serrano",
+      "aliases": [
+        "Migs",
+        "Miggy"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Techie",
+      "cyberware": "Aucun",
+      "occupation": "Mercenaire",
+      "affiliation": "Team King",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "olek-carax",
+      "name": "Olek Carax",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Civil",
+      "cyberware": "Aucun",
+      "occupation": "Barbier",
+      "affiliation": "Civil",
+      "affiliationType": "Civils",
+      "district": "Watson",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 2 : Give Me Another Day",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "omi",
+      "name": "Omi",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Vivant",
+      "role": "Nomad",
+      "cyberware": "Bras Gorilla, Yeux cybernétiques",
+      "occupation": "Nomade",
+      "affiliation": "Snake Nation",
+      "affiliationType": "Nomades",
+      "district": "Hors de Night City",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 6 : Everything Hate",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "pilar",
+      "name": "Pilar",
+      "aliases": [
+        "Long-limbed techie"
+      ],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 4 : Lucky You"
+        }
+      ],
+      "role": "Techie",
+      "cyberware": "Bras cybernétique, Yeux cybernétiques, Neuroport",
+      "occupation": "Mercenaire, Technicien",
+      "affiliation": "Crew de Maine",
+      "affiliationType": "Mercenaires",
+      "district": "Watson",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 2 : Like A Boy",
+      "difficulty": "Facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "principal",
+      "name": "Principal",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Corpo",
+      "cyberware": "Aucun",
+      "occupation": "Directeur d'école",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 1 : Let You Down",
+      "difficulty": "Facile",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "rebecca",
+      "name": "Rebecca",
+      "aliases": [
+        "Becca",
+        "Becs",
+        "Becka",
+        "Lil' B"
+      ],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 10 : My Moon My Man"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Bras Gorilla, Yeux cybernétiques, Neuroport",
+      "occupation": "Mercenaire",
+      "affiliation": "Crew de Maine",
+      "affiliationType": "Mercenaires",
+      "district": "Watson",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 3 : Smooth Criminal",
+      "difficulty": "Très facile",
+      "importance": "Principal"
+    },
+    {
+      "id": "richard",
+      "name": "Richard",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Corpo",
+      "cyberware": "Aucun",
+      "occupation": "Cadre",
+      "affiliation": "Kang Tao",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 4 : Someone That I Used To Know",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "roman-carax",
+      "name": "Roman Carax",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Media",
+      "cyberware": "Neuroport",
+      "occupation": "Réalisateur indépendant",
+      "affiliation": "Médias indépendants",
+      "affiliationType": "Médias & musique",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Difficile",
+      "importance": "Principal"
+    },
+    {
+      "id": "sal-bigelow",
+      "name": "Sal Bigelow",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Marchand",
+      "cyberware": "Aucun",
+      "occupation": "Patron de salon de braindance",
+      "affiliation": "Sal Bigelow's Braindance Paradise",
+      "affiliationType": "Corpo",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    },
+    {
+      "id": "talia-yang",
+      "name": "Talia Yang",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Vivant",
+      "role": "Corpo",
+      "cyberware": "Jambes cybernétiques",
+      "occupation": "Cadre, Gangster",
+      "affiliation": "Maelstrom, Kang Tao",
+      "affiliationType": "Gang, Corpo",
+      "district": "Watson, City Center",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Difficile",
+      "importance": "Principal"
+    },
+    {
+      "id": "tanaka",
+      "name": "Tanaka",
+      "aliases": [],
+      "gender": "Homme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 6 : Girl on Fire"
+        }
+      ],
+      "role": "Corpo",
+      "cyberware": "Yeux cybernétiques, Implant IEM, Lance-projectiles, Bras Gorilla",
+      "occupation": "Cadre",
+      "affiliation": "Arasaka",
+      "affiliationType": "Corpo",
+      "district": "City Center",
+      "work": "Saison 1",
+      "firstAppearance": "Saison 1, épisode 2 : Like A Boy",
+      "difficulty": "Facile",
+      "importance": "Secondaire"
+    },
+    {
+      "id": "weak-kingsley",
+      "name": "Weak Kingsley",
+      "aliases": [
+        "King"
+      ],
+      "gender": "Homme",
+      "status": "Vivant",
+      "role": "Solo",
+      "cyberware": "Bras cybernétique, Mâchoire cybernétique",
+      "occupation": "Mercenaire",
+      "affiliation": "Team King",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 1 : Last Chance for a Slow Dance",
+      "difficulty": "Moyen",
+      "importance": "Principal"
+    },
+    {
+      "id": "yupi",
+      "name": "Yupi",
+      "aliases": [],
+      "gender": "Femme",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 10 : Then Everyone Went Home"
+        }
+      ],
+      "role": "Solo",
+      "cyberware": "Yeux cybernétiques, Bras cybernétique",
+      "occupation": "Inconnu",
+      "affiliation": "Mercenaire",
+      "affiliationType": "Mercenaires",
+      "district": "Toute la ville",
+      "work": "Saison 2",
+      "firstAppearance": "Saison 2, épisode 6 : Everything Hate",
+      "difficulty": "Difficile",
+      "importance": "Figurant"
+    }
+  ]
+}

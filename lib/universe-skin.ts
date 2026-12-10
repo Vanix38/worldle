@@ -3,12 +3,14 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
   "one-piece-anime": "op",
   cyberpunk: "cp",
+  "cyberpunk-2077": "cp",
+  "cyberpunk-edgerunners": "ed",
   xmen: "xm",
   naruto: "nr",
   hunterxhunter: "hx",
@@ -73,6 +75,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   tb: { searchPlaceholder: "Super ou simple humain ?", enterLabel: "Entrée", deco: "★" },
   bl: { searchPlaceholder: "Shinigami, Hollow ou Quincy ?", enterLabel: "Bankai !", deco: "死神" },
   jjk: { searchPlaceholder: "Exorciste ou fléau ?", enterLabel: "Exorciser", deco: "呪" },
+  ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {

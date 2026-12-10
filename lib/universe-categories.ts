@@ -1,15 +1,16 @@
 /**
  * Types d'univers affichés en sections sur la page d'accueil.
  * Pour classer un nouvel univers : l'ajouter dans UNIVERSE_CATEGORY_BY_ID,
- * ou mettre `"category": "anime" | "jeux-video" | "films-series"` dans son JSON (prioritaire).
+ * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "divers"` dans son JSON (prioritaire).
  * Un univers non classé tombe dans « Autres ».
  */
-export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "autres";
+export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "divers" | "autres";
 
 export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
   { id: "anime", label: "Anime / Manga" },
   { id: "jeux-video", label: "Jeux vidéo" },
   { id: "films-series", label: "Films & séries" },
+  { id: "divers", label: "Divers" },
   { id: "autres", label: "Autres" },
 ];
 
@@ -25,7 +26,9 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "chainsaw-man": "anime",
   bleach: "anime",
   "jujutsu-kaisen": "anime",
-  cyberpunk: "jeux-video",
+  "cyberpunk-edgerunners": "anime",
+  cyberpunk: "divers",
+  "cyberpunk-2077": "jeux-video",
   "league-of-legends": "jeux-video",
   "dead-by-daylight": "jeux-video",
   "elden-ring": "jeux-video",

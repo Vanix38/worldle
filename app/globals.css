@@ -3921,3 +3921,159 @@ body {
   border-color: transparent;
   background: transparent;
 }
+
+/* ---------- Cyberpunk: Edgerunners : anime Trigger (cel-shading, trame, lune de Lucy, rose néon + cyan + jaune de la veste de David) ---------- */
+[data-skin="ed"] {
+  --acc: #ff2e88;
+  --acc-ink: #14030b;
+  --acc-soft: rgba(255, 46, 136, 0.15);
+  --acc-link: #5ff2ff;
+  --ed-pink: #ff2e88;
+  --ed-cyan: #5ff2ff;
+  --ed-yellow: #ffe14d;
+  /* parallélogramme penché, comme les cartons d'action de l'anime */
+  --ed-cut: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+[data-skin="ed"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 80% 16%, rgba(255, 250, 235, 0.9) 0 56px, rgba(255, 225, 77, 0.35) 58px, transparent 150px),
+    radial-gradient(rgba(255, 46, 136, 0.16) 1.4px, transparent 1.8px) 0 0 / 10px 10px,
+    radial-gradient(1000px 520px at 50% 115%, rgba(95, 242, 255, 0.22), transparent 70%),
+    radial-gradient(900px 460px at 15% -5%, rgba(255, 46, 136, 0.42), transparent 70%),
+    linear-gradient(180deg, #2a0a3a, #120722 50%, #07060f);
+}
+[data-skin="ed"] .wd-title,
+[data-skin="ed"] .wd-modal-title {
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="ed"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: var(--ed-yellow);
+  text-shadow: 3px 3px 0 #000, 6px 6px 0 var(--ed-pink), -2px 0 0 var(--ed-cyan);
+}
+[data-skin="ed"] .wd-modal-title {
+  color: var(--ed-yellow);
+  text-shadow: 2px 2px 0 #000, 4px 4px 0 var(--ed-pink);
+}
+/* Panneaux : contour noir épais, ombre décalée rose (cel-shading) */
+[data-skin="ed"] .wd-panel {
+  border: 3px solid #000;
+  border-radius: 0;
+  background:
+    radial-gradient(rgba(95, 242, 255, 0.08) 1.2px, transparent 1.6px) 0 0 / 8px 8px,
+    linear-gradient(180deg, rgba(28, 10, 40, 0.95), rgba(10, 6, 20, 0.96));
+  box-shadow: 6px 6px 0 var(--ed-pink), 6px 6px 0 3px #000;
+}
+[data-skin="ed"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--ed-cut);
+  font-weight: 700;
+}
+[data-skin="ed"] .wd-th {
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ed-cyan);
+}
+[data-skin="ed"] .wd-av {
+  border: 3px solid #000;
+  border-radius: 0;
+  clip-path: var(--ed-cut);
+  box-shadow: inset 0 0 0 2px var(--ed-yellow);
+}
+[data-skin="ed"] .wd-hint,
+[data-skin="ed"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--ed-cut);
+  border-color: rgba(95, 242, 255, 0.55);
+}
+[data-skin="ed"] .wd-srch {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: #120722;
+  box-shadow: 4px 4px 0 var(--ed-cyan);
+  padding-left: 0.55rem;
+}
+[data-skin="ed"] .wd-srch:focus-within {
+  box-shadow: 4px 4px 0 var(--ed-pink), 0 0 22px rgba(255, 46, 136, 0.45);
+}
+[data-skin="ed"] .wd-srch input::placeholder {
+  color: #b9a3c9;
+}
+[data-skin="ed"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: radial-gradient(circle at 38% 38%, #fffaf0, #ffe9a8 60%, #f4c84a);
+  box-shadow: 0 0 16px rgba(255, 225, 77, 0.6), inset 0 0 0 2px #000;
+  color: #14030b;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+[data-skin="ed"] .wd-sug-box {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: #120722;
+  box-shadow: 5px 5px 0 var(--ed-pink);
+}
+[data-skin="ed"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(255, 46, 136, 0.32), rgba(95, 242, 255, 0.12));
+}
+[data-skin="ed"] .wd-modal {
+  border: 3px solid #000;
+  border-radius: 0;
+  background:
+    radial-gradient(circle at 88% 10%, rgba(255, 250, 235, 0.55) 0 26px, transparent 70px),
+    radial-gradient(rgba(255, 46, 136, 0.12) 1.3px, transparent 1.7px) 0 0 / 9px 9px,
+    linear-gradient(180deg, #2a0a3a, #0c0716);
+  box-shadow: 8px 8px 0 var(--ed-cyan), 8px 8px 0 3px #000;
+}
+[data-skin="ed"] .wd-modal-icon {
+  border: 3px solid #000;
+  border-radius: 0;
+  clip-path: var(--ed-cut);
+  background: var(--ed-yellow);
+  color: #14030b;
+}
+[data-skin="ed"] .wd-reveal {
+  border: 3px solid #000;
+  clip-path: var(--ed-cut);
+  box-shadow: 0 0 0 3px var(--ed-pink), 0 0 30px rgba(95, 242, 255, 0.45);
+}
+[data-skin="ed"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-anton), var(--font-display);
+  font-style: italic;
+  text-transform: uppercase;
+}
+[data-skin="ed"] .wd-btn {
+  border: 3px solid #000;
+  border-radius: 0;
+  clip-path: var(--ed-cut);
+  background: var(--ed-yellow);
+  color: #14030b;
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="ed"] .wd-btn:hover {
+  background: var(--ed-pink);
+  color: #fff;
+}
+[data-skin="ed"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ed-cyan);
+}
