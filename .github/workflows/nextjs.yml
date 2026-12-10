@@ -97,3 +97,6 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # Le site dépasse 750 Mo : le traitement côté GitHub peut dépasser les 10 min par défaut.
+          timeout: 1800000
