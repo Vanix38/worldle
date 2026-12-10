@@ -315,6 +315,65 @@ export async function getDailyLeaderboard(universeId: string, day: string): Prom
   }));
 }
 
+export interface AggregateRankingRow {
+  rank: number;
+  pseudo: string;
+  /** Défis du jour réussis dans l'univers. */
+  count: number;
+  attempts: number;
+  durationMs: number;
+}
+
+/**
+ * Classement d'un univers pour un jour : défis du jour réussis dans l'univers (le plus haut d'abord),
+ * puis temps total, puis essais au total.
+ */
+export async function getUniverseRanking(universeId: string, day: string, modes: string[]): Promise<AggregateRankingRow[]> {
+  const rows = await rpc<{ rank: number; pseudo: string; modes_won: number; attempts: number; duration_ms: number }[]>(
+    "get_universe_daily_ranking",
+    { p_universe: universeId, p_day: day, p_modes: modes }
+  );
+  return rows.map((r) => ({
+    rank: Number(r.rank),
+    pseudo: r.pseudo,
+    count: r.modes_won,
+    attempts: r.attempts,
+    durationMs: Number(r.duration_ms),
+  }));
+}
+
+export interface GeneralResultRow {
+  rank: number;
+  pseudo: string;
+  universeId: string;
+  attempts: number;
+  durationMs: number;
+}
+
+/**
+ * Classement général d'un mode (Personnages par défaut), tous univers confondus, pour un jour :
+ * chaque résultat (joueur × univers) est une ligne, classée par essais puis par temps.
+ */
+export async function getGeneralResults(day: string, mode = "dle"): Promise<GeneralResultRow[]> {
+  const rows = await rpc<{ rank: number; pseudo: string; universe_id: string; attempts: number; duration_ms: number }[]>(
+    "get_general_daily_results",
+    { p_day: day, p_mode: mode }
+  );
+  return rows.map((r) => ({
+    rank: Number(r.rank),
+    pseudo: r.pseudo,
+    universeId: r.universe_id,
+    attempts: r.attempts,
+    durationMs: r.duration_ms,
+  }));
+}
+
+/** Nombre de joueurs classés par univers pour un jour. */
+export async function getDailyActivity(day: string): Promise<Record<string, number>> {
+  const rows = await rpc<{ universe_id: string; players: number }[]>("get_daily_activity", { p_day: day });
+  return Object.fromEntries(rows.map((r) => [r.universe_id, Number(r.players)]));
+}
+
 /** « 1 min 05 s », « 42 s ». */
 export function formatDuration(ms: number): string {
   const s = Math.round(ms / 1000);
