@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -26,6 +26,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "elden-ring": "er",
   "dark-souls": "dks",
   "dark-souls-2": "d2",
+  bloodborne: "bb",
   "black-clover": "bc",
   overwatch: "ow",
   "apex-legends": "ap",
@@ -86,6 +87,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   sk: { searchPlaceholder: "Qui croises-tu à Ashina ?", enterLabel: "Trancher", deco: "隻狼" },
   d2: { searchPlaceholder: "Qui croises-tu en Drangleic ?", enterLabel: "Entrée", deco: "❖" },
   d3: { searchPlaceholder: "Quelle âme croises-tu à Lothric ?", enterLabel: "Entrée", deco: "✧" },
+  bb: { searchPlaceholder: "Qui hante Yharnam cette nuit ?", enterLabel: "Chasser", deco: "☽" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {

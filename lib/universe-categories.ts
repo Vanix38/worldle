@@ -36,6 +36,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "dark-souls": "jeux-video",
   "dark-souls-2": "jeux-video",
   "dark-souls-3": "jeux-video",
+  bloodborne: "jeux-video",
   "clair-obscur": "jeux-video",
   "marvel-rivals": "jeux-video",
   overwatch: "jeux-video",
