@@ -1,7 +1,12 @@
 import { resolveUniverseCategory, type UniverseCategory } from "@/lib/universe-categories";
 import type { Character, FieldMapping, SpecificSymbolEntry, UniverseData } from "@/types/game";
 import { stripAccents } from "@/lib/utils";
-import { CHARACTER_IMAGE_EXTENSIONS, characterImageUniverse } from "@/lib/character-image";
+import {
+  CHARACTER_IMAGE_EXTENSIONS,
+  COMPOSITE_CHARACTER_IMAGES,
+  COMPOSITE_ID_SEPARATOR,
+  characterImageUniverse,
+} from "@/lib/character-image";
 import fs from "fs";
 import path from "path";
 import { universeNeedsSetup } from "@/lib/spoiler-progress";
@@ -120,6 +125,12 @@ function detectImageInDir(dir: string, baseName: string, universeId: string): st
 
 /** Ids of characters that have an image in public/universes/<id>/characters/. Server-only. */
 export function getCharacterImageIds(universeId: string): string[] {
+  const composite = COMPOSITE_CHARACTER_IMAGES[universeId];
+  if (composite) {
+    return composite.flatMap((source) =>
+      getCharacterImageIds(source).map((id) => `${source}${COMPOSITE_ID_SEPARATOR}${id}`),
+    );
+  }
   try {
     const dir = path.join(PUBLIC_UNIVERSES_DIR, characterImageUniverse(universeId), "characters");
     if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return [];
@@ -142,6 +153,8 @@ export function getCharacterImageIds(universeId: string): string[] {
  * floutée est alors le dernier indice et le mode « Photo pixelisée » est activé.
  */
 function hasCharacterImages(universeId: string): boolean {
+  const composite = COMPOSITE_CHARACTER_IMAGES[universeId];
+  if (composite) return composite.some(hasCharacterImages);
   try {
     const dir = path.join(PUBLIC_UNIVERSES_DIR, characterImageUniverse(universeId), "characters");
     if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return false;

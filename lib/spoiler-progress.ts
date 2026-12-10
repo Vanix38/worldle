@@ -293,10 +293,21 @@ export function isCharacterPlayable(
   selection: SpoilerProgressSelection,
 ): boolean {
   if (selection.mode === "all") return true;
+  const seen = seenLabelRanks(selection.labels, config);
   const charRank = getCharacterProgressRank(character, config);
-  if (charRank === -1) return false;
-  return seenLabelRanks(selection.labels, config).has(charRank);
+  if (charRank !== -1 && seen.has(charRank)) return true;
+  // Perso présent dans plusieurs œuvres (ex. From Software : Patches) : jouable aussi si le joueur
+  // a coché sa 1ʳᵉ apparition dans une autre œuvre (`progressAlso`).
+  const also = character[PROGRESS_ALSO_KEY];
+  if (!Array.isArray(also)) return false;
+  return also.some((label) => {
+    const rank = rankInOrderedList(String(label), config.order, config.orderLabelEquivalence);
+    return rank !== -1 && seen.has(rank);
+  });
 }
+
+/** Autres libellés de progression d'un perso récurrent (voir isCharacterPlayable). */
+export const PROGRESS_ALSO_KEY = "progressAlso";
 
 export function filterPlayableCharacters(
   characters: Character[],

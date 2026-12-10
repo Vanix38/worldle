@@ -5068,6 +5068,175 @@ body {
   box-shadow: none;
 }
 
+/* ---------- From Software (univers combiné) : la porte de brume ---------- */
+/* Brume blanche qui ondule sur fond nuit + reflets améthyste de l'humanité / des Abysses (aucun autre
+   skin FromSoftware n'est violet : or Elden Ring, braise Dark Souls / Sekiro, acier-émeraude DS2, givre DS3,
+   bleu d'âme Demon's Souls, sang Bloodborne). Cases voilées de brume, capitales Cormorant. */
+[data-skin="fs"] {
+  --acc: #a98bff;
+  --acc-ink: #0d0816;
+  --acc-soft: rgba(169, 139, 255, 0.14);
+  --acc-link: #d8ccff;
+  --fs-mist: #d9d6e6;
+  --fs-ash: #8a8499;
+  --fs-amethyst: #b9a0ff;
+}
+[data-skin="fs"] .wd-skin-bg {
+  background:
+    radial-gradient(1200px 220px at 50% 104%, rgba(225, 222, 240, 0.16), transparent 70%),
+    radial-gradient(700px 160px at 18% 96%, rgba(210, 205, 235, 0.12), transparent 70%),
+    radial-gradient(700px 160px at 84% 92%, rgba(210, 205, 235, 0.10), transparent 70%),
+    radial-gradient(520px 380px at 50% 40%, rgba(120, 90, 200, 0.10), transparent 70%),
+    radial-gradient(2px 2px at 22% 30%, rgba(200, 180, 255, 0.7), transparent 70%),
+    radial-gradient(2px 2px at 76% 22%, rgba(200, 180, 255, 0.6), transparent 70%),
+    radial-gradient(2px 2px at 61% 58%, rgba(220, 210, 255, 0.5), transparent 70%),
+    linear-gradient(180deg, #100d17, #0b0a10 55%, #07060a);
+}
+[data-skin="fs"] .wd-title,
+[data-skin="fs"] .wd-modal-title {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--fs-mist);
+}
+[data-skin="fs"] .wd-title {
+  font-size: clamp(2rem, 4.8vw, 3.1rem);
+  text-shadow: 0 0 2px #000, 0 0 18px rgba(225, 222, 240, 0.35), 0 0 34px rgba(169, 139, 255, 0.3);
+}
+[data-skin="fs"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid rgba(138, 132, 153, 0.4);
+  background: linear-gradient(180deg, rgba(24, 21, 32, 0.95), rgba(12, 11, 17, 0.96));
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6), 0 -1px 0 rgba(217, 214, 230, 0.12) inset, 0 18px 40px -20px rgba(0, 0, 0, 0.95);
+}
+/* Cases voilées : un rideau de brume monte du bas de la case. */
+[data-skin="fs"] .wd-cell {
+  border-radius: 2px;
+  border-width: 1.5px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.35), inset 0 -16px 18px -12px rgba(225, 222, 240, 0.28);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+[data-skin="fs"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  inset: auto 6px 3px 6px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(185, 160, 255, 0.7), transparent);
+}
+[data-skin="fs"] .wd-ok {
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.3), inset 0 -18px 20px -12px rgba(240, 238, 250, 0.45);
+}
+[data-skin="fs"] .wd-th {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b7b1c6;
+}
+[data-skin="fs"] .wd-av {
+  border: 1.5px solid var(--fs-ash);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #0b0a10, 0 0 14px -2px rgba(225, 222, 240, 0.45);
+}
+[data-skin="fs"] .wd-hint,
+[data-skin="fs"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(138, 132, 153, 0.45);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+}
+[data-skin="fs"] .wd-hint[data-state="available"],
+[data-skin="fs"] .wd-hint[data-state="open"] {
+  border-color: rgba(169, 139, 255, 0.7);
+  box-shadow: 0 0 16px rgba(169, 139, 255, 0.3);
+}
+[data-skin="fs"] .wd-srch {
+  border: 1px solid rgba(138, 132, 153, 0.55);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #1a1723, #0f0d15);
+  box-shadow: inset 0 -10px 16px -12px rgba(225, 222, 240, 0.35);
+}
+[data-skin="fs"] .wd-srch:focus-within {
+  border-color: var(--fs-amethyst);
+  box-shadow: inset 0 -10px 16px -12px rgba(225, 222, 240, 0.5), 0 0 22px rgba(169, 139, 255, 0.3);
+}
+[data-skin="fs"] .wd-srch input {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+[data-skin="fs"] .wd-srch input::placeholder {
+  color: #85809a;
+}
+[data-skin="fs"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: var(--fs-mist);
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(169, 139, 255, 0.9);
+}
+[data-skin="fs"] .wd-sug-box {
+  border: 1px solid rgba(138, 132, 153, 0.45);
+  border-radius: 2px;
+  background: #121019;
+}
+[data-skin="fs"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 2px 0 0 var(--fs-amethyst);
+  background: rgba(169, 139, 255, 0.08);
+}
+[data-skin="fs"] .wd-modal {
+  border: 1px solid rgba(138, 132, 153, 0.6);
+  border-radius: 2px;
+  background: radial-gradient(560px 220px at 50% 112%, rgba(225, 222, 240, 0.14), transparent 70%), linear-gradient(180deg, #1a1723, #0b0a10);
+}
+[data-skin="fs"] .wd-modal-icon {
+  border: 1px solid var(--fs-amethyst);
+  border-radius: 50%;
+  background: #1a1723;
+  color: var(--fs-mist);
+  box-shadow: 0 0 16px rgba(169, 139, 255, 0.45);
+}
+[data-skin="fs"] .wd-reveal {
+  border: 1.5px solid var(--fs-ash);
+  border-radius: 2px;
+  box-shadow: 0 0 0 5px #0b0a10, 0 0 0 6px rgba(169, 139, 255, 0.45), 0 10px 34px rgba(225, 222, 240, 0.22);
+}
+[data-skin="fs"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="fs"] .wd-btn {
+  border: 1px solid rgba(138, 132, 153, 0.7);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #221e2d, #13111a);
+  color: var(--fs-mist);
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-skin="fs"] .wd-btn:hover {
+  border-color: var(--fs-amethyst);
+  color: #f4f1ff;
+  box-shadow: 0 0 16px rgba(169, 139, 255, 0.35);
+}
+[data-skin="fs"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}
+
 /* ---------- Dragon Ball : gi orange et bleu de Goku, Dragon Ball (sphère orange à étoiles rouges), ciel de Namek ---------- */
 [data-skin="dgb"] {
   --acc: #ff8a1f;
