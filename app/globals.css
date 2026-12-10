@@ -4077,3 +4077,171 @@ body {
   background: transparent;
   color: var(--ed-cyan);
 }
+
+/* ---------- Dark Souls II : acier froid de Drangleic, braises du feu de camp, cases d'armure rivetées ---------- */
+[data-skin="d2"] {
+  --acc: #e0823a;
+  --acc-ink: #120c08;
+  --acc-soft: rgba(224, 130, 58, 0.14);
+  --acc-link: #f3c69a;
+  --d2-steel: #8f9aa6;
+  --d2-pale: #dfe5ea;
+  --d2-ember: #e0823a;
+  --d2-cut: 12px;
+}
+[data-skin="d2"] .wd-skin-bg {
+  background:
+    radial-gradient(380px 260px at 50% 108%, rgba(240, 120, 40, 0.28), transparent 70%),
+    radial-gradient(900px 500px at 50% -10%, rgba(120, 140, 160, 0.18), transparent 70%),
+    repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.012) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, #10151a, #0a0d10 55%, #070809);
+}
+[data-skin="d2"] .wd-title,
+[data-skin="d2"] .wd-modal-title {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--d2-pale);
+}
+[data-skin="d2"] .wd-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  background: linear-gradient(180deg, #ffffff 0%, #c4ccd4 40%, #6c7782 75%, #c4ccd4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 18px rgba(224, 130, 58, 0.25));
+}
+[data-skin="d2"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid rgba(143, 154, 166, 0.45);
+  background: linear-gradient(180deg, rgba(26, 31, 37, 0.95), rgba(12, 15, 18, 0.96));
+  box-shadow: inset 0 1px 0 rgba(223, 229, 234, 0.08), inset 0 -2px 0 rgba(224, 130, 58, 0.25), 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+}
+/* Cases : plaque d'armure (coins haut-gauche et bas-droit entaillés) et liseré de braise en bas. */
+[data-skin="d2"] .wd-cell {
+  border-radius: 0;
+  border-width: 1.5px;
+  clip-path: polygon(var(--d2-cut) 0, 100% 0, 100% calc(100% - var(--d2-cut)), calc(100% - var(--d2-cut)) 100%, 0 100%, 0 var(--d2-cut));
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.4), inset 0 1px 0 4px rgba(223, 229, 234, 0.08);
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+[data-skin="d2"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: 3px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 150, 70, 0.8), transparent);
+  box-shadow: 0 0 6px rgba(255, 140, 60, 0.6);
+}
+[data-skin="d2"] .wd-ok {
+  box-shadow: inset 0 0 18px rgba(255, 150, 70, 0.2), inset 0 0 0 4px rgba(223, 229, 234, 0.1);
+}
+[data-skin="d2"] .wd-th {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: #b9c3cc;
+}
+[data-skin="d2"] .wd-av {
+  border: 2px solid var(--d2-steel);
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px #0a0d10, 0 4px 14px rgba(224, 130, 58, 0.35);
+}
+[data-skin="d2"] .wd-hint,
+[data-skin="d2"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(143, 154, 166, 0.45);
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 600;
+}
+[data-skin="d2"] .wd-hint[data-state="available"],
+[data-skin="d2"] .wd-hint[data-state="open"] {
+  border-color: rgba(224, 130, 58, 0.7);
+  box-shadow: 0 0 16px rgba(240, 120, 40, 0.3);
+}
+[data-skin="d2"] .wd-srch {
+  border: 1px solid rgba(143, 154, 166, 0.6);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #1a2026, #0e1215);
+  box-shadow: inset 0 0 0 3px #0e1215, inset 0 -2px 0 4px rgba(224, 130, 58, 0.15);
+}
+[data-skin="d2"] .wd-srch:focus-within {
+  border-color: var(--d2-ember);
+  box-shadow: inset 0 0 0 3px #0e1215, 0 0 24px rgba(240, 120, 40, 0.35);
+}
+[data-skin="d2"] .wd-srch input {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+[data-skin="d2"] .wd-srch input::placeholder {
+  color: #7f8a95;
+}
+[data-skin="d2"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  color: #ffb070;
+  font-size: 1.15rem;
+  text-shadow: 0 0 10px rgba(255, 130, 50, 0.9);
+}
+[data-skin="d2"] .wd-sug-box {
+  border: 1px solid rgba(143, 154, 166, 0.45);
+  border-radius: 2px;
+  background: #11161a;
+}
+[data-skin="d2"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--d2-ember);
+  background: rgba(224, 130, 58, 0.08);
+}
+[data-skin="d2"] .wd-modal {
+  border: 1px solid rgba(143, 154, 166, 0.6);
+  border-radius: 2px;
+  background: radial-gradient(420px 200px at 50% 110%, rgba(240, 120, 40, 0.18), transparent 70%), linear-gradient(180deg, #1a2026, #0c0f12);
+}
+[data-skin="d2"] .wd-modal-icon {
+  border: 1px solid var(--d2-ember);
+  border-radius: 4px;
+  background: #1a2026;
+  color: #ffb070;
+  box-shadow: 0 0 16px rgba(240, 120, 40, 0.45);
+}
+[data-skin="d2"] .wd-reveal {
+  border: 2px solid var(--d2-steel);
+  border-radius: 2px;
+  box-shadow: 0 0 0 5px #0a0d10, 0 0 0 6px rgba(224, 130, 58, 0.45), 0 10px 34px rgba(240, 120, 40, 0.3);
+}
+[data-skin="d2"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+[data-skin="d2"] .wd-btn {
+  border: 1px solid rgba(143, 154, 166, 0.7);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #2a323a, #161b20);
+  color: var(--d2-pale);
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+[data-skin="d2"] .wd-btn:hover {
+  border-color: var(--d2-ember);
+  background: linear-gradient(180deg, #3a2a1e, #1d1610);
+  box-shadow: 0 0 18px rgba(240, 120, 40, 0.35);
+}
+[data-skin="d2"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}

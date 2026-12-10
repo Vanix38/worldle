@@ -1,0 +1,3432 @@
+{
+  "id": "dark-souls-2",
+  "name": "Dark Souls II",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (créatures, dragons, démons)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ (dont fantômes invocables), Boss, PNJ et boss (PNJ qu'on peut aussi affronter : Aldia, Creighton, Navlaan…) ou Envahisseur (esprit sombre nommé)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Géant, Dragon, Démon, Enfant des Ténèbres, Homme-scorpion, Rat, Golem… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Royaume de Drangleic, Forteresse de Fer, Eleum Loyce, Tseldora, Mirrah, serments (Voie bleue, Sentinelles bleues, Pèlerins des Ténèbres…) ; « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Zone",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise. Orange si une zone est commune."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Magie, Feu, Foudre, Ténèbres, Poison, Saignement, Malédiction… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "work": {
+      "header": "Œuvre",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": [
+        "Jeu de base",
+        "Couronne du Roi englouti",
+        "Couronne du Vieux Roi de fer",
+        "Couronne du Roi d'ivoire"
+      ],
+      "description": "Jeu de base (Scholar of the First Sin compris) ou l'un des 3 DLC « couronnes » (d'après la 1ʳᵉ rencontre)."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Jeu de base": [
+          "L'Orée",
+          "Majula",
+          "Forêt des Géants défunts",
+          "Tour des Flammes de Heide",
+          "Quai de la Désolation",
+          "Forteresse oubliée",
+          "Beffroi de la Lune",
+          "Éminence du Péché",
+          "Bosquet des Chasseurs",
+          "Purgatoire des Morts-vivants",
+          "Vallée des Récoltes",
+          "Aiguille de Terre",
+          "Forteresse de Fer",
+          "Tombe des Saints",
+          "Le Dépotoir",
+          "Ravin noir",
+          "Bois de l'Ombre",
+          "Portes de Pharros",
+          "Carrière de Tseldora",
+          "Château de Drangleic",
+          "Gouffre obscur millénaire",
+          "Sanctuaire d'Amana",
+          "Crypte des Morts-vivants",
+          "Forteresse d'Aldia",
+          "Aire du Dragon",
+          "Sanctuaire draconique",
+          "Souvenirs des Géants",
+          "Trône du Désir"
+        ],
+        "Couronne du Roi englouti": [
+          "Shulva, la Cité-Sanctuaire",
+          "Sanctuaire du Dragon",
+          "Grotte des morts",
+          "Repos du Dragon"
+        ],
+        "Couronne du Vieux Roi de fer": [
+          "Tour de Brume",
+          "Passage de Fer",
+          "Souvenir du Vieux Roi de fer"
+        ],
+        "Couronne du Roi d'ivoire": [
+          "Eleum Loyce la Glaciale",
+          "Lisière gelée",
+          "Ancien Chaos"
+        ]
+      },
+      "description": "Zone où on le croise pour la première fois, dans l'ordre habituel de progression (flèche avant/après)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet, équipement ou âme lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "work": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 1.0
+  },
+  "characters": [
+    {
+      "id": "aava-creature-du-roi",
+      "name": "Aava, créature du Roi",
+      "aliases": [
+        "Aava",
+        "Aava, the King's Pet"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Félin"
+      ],
+      "affiliation": [
+        "Eleum Loyce"
+      ],
+      "region": [
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Couronne du Roi d'ivoire",
+      "firstAppearance": "Eleum Loyce la Glaciale",
+      "role": "Tigre blanc invisible",
+      "place": "Une arène enneigée",
+      "item": "Âme d'Aava",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "abbesse-feeva",
+      "name": "Abbesse Feeva",
+      "aliases": [
+        "Feeva",
+        "Abbess Feeva"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Repos du Dragon",
+        "Lisière gelée"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Repos du Dragon",
+      "role": "Prêtresse invocable contre un dragon endormi",
+      "place": "La salle du feu de camp d'un nid",
+      "item": "Clochette du désir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "aflis-le-miserable",
+      "name": "Aflis le Misérable",
+      "aliases": [
+        "Aflis",
+        "Ruined Aflis"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Grotte des morts"
+      ],
+      "combat": [
+        "Magie",
+        "Ténèbres"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Grotte des morts",
+      "role": "Sorcier invocable contre un trio de pilleurs",
+      "place": "Une grotte des morts",
+      "item": "Bâton de chauve-souris",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "aidel-le-bretteur-errant",
+      "name": "Aidel le Bretteur Errant",
+      "aliases": [
+        "Aidel",
+        "Drifter Swordsman Aidel"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Passage de Fer",
+        "Souvenir du Vieux Roi de fer"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Passage de Fer",
+      "role": "Vagabond invocable à la double lame",
+      "place": "Un passage de fer",
+      "item": "Double lame de pierre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "aldia-erudit-du-peche-originel",
+      "name": "Aldia, Érudit du Péché originel",
+      "aliases": [
+        "Aldia",
+        "Lord Aldia",
+        "Aldia, Scholar of the First Sin"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Majula",
+        "Forteresse d'Aldia",
+        "Trône du Désir"
+      ],
+      "combat": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Frère aîné du roi, chercheur maudit",
+      "place": "Un tronc enflammé",
+      "item": "Couronne d'Aldia",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "alsanna-l-oracle-silencieuse",
+      "name": "Alsanna, l'Oracle silencieuse",
+      "aliases": [
+        "Alsanna",
+        "Alsanna, Silent Oracle"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Enfant des Ténèbres"
+      ],
+      "affiliation": [
+        "Eleum Loyce"
+      ],
+      "region": [
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Couronne du Roi d'ivoire",
+      "firstAppearance": "Eleum Loyce la Glaciale",
+      "role": "Muette au service du Roi d'ivoire",
+      "place": "Une chapelle de la ville gelée",
+      "item": "Robe d'Alsanna (anneau de soutien)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "andrei-la-rapace",
+      "name": "Andrei la Rapace",
+      "aliases": [
+        "Andrei",
+        "Rapacious Andrei"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Grotte des morts"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Grotte des morts",
+      "role": "Guerrier invocable dans une grotte",
+      "place": "Près d'une pierre tombale",
+      "item": "Shotel",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "armurier-dennis",
+      "name": "Armurier Dennis",
+      "aliases": [
+        "Dennis",
+        "Armorer Dennis"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Forteresse de Fer"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Envahisseur en armure lourde",
+      "place": "Près d'un feu de camp de soldats",
+      "item": "Armure lourde et lance de chevalier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "aslatiel-de-mirrah",
+      "name": "Aslatiel de Mirrah",
+      "aliases": [
+        "Aslatiel",
+        "Aslatiel of Mirrah"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Mirrah"
+      ],
+      "region": [
+        "Forteresse d'Aldia"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse d'Aldia",
+      "role": "Frère qui envahit avec l'armure de sa sœur",
+      "place": "L'entrée d'une forteresse de chercheur",
+      "item": "Grande épée de la vieille cité de sa sœur",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "avant-garde-du-roi-rat",
+      "name": "Avant-garde du Roi rat",
+      "aliases": [
+        "Royal Rat Vanguard"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Rat"
+      ],
+      "affiliation": [
+        "Serment du Roi rat"
+      ],
+      "region": [
+        "Tombe des Saints"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tombe des Saints",
+      "role": "Meute de rats dont un seul est le chef",
+      "place": "Une salle au fond des tombes",
+      "item": "Âme de l'Avant-garde du Roi rat",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "baldyr-rochepavois",
+      "name": "Baldyr Rochepavois",
+      "aliases": [
+        "Baldyr",
+        "Rockshield Baldyr"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Shulva, la Cité-Sanctuaire"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Shulva, la Cité-Sanctuaire",
+      "role": "Envahisseur au grand bouclier de pierre",
+      "place": "Avant l'entrée d'une grotte",
+      "item": "Ensemble de Havel",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bellclaire-la-peregrine",
+      "name": "Bellclaire la Pérégrine",
+      "aliases": [
+        "Bellclaire",
+        "Pilgrim Bellclaire"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse oubliée"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Sorcière invocable contre trois géants",
+      "place": "Près d'une porte de brume de la forteresse",
+      "item": "Bâton d'Amana",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "benhart-de-jugo",
+      "name": "Benhart de Jugo",
+      "aliases": [
+        "Benhart",
+        "Benhart of Jugo"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Jugo"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Quai de la Désolation",
+        "Forteresse d'Aldia"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Épéiste fier de son épée de famille",
+      "place": "Devant la porte du château de la forêt",
+      "item": "Espadon lune bleue",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "boyd-le-cendre",
+      "name": "Boyd le Cendré",
+      "aliases": [
+        "Boyd",
+        "Ashen Knight Boyd"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Carrière de Tseldora",
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Carrière de Tseldora",
+      "role": "Chevalier invocable contre une araignée",
+      "place": "Près d'une porte de brume de la carrière",
+      "item": "Estoc",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bradley-de-la-vieille-garde",
+      "name": "Bradley de la Vieille Garde",
+      "aliases": [
+        "Bradley",
+        "Bradley of the Old Guard"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Quai de la Désolation"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Quai de la Désolation",
+      "role": "Ombre invocable qui soigne ses alliés",
+      "place": "Le premier quartier du quai",
+      "item": "Ensemble d'Alva",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "cale-le-cartographe",
+      "name": "Cale le Cartographe",
+      "aliases": [
+        "Cale",
+        "Cale the Cartographer"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Explorateur qui dessine des cartes",
+      "place": "Une cave sous une maison",
+      "item": "Clé de maison",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "capitaine-drummond",
+      "name": "Capitaine Drummond",
+      "aliases": [
+        "Drummond",
+        "Captain Drummond"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Compagnie des Champions"
+      ],
+      "region": [
+        "Forteresse oubliée",
+        "Forteresse de Fer"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Officier qui protège la forteresse",
+      "place": "Un chemin de ronde de la forteresse",
+      "item": "Trophée de la défense",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "carhillion-de-l-abime",
+      "name": "Carhillion de l'Abîme",
+      "aliases": [
+        "Carhillion",
+        "Carhillion of the Fold"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Quai de la Désolation",
+        "Beffroi de la Lune"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Quai de la Désolation",
+      "role": "Sorcier marchand de sorts",
+      "place": "Sur un ponton près d'un navire",
+      "item": "Bâton et sorts de flèches d'âme",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chancelier-wellager",
+      "name": "Chancelier Wellager",
+      "aliases": [
+        "Wellager",
+        "Chancellor Wellager"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Esprit"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Drangleic",
+      "role": "Spectre qui accueille les visiteurs au château",
+      "place": "L'escalier menant à la salle du trône",
+      "item": "Dague royale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chariot-du-bourreau",
+      "name": "Chariot du bourreau",
+      "aliases": [
+        "Executioner's Chariot"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Squelette"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Purgatoire des Morts-vivants",
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Purgatoire des Morts-vivants",
+      "role": "Char tiré par un cheval squelette",
+      "place": "Un long couloir à leviers",
+      "item": "Faux d'un char de guerre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chevalier-fumerolle",
+      "name": "Chevalier-Fumerolle",
+      "aliases": [
+        "Raime",
+        "Fume Knight"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Forteresse de Fer"
+      ],
+      "region": [
+        "Tour de Brume"
+      ],
+      "combat": [
+        "Physique",
+        "Feu",
+        "Ténèbres"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Tour de Brume",
+      "role": "Chevalier qui trahit le Vieux Roi de fer",
+      "place": "Le pied d'une tour de cendres",
+      "item": "Épée en fumée et ultra espadon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chevalier-miroir",
+      "name": "Chevalier-miroir",
+      "aliases": [
+        "Looking Glass Knight",
+        "Mirror Knight"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Drangleic",
+      "role": "Chevalier dont le bouclier fait apparaître des alliés",
+      "place": "Une terrasse sous l'orage",
+      "item": "Bouclier-miroir",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chloanne-la-lithologue",
+      "name": "Chloanne la Lithologue",
+      "aliases": [
+        "Chloanne",
+        "Stone Trader Chloanne"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula",
+        "Tour des Flammes de Heide",
+        "Aiguille de Terre"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Marchande de pierres et de minerais",
+      "place": "Un moulin de la vallée",
+      "item": "Fragments de titanite",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "creighton-l-aventurier",
+      "name": "Creighton l'Aventurier",
+      "aliases": [
+        "Creighton",
+        "Creighton de Mirrah",
+        "Creighton the Wanderer"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Mirrah"
+      ],
+      "region": [
+        "Forteresse oubliée",
+        "Bosquet des Chasseurs",
+        "Tombe des Saints"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Assassin évadé qui traque un rival",
+      "place": "Une cellule de prison",
+      "item": "Cotte de mailles et casque à pointes",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cromwell-le-redempteur",
+      "name": "Cromwell le Rédempteur",
+      "aliases": [
+        "Cromwell",
+        "Cromwell the Pardoner"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula",
+        "Forêt des Géants défunts"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Prêtre qui absout les péchés",
+      "place": "L'église dans la cour de Majula",
+      "item": "Anneau de morsure de sang",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dragon-ancien",
+      "name": "Dragon ancien",
+      "aliases": [
+        "Ancient Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ et boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire draconique"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire draconique",
+      "role": "Immense dragon qui parle dans les esprits",
+      "place": "Le sommet d'un sanctuaire dans les nuages",
+      "item": "Cœur de brume cendrée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "dragon-gardien",
+      "name": "Dragon gardien",
+      "aliases": [
+        "Guardian Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour des Flammes de Heide",
+        "Forteresse d'Aldia",
+        "Aire du Dragon"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tour des Flammes de Heide",
+      "role": "Dragon artificiel qui garde un passage",
+      "place": "Un pont au sommet de la forteresse",
+      "item": "Âme du Dragon gardien",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "duc-de-tseldora",
+      "name": "Duc de Tseldora",
+      "aliases": [
+        "Duke Tseldora"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Tseldora"
+      ],
+      "region": [
+        "Carrière de Tseldora"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Carrière de Tseldora",
+      "role": "Noble mort entouré d'araignées",
+      "place": "Une chambre privée au fond de la carrière",
+      "item": "Clé du Duc",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "demon-convoiteux",
+      "name": "Démon convoiteux",
+      "aliases": [
+        "Covetous Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Vallée des Récoltes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Vallée des Récoltes",
+      "role": "Ver gras qui dévore les cadavres",
+      "place": "Une fosse sous des cadavres pendus",
+      "item": "Anneau du Serpent d'argent",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "demon-fondeur",
+      "name": "Démon fondeur",
+      "aliases": [
+        "Smelter Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Forteresse de Fer"
+      ],
+      "region": [
+        "Forteresse de Fer",
+        "Passage de Fer"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Fer",
+      "role": "Démon de fer en fusion à la grande épée",
+      "place": "Un pont de la forteresse en fusion",
+      "item": "Grande épée en fusion",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "demone-du-chant",
+      "name": "Démone du Chant",
+      "aliases": [
+        "Demon of Song"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire d'Amana"
+      ],
+      "combat": [
+        "Magie",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire d'Amana",
+      "role": "Créature crapaud qui chante dans la brume",
+      "place": "Une caverne au fond d'un lac",
+      "item": "Âme d'une créature crapaud",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "edde-le-transcendant",
+      "name": "Edde le Transcendant",
+      "aliases": [
+        "Edde",
+        "Transcendent Edde"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Repos du Dragon"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Repos du Dragon",
+      "role": "Fantôme invocable à la grande épée de dragon noir",
+      "place": "La salle du feu de camp près d'une reine",
+      "item": "Espadon de dragon noir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "elana-reine-sordide",
+      "name": "Elana, Reine Sordide",
+      "aliases": [
+        "Elana",
+        "Elana, the Squalid Queen"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Enfant des Ténèbres"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Dragon"
+      ],
+      "combat": [
+        "Ténèbres",
+        "Feu"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Sanctuaire du Dragon",
+      "role": "Reine qui invoque squelettes et un vieux dragon",
+      "place": "Le sanctuaire d'un dragon englouti",
+      "item": "Âme d'Elana",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ellie-coeur-d-acier",
+      "name": "Ellie Cœur-d'Acier",
+      "aliases": [
+        "Ellie",
+        "Steelheart Ellie"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Dragon",
+        "Tour de Brume",
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Sanctuaire du Dragon",
+      "role": "Chevalière invocable dans les trois couronnes",
+      "place": "Devant la porte de brume d'une reine",
+      "item": "Bouclier d'Aurous",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "felicia-la-valeureuse",
+      "name": "Felicia la Valeureuse",
+      "aliases": [
+        "Felicia",
+        "Felicia the Brave"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse oubliée",
+        "Sanctuaire d'Amana"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Chevalière invocable au grand bouclier",
+      "place": "Un bâtiment près d'un lac",
+      "item": "Grande lance de Heide",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "felkin-le-paria",
+      "name": "Felkin le Paria",
+      "aliases": [
+        "Felkin",
+        "Felkin the Outcast"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bosquet des Chasseurs"
+      ],
+      "combat": [
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bosquet des Chasseurs",
+      "role": "Envoûteur rejeté par tous",
+      "place": "Une ruine au milieu du bosquet",
+      "item": "Robe d'envoûteur et masque",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "freja-la-protegee-du-duc",
+      "name": "Freja, la protégée du Duc",
+      "aliases": [
+        "Freja",
+        "Duke's Dear Freja",
+        "The Duke's Dear Freja"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Araignée"
+      ],
+      "affiliation": [
+        "Tseldora"
+      ],
+      "region": [
+        "Carrière de Tseldora"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Carrière de Tseldora",
+      "role": "Araignée géante à deux têtes",
+      "place": "Une mine couverte de toiles",
+      "item": "Grande âme de l'araignée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gardien-des-cloches-d-alken",
+      "name": "Gardien des cloches d'Alken",
+      "aliases": [
+        "Bell Keeper",
+        "Gardien des Cloches",
+        "Bell Keeper of Alken"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Gardiens des cloches"
+      ],
+      "region": [
+        "Beffroi de la Lune"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Beffroi de la Lune",
+      "role": "Vieil homme qui défend les beffrois",
+      "place": "Une tour au sommet d'un beffroi",
+      "item": "Petit anneau de serment",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gardien-des-tombes-agdayne",
+      "name": "Gardien des tombes Agdayne",
+      "aliases": [
+        "Agdayne",
+        "Grave Warden Agdayne"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bosquet des Chasseurs"
+      ],
+      "combat": [
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bosquet des Chasseurs",
+      "role": "Gardien des tombes, marchand d'envoûtements",
+      "place": "Une cave sous des sépultures",
+      "item": "Ensemble d'Agdayne",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gargouilles-du-beffroi",
+      "name": "Gargouilles du beffroi",
+      "aliases": [
+        "Belfry Gargoyles"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Gargouille"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Beffroi de la Lune",
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Beffroi de la Lune",
+      "role": "Statues ailées qui s'éveillent en nombre",
+      "place": "Le toit d'un clocher",
+      "item": "Hallebarde de pierre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gavlan-le-solitaire",
+      "name": "Gavlan le Solitaire",
+      "aliases": [
+        "Gavlan",
+        "Lonesome Gavlan"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Quai de la Désolation",
+        "Aiguille de Terre",
+        "Portes de Pharros"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Quai de la Désolation",
+      "role": "Marchand qui répète son nom à tue-tête",
+      "place": "Une petite maison au bord du quai",
+      "item": "Gemmes de vie",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gilligan-l-artisan",
+      "name": "Gilligan l'Artisan",
+      "aliases": [
+        "Gilligan",
+        "Laddersmith Gilligan"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula",
+        "Quai de la Désolation"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Fabricant d'échelles cupide",
+      "place": "Au bord d'un trou dans le village",
+      "item": "Échelles",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "glencour-l-errant",
+      "name": "Glencour l'Errant",
+      "aliases": [
+        "Glencour",
+        "Masterless Glencour"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour des Flammes de Heide",
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tour des Flammes de Heide",
+      "role": "Chevalier invocable contre un monte-dragon",
+      "place": "Un rebord brisé près d'une porte de brume",
+      "item": "Grande épée de la Lune bleue",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "grandahl-le-guide-obscur",
+      "name": "Grandahl le Guide Obscur",
+      "aliases": [
+        "Grandahl",
+        "Grandhal",
+        "Darkdiver Grandahl"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Pèlerins des Ténèbres"
+      ],
+      "region": [
+        "Ravin noir",
+        "Bois de l'Ombre",
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ravin noir",
+      "role": "Plongeur des Ténèbres, passeur vers les abysses",
+      "place": "Une alcôve cachée par un mur illusoire",
+      "item": "Orbe d'ombre",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gren-la-demi-portion",
+      "name": "Gren la Demi-portion",
+      "aliases": [
+        "Gren",
+        "Titchy Gren"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Fraternité du sang"
+      ],
+      "region": [
+        "Vallée des Récoltes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Vallée des Récoltes",
+      "role": "Chef de serment des duellistes",
+      "place": "Un temple au bout d'une grotte",
+      "item": "Anneau du sang",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "guthry-l-archer",
+      "name": "Guthry l'Archer",
+      "aliases": [
+        "Guthry",
+        "Bowman Guthry"
+      ],
+      "gender": "Femme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Portes de Pharros",
+        "Carrière de Tseldora"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Portes de Pharros",
+      "role": "Archère envahisseuse hors ligne",
+      "place": "Après un feu de camp de Gyrms",
+      "item": "Avelyn",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "imposteur-anonyme",
+      "name": "Imposteur Anonyme",
+      "aliases": [
+        "Nameless Usurper"
+      ],
+      "gender": "Femme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Château de Drangleic",
+        "Crypte des Morts-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Drangleic",
+      "role": "Envahisseuse au couteau de bandit",
+      "place": "Près d'un tableau maudit",
+      "item": "Ensemble de sainte",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kindalur-le-singulier",
+      "name": "Kindalur le Singulier",
+      "aliases": [
+        "Kindalur",
+        "Peculiar Kindalur"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire d'Amana"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire d'Amana",
+      "role": "Envahisseur juste avant un boss du lac",
+      "place": "Près d'une porte de brume du sanctuaire",
+      "item": "Grand marteau",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "la-charogne",
+      "name": "La Charogne",
+      "aliases": [
+        "The Rotten"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Ravin noir"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ravin noir",
+      "role": "Amas de cadavres géant",
+      "place": "Le fond d'un ravin plein de poison",
+      "item": "Grande épée de chair",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "la-pecheresse-oubliee",
+      "name": "La Pécheresse oubliée",
+      "aliases": [
+        "Lost Sinner"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Éminence du Péché"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Éminence du Péché",
+      "role": "Prisonnière qui voulut raviver la Flamme",
+      "place": "Une prison plongée dans le noir",
+      "item": "Épée des Pécheurs et cheveux attachés",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "le-dernier-geant",
+      "name": "Le Dernier Géant",
+      "aliases": [
+        "Last Giant",
+        "The Last Giant"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Géants"
+      ],
+      "region": [
+        "Forêt des Géants défunts"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Premier colosse rencontré, enchaîné",
+      "place": "Une salle sous le château de la forêt",
+      "item": "Bras arraché qui sert de massue",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "le-poursuivant",
+      "name": "Le Poursuivant",
+      "aliases": [
+        "Pursuer",
+        "The Pursuer"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Forteresse de Fer",
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Physique",
+        "Malédiction"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Exécuteur ailé qui traque les maudits",
+      "place": "Un balcon où un oiseau te porte",
+      "item": "Grande épée et bouclier de l'exécuteur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "le-roi-rat",
+      "name": "Le Roi Rat",
+      "aliases": [
+        "Rat King"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Rat"
+      ],
+      "affiliation": [
+        "Serment du Roi rat"
+      ],
+      "region": [
+        "Tombe des Saints",
+        "Portes de Pharros"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tombe des Saints",
+      "role": "Roi des rongeurs qui veut défendre son territoire",
+      "place": "Le bout d'un couloir de prison",
+      "item": "Anneau de la Garde royale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lenigrast-le-forgeron",
+      "name": "Lenigrast le Forgeron",
+      "aliases": [
+        "Lenigrast",
+        "Blacksmith Lenigrast"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Artisan qui a perdu la clé de son atelier",
+      "place": "Une forge près du feu de camp",
+      "item": "Marteau d'enclume",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "les-gardiennes-du-feu",
+      "name": "Les Gardiennes du feu",
+      "aliases": [
+        "Strowen",
+        "Morrel",
+        "Griant",
+        "Les vieilles dames",
+        "Old Ladies",
+        "Fire Keepers"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Gardiennes du feu"
+      ],
+      "region": [
+        "L'Orée"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "L'Orée",
+      "role": "Trois sœurs qui accueillent les maudits",
+      "place": "Une cabane au bout du chemin",
+      "item": "Effigies humaines",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "licia-de-lindelt",
+      "name": "Licia de Lindelt",
+      "aliases": [
+        "Licia",
+        "Licia of Lindeldt"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Lindelt"
+      ],
+      "region": [
+        "Majula",
+        "Vallée des Récoltes"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Prêtresse marchande de miracles",
+      "place": "Une plate-forme de la vallée",
+      "item": "Pierre-clé de la rotonde",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lorrie-l-inflexible",
+      "name": "Lorrie l'Inflexible",
+      "aliases": [
+        "Lorrie",
+        "Steel-willed Lorrie"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Passage de Fer",
+        "Souvenir du Vieux Roi de fer"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Passage de Fer",
+      "role": "Guerrière invocable en armure de mastodonte",
+      "place": "Un passage de fer",
+      "item": "Espadon de mastodonte",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "lucatiel-de-mirrah",
+      "name": "Lucatiel de Mirrah",
+      "aliases": [
+        "Lucatiel",
+        "Lucatiel of Mirrah"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Mirrah"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Bosquet des Chasseurs",
+        "Aiguille de Terre",
+        "Ravin noir",
+        "Forteresse d'Aldia"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Guerrière masquée qui craint de tout oublier",
+      "place": "Une tour d'artillerie",
+      "item": "Masque d'argent et longue épée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "lud-et-zallen-creatures-du-roi",
+      "name": "Lud et Zallen, créatures du Roi",
+      "aliases": [
+        "Lud",
+        "Zallen",
+        "Lud, the King's Pet & Zallen, the King's Pet"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Félin"
+      ],
+      "affiliation": [
+        "Eleum Loyce"
+      ],
+      "region": [
+        "Lisière gelée"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Couronne du Roi d'ivoire",
+      "firstAppearance": "Lisière gelée",
+      "role": "Deux tigres blancs dans le blizzard",
+      "place": "Une plaine gelée balayée par le vent",
+      "item": "Âme des deux tigres",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "luet-le-mercenaire",
+      "name": "Luet le Mercenaire",
+      "aliases": [
+        "Luet",
+        "Sellsword Luet"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Éminence du Péché"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Épée à louer invocable qui attire les coups",
+      "place": "Près d'une porte de brume de la forêt",
+      "item": "Grand bouclier de gloire",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mage-rodeur-et-congregation",
+      "name": "Mage rôdeur et Congrégation",
+      "aliases": [
+        "Prowling Magus",
+        "Congregation",
+        "Prowling Magus and Congregation"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Tseldora"
+      ],
+      "region": [
+        "Carrière de Tseldora"
+      ],
+      "combat": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Carrière de Tseldora",
+      "role": "Fidèles en prière autour d'une prêtresse",
+      "place": "Une église de la carrière",
+      "item": "Âme d'une assemblée en prière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "magerold-de-lanafir",
+      "name": "Magerold de Lanafir",
+      "aliases": [
+        "Magerold",
+        "Magerold of Lanafir"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vestiges du dragon"
+      ],
+      "region": [
+        "Forteresse de Fer"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Fer",
+      "role": "Marchand de gravures et de sorts",
+      "place": "Un couloir latéral de la forteresse",
+      "item": "Sceau de l'Ancien Dragon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "maldron-l-assassin",
+      "name": "Maldron l'Assassin",
+      "aliases": [
+        "Maldron",
+        "Maldron the Assassin"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour de Brume",
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Tour de Brume",
+      "role": "Tueur qui surgit derrière un mur",
+      "place": "Près d'un coffre de fer",
+      "item": "Ensemble d'assassin",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "maughlin-l-armurier",
+      "name": "Maughlin l'Armurier",
+      "aliases": [
+        "Maughlin",
+        "Maughlin the Armorer"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Marchand d'armures avide",
+      "place": "Une maison près du grand puits",
+      "item": "Ensemble d'Aurous",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "mcduff-la-main-sure",
+      "name": "McDuff la Main Sûre",
+      "aliases": [
+        "McDuff",
+        "Steady Hand McDuff"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Crypte des Morts-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Forgeron qui infuse les armes",
+      "place": "Une forge du château de la forêt",
+      "item": "Pierres de forge",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "melentia-la-marchande",
+      "name": "Melentia la Marchande",
+      "aliases": [
+        "Melentia",
+        "Merchant Hag",
+        "Merchant Hag Melentia"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula",
+        "Forêt des Géants défunts"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Vieille colporteuse",
+      "place": "Près d'un feu de camp dans la forêt",
+      "item": "Gemmes de vie",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "melinda-la-bouchere",
+      "name": "Melinda la Bouchère",
+      "aliases": [
+        "Melinda",
+        "Melinda the Butcher"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Dépotoir",
+        "Sanctuaire draconique"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Le Dépotoir",
+      "role": "Envahisseuse à la grande hache",
+      "place": "Au-dessus de mares de goudron",
+      "item": "Ensemble de prisonnier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "messagere-d-emeraude",
+      "name": "Messagère d'Émeraude",
+      "aliases": [
+        "Shanalotte",
+        "Emerald Herald",
+        "Héraut d'émeraude"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula",
+        "Trône du Désir"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Guide qui renforce ta force avec les âmes",
+      "place": "Une falaise face à la mer",
+      "item": "Fiole d'Estus",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "milfanito",
+      "name": "Milfanito",
+      "aliases": [
+        "Milfanitos"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Milfanito"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Château de Drangleic",
+        "Sanctuaire d'Amana"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Drangleic",
+      "role": "Chanteuses qui apaisent les âmes",
+      "place": "Une cage au sommet du château",
+      "item": "Clé de l'Encastré",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "milibeth",
+      "name": "Milibeth",
+      "aliases": [
+        "Milibeth la servante",
+        "Milibeth the Housekeeper"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Gardiennes du feu"
+      ],
+      "region": [
+        "L'Orée"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "L'Orée",
+      "role": "Servante de trois vieilles sœurs",
+      "place": "Une cabane au bout du chemin",
+      "item": "Louche de la servante",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "monte-dragon",
+      "name": "Monte-Dragon",
+      "aliases": [
+        "Dragonrider",
+        "Montes-Dragon"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Tour des Flammes de Heide",
+        "Château de Drangleic",
+        "Sanctuaire d'Amana",
+        "Crypte des Morts-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tour des Flammes de Heide",
+      "role": "Chevalier qui garde un pont étroit",
+      "place": "Une plateforme au-dessus d'un vide",
+      "item": "Hallebarde et bouclier en forme de dragon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "mytha-la-reine-funeste",
+      "name": "Mytha, la Reine funeste",
+      "aliases": [
+        "Mytha",
+        "Mytha, the Baneful Queen"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Aiguille de Terre"
+      ],
+      "combat": [
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Aiguille de Terre",
+      "role": "Reine qui baigne dans le poison",
+      "place": "Le sommet d'un moulin empoisonné",
+      "item": "Ensemble de la reine empoisonneuse",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nadalia-epouse-des-cendres",
+      "name": "Nadalia, Épouse des cendres",
+      "aliases": [
+        "Nadalia",
+        "Nadalia des cendres",
+        "Nadalia, Bride of Ash"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Enfant des Ténèbres"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour de Brume"
+      ],
+      "combat": [
+        "Ténèbres",
+        "Malédiction"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Tour de Brume",
+      "role": "Ennemie fragmentée en idoles",
+      "place": "Des idoles cendrées dans la tour",
+      "item": "Fragments d'âme",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "najka-la-scorpide",
+      "name": "Najka, la Scorpide",
+      "aliases": [
+        "Najka",
+        "Scorpioness Najka"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Homme-scorpion"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bois de l'Ombre"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois de l'Ombre",
+      "role": "Épouse scorpion devenue folle",
+      "place": "Une ruine dans une forêt brumeuse",
+      "item": "Anneau du serpent scorpion",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nashandra",
+      "name": "Nashandra",
+      "aliases": [
+        "Reine Nashandra"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Enfant des Ténèbres"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Château de Drangleic",
+        "Trône du Désir"
+      ],
+      "combat": [
+        "Ténèbres",
+        "Malédiction"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Drangleic",
+      "role": "Reine qui pousse à chercher le roi",
+      "place": "Une salle du château",
+      "item": "Petit anneau de la reine",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "navlaan-le-sorcier-royal",
+      "name": "Navlaan le Sorcier Royal",
+      "aliases": [
+        "Navlaan",
+        "Royal Sorcerer Navlaan"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Forteresse oubliée",
+        "Sanctuaire d'Amana"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Mage enfermé qui confie des contrats",
+      "place": "Une cellule cachée de la forteresse",
+      "item": "Bâton d'un mage de la cour",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nicholai-le-sombre",
+      "name": "Nicholai le Sombre",
+      "aliases": [
+        "Nicholai",
+        "Hexer Nicholai"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Ténèbres"
+      ],
+      "work": "Couronne du Roi d'ivoire",
+      "firstAppearance": "Eleum Loyce la Glaciale",
+      "role": "Envoûteur envahisseur",
+      "place": "Un ascenseur plein de rats de glace",
+      "item": "Ensemble d'envoûteur",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "o-harrah-la-chasseuse-d-hommes",
+      "name": "O'Harrah la Chasseuse d'hommes",
+      "aliases": [
+        "O'Harrah",
+        "Manhunter O'Harrah"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse de Fer"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Fer",
+      "role": "Archère invocable contre un roi de fer",
+      "place": "Une salle près d'un feu de camp",
+      "item": "Arc court de foudre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "olivier-le-collectionneur",
+      "name": "Olivier le Collectionneur",
+      "aliases": [
+        "Oliver",
+        "Oliver the Collector"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse de Fer"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Fer",
+      "role": "Envahisseur qui collectionne les armes rares",
+      "place": "Une salle de la forteresse",
+      "item": "Casque de minotaure",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ornifex-la-forgeronne",
+      "name": "Ornifex la Forgeronne",
+      "aliases": [
+        "Ornifex",
+        "Weaponsmith Ornifex"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Oiseau"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Portes de Pharros",
+        "Carrière de Tseldora"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Portes de Pharros",
+      "role": "Artisane qui transforme les âmes en armes",
+      "place": "Une cage dans la vallée de Tseldora",
+      "item": "Âmes de boss",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "paladin-aurheim",
+      "name": "Paladin Aurheim",
+      "aliases": [
+        "Aurheim",
+        "Holy Knight Aurheim"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Eleum Loyce la Glaciale"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Couronne du Roi d'ivoire",
+      "firstAppearance": "Eleum Loyce la Glaciale",
+      "role": "Chevalier sacré envahisseur",
+      "place": "Après le feu de camp du mur intérieur",
+      "item": "Épée sacrée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pat-le-courtois",
+      "name": "Pat le Courtois",
+      "aliases": [
+        "Pate",
+        "Mild-Mannered Pate"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forêt des Géants défunts",
+        "Bosquet des Chasseurs",
+        "Aiguille de Terre"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forêt des Géants défunts",
+      "role": "Chasseur de trésors aux sourires piégés",
+      "place": "Devant un pont piégé",
+      "item": "Lance de Pate",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pilleur-de-tombes-affaibli-varg-et-cerah",
+      "name": "Pilleur de tombes affaibli, Varg et Cerah",
+      "aliases": [
+        "Pilleur de tombes affaibli",
+        "Soldat ancien Varg",
+        "Cerah l'Ancien Explorateur",
+        "Varg",
+        "Cerah",
+        "Afflicted Graverobber, Ancient Soldier Varg, and Cerah the Old Explorer"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Grotte des morts"
+      ],
+      "combat": [
+        "Physique",
+        "Saignement"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Grotte des morts",
+      "role": "Trio de pilleurs venus chercher un trésor",
+      "place": "Le fond d'une grotte des morts",
+      "item": "Titanite étincelante",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rachel-vivelame",
+      "name": "Rachel Vivelame",
+      "aliases": [
+        "Rachel",
+        "Quicksword Rachel"
+      ],
+      "gender": "Femme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour de Brume"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Tour de Brume",
+      "role": "Envahisseuse agile",
+      "place": "Une tour pleine de rampants cendrés",
+      "item": "Lame torsadée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ray-le-timide",
+      "name": "Ray le Timide",
+      "aliases": [
+        "Ray",
+        "Bashful Ray"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bosquet des Chasseurs"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bosquet des Chasseurs",
+      "role": "Ombre invocable aux deux dagues",
+      "place": "Une cellule du bosquet",
+      "item": "Ensemble de l'Ombre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "recruteur-du-roi-rat",
+      "name": "Recruteur du Roi rat",
+      "aliases": [
+        "Royal Rat Authority"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Rat"
+      ],
+      "affiliation": [
+        "Serment du Roi rat"
+      ],
+      "region": [
+        "Portes de Pharros"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Portes de Pharros",
+      "role": "Rat géant flanqué de petits rats",
+      "place": "Une salle aux portes sculptées",
+      "item": "Faux du rat",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rhoy-l-explorateur",
+      "name": "Rhoy l'Explorateur",
+      "aliases": [
+        "Rhoy",
+        "Rhoy the Explorer"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tombe des Saints"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tombe des Saints",
+      "role": "Envahisseur qui ne vient que hors ligne",
+      "place": "Une échelle des tombes",
+      "item": "Ensemble d'explorateur",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "roenna-l-impitoyable",
+      "name": "Roenna l'Impitoyable",
+      "aliases": [
+        "Roenna",
+        "Reonna",
+        "Merciless Roenna"
+      ],
+      "gender": "Femme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bosquet des Chasseurs"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bosquet des Chasseurs",
+      "role": "Envahisseuse aux lames courbes",
+      "place": "Un chemin à flanc de falaise",
+      "item": "Ensemble de prêtresse noire",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "roi-d-ivoire-brule",
+      "name": "Roi d'ivoire brûlé",
+      "aliases": [
+        "Ivory King",
+        "Burnt Ivory King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Eleum Loyce"
+      ],
+      "region": [
+        "Ancien Chaos"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "Couronne du Roi d'ivoire",
+      "firstAppearance": "Ancien Chaos",
+      "role": "Roi qui s'est sacrifié pour contenir le chaos",
+      "place": "Le cœur d'un chaos sous la ville gelée",
+      "item": "Grande épée enflammée et couronne d'ivoire",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rosabeth-de-melfia",
+      "name": "Rosabeth de Melfia",
+      "aliases": [
+        "Rosabeth",
+        "Rosabeth of Melfia"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula",
+        "Beffroi de la Lune"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Sorcière pétrifiée",
+      "place": "Une statue au fond d'une salle",
+      "item": "Des vêtements à lui rendre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rodeur-sombre",
+      "name": "Rôdeur sombre",
+      "aliases": [
+        "Darklurker"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Ange"
+      ],
+      "affiliation": [
+        "Pèlerins des Ténèbres"
+      ],
+      "region": [
+        "Gouffre obscur millénaire"
+      ],
+      "combat": [
+        "Ténèbres",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Gouffre obscur millénaire",
+      "role": "Ange qui se dédouble dans l'obscurité",
+      "place": "Le fond d'un gouffre ténébreux",
+      "item": "Âme d'un ange déchu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "saulden-le-dechu",
+      "name": "Saulden le Déchu",
+      "aliases": [
+        "Saulden",
+        "Guerrier découragé",
+        "Crestfallen Saulden"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Voie bleue"
+      ],
+      "region": [
+        "Majula"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Guerrier désabusé, chef de serment",
+      "place": "Assis au pied d'un monument",
+      "item": "Sceau bleu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "scarlett-la-devote",
+      "name": "Scarlett la Dévote",
+      "aliases": [
+        "Scarlett",
+        "Devotee Scarlett"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour des Flammes de Heide",
+        "Aiguille de Terre",
+        "Crypte des Morts-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tour des Flammes de Heide",
+      "role": "Fantôme invocable au combat rapproché",
+      "place": "Près de vieux chevaliers",
+      "item": "Masse",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "schmidt-le-chasseur",
+      "name": "Schmidt le Chasseur",
+      "aliases": [
+        "Schmidt",
+        "Lone Hunter Schmidt"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Ravin noir",
+        "Sanctuaire d'Amana"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ravin noir",
+      "role": "Archer invocable dans un ravin",
+      "place": "Le mur près d'une porte de brume du ravin",
+      "item": "Arc composite",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "seigneur-geant",
+      "name": "Seigneur géant",
+      "aliases": [
+        "Giant Lord",
+        "Giant King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Géants"
+      ],
+      "region": [
+        "Souvenirs des Géants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Souvenirs des Géants",
+      "role": "Seigneur d'un peuple venu de l'autre rive",
+      "place": "Le souvenir d'une guerre ancienne",
+      "item": "Grande âme d'un roi colosse",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "seigneurs-squelettiques",
+      "name": "Seigneurs squelettiques",
+      "aliases": [
+        "Skeleton Lords"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Squelette"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bosquet des Chasseurs"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bosquet des Chasseurs",
+      "role": "Trois rois d'os entourés de leurs sbires",
+      "place": "Une crypte de bosquet",
+      "item": "Hallebarde rugissante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sentinelle-ondoyante",
+      "name": "Sentinelle ondoyante",
+      "aliases": [
+        "Flexile Sentry"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Quai de la Désolation",
+        "Bois de l'Ombre"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Quai de la Désolation",
+      "role": "Gardien à deux têtes d'un navire",
+      "place": "La cale d'un bateau",
+      "item": "Deux têtes, deux masses",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sentinelles-des-ruines",
+      "name": "Sentinelles des ruines",
+      "aliases": [
+        "Ruin Sentinels",
+        "Yahim",
+        "Alessia",
+        "Ricce"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Golem"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Forteresse oubliée"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Trois géants d'acier dans une fosse",
+      "place": "Une salle aux passerelles",
+      "item": "Clé d'une sentinelle ou anneau de la Bastille",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "shalquoir-la-douce",
+      "name": "Shalquoir la Douce",
+      "aliases": [
+        "Shalquoir",
+        "Sweet Shalquoir"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Chat"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Majula"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Majula",
+      "role": "Chatte marchande d'anneaux",
+      "place": "Une maison au bord du puits",
+      "item": "Anneau de la chatte",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sharron-l-escrimeuse",
+      "name": "Sharron l'Escrimeuse",
+      "aliases": [
+        "Sharron",
+        "Fencer Sharron"
+      ],
+      "gender": "Femme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse de Fer",
+        "Aire du Dragon"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Fer",
+      "role": "Envahisseuse aux deux épées",
+      "place": "Un pont de la forteresse",
+      "item": "Épée en pierre énigmatique",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "sinh-le-dragon-endormi",
+      "name": "Sinh, le Dragon endormi",
+      "aliases": [
+        "Sinh",
+        "Sinh, the Slumbering Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Repos du Dragon"
+      ],
+      "combat": [
+        "Feu",
+        "Poison"
+      ],
+      "work": "Couronne du Roi englouti",
+      "firstAppearance": "Repos du Dragon",
+      "role": "Dragon empoisonné réveillé par des pillards",
+      "place": "Un nid sous la cité engloutie",
+      "item": "Armure faite d'écailles de dragon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sir-alonne",
+      "name": "Sir Alonne",
+      "aliases": [
+        "Alonne"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Forteresse de Fer"
+      ],
+      "region": [
+        "Souvenir du Vieux Roi de fer"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Couronne du Vieux Roi de fer",
+      "firstAppearance": "Souvenir du Vieux Roi de fer",
+      "role": "Samouraï venu d'une terre lointaine",
+      "place": "Le souvenir d'une forteresse de fer",
+      "item": "Katana et ensemble de samouraï",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "straid-d-olaphis",
+      "name": "Straid d'Olaphis",
+      "aliases": [
+        "Straid",
+        "Straid of Olaphis"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Olaphis"
+      ],
+      "region": [
+        "Forteresse oubliée"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse oubliée",
+      "role": "Sorcier pétrifié qui échange des âmes de boss",
+      "place": "Une cellule close au sommet de la forteresse",
+      "item": "Âmes de boss",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "surveillant-et-defenseur-du-trone",
+      "name": "Surveillant et Défenseur du trône",
+      "aliases": [
+        "Throne Watcher",
+        "Throne Defender",
+        "Throne Watcher and Defender"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Trône du Désir"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Trône du Désir",
+      "role": "Deux gardiens qui se relèvent l'un l'autre",
+      "place": "Une salle de cérémonie au sommet du château",
+      "item": "Ensemble de chevalier gardien",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "targray-des-sentinelles-bleues",
+      "name": "Targray des Sentinelles Bleues",
+      "aliases": [
+        "Targray",
+        "Blue Sentinel Targray"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Sentinelles bleues"
+      ],
+      "region": [
+        "Bois de l'Ombre",
+        "Château de Drangleic"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois de l'Ombre",
+      "role": "Chef des protecteurs de la Voie bleue",
+      "place": "Le sommet d'une tour hantée",
+      "item": "Anneau du serment des protecteurs",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tark-le-scorpide",
+      "name": "Tark le Scorpide",
+      "aliases": [
+        "Tark",
+        "Manscorpion Tark"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Homme-scorpion"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bois de l'Ombre"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois de l'Ombre",
+      "role": "Homme-scorpion qui veut libérer son épouse",
+      "place": "Un abri au fond d'une forêt brumeuse",
+      "item": "Anneau des murmures (pour l'entendre)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "velstadt-l-egide-du-roi",
+      "name": "Velstadt, l'Égide du Roi",
+      "aliases": [
+        "Velstadt",
+        "Velstadt, the Royal Aegis"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Crypte des Morts-vivants"
+      ],
+      "combat": [
+        "Physique",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Crypte des Morts-vivants",
+      "role": "Fidèle garde qui veille sur le roi déchu",
+      "place": "La salle devant le tombeau royal",
+      "item": "Heaume de l'Égide et marteau-cloche",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vendrick",
+      "name": "Vendrick",
+      "aliases": [
+        "Roi Vendrick",
+        "King Vendrick"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Drangleic"
+      ],
+      "region": [
+        "Crypte des Morts-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Crypte des Morts-vivants",
+      "role": "Roi Évidé qui erre dans sa crypte",
+      "place": "Une crypte au fond d'un tombeau",
+      "item": "Couronne du Roi",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vengarl-de-forossa",
+      "name": "Vengarl de Forossa",
+      "aliases": [
+        "Tête de Vengarl",
+        "Vengarl",
+        "Vengarl of Forossa"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Forossa"
+      ],
+      "region": [
+        "Bois de l'Ombre",
+        "Carrière de Tseldora"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois de l'Ombre",
+      "role": "Tête coupée qui cherche son corps",
+      "place": "Une ruine dans la brume",
+      "item": "Armure à cornes et bouclier rouge",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vieux-roi-de-fer",
+      "name": "Vieux Roi de Fer",
+      "aliases": [
+        "Old Iron King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Forteresse de Fer"
+      ],
+      "region": [
+        "Forteresse de Fer"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Fer",
+      "role": "Ancien souverain dévoré par le feu",
+      "place": "Une arène au-dessus de la lave",
+      "item": "Épée des flammes de chaos",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vieux-tueur-de-dragons",
+      "name": "Vieux Tueur de Dragons",
+      "aliases": [
+        "Old Dragonslayer",
+        "Ornstein"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tour des Flammes de Heide"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tour des Flammes de Heide",
+      "role": "Chevalier à la lance, écho d'un héros d'autrefois",
+      "place": "Une cathédrale bleue",
+      "item": "Lance en forme d'éclair",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "villard-croc-de-dragon",
+      "name": "Villard Croc-de-Dragon",
+      "aliases": [
+        "Villard",
+        "Dragonfang Villard"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vestiges du dragon"
+      ],
+      "region": [
+        "Sanctuaire draconique"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire draconique",
+      "role": "Chevalier-dragon envahisseur",
+      "place": "Près d'un œuf pétrifié",
+      "item": "Espadon de dragon noir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vorgel-le-pecheur",
+      "name": "Vorgel le Pécheur",
+      "aliases": [
+        "Vorgel",
+        "Vorgel the Sinner"
+      ],
+      "gender": "Homme",
+      "type": "Envahisseur",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Beffroi de la Lune"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Beffroi de la Lune",
+      "role": "Envahisseur au milieu des chiens",
+      "place": "Un rempart sous un clocher",
+      "item": "Ensemble d'Alonne",
+      "difficulty": "Impossible"
+    }
+  ]
+}
