@@ -3757,3 +3757,167 @@ body {
   color: var(--bl-white);
   box-shadow: inset 0 0 0 1px rgba(244, 244, 241, 0.4);
 }
+
+/* ---------- Jujutsu Kaisen : énergie occulte violette, sceaux et talismans (ofuda), bleu infini ---------- */
+[data-skin="jjk"] {
+  --acc: #a66bff;
+  --acc-ink: #0b0614;
+  --acc-soft: rgba(166, 107, 255, 0.15);
+  --acc-link: #c9a7ff;
+  --jjk-paper: #efe4c8;
+  --jjk-seal: repeating-linear-gradient(135deg, #a66bff 0 6px, #120a1f 6px 12px);
+}
+[data-skin="jjk"] .wd-skin-bg {
+  background:
+    radial-gradient(420px 420px at 85% 12%, rgba(64, 156, 255, 0.16), transparent 65%),
+    radial-gradient(760px 520px at 50% -12%, rgba(140, 70, 255, 0.34), transparent 70%),
+    radial-gradient(520px 360px at 10% 105%, rgba(166, 107, 255, 0.18), transparent 70%),
+    repeating-radial-gradient(circle at 50% 120%, rgba(166, 107, 255, 0.05) 0 2px, transparent 2px 46px),
+    linear-gradient(180deg, #120a1f, #08060d 55%, #050408);
+}
+[data-skin="jjk"] .wd-title,
+[data-skin="jjk"] .wd-modal-title {
+  font-family: var(--font-dela), sans-serif;
+  font-weight: 400;
+  color: #f4efff;
+  letter-spacing: 0.02em;
+}
+[data-skin="jjk"] .wd-title {
+  font-size: clamp(1.8rem, 4.2vw, 2.7rem);
+  text-shadow: 0 0 1px #000, 2px 2px 0 #3b1a73, 0 0 18px rgba(166, 107, 255, 0.75), 0 0 42px rgba(64, 156, 255, 0.3);
+}
+[data-skin="jjk"] .wd-modal-title {
+  color: #c9a7ff;
+}
+/* Panneaux : bord violet, talisman en papier crème sur la gauche */
+[data-skin="jjk"] .wd-panel {
+  border-radius: 6px;
+  border: 1px solid rgba(166, 107, 255, 0.4);
+  background:
+    linear-gradient(90deg, var(--jjk-paper) 0 5px, #b3262f 5px 6px, transparent 6px) left top / 6px 100% no-repeat,
+    linear-gradient(180deg, rgba(20, 13, 32, 0.95), rgba(9, 7, 14, 0.96));
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.9), 0 0 24px -10px rgba(166, 107, 255, 0.55);
+}
+/* Cases en sceau : ruban de scellé rayé en haut, aura violette intérieure */
+[data-skin="jjk"] .wd-cell {
+  border-width: 2px;
+  border-radius: 3px;
+  padding-top: 0.55rem;
+  font-weight: 700;
+  box-shadow: inset 0 0 14px -4px rgba(166, 107, 255, 0.55);
+}
+[data-skin="jjk"] .wd-cell::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 4px;
+  background: var(--jjk-seal);
+  opacity: 0.85;
+}
+[data-skin="jjk"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  pointer-events: none;
+}
+[data-skin="jjk"] .wd-th {
+  font-family: var(--font-dela), sans-serif;
+  font-weight: 400;
+  color: #cdb4ff;
+  letter-spacing: 0.02em;
+}
+[data-skin="jjk"] .wd-av {
+  border: 2px solid #a66bff;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px #08060d, 0 0 12px rgba(166, 107, 255, 0.55);
+}
+[data-skin="jjk"] .wd-hint,
+[data-skin="jjk"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(166, 107, 255, 0.45);
+}
+[data-skin="jjk"] .wd-srch {
+  border: 1px solid rgba(166, 107, 255, 0.55);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #160e24, #0c0913);
+  padding-left: 0.55rem;
+}
+[data-skin="jjk"] .wd-srch:focus-within {
+  border-color: #a66bff;
+  box-shadow: 0 0 0 1px #a66bff, 0 0 22px rgba(166, 107, 255, 0.45), 0 0 40px rgba(64, 156, 255, 0.18);
+}
+[data-skin="jjk"] .wd-srch input::placeholder {
+  color: #a89cc0;
+}
+/* Pastille = talisman crème avec le kanji « malédiction » à l'encre */
+[data-skin="jjk"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2rem;
+  height: 2.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #b3262f 0 4px, var(--jjk-paper) 4px calc(100% - 4px), #b3262f calc(100% - 4px));
+  color: #1a0f2b;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  box-shadow: 0 0 0 1px #08060d, 0 0 12px rgba(166, 107, 255, 0.5);
+  transform: rotate(-4deg);
+}
+[data-skin="jjk"] .wd-sug-box {
+  border: 1px solid rgba(166, 107, 255, 0.45);
+  border-radius: 4px;
+  background: #110b1b;
+}
+[data-skin="jjk"] .wd-opt[aria-selected="true"] {
+  background: rgba(166, 107, 255, 0.2);
+}
+[data-skin="jjk"] .wd-modal {
+  border: 1px solid rgba(166, 107, 255, 0.5);
+  border-radius: 6px;
+  background:
+    var(--jjk-seal) top left / 100% 4px no-repeat,
+    radial-gradient(500px 240px at 50% 0%, rgba(166, 107, 255, 0.2), transparent 70%),
+    linear-gradient(180deg, #160e24, #08060d);
+}
+[data-skin="jjk"] .wd-modal-icon {
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #d8c2ff, #a66bff 45%, #5b2bb5);
+  color: #0b0614;
+}
+[data-skin="jjk"] .wd-reveal {
+  border: 3px solid #a66bff;
+  box-shadow: 0 0 0 3px #08060d, 0 0 0 5px rgba(64, 156, 255, 0.6), 0 0 28px rgba(166, 107, 255, 0.55);
+}
+[data-skin="jjk"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-dela), sans-serif;
+  font-weight: 400;
+}
+[data-skin="jjk"] .wd-btn {
+  border: 1px solid #a66bff;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #7c3aed, #4c1d95);
+  color: #f5f0ff;
+  font-family: var(--font-dela), sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+[data-skin="jjk"] .wd-btn:hover {
+  background: linear-gradient(180deg, #9356ff, #5b21b6);
+  box-shadow: 0 0 16px rgba(166, 107, 255, 0.6);
+}
+[data-skin="jjk"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
