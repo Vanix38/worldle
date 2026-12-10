@@ -1,0 +1,531 @@
+{
+  "id": "valorant",
+  "name": "Valorant",
+  "hintInterval": 5,
+  "gridFields": [
+    "role",
+    "gender",
+    "origin",
+    "continent",
+    "nature",
+    "releaseYear"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme, Non-binaire (Clove) ou Aucun (KAY/O, robot)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Classique",
+      "description": "Rôle officiel dans le jeu : Duelliste, Initiateur, Contrôleur ou Sentinelle."
+    },
+    "origin": {
+      "header": "Origine",
+      "fonction": "Classique",
+      "description": "Pays d'origine d'après le site officiel et le Protocole VALORANT. « Inconnue » pour Omen et Vyse ; KAY/O vient d'un futur alternatif."
+    },
+    "continent": {
+      "header": "Continent",
+      "fonction": "Classique",
+      "description": "Continent du pays d'origine (le Mexique compte en Amérique du Nord, la Turquie et la Russie selon leur grande ville)."
+    },
+    "nature": {
+      "header": "Nature",
+      "fonction": "Classique",
+      "description": "Radiant (pouvoirs nés de la radianite), Non-Radiant (humain qui se bat avec sa technologie) ou Robot (KAY/O)."
+    },
+    "releaseYear": {
+      "header": "Sortie",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de sortie de l'agent ; la flèche indique s'il est sorti avant ou après.",
+      "progressFilter": {
+        "title": "Quelles années de sortie ?",
+        "description": "Coche les années de sortie des agents à deviner. Seuls les agents sortis ces années-là pourront être à deviner.",
+        "allLabel": "Toutes les années (sans limite)",
+        "allSelectedSummary": "Toutes les années"
+      }
+    },
+    "signature": {
+      "header": "Signature",
+      "fonction": "Indice",
+      "description": "Indice 1 : nom français de la capacité signature (touche E).",
+      "hint": {
+        "prompt": "Capacité signature",
+        "icon": "FaCrosshairs",
+        "order": 1
+      }
+    },
+    "ultimate": {
+      "header": "Ultime",
+      "fonction": "Indice",
+      "description": "Indice 2 : nom français de l'ultime (Viper : son passif, l'ultime contient son nom).",
+      "hint": {
+        "prompt": "Ultime",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom de l'agent quand il est connu, et orthographes sans barre oblique (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "role": 1,
+    "origin": 1,
+    "continent": 1,
+    "nature": 1,
+    "releaseYear": 1,
+    "signature": 1,
+    "ultimate": 1,
+    "aliases": 0.8
+  },
+  "characters": [
+    {
+      "id": "astra",
+      "name": "Astra",
+      "aliases": [
+        "Efia Danso"
+      ],
+      "gender": "Femme",
+      "role": "Contrôleur",
+      "origin": "Ghana",
+      "continent": "Afrique",
+      "nature": "Radiant",
+      "releaseYear": 2021,
+      "signature": "Nébuleuse",
+      "ultimate": "Division cosmique"
+    },
+    {
+      "id": "breach",
+      "name": "Breach",
+      "aliases": [
+        "Erik Torsten"
+      ],
+      "gender": "Homme",
+      "role": "Initiateur",
+      "origin": "Suède",
+      "continent": "Europe",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Ligne de fracture",
+      "ultimate": "Onde sismique"
+    },
+    {
+      "id": "brimstone",
+      "name": "Brimstone",
+      "aliases": [
+        "Liam Byrne"
+      ],
+      "gender": "Homme",
+      "role": "Contrôleur",
+      "origin": "États-Unis",
+      "continent": "Amérique du Nord",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Frappe fumigène",
+      "ultimate": "Rayon orbital"
+    },
+    {
+      "id": "chamber",
+      "name": "Chamber",
+      "aliases": [
+        "Vincent Fabron"
+      ],
+      "gender": "Homme",
+      "role": "Sentinelle",
+      "origin": "France",
+      "continent": "Europe",
+      "nature": "Non-Radiant",
+      "releaseYear": 2021,
+      "signature": "Rendez-vous",
+      "ultimate": "Tour de force"
+    },
+    {
+      "id": "clove",
+      "name": "Clove",
+      "aliases": [
+        "Ollie Baird"
+      ],
+      "gender": "Non-binaire",
+      "role": "Contrôleur",
+      "origin": "Royaume-Uni",
+      "continent": "Europe",
+      "nature": "Radiant",
+      "releaseYear": 2024,
+      "signature": "Ruse",
+      "ultimate": "Toujours debout"
+    },
+    {
+      "id": "cypher",
+      "name": "Cypher",
+      "aliases": [
+        "Amir El Amari"
+      ],
+      "gender": "Homme",
+      "role": "Sentinelle",
+      "origin": "Maroc",
+      "continent": "Afrique",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Caméra espionne",
+      "ultimate": "Vol neural"
+    },
+    {
+      "id": "deadlock",
+      "name": "Deadlock",
+      "aliases": [
+        "Iselin Solem"
+      ],
+      "gender": "Femme",
+      "role": "Sentinelle",
+      "origin": "Norvège",
+      "continent": "Europe",
+      "nature": "Non-Radiant",
+      "releaseYear": 2023,
+      "signature": "GravNet",
+      "ultimate": "Annihilation"
+    },
+    {
+      "id": "fade",
+      "name": "Fade",
+      "aliases": [
+        "Hazal Eyletmez"
+      ],
+      "gender": "Femme",
+      "role": "Initiateur",
+      "origin": "Turquie",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2022,
+      "signature": "Hanteur",
+      "ultimate": "Nuit tombante"
+    },
+    {
+      "id": "gekko",
+      "name": "Gekko",
+      "aliases": [
+        "Mateo Armendáriz de la Fuente"
+      ],
+      "gender": "Homme",
+      "role": "Initiateur",
+      "origin": "États-Unis",
+      "continent": "Amérique du Nord",
+      "nature": "Non-Radiant",
+      "releaseYear": 2023,
+      "signature": "Verti",
+      "ultimate": "Mordicus"
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "aliases": [
+        "Varun Batra"
+      ],
+      "gender": "Homme",
+      "role": "Contrôleur",
+      "origin": "Inde",
+      "continent": "Asie",
+      "nature": "Non-Radiant",
+      "releaseYear": 2022,
+      "signature": "Dôme aqueux",
+      "ultimate": "Raz-de-marée"
+    },
+    {
+      "id": "hush",
+      "name": "Hush",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Duelliste",
+      "origin": "Chine",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2026,
+      "signature": "Déplacement",
+      "ultimate": "Suspension"
+    },
+    {
+      "id": "iso",
+      "name": "Iso",
+      "aliases": [
+        "Li Zhao Yu"
+      ],
+      "gender": "Homme",
+      "role": "Duelliste",
+      "origin": "Chine",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2023,
+      "signature": "Tir couplé",
+      "ultimate": "Duel à huis clos"
+    },
+    {
+      "id": "jett",
+      "name": "Jett",
+      "aliases": [
+        "Han Sunwoo"
+      ],
+      "gender": "Femme",
+      "role": "Duelliste",
+      "origin": "Corée du Sud",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2020,
+      "signature": "Vent arrière",
+      "ultimate": "Tempête de lames"
+    },
+    {
+      "id": "kay-o",
+      "name": "KAY/O",
+      "aliases": [
+        "KAYO",
+        "KAY-O",
+        "Kayo"
+      ],
+      "gender": "Aucun",
+      "role": "Initiateur",
+      "origin": "Futur alternatif",
+      "continent": "Inconnu",
+      "nature": "Robot",
+      "releaseYear": 2021,
+      "signature": "POINT/zéro",
+      "ultimate": "CMD/null"
+    },
+    {
+      "id": "killjoy",
+      "name": "Killjoy",
+      "aliases": [
+        "Klara Böhringer"
+      ],
+      "gender": "Femme",
+      "role": "Sentinelle",
+      "origin": "Allemagne",
+      "continent": "Europe",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Tourelle",
+      "ultimate": "Confinement"
+    },
+    {
+      "id": "miks",
+      "name": "Miks",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Contrôleur",
+      "origin": "Croatie",
+      "continent": "Europe",
+      "nature": "Radiant",
+      "releaseYear": 2026,
+      "signature": "Forme d'onde",
+      "ultimate": "Basse sismique"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "aliases": [
+        "Tala Nicole Dimaapi Valdez"
+      ],
+      "gender": "Femme",
+      "role": "Duelliste",
+      "origin": "Philippines",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2022,
+      "signature": "Vitesse supérieure",
+      "ultimate": "Ultra-vitesse"
+    },
+    {
+      "id": "omen",
+      "name": "Omen",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Contrôleur",
+      "origin": "Inconnue",
+      "continent": "Inconnu",
+      "nature": "Radiant",
+      "releaseYear": 2020,
+      "signature": "Voile sombre",
+      "ultimate": "Depuis les ombres"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "aliases": [
+        "Jamie Adeyemi"
+      ],
+      "gender": "Homme",
+      "role": "Duelliste",
+      "origin": "Royaume-Uni",
+      "continent": "Europe",
+      "nature": "Radiant",
+      "releaseYear": 2020,
+      "signature": "Balle courbe",
+      "ultimate": "Revanche"
+    },
+    {
+      "id": "raze",
+      "name": "Raze",
+      "aliases": [
+        "Tayane Alves"
+      ],
+      "gender": "Femme",
+      "role": "Duelliste",
+      "origin": "Brésil",
+      "continent": "Amérique du Sud",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Grenade gigogne",
+      "ultimate": "Bouquet final"
+    },
+    {
+      "id": "reyna",
+      "name": "Reyna",
+      "aliases": [
+        "Zyanya Mondragón"
+      ],
+      "gender": "Femme",
+      "role": "Duelliste",
+      "origin": "Mexique",
+      "continent": "Amérique du Nord",
+      "nature": "Radiant",
+      "releaseYear": 2020,
+      "signature": "Rebuffade",
+      "ultimate": "Impératrice"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "aliases": [
+        "Wei Ling Ying"
+      ],
+      "gender": "Femme",
+      "role": "Sentinelle",
+      "origin": "Chine",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2020,
+      "signature": "Orbe de soin",
+      "ultimate": "Résurrection"
+    },
+    {
+      "id": "skye",
+      "name": "Skye",
+      "aliases": [
+        "Kirra Foster"
+      ],
+      "gender": "Femme",
+      "role": "Initiateur",
+      "origin": "Australie",
+      "continent": "Océanie",
+      "nature": "Radiant",
+      "releaseYear": 2020,
+      "signature": "Guide éclatant",
+      "ultimate": "Traqueurs"
+    },
+    {
+      "id": "sova",
+      "name": "Sova",
+      "aliases": [
+        "Sasha Novikov"
+      ],
+      "gender": "Homme",
+      "role": "Initiateur",
+      "origin": "Russie",
+      "continent": "Europe",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Flèche de reconnaissance",
+      "ultimate": "Fureur du chasseur"
+    },
+    {
+      "id": "tejo",
+      "name": "Tejo",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Initiateur",
+      "origin": "Colombie",
+      "continent": "Amérique du Sud",
+      "nature": "Non-Radiant",
+      "releaseYear": 2025,
+      "signature": "Salve autoguidée",
+      "ultimate": "Apocalypse"
+    },
+    {
+      "id": "veto",
+      "name": "Veto",
+      "aliases": [],
+      "gender": "Homme",
+      "role": "Sentinelle",
+      "origin": "Sénégal",
+      "continent": "Afrique",
+      "nature": "Radiant",
+      "releaseYear": 2025,
+      "signature": "Intercepteur",
+      "ultimate": "Évolution"
+    },
+    {
+      "id": "viper",
+      "name": "Viper",
+      "aliases": [
+        "Sabine Callas"
+      ],
+      "gender": "Femme",
+      "role": "Contrôleur",
+      "origin": "États-Unis",
+      "continent": "Amérique du Nord",
+      "nature": "Non-Radiant",
+      "releaseYear": 2020,
+      "signature": "Écran toxique",
+      "ultimate": "Toxine"
+    },
+    {
+      "id": "vyse",
+      "name": "Vyse",
+      "aliases": [],
+      "gender": "Femme",
+      "role": "Sentinelle",
+      "origin": "Inconnue",
+      "continent": "Inconnu",
+      "nature": "Radiant",
+      "releaseYear": 2024,
+      "signature": "Rose métallique",
+      "ultimate": "Jardin d'acier"
+    },
+    {
+      "id": "waylay",
+      "name": "Waylay",
+      "aliases": [
+        "Ariya Saengkaew"
+      ],
+      "gender": "Femme",
+      "role": "Duelliste",
+      "origin": "Thaïlande",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2025,
+      "signature": "Réfraction",
+      "ultimate": "Croisée des chemins"
+    },
+    {
+      "id": "yoru",
+      "name": "Yoru",
+      "aliases": [
+        "Ryo Kiritani"
+      ],
+      "gender": "Homme",
+      "role": "Duelliste",
+      "origin": "Japon",
+      "continent": "Asie",
+      "nature": "Radiant",
+      "releaseYear": 2021,
+      "signature": "Visite surprise",
+      "ultimate": "Transfert dimensionnel"
+    }
+  ]
+}
