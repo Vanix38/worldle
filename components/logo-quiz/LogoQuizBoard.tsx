@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import type { GameModes } from "@/types/game-modes";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
@@ -13,11 +13,23 @@ import {
   resolveSlotLetters,
 } from "@/lib/logo-quiz-letters";
 import { useLogoQuizProgress } from "@/hooks/useLogoQuizProgress";
-import { getNextLogoId, useLogoQuizState } from "@/hooks/useLogoQuizState";
+import {
+  getFirstUnfoundLogoInOtherSection,
+  getNextLogoId,
+  getNextUnfoundLogoId,
+  useLogoQuizState,
+} from "@/hooks/useLogoQuizState";
+import { getCompletedLogoIds } from "@/lib/logo-quiz-progress";
 import type { LogoQuizPack } from "@/types/logo-quiz";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { LogoDifficultyBadge } from "./LogoDifficultyBadge";
+import {
+  LogoFoundToast,
+  queueLogoFoundToast,
+  getPendingLogoFoundToast,
+  type LogoFoundToastData,
+} from "./LogoFoundToast";
 import { LogoLetterSlot } from "./LogoLetterSlot";
 import { LogoLetterTileButton } from "./LogoLetterTile";
 
@@ -46,13 +58,43 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
   const { isCompleted, unmarkCompleted } = useLogoQuizProgress(pack.id);
 
   const [victoryDismissed, setVictoryDismissed] = useState(false);
+  /** Section (ou pack) terminée juste maintenant : fenêtre de fin au lieu du passage auto. */
+  const [sectionDone, setSectionDone] = useState(false);
+  const [toast, setToast] = useState<LogoFoundToastData | null>(null);
   const won = state?.won ?? false;
   const nextLogoId = getNextLogoId(pack, logoId);
   const listHref = `/logo/${pack.id}`;
+  const section = pack.sections?.find((s) => s.logos.some((l) => l.id === logoId));
+  const wonAtLoad = useRef<boolean | null>(null);
 
+  // Popup de l'icône trouvée juste avant d'arriver ici.
   useEffect(() => {
-    if (won) setVictoryDismissed(false);
-  }, [won]);
+    setToast(getPendingLogoFoundToast());
+  }, []);
+
+  // Icône trouvée pendant la partie (pas un état déjà gagné rechargé) :
+  // passage automatique à la prochaine icône pas encore trouvée de la section.
+  useEffect(() => {
+    if (!hydrated || !target) return;
+    if (wonAtLoad.current === null) {
+      wonAtLoad.current = won;
+      return;
+    }
+    if (!won || wonAtLoad.current) return;
+    wonAtLoad.current = true;
+    const foundToast = queueLogoFoundToast({
+      name: target.name,
+      imageUrl: resolveLogoDisplayUrl(target, true),
+    });
+    const nextUnfound = getNextUnfoundLogoId(pack, logoId, getCompletedLogoIds(pack.id));
+    if (nextUnfound) {
+      router.push(`/logo/${pack.id}/${nextUnfound}`);
+      return;
+    }
+    setToast(foundToast);
+    setSectionDone(true);
+    setVictoryDismissed(false);
+  }, [won, hydrated, target, pack, logoId, router]);
 
   useEffect(() => {
     if (!hydrated || won) return;
@@ -93,6 +135,7 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
 
   const handleReset = () => {
     setVictoryDismissed(true);
+    setSectionDone(false);
     unmarkCompleted(logoId);
     resetGame();
   };
@@ -127,7 +170,11 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
   const pattern = buildAnswerPattern(target.name);
   const wordGroups = groupAnswerPatternByWord(pattern);
   const slotLetters = resolveSlotLetters(state.slots, state.bank);
-  const victoryOpen = won && !victoryDismissed;
+  const victoryOpen = won && sectionDone && !victoryDismissed;
+  const otherSection = victoryOpen
+    ? getFirstUnfoundLogoInOtherSection(pack, logoId, getCompletedLogoIds(pack.id))
+    : null;
+  const doneLogos = section?.logos ?? pack.logos;
   const showFullLogo = won || isCompleted(logoId);
   const displayUrl = resolveLogoDisplayUrl(target, showFullLogo);
 
@@ -276,21 +323,34 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
       <Modal
         isOpen={victoryOpen}
         onClose={() => setVictoryDismissed(true)}
-        title={stripAccents("Bravo !")}
+        title={stripAccents(otherSection ? "Section terminée !" : "Pack terminé !")}
       >
         <div className="space-y-3 text-left">
           <p>
-            {stripAccents("Tu as trouvé :")}{" "}
-            <span className="font-semibold text-white">{stripAccents(target.name)}</span>
+            {stripAccents(
+              section
+                ? `Tu as trouvé les ${doneLogos.length} icônes de « ${section.name} ».`
+                : `Tu as trouvé les ${doneLogos.length} icônes de « ${pack.name} ».`
+            )}
           </p>
-          {nextLogoId ? (
-            <Button type="button" variant="primary" onClick={handleNext} className="w-full">
-              {stripAccents("Icône suivante")}
+          {section && !otherSection ? (
+            <p className="text-sm text-gray-400">
+              {stripAccents(`Toutes les icônes du pack « ${pack.name} » sont trouvées.`)}
+            </p>
+          ) : null}
+          {otherSection ? (
+            <Button
+              type="button"
+              variant="primary"
+              onClick={() => router.push(`/logo/${pack.id}/${otherSection.logoId}`)}
+              className="w-full"
+            >
+              {stripAccents(`Continuer : ${otherSection.sectionName}`)}
             </Button>
           ) : null}
           <Button
             type="button"
-            variant={nextLogoId ? "secondary" : "primary"}
+            variant={otherSection ? "secondary" : "primary"}
             onClick={() => router.push(listHref)}
             className="w-full"
           >
@@ -299,6 +359,8 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
           <GameModeSuggestions modes={modes} />
         </div>
       </Modal>
+
+      <LogoFoundToast toast={toast} />
     </div>
   );
 }

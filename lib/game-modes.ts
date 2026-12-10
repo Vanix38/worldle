@@ -4,6 +4,7 @@ import { getLogoQuizPack, getLogoQuizPacks } from "@/lib/logo-quiz-data";
 import { getAbilityUniverseIds } from "@/lib/abilities-data";
 import { getSplashUniverseIds } from "@/lib/splashes-data";
 import { getItemUniverseIds } from "@/lib/items-data";
+import { getSkinLineUniverseIds } from "@/lib/skinlines-data";
 import { getImplantUniverseIds } from "@/lib/implants-data";
 import { getTitanUniverseIds } from "@/lib/titans-data";
 import { getArenaUniverseIds } from "@/lib/arenas-data";
@@ -13,6 +14,7 @@ import { getNenUniverseIds } from "@/lib/nen-data";
 import { getIntrusUniverseIds } from "@/lib/intrus-data";
 import { getLaughUniverseIds } from "@/lib/laughs-data";
 import { getInspirationUniverseIds } from "@/lib/inspirations-data";
+import { getLoreUniverseIds } from "@/lib/lore-data";
 import { getPosterUniverseIds } from "@/lib/posters-data";
 import { getPerkUniverseIds } from "@/lib/perks-data";
 import { getProUniverseIds } from "@/lib/pros-data";
@@ -110,6 +112,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         id: u.id,
         name: u.name,
         href: `/puzzle/${u.id}`,
+        themes: [u.id],
+      }));
+  },
+  lignee: () => {
+    const ids = new Set(getSkinLineUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "lignee",
+        id: u.id,
+        name: u.name,
+        href: `/lignee/${u.id}`,
         themes: [u.id],
       }));
   },
@@ -259,6 +273,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  lore: () => {
+    const ids = new Set(getLoreUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "lore",
+        id: u.id,
+        name: u.name,
+        href: `/lore/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   affiche: () => {
     const ids = new Set(getPosterUniverseIds());
     return getUniverses()
@@ -334,7 +360,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "implant", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "implant", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

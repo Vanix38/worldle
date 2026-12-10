@@ -316,9 +316,8 @@ export function NenGuessBoard({ universeId, nen, modes }: NenGuessBoardProps) {
               `Tu as trouvé les ${state.ids.length} types de Nen en ${attempts} essai${attempts > 1 ? "s" : ""} !`
             )}
           </p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(state.targetId)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(state.targetId)} />
         </div>
       </Modal>
     </div>

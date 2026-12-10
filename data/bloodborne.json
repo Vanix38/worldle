@@ -1,0 +1,1755 @@
+{
+  "id": "bloodborne",
+  "name": "Bloodborne",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (bêtes, Grands, créatures)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ, Boss, ou PNJ et boss (PNJ qu'on peut aussi affronter : Eileen, Djura, Alfred…)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Monstre (bête), Grand, Parenté, Pthumérien, Messager, Poupée… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Église du Remède, Chœur, École de Mensis, Byrgenwerth, Vilesangs de Cainhurst, Ligue, Atelier, Rêve du chasseur… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Zone",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise. Orange si une zone est commune."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Arcane, Feu, Foudre, Sang, Poison, Folie… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "work": {
+      "header": "Œuvre",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": [
+        "Jeu de base",
+        "The Old Hunters"
+      ],
+      "description": "Jeu de base ou DLC The Old Hunters (d'après la 1ʳᵉ rencontre)."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Jeu de base": [
+          "Centre de Yharnam",
+          "Rêve du chasseur",
+          "Faubourg de la Cathédrale",
+          "Vieux Yharnam",
+          "Hemwick Charnel Lane",
+          "Bois interdits",
+          "Yahar'gul, village invisible",
+          "Byrgenwerth",
+          "Château de Cainhurst",
+          "Frontière des cauchemars",
+          "Faubourg supérieur de la Cathédrale",
+          "Cauchemar de Mensis",
+          "Rêve du chasseur (fin)"
+        ],
+        "The Old Hunters": [
+          "Cauchemar du chasseur",
+          "Salle de recherche",
+          "Village de pêcheurs"
+        ]
+      },
+      "description": "Zone où on le croise pour la première fois, dans l'ordre habituel de progression (flèche avant/après)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet ou souvenir lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "work": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.982
+  },
+  "characters": [
+    {
+      "id": "adella",
+      "name": "Adella",
+      "aliases": [
+        "Sœur Adella",
+        "Adella la nonne",
+        "Sister Adella"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Yahar'gul, village invisible"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Yahar'gul, village invisible",
+      "role": "Nonne de l'Église retenue prisonnière",
+      "place": "Geôles hypogéennes",
+      "item": "Fiole de son sang",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "alfred-chasseur-de-vilesangs",
+      "name": "Alfred, chasseur de Vilesangs",
+      "aliases": [
+        "Alfred",
+        "Alfred le Bourreau",
+        "Alfred, Hunter of Vilebloods"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ordre des bourreaux",
+        "Église du Remède"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale",
+        "Château de Cainhurst"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Bourreau qui traque une reine immortelle",
+      "place": "Autel derrière l'église du Faubourg",
+      "item": "Roue de Logarius",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "amygdala",
+      "name": "Amygdala",
+      "aliases": [
+        "Amygdale"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Frontière des cauchemars",
+        "Faubourg supérieur de la Cathédrale"
+      ],
+      "combat": [
+        "Arcane",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Frontière des cauchemars",
+      "role": "Grande aux bras multiples",
+      "place": "Sommet de la Frontière des cauchemars",
+      "item": "Bras de Grande (arme)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "annalise-reine-des-vilesangs",
+      "name": "Annalise, reine des Vilesangs",
+      "aliases": [
+        "Annalise",
+        "Reine Annalise",
+        "Queen of the Vilebloods",
+        "Annalise, Queen of the Vilebloods"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vilesangs de Cainhurst"
+      ],
+      "region": [
+        "Château de Cainhurst"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Cainhurst",
+      "role": "Reine immortelle sur son trône",
+      "place": "Salle du trône d'un château enneigé",
+      "item": "Chair de reine",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "antal-le-transfuge",
+      "name": "Antal le transfuge",
+      "aliases": [
+        "Antal",
+        "Defector Antal"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "École de Mensis"
+      ],
+      "region": [
+        "Yahar'gul, village invisible"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Yahar'gul, village invisible",
+      "role": "Allié invocable qui a trahi les siens",
+      "place": "Village invisible",
+      "item": "Pioche de l'Église",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "arianna",
+      "name": "Arianna",
+      "aliases": [
+        "Arianna, femme de plaisir"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vilesangs de Cainhurst"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Femme de plaisir qui offre son sang",
+      "place": "Une maison du Faubourg de la Cathédrale",
+      "item": "Fiole de sang au goût étrange",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "brador-assassin-de-l-eglise",
+      "name": "Brador, assassin de l'Église",
+      "aliases": [
+        "Brador",
+        "Brador, Church Assassin"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Cauchemar du chasseur"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Cauchemar du chasseur",
+      "role": "Assassin vêtu d'une peau de bête",
+      "place": "Charnier souterrain",
+      "item": "Saignoir",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cadet-des-jumeaux-madaras",
+      "name": "Cadet des jumeaux Madaras",
+      "aliases": [
+        "Jumeau Madaras",
+        "Younger Madaras Twin"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ligue"
+      ],
+      "region": [
+        "Bois interdits"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois interdits",
+      "role": "Chasseur qui a grandi avec un serpent",
+      "place": "Sous-bois au-delà des moulins",
+      "item": "Sifflet à serpent",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "celui-qui-renaquit",
+      "name": "Celui qui renaquit",
+      "aliases": [
+        "Le Ressuscité",
+        "The One Reborn"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Amalgame"
+      ],
+      "affiliation": [
+        "École de Mensis"
+      ],
+      "region": [
+        "Yahar'gul, village invisible"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Yahar'gul, village invisible",
+      "role": "Amas de cadavres invoqué par des sonneuses de cloche",
+      "place": "Place de l'Autel du village invisible",
+      "item": "Cloche résonnante sinistre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cerveau-de-mensis",
+      "name": "Cerveau de Mensis",
+      "aliases": [
+        "Mother Brain",
+        "Brain of Mensis"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "École de Mensis"
+      ],
+      "region": [
+        "Cauchemar de Mensis"
+      ],
+      "combat": [
+        "Folie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cauchemar de Mensis",
+      "role": "Masse couverte d'yeux qui rend fou à distance",
+      "place": "Balcon d'une tour en ruine",
+      "item": "Fil vivant",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "corbeau-sanglant-de-cainhurst",
+      "name": "Corbeau sanglant de Cainhurst",
+      "aliases": [
+        "Corbeau sanglant",
+        "Bloody Crow of Cainhurst"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vilesangs de Cainhurst"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale"
+      ],
+      "combat": [
+        "Physique",
+        "Sang"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Chasseur ivre de sang traqué par une chasseuse au masque d'oiseau",
+      "place": "Grande Cathédrale",
+      "item": "Chikage",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "damian-erudit-de-mensis",
+      "name": "Damian, érudit de Mensis",
+      "aliases": [
+        "Damian",
+        "Mensis Scholar Damian"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "École de Mensis"
+      ],
+      "region": [
+        "Byrgenwerth",
+        "Faubourg supérieur de la Cathédrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Byrgenwerth",
+      "role": "Allié invocable à la tête en cage",
+      "place": "Collège au bord du lac",
+      "item": "Masque-cage",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "djura",
+      "name": "Djura",
+      "aliases": [
+        "Djura, chasseur déterminé",
+        "Retired Hunter Djura"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Poudrières"
+      ],
+      "region": [
+        "Vieux Yharnam"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Vieux Yharnam",
+      "role": "Chasseur retraité qui protège les bêtes",
+      "place": "Tour de la mitrailleuse",
+      "item": "Mitrailleuse Gatling",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ebrietas-fille-du-cosmos",
+      "name": "Ebrietas, fille du Cosmos",
+      "aliases": [
+        "Ebrietas",
+        "Ebrietas, Daughter of the Cosmos"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Chœur"
+      ],
+      "region": [
+        "Faubourg supérieur de la Cathédrale"
+      ],
+      "combat": [
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg supérieur de la Cathédrale",
+      "role": "Grande vénérée en secret par le Chœur",
+      "place": "Autel du désespoir",
+      "item": "Augure (sort du Chœur)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "eileen-le-corbeau",
+      "name": "Eileen le Corbeau",
+      "aliases": [
+        "Eileen",
+        "Eileen la Corneille",
+        "Eileen, chasseuse du Corbeau",
+        "Eileen the Crow"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Chasseurs de chasseurs"
+      ],
+      "region": [
+        "Centre de Yharnam",
+        "Faubourg de la Cathédrale",
+        "Château de Cainhurst"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Chasseuse de chasseurs ivres de sang",
+      "place": "Tombe d'Oedon",
+      "item": "Lame de miséricorde",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "experiences-ratees",
+      "name": "Expériences ratées",
+      "aliases": [
+        "Échecs vivants",
+        "Living Failures"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Parenté"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Salle de recherche"
+      ],
+      "combat": [
+        "Arcane"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Salle de recherche",
+      "role": "Patients changés en créatures cosmiques",
+      "place": "Jardin de fleurs lumineuses",
+      "item": "Fluide cérébral",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "fausse-iosefka",
+      "name": "Fausse Iosefka",
+      "aliases": [
+        "Iosefka",
+        "Imposter Iosefka",
+        "Iosefka l'imposteur"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Chœur"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Médecin qui usurpe l'identité d'une autre",
+      "place": "Une clinique du Centre de Yharnam",
+      "item": "Fiole de sang améliorée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gehrman-le-premier-chasseur",
+      "name": "Gehrman, le premier chasseur",
+      "aliases": [
+        "Gehrman",
+        "Gerhman",
+        "Gehrman, the First Hunter"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Atelier",
+        "Rêve du chasseur"
+      ],
+      "region": [
+        "Rêve du chasseur",
+        "Rêve du chasseur (fin)"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Rêve du chasseur",
+      "role": "Vieux mentor en fauteuil roulant",
+      "place": "Atelier du Rêve du chasseur",
+      "item": "Lame funéraire",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "gilbert",
+      "name": "Gilbert",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Étranger malade caché derrière une fenêtre",
+      "place": "Près de la première lanterne",
+      "item": "Lance-flammes",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "habitant-de-la-chapelle",
+      "name": "Habitant de la chapelle",
+      "aliases": [
+        "Habitant de la chapelle d'Oedon",
+        "Oedon Chapel Dweller"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Bossu qui accueille les survivants",
+      "place": "Chapelle d'Oedon",
+      "item": "Rune « Oedon sans forme »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "henriett",
+      "name": "Henriett",
+      "aliases": [
+        "Vieille chasseuse Henriett",
+        "Old Hunter Henriett"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vieux chasseurs"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale",
+        "Cauchemar du chasseur"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Alliée invocable au chapeau haut-de-forme",
+      "place": "Près de la première porte du Faubourg",
+      "item": "Marteau-épée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "henryk",
+      "name": "Henryk",
+      "aliases": [
+        "Vieux chasseur Henryk",
+        "Old Hunter Henryk"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Vieux chasseurs"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Vieux chasseur ivre de sang, ancien partenaire d'un prêtre",
+      "place": "Tombe d'Oedon",
+      "item": "Tromblon du chasseur",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kos",
+      "name": "Kos",
+      "aliases": [
+        "Kosm"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village de pêcheurs"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Village de pêcheurs",
+      "role": "Grande morte, échouée sur une plage",
+      "place": "Plage au bout du village",
+      "item": "Placenta",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "l-homme-mefiant",
+      "name": "L'Homme méfiant",
+      "aliases": [
+        "Homme suspicieux",
+        "Narrow Minded Man"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Habitant qui se méfie des étrangers",
+      "place": "Ruelle brumeuse du Faubourg",
+      "item": "Fiole de sang",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "la-poupee",
+      "name": "La Poupée",
+      "aliases": [
+        "Poupée",
+        "The Doll"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Poupée"
+      ],
+      "affiliation": [
+        "Rêve du chasseur"
+      ],
+      "region": [
+        "Rêve du chasseur"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Rêve du chasseur",
+      "role": "Pantin vivant qui canalise les échos de sang",
+      "place": "Devant l'atelier du Rêve du chasseur",
+      "item": "Petit ornement capillaire",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "la-sorciere-de-hemwick",
+      "name": "La sorcière de Hemwick",
+      "aliases": [
+        "Sorcière de Hemwick",
+        "Witch of Hemwick",
+        "The Witch of Hemwick"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Hemwick Charnel Lane"
+      ],
+      "combat": [
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hemwick Charnel Lane",
+      "role": "Vieille femme qui collectionne les yeux",
+      "place": "Une maison isolée au bout du charnier",
+      "item": "Œil injecté de sang",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "la-vieille-femme",
+      "name": "La vieille femme",
+      "aliases": [
+        "Vieille dame",
+        "Lonely Old Dear"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Vieille dame acariâtre qui méprise les chasseurs",
+      "place": "Une maison pleine de chiens en cage",
+      "item": "Sédatif",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lady-maria-de-la-tour-astrale",
+      "name": "Lady Maria de la Tour astrale",
+      "aliases": [
+        "Maria",
+        "Lady Maria",
+        "Lady Maria of the Astral Clocktower"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Atelier"
+      ],
+      "region": [
+        "Salle de recherche"
+      ],
+      "combat": [
+        "Physique",
+        "Sang",
+        "Feu"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Salle de recherche",
+      "role": "Chasseuse qui garde une horloge",
+      "place": "Sommet du bâtiment, devant une grande horloge",
+      "item": "Rakuyo",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "laurence-le-premier-vicaire",
+      "name": "Laurence, le premier vicaire",
+      "aliases": [
+        "Laurence",
+        "Laurence, the First Vicar"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Cauchemar du chasseur"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Cauchemar du chasseur",
+      "role": "Fondateur de l'Église devenu bête de feu",
+      "place": "Grande cathédrale du cauchemar",
+      "item": "Crâne du premier vicaire",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "les-messagers",
+      "name": "Les Messagers",
+      "aliases": [
+        "Messagers",
+        "Messager",
+        "Messengers"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Messager"
+      ],
+      "affiliation": [
+        "Rêve du chasseur"
+      ],
+      "region": [
+        "Centre de Yharnam",
+        "Rêve du chasseur"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Petites créatures qui offrent les premières armes",
+      "place": "Au pied des pierres tombales",
+      "item": "Ruban blanc de messager",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ludwig-l-epee-sacree",
+      "name": "Ludwig, l'Épée sacrée",
+      "aliases": [
+        "Ludwig",
+        "Ludwig le Maudit",
+        "Ludwig, the Accursed",
+        "Ludwig, the Holy Blade"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Monstre"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Cauchemar du chasseur"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Cauchemar du chasseur",
+      "role": "Premier chasseur de l'Église devenu bête",
+      "place": "Sous la cathédrale du cauchemar",
+      "item": "Épée sacrée du clair de lune",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "martyr-logarius",
+      "name": "Martyr Logarius",
+      "aliases": [
+        "Logarius",
+        "Martyre Logarius"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ordre des bourreaux",
+        "Église du Remède"
+      ],
+      "region": [
+        "Château de Cainhurst"
+      ],
+      "combat": [
+        "Arcane",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Cainhurst",
+      "role": "Chef des bourreaux, gardien d'une couronne",
+      "place": "Toit du château de Cainhurst",
+      "item": "Couronne de l'illusion",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "maitre-willem",
+      "name": "Maître Willem",
+      "aliases": [
+        "Willem",
+        "Maitre Willem",
+        "Master Willem"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Byrgenwerth"
+      ],
+      "region": [
+        "Byrgenwerth"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Byrgenwerth",
+      "role": "Doyen aveugle d'un collège au bord d'un lac",
+      "place": "Balcon au-dessus du Lac lunaire",
+      "item": "Fauteuil à bascule",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mendiant-afflige",
+      "name": "Mendiant affligé",
+      "aliases": [
+        "Mendiant suspect",
+        "Afflicted Beggar"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Monstre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bois interdits"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois interdits",
+      "role": "Vagabond qui cherche un refuge pour la nuit",
+      "place": "Sommet d'un moulin",
+      "item": "Pilule de sang bestial",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "messagers-du-bain",
+      "name": "Messagers du bain",
+      "aliases": [
+        "Bath Messengers"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Messager"
+      ],
+      "affiliation": [
+        "Rêve du chasseur"
+      ],
+      "region": [
+        "Rêve du chasseur"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Rêve du chasseur",
+      "role": "Boutique qui se paie en échos de sang",
+      "place": "Une vasque près de l'atelier",
+      "item": "Haut-de-forme de messager",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "micolash-hote-du-cauchemar",
+      "name": "Micolash, hôte du cauchemar",
+      "aliases": [
+        "Micolash",
+        "Micolash, Host of the Nightmare"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "École de Mensis"
+      ],
+      "region": [
+        "Cauchemar de Mensis"
+      ],
+      "combat": [
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cauchemar de Mensis",
+      "role": "Érudit fou qui s'enfuit en chantant",
+      "place": "Labyrinthe du château du cauchemar",
+      "item": "Cage de Mensis",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ministre-du-sang",
+      "name": "Ministre du sang",
+      "aliases": [
+        "Blood Minister",
+        "Vieillard en fauteuil roulant"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Vieillard qui pratique la toute première transfusion",
+      "place": "Une clinique de Yharnam (introduction)",
+      "item": "Contrat de transfusion",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "monstre-affame",
+      "name": "Monstre affamé",
+      "aliases": [
+        "Bête affamée",
+        "Blood-starved Beast"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Vieux Yharnam"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Vieux Yharnam",
+      "role": "Bête empoisonnée tapie dans une église en ruine",
+      "place": "Église du Bon Calice",
+      "item": "Calice de Pthumeru",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "monstre-clerical",
+      "name": "Monstre clérical",
+      "aliases": [
+        "Bête cléricale",
+        "Cleric Beast"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Premier monstre géant du jeu",
+      "place": "Le Grand Pont",
+      "item": "Ses bois difformes",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "nourrice-de-mergo",
+      "name": "Nourrice de Mergo",
+      "aliases": [
+        "Mergo's Wet Nurse"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cauchemar de Mensis"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cauchemar de Mensis",
+      "role": "Grande qui veille sur un nouveau-né invisible",
+      "place": "Sommet du château du cauchemar",
+      "item": "Tiers de cordon ombilical",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ombre-de-yharnam",
+      "name": "Ombre de Yharnam",
+      "aliases": [
+        "Ombres de Yharnam",
+        "Shadow of Yharnam"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Pthumérien"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bois interdits"
+      ],
+      "combat": [
+        "Physique",
+        "Feu",
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois interdits",
+      "role": "Trio de gardiens masqués",
+      "place": "Rivière au fond des Bois interdits",
+      "item": "Chandelier et serpents",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "orphelin-de-kos",
+      "name": "Orphelin de Kos",
+      "aliases": [
+        "Orphan of Kos"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village de pêcheurs"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Village de pêcheurs",
+      "role": "Nouveau-né d'une Grande échouée",
+      "place": "Plage au bout du village",
+      "item": "Parasite (arme)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "paarl-sombrebete",
+      "name": "Paarl sombrebête",
+      "aliases": [
+        "Paarl",
+        "Sombrebête Paarl",
+        "Darkbeast Paarl"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Vieux Yharnam"
+      ],
+      "combat": [
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Vieux Yharnam",
+      "role": "Bête squelettique chargée d'électricité",
+      "place": "Sous le Vieux Yharnam, par les geôles",
+      "item": "Insigne du chasseur étincelle",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patches-l-araignee",
+      "name": "Patches l'Araignée",
+      "aliases": [
+        "Patches",
+        "Patches the Spider"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Bois interdits",
+        "Faubourg supérieur de la Cathédrale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois interdits",
+      "role": "Tête humaine sur un corps d'araignée",
+      "place": "Derrière une porte des Bois interdits",
+      "item": "Pierre d'amygdale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "presence-lunaire",
+      "name": "Présence lunaire",
+      "aliases": [
+        "Moon Presence"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Rêve du chasseur"
+      ],
+      "region": [
+        "Rêve du chasseur (fin)"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Rêve du chasseur (fin)",
+      "role": "Grande qui maintient le rêve",
+      "place": "Fin du rêve, sous la lune rouge",
+      "item": "Trois tiers de cordon ombilical",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pretre-du-village-de-pecheurs",
+      "name": "Prêtre du village de pêcheurs",
+      "aliases": [
+        "Fishing Hamlet Priest",
+        "Vieux pêcheur"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Homme-poisson"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village de pêcheurs"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Village de pêcheurs",
+      "role": "Vieillard difforme qui maudit la ville",
+      "place": "Sentier près de la lanterne du village",
+      "item": "Breuvage maudit",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "pere-gascoigne",
+      "name": "Père Gascoigne",
+      "aliases": [
+        "Gascoigne",
+        "Father Gascoigne"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Monstre"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Centre de Yharnam"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Centre de Yharnam",
+      "role": "Prêtre étranger qui chasse jusqu'à la folie",
+      "place": "Tombe d'Oedon",
+      "item": "Boîte à musique",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "rom-l-araignee-stupide",
+      "name": "Rom, l'araignée stupide",
+      "aliases": [
+        "Rom",
+        "Rom, the Vacuous Spider",
+        "Rom, l'Araignée vacuité"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Grand"
+      ],
+      "affiliation": [
+        "Byrgenwerth"
+      ],
+      "region": [
+        "Byrgenwerth"
+      ],
+      "combat": [
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Byrgenwerth",
+      "role": "Grande qui cache un secret sous un lac",
+      "place": "Lac lunaire",
+      "item": "Rune « Lac »",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sainte-adeline",
+      "name": "Sainte Adeline",
+      "aliases": [
+        "Adeline",
+        "Saint Adeline"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Salle de recherche"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Salle de recherche",
+      "role": "Patiente qui réclame du fluide cérébral",
+      "place": "Chambre près de la lanterne de la salle",
+      "item": "Fiole de son sang",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "simon-l-afflige",
+      "name": "Simon l'Affligé",
+      "aliases": [
+        "Simon",
+        "Simon the Harrowed"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Cauchemar du chasseur",
+        "Salle de recherche"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Cauchemar du chasseur",
+      "role": "Chasseur à l'arc qui cherche un secret",
+      "place": "Église du cauchemar",
+      "item": "Lame-arc",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "valtr-maitre-de-la-ligue",
+      "name": "Valtr, maître de la Ligue",
+      "aliases": [
+        "Valtr",
+        "Valtr, Master of the League"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ligue"
+      ],
+      "region": [
+        "Bois interdits"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bois interdits",
+      "role": "Chef d'une confédération qui traque la vermine",
+      "place": "Moulin près de la lanterne",
+      "item": "Heaume-seau en fer",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vicaire-amelia",
+      "name": "Vicaire Amelia",
+      "aliases": [
+        "Amelia",
+        "Vicar Amelia"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Monstre"
+      ],
+      "affiliation": [
+        "Église du Remède"
+      ],
+      "region": [
+        "Faubourg de la Cathédrale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg de la Cathédrale",
+      "role": "Vicaire changée en bête pendant sa prière",
+      "place": "Grande Cathédrale",
+      "item": "Pendentif doré",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "yamamura-le-vagabond",
+      "name": "Yamamura le Vagabond",
+      "aliases": [
+        "Yamamura",
+        "Yamamura the Wanderer"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ligue"
+      ],
+      "region": [
+        "Cauchemar du chasseur"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "The Old Hunters",
+      "firstAppearance": "Cauchemar du chasseur",
+      "role": "Chasseur venu de l'Orient lointain",
+      "place": "Cellule souterraine",
+      "item": "Haori kaki",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "yharnam-reine-pthumerienne",
+      "name": "Yharnam, reine pthumérienne",
+      "aliases": [
+        "Reine Yharnam",
+        "Yharnam, Pthumerian Queen"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Pthumérien"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cauchemar de Mensis"
+      ],
+      "combat": [
+        "Arcane",
+        "Sang"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cauchemar de Mensis",
+      "role": "Reine en robe blanche ensanglantée",
+      "place": "Château du cauchemar",
+      "item": "Grand calice de Pthumeru Ihyll",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yurie-la-derniere-erudite",
+      "name": "Yurie, la dernière érudite",
+      "aliases": [
+        "Yurie",
+        "Yurie, the Last Scholar"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Chœur"
+      ],
+      "region": [
+        "Byrgenwerth"
+      ],
+      "combat": [
+        "Physique",
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Byrgenwerth",
+      "role": "Érudite du Chœur qui garde un collège abandonné",
+      "place": "Rez-de-chaussée du collège",
+      "item": "Rosmarinus",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "emissaire-celeste",
+      "name": "Émissaire céleste",
+      "aliases": [
+        "Emissaire celeste",
+        "Celestial Emissary"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Parenté"
+      ],
+      "affiliation": [
+        "Chœur"
+      ],
+      "region": [
+        "Faubourg supérieur de la Cathédrale"
+      ],
+      "combat": [
+        "Arcane"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Faubourg supérieur de la Cathédrale",
+      "role": "Créature bleue cachée parmi ses semblables",
+      "place": "Jardins de Lumenfleurs",
+      "item": "Rune « Œil »",
+      "difficulty": "Moyen"
+    }
+  ]
+}
