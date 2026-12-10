@@ -101,7 +101,10 @@ export function RankingTable<R extends { rank: number; pseudo: string }>({
   me,
   columns,
   empty,
+  subline,
 }: {
+  /** Affiché sous le pseudo sur mobile seulement (à la place des colonnes `wide`). */
+  subline?: (row: R) => ReactNode;
   rows: R[] | null;
   error: string | null;
   me: string | null;
@@ -138,11 +141,16 @@ export function RankingTable<R extends { rank: number; pseudo: string }>({
               <td className="rounded-l-lg px-2 py-2 text-center font-bold">
                 {r.rank <= 3 ? MEDALS[r.rank - 1] : r.rank}
               </td>
-              <td className="max-w-[10rem] truncate px-2 py-2 font-semibold sm:max-w-none">{r.pseudo}</td>
+              <td className="max-w-[10rem] truncate px-2 py-2 font-semibold sm:max-w-none">
+                {r.pseudo}
+                {subline ? <div className="truncate text-xs font-normal sm:hidden">{subline(r)}</div> : null}
+              </td>
               {columns.map((c, ci) => (
                 <td
                   key={c.header}
                   className={`whitespace-nowrap px-2 py-2 text-right tabular-nums ${ci === columns.length - 1 ? "rounded-r-lg" : ""} ${
+                    ci === columns.length - 2 && columns[columns.length - 1].wide ? "max-sm:rounded-r-lg" : ""
+                  } ${
                     c.wide ? "hidden sm:table-cell" : ""
                   }`}
                 >
