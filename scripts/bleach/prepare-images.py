@@ -9,7 +9,16 @@ safe = lambda f: re.sub(r'\.(png|webp|gif|jpe?g)$', '', re.sub(r'[^A-Za-z0-9._()
 pool = {}
 for e in extra:
     for f in os.listdir(e): pool[f] = os.path.join(e, f)
-OVERRIDE = {}  # titre -> nom de fichier préféré
+OVERRIDE = {  # titre -> image préférée (nom « sûr » .jpg, cherchée aussi dans les dossiers en plus)
+    'Grand Fisher': 'Ep9GrandFisher.jpg', 'Haineko (Zanpakutō spirit)': 'Haineko_Mughsot_(ep262).jpg',
+    'Hōzukimaru (Zanpakutō spirit)': 'Hozikamru_(spirit)_Ep265.jpg', 'Kazeshini (Zanpakutō spirit)': 'Kazeshini_Full_Body_(ep260).jpg',
+    'Minazuki (Zanpakutō spirit)': 'Minazukispirit.jpg', 'Hisagomaru (Zanpakutō spirit)': 'Hisagomaru.jpg',
+    'Suzumebachi (Zanpakutō spirit)': 'Suzumebachi_Mugshot.jpg', 'Tenken (Zanpakutō spirit)': 'Tenken_(spirit)_Mugshot.jpg',
+    'Wabisuke (Zanpakutō spirit)': 'Wabisuke_(spirit)_full_shot.jpg', 'Kokutō': 'THVKokutoProfile.jpg', 'Murakumo': 'THVMurakumoProfile.jpg',
+    'Masayoshi': 'Episode315Masayoshi.jpg', 'Mayu': 'Episode315Mayu.jpg', 'Oscar Joaquín de la Rosa': 'Abuelo_(ep249).jpg',
+    'Ginrei Kuchiki': 'Ginreikuchiki.jpg', 'Shinta Seko': 'Seko_Shinta.jpg', 'Sugama': 'Sugama.jpg',
+    'Tapeworm Hollow': 'Ep314TapewormHollowProfile.jpg', 'Lisa Yadōmaru': 'Ep123LisaProfile.jpg',
+}
 n = 0
 for line in open(roster):
     if line.startswith('#') or not line.strip(): continue
@@ -25,7 +34,8 @@ for line in open(roster):
         s += {'2001': 0, '2003': 1, '2013': 9, '2015': 10}.get(l, 3)
         if re.search(r'post-war|NBFH|hollow|young|child|youth|adjuchas|alt', f + ' ' + l, re.I): s += 8
         return s
-    best = OVERRIDE.get(t) or (sorted(cands, key=score)[0] if cands else None)
+    if OVERRIDE.get(t) in pool: cands[OVERRIDE[t]] = pool[OVERRIDE[t]]
+    best = (OVERRIDE.get(t) if OVERRIDE.get(t) in cands else None) or (sorted(cands, key=score)[0] if cands else None)
     if not best: print('SANS IMAGE', t); continue
     shutil.copy(cands[best], os.path.join(dst, id + '.jpg')); n += 1
 print(n, 'images')
