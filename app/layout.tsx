@@ -29,6 +29,7 @@ import {
   Shippori_Mincho_B1,
   Special_Elite,
   Teko,
+  Zen_Antique,
   Zen_Maru_Gothic,
   UnifrakturMaguntia,
 } from "next/font/google";
@@ -91,8 +92,10 @@ const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", 
 
 const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
 
+const zenAntique = Zen_Antique({ subsets: ["latin"], weight: "400", variable: "--font-zen-antique", display: "swap" });
+
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka, zenAntique,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
