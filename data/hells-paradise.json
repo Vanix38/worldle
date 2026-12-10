@@ -1,0 +1,1313 @@
+{
+ "id": "hells-paradise",
+ "name": "Hell's Paradise",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme, Femme, ou « Les deux » pour les Tensen qui changent de sexe."
+  },
+  "race": {
+   "header": "Race",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Humain, Tensen, Dōshi ou Hōko (homme-arbre)."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Clan Yamada (bourreaux), Condamnés, Iwagakure, Seigneur Tensen, Shogunat, Frères Aza, Sanka… « Aucune » sinon. Orange si une affiliation est commune."
+  },
+  "element": {
+   "header": "Élément",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Élément du Tao (Wu Xing) d'après le wiki : Bois, Feu, Terre, Métal ou Eau ; « Inconnu » sinon."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm d'après le wiki ; « ? » si inconnue ou variable (Tensen)."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît, flashbacks compris (flèche avant/après).",
+   "order": {
+    "Saison 1": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11",
+     "Épisode 12",
+     "Épisode 13"
+    ],
+    "Saison 2": [
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22",
+     "Épisode 23",
+     "Épisode 24",
+     "Épisode 25"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant, Mort ou Inconnu à la fin de la saison 2. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Rôle",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "ability": {
+   "header": "Capacité",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Capacité ou technique",
+    "icon": "FaBolt",
+    "order": 3
+   }
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "race": 1,
+  "affiliation": 1,
+  "element": 1,
+  "size": 0.6,
+  "firstAppearance": 1,
+  "status": 1,
+  "role": 1,
+  "link": 1,
+  "ability": 1,
+  "difficulty": 1,
+  "aliases": 0.836
+ },
+ "characters": [
+  {
+   "id": "adachi-matagoro",
+   "name": "Adachi Matagorō",
+   "aliases": [
+    "Adachi Matagoro"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Tueur condamné à mort",
+   "link": "Tué par Chōbei lors de la sélection",
+   "ability": "Aucune connue",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "akaginu",
+   "name": "Akaginu",
+   "aliases": [
+    "Courtisane cannibale"
+   ],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Feu",
+   "size": 163,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Courtisane cannibale condamnée",
+   "link": "Exécutée par son Asaemon sur l'île",
+   "ability": "Aucune connue",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 3"
+    }
+   ]
+  },
+  {
+   "id": "aoki",
+   "name": "Aoki",
+   "aliases": [],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Shogunat",
+   "element": "Eau",
+   "size": 175,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Vassal du shogun",
+   "link": "Organise la sélection des condamnés",
+   "ability": "Aucune",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "chobei",
+   "name": "Aza Chōbei",
+   "aliases": [
+    "Chōbei",
+    "Chobei",
+    "Aza Chobei",
+    "Roi des bandits",
+    "Fuwa Chōbei"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": [
+    "Condamnés",
+    "Frères Aza"
+   ],
+   "element": "Métal",
+   "size": 176,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Roi des bandits condamné",
+   "link": "Grand frère de Tōma",
+   "ability": "Régénération (devenu immortel)",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "toma",
+   "name": "Aza Tōma",
+   "aliases": [
+    "Tōma",
+    "Toma",
+    "Aza Toma",
+    "Yamada Asaemon Tōma"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": [
+    "Clan Yamada",
+    "Frères Aza"
+   ],
+   "element": "Terre",
+   "size": 175,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Bandit déguisé en Asaemon",
+   "link": "Petit frère de Chōbei",
+   "ability": "Sabre et stratégie",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "chef-d-iwagakure",
+   "name": "Chef d'Iwagakure",
+   "aliases": [
+    "Chef du village",
+    "Iwagakure Chief"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Terre",
+   "size": 179,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Chef du village caché d'Iwagakure",
+   "link": "Père de Yui, a formé Gabimaru",
+   "ability": "Techniques secrètes d'Iwagakure",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "doshi-tentacules",
+   "name": "Dōshi à tentacules",
+   "aliases": [
+    "Doshi à tentacules",
+    "Tentacle Doshi"
+   ],
+   "gender": "Homme",
+   "race": "Dōshi",
+   "affiliation": "Seigneur Tensen",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "role": "Disciple des Tensen",
+   "link": "Capturé par les frères Aza",
+   "ability": "Tentacules",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "doshi-laitue",
+   "name": "Dōshi laitue",
+   "aliases": [
+    "Doshi laitue",
+    "Lettuce Doshi"
+   ],
+   "gender": "Homme",
+   "race": "Dōshi",
+   "affiliation": "Seigneur Tensen",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 17",
+   "status": "Inconnu",
+   "role": "Disciple des Tensen",
+   "link": "Rencontré par le second débarquement",
+   "ability": "Inconnue",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "mukade-doshi",
+   "name": "Dōshi mille-pattes",
+   "aliases": [
+    "Doshi mille-pattes",
+    "Centipede Doshi"
+   ],
+   "gender": "Homme",
+   "race": "Dōshi",
+   "affiliation": "Seigneur Tensen",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Mort",
+   "role": "Disciple des Tensen",
+   "link": "Tué par Gabimaru et Gantetsusai",
+   "ability": "Mille-pattes au corps dur",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 11"
+    }
+   ]
+  },
+  {
+   "id": "doshi-papillon",
+   "name": "Dōshi papillon",
+   "aliases": [
+    "Doshi papillon",
+    "Butterfly Doshi"
+   ],
+   "gender": "Homme",
+   "race": "Dōshi",
+   "affiliation": "Seigneur Tensen",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 11",
+   "status": "Vivant",
+   "role": "Disciple des Tensen",
+   "link": "Affronte Gabimaru et Gantetsusai",
+   "ability": "Nuée de papillons",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "eizen",
+   "name": "Eizen",
+   "aliases": [
+    "Yamada Asaemon Eizen",
+    "Ei-san"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Bois",
+   "size": 180,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Bourreau du clan Yamada (1ᵉʳ rang)",
+   "link": "Asaemon chargé de Rokurota",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 3"
+    }
+   ]
+  },
+  {
+   "id": "fuchi",
+   "name": "Fuchi",
+   "aliases": [
+    "Yamada Asaemon Fuchi"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Métal",
+   "size": 148,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Bourreau et anatomiste (9ᵉ rang)",
+   "link": "Asaemon chargé de Gantetsusai",
+   "ability": "Connaissances en anatomie",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "gabimaru",
+   "name": "Gabimaru",
+   "aliases": [
+    "Gabimaru le Vide",
+    "Saku"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": [
+    "Condamnés",
+    "Iwagakure"
+   ],
+   "element": "Feu",
+   "size": 150,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Shinobi condamné à mort",
+   "link": "Mari de Yui, surveillé par Sagiri",
+   "ability": "Ninpō : Hiboshi (corps en feu)",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "gantetsusai",
+   "name": "Gantetsusai",
+   "aliases": [
+    "Tamiya Gantetsusai",
+    "Tetsunosuke",
+    "Dragon du sabre"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Feu",
+   "size": 222,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Épéiste condamné à mort",
+   "link": "Condamné surveillé par Fuchi",
+   "ability": "Force colossale au sabre",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "genji",
+   "name": "Genji",
+   "aliases": [
+    "Yamada Asaemon Genji",
+    "O-Gen"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Eau",
+   "size": 205,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Bourreau du clan Yamada (8ᵉ rang)",
+   "link": "Grand frère d'Isuzu, surveille Moro Makiya",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 6"
+    }
+   ]
+  },
+  {
+   "id": "ginkakubo",
+   "name": "Ginkakubō",
+   "aliases": [
+    "Ginkakubo"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Terre",
+   "size": 168,
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "role": "Shinobi d'élite d'Iwagakure",
+   "link": "Envoyé sur l'île pour tuer Gabimaru",
+   "ability": "Ninjutsu d'Iwagakure",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "gui-fa",
+   "name": "Gui Fa",
+   "aliases": [
+    "Monju Kōkō",
+    "Guì Huā"
+   ],
+   "gender": "Les deux",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Métal",
+   "size": "?",
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "role": "Une des sept Tensen",
+   "link": "Prépare le rituel de Rien",
+   "ability": "Tao du métal",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "hoko",
+   "name": "Hōko",
+   "aliases": [
+    "Hoko",
+    "Homme-arbre"
+   ],
+   "gender": "Homme",
+   "race": "Hōko",
+   "affiliation": "Aucune",
+   "element": "Métal",
+   "size": 220,
+   "firstAppearance": "Épisode 7",
+   "status": "Mort",
+   "role": "Gardien en forme d'arbre",
+   "link": "Père adoptif de Mei",
+   "ability": "Force et corps de bois",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 16"
+    }
+   ]
+  },
+  {
+   "id": "horubo",
+   "name": "Horubo",
+   "aliases": [
+    "Hōrubō",
+    "Bouddha tueur"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Terre",
+   "size": 130,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Moine assassin condamné",
+   "link": "Condamné de Jikka, tué par Chōbei",
+   "ability": "Étranglement",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 3"
+    }
+   ]
+  },
+  {
+   "id": "isuzu",
+   "name": "Isuzu",
+   "aliases": [
+    "Yamada Asaemon Isuzu"
+   ],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Eau",
+   "size": 215,
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "role": "Bourreau du clan Yamada",
+   "link": "Petite sœur de Genji",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "jikka",
+   "name": "Jikka",
+   "aliases": [
+    "Yamada Asaemon Jikka"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Terre",
+   "size": 177,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Bourreau du clan Yamada (3ᵉ rang)",
+   "link": "Asaemon de Horubo, revenu de l'île",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "jofuku",
+   "name": "Jofuku",
+   "aliases": [
+    "Xú Fú"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Seigneur Tensen",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "role": "Alchimiste chinois, ancien maître de l'île",
+   "link": "Époux de Rien",
+   "ability": "Recherche de l'élixir de vie",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ju-fa",
+   "name": "Ju Fa",
+   "aliases": [
+    "Ashuku Taitei",
+    "Jú Huā"
+   ],
+   "gender": "Les deux",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Feu",
+   "size": "?",
+   "firstAppearance": "Épisode 6",
+   "status": "Mort",
+   "role": "Un des sept Tensen",
+   "link": "Moitié de Tao Fa",
+   "ability": "Bōchū jutsu et Tao du feu",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 22"
+    }
+   ]
+  },
+  {
+   "id": "keiun",
+   "name": "Keiun",
+   "aliases": [
+    "Keiun le Tordu",
+    "Warped Keiun",
+    "Igami no Keiun"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Métal",
+   "size": 210,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Moine-soldat condamné",
+   "link": "Tué par Gabimaru à l'arrivée sur l'île",
+   "ability": "Collectionneur de cent sabres",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 3"
+    }
+   ]
+  },
+  {
+   "id": "kichiji",
+   "name": "Kichiji",
+   "aliases": [
+    "Yamada Asaemon Kichiji"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Ancien chef du clan Yamada",
+   "link": "Père de Sagiri",
+   "ability": "Décapitation d'un seul coup",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kido-shukan",
+   "name": "Kido Shūkan",
+   "aliases": [
+    "Kido Shukan"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Condamné à mort",
+   "link": "Candidat éliminé lors de la sélection",
+   "ability": "Aucune connue",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kinkakubo",
+   "name": "Kinkakubō",
+   "aliases": [
+    "Kinkakubo"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Feu",
+   "size": 214,
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "role": "Shinobi d'élite d'Iwagakure",
+   "link": "Envoyé sur l'île pour tuer Gabimaru",
+   "ability": "Ninjutsu d'Iwagakure",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kisho",
+   "name": "Kishō",
+   "aliases": [
+    "Yamada Asaemon Kishō",
+    "Kisho",
+    "Kinoji"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Terre",
+   "size": 173,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Bourreau du clan Yamada (11ᵉ rang)",
+   "link": "Asaemon chargé de Keiun",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 5"
+    }
+   ]
+  },
+  {
+   "id": "kiyomaru",
+   "name": "Kiyomaru",
+   "aliases": [
+    "Yamada Asaemon Kiyomaru",
+    "Kiyo-chan"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Métal",
+   "size": 132,
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "role": "Jeune bourreau du clan Yamada",
+   "link": "Membre du second débarquement",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kumokiri",
+   "name": "Kumokiri",
+   "aliases": [],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Métal",
+   "size": 180,
+   "firstAppearance": "Épisode 3",
+   "status": "Mort",
+   "role": "Shinobi d'Iwagakure",
+   "link": "Ancien coéquipier de Gabimaru",
+   "ability": "Ninjutsu d'Iwagakure",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "maitre-de-gantetsusai",
+   "name": "Maître de Gantetsusai",
+   "aliases": [],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Aucune",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 21",
+   "status": "Inconnu",
+   "role": "Maître d'escrime",
+   "link": "A vaincu le jeune Gantetsusai",
+   "ability": "Escrime",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "mei",
+   "name": "Mei",
+   "aliases": [],
+   "gender": "Femme",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Eau",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "role": "Tensen enfant devenue amnésique",
+   "link": "Fille adoptive de Hōko, aide Gabimaru",
+   "ability": "Absorbe et lit le Tao",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "mere-de-gabimaru",
+   "name": "Mère de Gabimaru",
+   "aliases": [],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "role": "Kunoichi déserteuse",
+   "link": "Mère de Gabimaru, tuée par le chef",
+   "ability": "Ninjutsu d'Iwagakure",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "moro-makiya",
+   "name": "Moro Makiya",
+   "aliases": [
+    "L'Apostat"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Métal",
+   "size": 191,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Prêtre chrétien apostat condamné",
+   "link": "Utilisé comme appât par Yuzuriha",
+   "ability": "Aucune connue",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 3"
+    }
+   ]
+  },
+  {
+   "id": "mu-dan",
+   "name": "Mu Dan",
+   "aliases": [
+    "Fukū Jūkun",
+    "Mǔ Dān"
+   ],
+   "gender": "Les deux",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Terre",
+   "size": "?",
+   "firstAppearance": "Épisode 9",
+   "status": "Mort",
+   "role": "Un des sept Tensen",
+   "link": "Tué par Shion et Sagiri",
+   "ability": "Fleurs et dard empoisonné",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 13"
+    }
+   ]
+  },
+  {
+   "id": "nikimaru",
+   "name": "Nikimaru",
+   "aliases": [
+    "Pyromane en série"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Incendiaire condamné à mort",
+   "link": "Candidat éliminé lors de la sélection",
+   "ability": "Aucune connue",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "nurugai",
+   "name": "Nurugai",
+   "aliases": [
+    "Koto"
+   ],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": [
+    "Condamnés",
+    "Sanka"
+   ],
+   "element": "Eau",
+   "size": 138,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Dernière survivante du clan Sanka",
+   "link": "Condamnée surveillée par Tenza puis Shion",
+   "ability": "Connaissance de la nature et chasse",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "pere-de-gabimaru",
+   "name": "Père de Gabimaru",
+   "aliases": [],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "role": "Shinobi déserteur",
+   "link": "Père de Gabimaru, tué par le chef",
+   "ability": "Ninjutsu d'Iwagakure",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ran",
+   "name": "Ran",
+   "aliases": [
+    "Jundei Teikun",
+    "Lán"
+   ],
+   "gender": "Les deux",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Eau",
+   "size": "?",
+   "firstAppearance": "Épisode 9",
+   "status": "Mort",
+   "role": "Un des sept Tensen",
+   "link": "Combat Gabimaru et Yuzuriha",
+   "ability": "Arts martiaux et Kishikai",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 24"
+    }
+   ]
+  },
+  {
+   "id": "rien",
+   "name": "Rien",
+   "aliases": [
+    "Fugen Jōtei",
+    "Lián"
+   ],
+   "gender": "Femme",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Terre",
+   "size": "?",
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "role": "Chef des Tensen",
+   "link": "Épouse de Jofuku",
+   "ability": "Clones et maîtrise totale du Tao",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "rokurota",
+   "name": "Rokurota",
+   "aliases": [
+    "Rokurōta",
+    "Le Géant de Bizen"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Bois",
+   "size": 321,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Géant de 8 ans condamné",
+   "link": "A tué Eizen",
+   "ability": "Force surhumaine",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 6"
+    }
+   ]
+  },
+  {
+   "id": "sagiri",
+   "name": "Sagiri",
+   "aliases": [
+    "Yamada Asaemon Sagiri",
+    "Sagi-rin"
+   ],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Bois",
+   "size": 172,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Bourreau du clan Yamada (12ᵉ rang)",
+   "link": "Asaemon chargée de surveiller Gabimaru",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "saya",
+   "name": "Saya",
+   "aliases": [],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Aucune",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 4",
+   "status": "Mort",
+   "role": "Petite sœur de Yuzuriha",
+   "link": "Sœur de Yuzuriha",
+   "ability": "Aucune",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "senta",
+   "name": "Senta",
+   "aliases": [
+    "Yamada Asaemon Senta",
+    "Sen-chan"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Eau",
+   "size": 158,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Bourreau érudit du clan Yamada (5ᵉ rang)",
+   "link": "Asaemon chargé de Yuzuriha",
+   "ability": "Savoir sur les religions et le Tao",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 13"
+    }
+   ]
+  },
+  {
+   "id": "shija",
+   "name": "Shija",
+   "aliases": [
+    "Second Gabimaru"
+   ],
+   "gender": "Inconnu",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Eau",
+   "size": 165,
+   "firstAppearance": "Épisode 3",
+   "status": "Vivant",
+   "role": "Shinobi d'Iwagakure",
+   "link": "Successeur désigné de Gabimaru",
+   "ability": "Ninjutsu d'Iwagakure",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "shion",
+   "name": "Shion",
+   "aliases": [
+    "Yamada Asaemon Shion",
+    "Shio-san"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Bois",
+   "size": 178,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Bourreau aveugle du clan Yamada (4ᵉ rang)",
+   "link": "Maître de Tenza, protège Nurugai",
+   "ability": "Perçoit le Tao sans voir",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "shugen",
+   "name": "Shugen",
+   "aliases": [
+    "Yamada Asaemon Shugen",
+    "Shu-kun"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Eau",
+   "size": 177,
+   "firstAppearance": "Épisode 13",
+   "status": "Vivant",
+   "role": "Bourreau du clan Yamada (2ᵉ rang)",
+   "link": "Mène le second débarquement",
+   "ability": "Maîtrise des cinq éléments",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "tanio-seikichi",
+   "name": "Tanio Seikichi",
+   "aliases": [],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Inconnu",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Condamné à mort",
+   "link": "Tué par Gabimaru lors de la sélection",
+   "ability": "Aucune connue",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "tao-fa",
+   "name": "Tao Fa",
+   "aliases": [
+    "Ratona Taisei",
+    "Táo Huā"
+   ],
+   "gender": "Les deux",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Bois",
+   "size": "?",
+   "firstAppearance": "Épisode 6",
+   "status": "Mort",
+   "role": "Une des sept Tensen",
+   "link": "Moitié de Ju Fa",
+   "ability": "Bōchū jutsu et Tao du bois",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 22"
+    }
+   ]
+  },
+  {
+   "id": "tenza",
+   "name": "Tenza",
+   "aliases": [
+    "Yamada Asaemon Tenza",
+    "Ten-chan"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Feu",
+   "size": 176,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Bourreau du clan Yamada (10ᵉ rang)",
+   "link": "Asaemon de Nurugai, élève de Shion",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 8"
+    }
+   ]
+  },
+  {
+   "id": "tesshin",
+   "name": "Tesshin",
+   "aliases": [
+    "Yamada Asaemon Tesshin"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Clan Yamada",
+   "element": "Feu",
+   "size": 173,
+   "firstAppearance": "Épisode 8",
+   "status": "Mort",
+   "role": "Ancien bourreau du clan Yamada",
+   "link": "Ami d'enfance de Shion",
+   "ability": "Sabre du clan Yamada",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "tokugawa-nariyoshi",
+   "name": "Tokugawa Nariyoshi",
+   "aliases": [
+    "Shogun"
+   ],
+   "gender": "Homme",
+   "race": "Humain",
+   "affiliation": "Shogunat",
+   "element": "Terre",
+   "size": 153,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Shogun",
+   "link": "Commande l'expédition vers l'île",
+   "ability": "Aucune",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "yui",
+   "name": "Yui",
+   "aliases": [],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Iwagakure",
+   "element": "Bois",
+   "size": 154,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Fille du chef d'Iwagakure",
+   "link": "Épouse de Gabimaru",
+   "ability": "Aucune (n'est pas guerrière)",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "yuzuriha",
+   "name": "Yuzuriha",
+   "aliases": [
+    "Yuzuriha de Keishu",
+    "Kitsune"
+   ],
+   "gender": "Femme",
+   "race": "Humain",
+   "affiliation": "Condamnés",
+   "element": "Terre",
+   "size": 160,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Kunoichi voleuse condamnée",
+   "link": "Surveillée par Senta",
+   "ability": "Ninpō et fils de soie",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "zhu-jin",
+   "name": "Zhu Jin",
+   "aliases": [
+    "Nyoi Genkun",
+    "Zhū Jǐn"
+   ],
+   "gender": "Les deux",
+   "race": "Tensen",
+   "affiliation": "Seigneur Tensen",
+   "element": "Eau",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "role": "Un des sept Tensen",
+   "link": "A tué Tenza",
+   "ability": "Kishikai (forme monstrueuse)",
+   "difficulty": "Facile"
+  }
+ ]
+}

@@ -25,6 +25,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "black-clover": "anime",
   "chainsaw-man": "anime",
   "death-note": "anime",
+  "hells-paradise": "anime",
   bleach: "anime",
   "dragon-ball": "anime",
   haikyu: "anime",
