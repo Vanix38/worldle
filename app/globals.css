@@ -2980,3 +2980,164 @@ body {
 [data-skin="ap"] .wd-btn-ghost {
   clip-path: none;
 }
+
+/* ---------- Chainsaw Man : gris charbon, orange Pochita, dents de tronçonneuse et éclaboussures de sang ---------- */
+[data-skin="csm"] {
+  --acc: #ff8a1c;
+  --acc-ink: #120c08;
+  --acc-soft: rgba(255, 138, 28, 0.15);
+  --acc-link: #ffb066;
+  --csm-orange: #ff8a1c;
+  --csm-blood: #b5121b;
+  /* bande de dents de tronçonneuse (orange sur noir) */
+  --csm-teeth: linear-gradient(135deg, var(--csm-orange) 25%, transparent 25%) 0 0 / 12px 7px repeat-x,
+    linear-gradient(225deg, var(--csm-orange) 25%, transparent 25%) 0 0 / 12px 7px repeat-x;
+  --csm-cut: polygon(0 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%);
+}
+[data-skin="csm"] .wd-skin-bg {
+  background:
+    radial-gradient(150px 110px at 12% 22%, rgba(181, 18, 27, 0.35), transparent 70%),
+    radial-gradient(14px 14px at 16% 30%, rgba(181, 18, 27, 0.55), transparent 70%),
+    radial-gradient(9px 9px at 9% 15%, rgba(181, 18, 27, 0.5), transparent 70%),
+    radial-gradient(220px 160px at 88% 78%, rgba(181, 18, 27, 0.28), transparent 70%),
+    radial-gradient(12px 12px at 82% 70%, rgba(181, 18, 27, 0.5), transparent 70%),
+    radial-gradient(700px 360px at 50% -8%, rgba(255, 138, 28, 0.16), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.018) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #1a1816, #100f0e 55%, #0a0909);
+}
+[data-skin="csm"] .wd-title,
+[data-skin="csm"] .wd-modal-title {
+  font-family: var(--font-rubik-dirt), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+[data-skin="csm"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: var(--csm-orange);
+  -webkit-text-stroke: 1px #120c08;
+  text-shadow: 3px 3px 0 var(--csm-blood), 0 0 22px rgba(255, 138, 28, 0.35);
+}
+[data-skin="csm"] .wd-modal-title {
+  color: var(--csm-orange);
+  text-shadow: 2px 2px 0 var(--csm-blood);
+}
+/* Panneaux : métal sale, bande de dents de tronçonneuse en haut */
+[data-skin="csm"] .wd-panel {
+  border: 1px solid #3a332c;
+  border-top: 0;
+  border-radius: 2px;
+  background:
+    var(--csm-teeth),
+    linear-gradient(180deg, #000, #000) 0 0 / 100% 7px no-repeat,
+    linear-gradient(180deg, rgba(34, 31, 28, 0.97), rgba(18, 16, 15, 0.97));
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+/* Cases : coin coupé comme un éclat de lame */
+[data-skin="csm"] .wd-cell {
+  border-radius: 2px;
+  clip-path: var(--csm-cut);
+}
+[data-skin="csm"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  color: var(--csm-orange);
+}
+[data-skin="csm"] .wd-av {
+  border: 2px solid var(--csm-orange);
+  border-radius: 2px;
+  clip-path: var(--csm-cut);
+}
+[data-skin="csm"] .wd-hint,
+[data-skin="csm"] .wd-hint-reveal {
+  border-radius: 2px;
+  clip-path: var(--csm-cut);
+  border-color: rgba(255, 138, 28, 0.45);
+}
+[data-skin="csm"] .wd-srch {
+  border: 2px solid #3a332c;
+  border-bottom: 3px solid var(--csm-orange);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #221f1c, #141210);
+  padding-left: 0.55rem;
+}
+[data-skin="csm"] .wd-srch:focus-within {
+  border-color: var(--csm-orange);
+  box-shadow: 0 0 18px rgba(255, 138, 28, 0.35), 4px 4px 0 var(--csm-blood);
+}
+[data-skin="csm"] .wd-srch input::placeholder {
+  color: #a89c8e;
+}
+[data-skin="csm"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--csm-orange);
+  color: #120c08;
+  font-size: 1.35rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px #120c08, 2px 2px 0 var(--csm-blood);
+}
+[data-skin="csm"] .wd-sug-box {
+  border: 1px solid rgba(255, 138, 28, 0.45);
+  border-radius: 2px;
+  background: #171513;
+}
+[data-skin="csm"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 138, 28, 0.18);
+}
+[data-skin="csm"] .wd-modal {
+  border: 1px solid #3a332c;
+  border-top: 0;
+  border-radius: 2px;
+  background:
+    var(--csm-teeth),
+    linear-gradient(180deg, #000, #000) 0 0 / 100% 7px no-repeat,
+    radial-gradient(260px 160px at 90% 100%, rgba(181, 18, 27, 0.28), transparent 70%),
+    linear-gradient(180deg, #24201d, #121110);
+}
+[data-skin="csm"] .wd-modal-icon {
+  border: 0;
+  border-radius: 50%;
+  background: var(--csm-orange);
+  color: #120c08;
+}
+[data-skin="csm"] .wd-reveal {
+  border: 3px solid var(--csm-orange);
+  border-radius: 2px;
+  clip-path: var(--csm-cut);
+  box-shadow: 0 0 22px rgba(255, 138, 28, 0.4);
+}
+[data-skin="csm"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+[data-skin="csm"] .wd-btn {
+  border: 0;
+  border-radius: 2px;
+  clip-path: var(--csm-cut);
+  background: linear-gradient(180deg, #ffa040, #e06e00);
+  color: #120c08;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--csm-blood);
+}
+[data-skin="csm"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffb35e, #f07a00);
+}
+[data-skin="csm"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--csm-orange);
+  clip-path: none;
+  box-shadow: none;
+}

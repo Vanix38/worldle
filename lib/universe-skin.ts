@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -25,6 +25,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "black-clover": "bc",
   overwatch: "ow",
   "apex-legends": "ap",
+  "chainsaw-man": "csm",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -61,6 +62,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bc: { searchPlaceholder: "Quel mage cherches-tu ?", enterLabel: "Entrée", deco: "♣" },
   ow: { searchPlaceholder: "Quel héros rejoint la mêlée ?", enterLabel: "Valider" },
   ap: { searchPlaceholder: "Quelle légende rejoint ton escouade ?", enterLabel: "Sauter", deco: "▲" },
+  csm: { searchPlaceholder: "Démon, hybride ou chasseur ?", enterLabel: "Vrrr !", deco: "🪚" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
