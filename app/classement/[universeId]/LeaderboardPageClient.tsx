@@ -2,19 +2,21 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaTrophy } from "react-icons/fa";
+import { FaLayerGroup, FaTrophy } from "react-icons/fa";
 import type { GameModeKind } from "@/types/game-modes";
-import { getParisDateKey, formatDailyDate } from "@/lib/daily";
+import { formatDailyDate } from "@/lib/daily";
 import {
   formatDuration,
   getDailyLeaderboard,
-  getLocalPlayer,
+  getUniverseRanking,
   leaderboardEnabled,
+  type AggregateRankingRow,
   type LeaderboardRow,
 } from "@/lib/leaderboard";
 import { getUniverseSkin } from "@/lib/universe-skin";
 import { stripAccents } from "@/lib/utils";
 import { GameModeIcon, gameModeLabel } from "@/components/GameModeSwitch";
+import { DaySelector, PillTabs, RankingTable, useLeaderboardDay } from "@/components/leaderboard/LeaderboardShared";
 
 interface LeaderboardPageClientProps {
   universeId: string;
@@ -23,50 +25,53 @@ interface LeaderboardPageClientProps {
   kinds: { kind: GameModeKind; href: string }[];
 }
 
-/** Jour de Paris décalé de `offset` jours. */
-function dayKey(offset: number): string {
-  const today = getParisDateKey();
-  const [y, m, d] = today.split("-").map(Number);
-  const date = new Date(Date.UTC(y, m - 1, d + offset));
-  return date.toISOString().slice(0, 10);
-}
-
-const MEDALS = ["🥇", "🥈", "🥉"];
+/** Onglet « univers » : tous les défis du jour de l'univers (temps total). */
+const ALL = "univers";
+type Tab = GameModeKind | typeof ALL;
 
 export function LeaderboardPageClient({ universeId, name, backgroundImage, kinds }: LeaderboardPageClientProps) {
   const skin = getUniverseSkin(universeId);
-  const [offset, setOffset] = useState(0);
-  const [kind, setKind] = useState<GameModeKind>(kinds[0]?.kind ?? "dle");
+  const { offset, setOffset, day, me } = useLeaderboardDay();
+  // Un seul mode à défi du jour : le classement de l'univers est le même que celui du mode.
+  const hasUniverseTab = kinds.length > 1;
+  const [tab, setTab] = useState<Tab>(hasUniverseTab ? ALL : (kinds[0]?.kind ?? "dle"));
   const [rows, setRows] = useState<LeaderboardRow[] | null>(null);
+  const [totals, setTotals] = useState<AggregateRankingRow[] | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [day, setDay] = useState("");
-  const [me, setMe] = useState<string | null>(null);
-
-  useEffect(() => {
-    setDay(dayKey(offset));
-    setMe(getLocalPlayer()?.pseudo ?? null);
-  }, [offset]);
+  const modes = useMemo(() => kinds.map((k) => k.kind), [kinds]);
 
   useEffect(() => {
     if (!day || !leaderboardEnabled) return;
     let cancelled = false;
     setRows(null);
+    setTotals(null);
     setError(null);
-    getDailyLeaderboard(universeId, day)
-      .then((r) => !cancelled && setRows(r))
+    Promise.all([getDailyLeaderboard(universeId, day), hasUniverseTab ? getUniverseRanking(universeId, day, modes) : []])
+      .then(([r, t]) => {
+        if (cancelled) return;
+        setRows(r);
+        setTotals(t);
+      })
       .catch((e: Error) => !cancelled && setError(e.message));
     return () => {
       cancelled = true;
     };
-  }, [universeId, day]);
+  }, [universeId, day, hasUniverseTab, modes]);
 
   const countByKind = useMemo(() => {
     const m = new Map<string, number>();
     for (const r of rows ?? []) m.set(r.mode, (m.get(r.mode) ?? 0) + 1);
     return m;
   }, [rows]);
-  const visible = (rows ?? []).filter((r) => r.mode === kind);
-  const current = kinds.find((k) => k.kind === kind);
+  const current = tab === ALL ? null : kinds.find((k) => k.kind === tab);
+  const visible = rows === null ? null : rows.filter((r) => r.mode === tab);
+  const playHref = current?.href ?? kinds[0]?.href ?? `/game/${universeId}`;
+  const firstLink =
+    offset === 0 ? (
+      <Link href={playHref} className="font-semibold text-[var(--acc-link,#a99bff)] hover:text-white">
+        {stripAccents("Sois le premier !")}
+      </Link>
+    ) : null;
 
   return (
     <div className="relative min-h-screen" data-skin={skin === "neon" ? undefined : skin}>
@@ -89,16 +94,23 @@ export function LeaderboardPageClient({ universeId, name, backgroundImage, kinds
         <header className="mb-5 flex flex-wrap items-center gap-x-2 sm:flex-nowrap">
           <div className="flex min-w-0 flex-1 justify-start">
             <Link
-              href={current?.href ?? `/game/${universeId}`}
+              href="/classement"
               className="inline-flex min-h-[2.75rem] items-center text-sm font-semibold text-[var(--acc-link)] transition hover:text-white"
             >
-              {stripAccents("← Jouer")}
+              {stripAccents("← Classements")}
             </Link>
           </div>
           <h1 className="wd-title order-first min-w-0 basis-full truncate py-1 text-center text-xl sm:order-none sm:basis-auto sm:flex-[2] sm:text-3xl">
             {stripAccents(name)}
           </h1>
-          <div className="flex min-w-0 flex-1 justify-end" aria-hidden />
+          <div className="flex min-w-0 flex-1 justify-end">
+            <Link
+              href={playHref}
+              className="inline-flex min-h-[2.75rem] items-center text-sm font-semibold text-[var(--acc-link)] transition hover:text-white"
+            >
+              {stripAccents("Jouer →")}
+            </Link>
+          </div>
         </header>
 
         <h2 className="mb-4 flex items-center justify-center gap-2 text-center font-display text-lg font-bold uppercase tracking-[0.08em] text-white">
@@ -106,95 +118,74 @@ export function LeaderboardPageClient({ universeId, name, backgroundImage, kinds
           {stripAccents("Classement du défi du jour")}
         </h2>
 
-        <div className="mb-3 flex justify-center gap-1">
-          {[0, -1].map((o) => (
-            <button
-              key={o}
-              type="button"
-              onClick={() => setOffset(o)}
-              aria-pressed={offset === o}
-              className={`min-h-[2.25rem] rounded-full px-4 text-sm font-semibold transition ${
-                offset === o ? "wd-btn-primary" : "text-gray-300 hover:bg-white/10 hover:text-white"
-              }`}
-            >
-              {stripAccents(o === 0 ? "Aujourd'hui" : "Hier")}
-            </button>
-          ))}
+        <div className="mb-3">
+          <DaySelector offset={offset} onChange={setOffset} />
         </div>
 
         {kinds.length > 1 ? (
-          <nav aria-label={stripAccents("Modes")} className="mb-4 flex justify-center">
-            <ul className="inline-flex max-w-full flex-wrap justify-center gap-1 rounded-full border border-white/10 bg-gray-950/70 p-1">
-              {kinds.map((k) => (
-                <li key={k.kind}>
-                  <button
-                    type="button"
-                    onClick={() => setKind(k.kind)}
-                    aria-pressed={kind === k.kind}
-                    className={`inline-flex min-h-[2.25rem] items-center gap-1.5 rounded-full px-3 text-sm font-semibold transition ${
-                      kind === k.kind ? "wd-btn-primary" : "text-gray-300 hover:bg-white/10 hover:text-white"
-                    }`}
-                  >
-                    <GameModeIcon kind={k.kind} />
-                    {stripAccents(gameModeLabel(k.kind))}
-                    {countByKind.get(k.kind) ? (
-                      <span className="text-xs opacity-70">{countByKind.get(k.kind)}</span>
-                    ) : null}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <div className="mb-4">
+            <PillTabs<Tab>
+              label="Classements de l'univers"
+              value={tab}
+              onChange={setTab}
+              tabs={[
+                {
+                  id: ALL,
+                  label: "Tous les modes",
+                  icon: <FaLayerGroup className="h-3.5 w-3.5" aria-hidden />,
+                  badge: totals?.length,
+                },
+                ...kinds.map((k) => ({
+                  id: k.kind as Tab,
+                  label: gameModeLabel(k.kind),
+                  icon: <GameModeIcon kind={k.kind} />,
+                  badge: countByKind.get(k.kind),
+                })),
+              ]}
+            />
+          </div>
         ) : null}
 
         <section className="wd-panel p-3 sm:p-4">
           <p className="mb-3 text-center text-sm text-gray-400">
-            {day ? stripAccents(`Défi du ${formatDailyDate(day)} · classé par essais, puis par temps`) : null}
+            {day
+              ? stripAccents(
+                  tab === ALL
+                    ? `Défis du ${formatDailyDate(day)} · tous les modes (${kinds.length}) : classé par défis réussis, puis par temps total`
+                    : `Défi du ${formatDailyDate(day)} · classé par essais, puis par temps`
+                )
+              : null}
           </p>
-          {!leaderboardEnabled ? (
-            <p className="py-8 text-center text-gray-400">{stripAccents("Classement indisponible.")}</p>
-          ) : error ? (
-            <p className="py-8 text-center text-red-300">{stripAccents(error)}</p>
-          ) : rows === null ? (
-            <p className="py-8 text-center text-gray-400">{stripAccents("Chargement…")}</p>
-          ) : visible.length === 0 ? (
-            <p className="py-8 text-center text-gray-400">
-              {stripAccents("Personne n'a encore réussi ce défi. ")}
-              {offset === 0 && current ? (
-                <Link href={current.href} className="font-semibold text-[var(--acc-link,#a99bff)] hover:text-white">
-                  {stripAccents("Sois le premier !")}
-                </Link>
-              ) : null}
-            </p>
+          {tab === ALL ? (
+            <RankingTable
+              rows={totals}
+              error={error}
+              me={me}
+              empty={<>{stripAccents("Personne n'a encore réussi de défi dans cet univers. ")}{firstLink}</>}
+              columns={[
+                {
+                  header: "Défis",
+                  cell: (r) => (
+                    <span className={r.count === kinds.length ? "text-emerald-300" : undefined}>
+                      {r.count}/{kinds.length}
+                    </span>
+                  ),
+                },
+                { header: "Temps total", cell: (r) => formatDuration(r.durationMs) },
+                { header: "Essais", cell: (r) => r.attempts },
+              ]}
+            />
           ) : (
-            <table className="w-full border-separate border-spacing-y-1 text-left text-sm">
-              <thead>
-                <tr className="text-xs uppercase tracking-wide text-gray-400">
-                  <th className="w-14 px-2 py-1 text-center">#</th>
-                  <th className="px-2 py-1">{stripAccents("Pseudo")}</th>
-                  <th className="px-2 py-1 text-right">{stripAccents("Essais")}</th>
-                  <th className="px-2 py-1 text-right">{stripAccents("Temps")}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {visible.map((r, i) => {
-                  const mine = me !== null && r.pseudo.toLowerCase() === me.toLowerCase();
-                  return (
-                    <tr
-                      key={`${r.pseudo}-${i}`}
-                      className={mine ? "bg-white/20 font-bold text-white" : "bg-gray-950/60 text-gray-200"}
-                    >
-                      <td className="rounded-l-lg px-2 py-2 text-center font-bold">
-                        {r.rank <= 3 ? MEDALS[r.rank - 1] : r.rank}
-                      </td>
-                      <td className="px-2 py-2 font-semibold">{r.pseudo}</td>
-                      <td className="px-2 py-2 text-right tabular-nums">{r.attempts}</td>
-                      <td className="rounded-r-lg px-2 py-2 text-right tabular-nums">{formatDuration(r.durationMs)}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+            <RankingTable
+              rows={visible}
+              error={error}
+              me={me}
+              empty={<>{stripAccents("Personne n'a encore réussi ce défi. ")}{firstLink}</>}
+              columns={[
+                { header: "Essais", cell: (r) => r.attempts },
+                { header: "Temps", cell: (r) => formatDuration(r.durationMs) },
+              ]}
+            />
           )}
         </section>
       </div>

@@ -315,6 +315,57 @@ export async function getDailyLeaderboard(universeId: string, day: string): Prom
   }));
 }
 
+export interface AggregateRankingRow {
+  rank: number;
+  pseudo: string;
+  /** Défis réussis (classement d'un univers) ou univers réussis (classement général). */
+  count: number;
+  attempts: number;
+  durationMs: number;
+}
+
+/**
+ * Classement d'un univers pour un jour : défis du jour réussis dans l'univers (le plus haut d'abord),
+ * puis temps total, puis essais au total.
+ */
+export async function getUniverseRanking(universeId: string, day: string, modes: string[]): Promise<AggregateRankingRow[]> {
+  const rows = await rpc<{ rank: number; pseudo: string; modes_won: number; attempts: number; duration_ms: number }[]>(
+    "get_universe_daily_ranking",
+    { p_universe: universeId, p_day: day, p_modes: modes }
+  );
+  return rows.map((r) => ({
+    rank: Number(r.rank),
+    pseudo: r.pseudo,
+    count: r.modes_won,
+    attempts: r.attempts,
+    durationMs: Number(r.duration_ms),
+  }));
+}
+
+/**
+ * Classement général d'un mode (Personnages par défaut), tous univers confondus, pour un jour :
+ * univers réussis (le plus haut d'abord), puis essais au total, puis temps total.
+ */
+export async function getGeneralRanking(day: string, mode = "dle"): Promise<AggregateRankingRow[]> {
+  const rows = await rpc<{ rank: number; pseudo: string; universes: number; attempts: number; duration_ms: number }[]>(
+    "get_general_daily_ranking",
+    { p_day: day, p_mode: mode }
+  );
+  return rows.map((r) => ({
+    rank: Number(r.rank),
+    pseudo: r.pseudo,
+    count: r.universes,
+    attempts: r.attempts,
+    durationMs: Number(r.duration_ms),
+  }));
+}
+
+/** Nombre de joueurs classés par univers pour un jour. */
+export async function getDailyActivity(day: string): Promise<Record<string, number>> {
+  const rows = await rpc<{ universe_id: string; players: number }[]>("get_daily_activity", { p_day: day });
+  return Object.fromEntries(rows.map((r) => [r.universe_id, Number(r.players)]));
+}
+
 /** « 1 min 05 s », « 42 s ». */
 export function formatDuration(ms: number): string {
   const s = Math.round(ms / 1000);
