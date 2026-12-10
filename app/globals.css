@@ -4077,3 +4077,154 @@ body {
   background: transparent;
   color: var(--ed-cyan);
 }
+
+/* ---------- Demon's Souls : brouillard du Nexus, pierre froide, lueur d'âme ---------- */
+[data-skin="dso"] {
+  --acc: #b9d3e8;
+  --acc-ink: #0b0e12;
+  --acc-soft: rgba(185, 211, 232, 0.13);
+  --acc-link: #e4eef7;
+  --dso-soul: #cfe4f5;
+  --dso-stone: #5d6772;
+  /* sommet en ogive : les cases rappellent les arches des archipierres */
+  --dso-arch: polygon(0 7px, 50% 0, 100% 7px, 100% 100%, 0 100%);
+}
+[data-skin="dso"] .wd-skin-bg {
+  background:
+    radial-gradient(420px 520px at 50% -10%, rgba(214, 233, 250, 0.2), transparent 70%),
+    radial-gradient(1100px 360px at 50% 108%, rgba(120, 140, 160, 0.28), transparent 72%),
+    repeating-linear-gradient(90deg, transparent 0 140px, rgba(255, 255, 255, 0.018) 140px 168px, transparent 168px 320px),
+    radial-gradient(800px 500px at 10% 40%, rgba(90, 105, 120, 0.16), transparent 70%),
+    radial-gradient(800px 500px at 90% 60%, rgba(90, 105, 120, 0.16), transparent 70%),
+    linear-gradient(180deg, #1a1f25, #0f1216 55%, #08090b);
+}
+[data-skin="dso"] .wd-title,
+[data-skin="dso"] .wd-modal-title {
+  font-family: var(--font-fell), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #e4eef7;
+}
+[data-skin="dso"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.3rem);
+  text-shadow: 0 0 18px rgba(207, 228, 245, 0.45), 0 0 2px rgba(255, 255, 255, 0.6), 0 3px 0 #000;
+}
+[data-skin="dso"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid rgba(125, 140, 155, 0.55);
+  background:
+    linear-gradient(180deg, rgba(207, 228, 245, 0.06), transparent 40%),
+    linear-gradient(180deg, rgba(26, 30, 36, 0.95), rgba(13, 15, 18, 0.96));
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.45), inset 0 0 0 4px rgba(125, 140, 155, 0.18), 0 18px 40px -20px rgba(0, 0, 0, 0.95);
+}
+[data-skin="dso"] .wd-cell {
+  border-radius: 0;
+  border-width: 1.5px;
+  clip-path: var(--dso-arch);
+  box-shadow: inset 0 -10px 14px -10px rgba(0, 0, 0, 0.6), inset 0 0 0 3px rgba(0, 0, 0, 0.3);
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+  padding-top: 6px;
+}
+[data-skin="dso"] .wd-ok {
+  box-shadow: inset 0 0 20px rgba(207, 228, 245, 0.28), inset 0 0 0 3px rgba(0, 0, 0, 0.25);
+}
+[data-skin="dso"] .wd-th {
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  color: #b4c3d0;
+}
+[data-skin="dso"] .wd-av {
+  border: 1.5px solid #8796a4;
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px #0b0d10, 0 0 12px rgba(207, 228, 245, 0.35);
+  filter: saturate(0.85);
+}
+[data-skin="dso"] .wd-hint,
+[data-skin="dso"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(125, 140, 155, 0.5);
+  font-family: var(--font-fell), Georgia, serif;
+}
+[data-skin="dso"] .wd-hint[data-state="available"],
+[data-skin="dso"] .wd-hint[data-state="open"] {
+  box-shadow: 0 0 16px rgba(207, 228, 245, 0.3);
+}
+[data-skin="dso"] .wd-srch {
+  border: 1px solid rgba(125, 140, 155, 0.65);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #1b2027, #101317);
+  box-shadow: inset 0 0 0 3px #101317, inset 0 0 0 4px rgba(125, 140, 155, 0.2);
+}
+[data-skin="dso"] .wd-srch:focus-within {
+  border-color: var(--dso-soul);
+  box-shadow: inset 0 0 0 3px #101317, inset 0 0 0 4px rgba(207, 228, 245, 0.3), 0 0 24px rgba(207, 228, 245, 0.28);
+}
+[data-skin="dso"] .wd-srch input {
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 1.12rem;
+}
+[data-skin="dso"] .wd-srch input::placeholder {
+  color: #7f8d99;
+  font-style: italic;
+}
+[data-skin="dso"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: #e4eef7;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(207, 228, 245, 0.9);
+}
+[data-skin="dso"] .wd-sug-box {
+  border: 1px solid rgba(125, 140, 155, 0.5);
+  border-radius: 2px;
+  background: #121519;
+}
+[data-skin="dso"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 2px 0 0 var(--dso-soul);
+  background: rgba(185, 211, 232, 0.08);
+}
+[data-skin="dso"] .wd-modal {
+  border: 1px solid rgba(125, 140, 155, 0.7);
+  border-radius: 2px;
+  background: radial-gradient(460px 220px at 50% 0%, rgba(207, 228, 245, 0.13), transparent 70%), linear-gradient(180deg, #1b2027, #0d0f12);
+}
+[data-skin="dso"] .wd-modal-icon {
+  border: 1px solid #8796a4;
+  border-radius: 50%;
+  background: #1b2027;
+  color: #e4eef7;
+  box-shadow: 0 0 18px rgba(207, 228, 245, 0.45);
+}
+[data-skin="dso"] .wd-reveal {
+  border: 1.5px solid #8796a4;
+  border-radius: 2px;
+  box-shadow: 0 0 0 5px #0b0d10, 0 0 0 6px rgba(125, 140, 155, 0.4), 0 0 34px rgba(207, 228, 245, 0.3);
+}
+[data-skin="dso"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-fell), Georgia, serif;
+  letter-spacing: 0.05em;
+}
+[data-skin="dso"] .wd-btn {
+  border: 1px solid rgba(125, 140, 155, 0.75);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #252b33, #14171c);
+  color: #e4eef7;
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 1.05em;
+  letter-spacing: 0.06em;
+}
+[data-skin="dso"] .wd-btn:hover {
+  border-color: var(--dso-soul);
+  background: linear-gradient(180deg, #303843, #1a1e24);
+  box-shadow: 0 0 16px rgba(207, 228, 245, 0.28);
+}
+[data-skin="dso"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
