@@ -294,9 +294,8 @@ export function PerkGuessBoard({ universeId, perks, modes }: PerkGuessBoardProps
             </p>
           ) : null}
           <p className="text-center text-sm text-gray-300">{stripAccents(perk.name)}</p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>
