@@ -23,6 +23,7 @@ import {
 } from "@/lib/spoiler-progress";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { applyValueTimelinesToAll } from "@/lib/value-timeline";
+import { dailyMaxProgressRank, filterDailyPool, withInitialTimelineValues } from "@/lib/daily-pool";
 
 export interface SpoilerProgressContextValue {
   progressField: ProgressFieldConfig | null;
@@ -37,6 +38,17 @@ export interface SpoilerProgressContextValue {
    * le joueur sait à sa progression. À utiliser pour la comparaison et l'affichage.
    */
   spoilerSafeCharacters: Character[];
+  /**
+   * Défi du jour (le même pour tous, sans les réglages du joueur) : tous les persos avec les
+   * valeurs à chronologie à leur valeur de départ (voir lib/daily-pool.ts).
+   */
+  dailyCharacters: Character[];
+  /** Persos qui peuvent être le défi du jour (Très facile → Difficile, sans spoiler). */
+  dailyPoolCharacters: Character[];
+  /** Même filtre pour d'autres listes (affiches, Nevrons…). */
+  filterDailyPool: <T extends object>(items: T[]) => T[];
+  /** Rang max de progression du défi du jour (null = pas de limite). */
+  dailyMaxProgressRank: number | null;
   hydrated: boolean;
   setSelection: (selection: SpoilerProgressSelection) => void;
   setMaxDifficulty: (label: string) => void;
@@ -90,6 +102,14 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
     [characters, progressField, selection, hydrated],
   );
 
+  const dailyCharacters = useMemo(() => characters.map(withInitialTimelineValues), [characters]);
+  const filterDaily = useCallback(
+    <T extends object>(items: T[]) => filterDailyPool(items, progressField, difficultyConfig),
+    [progressField, difficultyConfig],
+  );
+  const dailyPoolCharacters = useMemo(() => filterDaily(dailyCharacters), [filterDaily, dailyCharacters]);
+  const dailyRank = useMemo(() => dailyMaxProgressRank(progressField), [progressField]);
+
   const playableCharacters = useMemo(() => {
     if (!hydrated) return spoilerSafeCharacters;
     if (progressField && selection === null) return spoilerSafeCharacters;
@@ -117,11 +137,19 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
       maxDifficulty,
       playableCharacters,
       spoilerSafeCharacters,
+      dailyCharacters,
+      dailyPoolCharacters,
+      filterDailyPool: filterDaily,
+      dailyMaxProgressRank: dailyRank,
       hydrated,
       setSelection,
       setMaxDifficulty,
     }),
     [
+      dailyCharacters,
+      dailyPoolCharacters,
+      filterDaily,
+      dailyRank,
       progressField,
       difficultyConfig,
       selection,
@@ -137,6 +165,26 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
   return (
     <SpoilerProgressContext.Provider value={value}>{children}</SpoilerProgressContext.Provider>
   );
+}
+
+/**
+ * Défi du jour en cours : dans ce bloc, la recherche et les valeurs affichées suivent le pool
+ * commun du défi (et plus les réglages du joueur).
+ */
+export function DailyPoolScope({ active, children }: { active: boolean; children: ReactNode }) {
+  const ctx = useSpoilerProgress();
+  const value = useMemo<SpoilerProgressContextValue>(
+    () =>
+      active
+        ? {
+            ...ctx,
+            playableCharacters: ctx.dailyPoolCharacters,
+            spoilerSafeCharacters: ctx.dailyCharacters,
+          }
+        : ctx,
+    [active, ctx],
+  );
+  return <SpoilerProgressContext.Provider value={value}>{children}</SpoilerProgressContext.Provider>;
 }
 
 export function useSpoilerProgress(): SpoilerProgressContextValue {

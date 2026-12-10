@@ -26,12 +26,15 @@ export function useGameState(universeId: UniverseId) {
   // Valeurs ramenées à la progression du joueur (ex. Ace « Vivant » avant Marineford).
   const {
     playableCharacters,
-    spoilerSafeCharacters: characters,
+    spoilerSafeCharacters,
+    dailyCharacters,
+    dailyPoolCharacters,
     hydrated: spoilerHydrated,
   } = useSpoilerProgress();
 
   const rankingIds = useMemo(() => allCharacters.map((c) => c.id), [allCharacters]);
   const candidateIds = useMemo(() => playableCharacters.map((c) => c.id), [playableCharacters]);
+  const dailyCandidateIds = useMemo(() => dailyPoolCharacters.map((c) => c.id), [dailyPoolCharacters]);
 
   const { state, update, newGame, daily } = useDailyGame<GameState>({
     kind: "dle",
@@ -40,12 +43,15 @@ export function useGameState(universeId: UniverseId) {
     ready: spoilerHydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ universeId, targetId, guesses: [], won: false }),
     isFinished: (s) => s.won || Boolean(s.gaveUp),
     isWon: (s) => s.won,
     getAttempts: (s) => s.guesses.length,
   });
 
+  // Défi du jour : valeurs sans spoiler communes à tous ; mode infini : selon la progression du joueur.
+  const characters = daily?.mode === "daily" ? dailyCharacters : spoilerSafeCharacters;
   const target = state ? getCharacterById(characters, state.targetId) : undefined;
 
   const guessRows: GuessRowData[] = [];

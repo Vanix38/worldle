@@ -6,7 +6,7 @@ import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import type { ImplantModeData } from "@/types/implants";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
@@ -43,7 +43,7 @@ interface ImplantGuessBoardProps {
  */
 export function ImplantGuessBoard({ universeId, implants: data, modes }: ImplantGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
   const { implants, hints } = data;
@@ -52,6 +52,10 @@ export function ImplantGuessBoard({ universeId, implants: data, modes }: Implant
   const candidates = useMemo(
     () => playableCharacters.filter((c) => targetSet.has(c.id)),
     [playableCharacters, targetSet]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => targetSet.has(c.id)).map((c) => c.id),
+    [dailyPoolCharacters, targetSet]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -63,6 +67,7 @@ export function ImplantGuessBoard({ universeId, implants: data, modes }: Implant
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isValid: (s) => targetSet.has(s.targetId),
     isFinished: (s) => s.won || s.gaveUp,
@@ -105,6 +110,7 @@ export function ImplantGuessBoard({ universeId, implants: data, modes }: Implant
   }
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -256,5 +262,6 @@ export function ImplantGuessBoard({ universeId, implants: data, modes }: Implant
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

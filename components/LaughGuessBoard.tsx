@@ -5,7 +5,7 @@ import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -98,13 +98,17 @@ interface LaughGuessBoardProps {
 
 export function LaughGuessBoard({ universeId, laughs, modes }: LaughGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => Boolean(laughs[c.id])),
     [playableCharacters, laughs]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => Boolean(laughs[c.id])).map((c) => c.id),
+    [dailyPoolCharacters, laughs]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -116,6 +120,7 @@ export function LaughGuessBoard({ universeId, laughs, modes }: LaughGuessBoardPr
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isValid: (s) => Boolean(laughs[s.targetId]),
     isFinished: (s) => s.won || s.gaveUp,
@@ -145,10 +150,10 @@ export function LaughGuessBoard({ universeId, laughs, modes }: LaughGuessBoardPr
   /** Autres persos qui ont le même rire (affichés avec la réponse). */
   const otherHolders = useMemo(() => {
     if (!laugh || !state) return [];
-    return playableCharacters.filter(
+    return (daily?.mode === "daily" ? dailyPoolCharacters : playableCharacters).filter(
       (c) => c.id !== state.targetId && laughs[c.id] && laughKey(laughs[c.id]) === laughKey(laugh)
     );
-  }, [laugh, state, playableCharacters, laughs]);
+  }, [daily?.mode, dailyPoolCharacters, laugh, state, playableCharacters, laughs]);
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -177,6 +182,7 @@ export function LaughGuessBoard({ universeId, laughs, modes }: LaughGuessBoardPr
 
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
@@ -286,5 +292,6 @@ export function LaughGuessBoard({ universeId, laughs, modes }: LaughGuessBoardPr
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

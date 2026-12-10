@@ -6,7 +6,7 @@ import type { IconType } from "react-icons";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { posterImageSrc, posterTitleImageSrc } from "@/types/posters";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { filterPlayableCharacters } from "@/lib/spoiler-progress";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -50,7 +50,7 @@ interface PosterGuessBoardProps {
 
 /** Mode « Affiche » : l'affiche (sans texte) se dé-pixelise à chaque erreur, il faut trouver le film ou la série. */
 export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoardProps) {
-  const { progressField, selection, difficultyConfig, maxDifficulty, hydrated } = useSpoilerProgress();
+  const { progressField, selection, difficultyConfig, maxDifficulty, hydrated, filterDailyPool } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -62,6 +62,7 @@ export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoar
 
   const rankingIds = useMemo(() => posters.map((p) => p.id), [posters]);
   const candidateIds = useMemo(() => candidates.map((p) => p.id), [candidates]);
+  const dailyCandidateIds = useMemo(() => filterDailyPool(posters).map((p) => p.id), [filterDailyPool, posters]);
   const { state, update, newGame, daily } = useDailyGame<PosterGameState>({
     kind: "affiche",
     themeId: universeId,
@@ -69,6 +70,7 @@ export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoar
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
@@ -114,6 +116,7 @@ export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoar
   }
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -251,5 +254,6 @@ export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoar
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

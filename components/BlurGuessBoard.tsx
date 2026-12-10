@@ -5,7 +5,7 @@ import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -50,7 +50,7 @@ export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGues
   const isArena = Boolean(arenas);
   const arenaById = useMemo(() => new Map((arenas ?? []).map((a) => [a.characterId, a])), [arenas]);
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -58,6 +58,10 @@ export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGues
     const withImage = new Set(imageIds);
     return playableCharacters.filter((c) => withImage.has(c.id));
   }, [playableCharacters, imageIds]);
+  const dailyCandidateIds = useMemo(() => {
+    const withImage = new Set(imageIds);
+    return dailyPoolCharacters.filter((c) => withImage.has(c.id)).map((c) => c.id);
+  }, [dailyPoolCharacters, imageIds]);
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
   const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
@@ -68,6 +72,7 @@ export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGues
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
@@ -119,6 +124,7 @@ export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGues
   }
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       {isArena ? (
@@ -237,5 +243,6 @@ export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGues
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

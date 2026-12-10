@@ -64,10 +64,16 @@ interface Options<S extends { targetId: string }> {
   ready: boolean;
   /** Tous les ids du thème, indépendants des réglages du joueur (classement du jour). */
   rankingIds: string[];
-  /** Ids jouables chez ce joueur dans ce mode. */
+  /** Ids jouables chez ce joueur dans ce mode (mode infini : suit ses réglages). */
   candidateIds: string[];
+  /**
+   * Ids qui peuvent être le défi du jour dans ce mode, les mêmes pour tout le monde (pool commun,
+   * sans les réglages du joueur, voir lib/daily-pool.ts). Défaut : `candidateIds` (modes sans
+   * persos, ex. objets, openings).
+   */
+  dailyCandidateIds?: string[];
   /** Nouvelle partie pour cet id ; `rand` est déterministe pour le défi du jour. */
-  create: (targetId: string, rand: () => number) => S;
+  create: (targetId: string, rand: () => number, mode: PlayMode) => S;
   /** Partie sauvegardée encore utilisable (données présentes...). */
   isValid?: (state: S) => boolean;
   isFinished: (state: S) => boolean;
@@ -114,6 +120,7 @@ function useParisDateKey(): string {
  */
 export function useDailyGame<S extends { targetId: string }>(options: Options<S>) {
   const { kind, themeId, storageKey, ready, rankingIds, candidateIds } = options;
+  const dailyIds = options.dailyCandidateIds ?? candidateIds;
   const dailyKey = `${storageKey}-daily`;
   const dateKey = useParisDateKey();
 
@@ -122,6 +129,7 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
   fns.current = options;
 
   const candidateSet = useMemo(() => new Set(candidateIds), [candidateIds]);
+  const dailySet = useMemo(() => new Set(dailyIds), [dailyIds]);
   const isPlayable = useCallback(
     (s: S) => candidateSet.has(s.targetId) && (fns.current.isValid?.(s) ?? true),
     [candidateSet]
@@ -132,41 +140,40 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
   const [meta, setMeta] = useState<DailyMeta | null>(null);
   const [infinite, setInfinite] = useState<S | null>(null);
 
-  // Défi du jour : repris s'il est sauvegardé pour aujourd'hui, sinon tiré.
+  // Défi du jour : repris s'il est sauvegardé pour aujourd'hui, sinon tiré. Le tirage ne dépend
+  // pas des réglages du joueur : tout le monde a le même défi.
   useEffect(() => {
-    if (!ready || !dateKey || candidateIds.length === 0) return;
+    if (!ready || !dateKey || dailySet.size === 0) return;
     const { create, isFinished, isValid } = fns.current;
+    const pick = pickDailyId(kind, themeId, dateKey, rankingIds, (x) => dailySet.has(x));
     const saved = readEntry<S & DailyMeta>(dailyKey, themeId);
     let next: S | null = null;
     let nextMeta: DailyMeta | null = null;
     if (saved && saved.date === dateKey && (isValid?.(saved) ?? true)) {
-      // Un défi déjà terminé le reste même si les réglages ont changé depuis.
-      if (isFinished(saved) || candidateSet.has(saved.targetId)) {
+      // Un défi déjà terminé le reste ; un défi en cours n'est repris que s'il est toujours celui du jour.
+      if (isFinished(saved) || saved.targetId === pick) {
         const { date, startedAt, finishedAt, startId, rank, ...rest } = saved;
         next = rest as unknown as S;
         nextMeta = { date, startedAt: startedAt ?? Date.now(), finishedAt, startId, rank };
       }
     }
-    if (!next) {
-      const id = pickDailyId(kind, themeId, dateKey, rankingIds, (x) => candidateSet.has(x));
-      if (id) {
-        next = create(id, seededRandom(dailySeed(kind, themeId, dateKey)));
-        nextMeta = { date: dateKey, startedAt: Date.now() };
-        writeEntry(dailyKey, themeId, { ...next, ...nextMeta });
-      }
+    if (!next && pick) {
+      next = create(pick, seededRandom(dailySeed(kind, themeId, dateKey)), "daily");
+      nextMeta = { date: dateKey, startedAt: Date.now() };
+      writeEntry(dailyKey, themeId, { ...next, ...nextMeta });
     }
     setDaily(next);
     setMeta(nextMeta);
     const done = next ? isFinished(next) : false;
     setModeState((prev) => (done ? prev ?? "infinite" : "daily"));
-  }, [ready, dateKey, kind, themeId, dailyKey, rankingIds, candidateIds.length, candidateSet]);
+  }, [ready, dateKey, kind, themeId, dailyKey, rankingIds, dailySet]);
 
   const newInfiniteGame = useCallback(
     (previousId?: string) => {
       if (candidateIds.length === 0) return;
       const pool = candidateIds.length > 1 ? candidateIds.filter((id) => id !== previousId) : candidateIds;
       const id = pool[Math.floor(Math.random() * pool.length)];
-      const next = fns.current.create(id, Math.random);
+      const next = fns.current.create(id, Math.random, "infinite");
       setInfinite(next);
       writeEntry(storageKey, themeId, next);
     },

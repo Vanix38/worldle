@@ -24,6 +24,10 @@ export interface ProgressFieldConfig {
   nonChronologicalLabels?: string[];
   /** Textes propres à l'écran de réglages (ex. LoL : années de sortie). */
   texts?: ProgressFilterMeta;
+  /** Filtre de réglages (`progressFilter`, ex. année de sortie) : pas une chronologie de l'histoire. */
+  filterOnly?: true;
+  /** Défi du jour : dernier libellé autorisé (`null` = pas de limite), absent = règle par défaut. */
+  daily?: string | null;
 }
 
 export interface SpoilerProgressPersisted {
@@ -45,6 +49,8 @@ export interface DifficultyConfig {
   label: string;
   /** Easiest → hardest. */
   order: string[];
+  /** Défi du jour : difficulté max (absent = « Difficile »). */
+  daily?: string;
 }
 
 /** Seuls champs de progression (« Qu'as-tu déjà vu ? ») : aucun autre champ ordonné n'ouvre l'écran de réglages. */
@@ -83,6 +89,7 @@ function configFromFieldEntry(
       ? { orderLabelEquivalence: [...entry.orderLabelEquivalence] as [string, string][] }
       : {}),
     ...(nonChronologicalLabels.length ? { nonChronologicalLabels } : {}),
+    ...(entry.daily !== undefined ? { daily: entry.daily } : {}),
   };
 }
 
@@ -122,6 +129,8 @@ function configFromProgressFilter(
       ? { orderLabelEquivalence: [...entry.orderLabelEquivalence] as [string, string][] }
       : {}),
     texts: entry.progressFilter,
+    filterOnly: true,
+    ...(entry.daily !== undefined ? { daily: entry.daily } : {}),
   };
 }
 
@@ -171,6 +180,7 @@ export function getDifficultyConfig(universeData: UniverseData): DifficultyConfi
     key: DIFFICULTY_FIELD_KEY,
     label: entry.header,
     order: flattenFieldOrder(entry.order),
+    ...(typeof entry.daily === "string" ? { daily: entry.daily } : {}),
   };
 }
 

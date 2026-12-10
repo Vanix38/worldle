@@ -5,7 +5,7 @@ import { FaFlag, FaForward, FaPause, FaPlay, FaVolumeUp } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -171,18 +171,22 @@ interface MusicGuessBoardProps {
 
 export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(() => playableCharacters.filter((c) => Boolean(tracks[c.id])), [playableCharacters, tracks]);
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => Boolean(tracks[c.id])).map((c) => c.id),
+    [dailyPoolCharacters, tracks]
+  );
 
   // Si toutes les musiques sont celles d'un même rôle (ex. les tueurs de DBD), on ne propose que ce rôle.
-  const guessOptions = useMemo(() => {
+  const guessRole = useMemo(() => {
     const roles = new Set(characters.filter((c) => tracks[c.id]).map((c) => String(c.role ?? "")));
     if (roles.size !== 1) return undefined;
     const [role] = [...roles];
-    return role ? playableCharacters.filter((c) => String(c.role ?? "") === role) : undefined;
-  }, [characters, playableCharacters, tracks]);
+    return role || undefined;
+  }, [characters, tracks]);
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
   const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
@@ -193,12 +197,18 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], skips: 0, won: false, gaveUp: false }),
     isValid: (s) => Boolean(tracks[s.targetId]) && typeof s.skips === "number",
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
     getAttempts: (s) => s.guessIds.length + s.skips,
   });
+  const guessOptions = useMemo(() => {
+    if (!guessRole) return undefined;
+    const pool = daily?.mode === "daily" ? dailyPoolCharacters : playableCharacters;
+    return pool.filter((c) => String(c.role ?? "") === guessRole);
+  }, [guessRole, daily?.mode, dailyPoolCharacters, playableCharacters]);
 
   useEffect(() => setVictoryDismissed(true), [daily?.mode]);
 
@@ -243,6 +253,7 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
   const attempts = state.guessIds.length + state.skips;
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
@@ -356,5 +367,6 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

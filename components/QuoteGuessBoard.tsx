@@ -5,7 +5,7 @@ import { FaFlag, FaQuoteLeft } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -47,13 +47,17 @@ interface QuoteGuessBoardProps {
 
 export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (quotes[c.id]?.length ?? 0) > 0),
     [playableCharacters, quotes]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => (quotes[c.id]?.length ?? 0) > 0).map((c) => c.id),
+    [dailyPoolCharacters, quotes]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -65,6 +69,7 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId, rand) => ({
       targetId,
       quoteIndex: Math.floor(rand() * quotes[targetId].length),
@@ -114,6 +119,7 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
 
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
@@ -216,5 +222,6 @@ export function QuoteGuessBoard({ universeId, quotes, modes }: QuoteGuessBoardPr
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

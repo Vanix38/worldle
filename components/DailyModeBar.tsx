@@ -40,7 +40,7 @@ export function DailyModeBar({ daily, className }: { daily: DailyInfo | null; cl
   if (mode === "daily") {
     status = dailyDone
       ? `${dailyWon ? "Défi du jour réussi" : "Défi du jour terminé"} · prochain dans ${countdown}`
-      : `Défi du ${formatDailyDate(dateKey)} · le même pour tout le monde`;
+      : `Défi du ${formatDailyDate(dateKey)} · le même pour tout le monde, sans spoiler`;
   } else {
     status = `Parties aléatoires à volonté · prochain défi dans ${countdown}`;
   }
