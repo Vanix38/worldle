@@ -5869,6 +5869,167 @@ body {
   box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
 }
 
+/* ---------- Frieren : crépuscule lilas, liserés dorés du manteau, cercles magiques et fleurs de lune bleue ---------- */
+[data-skin="frn"] {
+  --acc: #c3b1ff;
+  --acc-ink: #14112a;
+  --acc-soft: rgba(195, 177, 255, 0.15);
+  --acc-link: #ddd3ff;
+  --frn-lilac: #c3b1ff;
+  --frn-gold: #dcc27e;
+  --frn-silver: #e9edf5;
+  --frn-sky: #8fd3e8;
+  /* double liseré doré (bords du manteau de Frieren) */
+  --frn-trim: inset 0 0 0 1px rgba(220, 194, 126, 0.75), inset 0 0 0 4px rgba(20, 17, 42, 0.9), inset 0 0 0 5px rgba(220, 194, 126, 0.35);
+  /* cercle magique (anneaux + rayons) */
+  --frn-circle: repeating-conic-gradient(from 0deg, rgba(195, 177, 255, 0.16) 0 1.5deg, transparent 1.5deg 15deg),
+    radial-gradient(circle, transparent 54%, rgba(195, 177, 255, 0.28) 55%, transparent 57%, transparent 66%, rgba(195, 177, 255, 0.2) 67%, transparent 69%);
+}
+[data-skin="frn"] .wd-skin-bg {
+  background:
+    radial-gradient(2px 2px at 14% 22%, rgba(255, 255, 255, 0.8), transparent 70%),
+    radial-gradient(1.5px 1.5px at 37% 12%, rgba(255, 255, 255, 0.7), transparent 70%),
+    radial-gradient(2px 2px at 63% 30%, rgba(255, 255, 255, 0.6), transparent 70%),
+    radial-gradient(1.5px 1.5px at 82% 16%, rgba(255, 255, 255, 0.75), transparent 70%),
+    radial-gradient(1.5px 1.5px at 91% 44%, rgba(255, 255, 255, 0.5), transparent 70%),
+    radial-gradient(260px 260px at 86% 12%, rgba(233, 237, 245, 0.18), transparent 70%),
+    radial-gradient(520px 300px at 10% 100%, rgba(143, 211, 232, 0.16), transparent 70%),
+    radial-gradient(700px 380px at 50% -10%, rgba(195, 177, 255, 0.2), transparent 70%),
+    linear-gradient(180deg, #1c1838, #13122a 50%, #0b0c1c);
+}
+[data-skin="frn"] .wd-title,
+[data-skin="frn"] .wd-modal-title {
+  font-family: var(--font-marcellus), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+[data-skin="frn"] .wd-title {
+  font-size: clamp(2.1rem, 4.8vw, 3.2rem);
+  color: var(--frn-silver);
+  text-shadow: 0 0 18px rgba(195, 177, 255, 0.55), 0 0 2px rgba(220, 194, 126, 0.8);
+}
+[data-skin="frn"] .wd-modal-title {
+  color: var(--frn-gold);
+  text-shadow: 0 0 12px rgba(195, 177, 255, 0.4);
+}
+/* Panneaux : grimoire de nuit, double liseré doré, cercle magique dans le coin */
+[data-skin="frn"] .wd-panel {
+  border: 0;
+  border-radius: 14px;
+  background:
+    var(--frn-circle) right -70px top -70px / 200px 200px no-repeat,
+    linear-gradient(180deg, rgba(36, 31, 66, 0.95), rgba(19, 17, 40, 0.96));
+  box-shadow: var(--frn-trim), 0 10px 26px rgba(5, 4, 18, 0.55);
+}
+/* Cases : coins doux, fin liseré intérieur comme une page enluminée */
+[data-skin="frn"] .wd-cell {
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), inset 0 -10px 18px rgba(0, 0, 0, 0.12);
+}
+[data-skin="frn"] .wd-th {
+  font-family: var(--font-marcellus), var(--font-display);
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--frn-gold);
+}
+[data-skin="frn"] .wd-av {
+  border: 2px solid var(--frn-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(20, 17, 42, 0.9), 0 0 0 4px rgba(195, 177, 255, 0.55), 0 0 14px rgba(195, 177, 255, 0.35);
+}
+[data-skin="frn"] .wd-hint,
+[data-skin="frn"] .wd-hint-reveal {
+  border-radius: 12px;
+  border-color: rgba(220, 194, 126, 0.55);
+  background:
+    var(--frn-circle) center / 150% auto no-repeat,
+    linear-gradient(180deg, rgba(40, 34, 74, 0.95), rgba(22, 19, 44, 0.95));
+}
+[data-skin="frn"] .wd-srch {
+  border: 1px solid rgba(220, 194, 126, 0.6);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #262046, #171431);
+  padding-left: 0.5rem;
+  box-shadow: inset 0 0 0 3px rgba(20, 17, 42, 0.9), inset 0 0 0 4px rgba(195, 177, 255, 0.25);
+}
+[data-skin="frn"] .wd-srch:focus-within {
+  border-color: var(--frn-lilac);
+  box-shadow: inset 0 0 0 3px rgba(20, 17, 42, 0.9), inset 0 0 0 4px rgba(195, 177, 255, 0.5), 0 0 22px rgba(195, 177, 255, 0.45);
+}
+[data-skin="frn"] .wd-srch input::placeholder {
+  color: #a59fc4;
+  font-style: italic;
+}
+/* Pastille : fleur de lune bleue (la fleur préférée de Himmel) dans un cercle magique */
+[data-skin="frn"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle, #2c3d74 0 45%, #1a1838 70%);
+  color: var(--frn-sky);
+  font-size: 1.3rem;
+  line-height: 1;
+  text-shadow: 0 0 8px rgba(143, 211, 232, 0.9);
+  box-shadow: inset 0 0 0 1px var(--frn-gold), 0 0 12px rgba(143, 211, 232, 0.35);
+}
+[data-skin="frn"] .wd-sug-box {
+  border: 1px solid rgba(220, 194, 126, 0.5);
+  border-radius: 14px;
+  background: #1a1735;
+}
+[data-skin="frn"] .wd-opt[aria-selected="true"] {
+  background: rgba(195, 177, 255, 0.16);
+}
+[data-skin="frn"] .wd-modal {
+  border: 0;
+  border-radius: 18px;
+  background:
+    var(--frn-circle) left -90px bottom -90px / 260px 260px no-repeat,
+    radial-gradient(300px 180px at 85% 0%, rgba(143, 211, 232, 0.14), transparent 70%),
+    linear-gradient(180deg, #27214a, #141230);
+  box-shadow: var(--frn-trim), 0 18px 40px rgba(4, 3, 14, 0.6);
+}
+[data-skin="frn"] .wd-modal-icon {
+  border: 1px solid var(--frn-gold);
+  border-radius: 50%;
+  background: radial-gradient(circle, #3a2f6e, #1d1940);
+  color: var(--frn-lilac);
+}
+[data-skin="frn"] .wd-reveal {
+  border: 2px solid var(--frn-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(20, 17, 42, 0.9), 0 0 0 6px rgba(195, 177, 255, 0.6), 0 0 30px rgba(195, 177, 255, 0.5);
+}
+[data-skin="frn"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-marcellus), var(--font-display);
+  letter-spacing: 0.05em;
+}
+[data-skin="frn"] .wd-btn {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f4f1ff, #cfc3ff);
+  color: #1b1636;
+  font-family: var(--font-marcellus), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  box-shadow: inset 0 0 0 1px var(--frn-gold), 0 0 16px rgba(195, 177, 255, 0.4);
+}
+[data-skin="frn"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffffff, #ddd3ff);
+  box-shadow: inset 0 0 0 1px var(--frn-gold), 0 0 24px rgba(195, 177, 255, 0.6);
+}
+[data-skin="frn"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--frn-lilac);
+  box-shadow: inset 0 0 0 1px rgba(195, 177, 255, 0.6);
+}
+
 /* ---------- Stranger Things : générique rouge néon années 80, guirlandes de Joyce, spores de l'Upside Down ---------- */
 [data-skin="st"] {
   --acc: #ff2433;
