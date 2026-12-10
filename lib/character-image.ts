@@ -10,13 +10,35 @@ export const SHARED_CHARACTER_IMAGES: Record<string, string> = {
   "cyberpunk-edgerunners": "cyberpunk",
 };
 
+/**
+ * Univers combinés (ex. From Software) : l'id d'un perso est `<univers source>--<id>` et son image
+ * est lue dans public/universes/<univers source>/characters/<id>.
+ */
+export const COMPOSITE_CHARACTER_IMAGES: Record<string, readonly string[]> = {
+  "from-software": ["demons-souls", "dark-souls", "dark-souls-2", "bloodborne", "dark-souls-3", "sekiro", "elden-ring"],
+};
+
+export const COMPOSITE_ID_SEPARATOR = "--";
+
 /** Dossier d'images de persos à utiliser pour cet univers. */
 export function characterImageUniverse(universeId: string): string {
   return SHARED_CHARACTER_IMAGES[universeId] ?? universeId;
 }
 
+/** Dossier (univers) et nom de fichier de l'image d'un perso. */
+export function characterImageLocation(universeId: string, characterId: string): { universe: string; file: string } {
+  const sources = COMPOSITE_CHARACTER_IMAGES[universeId];
+  if (sources) {
+    const i = characterId.indexOf(COMPOSITE_ID_SEPARATOR);
+    const source = i === -1 ? "" : characterId.slice(0, i);
+    if (sources.includes(source)) return { universe: source, file: characterId.slice(i + COMPOSITE_ID_SEPARATOR.length) };
+  }
+  return { universe: characterImageUniverse(universeId), file: characterId };
+}
+
 export function characterImageSrc(universeId: string, characterId: string, extIndex: number): string {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const ext = CHARACTER_IMAGE_EXTENSIONS[extIndex];
-  return `${basePath}/universes/${characterImageUniverse(universeId)}/characters/${characterId}.${ext}`.replace(/^\/+/, "/");
+  const { universe, file } = characterImageLocation(universeId, characterId);
+  return `${basePath}/universes/${universe}/characters/${file}.${ext}`.replace(/^\/+/, "/");
 }
