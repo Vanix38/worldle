@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaArrowRight, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret } from "react-icons/fa";
+import { FaAppleAlt, FaArrowRight, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
@@ -28,6 +28,7 @@ export const GAME_MODE_KINDS: Record<
   flou: { label: "Photo pixelisée", icon: FaEye, suggestion: (n) => `Photo pixelisée ${n}`, daily: true },
   arene: { label: "Arène", icon: GiStoneTower, suggestion: (n) => `Arène des boss ${n}`, daily: true },
   competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}`, daily: true },
+  son: { label: "Son de compétence", icon: FaVolumeUp, suggestion: (n) => `Son de compétence ${n}`, daily: true },
   technique: { label: "Technique", icon: FaFire, suggestion: (n) => `Technique ${n}`, daily: true },
   splash: { label: "Splash art", icon: FaImage, suggestion: (n) => `Splash art ${n}`, daily: true },
   puzzle: { label: "Puzzle", icon: FaPuzzlePiece, suggestion: (n) => `Puzzle splash art ${n}` },
