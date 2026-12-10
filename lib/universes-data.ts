@@ -1,7 +1,7 @@
 import { resolveUniverseCategory, type UniverseCategory } from "@/lib/universe-categories";
 import type { Character, FieldMapping, SpecificSymbolEntry, UniverseData } from "@/types/game";
 import { stripAccents } from "@/lib/utils";
-import { CHARACTER_IMAGE_EXTENSIONS } from "@/lib/character-image";
+import { CHARACTER_IMAGE_EXTENSIONS, characterImageUniverse } from "@/lib/character-image";
 import fs from "fs";
 import path from "path";
 import { universeNeedsSetup } from "@/lib/spoiler-progress";
@@ -25,6 +25,8 @@ function extPriority(ext: string): number {
  */
 const SPECIFIC_SYMBOLS_SHARED_FROM: Record<string, string> = {
   "one-piece-manga": "one-piece-anime",
+  "cyberpunk-2077": "cyberpunk",
+  "cyberpunk-edgerunners": "cyberpunk",
 };
 
 /** Aligné sur `normalizeComparable` dans specific-symbols-display (accents retirés, espaces → tirets). */
@@ -119,7 +121,7 @@ function detectImageInDir(dir: string, baseName: string, universeId: string): st
 /** Ids of characters that have an image in public/universes/<id>/characters/. Server-only. */
 export function getCharacterImageIds(universeId: string): string[] {
   try {
-    const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
+    const dir = path.join(PUBLIC_UNIVERSES_DIR, characterImageUniverse(universeId), "characters");
     if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return [];
     const exts = new Set<string>(CHARACTER_IMAGE_EXTENSIONS.map((e) => `.${e}`));
     return Array.from(
@@ -141,7 +143,7 @@ export function getCharacterImageIds(universeId: string): string[] {
  */
 function hasCharacterImages(universeId: string): boolean {
   try {
-    const dir = path.join(PUBLIC_UNIVERSES_DIR, universeId, "characters");
+    const dir = path.join(PUBLIC_UNIVERSES_DIR, characterImageUniverse(universeId), "characters");
     if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return false;
     const exts = new Set<string>(CHARACTER_IMAGE_EXTENSIONS.map((e) => `.${e}`));
     return fs.readdirSync(dir).some((f) => exts.has(path.extname(f).toLowerCase()));

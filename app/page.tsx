@@ -62,12 +62,14 @@ export default function Home() {
                     aria-label={stripAccents(`Jouer à ${u.name}`)}
                   >
                     {u.logo ? (
-                      <span className="relative z-10 flex items-center justify-center">
+                      <span className="relative z-10 flex w-full items-center justify-center">
+                        {/* Hauteur fixe (assez haute) + largeur max : les logos carrés (Demon Slayer,
+                            Clair Obscur…) ne sont plus minuscules, les logos larges restent dans la carte. */}
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={u.logo}
                           alt=""
-                          className="max-h-12 w-auto max-w-full object-contain sm:max-h-14"
+                          className="h-20 w-auto max-w-full object-contain sm:h-24"
                         />
                       </span>
                     ) : (
