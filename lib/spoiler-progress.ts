@@ -1,4 +1,4 @@
-import type { Character, UniverseData } from "@/types/game";
+import type { Character, ProgressFilterMeta, UniverseData } from "@/types/game";
 import { rankInOrderedList } from "@/lib/orderLabelEquivalence";
 import {
   fieldOrderHasItems,
@@ -22,6 +22,8 @@ export interface ProgressFieldConfig {
   orderLabelEquivalence?: [string, string][];
   /** Libellés hors chronologie (ex. films) : ignorés pour la progression la plus avancée. */
   nonChronologicalLabels?: string[];
+  /** Textes propres à l'écran de réglages (ex. LoL : années de sortie). */
+  texts?: ProgressFilterMeta;
 }
 
 export interface SpoilerProgressPersisted {
@@ -84,6 +86,45 @@ function configFromFieldEntry(
   };
 }
 
+/**
+ * Champ marqué `progressFilter` (ex. LoL : année de sortie) : la liste à cocher vient de `order`
+ * ou, à défaut, des valeurs distinctes des personnages (triées numériquement si possible).
+ */
+function configFromProgressFilter(
+  key: string,
+  entry: NonNullable<UniverseData["fieldMapping"]>[string],
+  characters: Character[],
+): ProgressFieldConfig | null {
+  let order: string[];
+  if (fieldOrderHasItems(entry.order)) {
+    order = flattenFieldOrder(entry.order);
+  } else {
+    const values = new Set<string>();
+    for (const c of characters ?? []) {
+      const raw = c[key];
+      for (const v of Array.isArray(raw) ? raw : [raw]) {
+        const s = String(v ?? "").trim();
+        if (s && s !== "?") values.add(s);
+      }
+    }
+    order = [...values];
+    const numeric = order.every((v) => Number.isFinite(Number(v)));
+    order.sort(numeric ? (a, b) => Number(a) - Number(b) : (a, b) => a.localeCompare(b, "fr"));
+  }
+  if (!order.length) return null;
+  const groups = getOrderGroups(entry.order) ?? undefined;
+  return {
+    key,
+    label: entry.header,
+    order,
+    ...(groups?.length ? { groups } : {}),
+    ...(entry.orderLabelEquivalence?.length
+      ? { orderLabelEquivalence: [...entry.orderLabelEquivalence] as [string, string][] }
+      : {}),
+    texts: entry.progressFilter,
+  };
+}
+
 export function getProgressFieldConfig(universeData: UniverseData): ProgressFieldConfig | null {
   const fm = universeData.fieldMapping;
   if (!fm) return null;
@@ -92,6 +133,12 @@ export function getProgressFieldConfig(universeData: UniverseData): ProgressFiel
     const entry = fm[key];
     if (!entry) continue;
     const config = configFromFieldEntry(key, entry);
+    if (config) return config;
+  }
+
+  for (const [key, entry] of Object.entries(fm)) {
+    if (!entry.progressFilter) continue;
+    const config = configFromProgressFilter(key, entry, universeData.characters);
     if (config) return config;
   }
 
@@ -104,8 +151,9 @@ export function universeHasSpoilerProgress(universeData: UniverseData): boolean 
 
 /**
  * True when the universe has a setup screen: only if it has a progress field
- * (firstAppearance, or arc for Naruto / Hunter x Hunter) and/or a difficulty field.
- * Without either (League of Legends, Marvel Rivals, Dead by Daylight…), the game starts directly.
+ * (firstAppearance, or arc for Naruto / Hunter x Hunter, or a field marked `progressFilter`
+ * like League of Legends' release year) and/or a difficulty field.
+ * Without any (Marvel Rivals, Dead by Daylight…), the game starts directly.
  */
 export function universeNeedsSetup(universeData: UniverseData): boolean {
   return (
@@ -322,6 +370,21 @@ export function clearGameStorageForUniverse(universeId: string): void {
   }
 }
 
+/** « 2009–2015 » quand un filtre `progressFilter` a une plage continue cochée. */
+function contiguousRangeSummary(
+  labels: string[],
+  config: ProgressFieldConfig | null,
+): string | null {
+  if (!config?.texts || config.groups?.length) return null;
+  const ranks = labels
+    .map((l) => config.order.indexOf(l))
+    .filter((r) => r !== -1)
+    .sort((a, b) => a - b);
+  if (ranks.length !== labels.length || ranks.length < 2) return null;
+  if (ranks[ranks.length - 1] - ranks[0] !== ranks.length - 1) return null;
+  return `${config.order[ranks[0]]}–${config.order[ranks[ranks.length - 1]]}`;
+}
+
 export function formatProgressSummary(
   selection: SpoilerProgressSelection,
   config: ProgressFieldConfig | null,
@@ -333,8 +396,9 @@ export function formatProgressSummary(
     const n = selection.labels.length;
     if (n === 0) base = "Rien de sélectionné";
     else if (n === 1) base = selection.labels[0];
-    else if (config && n === config.order.length) base = "Tout vu";
-    else base = `${n} sélectionné${n > 1 ? "s" : ""}`;
+    else if (config && n === config.order.length)
+      base = config.texts?.allSelectedSummary ?? "Tout vu";
+    else base = contiguousRangeSummary(selection.labels, config) ?? `${n} sélectionné${n > 1 ? "s" : ""}`;
   }
   if (maxDifficulty) return `${base} · ${maxDifficulty}`;
   return base;

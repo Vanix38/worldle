@@ -184,6 +184,14 @@ const fieldMapping = {
     fonction: "ComparaisonChiffre",
     columnWidth: "small",
     description: "Année de sortie du champion ; la flèche indique s'il est sorti avant ou après.",
+    // Écran de réglages : le joueur choisit les années de sortie des champions à deviner.
+    progressFilter: {
+      title: "Quelles années de sortie ?",
+      description:
+        "Coche les années de sortie des champions à deviner. Seuls les champions sortis ces années-là pourront être à deviner.",
+      allLabel: "Toutes les années (sans limite)",
+      allSelectedSummary: "Toutes les années",
+    },
   },
   lore: {
     header: "Rôle",

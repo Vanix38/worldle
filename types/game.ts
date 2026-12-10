@@ -72,6 +72,18 @@ export interface FieldOrderMap {
   [key: string]: FieldOrder;
 }
 
+/** Textes de l'écran de réglages quand un champ sert de filtre (voir `progressFilter`). */
+export interface ProgressFilterMeta {
+  /** Titre (défaut « Qu'as-tu déjà vu ? »). */
+  title?: string;
+  /** Phrase sous le titre. */
+  description?: string;
+  /** Case « tout » (défaut « J'ai tout vu (sans limite) »). */
+  allLabel?: string;
+  /** Résumé quand tout est coché (défaut « Tout vu »). */
+  allSelectedSummary?: string;
+}
+
 export interface FieldMappingEntry {
   header: string;
   fonction: FieldMappingFonction;
@@ -89,6 +101,12 @@ export interface FieldMappingEntry {
    * le joueur a avancé (valeurs sans spoiler).
    */
   nonChronologicalGroups?: string[];
+  /**
+   * Fait de ce champ le filtre de l'écran de réglages (à la place de « Qu'as-tu déjà vu ? »),
+   * ex. League of Legends : années de sortie. Sans `order`, la liste = valeurs distinctes triées
+   * (numériquement si ce sont des nombres). Prioritaire après firstAppearance / arc.
+   */
+  progressFilter?: ProgressFilterMeta;
   /**
    * Required for `fonction: "Indice"`.
    * Any number of Indice fields is supported (hint1, hint2, hintYear, …) —
