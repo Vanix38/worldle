@@ -7792,3 +7792,803 @@ body {
   color: var(--sw-yellow);
   font-family: var(--font-orbitron), var(--font-display);
 }
+
+/* ===== Marvel Cinéverse : un habillage par franchise (scripts/marvel-cineverse-split.mjs) ===== */
+/* ---------- SSU : symbiote noir luisant, yeux blancs, éclaboussure rouge Carnage ---------- */
+[data-skin="sy"] {
+  --acc: #f2f2f2;
+  --acc-ink: #050505;
+  --acc-soft: rgba(242,242,242,0.12);
+  --acc-link: #ff3b3b;
+  --sy-cut: polygon(0 0, 100% 0, 100% 55%, 88% 100%, 0 100%);
+}
+[data-skin="sy"] .wd-skin-bg {
+  background: radial-gradient(700px 380px at 82% -8%, rgba(255,40,40,0.28), transparent 70%), radial-gradient(900px 500px at 10% 110%, rgba(120,130,150,0.22), transparent 70%), repeating-radial-gradient(circle at 30% 40%, rgba(255,255,255,0.035) 0 2px, transparent 2px 22px), linear-gradient(180deg, #0d0d10, #030304);
+}
+[data-skin="sy"] .wd-title,
+[data-skin="sy"] .wd-modal-title {
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="sy"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #f4f4f4;
+  text-shadow: 0 0 2px #000, 0 6px 18px rgba(0,0,0,0.9), 0 0 26px rgba(255,59,59,0.35);
+}
+[data-skin="sy"] .wd-modal-title {
+  color: #f4f4f4;
+  text-shadow: 0 0 2px #000, 0 6px 18px rgba(0,0,0,0.9), 0 0 26px rgba(255,59,59,0.35);
+}
+[data-skin="sy"] .wd-panel {
+  border: 2px solid #1d1d22;
+  border-radius: 18px 4px 18px 4px;
+  background: radial-gradient(400px 160px at 100% 0, rgba(255,59,59,0.10), transparent 70%), linear-gradient(180deg, rgba(18,18,22,0.96), rgba(4,4,6,0.97));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 14px 34px rgba(0,0,0,0.7);
+}
+[data-skin="sy"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--sy-cut);
+  font-weight: 700;
+}
+[data-skin="sy"] .wd-th {
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ff5a5a;
+}
+[data-skin="sy"] .wd-av {
+  border: 2px solid #f2f2f2;
+  border-radius: 0;
+  clip-path: var(--sy-cut);
+}
+[data-skin="sy"] .wd-hint,
+[data-skin="sy"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--sy-cut);
+  border-color: rgba(242,242,242,0.12);
+}
+[data-skin="sy"] .wd-srch {
+  border: 2px solid #2a2a30;
+  border-radius: 18px 4px 18px 4px;
+  background: #08080a;
+}
+[data-skin="sy"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 2px #f2f2f2, 0 0 22px rgba(255,59,59,0.45);
+}
+[data-skin="sy"] .wd-sug-box {
+  border: 2px solid #2a2a30;
+  border-radius: 18px 4px 18px 4px;
+  background: #08080a;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="sy"] .wd-opt[aria-selected="true"] {
+  background: rgba(242,242,242,0.12);
+}
+[data-skin="sy"] .wd-modal {
+  border: 2px solid #1d1d22;
+  border-radius: 18px 4px 18px 4px;
+  background: radial-gradient(circle at 90% 8%, rgba(255,59,59,0.22), transparent 160px), linear-gradient(180deg, #121216, #040405);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 14px 34px rgba(0,0,0,0.7);
+}
+[data-skin="sy"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--sy-cut);
+  background: #f2f2f2;
+  color: #050505;
+}
+[data-skin="sy"] .wd-reveal {
+  clip-path: var(--sy-cut);
+  box-shadow: 0 0 0 3px #f2f2f2, 0 0 30px rgba(255,59,59,0.5);
+}
+[data-skin="sy"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-anton), var(--font-display);
+  text-transform: uppercase;
+}
+[data-skin="sy"] .wd-btn {
+  border: 0;
+  border-radius: 14px 3px 14px 3px;
+  background: linear-gradient(180deg, #f6f6f6, #bdbdc4);
+  color: #050505;
+  font-family: var(--font-anton), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="sy"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff5050, #b00f12);
+  color: #fff;
+}
+[data-skin="sy"] .wd-btn-ghost {
+  background: transparent;
+  color: #ff3b3b;
+  box-shadow: inset 0 0 0 1px rgba(242,242,242,0.12);
+}
+/* ---------- X-Men (films Fox) : cuir noir, acier, Cerebro bleu glacé ---------- */
+[data-skin="xf"] {
+  --acc: #7cc4ff;
+  --acc-ink: #04121f;
+  --acc-soft: rgba(124,196,255,0.14);
+  --acc-link: #ffd23f;
+  --xf-cut: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+}
+[data-skin="xf"] .wd-skin-bg {
+  background: repeating-radial-gradient(circle at 50% 55%, rgba(124,196,255,0.07) 0 1px, transparent 1px 46px), radial-gradient(700px 420px at 50% 55%, rgba(60,140,220,0.25), transparent 70%), linear-gradient(135deg, transparent 49.6%, rgba(124,196,255,0.06) 49.6% 50.4%, transparent 50.4%), linear-gradient(45deg, transparent 49.6%, rgba(124,196,255,0.06) 49.6% 50.4%, transparent 50.4%), linear-gradient(180deg, #0b1118, #05080c);
+}
+[data-skin="xf"] .wd-title,
+[data-skin="xf"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-skin="xf"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #e9f4ff;
+  text-shadow: 0 0 1px #9fd2ff, 0 0 18px rgba(124,196,255,0.55), 0 3px 0 #0a1a2a;
+}
+[data-skin="xf"] .wd-modal-title {
+  color: #e9f4ff;
+  text-shadow: 0 0 1px #9fd2ff, 0 0 18px rgba(124,196,255,0.55), 0 3px 0 #0a1a2a;
+}
+[data-skin="xf"] .wd-panel {
+  border: 1px solid rgba(160,190,215,0.35);
+  border-radius: 0;
+  background: linear-gradient(180deg, rgba(40,48,58,0.35), transparent 40%), linear-gradient(180deg, rgba(14,18,24,0.96), rgba(6,8,12,0.97));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), inset 0 -2px 0 rgba(0,0,0,0.6), 0 0 0 1px #000;
+}
+[data-skin="xf"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--xf-cut);
+  font-weight: 700;
+}
+[data-skin="xf"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9fd2ff;
+}
+[data-skin="xf"] .wd-av {
+  border: 2px solid #a9b8c6;
+  border-radius: 0;
+  clip-path: var(--xf-cut);
+}
+[data-skin="xf"] .wd-hint,
+[data-skin="xf"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--xf-cut);
+  border-color: rgba(124,196,255,0.14);
+}
+[data-skin="xf"] .wd-srch {
+  border: 1px solid rgba(160,190,215,0.45);
+  border-radius: 0;
+  background: #070b10;
+}
+[data-skin="xf"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 1px #7cc4ff, 0 0 24px rgba(124,196,255,0.45);
+}
+[data-skin="xf"] .wd-sug-box {
+  border: 1px solid rgba(160,190,215,0.45);
+  border-radius: 0;
+  background: #070b10;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="xf"] .wd-opt[aria-selected="true"] {
+  background: rgba(124,196,255,0.14);
+}
+[data-skin="xf"] .wd-modal {
+  border: 1px solid rgba(160,190,215,0.35);
+  border-radius: 0;
+  background: repeating-radial-gradient(circle at 50% 0, rgba(124,196,255,0.06) 0 1px, transparent 1px 34px), linear-gradient(180deg, #111821, #05080c);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), inset 0 -2px 0 rgba(0,0,0,0.6), 0 0 0 1px #000;
+}
+[data-skin="xf"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--xf-cut);
+  background: #7cc4ff;
+  color: #04121f;
+}
+[data-skin="xf"] .wd-reveal {
+  clip-path: var(--xf-cut);
+  box-shadow: 0 0 0 2px #a9b8c6, 0 0 32px rgba(124,196,255,0.55);
+}
+[data-skin="xf"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-bebas), var(--font-display);
+  text-transform: uppercase;
+}
+[data-skin="xf"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #d9e2ea, #8a98a6);
+  color: #05080c;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="xf"] .wd-btn:hover {
+  background: linear-gradient(180deg, #a6dcff, #3f8fd6);
+  color: #02101c;
+}
+[data-skin="xf"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffd23f;
+  box-shadow: inset 0 0 0 1px rgba(124,196,255,0.14);
+}
+/* ---------- 4 Fantastiques (Fox) : combinaisons bleues, logo 4 blanc, éclat argenté du Surfer ---------- */
+[data-skin="ff"] {
+  --acc: #ffffff;
+  --acc-ink: #0a2a6b;
+  --acc-soft: rgba(255,255,255,0.14);
+  --acc-link: #9fdcff;
+  --ff-cut: inset(0 round 999px);
+}
+[data-skin="ff"] .wd-skin-bg {
+  background: radial-gradient(260px 260px at 85% 18%, rgba(255,255,255,0.16) 0 90px, transparent 92px), radial-gradient(900px 500px at 20% 0, rgba(80,150,255,0.45), transparent 70%), radial-gradient(800px 420px at 80% 110%, rgba(200,215,235,0.25), transparent 70%), linear-gradient(180deg, #0f3b94, #081c4d 55%, #040c24);
+}
+[data-skin="ff"] .wd-title,
+[data-skin="ff"] .wd-modal-title {
+  font-family: var(--font-orbitron), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="ff"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #ffffff;
+  text-shadow: 0 0 0 #fff, 0 3px 0 #0a2a6b, 0 0 22px rgba(159,220,255,0.6);
+}
+[data-skin="ff"] .wd-modal-title {
+  color: #ffffff;
+  text-shadow: 0 0 0 #fff, 0 3px 0 #0a2a6b, 0 0 22px rgba(159,220,255,0.6);
+}
+[data-skin="ff"] .wd-panel {
+  border: 2px solid rgba(255,255,255,0.75);
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(30,80,180,0.9), rgba(10,34,90,0.95));
+  box-shadow: 0 0 0 4px #0a2a6b, 0 12px 30px rgba(0,0,30,0.6);
+}
+[data-skin="ff"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--ff-cut);
+  font-weight: 700;
+}
+[data-skin="ff"] .wd-th {
+  font-family: var(--font-orbitron), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+[data-skin="ff"] .wd-av {
+  border: 3px solid #ffffff;
+  border-radius: 0;
+  clip-path: var(--ff-cut);
+}
+[data-skin="ff"] .wd-hint,
+[data-skin="ff"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--ff-cut);
+  border-color: rgba(255,255,255,0.14);
+}
+[data-skin="ff"] .wd-srch {
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: #0b2a72;
+}
+[data-skin="ff"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 3px #9fdcff, 0 0 22px rgba(159,220,255,0.55);
+}
+[data-skin="ff"] .wd-sug-box {
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: #0b2a72;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="ff"] .wd-opt[aria-selected="true"] {
+  background: rgba(255,255,255,0.14);
+}
+[data-skin="ff"] .wd-modal {
+  border: 2px solid rgba(255,255,255,0.75);
+  border-radius: 22px;
+  background: radial-gradient(circle at 88% 10%, rgba(255,255,255,0.2) 0 40px, transparent 42px), linear-gradient(180deg, #1449b4, #071a48);
+  box-shadow: 0 0 0 4px #0a2a6b, 0 12px 30px rgba(0,0,30,0.6);
+}
+[data-skin="ff"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--ff-cut);
+  background: #ffffff;
+  color: #0a2a6b;
+}
+[data-skin="ff"] .wd-reveal {
+  clip-path: var(--ff-cut);
+  box-shadow: 0 0 0 4px #ffffff, 0 0 30px rgba(159,220,255,0.6);
+}
+[data-skin="ff"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-orbitron), var(--font-display);
+  text-transform: uppercase;
+}
+[data-skin="ff"] .wd-btn {
+  border: 0;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0a2a6b;
+  font-family: var(--font-orbitron), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="ff"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffffff, #c9d6e6);
+  color: #0a2a6b;
+}
+[data-skin="ff"] .wd-btn-ghost {
+  background: transparent;
+  color: #9fdcff;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14);
+}
+/* ---------- Spider-Man (Raimi) : rouge à toile en relief, bleu profond, coucher de soleil sur New York ---------- */
+[data-skin="rs"] {
+  --acc: #e3262e;
+  --acc-ink: #fff3e6;
+  --acc-soft: rgba(227,38,46,0.16);
+  --acc-link: #ffc15c;
+  --rs-cut: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+[data-skin="rs"] .wd-skin-bg {
+  background: repeating-conic-gradient(from 0deg at 50% -10%, rgba(255,255,255,0.05) 0 0.6deg, transparent 0.6deg 15deg), repeating-radial-gradient(circle at 50% -10%, transparent 0 58px, rgba(255,255,255,0.05) 58px 59px), radial-gradient(1100px 420px at 50% 115%, rgba(255,140,60,0.35), transparent 70%), linear-gradient(180deg, #0e1d4f, #131c3d 50%, #2b0f17);
+}
+[data-skin="rs"] .wd-title,
+[data-skin="rs"] .wd-modal-title {
+  font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="rs"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #ff3a3f;
+  text-shadow: 0 2px 0 #5a0a0e, 0 0 1px #000, 0 6px 20px rgba(255,140,60,0.35);
+}
+[data-skin="rs"] .wd-modal-title {
+  color: #ff3a3f;
+  text-shadow: 0 2px 0 #5a0a0e, 0 0 1px #000, 0 6px 20px rgba(255,140,60,0.35);
+}
+[data-skin="rs"] .wd-panel {
+  border: 2px solid #7a1218;
+  border-radius: 10px;
+  background: repeating-linear-gradient(45deg, rgba(0,0,0,0.12) 0 1px, transparent 1px 14px), repeating-linear-gradient(-45deg, rgba(0,0,0,0.12) 0 1px, transparent 1px 14px), linear-gradient(180deg, rgba(150,18,26,0.55), rgba(16,24,60,0.95) 38%);
+  box-shadow: inset 0 1px 0 rgba(255,180,180,0.25), 0 12px 30px rgba(0,0,0,0.55);
+}
+[data-skin="rs"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--rs-cut);
+  font-weight: 700;
+}
+[data-skin="rs"] .wd-th {
+  font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffc15c;
+}
+[data-skin="rs"] .wd-av {
+  border: 2px solid #e3262e;
+  border-radius: 0;
+  clip-path: var(--rs-cut);
+}
+[data-skin="rs"] .wd-hint,
+[data-skin="rs"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--rs-cut);
+  border-color: rgba(227,38,46,0.16);
+}
+[data-skin="rs"] .wd-srch {
+  border: 2px solid #a3121a;
+  border-radius: 10px;
+  background: #0d1838;
+}
+[data-skin="rs"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 2px #ffc15c, 0 0 22px rgba(227,38,46,0.45);
+}
+[data-skin="rs"] .wd-sug-box {
+  border: 2px solid #a3121a;
+  border-radius: 10px;
+  background: #0d1838;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="rs"] .wd-opt[aria-selected="true"] {
+  background: rgba(227,38,46,0.16);
+}
+[data-skin="rs"] .wd-modal {
+  border: 2px solid #7a1218;
+  border-radius: 10px;
+  background: repeating-conic-gradient(from 0deg at 50% 0, rgba(255,255,255,0.04) 0 0.6deg, transparent 0.6deg 12deg), linear-gradient(180deg, #1a2864, #0c1330);
+  box-shadow: inset 0 1px 0 rgba(255,180,180,0.25), 0 12px 30px rgba(0,0,0,0.55);
+}
+[data-skin="rs"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--rs-cut);
+  background: #e3262e;
+  color: #fff3e6;
+}
+[data-skin="rs"] .wd-reveal {
+  clip-path: var(--rs-cut);
+  box-shadow: 0 0 0 3px #e3262e, 0 0 30px rgba(255,193,92,0.5);
+}
+[data-skin="rs"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
+  text-transform: uppercase;
+}
+[data-skin="rs"] .wd-btn {
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #ef3a41, #a3121a);
+  color: #fff3e6;
+  font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="rs"] .wd-btn:hover {
+  background: linear-gradient(180deg, #2b5bd8, #12307d);
+  color: #fff;
+}
+[data-skin="rs"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffc15c;
+  box-shadow: inset 0 0 0 1px rgba(227,38,46,0.16);
+}
+/* ---------- The Amazing Spider-Man : bleu nuit urbain, lentilles dorées, arcs électriques d'Electro ---------- */
+[data-skin="as"] {
+  --acc: #2fd0ff;
+  --acc-ink: #02121a;
+  --acc-soft: rgba(47,208,255,0.14);
+  --acc-link: #ffc63a;
+  --as-cut: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+[data-skin="as"] .wd-skin-bg {
+  background: linear-gradient(115deg, transparent 47%, rgba(47,208,255,0.12) 47.3%, transparent 47.8%), linear-gradient(62deg, transparent 60%, rgba(47,208,255,0.08) 60.2%, transparent 60.6%), radial-gradient(800px 420px at 85% 10%, rgba(47,208,255,0.25), transparent 70%), radial-gradient(700px 360px at 10% 105%, rgba(170,20,40,0.35), transparent 70%), linear-gradient(180deg, #071424, #030912);
+}
+[data-skin="as"] .wd-title,
+[data-skin="as"] .wd-modal-title {
+  font-family: var(--font-teko), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+[data-skin="as"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #e8f8ff;
+  text-shadow: 0 0 6px rgba(47,208,255,0.9), 0 0 24px rgba(47,208,255,0.45), 0 2px 0 #02121a;
+}
+[data-skin="as"] .wd-modal-title {
+  color: #e8f8ff;
+  text-shadow: 0 0 6px rgba(47,208,255,0.9), 0 0 24px rgba(47,208,255,0.45), 0 2px 0 #02121a;
+}
+[data-skin="as"] .wd-panel {
+  border: 1px solid rgba(47,208,255,0.45);
+  border-radius: 0;
+  background: repeating-linear-gradient(60deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 9px), linear-gradient(180deg, rgba(12,28,48,0.95), rgba(4,10,20,0.97));
+  box-shadow: inset 3px 0 0 #b0142a, 0 0 22px rgba(47,208,255,0.15);
+}
+[data-skin="as"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--as-cut);
+  font-weight: 700;
+}
+[data-skin="as"] .wd-th {
+  font-family: var(--font-teko), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffc63a;
+}
+[data-skin="as"] .wd-av {
+  border: 2px solid #ffc63a;
+  border-radius: 0;
+  clip-path: var(--as-cut);
+}
+[data-skin="as"] .wd-hint,
+[data-skin="as"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--as-cut);
+  border-color: rgba(47,208,255,0.14);
+}
+[data-skin="as"] .wd-srch {
+  border: 1px solid rgba(47,208,255,0.55);
+  border-radius: 0;
+  background: #050e1a;
+}
+[data-skin="as"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 1px #2fd0ff, 0 0 26px rgba(47,208,255,0.5);
+}
+[data-skin="as"] .wd-sug-box {
+  border: 1px solid rgba(47,208,255,0.55);
+  border-radius: 0;
+  background: #050e1a;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="as"] .wd-opt[aria-selected="true"] {
+  background: rgba(47,208,255,0.14);
+}
+[data-skin="as"] .wd-modal {
+  border: 1px solid rgba(47,208,255,0.45);
+  border-radius: 0;
+  background: linear-gradient(115deg, transparent 60%, rgba(47,208,255,0.1) 60.3%, transparent 61%), linear-gradient(180deg, #0b1d33, #030912);
+  box-shadow: inset 3px 0 0 #b0142a, 0 0 22px rgba(47,208,255,0.15);
+}
+[data-skin="as"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--as-cut);
+  background: #2fd0ff;
+  color: #02121a;
+}
+[data-skin="as"] .wd-reveal {
+  clip-path: var(--as-cut);
+  box-shadow: 0 0 0 2px #ffc63a, 0 0 30px rgba(47,208,255,0.55);
+}
+[data-skin="as"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-teko), var(--font-display);
+  text-transform: uppercase;
+}
+[data-skin="as"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #c0182f, #7a0b1c);
+  color: #fff;
+  font-family: var(--font-teko), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="as"] .wd-btn:hover {
+  background: linear-gradient(180deg, #4fe0ff, #1495c8);
+  color: #02121a;
+}
+[data-skin="as"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffc63a;
+  box-shadow: inset 0 0 0 1px rgba(47,208,255,0.14);
+}
+/* ---------- Spider-Verse : trame de points, impression décalée (CMJN), tag graffiti ---------- */
+[data-skin="sv"] {
+  --acc: #ff3b30;
+  --acc-ink: #140404;
+  --acc-soft: rgba(255,59,48,0.16);
+  --acc-link: #ffe03a;
+  --sv-cut: polygon(0 3px, 100% 0, 99% 100%, 1% calc(100% - 2px));
+}
+[data-skin="sv"] .wd-skin-bg {
+  background: radial-gradient(rgba(255,59,48,0.22) 1.6px, transparent 2px) 0 0 / 11px 11px, radial-gradient(rgba(0,200,190,0.14) 1.4px, transparent 1.8px) 5px 5px / 11px 11px, radial-gradient(900px 480px at 80% 0, rgba(140,40,200,0.35), transparent 70%), linear-gradient(180deg, #1a0d24, #0b0710);
+}
+[data-skin="sv"] .wd-title,
+[data-skin="sv"] .wd-modal-title {
+  font-family: var(--font-marker), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+[data-skin="sv"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #ffe03a;
+  text-shadow: -3px 0 0 rgba(0,210,200,0.85), 3px 2px 0 rgba(255,40,90,0.85), 0 5px 0 #000;
+}
+[data-skin="sv"] .wd-modal-title {
+  color: #ffe03a;
+  text-shadow: -3px 0 0 rgba(0,210,200,0.85), 3px 2px 0 rgba(255,40,90,0.85), 0 5px 0 #000;
+}
+[data-skin="sv"] .wd-panel {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: radial-gradient(rgba(255,224,58,0.07) 1.3px, transparent 1.7px) 0 0 / 7px 7px, linear-gradient(180deg, rgba(30,14,40,0.96), rgba(10,6,16,0.97));
+  box-shadow: -4px 0 0 rgba(0,210,200,0.55), 4px 4px 0 rgba(255,40,90,0.6);
+}
+[data-skin="sv"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--sv-cut);
+  font-weight: 700;
+}
+[data-skin="sv"] .wd-th {
+  font-family: var(--font-marker), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  color: #ffe03a;
+}
+[data-skin="sv"] .wd-av {
+  border: 3px solid #000;
+  border-radius: 0;
+  clip-path: var(--sv-cut);
+}
+[data-skin="sv"] .wd-hint,
+[data-skin="sv"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--sv-cut);
+  border-color: rgba(255,59,48,0.16);
+}
+[data-skin="sv"] .wd-srch {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: #130a1b;
+}
+[data-skin="sv"] .wd-srch:focus-within {
+  box-shadow: -3px 0 0 rgba(0,210,200,0.8), 3px 3px 0 rgba(255,40,90,0.8);
+}
+[data-skin="sv"] .wd-sug-box {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: #130a1b;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="sv"] .wd-opt[aria-selected="true"] {
+  background: rgba(255,59,48,0.16);
+}
+[data-skin="sv"] .wd-modal {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: radial-gradient(rgba(255,59,48,0.12) 1.4px, transparent 1.8px) 0 0 / 9px 9px, linear-gradient(180deg, #24112f, #0b0710);
+  box-shadow: -4px 0 0 rgba(0,210,200,0.55), 4px 4px 0 rgba(255,40,90,0.6);
+}
+[data-skin="sv"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--sv-cut);
+  background: #ff3b30;
+  color: #140404;
+}
+[data-skin="sv"] .wd-reveal {
+  clip-path: var(--sv-cut);
+  box-shadow: -4px 0 0 rgba(0,210,200,0.8), 4px 3px 0 rgba(255,40,90,0.8), 0 0 0 3px #000;
+}
+[data-skin="sv"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-marker), var(--font-display);
+  text-transform: none;
+}
+[data-skin="sv"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  background: #ff3b30;
+  color: #140404;
+  font-family: var(--font-marker), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: none;
+}
+[data-skin="sv"] .wd-btn:hover {
+  background: #ffe03a;
+  color: #140404;
+}
+[data-skin="sv"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffe03a;
+  box-shadow: inset 0 0 0 1px rgba(255,59,48,0.16);
+}
+/* ---------- Marvel : films indépendants : cuir et sang de Blade, flammes de Ghost Rider, grain des années 2000 ---------- */
+[data-skin="mi"] {
+  --acc: #d11a1f;
+  --acc-ink: #fff0e6;
+  --acc-soft: rgba(209,26,31,0.16);
+  --acc-link: #ff8a2a;
+  --mi-cut: polygon(0 0, 100% 2px, 100% 100%, 2px calc(100% - 1px));
+}
+[data-skin="mi"] .wd-skin-bg {
+  background: radial-gradient(1000px 360px at 50% 112%, rgba(255,110,20,0.42), rgba(200,30,10,0.18) 45%, transparent 70%), radial-gradient(600px 400px at 12% 0, rgba(150,10,15,0.4), transparent 70%), repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0 1px, transparent 1px 3px), linear-gradient(180deg, #120607, #070304);
+}
+[data-skin="mi"] .wd-title,
+[data-skin="mi"] .wd-modal-title {
+  font-family: var(--font-rubik-dirt), var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+[data-skin="mi"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #efe3d6;
+  text-shadow: 0 0 2px #000, 0 -4px 14px rgba(255,110,20,0.55), 0 3px 0 #5c0a0c;
+}
+[data-skin="mi"] .wd-modal-title {
+  color: #efe3d6;
+  text-shadow: 0 0 2px #000, 0 -4px 14px rgba(255,110,20,0.55), 0 3px 0 #5c0a0c;
+}
+[data-skin="mi"] .wd-panel {
+  border: 1px solid rgba(209,26,31,0.45);
+  border-radius: 2px;
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0 1px, transparent 1px 3px), linear-gradient(180deg, rgba(28,10,10,0.95), rgba(8,4,4,0.97));
+  box-shadow: inset 0 -3px 0 rgba(255,110,20,0.35), 0 14px 30px rgba(0,0,0,0.7);
+}
+[data-skin="mi"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--mi-cut);
+  font-weight: 700;
+}
+[data-skin="mi"] .wd-th {
+  font-family: var(--font-rubik-dirt), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ff8a2a;
+}
+[data-skin="mi"] .wd-av {
+  border: 2px solid #6e0e10;
+  border-radius: 0;
+  clip-path: var(--mi-cut);
+}
+[data-skin="mi"] .wd-hint,
+[data-skin="mi"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--mi-cut);
+  border-color: rgba(209,26,31,0.16);
+}
+[data-skin="mi"] .wd-srch {
+  border: 1px solid rgba(209,26,31,0.6);
+  border-radius: 2px;
+  background: #0e0505;
+}
+[data-skin="mi"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 1px #ff8a2a, 0 -6px 22px rgba(255,110,20,0.45);
+}
+[data-skin="mi"] .wd-sug-box {
+  border: 1px solid rgba(209,26,31,0.6);
+  border-radius: 2px;
+  background: #0e0505;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+[data-skin="mi"] .wd-opt[aria-selected="true"] {
+  background: rgba(209,26,31,0.16);
+}
+[data-skin="mi"] .wd-modal {
+  border: 1px solid rgba(209,26,31,0.45);
+  border-radius: 2px;
+  background: radial-gradient(600px 200px at 50% 110%, rgba(255,110,20,0.3), transparent 70%), linear-gradient(180deg, #1a0808, #070304);
+  box-shadow: inset 0 -3px 0 rgba(255,110,20,0.35), 0 14px 30px rgba(0,0,0,0.7);
+}
+[data-skin="mi"] .wd-modal-icon {
+  border-radius: 0;
+  clip-path: var(--mi-cut);
+  background: #d11a1f;
+  color: #fff0e6;
+}
+[data-skin="mi"] .wd-reveal {
+  clip-path: var(--mi-cut);
+  box-shadow: 0 0 0 2px #d11a1f, 0 -8px 34px rgba(255,110,20,0.55);
+}
+[data-skin="mi"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-rubik-dirt), var(--font-display);
+  text-transform: uppercase;
+}
+[data-skin="mi"] .wd-btn {
+  border: 0;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #d11a1f, #6e0e10);
+  color: #fff0e6;
+  font-family: var(--font-rubik-dirt), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="mi"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffa03a, #d13a0a);
+  color: #160404;
+}
+[data-skin="mi"] .wd-btn-ghost {
+  background: transparent;
+  color: #ff8a2a;
+  box-shadow: inset 0 0 0 1px rgba(209,26,31,0.16);
+}

@@ -8,6 +8,14 @@ export const CHARACTER_IMAGE_EXTENSIONS = ["webp", "png", "jpg", "jpeg"] as cons
 export const SHARED_CHARACTER_IMAGES: Record<string, string> = {
   "cyberpunk-2077": "cyberpunk",
   "cyberpunk-edgerunners": "cyberpunk",
+  "mcu": "marvel-cineverse",
+  "ssu": "marvel-cineverse",
+  "x-men-fox": "marvel-cineverse",
+  "quatre-fantastiques-fox": "marvel-cineverse",
+  "spider-man-raimi": "marvel-cineverse",
+  "amazing-spider-man": "marvel-cineverse",
+  "spider-verse": "marvel-cineverse",
+  "marvel-independants": "marvel-cineverse",
 };
 
 /**

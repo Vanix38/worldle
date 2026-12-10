@@ -1,0 +1,1215 @@
+{
+  "id": "ssu",
+  "name": "Sony's Spider-Man Universe",
+  "category": "films-series",
+  "fieldMapping": {
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "description": "État du personnage à la dernière œuvre prise en compte (Venom, Morbius, Madame Web, Kraven). Valeurs possibles : Décédé, En Vie, Inconnu."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Espèce ou type (humain, Asgardien, Kree, etc.). Orange si au moins une entrée est commune avec la cible."
+    },
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "description": "Genre du personnage. Valeurs possibles : Femme, Homme."
+    },
+    "alignment": {
+      "header": "Alignement",
+      "fonction": "Classique",
+      "description": "Camp moral du personnage. Valeurs : gentil, méchant, neutre."
+    },
+    "abilities": {
+      "header": "Capacités",
+      "fonction": "Multivalue",
+      "description": "Pouvoirs, compétences ou particularités du personnage à l’écran (liste). Orange si au moins une entrée est commune avec la cible."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Classique",
+      "description": "Organisation ou équipe principale (Avengers, Wakanda, etc.)."
+    },
+    "firstAppearance": {
+      "header": "Première apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "2018": [
+          "Venom"
+        ],
+        "2021": [
+          "Venom : Let There Be Carnage"
+        ],
+        "2022": [
+          "Morbius"
+        ],
+        "2024": [
+          "Madame Web",
+          "Venom: The Last Dance",
+          "Kraven le Chasseur"
+        ]
+      },
+      "description": "Première œuvre de la franchise où le personnage apparaît ; la colonne compare l'ordre de sortie. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "hint1": {
+      "header": "Année de sortie",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Année (première apparition à l'écran)",
+        "icon": "FaCalendarAlt",
+        "order": 1
+      },
+      "description": "Indice : année de première apparition à l’écran."
+    },
+    "actor": {
+      "header": "Acteur",
+      "fonction": "Recherche",
+      "description": "Nom de l’acteur ou doubleur, utilisé pour la recherche (non affiché dans la grille ni en indice)."
+    },
+    "hint3": {
+      "header": "Films et œuvres",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Films et œuvres",
+        "icon": "FaFilm",
+        "order": 2
+      },
+      "description": "Indice : films et séries où le personnage apparaît."
+    },
+    "hint4": {
+      "header": "Initiales",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Initiales du nom",
+        "icon": "FaFont",
+        "order": 3
+      },
+      "description": "Indice final : initiales du nom du personnage."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Alias et noms alternatifs utilisés pour la recherche (non affichés dans la grille)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "order": [
+        "Très Facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Choix de difficulté au setup uniquement (pas une colonne de jeu). Ordre : Très Facile → Impossible."
+    }
+  },
+  "characters": [
+    {
+      "id": "sergei_kravinoff-ssu-688",
+      "name": "Sergei Kravinoff",
+      "status": "En Vie",
+      "aliases": [
+        "Kraven le Chasseur",
+        "Kraven"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Kraven le Chasseur",
+      "hint1": "2024",
+      "hint3": "Kraven le Chasseur",
+      "abilities": [
+        "Surhumaines",
+        "Animales"
+      ],
+      "difficulty": "Facile",
+      "hint4": "S.K.",
+      "alignment": "neutre",
+      "actor": "Aaron Taylor-Johnson"
+    },
+    {
+      "id": "patrick_mulligan-ssu-688",
+      "name": "Patrick Mulligan",
+      "status": "En Vie",
+      "aliases": [
+        "Toxin",
+        "Patrick Mulligan"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "SFPD",
+      "firstAppearance": "Venom : Let There Be Carnage",
+      "hint1": "2021",
+      "hint3": "Venom : Let There Be Carnage, Venom: The Last Dance",
+      "abilities": [
+        "Aliennnes",
+        "Surhumaines"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "P.M.",
+      "alignment": "gentil",
+      "actor": "Stephen Graham"
+    },
+    {
+      "id": "adrian_toomes-mcu-616",
+      "name": "Adrian Toomes (MCU)",
+      "status": "En Vie",
+      "aliases": [
+        "Le Vautour",
+        "Vulture",
+        "Adrian Toomes"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Equipe du Vautour",
+      "firstAppearance": "Morbius",
+      "hint1": "2022",
+      "hint3": "Spider-Man : Homecoming, Morbius",
+      "abilities": [
+        "Technologiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "A.T.",
+      "alignment": "méchant",
+      "actor": "Michael Keaton"
+    },
+    {
+      "id": "eddie_brock-ssu-688",
+      "name": "Eddie Brock",
+      "status": "En Vie",
+      "aliases": [
+        "Venom",
+        "Eddie Brock"
+      ],
+      "species": [
+        "Humain",
+        "Symbiote"
+      ],
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom, Venom : Let There Be Carnage, Spider-Man : No Way Home, Venom: The Last Dance",
+      "abilities": [
+        "Monstrueuses",
+        "Surhumaines"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "E.B.",
+      "alignment": "neutre",
+      "actor": "Tom Hardy"
+    },
+    {
+      "id": "venom-ssu-688",
+      "name": "Venom",
+      "aliases": [
+        "Eddie Brock",
+        "Venom"
+      ],
+      "status": "En Vie",
+      "species": "Symbiote",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom, Venom : Let There Be Carnage, Spider-Man : No Way Home, Venom: The Last Dance",
+      "abilities": [
+        "Aliennnes",
+        "Surhumaines"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "V.",
+      "alignment": "neutre",
+      "actor": "Tom Hardy"
+    },
+    {
+      "id": "cletus_kasady-ssu-688",
+      "name": "Cletus Kasady",
+      "status": "Décédé",
+      "aliases": [
+        "Carnage",
+        "Cletus Kasady"
+      ],
+      "species": [
+        "Humain",
+        "Symbiote"
+      ],
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom, Venom : Let There Be Carnage",
+      "abilities": [
+        "Aliennnes",
+        "Monstrueuses"
+      ],
+      "difficulty": "Facile",
+      "hint4": "C.K.",
+      "alignment": "méchant",
+      "actor": "Woody Harrelson"
+    },
+    {
+      "id": "carnage-ssu-688",
+      "name": "Carnage",
+      "status": "Décédé",
+      "aliases": [
+        "Carnage",
+        "Cletus Kasady"
+      ],
+      "species": "Symbiote",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom : Let There Be Carnage",
+      "hint1": "2021",
+      "hint3": "Venom : Let There Be Carnage",
+      "abilities": [
+        "Aliennnes"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": "Woody Harrelson"
+    },
+    {
+      "id": "anne_weying-ssu-688",
+      "name": "Anne Weying",
+      "status": "En Vie",
+      "aliases": [
+        "She-Venom",
+        "Anne",
+        "Anne Weying"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom, Venom : Let There Be Carnage",
+      "abilities": [
+        "Aliennnes"
+      ],
+      "difficulty": "Facile",
+      "hint4": "A.W.",
+      "alignment": "gentil",
+      "actor": "Michelle Williams"
+    },
+    {
+      "id": "michael_morbius-ssu-688",
+      "name": "Michael Morbius",
+      "status": "En Vie",
+      "aliases": [
+        "Morbius"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Equipe du Vautour",
+      "firstAppearance": "Morbius",
+      "hint1": "2022",
+      "hint3": "Morbius",
+      "abilities": [
+        "Monstrueuses"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "M.M.",
+      "alignment": "neutre",
+      "actor": "Jared Leto"
+    },
+    {
+      "id": "milo-ssu-688",
+      "name": "Milo",
+      "status": "Décédé",
+      "aliases": [
+        "Lucien",
+        "Milo"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Morbius",
+      "hint1": "2022",
+      "hint3": "Morbius",
+      "abilities": [
+        "Monstrueuses",
+        "Surhumaines"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "méchant",
+      "actor": "Matt Smith"
+    },
+    {
+      "id": "madame_web-ssu-688",
+      "name": "Madame Web",
+      "status": "En Vie",
+      "aliases": [
+        "Madame Web",
+        "Cassandra Webb"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [
+        "Précognition",
+        "Psioniques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "M.W.",
+      "alignment": "gentil",
+      "actor": "Dakota Johnson"
+    },
+    {
+      "id": "julia_cornwall-ssu-688",
+      "name": "Julia Cornwall",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Woman"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [
+        "Précognition"
+      ],
+      "difficulty": "Facile",
+      "hint4": "J.C.",
+      "alignment": "gentil",
+      "actor": "Sydney Sweeney"
+    },
+    {
+      "id": "mattie_franklin-ssu-688",
+      "name": "Mattie Franklin",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Girl"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint4": "M.F.",
+      "alignment": "gentil",
+      "actor": "Celeste O'Connor"
+    },
+    {
+      "id": "anya_corazon-ssu-688",
+      "name": "Anya Corazón",
+      "status": "En Vie",
+      "aliases": [
+        "Araña",
+        "Anya Corazón"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "A.C.",
+      "alignment": "gentil",
+      "actor": "Isabela Merced"
+    },
+    {
+      "id": "cameleon-ssu-688",
+      "name": "Caméléon",
+      "status": "En Vie",
+      "aliases": [
+        "Caméléon",
+        "Chameleon"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Kraven le Chasseur",
+      "hint1": "2024",
+      "hint3": "Kraven le Chasseur",
+      "abilities": [
+        "Métamorphose",
+        "Biochimiques"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": "Fred Hechinger"
+    },
+    {
+      "id": "shriek-ssu-688",
+      "name": "Shriek",
+      "status": "Décédé",
+      "aliases": [
+        "Frances Barrison"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom : Let There Be Carnage",
+      "hint1": "2021",
+      "hint3": "Venom : Let There Be Carnage",
+      "abilities": [
+        "Energétiques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "S.",
+      "alignment": "méchant",
+      "actor": "Naomi Harris"
+    },
+    {
+      "id": "agony-ssu-688",
+      "name": "Agony",
+      "status": "En Vie",
+      "aliases": [
+        "Agony"
+      ],
+      "species": "Symbiote",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Aliennnes",
+        "Surhumaines"
+      ],
+      "difficulty": "Facile",
+      "hint4": "A.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "aleksei_sytsevich-ssu-688",
+      "name": "Aleksei Sytsevich",
+      "status": "Décédé",
+      "aliases": [
+        "Le Rhino",
+        "Rhino",
+        "Aleksei Sytsevich"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Kraven le Chasseur",
+      "hint1": "2024",
+      "hint3": "Kraven le Chasseur",
+      "abilities": [
+        "Surhumaines",
+        "Animales"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "A.S.",
+      "alignment": "méchant",
+      "actor": "Alessandro Nivola"
+    },
+    {
+      "id": "animal-ssu-688",
+      "name": "Animal",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Symbiote",
+      "gender": "",
+      "affiliation": "",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "A.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "benjamin_ben_parker-ssu-688",
+      "name": "Benjamin \"Ben\" Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Benjamin \"Ben\" Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "B.B.P.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "calypso_ezili-ssu-688",
+      "name": "Calypso Ezili",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Kraven le Chasseur",
+      "hint1": "2024",
+      "hint3": "Kraven le Chasseur",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "C.E.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "camille_pazzo-ssu-688",
+      "name": "Camille Pazzo",
+      "status": "Décédé",
+      "aliases": [
+        "Dr. Pazzo",
+        "Camille Pazzo"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Institut Ravencroft",
+      "firstAppearance": "Venom : Let There Be Carnage",
+      "hint1": "2021",
+      "hint3": "Venom : Let There Be Carnage",
+      "abilities": [
+        "Sciences"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "C.P.",
+      "alignment": "neutre",
+      "actor": "Sian Webber"
+    },
+    {
+      "id": "dr_carlton_drake-ssu-688",
+      "name": "Carlton Drake",
+      "status": "Décédé",
+      "aliases": [
+        "Riot",
+        "Dr. Carlton Drake"
+      ],
+      "species": [
+        "Humain",
+        "Symbiote"
+      ],
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [
+        "Monstrueuses",
+        "Aliennnes",
+        "Intellectuelles"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "C.D.",
+      "alignment": "méchant",
+      "actor": "Riz Ahmed"
+    },
+    {
+      "id": "cassandra_cassie_webb-ssu-688",
+      "name": "Cassandra Webb",
+      "status": "En Vie",
+      "aliases": [
+        "Madame Web",
+        "Cassie Webb",
+        "Cassandra Webb"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [
+        "Précognition",
+        "Psioniques"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "C.W.",
+      "alignment": "gentil",
+      "actor": "Dakota Johnson"
+    },
+    {
+      "id": "constance_webb-ssu-688",
+      "name": "Constance Webb",
+      "status": "Décédé",
+      "aliases": [
+        "Constance Webb"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "C.W.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "corinne_wan-ssu-688",
+      "name": "Corinne Wan",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "C.W.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "dr_daniel_dan_lewis-ssu-688",
+      "name": "Dan Lewis",
+      "status": "En Vie",
+      "aliases": [
+        "Dan",
+        "Daniel Lewis",
+        "Dr. Dan Lewis"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom, Venom : Let There Be Carnage",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint4": "D.L.",
+      "alignment": "neutre",
+      "actor": "Reid Scott"
+    },
+    {
+      "id": "dr_dora_skirth-ssu-688",
+      "name": "Dora Skirth",
+      "status": "Décédé",
+      "aliases": [
+        "Dr. Dora Skirth",
+        "Dora Skirth"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Life Foundation",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [
+        "Intellectuelles"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "D.S.",
+      "alignment": "gentil",
+      "actor": "Jenny Slate"
+    },
+    {
+      "id": "ezekiel_sims-ssu-688",
+      "name": "Ezekiel Sims",
+      "status": "Décédé",
+      "aliases": [
+        "Ceiling-Guy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "E.S.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "felicia_hardy-ssu-688",
+      "name": "Felicia Hardy",
+      "status": "En Vie",
+      "aliases": [
+        "Black Cat",
+        "Felicia Hardy"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Morbius",
+      "hint1": "2022",
+      "hint3": "Morbius",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "F.H.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "foreigner-ssu-688",
+      "name": "Foreigner",
+      "status": "Décédé",
+      "aliases": [
+        "The Foreigner"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Kraven le Chasseur",
+      "hint1": "2024",
+      "hint3": "Kraven le Chasseur",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "F.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "jim-ssu-688",
+      "name": "Jim",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Symbiote",
+      "gender": "",
+      "affiliation": "",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "J.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "john_jonah_jameson_iii-ssu-688",
+      "name": "John Jonah Jameson III",
+      "status": "Décédé",
+      "aliases": [
+        "John Jameson",
+        "JJ Jameson III",
+        "John Jonah Jameson III"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Life Foundation",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "J.J.J.I.",
+      "alignment": "neutre",
+      "actor": "Chris O'Hara"
+    },
+    {
+      "id": "knull-ssu-688",
+      "name": "Knull",
+      "status": "En Vie",
+      "aliases": [
+        "Roi en Noir",
+        "King in Black",
+        "God of the Void",
+        "Knull"
+      ],
+      "species": "God",
+      "gender": "Homme",
+      "affiliation": "Xénophages",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Divinnes",
+        "Aliennnes",
+        "Monstrueuses"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "K.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "lasher-ssu-688",
+      "name": "Lasher",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Symbiote",
+      "gender": "",
+      "affiliation": "",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "L.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "lava-ssu-688",
+      "name": "Lava",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Symbiote",
+      "gender": "",
+      "affiliation": "",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "L.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "martha_franklin-ssu-688",
+      "name": "Martha Franklin",
+      "status": "En Vie",
+      "aliases": [
+        "Mattie"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.F.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "martin_moon-ssu-688",
+      "name": "Martin Moon",
+      "status": "En Vie",
+      "aliases": [
+        "Martin Moon"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "M.M.",
+      "alignment": "gentil",
+      "actor": "Rhys Ifans"
+    },
+    {
+      "id": "martine_bancroft-ssu-688",
+      "name": "Martine Bancroft",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Morbius",
+      "hint1": "2022",
+      "hint3": "Morbius",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.B.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "mary_parker-ssu-688",
+      "name": "Mary Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Mary Parker"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.P.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "mexican_bartender-ssu-688",
+      "name": "Mexican Bartender",
+      "status": "En Vie",
+      "aliases": [
+        "Mexican Bartender"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.B.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "nicque_marina-ssu-688",
+      "name": "Nicque Marina",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Morbius",
+      "hint1": "2022",
+      "hint3": "Morbius",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "N.M.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "nikolai_kravinoff-ssu-688",
+      "name": "Nikolai Kravinoff",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Kraven le Chasseur",
+      "hint1": "2024",
+      "hint3": "Kraven le Chasseur",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "N.K.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "peter_parker-ssu-688",
+      "name": "Peter Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Man",
+        "Peter Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "P.P.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "rex_strickland-ssu-688",
+      "name": "Rex Strickland",
+      "status": "Décédé",
+      "aliases": [
+        "General Strickland"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Eddie Brock/Venom",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.S.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "santiago-ssu-688",
+      "name": "Santiago",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Las Arañas",
+      "firstAppearance": "Madame Web",
+      "hint1": "2024",
+      "hint3": "Madame Web",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "stan_lee-ssu-688",
+      "name": "Stan Lee",
+      "status": "En Vie",
+      "aliases": [
+        "Stan Lee"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "teddy_paine-ssu-688",
+      "name": "Teddy Paine",
+      "status": "En Vie",
+      "aliases": [
+        "Dr. Theodora Paine",
+        "Agony"
+      ],
+      "species": [
+        "Humain",
+        "Symbiote"
+      ],
+      "gender": "Femme",
+      "affiliation": "Imperium",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Intellectuelles",
+        "Aliennnes"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "T.P.",
+      "alignment": "gentil",
+      "actor": "Juno Temple"
+    },
+    {
+      "id": "tendril-ssu-688",
+      "name": "Tendril",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Symbiote",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Aliennnes"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "T.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "thaddeus_paine-ssu-688",
+      "name": "Thaddeus Paine",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "T.P.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "thompson-ssu-688",
+      "name": "Thompson",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Imperium",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Militaires"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "T.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "venom_horse-ssu-688",
+      "name": "Venom Horse",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Cheval",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Venom: The Last Dance",
+      "hint1": "2024",
+      "hint3": "Venom: The Last Dance",
+      "abilities": [
+        "Aliennnes",
+        "Animales"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "V.H.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stan_lee-spider_verse-8311B",
+      "name": "Stan Lee (Spider-Verse)",
+      "status": "En Vie",
+      "aliases": [
+        "Stan Lee"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.L.",
+      "alignment": "neutre",
+      "actor": ""
+    }
+  ]
+}

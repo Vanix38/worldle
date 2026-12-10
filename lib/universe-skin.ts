@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -15,6 +15,14 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   naruto: "nr",
   hunterxhunter: "hx",
   "marvel-cineverse": "mc",
+  mcu: "mc",
+  ssu: "sy",
+  "x-men-fox": "xf",
+  "quatre-fantastiques-fox": "ff",
+  "spider-man-raimi": "rs",
+  "amazing-spider-man": "as",
+  "spider-verse": "sv",
+  "marvel-independants": "mi",
   "marvel-rivals": "mr",
   "dead-by-daylight": "db",
   invincible: "iv",
@@ -75,7 +83,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   xm: { searchPlaceholder: "Qui est ce mutant ?!", enterLabel: "Entrée" },
   nr: { searchPlaceholder: "Quel ninja cherches-tu ?", enterLabel: "Entrée", deco: "忍" },
   hx: { searchPlaceholder: "Quel Hunter cherches-tu ?", enterLabel: "Entrée", deco: "×" },
-  mc: { searchPlaceholder: "Quel personnage du MCU ?", enterLabel: "Entrée", deco: "Recherche" },
+  mc: { searchPlaceholder: "Quel personnage Marvel ?", enterLabel: "Entrée", deco: "Recherche" },
   mr: { searchPlaceholder: "Choisis un héros…", enterLabel: "Entrée" },
   db: { searchPlaceholder: "Qui rôde dans le brouillard ?", enterLabel: "Entrée" },
   iv: { searchPlaceholder: "Quel héros (ou vilain) ?", enterLabel: "Entrée" },
@@ -108,6 +116,13 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   pk: { searchPlaceholder: "Quel est ce Pokémon ?", enterLabel: "Go !", deco: " " },
   pkd: { searchPlaceholder: "Quel dresseur te défie ?", enterLabel: "Combattre !", deco: "★" },
   sw: { searchPlaceholder: "Jedi, Sith ou contrebandier ?", enterLabel: "Que la Force…", deco: "✦" },
+  sy: { searchPlaceholder: "Qui se cache sous le symbiote ?", enterLabel: "Entrée" },
+  xf: { searchPlaceholder: "Quel mutant cherches-tu ?", enterLabel: "Entrée" },
+  ff: { searchPlaceholder: "Quel personnage des 4 Fantastiques ?", enterLabel: "Entrée" },
+  rs: { searchPlaceholder: "Qui croise la route de Spider-Man ?", enterLabel: "Entrée" },
+  as: { searchPlaceholder: "Qui croise la route de Spider-Man ?", enterLabel: "Entrée" },
+  sv: { searchPlaceholder: "Qui vient de quelle Terre ?", enterLabel: "Go !" },
+  mi: { searchPlaceholder: "Quel personnage cherches-tu ?", enterLabel: "Entrée" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
