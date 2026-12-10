@@ -2696,3 +2696,164 @@ body {
   clip-path: none;
   text-shadow: none;
 }
+
+/* ---------- Arcane : graffitis de Jinx sur les murs de Zaun (rose fluo + bleu shimmer, peinture Fortiche) ---------- */
+[data-skin="ar"] {
+  --acc: #ff3d9a;
+  --acc-ink: #12060d;
+  --acc-soft: rgba(255, 61, 154, 0.15);
+  --acc-link: #ff8cc6;
+  --ar-pink: #ff3d9a;
+  --ar-blue: #38d6f5;
+  --ar-shimmer: #b14dff;
+  /* bord irrégulier, comme un aplat posé à la bombe */
+  --ar-cut: polygon(1% 4%, 22% 0, 48% 3%, 76% 0, 99% 2%, 100% 46%, 98% 97%, 70% 100%, 41% 97%, 13% 100%, 0 95%, 2% 52%);
+}
+[data-skin="ar"] .wd-skin-bg {
+  background:
+    radial-gradient(160px 120px at 12% 22%, rgba(255, 61, 154, 0.32), transparent 70%),
+    radial-gradient(60px 50px at 17% 30%, rgba(255, 61, 154, 0.35), transparent 70%),
+    radial-gradient(180px 140px at 88% 70%, rgba(56, 214, 245, 0.26), transparent 70%),
+    radial-gradient(70px 60px at 82% 78%, rgba(56, 214, 245, 0.3), transparent 70%),
+    radial-gradient(900px 500px at 50% 110%, rgba(177, 77, 255, 0.28), transparent 70%),
+    radial-gradient(700px 380px at 50% -10%, rgba(48, 120, 110, 0.35), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 46px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.25) 0 2px, transparent 2px 92px),
+    linear-gradient(180deg, #0c1517, #0a0f12 55%, #07090c);
+}
+[data-skin="ar"] .wd-title,
+[data-skin="ar"] .wd-modal-title {
+  font-family: var(--font-marker), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+[data-skin="ar"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: #fff;
+  transform: rotate(-2deg);
+  text-shadow: 3px 3px 0 var(--ar-pink), -3px -2px 0 var(--ar-blue), 0 0 30px rgba(255, 61, 154, 0.55);
+}
+[data-skin="ar"] .wd-modal-title {
+  color: #fff;
+  text-shadow: 2px 2px 0 var(--ar-pink), -2px -1px 0 var(--ar-blue);
+}
+/* Panneaux : mur de briques sombre, éclaboussures rose/bleu dans les coins */
+[data-skin="ar"] .wd-panel {
+  border: 0;
+  border-radius: 4px;
+  background:
+    radial-gradient(90px 60px at 0 0, rgba(255, 61, 154, 0.22), transparent 70%),
+    radial-gradient(90px 60px at 100% 100%, rgba(56, 214, 245, 0.2), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 22px),
+    linear-gradient(180deg, rgba(20, 28, 31, 0.97), rgba(11, 15, 18, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(255, 61, 154, 0.28), inset 0 -3px 0 rgba(56, 214, 245, 0.35);
+}
+/* Cases : aplats de peinture aux bords irréguliers */
+[data-skin="ar"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--ar-cut);
+}
+[data-skin="ar"] .wd-th {
+  font-family: var(--font-marker), var(--font-display);
+  font-weight: 400;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  color: #fff;
+  text-shadow: 1px 1px 0 var(--ar-pink);
+}
+[data-skin="ar"] .wd-av {
+  border: 2px solid var(--ar-pink);
+  border-radius: 0;
+  clip-path: var(--ar-cut);
+  box-shadow: inset 0 0 0 2px #12060d;
+}
+[data-skin="ar"] .wd-hint,
+[data-skin="ar"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--ar-cut);
+  border-color: rgba(56, 214, 245, 0.5);
+}
+[data-skin="ar"] .wd-srch {
+  border: 2px dashed rgba(255, 61, 154, 0.55);
+  border-radius: 6px;
+  background: linear-gradient(180deg, #131c1f, #0a0f12);
+  padding-left: 0.55rem;
+}
+[data-skin="ar"] .wd-srch:focus-within {
+  border-color: var(--ar-blue);
+  border-style: solid;
+  box-shadow: 0 0 18px rgba(56, 214, 245, 0.45), 0 0 30px rgba(255, 61, 154, 0.25);
+}
+[data-skin="ar"] .wd-srch input::placeholder {
+  color: #9fb3b8;
+}
+[data-skin="ar"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  clip-path: var(--ar-cut);
+  background: var(--ar-pink);
+  color: #12060d;
+  font-family: var(--font-marker), var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px var(--ar-blue);
+  transform: rotate(-6deg);
+}
+[data-skin="ar"] .wd-sug-box {
+  border: 1px solid rgba(255, 61, 154, 0.45);
+  border-radius: 4px;
+  background: #0e1517;
+}
+[data-skin="ar"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(255, 61, 154, 0.25), rgba(56, 214, 245, 0.12));
+}
+[data-skin="ar"] .wd-modal {
+  border: 0;
+  border-radius: 6px;
+  background:
+    radial-gradient(220px 120px at 0 0, rgba(255, 61, 154, 0.25), transparent 70%),
+    radial-gradient(220px 120px at 100% 100%, rgba(56, 214, 245, 0.2), transparent 70%),
+    radial-gradient(420px 200px at 50% 0%, rgba(177, 77, 255, 0.18), transparent 70%),
+    linear-gradient(180deg, #141d20, #0a0f12);
+  box-shadow: inset 0 0 0 1px rgba(255, 61, 154, 0.35), 0 0 40px rgba(177, 77, 255, 0.2);
+}
+[data-skin="ar"] .wd-modal-icon {
+  border: 0;
+  clip-path: var(--ar-cut);
+  background: var(--ar-pink);
+  color: #12060d;
+}
+[data-skin="ar"] .wd-reveal {
+  border: 3px solid var(--ar-pink);
+  clip-path: var(--ar-cut);
+  box-shadow: 0 0 24px rgba(255, 61, 154, 0.5), 0 0 40px rgba(56, 214, 245, 0.25);
+}
+[data-skin="ar"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-marker), var(--font-display);
+}
+[data-skin="ar"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  clip-path: var(--ar-cut);
+  background: linear-gradient(180deg, #ff5aab, #d81f7a);
+  color: #fff;
+  font-family: var(--font-marker), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-shadow: 1px 1px 0 #12060d;
+}
+[data-skin="ar"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff74b9, #ec2d8b);
+  box-shadow: 0 0 16px rgba(255, 61, 154, 0.6), 0 0 26px rgba(56, 214, 245, 0.3);
+}
+[data-skin="ar"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--ar-blue);
+  clip-path: none;
+  text-shadow: none;
+}
