@@ -28,6 +28,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "dragon-ball": "anime",
   haikyu: "anime",
   "jujutsu-kaisen": "anime",
+  frieren: "anime",
   "cyberpunk-edgerunners": "anime",
   cyberpunk: "divers",
   "cyberpunk-2077": "jeux-video",
@@ -51,6 +52,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   invincible: "films-series",
   arcane: "films-series",
   "the-boys": "films-series",
+  "stranger-things": "films-series",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {

@@ -5869,6 +5869,368 @@ body {
   box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
 }
 
+/* ---------- Frieren : crépuscule lilas, liserés dorés du manteau, cercles magiques et fleurs de lune bleue ---------- */
+[data-skin="frn"] {
+  --acc: #c3b1ff;
+  --acc-ink: #14112a;
+  --acc-soft: rgba(195, 177, 255, 0.15);
+  --acc-link: #ddd3ff;
+  --frn-lilac: #c3b1ff;
+  --frn-gold: #dcc27e;
+  --frn-silver: #e9edf5;
+  --frn-sky: #8fd3e8;
+  /* double liseré doré (bords du manteau de Frieren) */
+  --frn-trim: inset 0 0 0 1px rgba(220, 194, 126, 0.75), inset 0 0 0 4px rgba(20, 17, 42, 0.9), inset 0 0 0 5px rgba(220, 194, 126, 0.35);
+  /* cercle magique (anneaux + rayons) */
+  --frn-circle: repeating-conic-gradient(from 0deg, rgba(195, 177, 255, 0.16) 0 1.5deg, transparent 1.5deg 15deg),
+    radial-gradient(circle, transparent 54%, rgba(195, 177, 255, 0.28) 55%, transparent 57%, transparent 66%, rgba(195, 177, 255, 0.2) 67%, transparent 69%);
+}
+[data-skin="frn"] .wd-skin-bg {
+  background:
+    radial-gradient(2px 2px at 14% 22%, rgba(255, 255, 255, 0.8), transparent 70%),
+    radial-gradient(1.5px 1.5px at 37% 12%, rgba(255, 255, 255, 0.7), transparent 70%),
+    radial-gradient(2px 2px at 63% 30%, rgba(255, 255, 255, 0.6), transparent 70%),
+    radial-gradient(1.5px 1.5px at 82% 16%, rgba(255, 255, 255, 0.75), transparent 70%),
+    radial-gradient(1.5px 1.5px at 91% 44%, rgba(255, 255, 255, 0.5), transparent 70%),
+    radial-gradient(260px 260px at 86% 12%, rgba(233, 237, 245, 0.18), transparent 70%),
+    radial-gradient(520px 300px at 10% 100%, rgba(143, 211, 232, 0.16), transparent 70%),
+    radial-gradient(700px 380px at 50% -10%, rgba(195, 177, 255, 0.2), transparent 70%),
+    linear-gradient(180deg, #1c1838, #13122a 50%, #0b0c1c);
+}
+[data-skin="frn"] .wd-title,
+[data-skin="frn"] .wd-modal-title {
+  font-family: var(--font-marcellus), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+[data-skin="frn"] .wd-title {
+  font-size: clamp(2.1rem, 4.8vw, 3.2rem);
+  color: var(--frn-silver);
+  text-shadow: 0 0 18px rgba(195, 177, 255, 0.55), 0 0 2px rgba(220, 194, 126, 0.8);
+}
+[data-skin="frn"] .wd-modal-title {
+  color: var(--frn-gold);
+  text-shadow: 0 0 12px rgba(195, 177, 255, 0.4);
+}
+/* Panneaux : grimoire de nuit, double liseré doré, cercle magique dans le coin */
+[data-skin="frn"] .wd-panel {
+  border: 0;
+  border-radius: 14px;
+  background:
+    var(--frn-circle) right -70px top -70px / 200px 200px no-repeat,
+    linear-gradient(180deg, rgba(36, 31, 66, 0.95), rgba(19, 17, 40, 0.96));
+  box-shadow: var(--frn-trim), 0 10px 26px rgba(5, 4, 18, 0.55);
+}
+/* Cases : coins doux, fin liseré intérieur comme une page enluminée */
+[data-skin="frn"] .wd-cell {
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), inset 0 -10px 18px rgba(0, 0, 0, 0.12);
+}
+[data-skin="frn"] .wd-th {
+  font-family: var(--font-marcellus), var(--font-display);
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--frn-gold);
+}
+[data-skin="frn"] .wd-av {
+  border: 2px solid var(--frn-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(20, 17, 42, 0.9), 0 0 0 4px rgba(195, 177, 255, 0.55), 0 0 14px rgba(195, 177, 255, 0.35);
+}
+[data-skin="frn"] .wd-hint,
+[data-skin="frn"] .wd-hint-reveal {
+  border-radius: 12px;
+  border-color: rgba(220, 194, 126, 0.55);
+  background:
+    var(--frn-circle) center / 150% auto no-repeat,
+    linear-gradient(180deg, rgba(40, 34, 74, 0.95), rgba(22, 19, 44, 0.95));
+}
+[data-skin="frn"] .wd-srch {
+  border: 1px solid rgba(220, 194, 126, 0.6);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #262046, #171431);
+  padding-left: 0.5rem;
+  box-shadow: inset 0 0 0 3px rgba(20, 17, 42, 0.9), inset 0 0 0 4px rgba(195, 177, 255, 0.25);
+}
+[data-skin="frn"] .wd-srch:focus-within {
+  border-color: var(--frn-lilac);
+  box-shadow: inset 0 0 0 3px rgba(20, 17, 42, 0.9), inset 0 0 0 4px rgba(195, 177, 255, 0.5), 0 0 22px rgba(195, 177, 255, 0.45);
+}
+[data-skin="frn"] .wd-srch input::placeholder {
+  color: #a59fc4;
+  font-style: italic;
+}
+/* Pastille : fleur de lune bleue (la fleur préférée de Himmel) dans un cercle magique */
+[data-skin="frn"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle, #2c3d74 0 45%, #1a1838 70%);
+  color: var(--frn-sky);
+  font-size: 1.3rem;
+  line-height: 1;
+  text-shadow: 0 0 8px rgba(143, 211, 232, 0.9);
+  box-shadow: inset 0 0 0 1px var(--frn-gold), 0 0 12px rgba(143, 211, 232, 0.35);
+}
+[data-skin="frn"] .wd-sug-box {
+  border: 1px solid rgba(220, 194, 126, 0.5);
+  border-radius: 14px;
+  background: #1a1735;
+}
+[data-skin="frn"] .wd-opt[aria-selected="true"] {
+  background: rgba(195, 177, 255, 0.16);
+}
+[data-skin="frn"] .wd-modal {
+  border: 0;
+  border-radius: 18px;
+  background:
+    var(--frn-circle) left -90px bottom -90px / 260px 260px no-repeat,
+    radial-gradient(300px 180px at 85% 0%, rgba(143, 211, 232, 0.14), transparent 70%),
+    linear-gradient(180deg, #27214a, #141230);
+  box-shadow: var(--frn-trim), 0 18px 40px rgba(4, 3, 14, 0.6);
+}
+[data-skin="frn"] .wd-modal-icon {
+  border: 1px solid var(--frn-gold);
+  border-radius: 50%;
+  background: radial-gradient(circle, #3a2f6e, #1d1940);
+  color: var(--frn-lilac);
+}
+[data-skin="frn"] .wd-reveal {
+  border: 2px solid var(--frn-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(20, 17, 42, 0.9), 0 0 0 6px rgba(195, 177, 255, 0.6), 0 0 30px rgba(195, 177, 255, 0.5);
+}
+[data-skin="frn"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-marcellus), var(--font-display);
+  letter-spacing: 0.05em;
+}
+[data-skin="frn"] .wd-btn {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f4f1ff, #cfc3ff);
+  color: #1b1636;
+  font-family: var(--font-marcellus), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  box-shadow: inset 0 0 0 1px var(--frn-gold), 0 0 16px rgba(195, 177, 255, 0.4);
+}
+[data-skin="frn"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffffff, #ddd3ff);
+  box-shadow: inset 0 0 0 1px var(--frn-gold), 0 0 24px rgba(195, 177, 255, 0.6);
+}
+[data-skin="frn"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--frn-lilac);
+  box-shadow: inset 0 0 0 1px rgba(195, 177, 255, 0.6);
+}
+
+/* ---------- Stranger Things : générique rouge néon années 80, guirlandes de Joyce, spores de l'Upside Down ---------- */
+[data-skin="st"] {
+  --acc: #ff2433;
+  --acc-ink: #120204;
+  --acc-soft: rgba(255, 36, 51, 0.14);
+  --acc-link: #ff7a83;
+  --st-red: #ff2433;
+  --st-glow: rgba(255, 36, 51, 0.6);
+  --st-ud: #6f8fb8;
+  /* guirlande lumineuse : ampoules rouge, verte, bleue, jaune */
+  --st-lights:
+    radial-gradient(circle at 9px 6px, #ff3b3b 0 3px, rgba(255, 59, 59, 0.35) 4px 7px, transparent 8px) 0 0 / 72px 14px repeat-x,
+    radial-gradient(circle at 27px 8px, #3dff7a 0 3px, rgba(61, 255, 122, 0.3) 4px 7px, transparent 8px) 0 0 / 72px 14px repeat-x,
+    radial-gradient(circle at 45px 6px, #3da5ff 0 3px, rgba(61, 165, 255, 0.3) 4px 7px, transparent 8px) 0 0 / 72px 14px repeat-x,
+    radial-gradient(circle at 63px 8px, #ffd23d 0 3px, rgba(255, 210, 61, 0.3) 4px 7px, transparent 8px) 0 0 / 72px 14px repeat-x;
+}
+/* Fond : nuit de Hawkins qui bascule dans l'Upside Down (brume bleu-gris, spores, lueur rouge) */
+[data-skin="st"] .wd-skin-bg {
+  background:
+    radial-gradient(2px 2px at 12% 18%, rgba(220, 230, 255, 0.55), transparent 60%),
+    radial-gradient(2px 2px at 34% 62%, rgba(220, 230, 255, 0.45), transparent 60%),
+    radial-gradient(1.5px 1.5px at 57% 28%, rgba(220, 230, 255, 0.5), transparent 60%),
+    radial-gradient(2px 2px at 76% 74%, rgba(220, 230, 255, 0.45), transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 36%, rgba(220, 230, 255, 0.5), transparent 60%),
+    radial-gradient(2px 2px at 22% 86%, rgba(220, 230, 255, 0.4), transparent 60%),
+    radial-gradient(900px 420px at 50% -8%, rgba(255, 36, 51, 0.32), transparent 70%),
+    radial-gradient(800px 500px at 50% 115%, rgba(80, 110, 160, 0.3), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #0b0607, #07080c 55%, #0a0f18);
+}
+/* Titre : lettres creuses rouges qui brillent, encadrées de deux barres (générique) */
+[data-skin="st"] .wd-title,
+[data-skin="st"] .wd-modal-title {
+  font-family: var(--font-baskerville), Georgia, serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+[data-skin="st"] .wd-title {
+  display: inline-block;
+  padding: 0.15em 0.2em 0.1em;
+  font-size: clamp(2rem, 4.8vw, 3.3rem);
+  letter-spacing: 0.04em;
+  color: #140305;
+  -webkit-text-stroke: 1.5px var(--st-red);
+  text-shadow: 0 0 8px var(--st-glow), 0 0 22px rgba(255, 36, 51, 0.45);
+  border-top: 3px solid var(--st-red);
+  border-bottom: 3px solid var(--st-red);
+  box-shadow: 0 -6px 14px -8px var(--st-glow), 0 6px 14px -8px var(--st-glow);
+}
+[data-skin="st"] .wd-modal-title {
+  color: #ffe9ea;
+  letter-spacing: 0.03em;
+  text-shadow: 0 0 10px var(--st-glow), 0 0 2px var(--st-red);
+}
+/* Panneaux : papier peint sombre du salon Byers, guirlande en haut */
+[data-skin="st"] .wd-panel {
+  border: 0;
+  border-radius: 6px;
+  padding-top: 1.1rem;
+  background:
+    var(--st-lights),
+    radial-gradient(14px 18px at 25% 30%, rgba(255, 255, 255, 0.025), transparent 70%) 0 0 / 56px 56px,
+    radial-gradient(14px 18px at 75% 80%, rgba(255, 255, 255, 0.025), transparent 70%) 0 0 / 56px 56px,
+    linear-gradient(180deg, rgba(30, 16, 18, 0.97), rgba(12, 10, 14, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(255, 36, 51, 0.32), 0 0 22px rgba(255, 36, 51, 0.12);
+}
+/* Cases : écran de télé cathodique (coins arrondis, lignes de balayage) */
+[data-skin="st"] .wd-cell {
+  border-radius: 10px / 14px;
+  background-image: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.14) 0 1px, transparent 1px 3px);
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+[data-skin="st"] .wd-th {
+  font-family: var(--font-elite), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: #ffd9dc;
+  text-shadow: 0 0 6px var(--st-glow);
+}
+/* Avatars : photo Polaroid épinglée au mur d'enquête */
+[data-skin="st"] .wd-av {
+  border: 3px solid #efe8da;
+  border-bottom-width: 7px;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+/* Indices : dossiers confidentiels du laboratoire de Hawkins */
+[data-skin="st"] .wd-hint,
+[data-skin="st"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(255, 36, 51, 0.45);
+  font-family: var(--font-elite), var(--font-display);
+}
+/* Barre de recherche : talkie-walkie (grille de haut-parleur + voyant rouge) */
+[data-skin="st"] .wd-srch {
+  border: 2px solid #2a2a2e;
+  border-radius: 10px;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1.5px) 0 0 / 6px 6px,
+    linear-gradient(180deg, #1b1b20, #0d0d11);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 3px 0 #050507;
+  padding-left: 0.55rem;
+}
+[data-skin="st"] .wd-srch:focus-within {
+  border-color: var(--st-red);
+  box-shadow: 0 0 14px var(--st-glow), inset 0 0 0 1px rgba(255, 36, 51, 0.4);
+}
+[data-skin="st"] .wd-srch input::placeholder {
+  color: #a59a9c;
+}
+[data-skin="st"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #ff8a92, var(--st-red) 45%, #7a0610);
+  color: #fff;
+  font-size: 1.1rem;
+  line-height: 1;
+  box-shadow: 0 0 12px var(--st-glow), 0 0 0 3px #1b1b20, 0 0 0 4px rgba(255, 255, 255, 0.12);
+  animation: st-blink 2.4s steps(1, end) infinite;
+}
+@keyframes st-blink {
+  0%, 100% { opacity: 1; }
+  92% { opacity: 0.35; }
+  95% { opacity: 1; }
+  97% { opacity: 0.5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-skin="st"] .wd-deco { animation: none; }
+}
+[data-skin="st"] .wd-sug-box {
+  border: 1px solid rgba(255, 36, 51, 0.4);
+  border-radius: 6px;
+  background: #110c0f;
+}
+[data-skin="st"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(255, 36, 51, 0.24), rgba(111, 143, 184, 0.1));
+}
+/* Modales : l'Upside Down (bleu froid, spores, lueur rouge au loin) */
+[data-skin="st"] .wd-modal {
+  border: 0;
+  border-radius: 8px;
+  background:
+    radial-gradient(1.5px 1.5px at 15% 25%, rgba(220, 230, 255, 0.6), transparent 60%),
+    radial-gradient(1.5px 1.5px at 70% 15%, rgba(220, 230, 255, 0.5), transparent 60%),
+    radial-gradient(2px 2px at 85% 60%, rgba(220, 230, 255, 0.45), transparent 60%),
+    radial-gradient(1.5px 1.5px at 35% 80%, rgba(220, 230, 255, 0.5), transparent 60%),
+    radial-gradient(420px 200px at 50% 0, rgba(255, 36, 51, 0.22), transparent 70%),
+    radial-gradient(500px 260px at 50% 110%, rgba(111, 143, 184, 0.28), transparent 70%),
+    linear-gradient(180deg, #14121a, #0a0d14);
+  box-shadow: inset 0 0 0 1px rgba(255, 36, 51, 0.38), 0 0 40px rgba(255, 36, 51, 0.18);
+}
+[data-skin="st"] .wd-modal-icon {
+  border: 0;
+  border-radius: 50%;
+  background: var(--st-red);
+  color: #fff;
+  box-shadow: 0 0 14px var(--st-glow);
+}
+[data-skin="st"] .wd-reveal {
+  border: 4px solid #efe8da;
+  border-bottom-width: 14px;
+  border-radius: 2px;
+  box-shadow: 0 0 26px var(--st-glow), 0 6px 18px rgba(0, 0, 0, 0.6);
+}
+[data-skin="st"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-baskerville), Georgia, serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+[data-skin="st"] .wd-btn {
+  border: 1px solid #ff6b74;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #e3192a, #9c0a16);
+  color: #fff;
+  font-family: var(--font-baskerville), Georgia, serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 0 #3a0006;
+  box-shadow: 0 0 12px rgba(255, 36, 51, 0.35);
+}
+[data-skin="st"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff2f40, #b80d1b);
+  box-shadow: 0 0 20px var(--st-glow);
+}
+[data-skin="st"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--st-red);
+  border-color: rgba(255, 36, 51, 0.5);
+  box-shadow: none;
+  text-shadow: 0 0 6px rgba(255, 36, 51, 0.4);
+}
+
 /* ---------- Haikyu!! : noir et orange Karasuno, parquet de gymnase, lignes du terrain et filet ---------- */
 [data-skin="hq"] {
   --acc: #ff6b13;
