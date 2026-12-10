@@ -24,9 +24,13 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "attack-on-titan": "anime",
   "black-clover": "anime",
   "chainsaw-man": "anime",
+  "death-note": "anime",
   bleach: "anime",
   "dragon-ball": "anime",
+  haikyu: "anime",
   "jujutsu-kaisen": "anime",
+  frieren: "anime",
+  "solo-leveling": "anime",
   "cyberpunk-edgerunners": "anime",
   cyberpunk: "divers",
   "cyberpunk-2077": "jeux-video",
@@ -45,6 +49,8 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "apex-legends": "jeux-video",
   valorant: "jeux-video",
   sekiro: "jeux-video",
+  "genshin-impact": "jeux-video",
+  hades: "jeux-video",
   pokemon: "jeux-video",
   "pokemon-dresseurs": "jeux-video",
   "marvel-cineverse": "films-series",
@@ -52,6 +58,8 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   invincible: "films-series",
   arcane: "films-series",
   "the-boys": "films-series",
+  "stranger-things": "films-series",
+  "the-walking-dead": "films-series",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {
