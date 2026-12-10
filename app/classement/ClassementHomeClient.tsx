@@ -1,15 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { FaGlobeEurope, FaThLarge, FaTrophy } from "react-icons/fa";
 import { formatDailyDate } from "@/lib/daily";
 import {
   formatDuration,
   getDailyActivity,
-  getGeneralRanking,
+  getGeneralResults,
   leaderboardEnabled,
-  type AggregateRankingRow,
+  type GeneralResultRow,
 } from "@/lib/leaderboard";
 import { stripAccents } from "@/lib/utils";
 import { gameModeLabel } from "@/components/GameModeSwitch";
@@ -31,10 +31,13 @@ type Tab = "general" | "univers";
 export function ClassementHomeClient({ groups }: ClassementHomeClientProps) {
   const { offset, setOffset, day, me } = useLeaderboardDay();
   const [tab, setTab] = useState<Tab>("general");
-  const [general, setGeneral] = useState<AggregateRankingRow[] | null>(null);
+  const [general, setGeneral] = useState<GeneralResultRow[] | null>(null);
   const [activity, setActivity] = useState<Record<string, number> | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const universeCount = groups.reduce((n, g) => n + g.universes.length, 0);
+  const universeNames = useMemo(
+    () => new Map(groups.flatMap((g) => g.universes.map((u) => [u.id, u.name] as const))),
+    [groups]
+  );
 
   useEffect(() => {
     if (!day || !leaderboardEnabled) return;
@@ -42,7 +45,7 @@ export function ClassementHomeClient({ groups }: ClassementHomeClientProps) {
     setGeneral(null);
     setActivity(null);
     setError(null);
-    Promise.all([getGeneralRanking(day, "dle"), getDailyActivity(day)])
+    Promise.all([getGeneralResults(day, "dle"), getDailyActivity(day)])
       .then(([g, a]) => {
         if (cancelled) return;
         setGeneral(g);
@@ -89,7 +92,7 @@ export function ClassementHomeClient({ groups }: ClassementHomeClientProps) {
           <p className="mb-3 text-center text-sm text-gray-400">
             {day
               ? stripAccents(
-                  `Défis du ${formatDailyDate(day)} : classé par univers réussis (sur ${universeCount}), puis par essais au total, puis par temps total`
+                  `Défis du ${formatDailyDate(day)} : chaque défi réussi, classé par essais, puis par temps`
                 )
               : null}
           </p>
@@ -98,10 +101,23 @@ export function ClassementHomeClient({ groups }: ClassementHomeClientProps) {
             error={error}
             me={me}
             empty={stripAccents("Personne n'a encore réussi de défi du jour.")}
+            subline={(r) => (
+              <Link href={`/classement/${r.universeId}`} className="text-[var(--acc-link,#a99bff)]">
+                {stripAccents(universeNames.get(r.universeId) ?? r.universeId)}
+              </Link>
+            )}
             columns={[
-              { header: "Univers", cell: (r) => r.count },
               { header: "Essais", cell: (r) => r.attempts },
-              { header: "Temps total", cell: (r) => formatDuration(r.durationMs) },
+              { header: "Temps", cell: (r) => formatDuration(r.durationMs) },
+              {
+                header: "Univers",
+                wide: true,
+                cell: (r) => (
+                  <Link href={`/classement/${r.universeId}`} className="text-[var(--acc-link,#a99bff)] hover:text-white">
+                    {stripAccents(universeNames.get(r.universeId) ?? r.universeId)}
+                  </Link>
+                ),
+              },
             ]}
           />
         </section>
