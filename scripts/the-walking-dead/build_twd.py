@@ -150,8 +150,8 @@ for title, imgid in ids.items():
     diff = 'Très facile' if n >= 50 else 'Facile' if n >= 20 else 'Moyen' if n >= 9 else 'Difficile' if n >= 4 else 'Impossible'
     ch['difficulty'] = o.get('difficulty') or diff
     actor = strip(f.get('actor', '')).split(';')[0].strip()
-    ch['hint1'] = actor or 'Inconnu'
-    ch['hint2'] = initials(name)
+    ch['hint1'] = initials(name)
+    ch['hint2'] = actor or 'Inconnu'
     ch['_n'] = n
     ch['_title'] = title
     chars.append(ch)
@@ -181,10 +181,10 @@ fm = {
                    'order': ['Très facile', 'Facile', 'Moyen', 'Difficile', 'Impossible'],
                    'description': "Facilité à deviner le personnage (nombre d'épisodes). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."},
     'aliases': {'header': 'Alias', 'fonction': 'Recherche', 'description': 'Noms complets, surnoms et titres, utilisés pour la recherche.'},
-    'hint1': {'header': 'Indice 1', 'fonction': 'Indice', 'hint': {'prompt': 'Interprète', 'icon': 'FaTheaterMasks'},
-              'description': "Acteur ou actrice qui joue le personnage."},
-    'hint2': {'header': 'Indice 2', 'fonction': 'Indice', 'hint': {'prompt': 'Initiales', 'icon': 'FaFont'},
+    'hint1': {'header': 'Indice 1', 'fonction': 'Indice', 'hint': {'prompt': 'Initiales', 'icon': 'FaFont'},
               'description': 'Initiales du nom du personnage.'},
+    'hint2': {'header': 'Indice 2', 'fonction': 'Indice', 'hint': {'prompt': 'Interprète', 'icon': 'FaTheaterMasks'},
+              'description': "Acteur ou actrice qui joue le personnage."},
 }
 out_chars = []
 for c in chars:
