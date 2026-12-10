@@ -77,7 +77,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bl: { searchPlaceholder: "Shinigami, Hollow ou Quincy ?", enterLabel: "Bankai !", deco: "死神" },
   jjk: { searchPlaceholder: "Exorciste ou fléau ?", enterLabel: "Exorciser", deco: "呪" },
   ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
-  d2: { searchPlaceholder: "Qui croises-tu en Drangleic ?", enterLabel: "Allumer", deco: "🔥" },
+  d2: { searchPlaceholder: "Qui croises-tu en Drangleic ?", enterLabel: "Entrée", deco: "❖" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {

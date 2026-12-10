@@ -4078,20 +4078,20 @@ body {
   color: var(--ed-cyan);
 }
 
-/* ---------- Dark Souls II : acier froid de Drangleic, braises du feu de camp, cases d'armure rivetées ---------- */
+/* ---------- Dark Souls II : acier froid de Drangleic, vert de la Messagère d'Émeraude, cases d'armure entaillées ---------- */
 [data-skin="d2"] {
-  --acc: #e0823a;
-  --acc-ink: #120c08;
-  --acc-soft: rgba(224, 130, 58, 0.14);
-  --acc-link: #f3c69a;
+  --acc: #3fbf98;
+  --acc-ink: #06120e;
+  --acc-soft: rgba(63, 191, 152, 0.14);
+  --acc-link: #a8ecd6;
   --d2-steel: #8f9aa6;
   --d2-pale: #dfe5ea;
-  --d2-ember: #e0823a;
+  --d2-emerald: #3fbf98;
   --d2-cut: 12px;
 }
 [data-skin="d2"] .wd-skin-bg {
   background:
-    radial-gradient(380px 260px at 50% 108%, rgba(240, 120, 40, 0.28), transparent 70%),
+    radial-gradient(380px 260px at 50% 108%, rgba(50, 200, 160, 0.28), transparent 70%),
     radial-gradient(900px 500px at 50% -10%, rgba(120, 140, 160, 0.18), transparent 70%),
     repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.012) 0 2px, transparent 2px 9px),
     linear-gradient(180deg, #10151a, #0a0d10 55%, #070809);
@@ -4109,15 +4109,15 @@ body {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 18px rgba(224, 130, 58, 0.25));
+  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 18px rgba(63, 191, 152, 0.25));
 }
 [data-skin="d2"] .wd-panel {
   border-radius: 2px;
   border: 1px solid rgba(143, 154, 166, 0.45);
   background: linear-gradient(180deg, rgba(26, 31, 37, 0.95), rgba(12, 15, 18, 0.96));
-  box-shadow: inset 0 1px 0 rgba(223, 229, 234, 0.08), inset 0 -2px 0 rgba(224, 130, 58, 0.25), 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+  box-shadow: inset 0 1px 0 rgba(223, 229, 234, 0.08), inset 0 -2px 0 rgba(63, 191, 152, 0.25), 0 18px 40px -20px rgba(0, 0, 0, 0.9);
 }
-/* Cases : plaque d'armure (coins haut-gauche et bas-droit entaillés) et liseré de braise en bas. */
+/* Cases : plaque d'armure (coins haut-gauche et bas-droit entaillés) et liseré émeraude en bas. */
 [data-skin="d2"] .wd-cell {
   border-radius: 0;
   border-width: 1.5px;
@@ -4135,11 +4135,11 @@ body {
   right: 18%;
   bottom: 3px;
   height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(255, 150, 70, 0.8), transparent);
-  box-shadow: 0 0 6px rgba(255, 140, 60, 0.6);
+  background: linear-gradient(90deg, transparent, rgba(110, 230, 190, 0.8), transparent);
+  box-shadow: 0 0 6px rgba(90, 220, 180, 0.6);
 }
 [data-skin="d2"] .wd-ok {
-  box-shadow: inset 0 0 18px rgba(255, 150, 70, 0.2), inset 0 0 0 4px rgba(223, 229, 234, 0.1);
+  box-shadow: inset 0 0 18px rgba(110, 230, 190, 0.2), inset 0 0 0 4px rgba(223, 229, 234, 0.1);
 }
 [data-skin="d2"] .wd-th {
   font-family: var(--font-cinzel), Georgia, serif;
@@ -4151,7 +4151,7 @@ body {
 [data-skin="d2"] .wd-av {
   border: 2px solid var(--d2-steel);
   border-radius: 4px;
-  box-shadow: 0 0 0 2px #0a0d10, 0 4px 14px rgba(224, 130, 58, 0.35);
+  box-shadow: 0 0 0 2px #0a0d10, 0 4px 14px rgba(63, 191, 152, 0.35);
 }
 [data-skin="d2"] .wd-hint,
 [data-skin="d2"] .wd-hint-reveal {
@@ -4162,18 +4162,18 @@ body {
 }
 [data-skin="d2"] .wd-hint[data-state="available"],
 [data-skin="d2"] .wd-hint[data-state="open"] {
-  border-color: rgba(224, 130, 58, 0.7);
-  box-shadow: 0 0 16px rgba(240, 120, 40, 0.3);
+  border-color: rgba(63, 191, 152, 0.7);
+  box-shadow: 0 0 16px rgba(50, 200, 160, 0.3);
 }
 [data-skin="d2"] .wd-srch {
   border: 1px solid rgba(143, 154, 166, 0.6);
   border-radius: 2px;
   background: linear-gradient(180deg, #1a2026, #0e1215);
-  box-shadow: inset 0 0 0 3px #0e1215, inset 0 -2px 0 4px rgba(224, 130, 58, 0.15);
+  box-shadow: inset 0 0 0 3px #0e1215, inset 0 -2px 0 4px rgba(63, 191, 152, 0.15);
 }
 [data-skin="d2"] .wd-srch:focus-within {
-  border-color: var(--d2-ember);
-  box-shadow: inset 0 0 0 3px #0e1215, 0 0 24px rgba(240, 120, 40, 0.35);
+  border-color: var(--d2-emerald);
+  box-shadow: inset 0 0 0 3px #0e1215, 0 0 24px rgba(50, 200, 160, 0.35);
 }
 [data-skin="d2"] .wd-srch input {
   font-family: var(--font-cinzel), Georgia, serif;
@@ -4191,9 +4191,9 @@ body {
   justify-content: center;
   font-family: var(--font-cinzel), Georgia, serif;
   font-weight: 700;
-  color: #ffb070;
+  color: #8ff0cf;
   font-size: 1.15rem;
-  text-shadow: 0 0 10px rgba(255, 130, 50, 0.9);
+  text-shadow: 0 0 10px rgba(90, 220, 180, 0.9);
 }
 [data-skin="d2"] .wd-sug-box {
   border: 1px solid rgba(143, 154, 166, 0.45);
@@ -4201,25 +4201,25 @@ body {
   background: #11161a;
 }
 [data-skin="d2"] .wd-opt[aria-selected="true"] {
-  box-shadow: inset 3px 0 0 var(--d2-ember);
-  background: rgba(224, 130, 58, 0.08);
+  box-shadow: inset 3px 0 0 var(--d2-emerald);
+  background: rgba(63, 191, 152, 0.08);
 }
 [data-skin="d2"] .wd-modal {
   border: 1px solid rgba(143, 154, 166, 0.6);
   border-radius: 2px;
-  background: radial-gradient(420px 200px at 50% 110%, rgba(240, 120, 40, 0.18), transparent 70%), linear-gradient(180deg, #1a2026, #0c0f12);
+  background: radial-gradient(420px 200px at 50% 110%, rgba(50, 200, 160, 0.18), transparent 70%), linear-gradient(180deg, #1a2026, #0c0f12);
 }
 [data-skin="d2"] .wd-modal-icon {
-  border: 1px solid var(--d2-ember);
+  border: 1px solid var(--d2-emerald);
   border-radius: 4px;
   background: #1a2026;
-  color: #ffb070;
-  box-shadow: 0 0 16px rgba(240, 120, 40, 0.45);
+  color: #8ff0cf;
+  box-shadow: 0 0 16px rgba(50, 200, 160, 0.45);
 }
 [data-skin="d2"] .wd-reveal {
   border: 2px solid var(--d2-steel);
   border-radius: 2px;
-  box-shadow: 0 0 0 5px #0a0d10, 0 0 0 6px rgba(224, 130, 58, 0.45), 0 10px 34px rgba(240, 120, 40, 0.3);
+  box-shadow: 0 0 0 5px #0a0d10, 0 0 0 6px rgba(63, 191, 152, 0.45), 0 10px 34px rgba(50, 200, 160, 0.3);
 }
 [data-skin="d2"] .wd-name-tag {
   border-radius: 2px;
@@ -4237,9 +4237,9 @@ body {
   letter-spacing: 0.1em;
 }
 [data-skin="d2"] .wd-btn:hover {
-  border-color: var(--d2-ember);
-  background: linear-gradient(180deg, #3a2a1e, #1d1610);
-  box-shadow: 0 0 18px rgba(240, 120, 40, 0.35);
+  border-color: var(--d2-emerald);
+  background: linear-gradient(180deg, #1e3a33, #10201c);
+  box-shadow: 0 0 18px rgba(50, 200, 160, 0.35);
 }
 [data-skin="d2"] .wd-btn-ghost {
   border-color: transparent;
