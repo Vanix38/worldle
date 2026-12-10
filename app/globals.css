@@ -4077,3 +4077,173 @@ body {
   background: transparent;
   color: var(--ed-cyan);
 }
+
+/* ---------- Sekiro : lavis d'encre, cendre et braises, sceau rouge (hanko) dans le coin des cases ---------- */
+[data-skin="sk"] {
+  --acc: #e2662b;
+  --acc-ink: #120b07;
+  --acc-soft: rgba(226, 102, 43, 0.14);
+  --acc-link: #f4a777;
+  --sk-ash: #d8d2c4;
+  --sk-ember: #e2662b;
+  --sk-seal: #b8231b;
+  --sk-ink: #0d0d0e;
+}
+[data-skin="sk"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 260px at 20% 8%, rgba(216, 210, 196, 0.1), transparent 70%),
+    radial-gradient(900px 300px at 85% 30%, rgba(216, 210, 196, 0.06), transparent 70%),
+    radial-gradient(800px 380px at 50% 110%, rgba(226, 102, 43, 0.28), transparent 70%),
+    radial-gradient(300px 200px at 70% 95%, rgba(255, 140, 60, 0.18), transparent 70%),
+    linear-gradient(180deg, #1b1c1e, #111213 55%, #0b0b0c);
+}
+[data-skin="sk"] .wd-title,
+[data-skin="sk"] .wd-modal-title {
+  font-family: var(--font-shippori), serif;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--sk-ash);
+}
+[data-skin="sk"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  text-shadow: 0 0 18px rgba(226, 102, 43, 0.35), 3px 3px 0 #000;
+}
+/* Panneaux : coup de pinceau d'encre (bord gauche épais et irrégulier). */
+[data-skin="sk"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid rgba(216, 210, 196, 0.16);
+  border-left: 4px solid rgba(216, 210, 196, 0.55);
+  background: linear-gradient(100deg, rgba(36, 37, 40, 0.95), rgba(18, 18, 20, 0.95));
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+}
+/* Cases : papier sombre, coin bas-droit tranché d'un coup de sabre, petit sceau rouge en bas à gauche. */
+[data-skin="sk"] .wd-cell {
+  border-radius: 1px;
+  border-width: 1.5px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 11px), calc(100% - 11px) 100%, 0 100%);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.35), inset 3px 0 0 rgba(216, 210, 196, 0.08);
+  font-family: var(--font-shippori), serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+[data-skin="sk"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 4px;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: var(--sk-seal);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5);
+  opacity: 0.9;
+}
+[data-skin="sk"] .wd-ok {
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.35), inset 0 0 16px rgba(255, 255, 255, 0.12);
+}
+[data-skin="sk"] .wd-th {
+  font-family: var(--font-shippori), serif;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: #c9c1b0;
+}
+[data-skin="sk"] .wd-av {
+  border: 2px solid var(--sk-ash);
+  border-radius: 2px;
+  box-shadow: 3px 3px 0 var(--sk-seal);
+}
+[data-skin="sk"] .wd-hint,
+[data-skin="sk"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(216, 210, 196, 0.3);
+  font-family: var(--font-shippori), serif;
+  font-weight: 700;
+}
+[data-skin="sk"] .wd-hint[data-state="available"],
+[data-skin="sk"] .wd-hint[data-state="open"] {
+  border-color: var(--sk-ember);
+  box-shadow: 0 0 14px rgba(226, 102, 43, 0.3);
+}
+[data-skin="sk"] .wd-srch {
+  border: none;
+  border-bottom: 3px solid var(--sk-ash);
+  border-radius: 0;
+  background: linear-gradient(180deg, rgba(30, 31, 34, 0.95), rgba(16, 16, 18, 0.95));
+  box-shadow: inset 4px 0 0 var(--sk-seal);
+}
+[data-skin="sk"] .wd-srch:focus-within {
+  border-bottom-color: var(--sk-ember);
+  box-shadow: inset 4px 0 0 var(--sk-seal), 0 8px 24px -10px rgba(226, 102, 43, 0.6);
+}
+[data-skin="sk"] .wd-srch input {
+  font-family: var(--font-shippori), serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+[data-skin="sk"] .wd-srch input::placeholder {
+  color: #8f8a80;
+}
+[data-skin="sk"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.1rem 0.3rem;
+  border-radius: 2px;
+  background: var(--sk-seal);
+  color: #f3e9dc;
+  font-family: var(--font-shippori), serif;
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+[data-skin="sk"] .wd-sug-box {
+  border: 1px solid rgba(216, 210, 196, 0.25);
+  border-radius: 2px;
+  background: #141416;
+}
+[data-skin="sk"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--sk-ember);
+  background: rgba(226, 102, 43, 0.08);
+}
+[data-skin="sk"] .wd-modal {
+  border: 1px solid rgba(216, 210, 196, 0.35);
+  border-left: 5px solid var(--sk-ash);
+  border-radius: 2px;
+  background: radial-gradient(500px 220px at 50% 110%, rgba(226, 102, 43, 0.18), transparent 70%), linear-gradient(180deg, #1d1e21, #0f0f11);
+}
+[data-skin="sk"] .wd-modal-icon {
+  border: none;
+  border-radius: 2px;
+  background: var(--sk-seal);
+  color: #f3e9dc;
+}
+[data-skin="sk"] .wd-reveal {
+  border: 2px solid var(--sk-ash);
+  border-radius: 2px;
+  box-shadow: 6px 6px 0 var(--sk-seal), 0 0 30px rgba(226, 102, 43, 0.25);
+}
+[data-skin="sk"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-shippori), serif;
+  font-weight: 800;
+}
+[data-skin="sk"] .wd-btn {
+  border: 1px solid rgba(216, 210, 196, 0.5);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #2a2b2f, #17181a);
+  color: var(--sk-ash);
+  font-family: var(--font-shippori), serif;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+[data-skin="sk"] .wd-btn:hover {
+  border-color: var(--sk-ember);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(226, 102, 43, 0.35);
+}
+[data-skin="sk"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
