@@ -1,0 +1,6645 @@
+{
+  "id": "pokemon-dresseurs",
+  "name": "Dresseurs Pokémon",
+  "hintInterval": 5,
+  "gridFields": [
+    "gender",
+    "region",
+    "role",
+    "affiliation",
+    "specialty",
+    "generation"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme (« Duo » pour Lévy & Tatia)."
+    },
+    "region": {
+      "header": "Région",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Région d'origine d'après Poképédia, sinon région du jeu où le perso apparaît (Hisui pour Légendes Pokémon : Arceus, Septentria pour le DLC d'Écarlate et Violet)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Multivalue",
+      "description": "Héros (perso jouable), Rival, Champion d'Arène, Conseil 4, Maître, Professeur, Boss de team, Membre de team, Doyen, Capitaine, Meneur de Zone, Partenaire, Personnage de l'anime… Plusieurs rôles possibles (ex. Blue : Rival, Champion d'Arène, Conseil 4)."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Ligue Pokémon (champions, Conseil 4, maîtres), teams (Rocket, Aqua, Magma, Galaxie, Plasma, Flare, Skull, Star…), Fondation Æther, Macro Cosmos, Groupe Galaxie, Clans de Hisui… « Aucune » sinon."
+    },
+    "specialty": {
+      "header": "Type favori",
+      "fonction": "Multivalue",
+      "columnWidth": "small",
+      "description": "Type de prédilection (champions, Conseil 4…), « Aucun » s'il n'en a pas."
+    },
+    "generation": {
+      "header": "Gén.",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Génération du premier jeu principal où le perso apparaît (1 : Rouge/Bleu … 9 : Écarlate/Violet). Persos de l'anime seul : génération de la région de leur saison.",
+      "progressFilter": {
+        "title": "Quelles générations ?",
+        "description": "Coche les générations des dresseurs à deviner. Seuls les dresseurs apparus dans ces générations pourront être à deviner.",
+        "allLabel": "Toutes les générations (sans limite)",
+        "allSelectedSummary": "Toutes les générations"
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile"
+      ],
+      "description": "Très facile : persos stars (Sacha, Pierre, Ondine, Team Rocket, Cynthia…). Facile : héros, rivaux, champions, Conseil 4, maîtres, boss. Moyen : professeurs, doyens, capitaines, anime, Team Rocket. Difficile : le reste."
+    },
+    "ace": {
+      "header": "Pokémon",
+      "fonction": "Indice",
+      "description": "Indice 1 : son Pokémon emblématique.",
+      "hint": {
+        "prompt": "Pokémon emblématique",
+        "icon": "FaDragon",
+        "order": 1
+      }
+    },
+    "job": {
+      "header": "Profession",
+      "fonction": "Indice",
+      "description": "Indice 2 : profession d'après Poképédia (« Championne d'Arène et top modèle », « Commandant de la Team Galaxie »…).",
+      "hint": {
+        "prompt": "Profession",
+        "icon": "FaBriefcase",
+        "order": 2
+      }
+    },
+    "firstGame": {
+      "header": "1ᵉʳ jeu",
+      "fonction": "Indice",
+      "description": "Indice 3 : premier jeu principal où il apparaît (ou « Série animée »).",
+      "hint": {
+        "prompt": "Premier jeu",
+        "icon": "FaGamepad",
+        "order": 3
+      }
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "region": 1.0,
+    "role": 1.0,
+    "affiliation": 1.0,
+    "specialty": 1.0,
+    "generation": 1.0,
+    "difficulty": 1.0,
+    "ace": 1.0,
+    "job": 1.0,
+    "firstGame": 1.0,
+    "aliases": 0.812
+  },
+  "characters": [
+    {
+      "id": "agatha",
+      "name": "Agatha",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 1,
+      "difficulty": "Facile",
+      "ace": "Ectoplasma",
+      "job": "Conseil 4",
+      "firstGame": "Pokémon Rouge et Bleu"
+    },
+    {
+      "id": "aldo",
+      "name": "Aldo",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Facile",
+      "ace": "Mackogneur",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Bruno"
+      ]
+    },
+    {
+      "id": "auguste",
+      "name": "Auguste",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Blaine"
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Rival",
+        "Champion d'Arène",
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Roucarnage / Dracaufeu (selon le starter)",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Rouge et Bleu"
+    },
+    {
+      "id": "butch",
+      "name": "Butch",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Membre de team",
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Boulanger",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "cassidy",
+      "name": "Cassidy",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Membre de team",
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Restauratrice",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "erika",
+      "name": "Erika",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Championne d'Arène et créatrice de parfum",
+      "firstGame": "Pokémon Rouge et Bleu"
+    },
+    {
+      "id": "giovanni",
+      "name": "Giovanni",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène",
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Sol"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Rhinoféros / Persian",
+      "job": "Chef de la Team Rocket et Champion de l'Arène de Jadielle",
+      "firstGame": "Pokémon Rouge et Bleu"
+    },
+    {
+      "id": "jacky-leon",
+      "name": "Jacky Léon",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Observateur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Tracey Sketchit"
+      ]
+    },
+    {
+      "id": "james",
+      "name": "James",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Arbok / Boustiflor",
+      "job": "Membre de la Team Rocket",
+      "firstGame": "Pokémon Jaune"
+    },
+    {
+      "id": "jessie",
+      "name": "Jessie",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Qulbutoké",
+      "job": "Membre de la Team Rocket",
+      "firstGame": "Pokémon Jaune"
+    },
+    {
+      "id": "koga",
+      "name": "Koga",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène",
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Poison"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Rouge et Bleu"
+    },
+    {
+      "id": "m-fuji",
+      "name": "M. Fuji",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Gardien de Pokémon orphelins",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Mr. Fuji"
+      ]
+    },
+    {
+      "id": "major-bob",
+      "name": "Major Bob",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Raichu",
+      "job": "Champion d'Arène et ex-militaire",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Lt. Surge"
+      ]
+    },
+    {
+      "id": "morgane",
+      "name": "Morgane",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Kadabra / Alakazam",
+      "job": "Championne d'Arène et actrice",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Sabrina"
+      ]
+    },
+    {
+      "id": "olga",
+      "name": "Olga",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 1,
+      "difficulty": "Facile",
+      "ace": "Lokhlass",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Lorelei"
+      ]
+    },
+    {
+      "id": "ondine",
+      "name": "Ondine",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Staross",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Misty"
+      ]
+    },
+    {
+      "id": "peter",
+      "name": "Peter",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Dracolosse",
+      "job": "Membre du Conseil 4, Maître Pokémon, Dresseur Pokémon",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Lance"
+      ]
+    },
+    {
+      "id": "pierre",
+      "name": "Pierre",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Roche"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Onix",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Brock"
+      ]
+    },
+    {
+      "id": "professeur-chen",
+      "name": "Professeur Chen",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Chercheur Pokémon",
+      "firstGame": "Pokémon Rouge et Bleu",
+      "aliases": [
+        "Professor Samuel Oak"
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Pikachu",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Rouge et Bleu"
+    },
+    {
+      "id": "richie",
+      "name": "Richie",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Moyen",
+      "ace": "Pikachu",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Ritchie"
+      ]
+    },
+    {
+      "id": "regis-chen",
+      "name": "Régis Chen",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Tortank",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Gary Oak"
+      ]
+    },
+    {
+      "id": "sacha",
+      "name": "Sacha",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Maître",
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 1,
+      "difficulty": "Très facile",
+      "ace": "Pikachu",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Ash Ketchum"
+      ]
+    },
+    {
+      "id": "albert",
+      "name": "Albert",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Vol"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Roucarnage",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Falkner"
+      ]
+    },
+    {
+      "id": "amos",
+      "name": "Amos",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Commandant de la Team Rocket",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Archer"
+      ]
+    },
+    {
+      "id": "ariane",
+      "name": "Ariane",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Commandante de la Team Rocket",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Ariana"
+      ]
+    },
+    {
+      "id": "blanche",
+      "name": "Blanche",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Normal"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Écrémeuh",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Whitney"
+      ]
+    },
+    {
+      "id": "christy",
+      "name": "Christy",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Cristal",
+      "aliases": [
+        "Kris"
+      ]
+    },
+    {
+      "id": "chuck",
+      "name": "Chuck",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Tartard",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Or et Argent"
+    },
+    {
+      "id": "clement",
+      "name": "Clément",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Xatu",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Will"
+      ]
+    },
+    {
+      "id": "fredo",
+      "name": "Frédo",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Mammochon",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Pryce"
+      ]
+    },
+    {
+      "id": "hector",
+      "name": "Hector",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Insecte"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Cizayox",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Bugsy"
+      ]
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Steelix",
+      "job": "Championne d'Arène et Coordinatrice Pokémon",
+      "firstGame": "Pokémon Or et Argent"
+    },
+    {
+      "id": "jeannine",
+      "name": "Jeannine",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Poison"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Janine"
+      ]
+    },
+    {
+      "id": "lambda",
+      "name": "Lambda",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Commandant de la Team Rocket",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Petrel"
+      ]
+    },
+    {
+      "id": "lance",
+      "name": "Lance",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Commandant de la Team Rocket",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Proton"
+      ]
+    },
+    {
+      "id": "luth",
+      "name": "Luth",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Ethan"
+      ]
+    },
+    {
+      "id": "marion",
+      "name": "Marion",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Rocket"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Karen"
+      ]
+    },
+    {
+      "id": "mortimer",
+      "name": "Mortimer",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Ectoplasma",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Morty"
+      ]
+    },
+    {
+      "id": "professeur-orme",
+      "name": "Professeur Orme",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeur Pokémon",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Professor Elm"
+      ]
+    },
+    {
+      "id": "sandra",
+      "name": "Sandra",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 2,
+      "difficulty": "Facile",
+      "ace": "Hyporoi",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Or et Argent",
+      "aliases": [
+        "Clair"
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 2,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Or et Argent"
+    },
+    {
+      "id": "adriane",
+      "name": "Adriane",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Chartor",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Flannery"
+      ]
+    },
+    {
+      "id": "alizee",
+      "name": "Alizée",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Vol"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Altaria",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Winona"
+      ]
+    },
+    {
+      "id": "aragon",
+      "name": "Aragon",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Drattak",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Drake"
+      ]
+    },
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Team Aqua"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Sharpedo",
+      "job": "Leader de la Team Aqua et membre de la Team Rainbow Rocket",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Archie"
+      ]
+    },
+    {
+      "id": "bastien",
+      "name": "Bastien",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Makuhita/Hariyama",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Brawly"
+      ]
+    },
+    {
+      "id": "bayar",
+      "name": "Bayar",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneur de la Pyramide Extrême",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Brandon"
+      ]
+    },
+    {
+      "id": "brice",
+      "name": "Brice",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Brendan"
+      ]
+    },
+    {
+      "id": "carole",
+      "name": "Carole",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneuse du Dojo de Combat",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Greta"
+      ]
+    },
+    {
+      "id": "cathy",
+      "name": "Cathy",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Ronflex",
+      "job": "Meneuse de la Tour de Combat",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Anabel"
+      ]
+    },
+    {
+      "id": "charline",
+      "name": "Charline",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Séviper",
+      "job": "Meneuse du Reptile de Combat",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Lucy"
+      ]
+    },
+    {
+      "id": "courtney",
+      "name": "Courtney",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Magma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Lieutenant de la Team Magma",
+      "firstGame": "Pokémon Rubis et Saphir"
+    },
+    {
+      "id": "damien",
+      "name": "Damien",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Absol",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Sidney"
+      ]
+    },
+    {
+      "id": "drew",
+      "name": "Drew",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Moyen",
+      "ace": "Roserade",
+      "job": "Coordinateur Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "esteban",
+      "name": "Esteban",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneur du Palace de Combat",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Spenser"
+      ]
+    },
+    {
+      "id": "flora",
+      "name": "Flora",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "May"
+      ]
+    },
+    {
+      "id": "glacia",
+      "name": "Glacia",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Kaimorse",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Rubis et Saphir"
+    },
+    {
+      "id": "harley",
+      "name": "Harley",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Moyen",
+      "ace": "Cacturne",
+      "job": "Coordinateur Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "juan",
+      "name": "Juan",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Hyporoi",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Émeraude"
+    },
+    {
+      "id": "kelvin",
+      "name": "Kelvin",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Magma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Grahyèna/Camérupt/Nosferalto",
+      "job": "Admin de la Team Magma",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Tabitha"
+      ]
+    },
+    {
+      "id": "leaf",
+      "name": "Leaf",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Tortank",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Rouge Feu et Vert Feuille",
+      "aliases": [
+        "Green"
+      ]
+    },
+    {
+      "id": "levy-tatia",
+      "name": "Lévy & Tatia",
+      "gender": "Duo",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Solaroc & Séléroc",
+      "job": "Champions d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Tate & Liza"
+      ]
+    },
+    {
+      "id": "marc",
+      "name": "Marc",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène",
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Milobellus",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "matthieu",
+      "name": "Matthieu",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Aqua"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Admin de la Team Aqua",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Matt"
+      ]
+    },
+    {
+      "id": "max-team-magma",
+      "name": "Max (Team Magma)",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Team Magma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Camérupt",
+      "job": "Leader de la Team Magma et membre de la Team Rainbow Rocket",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Maxie"
+      ]
+    },
+    {
+      "id": "max-frere-de-flora",
+      "name": "Max (frère de Flora)",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Moyen",
+      "ace": "Pokémon mignons",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "norman",
+      "name": "Norman",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Normal"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Monaflèmit",
+      "job": "Champion d'Arène de Clémenti-Ville",
+      "firstGame": "Pokémon Rubis et Saphir"
+    },
+    {
+      "id": "pierre-rochard",
+      "name": "Pierre Rochard",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 3,
+      "difficulty": "Très facile",
+      "ace": "Métalosse",
+      "job": "Maître de la Ligue de Hoenn",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Steven Stone"
+      ]
+    },
+    {
+      "id": "professeur-seko",
+      "name": "Professeur Seko",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeur Pokémon",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Professor Birch"
+      ]
+    },
+    {
+      "id": "roxanne",
+      "name": "Roxanne",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Roche"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Tarinor/Tarinorme",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneur de l'Usine de Combat",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Noland"
+      ]
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Aqua"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Admin de la Team Aqua",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Shelly"
+      ]
+    },
+    {
+      "id": "solidad",
+      "name": "Solidad",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Moyen",
+      "ace": "Flagadoss",
+      "job": "Top Coordinatrice Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "spectra",
+      "name": "Spectra",
+      "gender": "Femme",
+      "region": "Hoenn",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Téraclope/ Noctunoir",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Phoebe"
+      ]
+    },
+    {
+      "id": "takim",
+      "name": "Takim",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneur du Dôme de Combat",
+      "firstGame": "Pokémon Émeraude",
+      "aliases": [
+        "Tucker"
+      ]
+    },
+    {
+      "id": "timmy",
+      "name": "Timmy",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Gardevoir ou Gallame",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Wally"
+      ]
+    },
+    {
+      "id": "voltere",
+      "name": "Voltère",
+      "gender": "Homme",
+      "region": "Hoenn",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 3,
+      "difficulty": "Facile",
+      "ace": "Élecsprint",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Rubis et Saphir",
+      "aliases": [
+        "Wattson"
+      ]
+    },
+    {
+      "id": "aaron",
+      "name": "Aaron",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Insecte"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Drascore",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Diamant et Perle"
+    },
+    {
+      "id": "adrien",
+      "name": "Adrien",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Simiabraz",
+      "job": "Membre du Conseil 4 de Sinnoh",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Flint"
+      ]
+    },
+    {
+      "id": "armand",
+      "name": "Armand",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Lucario",
+      "job": "Dresseur",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Riley"
+      ]
+    },
+    {
+      "id": "aurore",
+      "name": "Aurore",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Dawn"
+      ]
+    },
+    {
+      "id": "cardus",
+      "name": "Cardus",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneur de l'Usine de Combat",
+      "firstGame": "Pokémon Platine",
+      "aliases": [
+        "Thorton"
+      ]
+    },
+    {
+      "id": "charles",
+      "name": "Charles",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Bastiodon",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Byron"
+      ]
+    },
+    {
+      "id": "cornil",
+      "name": "Cornil",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Kaorine",
+      "job": "Dresseur",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Buck"
+      ]
+    },
+    {
+      "id": "cynthia",
+      "name": "Cynthia",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Très facile",
+      "ace": "Carchacrok",
+      "job": "Maître de la Ligue de Sinnoh",
+      "firstGame": "Pokémon Diamant et Perle"
+    },
+    {
+      "id": "celesta",
+      "name": "Célesta",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Or HeartGold et Argent SoulSilver",
+      "aliases": [
+        "Lyra"
+      ]
+    },
+    {
+      "id": "celosia",
+      "name": "Célosia",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneuse de la Scène de Combat",
+      "firstGame": "Pokémon Platine",
+      "aliases": [
+        "Argenta"
+      ]
+    },
+    {
+      "id": "dahlia",
+      "name": "Dahlia",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneuse de l'Arcade de Combat",
+      "firstGame": "Pokémon Platine"
+    },
+    {
+      "id": "flo",
+      "name": "Flo",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Roserade",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Gardenia"
+      ]
+    },
+    {
+      "id": "gilles",
+      "name": "Gilles",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Moyen",
+      "ace": "Pingoléon",
+      "job": "Coordinateur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Kenny"
+      ]
+    },
+    {
+      "id": "gladys",
+      "name": "Gladys",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Momartik",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Candice"
+      ]
+    },
+    {
+      "id": "helio",
+      "name": "Hélio",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Team Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Dimoret ou Corboss",
+      "job": "Leader de la Team Galaxie, membre de la Team Rainbow Rocket",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Cyrus"
+      ]
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Commandante de la Team Galaxie",
+      "firstGame": "Pokémon Diamant et Perle"
+    },
+    {
+      "id": "kimera",
+      "name": "Kiméra",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Magirêve",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Fantina"
+      ]
+    },
+    {
+      "id": "koner",
+      "name": "Koner",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneur de la Tour de Combat",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "louka",
+      "name": "Louka",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Lucas"
+      ]
+    },
+    {
+      "id": "lovis",
+      "name": "Lovis",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Mustéflott",
+      "job": "Champion d'Arène et catcheur",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Crasher Wake"
+      ]
+    },
+    {
+      "id": "lucio",
+      "name": "Lucio",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Archéodong / Gallame",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Lucian"
+      ]
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Commandante de la Team Galaxie",
+      "firstGame": "Pokémon Diamant et Perle"
+    },
+    {
+      "id": "maite",
+      "name": "Maïté",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Alakazam",
+      "job": "Dresseuse",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Mira"
+      ]
+    },
+    {
+      "id": "melina",
+      "name": "Mélina",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Lucario",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Maylene"
+      ]
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "gender": "Homme",
+      "region": "Johto",
+      "role": [
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Meneurs du Castel de Combat",
+      "firstGame": "Pokémon Platine",
+      "aliases": [
+        "Darach"
+      ]
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Très facile",
+      "ace": "Élekable",
+      "job": "Champion d'Arène",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "percila",
+      "name": "Percila",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Conseil 4",
+        "Meneur de Zone"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Sidérella",
+      "job": "Meneur de Zone, Conseil 4",
+      "firstGame": "Pokémon Platine",
+      "aliases": [
+        "Caitlin"
+      ]
+    },
+    {
+      "id": "pierrick",
+      "name": "Pierrick",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Roche"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Charkos",
+      "job": "Champion d'Arène et chef de la Mine de Charbourg",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Roark"
+      ]
+    },
+    {
+      "id": "pluton",
+      "name": "Pluton",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Commandant de la Team Galaxie",
+      "firstGame": "Pokémon Platine",
+      "aliases": [
+        "Charon"
+      ]
+    },
+    {
+      "id": "professeur-sorbier",
+      "name": "Professeur Sorbier",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Chercheur Pokémon",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Professor Rowan"
+      ]
+    },
+    {
+      "id": "rene",
+      "name": "René",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Leuphorie",
+      "job": "Dresseuse",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Cheryl"
+      ]
+    },
+    {
+      "id": "saturne",
+      "name": "Saturne",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Commandant de la Team Galaxie",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Saturn"
+      ]
+    },
+    {
+      "id": "tanguy",
+      "name": "Tanguy",
+      "gender": "Homme",
+      "region": "Sinnoh",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Luxray et Élekable",
+      "job": "Champion d'Arène de Rivamar",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Volkner"
+      ]
+    },
+    {
+      "id": "terry",
+      "name": "Terry",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Sol"
+      ],
+      "generation": 4,
+      "difficulty": "Facile",
+      "ace": "Hippodocus / Rhinastoc",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Bertha"
+      ]
+    },
+    {
+      "id": "viviane",
+      "name": "Viviane",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Difficile",
+      "ace": "Arcanin",
+      "job": "Dresseuse",
+      "firstGame": "Pokémon Diamant et Perle",
+      "aliases": [
+        "Marley"
+      ]
+    },
+    {
+      "id": "zoe-sinnoh",
+      "name": "Zoé (Sinnoh)",
+      "gender": "Femme",
+      "region": "Sinnoh",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 4,
+      "difficulty": "Moyen",
+      "ace": "Chaglam",
+      "job": "Top Coordinatrice Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Zoey"
+      ]
+    },
+    {
+      "id": "aloe",
+      "name": "Aloé",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Normal"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Miradar",
+      "job": "Championne d'Arène et conservatrice du musée de Maillard",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Lenora"
+      ]
+    },
+    {
+      "id": "amana",
+      "name": "Amana",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Moyade",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Noir 2 et Blanc 2",
+      "aliases": [
+        "Marlon"
+      ]
+    },
+    {
+      "id": "anis",
+      "name": "Anis",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Lugulabre",
+      "job": "Membre du Conseil 4 d'Unys, écrivaine",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Shauntal"
+      ]
+    },
+    {
+      "id": "armando",
+      "name": "Armando",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Flamajou",
+      "job": "Champion d'Arène et cogérant de restaurant",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Chili"
+      ]
+    },
+    {
+      "id": "artie",
+      "name": "Artie",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Insecte"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Manternel",
+      "job": "Champion d'Arène et artiste",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Burgh"
+      ]
+    },
+    {
+      "id": "bardane",
+      "name": "Bardane",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Sol"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Minotaupe",
+      "job": "Champion d'Arène et exploitant de mines",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Clay"
+      ]
+    },
+    {
+      "id": "bianca",
+      "name": "Bianca",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Rival",
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Vipélierre ou Gruikui ou Moustillon",
+      "job": "Dresseur",
+      "firstGame": "Pokémon Noir et Blanc"
+    },
+    {
+      "id": "carolina",
+      "name": "Carolina",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Vol"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Lakmécygne",
+      "job": "Championne d'Arène et pilote",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Skyla"
+      ]
+    },
+    {
+      "id": "chammal",
+      "name": "Chammal",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Difficile",
+      "ace": "Minotaupe / Lugulabre",
+      "job": "Chef Métro",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Ingo"
+      ]
+    },
+    {
+      "id": "ghetis",
+      "name": "Ghetis",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Team Plasma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Trioxhydre",
+      "job": "Leader et sage de la Team Plasma, membre de la Team Rainbow Rocket",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Ghetsis"
+      ]
+    },
+    {
+      "id": "goyah",
+      "name": "Goyah",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Pyrax",
+      "job": "Maître de la Ligue",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Alder"
+      ]
+    },
+    {
+      "id": "inezia",
+      "name": "Inezia",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Zéblitz",
+      "job": "Championne d'Arène et top modèle",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Elesa"
+      ]
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène",
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 5,
+      "difficulty": "Très facile",
+      "ace": "Tranchodon",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Noir et Blanc"
+    },
+    {
+      "id": "kunz",
+      "name": "Kunz",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Bétochef",
+      "job": "Conseil 4",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Marshal"
+      ]
+    },
+    {
+      "id": "lilien",
+      "name": "Lilien",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Plasma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Difficile",
+      "ace": "Hexagel et Dimoret",
+      "job": "Membre des Sept sages",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Zinzolin"
+      ]
+    },
+    {
+      "id": "ludvina",
+      "name": "Ludvina",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Hilda"
+      ]
+    },
+    {
+      "id": "ludwig",
+      "name": "Ludwig",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Hilbert"
+      ]
+    },
+    {
+      "id": "matis",
+      "name": "Matis",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Rival",
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Vipélierre ou Gruikui ou Moustillon",
+      "job": "Dresseur",
+      "firstGame": "Pokémon Noir 2 et Blanc 2",
+      "aliases": [
+        "Hugh"
+      ]
+    },
+    {
+      "id": "melis",
+      "name": "Mélis",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Noir 2 et Blanc 2",
+      "aliases": [
+        "Nate"
+      ]
+    },
+    {
+      "id": "n",
+      "name": "N",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Team Plasma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Très facile",
+      "ace": "Zekrom ou Reshiram",
+      "job": "Roi de la Team Plasma, Dresseur Pokémon",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Natural Harmonia Gropius"
+      ]
+    },
+    {
+      "id": "niko",
+      "name": "Niko",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Moyen",
+      "ace": "Majaspic",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Trip"
+      ]
+    },
+    {
+      "id": "nikolai",
+      "name": "Nikolaï",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Plasma"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Difficile",
+      "ace": "Cliticlic",
+      "job": "Chercheur Pokémon",
+      "firstGame": "Pokémon Noir 2 et Blanc 2",
+      "aliases": [
+        "Colress"
+      ]
+    },
+    {
+      "id": "noa",
+      "name": "Noa",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Flotajou",
+      "job": "Champion d'Arène et cogérant de restaurant",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Cress"
+      ]
+    },
+    {
+      "id": "pieris",
+      "name": "Pieris",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Scalproie",
+      "job": "Conseil 4",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Grimsley"
+      ]
+    },
+    {
+      "id": "professeure-keteleeria",
+      "name": "Professeure Keteleeria",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Chinchidou / Pashmilla",
+      "job": "Professeure Pokémon",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Professor Juniper"
+      ]
+    },
+    {
+      "id": "rachid",
+      "name": "Rachid",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 5,
+      "difficulty": "Très facile",
+      "ace": "Feuillajou",
+      "job": "Champion d'Arène et cogérant de restaurant",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Cilan"
+      ]
+    },
+    {
+      "id": "spruce-keteleeria",
+      "name": "Spruce Keteleeria",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Professeur, chercheur",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Cedric Juniper"
+      ]
+    },
+    {
+      "id": "strykna",
+      "name": "Strykna",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Poison"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Champion d'Arène et Musicienne (bassiste)",
+      "firstGame": "Pokémon Noir 2 et Blanc 2",
+      "aliases": [
+        "Roxie"
+      ]
+    },
+    {
+      "id": "tcheren",
+      "name": "Tcheren",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Rival",
+        "Champion d'Arène",
+        "Partenaire"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Normal"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Mastouffe",
+      "job": "Dresseur",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Cheren"
+      ]
+    },
+    {
+      "id": "virgile",
+      "name": "Virgile",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Moyen",
+      "ace": "Évoli",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée",
+      "aliases": [
+        "Virgil"
+      ]
+    },
+    {
+      "id": "watson",
+      "name": "Watson",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Tranchodon",
+      "job": "Champion d'Arène et maire de Janusia",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Drayden"
+      ]
+    },
+    {
+      "id": "zhu",
+      "name": "Zhu",
+      "gender": "Homme",
+      "region": "Unys",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Polagriffe",
+      "job": "Champion d'Arène et acteur",
+      "firstGame": "Pokémon Noir et Blanc",
+      "aliases": [
+        "Brycen"
+      ]
+    },
+    {
+      "id": "echo",
+      "name": "Écho",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 5,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Noir 2 et Blanc 2",
+      "aliases": [
+        "Rosa"
+      ]
+    },
+    {
+      "id": "alain",
+      "name": "Alain",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Moyen",
+      "ace": "Méga-Dracaufeu X",
+      "job": "Assistant du Professeur Platane, Dresseur Pokémon et ancien agent des laboratoires de la Team Flare",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "amaro",
+      "name": "Amaro",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Chevroum",
+      "job": "Champion d'Arène et jardinier",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "ancolie",
+      "name": "Ancolie",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Scientifique de la Team Flare",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Aliana"
+      ]
+    },
+    {
+      "id": "astera",
+      "name": "Astera",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Mistigrix",
+      "job": "Championne d'Arène et voyante",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Olympia"
+      ]
+    },
+    {
+      "id": "brasenie",
+      "name": "Brasénie",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Scientifique de la Team Flare",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Bryony"
+      ]
+    },
+    {
+      "id": "cornelia",
+      "name": "Cornélia",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Lucario",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Korrina"
+      ]
+    },
+    {
+      "id": "cyane",
+      "name": "Cyane",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Scientifique de la Team Flare",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Celosia"
+      ]
+    },
+    {
+      "id": "dianthea",
+      "name": "Dianthéa",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Gardevoir",
+      "job": "Actrice et Maître de la Ligue de Kalos",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Diantha"
+      ]
+    },
+    {
+      "id": "dracena",
+      "name": "Dracéna",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Bruyverne",
+      "job": "Conseil 4",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Drasna"
+      ]
+    },
+    {
+      "id": "kalem",
+      "name": "Kalem",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Calem"
+      ]
+    },
+    {
+      "id": "lem",
+      "name": "Lem",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 6,
+      "difficulty": "Très facile",
+      "ace": "Iguolta",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Clemont"
+      ]
+    },
+    {
+      "id": "lino",
+      "name": "Lino",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Roche"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Rexillius",
+      "job": "Champion d'Arène et alpiniste",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Grant"
+      ]
+    },
+    {
+      "id": "lysandre",
+      "name": "Lysandre",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Némélios et Léviator",
+      "job": "PDG des Labos ???, leader de la Team Flare, membre de la Team Rainbow Rocket",
+      "firstGame": "Pokémon X et Y"
+    },
+    {
+      "id": "malva",
+      "name": "Malva",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Flare"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Conseil 4 (anciennement)",
+      "firstGame": "Pokémon X et Y"
+    },
+    {
+      "id": "millie",
+      "name": "Millie",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Enquêtrice",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Emma"
+      ]
+    },
+    {
+      "id": "myosotis",
+      "name": "Myosotis",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Directrice adjointe du Laboratoire Pokémon",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Mable"
+      ]
+    },
+    {
+      "id": "narcisse",
+      "name": "Narcisse",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Golgopathe",
+      "job": "Conseil 4 et Chef cuisinier",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Siebold"
+      ]
+    },
+    {
+      "id": "professeur-platane",
+      "name": "Professeur Platane",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Chercheur Pokémon",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Professor Augustine Sycamore"
+      ]
+    },
+    {
+      "id": "sannah",
+      "name": "Sannah",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Shauna"
+      ]
+    },
+    {
+      "id": "serena",
+      "name": "Serena",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon X et Y"
+    },
+    {
+      "id": "thymeo",
+      "name": "Thyméo",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Exagide",
+      "job": "Conseil 4",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Wikstrom"
+      ]
+    },
+    {
+      "id": "tierno",
+      "name": "Tierno",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon X et Y"
+    },
+    {
+      "id": "trovato",
+      "name": "Trovato",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Trevor"
+      ]
+    },
+    {
+      "id": "urup",
+      "name": "Urup",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Séracrawl",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Wulfric"
+      ]
+    },
+    {
+      "id": "valeriane",
+      "name": "Valériane",
+      "gender": "Femme",
+      "region": "Johto",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Fée"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Nymphali",
+      "job": "Championne d'Arène et styliste",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Valerie"
+      ]
+    },
+    {
+      "id": "violette",
+      "name": "Violette",
+      "gender": "Femme",
+      "region": "Kalos",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Insecte"
+      ],
+      "generation": 6,
+      "difficulty": "Facile",
+      "ace": "Prismillon",
+      "job": "Championne d'Arène et Photographe",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Viola"
+      ]
+    },
+    {
+      "id": "xanthin",
+      "name": "Xanthin",
+      "gender": "Homme",
+      "region": "Kalos",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Flare"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 6,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Scientifique de la Team Flare",
+      "firstGame": "Pokémon X et Y",
+      "aliases": [
+        "Xerosic"
+      ]
+    },
+    {
+      "id": "ali",
+      "name": "Ali",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Tristan"
+      ]
+    },
+    {
+      "id": "altheo",
+      "name": "Althéo",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Normal"
+      ],
+      "generation": 7,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Capitaine d'Épreuve",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Ilima"
+      ]
+    },
+    {
+      "id": "alyxia",
+      "name": "Alyxia",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Doyen"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Roche"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Lougaroc (forme nocturne)",
+      "job": "Doyenne",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Olivia"
+      ]
+    },
+    {
+      "id": "apocyne",
+      "name": "Apocyne",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Skull"
+      ],
+      "specialty": [
+        "Poison"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Malamandre",
+      "job": "Admin de la Team Skull",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Plumeria"
+      ]
+    },
+    {
+      "id": "barbara",
+      "name": "Barbara",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 7,
+      "difficulty": "Moyen",
+      "ace": "Sucreine",
+      "job": "Capitaine d'Épreuve",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Mallow"
+      ]
+    },
+    {
+      "id": "chase",
+      "name": "Chase",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Let's Go, Pikachu et Let's Go, Évoli"
+    },
+    {
+      "id": "chrys",
+      "name": "Chrys",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Capitaine d'Épreuve",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Sophocles"
+      ]
+    },
+    {
+      "id": "cym",
+      "name": "Cym",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Ultra-Commando"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Capitaine de l'Ultra-Commando",
+      "firstGame": "Pokémon Ultra-Soleil et Ultra-Lune",
+      "aliases": [
+        "Phyco"
+      ]
+    },
+    {
+      "id": "danh",
+      "name": "Danh",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Doyen"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 7,
+      "difficulty": "Moyen",
+      "ace": "Persian d'Alola",
+      "job": "Doyen",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Nanu"
+      ]
+    },
+    {
+      "id": "elaine",
+      "name": "Elaine",
+      "gender": "Femme",
+      "region": "Kanto",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Let's Go, Pikachu et Let's Go, Évoli"
+    },
+    {
+      "id": "elio",
+      "name": "Elio",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Soleil et Lune"
+    },
+    {
+      "id": "elsa-mina",
+      "name": "Elsa-Mina",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Fondation Æther",
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Présidente de la Fondation Æther",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Lusamine"
+      ]
+    },
+    {
+      "id": "gladio",
+      "name": "Gladio",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Rival",
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Fondation Æther",
+        "Ligue Pokémon",
+        "Team Skull"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Silvallié",
+      "job": "Homme de main de la Team Skull",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Gladion"
+      ]
+    },
+    {
+      "id": "guzma",
+      "name": "Guzma",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Ligue Pokémon",
+        "Team Skull"
+      ],
+      "specialty": [
+        "Insecte"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Sarmuraï",
+      "job": "Boss de la Team Skull",
+      "firstGame": "Pokémon Soleil et Lune"
+    },
+    {
+      "id": "kahili",
+      "name": "Kahili",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Vol"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Bazoucan",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Soleil et Lune"
+    },
+    {
+      "id": "kiawe",
+      "name": "Kiawe",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 7,
+      "difficulty": "Moyen",
+      "ace": "Ossatueur d'Alola",
+      "job": "Capitaine d'Épreuve",
+      "firstGame": "Pokémon Soleil et Lune"
+    },
+    {
+      "id": "lilie",
+      "name": "Lilie",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Fondation Æther"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Très facile",
+      "ace": "Cosmog (Nébu)",
+      "job": "Assistante",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Lillie"
+      ]
+    },
+    {
+      "id": "margie",
+      "name": "Margie",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Trépassable",
+      "job": "Capitaine d'Épreuve",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Acerola"
+      ]
+    },
+    {
+      "id": "mohn",
+      "name": "Mohn",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Fondation Æther"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Professeur (anciennement)",
+      "firstGame": "Pokémon Soleil et Lune"
+    },
+    {
+      "id": "molene",
+      "name": "Molène",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Triopikeur d'Alola",
+      "job": "Directeur de l'Observatoire",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Molayne"
+      ]
+    },
+    {
+      "id": "nephie",
+      "name": "Néphie",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 7,
+      "difficulty": "Moyen",
+      "ace": "Tarenbulle",
+      "job": "Capitaine d'Épreuve",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Lana"
+      ]
+    },
+    {
+      "id": "olea",
+      "name": "Oléa",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Capitaine"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Fée"
+      ],
+      "generation": 7,
+      "difficulty": "Moyen",
+      "ace": "Rubombelle",
+      "job": "Capitaine d'Épreuve et Artiste peintre",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Mina"
+      ]
+    },
+    {
+      "id": "paulie",
+      "name": "Paulie",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Doyen"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Sol"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Bourrinos",
+      "job": "Doyenne",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Hapu"
+      ]
+    },
+    {
+      "id": "pectorius",
+      "name": "Pectorius",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Doyen"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Crabominable",
+      "job": "Doyen",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Hala"
+      ]
+    },
+    {
+      "id": "professeur-euphorbe",
+      "name": "Professeur Euphorbe",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4",
+        "Professeur"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Lougaroc Forme Diurne",
+      "job": "Professeur Pokémon",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Professor Kukui"
+      ]
+    },
+    {
+      "id": "professeure-pimprenelle",
+      "name": "Professeure Pimprenelle",
+      "gender": "Femme",
+      "region": "Unys",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeur Pokémon",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Professor Burnett"
+      ]
+    },
+    {
+      "id": "rhody",
+      "name": "Rhody",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Ultra-Commando"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Membre de l'Ultra-Commando",
+      "firstGame": "Pokémon Ultra-Soleil et Ultra-Lune",
+      "aliases": [
+        "Dulse"
+      ]
+    },
+    {
+      "id": "saubohne",
+      "name": "Saubohne",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Fondation Æther",
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Hypnomade",
+      "job": "Directeur de la Fondation Æther",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Faba"
+      ]
+    },
+    {
+      "id": "selene",
+      "name": "Selene",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Soleil et Lune"
+    },
+    {
+      "id": "solie",
+      "name": "Solie",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Ultra-Commando"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Membre de l'Ultra-Commando",
+      "firstGame": "Pokémon Ultra-Soleil et Ultra-Lune",
+      "aliases": [
+        "Soliera"
+      ]
+    },
+    {
+      "id": "tili",
+      "name": "Tili",
+      "gender": "Homme",
+      "region": "Alola",
+      "role": [
+        "Rival",
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Hau"
+      ]
+    },
+    {
+      "id": "trace",
+      "name": "Trace",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Rival",
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Facile",
+      "ace": "Évoli / Pikachu",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Let's Go, Pikachu et Let's Go, Évoli"
+    },
+    {
+      "id": "vicky",
+      "name": "Vicky",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Fondation Æther"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Sous-Directrice de la Fondation Æther",
+      "firstGame": "Pokémon Soleil et Lune",
+      "aliases": [
+        "Wicke"
+      ]
+    },
+    {
+      "id": "zoe-alola",
+      "name": "Zoé (Alola)",
+      "gender": "Femme",
+      "region": "Alola",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Ultra-Commando"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 7,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Membre de l'Ultra-Commando",
+      "firstGame": "Pokémon Ultra-Soleil et Ultra-Lune",
+      "aliases": [
+        "Zossie"
+      ]
+    },
+    {
+      "id": "adamantin",
+      "name": "Adamantin",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Phyllali",
+      "job": "Chef du Clan Diamant",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Adaman"
+      ]
+    },
+    {
+      "id": "alben",
+      "name": "Alben",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Lucario",
+      "job": "Membre du Corps des Agriculteurs",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Rye"
+      ]
+    },
+    {
+      "id": "alistair",
+      "name": "Alistair",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Ectoplasma",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Allister"
+      ]
+    },
+    {
+      "id": "aurel",
+      "name": "Aurel",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Chercheur du Groupe Galaxie",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Rei"
+      ]
+    },
+    {
+      "id": "belila",
+      "name": "Bélila",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Cheffe du Corps de la Défense",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Zisu"
+      ]
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Moufflair",
+      "job": "Gardien",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Melli"
+      ]
+    },
+    {
+      "id": "chaz",
+      "name": "Chaz",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Roche"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Monthracite",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Gordie"
+      ]
+    },
+    {
+      "id": "cormier",
+      "name": "Cormier",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Ronflex",
+      "job": "Dirigeant du Groupe Galaxie",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Kamado"
+      ]
+    },
+    {
+      "id": "donna",
+      "name": "Donna",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Torgamord",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Nessa"
+      ]
+    },
+    {
+      "id": "faiza",
+      "name": "Faïza",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Mackogneur",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Bea"
+      ]
+    },
+    {
+      "id": "garana",
+      "name": "Garana",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Gardienne",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Palina"
+      ]
+    },
+    {
+      "id": "garance",
+      "name": "Garance",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant",
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Membre des Détroussœurs",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Clover"
+      ]
+    },
+    {
+      "id": "garrett",
+      "name": "Garrett",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Oniglali",
+      "job": "Gardien",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Gaeric"
+      ]
+    },
+    {
+      "id": "gloria",
+      "name": "Gloria",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse Pokémon",
+      "firstGame": "Pokémon Épée et Bouclier"
+    },
+    {
+      "id": "goh",
+      "name": "Goh",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Très facile",
+      "ace": "Pyrobut",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "graham",
+      "name": "Graham",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Gardien",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Iscan"
+      ]
+    },
+    {
+      "id": "hermance",
+      "name": "Hermance",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle",
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Membre des Détroussœurs",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Coin"
+      ]
+    },
+    {
+      "id": "hygia",
+      "name": "Hygia",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Cheffe du Corps des Soignants",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Pesselle"
+      ]
+    },
+    {
+      "id": "kabu",
+      "name": "Kabu",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Scolocendre",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier"
+    },
+    {
+      "id": "lagena",
+      "name": "Lagéna",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Gardienne",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Calaba"
+      ]
+    },
+    {
+      "id": "lardi",
+      "name": "Lardi",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Cuisinier, bras droit du Dirigeant du Groupe Galaxie",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Beni"
+      ]
+    },
+    {
+      "id": "liv",
+      "name": "Liv",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Macro Cosmos"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Miasmax",
+      "job": "Assistante de Shehroz",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Oleana"
+      ]
+    },
+    {
+      "id": "lona",
+      "name": "Lona",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Lokhlass",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Melony"
+      ]
+    },
+    {
+      "id": "lucia",
+      "name": "Lucia",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Héros",
+        "Rival"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Chercheuse du Groupe Galaxie",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Akari"
+      ]
+    },
+    {
+      "id": "marcia",
+      "name": "Marcia",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Gardienne",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Arezu"
+      ]
+    },
+    {
+      "id": "melie",
+      "name": "Mélie",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Cheffe du Corps des Bâtisseurs",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Sanqua"
+      ]
+    },
+    {
+      "id": "nabil",
+      "name": "Nabil",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Hop"
+      ]
+    },
+    {
+      "id": "nacchara",
+      "name": "Nacchara",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Givrali",
+      "job": "Cheffe du Clan Perle",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Irida"
+      ]
+    },
+    {
+      "id": "nectarin",
+      "name": "Nectarin",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Chef du Corps des Artisans",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Tao Hua"
+      ]
+    },
+    {
+      "id": "noham",
+      "name": "Noham",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Chef du Corps des Agriculteurs",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Colza"
+      ]
+    },
+    {
+      "id": "percy",
+      "name": "Percy",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Blancoton",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Milo"
+      ]
+    },
+    {
+      "id": "peterson",
+      "name": "Peterson",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Ixon",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Piers"
+      ]
+    },
+    {
+      "id": "professeur-lavande",
+      "name": "Professeur Lavande",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeur Pokémon",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Professor Laventon"
+      ]
+    },
+    {
+      "id": "professeure-magnolia",
+      "name": "Professeure Magnolia",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeure Pokémon",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Professor Magnolia"
+      ]
+    },
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Rival",
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Morpeko / Angoliath",
+      "job": "Dresseuse Pokémon",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Marnie"
+      ]
+    },
+    {
+      "id": "roy",
+      "name": "Roy",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Duralugon",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Raihan"
+      ]
+    },
+    {
+      "id": "ryza",
+      "name": "Ryza",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Goinfrex",
+      "job": "Gardienne",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Mai"
+      ]
+    },
+    {
+      "id": "sabi",
+      "name": "Sabi",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Diamant"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Gardienne",
+      "firstGame": "Légendes Pokémon : Arceus"
+    },
+    {
+      "id": "sally",
+      "name": "Sally",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Fée"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Charmilly",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Opal"
+      ]
+    },
+    {
+      "id": "saturnin",
+      "name": "Saturnin",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Avery"
+      ]
+    },
+    {
+      "id": "selena",
+      "name": "Selena",
+      "gender": "Femme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Groupe Galaxie"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Cheffe du Corps des Chercheurs",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Cyllene"
+      ]
+    },
+    {
+      "id": "shehroz",
+      "name": "Shehroz",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Boss de team"
+      ],
+      "affiliation": [
+        "Macro Cosmos"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Pachyradjah",
+      "job": "Président de la Ligue de Galar",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "sonya",
+      "name": "Sonya",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Moyen",
+      "ace": "Aucun en particulier",
+      "job": "Assistante de Magnolia",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Sonia"
+      ]
+    },
+    {
+      "id": "sophora",
+      "name": "Sophora",
+      "gender": "Femme",
+      "region": "Galar",
+      "role": [
+        "Rival"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Poison"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Klara"
+      ]
+    },
+    {
+      "id": "tarak",
+      "name": "Tarak",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Très facile",
+      "ace": "Dracaufeu",
+      "job": "Maître de la Ligue de Galar",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Leon"
+      ]
+    },
+    {
+      "id": "travis",
+      "name": "Travis",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Rival",
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy",
+        "Fée"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Sorcilence",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Épée et Bouclier",
+      "aliases": [
+        "Bede"
+      ]
+    },
+    {
+      "id": "victor",
+      "name": "Victor",
+      "gender": "Homme",
+      "region": "Galar",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Épée et Bouclier"
+    },
+    {
+      "id": "elian",
+      "name": "Élian",
+      "gender": "Homme",
+      "region": "Hisui",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Clan Perle"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 8,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Gardien",
+      "firstGame": "Légendes Pokémon : Arceus",
+      "aliases": [
+        "Lian"
+      ]
+    },
+    {
+      "id": "alisma",
+      "name": "Alisma",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Conseil 4",
+        "Maître"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Floréclat",
+      "job": "Présidente de la Ligue de Paldea",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Geeta"
+      ]
+    },
+    {
+      "id": "brome",
+      "name": "Brome",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Ténèbres"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Scalpereur",
+      "job": "Boss du Groupe Segin de la Team Star",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Giacomo"
+      ]
+    },
+    {
+      "id": "cayenn",
+      "name": "Cayenn",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Sol"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Terraiste",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Rika"
+      ]
+    },
+    {
+      "id": "clavel",
+      "name": "Clavel",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Personnage clé"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Proviseur de l'académie",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Clavell"
+      ]
+    },
+    {
+      "id": "colza",
+      "name": "Colza",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Plante"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Simularbre",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Brassius"
+      ]
+    },
+    {
+      "id": "erio",
+      "name": "Erio",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Poison"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Vrombotor",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Atticus"
+      ]
+    },
+    {
+      "id": "florian",
+      "name": "Florian",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet"
+    },
+    {
+      "id": "friede",
+      "name": "Friede",
+      "gender": "Homme",
+      "region": "Kanto",
+      "role": [
+        "Professeur",
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Moyen",
+      "ace": "Capitaine Pikachu",
+      "job": "Professeur Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "grusha",
+      "name": "Grusha",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Glace"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Altaria",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet"
+    },
+    {
+      "id": "hassa",
+      "name": "Hassa",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Dragon"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Glaivodo",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Hassel"
+      ]
+    },
+    {
+      "id": "juliana",
+      "name": "Juliana",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Héros"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet"
+    },
+    {
+      "id": "kassis",
+      "name": "Kassis",
+      "gender": "Homme",
+      "region": "Septentria",
+      "role": [
+        "Personnage clé"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Pomdorochi",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Kieran"
+      ]
+    },
+    {
+      "id": "kombu",
+      "name": "Kombu",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Eau"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Crabominable",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Kofu"
+      ]
+    },
+    {
+      "id": "laim",
+      "name": "Laïm",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Spectre"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Salarsen",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Ryme"
+      ]
+    },
+    {
+      "id": "liko",
+      "name": "Liko",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Personnage de l'anime"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Très facile",
+      "ace": "Poussacha",
+      "job": "Dresseuse Pokémon",
+      "firstGame": "Série animée"
+    },
+    {
+      "id": "mashynn",
+      "name": "Mashynn",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Électrik"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Iono"
+      ]
+    },
+    {
+      "id": "meloco",
+      "name": "Meloco",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Feu"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Carmadura",
+      "job": "Dresseuse Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Mela"
+      ]
+    },
+    {
+      "id": "menzi",
+      "name": "Menzi",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Personnage clé"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Très facile",
+      "ace": "Aucun en particulier",
+      "job": "Dresseuse de Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Nemona"
+      ]
+    },
+    {
+      "id": "neflie",
+      "name": "Nèflie",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Courrousinge",
+      "job": "Boss du Groupe Caph de la Team Star",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Eri"
+      ]
+    },
+    {
+      "id": "okuba",
+      "name": "Okuba",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène",
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Normal"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Étouraptor",
+      "job": "Champion d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Larry"
+      ]
+    },
+    {
+      "id": "ortiga",
+      "name": "Ortiga",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Fée"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Briochien",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Ortega"
+      ]
+    },
+    {
+      "id": "pania",
+      "name": "Pania",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Évolitions",
+      "job": "Dresseuse Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Penny"
+      ]
+    },
+    {
+      "id": "pepper",
+      "name": "Pepper",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Personnage clé"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Dogrino",
+      "job": "Dresseur Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Arven"
+      ]
+    },
+    {
+      "id": "popi",
+      "name": "Popi",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Conseil 4"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Acier"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Forgelina",
+      "job": "Membre du Conseil 4",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Poppy"
+      ]
+    },
+    {
+      "id": "professeur-turum",
+      "name": "Professeur Turum",
+      "gender": "Homme",
+      "region": "Paldea",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeur Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Professor Turo"
+      ]
+    },
+    {
+      "id": "professeure-olim",
+      "name": "Professeure Olim",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Professeur"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Professeure Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Professor Sada"
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Membre de team"
+      ],
+      "affiliation": [
+        "Team Star"
+      ],
+      "specialty": [
+        "Combat"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Aucun en particulier",
+      "job": "Sbire du Groupe Caph de la Team Star",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Carmen"
+      ]
+    },
+    {
+      "id": "roseille",
+      "name": "Roseille",
+      "gender": "Femme",
+      "region": "Septentria",
+      "role": [
+        "Personnage clé"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "specialty": [
+        "Aucun"
+      ],
+      "generation": 9,
+      "difficulty": "Difficile",
+      "ace": "Théffroyable",
+      "job": "Dresseuse Pokémon",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Carmine"
+      ]
+    },
+    {
+      "id": "tully",
+      "name": "Tully",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Psy"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Tulip"
+      ]
+    },
+    {
+      "id": "era",
+      "name": "Éra",
+      "gender": "Femme",
+      "region": "Paldea",
+      "role": [
+        "Champion d'Arène"
+      ],
+      "affiliation": [
+        "Ligue Pokémon"
+      ],
+      "specialty": [
+        "Insecte"
+      ],
+      "generation": 9,
+      "difficulty": "Facile",
+      "ace": "Aucun en particulier",
+      "job": "Championne d'Arène",
+      "firstGame": "Pokémon Écarlate et Violet",
+      "aliases": [
+        "Katy"
+      ]
+    }
+  ]
+}

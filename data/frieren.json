@@ -1,0 +1,1522 @@
+{
+  "id": "frieren",
+  "name": "Frieren",
+  "category": "anime",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "race": {
+      "header": "Race",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Humain, Elfe, Nain ou Démon."
+    },
+    "class": {
+      "header": "Classe",
+      "fonction": "Multivalue",
+      "description": "Mage, Guerrier, Prêtre, Héros, Moine, Noble… Orange si au moins une classe est commune avec la cible."
+    },
+    "mageRank": {
+      "header": "Rang de mage",
+      "fonction": "Classique",
+      "description": "Grand mage, Première, Deuxième ou Troisième classe (Association continentale de magie). « Aucun » pour les non-mages, les démons et les mages sans rang connu. Sans spoiler : les promotions de l'examen n'apparaissent qu'une fois l'épisode 28 coché."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Groupe du Héros, Groupe de Frieren, Association continentale de magie, Armée du Roi démon, candidats de l'Examen de 1ʳᵉ classe… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Saison 1": [
+          "Épisode 1",
+          "Épisode 2",
+          "Épisode 3",
+          "Épisode 4",
+          "Épisode 5",
+          "Épisode 6",
+          "Épisode 7",
+          "Épisode 8",
+          "Épisode 9",
+          "Épisode 10",
+          "Épisode 11",
+          "Épisode 12",
+          "Épisode 13",
+          "Épisode 14",
+          "Épisode 15",
+          "Épisode 16",
+          "Épisode 17",
+          "Épisode 18",
+          "Épisode 19",
+          "Épisode 20",
+          "Épisode 21",
+          "Épisode 22",
+          "Épisode 23",
+          "Épisode 24",
+          "Épisode 25",
+          "Épisode 26",
+          "Épisode 27",
+          "Épisode 28"
+        ],
+        "Saison 2": [
+          "Épisode 29",
+          "Épisode 30",
+          "Épisode 31",
+          "Épisode 32",
+          "Épisode 33",
+          "Épisode 34",
+          "Épisode 35",
+          "Épisode 36",
+          "Épisode 37",
+          "Épisode 38"
+        ]
+      },
+      "description": "Épisode de l'anime où le perso apparaît pour la 1ʳᵉ fois à l'écran (flashbacks compris). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu à la fin de la saison 2. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Titres et surnoms, utilisés pour la recherche."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "power": {
+      "header": "Pouvoir",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Sort ou capacité",
+        "icon": "FaMagic",
+        "order": 2
+      }
+    },
+    "arc": {
+      "header": "Arc",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Arc de sa 1ʳᵉ apparition",
+        "icon": "FaBookOpen",
+        "order": 3
+      },
+      "order": [
+        "Arc de la fin du voyage",
+        "Arc d'Aura la Guillotine",
+        "Arc du voyage vers Äußerst",
+        "Arc de l'examen de mage de 1ʳᵉ classe",
+        "Arc de la suite du voyage vers le Nord",
+        "Arc de Revolte le Divin",
+        "Arc du Pays doré"
+      ]
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "race": 1.0,
+    "class": 1.0,
+    "mageRank": 1.0,
+    "affiliation": 1.0,
+    "firstAppearance": 1.0,
+    "status": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.262,
+    "role": 1.0,
+    "power": 1.0,
+    "arc": 1.0
+  },
+  "characters": [
+    {
+      "id": "frieren",
+      "name": "Frieren",
+      "aliases": [
+        "Frieren la Pourfendeuse"
+      ],
+      "gender": "Femme",
+      "race": "Elfe",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Grand mage",
+      "affiliation": [
+        "Groupe du Héros",
+        "Groupe de Frieren",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Elfe millénaire qui part comprendre les humains après la mort de son ami",
+      "power": "Zoltraak, collectionne les sorts inutiles et cache son mana",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "mageRankTimeline": [
+        {
+          "value": "Troisième classe"
+        },
+        {
+          "value": "Première classe",
+          "from": "Épisode 28"
+        }
+      ],
+      "affiliation": [
+        "Groupe de Frieren",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Orpheline recueillie par un prêtre, devenue l'apprentie d'une elfe",
+      "power": "Zoltraak tiré à une vitesse et une précision redoutables",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "stark",
+      "name": "Stark",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Groupe de Frieren"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Jeune guerrier peureux, élève d'un nain, qui rejoint le groupe comme avant-garde",
+      "power": "Hache, Frappe éclair",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "himmel",
+      "name": "Himmel",
+      "aliases": [
+        "Himmel le Héros"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Héros"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Groupe du Héros"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "role": "Chef narcissique et généreux du groupe qui a vaincu le Roi démon",
+      "power": "Épée du Héros (une réplique), escrime hors norme",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "heiter",
+      "name": "Heiter",
+      "aliases": [
+        "Heiter le Prêtre"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Prêtre"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Groupe du Héros",
+        "Église"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 2"
+        }
+      ],
+      "difficulty": "Très facile",
+      "role": "Prêtre ivrogne devenu évêque qui confie une orpheline à une elfe",
+      "power": "Magie sacrée : soins, bénédictions et barrières",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "eisen",
+      "name": "Eisen",
+      "aliases": [
+        "Eisen le Guerrier"
+      ],
+      "gender": "Homme",
+      "race": "Nain",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Groupe du Héros"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Guerrier nain retiré qui envoie son élève rejoindre une elfe",
+      "power": "Hache, corps quasi indestructible",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "flamme",
+      "name": "Flamme",
+      "aliases": [
+        "Flamme la Légendaire"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Grand mage",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 4",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "role": "Grande mage de légende qui a recueilli une jeune elfe orpheline",
+      "power": "Fondatrice de la magie humaine, maîtresse de la dissimulation du mana",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "qual",
+      "name": "Qual",
+      "aliases": [
+        "Qual le Corrupteur"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 3",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "role": "Démon scellé depuis 80 ans près d'un village",
+      "power": "Créateur du Zoltraak, le sort qui tue les humains",
+      "arc": "Arc de la fin du voyage"
+    },
+    {
+      "id": "graf-granat",
+      "name": "Comte Granat",
+      "aliases": [
+        "Graf Granat"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Noble"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Domaine de Granat"
+      ],
+      "firstAppearance": "Épisode 7",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Seigneur d'une ville du Nord qui négocie la paix avec des émissaires démons",
+      "power": "Aucun",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "lugner",
+      "name": "Lügner",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 10"
+        }
+      ],
+      "difficulty": "Moyen",
+      "role": "Émissaire démon qui prétend venir signer la paix",
+      "power": "Magie du sang : Balterie, lames de sang",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "draht",
+      "name": "Draht",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 8"
+        }
+      ],
+      "difficulty": "Moyen",
+      "role": "Jeune émissaire démon qui tue un gardien pour attaquer une elfe",
+      "power": "Fils de mana tranchants",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "linie",
+      "name": "Linie",
+      "gender": "Femme",
+      "race": "Démon",
+      "class": [
+        "Mage",
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 9"
+        }
+      ],
+      "difficulty": "Moyen",
+      "role": "Émissaire démon qui affronte un jeune guerrier à la hache",
+      "power": "Erfassen : copie les techniques des guerriers du passé",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "aura",
+      "name": "Aura",
+      "aliases": [
+        "Aura la Guillotine"
+      ],
+      "gender": "Femme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon",
+        "Sept Sages de la destruction"
+      ],
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 10"
+        }
+      ],
+      "difficulty": "Facile",
+      "role": "Démon qui menace une ville du Nord avec son armée sans tête",
+      "power": "Balance de l'obéissance, contrôle les morts",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "aliases": [
+        "Basalt le Trône"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 10",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "role": "Général en armure qui a rasé le village natal d'une elfe",
+      "power": "Force colossale de général démon",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "kraft",
+      "name": "Kraft",
+      "gender": "Homme",
+      "race": "Elfe",
+      "class": [
+        "Moine",
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Elfe moine croisé dans le Nord, un guerrier oublié de tous",
+      "power": "Force physique de guerrier, foi en la Déesse",
+      "arc": "Arc d'Aura la Guillotine"
+    },
+    {
+      "id": "stoltz",
+      "name": "Stoltz",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Grand frère admiré d'un jeune guerrier, fierté de son village",
+      "power": "Épée, guerrier prodige",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "rivale",
+      "name": "Rivale",
+      "aliases": [
+        "Dieu de la guerre sanglant"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "role": "Démon qui a attaqué le village d'un jeune guerrier",
+      "power": "Puissance de grand démon guerrier",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "sein",
+      "name": "Sein",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Prêtre"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Groupe de Frieren",
+        "Église"
+      ],
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Prêtre d'un village qui fume, boit et joue, et regrette de ne pas être parti à l'aventure",
+      "power": "Magie sacrée, soins à distance sans incantation",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "frere-de-sein",
+      "name": "Frère de Sein",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Prêtre"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Église"
+      ],
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Prêtre de village qui a élevé son petit frère seul",
+      "power": "Magie sacrée",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "gorille",
+      "name": "Gorille",
+      "aliases": [
+        "Guerrier Gorille"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Ami d'enfance d'un prêtre, parti seul à l'aventure",
+      "power": "Force brute",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "orden",
+      "name": "Orden",
+      "aliases": [
+        "Seigneur Orden"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Noble",
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Maison Orden"
+      ],
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Seigneur d'une forteresse du Nord qui cache la mort de son fils aîné",
+      "power": "Escrime de chevalier",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "gabel",
+      "name": "Gabel",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Serviteur"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Maison Orden"
+      ],
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Majordome silencieux qui enseigne l'étiquette avant un bal",
+      "power": "Aucun",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "wirt",
+      "name": "Wirt",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Noble",
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Maison Orden"
+      ],
+      "firstAppearance": "Épisode 15",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "role": "Fils aîné d'une maison de chevaliers, mort au combat",
+      "power": "Escrime de chevalier",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "mut",
+      "name": "Mut",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Noble",
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Maison Orden"
+      ],
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Fils cadet d'une maison de chevaliers qui s'entraîne seul",
+      "power": "Épée",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "voll",
+      "name": "Voll",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Vieux nain qui protège un village depuis des siècles et joue au sénile",
+      "power": "Hache, force de nain",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "nagel",
+      "name": "Nagel",
+      "aliases": [
+        "Nagel le Forgeron"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Artisan"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Forgeron qui ignore la lettre qu'on lui apporte",
+      "power": "Aucun",
+      "arc": "Arc du voyage vers Äußerst"
+    },
+    {
+      "id": "serie",
+      "name": "Serie",
+      "gender": "Femme",
+      "race": "Elfe",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Grand mage",
+      "affiliation": [
+        "Association continentale de magie"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Elfe qui dirige l'association des mages depuis l'âge des mythes",
+      "power": "Maîtrise de presque tous les sorts existants",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "ubel",
+      "name": "Übel",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "mageRankTimeline": [
+        {
+          "value": "Troisième classe"
+        },
+        {
+          "value": "Première classe",
+          "from": "Épisode 28"
+        }
+      ],
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Candidate souriante et dangereuse, soupçonnée d'avoir tué un examinateur",
+      "power": "Reelseiden : tranche tout ce qu'elle s'imagine pouvoir couper",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "lernen",
+      "name": "Lernen",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "affiliation": [
+        "Association continentale de magie"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Vieux mage et premier disciple de l'elfe qui dirige l'association",
+      "power": "Magie de première classe, ancien mage de cour",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "genau",
+      "name": "Genau",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "affiliation": [
+        "Association continentale de magie"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Examinateur sévère de l'examen de mage de première classe",
+      "power": "Magie offensive de première classe",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "sense",
+      "name": "Sense",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "affiliation": [
+        "Association continentale de magie"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Examinatrice pacifiste aux longs cheveux du deuxième examen",
+      "power": "Magie défensive, ses cheveux sont une arme",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "falsch",
+      "name": "Falsch",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "affiliation": [
+        "Association continentale de magie"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Mage de première classe aux lunettes qui assiste à l'examen",
+      "power": "Magie de première classe",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "wirbel",
+      "name": "Wirbel",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "mageRankTimeline": [
+        {
+          "value": "Deuxième classe"
+        },
+        {
+          "value": "Première classe",
+          "from": "Épisode 28"
+        }
+      ],
+      "affiliation": [
+        "Corps magique du Nord",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Capitaine qui chasse les mages fugitifs et ne veut pas tuer ses adversaires",
+      "power": "Sort d'immobilisation",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "denken",
+      "name": "Denken",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "mageRankTimeline": [
+        {
+          "value": "Deuxième classe"
+        },
+        {
+          "value": "Première classe",
+          "from": "Épisode 28"
+        }
+      ],
+      "affiliation": [
+        "Mages impériaux",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Vieux mage de cour qui se bat jusqu'au bout pour revoir sa ville natale",
+      "power": "Magie de la tempête de vent et des flammes, se bat aux poings",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "dunste",
+      "name": "Dünste",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Candidat de l'examen, coéquipier de la mage fille d'éleveur de chiens",
+      "power": "Magie de combat",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "laufen",
+      "name": "Laufen",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Troisième classe",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidate rapide qui préfère fuir pour sauver sa vie",
+      "power": "Magie de vitesse, déplacements éclair",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "lange",
+      "name": "Länge",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Candidate du premier groupe aux côtés d'une mage qui aime les enfants",
+      "power": "Magie de combat",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "kanne",
+      "name": "Kanne",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Troisième classe",
+      "affiliation": [
+        "Académie de magie",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidate joyeuse et amie d'enfance d'une mage glaciale",
+      "power": "Magie de l'eau",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "lawine",
+      "name": "Lawine",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Troisième classe",
+      "affiliation": [
+        "Académie de magie",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidate sérieuse qui se dispute sans cesse avec son amie d'enfance",
+      "power": "Magie de la glace",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "land",
+      "name": "Land",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "mageRankTimeline": [
+        {
+          "value": "Deuxième classe"
+        },
+        {
+          "value": "Première classe",
+          "from": "Épisode 28"
+        }
+      ],
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidat taciturne qui ne fait confiance à personne",
+      "power": "Clones de lui-même",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "blei",
+      "name": "Blei",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Candidat chauve de l'examen de mage de première classe",
+      "power": "Magie de combat",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "edel",
+      "name": "Edel",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Deuxième classe",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Jeune candidate experte en manipulation mentale, qui abandonne face au danger",
+      "power": "Magie mentale : lit et manipule l'esprit",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "methode",
+      "name": "Methode",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "mageRankTimeline": [
+        {
+          "value": "Deuxième classe"
+        },
+        {
+          "value": "Première classe",
+          "from": "Épisode 28"
+        }
+      ],
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Candidate polyvalente qui adore les filles plus petites qu'elle",
+      "power": "Magie polyvalente : contention, détection, soins",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "ton",
+      "name": "Ton",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Candidat du premier groupe, avec la mage polyvalente",
+      "power": "Magie de combat",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "richter",
+      "name": "Richter",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Deuxième classe",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidat bourru, coéquipier d'un vieux mage de cour",
+      "power": "Magie de la terre",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "scharf",
+      "name": "Scharf",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Troisième classe",
+      "affiliation": [
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidat du groupe d'un capitaine du Nord",
+      "power": "Magie des pétales de fleurs tranchants",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "ehre",
+      "name": "Ehre",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Deuxième classe",
+      "affiliation": [
+        "Académie de magie",
+        "Examen de 1ʳᵉ classe"
+      ],
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Candidate de l'académie, coéquipière d'un capitaine du Nord",
+      "power": "Magie de la pierre",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "lecker",
+      "name": "Lecker",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Artisan"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 22",
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "role": "Chef cuisinier d'Äußerst à qui le groupe du Héros rend son couteau",
+      "power": "Cuisine de génie",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "burg",
+      "name": "Burg",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Première classe",
+      "affiliation": [
+        "Association continentale de magie"
+      ],
+      "firstAppearance": "Épisode 26",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Mage de première classe jamais blessé, ancien examinateur",
+      "power": "Manteau inébranlable, magie défensive",
+      "arc": "Arc de l'examen de mage de 1ʳᵉ classe"
+    },
+    {
+      "id": "heros-du-sud",
+      "name": "Héros du Sud",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Héros"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 30",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Le plus fort des humains, mort au combat avant l'époque de Himmel",
+      "power": "Vision de l'avenir",
+      "arc": "Arc de la suite du voyage vers le Nord"
+    },
+    {
+      "id": "macht",
+      "name": "Macht",
+      "aliases": [
+        "Macht du Pays doré"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon",
+        "Sept Sages de la destruction"
+      ],
+      "firstAppearance": "Épisode 37",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Démon qui a changé toute une ville en or",
+      "power": "Diagoldze : transforme tout en or",
+      "arc": "Arc du Pays doré"
+    },
+    {
+      "id": "graf-dach",
+      "name": "Comte Dach",
+      "aliases": [
+        "Graf Dach"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Noble"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Domaine de Dach"
+      ],
+      "firstAppearance": "Épisode 30",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Seigneur aux demandes déraisonnables qui veut récupérer l'épée de sa famille",
+      "power": "Aucun",
+      "arc": "Arc de la suite du voyage vers le Nord"
+    },
+    {
+      "id": "fass",
+      "name": "Fass",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": [
+        "Civil"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 33",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Nain qui cherche depuis deux siècles le meilleur alcool du monde",
+      "power": "Aucun",
+      "arc": "Arc de la suite du voyage vers le Nord"
+    },
+    {
+      "id": "milliarde",
+      "name": "Milliarde",
+      "gender": "Femme",
+      "race": "Elfe",
+      "class": [
+        "Civil"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 33",
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "role": "Elfe farceuse connue de Frieren, qui a gravé une inscription sur un alcool",
+      "power": "Aucun",
+      "arc": "Arc de la suite du voyage vers le Nord"
+    },
+    {
+      "id": "norm",
+      "name": "Norm",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Marchand"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Société Norm"
+      ],
+      "firstAppearance": "Épisode 33",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Président d'une compagnie qui oblige une elfe à travailler à la mine",
+      "power": "Aucun",
+      "arc": "Arc de la suite du voyage vers le Nord"
+    },
+    {
+      "id": "seigneur-norm",
+      "name": "Seigneur Norm",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": [
+        "Noble",
+        "Marchand"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Société Norm"
+      ],
+      "firstAppearance": "Épisode 33",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Aïeul d'une compagnie du Nord qui a prêté de l'argent au groupe du Héros",
+      "power": "Aucun",
+      "arc": "Arc de la suite du voyage vers le Nord"
+    },
+    {
+      "id": "hemmung",
+      "name": "Hemmung",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 36"
+        }
+      ],
+      "difficulty": "Difficile",
+      "role": "Démon au service de Revolte",
+      "power": "Nebeladora : brouillard de mana",
+      "arc": "Arc de Revolte le Divin"
+    },
+    {
+      "id": "jung",
+      "name": "Jung",
+      "gender": "Femme",
+      "race": "Démon",
+      "class": [
+        "Mage"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 36"
+        }
+      ],
+      "difficulty": "Difficile",
+      "role": "Jeune démon curieuse au service de Revolte",
+      "power": "Change d'apparence (se fait passer pour une humaine)",
+      "arc": "Arc de Revolte le Divin"
+    },
+    {
+      "id": "solide",
+      "name": "Solide",
+      "gender": "Femme",
+      "race": "Démon",
+      "class": [
+        "Mage",
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 36"
+        }
+      ],
+      "difficulty": "Difficile",
+      "role": "Démone aux yeux bandés au service de Revolte",
+      "power": "Medrozobalt : rafales de vent tranchantes",
+      "arc": "Arc de Revolte le Divin"
+    },
+    {
+      "id": "revolte",
+      "name": "Revolte",
+      "aliases": [
+        "Revolte le Divin"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "class": [
+        "Guerrier"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Armée du Roi démon"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 36"
+        }
+      ],
+      "difficulty": "Moyen",
+      "role": "Général démon aux quatre bras qui tend un piège à des mages",
+      "power": "Escrime à quatre épées",
+      "arc": "Arc de Revolte le Divin"
+    },
+    {
+      "id": "gehen",
+      "name": "Gehen",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": [
+        "Artisan"
+      ],
+      "mageRank": "Aucun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 38",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Nain qui construit seul un pont au-dessus d'un canyon depuis deux siècles",
+      "power": "Aucun",
+      "arc": "Arc du Pays doré"
+    }
+  ]
+}

@@ -1,0 +1,6259 @@
+{
+  "id": "star-wars",
+  "name": "Star Wars",
+  "category": "films-series",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme (programmation masculine/féminine pour les droïdes)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "description": "Humain, Droïde, Wookiee, Twi'lek, Togruta… (les clones sont Humains)."
+    },
+    "homeworld": {
+      "header": "Planète natale",
+      "fonction": "Classique",
+      "description": "Planète d'origine (Tatooine, Naboo, Coruscant…). « Inconnue » si l'œuvre ne le dit pas."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Camps et organisations (Ordre Jedi, Empire galactique, Alliance rebelle, Premier Ordre, Mandaloriens, Chasseurs de primes…). Orange si au moins une entrée est commune."
+    },
+    "force": {
+      "header": "Force",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Jedi, Sith, Côté obscur (Inquisiteurs, Chevaliers de Ren…), Sensible à la Force ou Non sensible. Sans spoiler : un changement de camp n'apparaît qu'une fois l'œuvre cochée."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu d'après ce qu'on voit à l'écran dans les œuvres incluses. Sans spoiler : un perso reste Vivant tant que l'œuvre de sa mort n'est pas cochée."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "Trilogie originale": [
+          "Épisode IV – Un nouvel espoir",
+          "Épisode V – L'Empire contre-attaque",
+          "Épisode VI – Le Retour du Jedi"
+        ],
+        "Prélogie": [
+          "Épisode I – La Menace fantôme",
+          "Épisode II – L'Attaque des clones",
+          "Épisode III – La Revanche des Sith"
+        ],
+        "Postlogie et films dérivés": [
+          "Épisode VII – Le Réveil de la Force",
+          "Rogue One",
+          "Épisode VIII – Les Derniers Jedi",
+          "Solo",
+          "Épisode IX – L'Ascension de Skywalker"
+        ],
+        "The Mandalorian S1": [
+          "The Mandalorian S1, ép. 1",
+          "The Mandalorian S1, ép. 2",
+          "The Mandalorian S1, ép. 3",
+          "The Mandalorian S1, ép. 4",
+          "The Mandalorian S1, ép. 5",
+          "The Mandalorian S1, ép. 6",
+          "The Mandalorian S1, ép. 7",
+          "The Mandalorian S1, ép. 8"
+        ],
+        "The Mandalorian S2": [
+          "The Mandalorian S2, ép. 1",
+          "The Mandalorian S2, ép. 2",
+          "The Mandalorian S2, ép. 3",
+          "The Mandalorian S2, ép. 4",
+          "The Mandalorian S2, ép. 5",
+          "The Mandalorian S2, ép. 6",
+          "The Mandalorian S2, ép. 7",
+          "The Mandalorian S2, ép. 8"
+        ],
+        "Le Livre de Boba Fett": [
+          "Le Livre de Boba Fett, ép. 1",
+          "Le Livre de Boba Fett, ép. 2",
+          "Le Livre de Boba Fett, ép. 3",
+          "Le Livre de Boba Fett, ép. 4",
+          "Le Livre de Boba Fett, ép. 5",
+          "Le Livre de Boba Fett, ép. 6",
+          "Le Livre de Boba Fett, ép. 7"
+        ],
+        "Obi-Wan Kenobi": [
+          "Obi-Wan Kenobi, ép. 1",
+          "Obi-Wan Kenobi, ép. 2",
+          "Obi-Wan Kenobi, ép. 3",
+          "Obi-Wan Kenobi, ép. 4",
+          "Obi-Wan Kenobi, ép. 5",
+          "Obi-Wan Kenobi, ép. 6"
+        ],
+        "Andor S1": [
+          "Andor S1, ép. 1",
+          "Andor S1, ép. 2",
+          "Andor S1, ép. 3",
+          "Andor S1, ép. 4",
+          "Andor S1, ép. 5",
+          "Andor S1, ép. 6",
+          "Andor S1, ép. 7",
+          "Andor S1, ép. 8",
+          "Andor S1, ép. 9",
+          "Andor S1, ép. 10",
+          "Andor S1, ép. 11",
+          "Andor S1, ép. 12"
+        ],
+        "The Mandalorian S3": [
+          "The Mandalorian S3, ép. 1",
+          "The Mandalorian S3, ép. 2",
+          "The Mandalorian S3, ép. 3",
+          "The Mandalorian S3, ép. 4",
+          "The Mandalorian S3, ép. 5",
+          "The Mandalorian S3, ép. 6",
+          "The Mandalorian S3, ép. 7",
+          "The Mandalorian S3, ép. 8"
+        ],
+        "Ahsoka": [
+          "Ahsoka, ép. 1",
+          "Ahsoka, ép. 2",
+          "Ahsoka, ép. 3",
+          "Ahsoka, ép. 4",
+          "Ahsoka, ép. 5",
+          "Ahsoka, ép. 6",
+          "Ahsoka, ép. 7",
+          "Ahsoka, ép. 8"
+        ],
+        "The Acolyte": [
+          "The Acolyte, ép. 1",
+          "The Acolyte, ép. 2",
+          "The Acolyte, ép. 3",
+          "The Acolyte, ép. 4",
+          "The Acolyte, ép. 5",
+          "The Acolyte, ép. 6",
+          "The Acolyte, ép. 7",
+          "The Acolyte, ép. 8"
+        ],
+        "Skeleton Crew": [
+          "Skeleton Crew, ép. 1",
+          "Skeleton Crew, ép. 2",
+          "Skeleton Crew, ép. 3",
+          "Skeleton Crew, ép. 4",
+          "Skeleton Crew, ép. 5",
+          "Skeleton Crew, ép. 6",
+          "Skeleton Crew, ép. 7",
+          "Skeleton Crew, ép. 8"
+        ],
+        "Andor S2": [
+          "Andor S2, ép. 1",
+          "Andor S2, ép. 2",
+          "Andor S2, ép. 3",
+          "Andor S2, ép. 4",
+          "Andor S2, ép. 5",
+          "Andor S2, ép. 6",
+          "Andor S2, ép. 7",
+          "Andor S2, ép. 8",
+          "Andor S2, ép. 9",
+          "Andor S2, ép. 10",
+          "Andor S2, ép. 11",
+          "Andor S2, ép. 12"
+        ]
+      },
+      "description": "Œuvre de la 1ʳᵉ apparition à l'écran, dans l'ordre de sortie (films 1977 → 2019, puis séries 2019 → 2025). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms VO, vrais noms, matricules et surnoms, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Occupation",
+        "icon": "FaBriefcase"
+      },
+      "description": "Occupation ou rôle du personnage."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Lien",
+        "icon": "FaLink"
+      },
+      "description": "Lien avec un autre personnage."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "species": 1.0,
+    "homeworld": 1.0,
+    "affiliation": 1.0,
+    "force": 1.0,
+    "status": 1.0,
+    "firstAppearance": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.638,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "dark-vador",
+      "name": "Dark Vador",
+      "aliases": [
+        "Anakin Skywalker",
+        "Vador",
+        "Darth Vader",
+        "Ani",
+        "Seigneur Vador"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique",
+        "Sith",
+        "Empire galactique"
+      ],
+      "force": "Jedi",
+      "forceTimeline": [
+        {
+          "value": "Sith"
+        },
+        {
+          "value": "Jedi",
+          "from": "Épisode VI – Le Retour du Jedi"
+        }
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VI – Le Retour du Jedi"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Seigneur Sith, ancien chevalier Jedi",
+      "hint2": "Père de Luke et Leia"
+    },
+    {
+      "id": "obi-wan-kenobi",
+      "name": "Obi-Wan Kenobi",
+      "aliases": [
+        "Ben Kenobi",
+        "Obi-Wan",
+        "Ben"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Stewjon",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Maître Jedi, ermite sur Tatooine",
+      "hint2": "Maître d'Anakin, puis mentor de Luke"
+    },
+    {
+      "id": "chewbacca",
+      "name": "Chewbacca",
+      "aliases": [
+        "Chewie"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Wookiee",
+      "homeworld": "Kashyyyk",
+      "affiliation": [
+        "Alliance rebelle",
+        "Résistance",
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Copilote du Faucon Millenium",
+      "hint2": "Fidèle compagnon de Han Solo"
+    },
+    {
+      "id": "c-3po",
+      "name": "C-3PO",
+      "aliases": [
+        "Z-6PO",
+        "Threepio",
+        "Goldenrod"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Alliance rebelle",
+        "Résistance",
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Droïde de protocole",
+      "hint2": "Construit par Anakin enfant"
+    },
+    {
+      "id": "r2-d2",
+      "name": "R2-D2",
+      "aliases": [
+        "D2-R2",
+        "Artoo",
+        "R2"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Alliance rebelle",
+        "Résistance",
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Droïde astromécano",
+      "hint2": "Compagnon d'Anakin puis de Luke"
+    },
+    {
+      "id": "luke-skywalker",
+      "name": "Luke Skywalker",
+      "aliases": [
+        "Luke",
+        "Commandant Skywalker"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Alliance rebelle",
+        "Ordre Jedi",
+        "Nouvelle République"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VIII – Les Derniers Jedi"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Chevalier Jedi, pilote rebelle",
+      "hint2": "Fils de Dark Vador"
+    },
+    {
+      "id": "leia-organa",
+      "name": "Leia Organa",
+      "aliases": [
+        "Leia",
+        "Princesse Leia",
+        "Générale Organa",
+        "Leia Skywalker",
+        "Leia Skywalker Organa Solo"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Alliance rebelle",
+        "Nouvelle République",
+        "Résistance"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Princesse, sénatrice puis générale",
+      "hint2": "Sœur jumelle de Luke"
+    },
+    {
+      "id": "han-solo",
+      "name": "Han Solo",
+      "aliases": [
+        "Han",
+        "Yan Solo"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Alliance rebelle",
+        "Résistance",
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VII – Le Réveil de la Force"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Contrebandier, capitaine du Faucon Millenium",
+      "hint2": "Père de Kylo Ren"
+    },
+    {
+      "id": "owen-lars",
+      "name": "Owen Lars",
+      "aliases": [
+        "Oncle Owen"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Fermier d'humidité",
+      "hint2": "Oncle de Luke"
+    },
+    {
+      "id": "beru-lars",
+      "name": "Beru Lars",
+      "aliases": [
+        "Tante Beru",
+        "Beru Whitesun",
+        "Beru Whitesun Lars"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Fermière d'humidité",
+      "hint2": "Tante de Luke"
+    },
+    {
+      "id": "grand-moff-tarkin",
+      "name": "Grand Moff Tarkin",
+      "aliases": [
+        "Tarkin",
+        "Wilhuff Tarkin"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Eriadu",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Grand Moff, commandant de l'Étoile de la Mort",
+      "hint2": "Fait détruire Alderaan sous les yeux de Leia"
+    },
+    {
+      "id": "greedo",
+      "name": "Greedo",
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Rodien",
+      "homeworld": "Rodia",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chasseur de primes",
+      "hint2": "Abattu par Han Solo à la cantina"
+    },
+    {
+      "id": "wedge-antilles",
+      "name": "Wedge Antilles",
+      "aliases": [
+        "Wedge"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Alliance rebelle",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Pilote de X-wing",
+      "hint2": "Survit aux deux Étoiles de la Mort"
+    },
+    {
+      "id": "capitaine-antilles",
+      "name": "Capitaine Antilles",
+      "aliases": [
+        "Raymus Antilles"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Capitaine du Tantive IV",
+      "hint2": "Étranglé par Dark Vador"
+    },
+    {
+      "id": "amiral-motti",
+      "name": "Amiral Motti",
+      "aliases": [
+        "Conan Antonio Motti",
+        "Motti"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Seswenna",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Amiral impérial",
+      "hint2": "Étranglé par Vador pour son manque de foi"
+    },
+    {
+      "id": "biggs-darklighter",
+      "name": "Biggs Darklighter",
+      "aliases": [
+        "Biggs"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Pilote de X-wing",
+      "hint2": "Ami d'enfance de Luke"
+    },
+    {
+      "id": "general-dodonna",
+      "name": "Général Dodonna",
+      "aliases": [
+        "Jan Dodonna"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Commenor",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Général rebelle",
+      "hint2": "Prépare l'attaque de l'Étoile de la Mort"
+    },
+    {
+      "id": "ponda-baba",
+      "name": "Ponda Baba",
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Aqualish",
+      "homeworld": "Ando",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Voyou",
+      "hint2": "Perd un bras à la cantina face à Obi-Wan"
+    },
+    {
+      "id": "docteur-evazan",
+      "name": "Docteur Evazan",
+      "aliases": [
+        "Cornelius Evazan",
+        "Evazan"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Alsakan",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chirurgien criminel",
+      "hint2": "Menace Luke à la cantina"
+    },
+    {
+      "id": "general-tagge",
+      "name": "Général Tagge",
+      "aliases": [
+        "Cassio Tagge",
+        "Tagge"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tepasi",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Général impérial",
+      "hint2": "Doute de l'Étoile de la Mort en réunion"
+    },
+    {
+      "id": "garven-dreis",
+      "name": "Garven Dreis",
+      "aliases": [
+        "Chef Rouge",
+        "Red Leader"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Virujansi",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Pilote, chef de l'escadron Rouge",
+      "hint2": "Mène l'attaque sur l'Étoile de la Mort"
+    },
+    {
+      "id": "jek-porkins",
+      "name": "Jek Porkins",
+      "aliases": [
+        "Porkins",
+        "Rouge Six",
+        "Jek Tono Porkins"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Bestine IV",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Pilote de X-wing",
+      "hint2": "Rouge Six, abattu pendant la bataille de Yavin"
+    },
+    {
+      "id": "r5-d4",
+      "name": "R5-D4",
+      "aliases": [
+        "Red"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Alliance rebelle",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Droïde astromécano",
+      "hint2": "Droïde au motivateur défaillant vendu par les Jawas"
+    },
+    {
+      "id": "colonel-yularen",
+      "name": "Colonel Yularen",
+      "aliases": [
+        "Wullf Yularen",
+        "Yularen"
+      ],
+      "firstAppearance": "Épisode IV – Un nouvel espoir",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Colonel du Bureau de sécurité impériale",
+      "hint2": "Assiste à la réunion de l'Étoile de la Mort"
+    },
+    {
+      "id": "palpatine",
+      "name": "Palpatine",
+      "aliases": [
+        "Dark Sidious",
+        "Sheev Palpatine",
+        "L'Empereur",
+        "Chancelier Palpatine",
+        "Darth Sidious"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Sith",
+        "République galactique",
+        "Empire galactique",
+        "Premier Ordre"
+      ],
+      "force": "Sith",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VI – Le Retour du Jedi"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Empereur galactique, Seigneur Sith",
+      "hint2": "Maître de Dark Vador, grand-père de Rey"
+    },
+    {
+      "id": "yoda",
+      "name": "Yoda",
+      "aliases": [
+        "Maître Yoda"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Espèce de Yoda",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VI – Le Retour du Jedi"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Grand Maître de l'Ordre Jedi",
+      "hint2": "Forme Luke sur Dagobah"
+    },
+    {
+      "id": "boba-fett",
+      "name": "Boba Fett",
+      "aliases": [
+        "Boba"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Cartel Hutt",
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Épisode VI – Le Retour du Jedi"
+        },
+        {
+          "value": "Vivant",
+          "from": "The Mandalorian S2, ép. 6"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Chasseur de primes, puis daïmio de Tatooine",
+      "hint2": "Clone non modifié de Jango Fett"
+    },
+    {
+      "id": "lando-calrissian",
+      "name": "Lando Calrissian",
+      "aliases": [
+        "Lando",
+        "Landonis Balthazar Calrissian"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Socorro",
+      "affiliation": [
+        "Alliance rebelle",
+        "Résistance",
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Joueur et contrebandier, administrateur de Cloud City",
+      "hint2": "Ancien propriétaire du Faucon Millenium"
+    },
+    {
+      "id": "lobot",
+      "name": "Lobot",
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Bespin",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Assistant de Lando à Cloud City",
+      "hint2": "Porte un implant cybernétique autour du crâne"
+    },
+    {
+      "id": "amiral-piett",
+      "name": "Amiral Piett",
+      "aliases": [
+        "Firmus Piett",
+        "Piett"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Axxila",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VI – Le Retour du Jedi"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Amiral de l'Exécuteur",
+      "hint2": "Remplace l'amiral Ozzel"
+    },
+    {
+      "id": "bossk",
+      "name": "Bossk",
+      "aliases": [
+        "Bossk'wassak'Cradossk"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Trandoshan",
+      "homeworld": "Trandosha",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chasseur de primes",
+      "hint2": "Engagé par Vador pour retrouver le Faucon"
+    },
+    {
+      "id": "ig-88",
+      "name": "IG-88",
+      "aliases": [
+        "IG-88B"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Droïde assassin chasseur de primes",
+      "hint2": "Engagé par Vador pour retrouver le Faucon"
+    },
+    {
+      "id": "amiral-ozzel",
+      "name": "Amiral Ozzel",
+      "aliases": [
+        "Kendal Ozzel",
+        "Ozzel"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Carida",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Amiral impérial",
+      "hint2": "Étranglé par Vador à distance"
+    },
+    {
+      "id": "general-veers",
+      "name": "Général Veers",
+      "aliases": [
+        "Maximilian Veers",
+        "Veers"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Denon",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Général impérial",
+      "hint2": "Mène l'assaut des AT-AT sur Hoth"
+    },
+    {
+      "id": "capitaine-needa",
+      "name": "Capitaine Needa",
+      "aliases": [
+        "Lorth Needa",
+        "Needa"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Capitaine impérial",
+      "hint2": "Présente ses excuses à Vador en personne"
+    },
+    {
+      "id": "dengar",
+      "name": "Dengar",
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chasseur de primes",
+      "hint2": "Engagé par Vador pour retrouver le Faucon"
+    },
+    {
+      "id": "general-rieekan",
+      "name": "Général Rieekan",
+      "aliases": [
+        "Carlist Rieekan"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Général rebelle",
+      "hint2": "Commande la base Écho sur Hoth"
+    },
+    {
+      "id": "4-lom",
+      "name": "4-LOM",
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Droïde chasseur de primes",
+      "hint2": "Associé de Zuckuss"
+    },
+    {
+      "id": "zuckuss",
+      "name": "Zuckuss",
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Gand",
+      "homeworld": "Gand",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chasseur de primes",
+      "hint2": "Associé de 4-LOM"
+    },
+    {
+      "id": "hobbie-klivian",
+      "name": "Hobbie Klivian",
+      "aliases": [
+        "Derek Klivian",
+        "Hobbie"
+      ],
+      "firstAppearance": "Épisode V – L'Empire contre-attaque",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Ralltiir",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pilote de snowspeeder",
+      "hint2": "Membre de l'escadron Rogue sur Hoth"
+    },
+    {
+      "id": "jabba-le-hutt",
+      "name": "Jabba le Hutt",
+      "aliases": [
+        "Jabba",
+        "Jabba Desilijic Tiure"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Hutt",
+      "homeworld": "Nal Hutta",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Seigneur du crime de Tatooine",
+      "hint2": "Étranglé par Leia avec sa chaîne"
+    },
+    {
+      "id": "amiral-ackbar",
+      "name": "Amiral Ackbar",
+      "aliases": [
+        "Ackbar",
+        "Gial Ackbar"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Mon Calamari",
+      "homeworld": "Mon Cala",
+      "affiliation": [
+        "Alliance rebelle",
+        "Nouvelle République",
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VIII – Les Derniers Jedi"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Amiral de la flotte rebelle",
+      "hint2": "« C'est un piège ! »"
+    },
+    {
+      "id": "mon-mothma",
+      "name": "Mon Mothma",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "République galactique",
+        "Empire galactique",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Sénatrice, puis cheffe de l'Alliance rebelle",
+      "hint2": "Finance la rébellion avec Luthen"
+    },
+    {
+      "id": "wicket",
+      "name": "Wicket",
+      "aliases": [
+        "Wicket W. Warrick",
+        "Wicket Wystri Warrick"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Ewok",
+      "homeworld": "Endor",
+      "affiliation": [
+        "Tribu ewok",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Éclaireur ewok",
+      "hint2": "Trouve Leia dans la forêt d'Endor"
+    },
+    {
+      "id": "bib-fortuna",
+      "name": "Bib Fortuna",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Twi'lek",
+      "homeworld": "Ryloth",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Le Livre de Boba Fett, ép. 1"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Majordome de Jabba, puis daïmio",
+      "hint2": "Abattu par Boba Fett"
+    },
+    {
+      "id": "salacious-b-crumb",
+      "name": "Salacious B. Crumb",
+      "aliases": [
+        "Salacious Crumb"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Kowakien",
+      "homeworld": "Kowak",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Bouffon de la cour de Jabba",
+      "hint2": "Singe-lézard qui ricane près de Jabba"
+    },
+    {
+      "id": "nien-nunb",
+      "name": "Nien Nunb",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Sullustéen",
+      "homeworld": "Sullust",
+      "affiliation": [
+        "Alliance rebelle",
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Copilote",
+      "hint2": "Copilote de Lando sur le Faucon à Endor"
+    },
+    {
+      "id": "max-rebo",
+      "name": "Max Rebo",
+      "aliases": [
+        "Maximilian Rebo"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Ortolan",
+      "homeworld": "Orto",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Claviériste",
+      "hint2": "Chef d'orchestre au palais de Jabba"
+    },
+    {
+      "id": "sy-snootles",
+      "name": "Sy Snootles",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Femme",
+      "species": "Pa'lowick",
+      "homeworld": "Lowick",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chanteuse",
+      "hint2": "Chanteuse du Max Rebo Band"
+    },
+    {
+      "id": "oola",
+      "name": "Oola",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Femme",
+      "species": "Twi'lek",
+      "homeworld": "Ryloth",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Danseuse",
+      "hint2": "Jetée au rancor par Jabba"
+    },
+    {
+      "id": "moff-jerjerrod",
+      "name": "Moff Jerjerrod",
+      "aliases": [
+        "Tiaan Jerjerrod",
+        "Jerjerrod"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tinnel IV",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Commandant de la seconde Étoile de la Mort",
+      "hint2": "Pressé par Vador de finir la station"
+    },
+    {
+      "id": "8d8",
+      "name": "8D8",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Cartel Hutt",
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Droïde fondeur et tortionnaire",
+      "hint2": "Torture les droïdes au palais de Jabba"
+    },
+    {
+      "id": "general-madine",
+      "name": "Général Madine",
+      "aliases": [
+        "Crix Madine"
+      ],
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Général rebelle",
+      "hint2": "Planifie la mission sur Endor"
+    },
+    {
+      "id": "malakili",
+      "name": "Malakili",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Dresseur du rancor",
+      "hint2": "Pleure la mort de son rancor"
+    },
+    {
+      "id": "ev-9d9",
+      "name": "EV-9D9",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Femme",
+      "species": "Droïde",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Cartel Hutt"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Superviseuse des droïdes de Jabba",
+      "hint2": "Assigne R2 et C-3PO à leurs postes"
+    },
+    {
+      "id": "logray",
+      "name": "Logray",
+      "firstAppearance": "Épisode VI – Le Retour du Jedi",
+      "gender": "Homme",
+      "species": "Ewok",
+      "homeworld": "Endor",
+      "affiliation": [
+        "Tribu ewok"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chaman ewok",
+      "hint2": "Veut faire rôtir Han et Luke"
+    },
+    {
+      "id": "padme-amidala",
+      "name": "Padmé Amidala",
+      "aliases": [
+        "Padmé",
+        "Reine Amidala",
+        "Padmé Naberrie",
+        "Sénatrice Amidala",
+        "Padmé Amidala Naberrie"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "République galactique",
+        "Royaume de Naboo"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Reine puis sénatrice de Naboo",
+      "hint2": "Épouse secrète d'Anakin, mère de Luke et Leia"
+    },
+    {
+      "id": "qui-gon-jinn",
+      "name": "Qui-Gon Jinn",
+      "aliases": [
+        "Qui-Gon"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Maître Jedi",
+      "hint2": "Maître d'Obi-Wan, découvre Anakin"
+    },
+    {
+      "id": "mace-windu",
+      "name": "Mace Windu",
+      "aliases": [
+        "Windu",
+        "Maître Windu"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Haruun Kal",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Affronte Palpatine dans son bureau"
+    },
+    {
+      "id": "dark-maul",
+      "name": "Dark Maul",
+      "aliases": [
+        "Maul",
+        "Darth Maul"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Zabrak",
+      "homeworld": "Dathomir",
+      "affiliation": [
+        "Sith",
+        "Aube écarlate"
+      ],
+      "force": "Sith",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Seigneur Sith, puis chef de l'Aube écarlate",
+      "hint2": "Apprenti de Dark Sidious, tue Qui-Gon"
+    },
+    {
+      "id": "jar-jar-binks",
+      "name": "Jar Jar Binks",
+      "aliases": [
+        "Jar Jar",
+        "Représentant Binks"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Gungan",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Gungans",
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Paria gungan devenu représentant au Sénat",
+      "hint2": "Sauvé par Qui-Gon"
+    },
+    {
+      "id": "watto",
+      "name": "Watto",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Toydarien",
+      "homeworld": "Toydaria",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ferrailleur à Mos Espa",
+      "hint2": "Propriétaire d'Anakin et Shmi"
+    },
+    {
+      "id": "sebulba",
+      "name": "Sebulba",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Dug",
+      "homeworld": "Malastare",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Pilote de module",
+      "hint2": "Rival d'Anakin à la course de Boonta"
+    },
+    {
+      "id": "nute-gunray",
+      "name": "Nute Gunray",
+      "aliases": [
+        "Vice-roi Gunray"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Neimoidien",
+      "homeworld": "Neimoidia",
+      "affiliation": [
+        "Fédération du commerce",
+        "Séparatistes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Vice-roi de la Fédération du commerce",
+      "hint2": "Envahit Naboo sur ordre de Sidious"
+    },
+    {
+      "id": "shmi-skywalker",
+      "name": "Shmi Skywalker",
+      "aliases": [
+        "Shmi",
+        "Shmi Lars",
+        "Shmi Skywalker Lars"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode II – L'Attaque des clones"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Esclave, puis fermière",
+      "hint2": "Mère d'Anakin"
+    },
+    {
+      "id": "boss-nass",
+      "name": "Boss Nass",
+      "aliases": [
+        "Rugor Nass"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Gungan",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Gungans"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chef des Gungans",
+      "hint2": "Bannit puis réhabilite Jar Jar"
+    },
+    {
+      "id": "capitaine-panaka",
+      "name": "Capitaine Panaka",
+      "aliases": [
+        "Quarsh Panaka",
+        "Panaka"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Royaume de Naboo",
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chef de la sécurité royale",
+      "hint2": "Protège la reine Amidala"
+    },
+    {
+      "id": "ki-adi-mundi",
+      "name": "Ki-Adi-Mundi",
+      "aliases": [
+        "Mundi"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Céréen",
+      "homeworld": "Cerea",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Abattu par ses clones sur Mygeeto"
+    },
+    {
+      "id": "plo-koon",
+      "name": "Plo Koon",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Kel Dor",
+      "homeworld": "Dorin",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Abattu en vol pendant l'Ordre 66"
+    },
+    {
+      "id": "mas-amedda",
+      "name": "Mas Amedda",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Chagrien",
+      "homeworld": "Champala",
+      "affiliation": [
+        "République galactique",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Vice-président du Sénat",
+      "hint2": "Fidèle de Palpatine"
+    },
+    {
+      "id": "rune-haako",
+      "name": "Rune Haako",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Neimoidien",
+      "homeworld": "Neimoidia",
+      "affiliation": [
+        "Fédération du commerce",
+        "Séparatistes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Conseiller juridique",
+      "hint2": "Bras droit de Nute Gunray"
+    },
+    {
+      "id": "sabe",
+      "name": "Sabé",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Royaume de Naboo"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Servante royale",
+      "hint2": "Doublure de la reine Amidala"
+    },
+    {
+      "id": "chancelier-valorum",
+      "name": "Chancelier Valorum",
+      "aliases": [
+        "Finis Valorum",
+        "Valorum"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chancelier suprême",
+      "hint2": "Renversé par une motion d'Amidala"
+    },
+    {
+      "id": "saesee-tiin",
+      "name": "Saesee Tiin",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Iktotchi",
+      "homeworld": "Iktotch",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Accompagne Windu pour arrêter Palpatine"
+    },
+    {
+      "id": "adi-gallia",
+      "name": "Adi Gallia",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Tholothien",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Cousine de Stass Allie"
+    },
+    {
+      "id": "depa-billaba",
+      "name": "Depa Billaba",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Chalacta",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Maîtresse de Kanan Jarrus"
+    },
+    {
+      "id": "yaddle",
+      "name": "Yaddle",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Espèce de Yoda",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "De la même espèce que Yoda"
+    },
+    {
+      "id": "gouverneur-bibble",
+      "name": "Gouverneur Bibble",
+      "aliases": [
+        "Sio Bibble"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Royaume de Naboo"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Gouverneur de Naboo",
+      "hint2": "Conseiller de la reine Amidala"
+    },
+    {
+      "id": "ric-olie",
+      "name": "Ric Olié",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Royaume de Naboo"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Pilote royal",
+      "hint2": "Pilote le vaisseau de la reine"
+    },
+    {
+      "id": "aurra-sing",
+      "name": "Aurra Sing",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Femme",
+      "species": "Palliduvan",
+      "homeworld": "Nar Shaddaa",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chasseuse de primes",
+      "hint2": "Spectatrice de la course de Boonta"
+    },
+    {
+      "id": "even-piell",
+      "name": "Even Piell",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Lannik",
+      "homeworld": "Lannik",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Jedi borgne au Conseil"
+    },
+    {
+      "id": "yarael-poof",
+      "name": "Yarael Poof",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Quermien",
+      "homeworld": "Quermia",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Jedi au très long cou"
+    },
+    {
+      "id": "eeth-koth",
+      "name": "Eeth Koth",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Zabrak",
+      "homeworld": "Iridonia",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Zabrak siégeant au Conseil"
+    },
+    {
+      "id": "oppo-rancisis",
+      "name": "Oppo Rancisis",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Thisspiasien",
+      "homeworld": "Thisspias",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Jedi au corps de serpent"
+    },
+    {
+      "id": "kitster",
+      "name": "Kitster",
+      "aliases": [
+        "Kitster Banai"
+      ],
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Esclave à Mos Espa",
+      "hint2": "Meilleur ami d'Anakin enfant"
+    },
+    {
+      "id": "ben-quadinaros",
+      "name": "Ben Quadinaros",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Toong",
+      "homeworld": "Tund",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pilote de module",
+      "hint2": "Ne parvient pas à démarrer à la Boonta"
+    },
+    {
+      "id": "orn-free-taa",
+      "name": "Orn Free Taa",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Twi'lek",
+      "homeworld": "Ryloth",
+      "affiliation": [
+        "République galactique",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Sénateur de Ryloth",
+      "hint2": "Sénateur corpulent proche de Palpatine"
+    },
+    {
+      "id": "passel-argente",
+      "name": "Passel Argente",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Koorivar",
+      "homeworld": "Kooriva",
+      "affiliation": [
+        "Séparatistes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Magistrat de l'Alliance corporative",
+      "hint2": "Membre du Conseil séparatiste"
+    },
+    {
+      "id": "onaconda-farr",
+      "name": "Onaconda Farr",
+      "firstAppearance": "Épisode I – La Menace fantôme",
+      "gender": "Homme",
+      "species": "Rodien",
+      "homeworld": "Rodia",
+      "affiliation": [
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Sénateur de Rodia",
+      "hint2": "Sénateur rodien du temps de Padmé"
+    },
+    {
+      "id": "comte-dooku",
+      "name": "Comte Dooku",
+      "aliases": [
+        "Dooku",
+        "Dark Tyranus",
+        "Darth Tyranus"
+      ],
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Serenno",
+      "affiliation": [
+        "Ordre Jedi",
+        "Sith",
+        "Séparatistes"
+      ],
+      "force": "Sith",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Chef des Séparatistes, Seigneur Sith",
+      "hint2": "Ancien maître de Qui-Gon"
+    },
+    {
+      "id": "jango-fett",
+      "name": "Jango Fett",
+      "aliases": [
+        "Jango"
+      ],
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Concord Dawn",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Mandaloriens"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Chasseur de primes",
+      "hint2": "Modèle génétique des clones, père de Boba"
+    },
+    {
+      "id": "bail-organa",
+      "name": "Bail Organa",
+      "aliases": [
+        "Bail Prestor Organa",
+        "Sénateur Organa"
+      ],
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "République galactique",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Sénateur d'Alderaan",
+      "hint2": "Père adoptif de Leia"
+    },
+    {
+      "id": "kit-fisto",
+      "name": "Kit Fisto",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Nautolan",
+      "homeworld": "Glee Anselm",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Accompagne Windu pour arrêter Palpatine"
+    },
+    {
+      "id": "aayla-secura",
+      "name": "Aayla Secura",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Twi'lek",
+      "homeworld": "Ryloth",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Chevalier Jedi",
+      "hint2": "Abattue par ses clones sur Felucia"
+    },
+    {
+      "id": "zam-wesell",
+      "name": "Zam Wesell",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Clawdite",
+      "homeworld": "Zolan",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Chasseuse de primes métamorphe",
+      "hint2": "Engagée par Jango Fett pour tuer Padmé"
+    },
+    {
+      "id": "dexter-jettster",
+      "name": "Dexter Jettster",
+      "aliases": [
+        "Dex"
+      ],
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Besalisk",
+      "homeworld": "Ojom",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Patron d'un diner sur Coruscant",
+      "hint2": "Vieil ami d'Obi-Wan"
+    },
+    {
+      "id": "poggle-le-bref",
+      "name": "Poggle le Bref",
+      "aliases": [
+        "Poggle",
+        "Poggle the Lesser"
+      ],
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Géonosien",
+      "homeworld": "Geonosis",
+      "affiliation": [
+        "Séparatistes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Archiduc de Geonosis",
+      "hint2": "Fabrique les droïdes séparatistes"
+    },
+    {
+      "id": "shaak-ti",
+      "name": "Shaak Ti",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Togruta",
+      "homeworld": "Shili",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Superviseuse des clones sur Kamino"
+    },
+    {
+      "id": "luminara-unduli",
+      "name": "Luminara Unduli",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Mirialan",
+      "homeworld": "Mirial",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi",
+      "hint2": "Maîtresse de Barriss Offee"
+    },
+    {
+      "id": "agen-kolar",
+      "name": "Agen Kolar",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Zabrak",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi",
+      "hint2": "Tué par Palpatine dans son bureau"
+    },
+    {
+      "id": "jocasta-nu",
+      "name": "Jocasta Nu",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Archiviste du Temple Jedi",
+      "hint2": "Renseigne Obi-Wan sur Kamino"
+    },
+    {
+      "id": "lama-su",
+      "name": "Lama Su",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Kaminien",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Premier ministre de Kamino",
+      "hint2": "Fait visiter l'usine de clones à Obi-Wan"
+    },
+    {
+      "id": "taun-we",
+      "name": "Taun We",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Kaminien",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Administratrice kaminienne",
+      "hint2": "Assistante de Lama Su"
+    },
+    {
+      "id": "wat-tambor",
+      "name": "Wat Tambor",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Skakoan",
+      "homeworld": "Skako",
+      "affiliation": [
+        "Séparatistes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Contremaître de la Techno Union",
+      "hint2": "Membre du Conseil séparatiste"
+    },
+    {
+      "id": "cliegg-lars",
+      "name": "Cliegg Lars",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fermier d'humidité",
+      "hint2": "Époux de Shmi, père d'Owen"
+    },
+    {
+      "id": "capitaine-typho",
+      "name": "Capitaine Typho",
+      "aliases": [
+        "Gregar Typho"
+      ],
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Royaume de Naboo"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chef de la sécurité de Padmé",
+      "hint2": "Neveu du capitaine Panaka"
+    },
+    {
+      "id": "barriss-offee",
+      "name": "Barriss Offee",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Mirialan",
+      "homeworld": "Mirial",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Padawan Jedi",
+      "hint2": "Apprentie de Luminara Unduli"
+    },
+    {
+      "id": "stass-allie",
+      "name": "Stass Allie",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Tholothien",
+      "homeworld": "Tholoth",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode III – La Revanche des Sith"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi",
+      "hint2": "Abattue à moto-jet sur Saleucami"
+    },
+    {
+      "id": "sly-moore",
+      "name": "Sly Moore",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Umbaran",
+      "homeworld": "Umbara",
+      "affiliation": [
+        "République galactique",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Assistante du chancelier",
+      "hint2": "Ombre silencieuse de Palpatine"
+    },
+    {
+      "id": "ruwee-naberrie",
+      "name": "Ruwee Naberrie",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Ancien enseignant",
+      "hint2": "Père de Padmé"
+    },
+    {
+      "id": "dorme",
+      "name": "Dormé",
+      "firstAppearance": "Épisode II – L'Attaque des clones",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Royaume de Naboo"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Servante de Padmé",
+      "hint2": "Veille sur Padmé à Coruscant"
+    },
+    {
+      "id": "general-grievous",
+      "name": "Général Grievous",
+      "aliases": [
+        "Grievous"
+      ],
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Kaleesh",
+      "homeworld": "Kalee",
+      "affiliation": [
+        "Séparatistes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Commandant suprême des droïdes séparatistes",
+      "hint2": "Collectionne les sabres des Jedi qu'il tue"
+    },
+    {
+      "id": "commandant-cody",
+      "name": "Commandant Cody",
+      "aliases": [
+        "Cody",
+        "CC-2224"
+      ],
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "République galactique",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Commandant clone",
+      "hint2": "Exécute l'Ordre 66 contre Obi-Wan"
+    },
+    {
+      "id": "breha-organa",
+      "name": "Breha Organa",
+      "aliases": [
+        "Reine Breha"
+      ],
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Reine d'Alderaan",
+      "hint2": "Mère adoptive de Leia"
+    },
+    {
+      "id": "commandant-gree",
+      "name": "Commandant Gree",
+      "aliases": [
+        "Gree",
+        "CC-1004",
+        "Gree (clone trooper)"
+      ],
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Commandant clone",
+      "hint2": "Tente de tuer Yoda sur Kashyyyk"
+    },
+    {
+      "id": "tarfful",
+      "name": "Tarfful",
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Wookiee",
+      "homeworld": "Kashyyyk",
+      "affiliation": [
+        "République galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chef wookiee",
+      "hint2": "Aide Yoda à fuir Kashyyyk"
+    },
+    {
+      "id": "coleman-kcaj",
+      "name": "Coleman Kcaj",
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Ongree",
+      "homeworld": "Skustell",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi du Haut Conseil",
+      "hint2": "Siège au Conseil pendant la Guerre des clones"
+    },
+    {
+      "id": "commandant-bacara",
+      "name": "Commandant Bacara",
+      "aliases": [
+        "Bacara",
+        "CC-1138"
+      ],
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "République galactique",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Commandant clone",
+      "hint2": "Exécute l'Ordre 66 contre Ki-Adi-Mundi"
+    },
+    {
+      "id": "tion-medon",
+      "name": "Tion Medon",
+      "firstAppearance": "Épisode III – La Revanche des Sith",
+      "gender": "Homme",
+      "species": "Pau'an",
+      "homeworld": "Utapau",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Administrateur de Pau City",
+      "hint2": "Indique à Obi-Wan où se cache Grievous"
+    },
+    {
+      "id": "rey",
+      "name": "Rey",
+      "aliases": [
+        "Rey Skywalker",
+        "Rey Palpatine"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Jakku",
+      "affiliation": [
+        "Résistance",
+        "Ordre Jedi"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Ferrailleuse devenue Jedi",
+      "hint2": "Petite-fille de Palpatine"
+    },
+    {
+      "id": "finn",
+      "name": "Finn",
+      "aliases": [
+        "FN-2187"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Premier Ordre",
+        "Résistance"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Stormtrooper déserteur",
+      "hint2": "Déserte le Premier Ordre sur Jakku"
+    },
+    {
+      "id": "poe-dameron",
+      "name": "Poe Dameron",
+      "aliases": [
+        "Poe"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Yavin 4",
+      "affiliation": [
+        "Résistance",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Meilleur pilote de la Résistance",
+      "hint2": "Propriétaire de BB-8"
+    },
+    {
+      "id": "kylo-ren",
+      "name": "Kylo Ren",
+      "aliases": [
+        "Ben Solo",
+        "Suprême Leader Kylo Ren"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "Premier Ordre",
+        "Chevaliers de Ren",
+        "Ordre Jedi"
+      ],
+      "force": "Jedi",
+      "forceTimeline": [
+        {
+          "value": "Côté obscur"
+        },
+        {
+          "value": "Jedi",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Chevalier de Ren, puis Suprême Leader",
+      "hint2": "Fils de Han et Leia"
+    },
+    {
+      "id": "bb-8",
+      "name": "BB-8",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Hosnian Prime",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Droïde astromécano sphérique",
+      "hint2": "Droïde de Poe Dameron"
+    },
+    {
+      "id": "snoke",
+      "name": "Snoke",
+      "aliases": [
+        "Suprême Leader Snoke"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Strandcast",
+      "homeworld": "Exegol",
+      "affiliation": [
+        "Premier Ordre",
+        "Sith"
+      ],
+      "force": "Côté obscur",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VIII – Les Derniers Jedi"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Suprême Leader du Premier Ordre",
+      "hint2": "Maître de Kylo Ren, créé par Palpatine"
+    },
+    {
+      "id": "general-hux",
+      "name": "Général Hux",
+      "aliases": [
+        "Armitage Hux",
+        "Hux"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Arkanis",
+      "affiliation": [
+        "Premier Ordre"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Général du Premier Ordre",
+      "hint2": "Rival de Kylo Ren, espion pour la Résistance"
+    },
+    {
+      "id": "capitaine-phasma",
+      "name": "Capitaine Phasma",
+      "aliases": [
+        "Phasma"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Parnassos",
+      "affiliation": [
+        "Premier Ordre"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode VIII – Les Derniers Jedi"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Capitaine des stormtroopers",
+      "hint2": "Ancienne supérieure de Finn"
+    },
+    {
+      "id": "maz-kanata",
+      "name": "Maz Kanata",
+      "aliases": [
+        "Maz"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Espèce de Maz",
+      "homeworld": "Takodana",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Pirate, tenancière d'un château",
+      "hint2": "Garde le sabre de Luke"
+    },
+    {
+      "id": "unkar-plutt",
+      "name": "Unkar Plutt",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Crolute",
+      "homeworld": "Jakku",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ferrailleur à Jakku",
+      "hint2": "Exploite Rey en échange de portions"
+    },
+    {
+      "id": "lor-san-tekka",
+      "name": "Lor San Tekka",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Église de la Force"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Explorateur, croyant de la Force",
+      "hint2": "Remet à Poe un fragment de carte vers Luke"
+    },
+    {
+      "id": "kaydel-ko-connix",
+      "name": "Kaydel Ko Connix",
+      "aliases": [
+        "Connix"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Dulathia",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Officière de la Résistance",
+      "hint2": "Bras droit de Leia en salle de commandement"
+    },
+    {
+      "id": "snap-wexley",
+      "name": "Snap Wexley",
+      "aliases": [
+        "Temmin Wexley",
+        "Snap"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Akiva",
+      "affiliation": [
+        "Résistance",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Pilote de X-wing",
+      "hint2": "Pilote et éclaireur de la Résistance"
+    },
+    {
+      "id": "tasu-leech",
+      "name": "Tasu Leech",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Nar Kanji",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chef du Kanjiklub",
+      "hint2": "Réclame une dette à Han Solo"
+    },
+    {
+      "id": "jessika-pava",
+      "name": "Jessika Pava",
+      "aliases": [
+        "Jess"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Dandoran",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pilote de X-wing",
+      "hint2": "Coéquipière de Poe dans l'escadron Noir"
+    },
+    {
+      "id": "bazine-netal",
+      "name": "Bazine Netal",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Chaaktil",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Espionne",
+      "hint2": "Avertit le Premier Ordre depuis le château de Maz"
+    },
+    {
+      "id": "sidon-ithano",
+      "name": "Sidon Ithano",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Delphidien",
+      "homeworld": "Delphidian Cluster",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Capitaine pirate",
+      "hint2": "Pirate au casque rouge"
+    },
+    {
+      "id": "docteur-kalonia",
+      "name": "Docteur Kalonia",
+      "aliases": [
+        "Harter Kalonia"
+      ],
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Médecin de la Résistance",
+      "hint2": "Soigne Chewbacca blessé"
+    },
+    {
+      "id": "vicrul",
+      "name": "Vicrul",
+      "firstAppearance": "Épisode VII – Le Réveil de la Force",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chevaliers de Ren"
+      ],
+      "force": "Côté obscur",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode IX – L'Ascension de Skywalker"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Chevalier de Ren",
+      "hint2": "Membre des Chevaliers de Ren"
+    },
+    {
+      "id": "jyn-erso",
+      "name": "Jyn Erso",
+      "aliases": [
+        "Jyn",
+        "Liana Hallik"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Vallt",
+      "affiliation": [
+        "Alliance rebelle",
+        "Partisans"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Rebelle, ancienne délinquante",
+      "hint2": "Fille de Galen Erso"
+    },
+    {
+      "id": "cassian-andor",
+      "name": "Cassian Andor",
+      "aliases": [
+        "Cassian",
+        "Cassian Jeron Andor",
+        "Kassa",
+        "Keef Girgo",
+        "Clem"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Kenari",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Espion rebelle",
+      "hint2": "Recruté par Luthen Rael"
+    },
+    {
+      "id": "k-2so",
+      "name": "K-2SO",
+      "aliases": [
+        "Kay",
+        "Kaytoo"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Vulpter",
+      "affiliation": [
+        "Alliance rebelle",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Droïde de sécurité reprogrammé",
+      "hint2": "Droïde impérial reprogrammé par Cassian"
+    },
+    {
+      "id": "chirrut-imwe",
+      "name": "Chirrut Îmwe",
+      "aliases": [
+        "Chirrut"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Jedha",
+      "affiliation": [
+        "Gardiens des Whills",
+        "Alliance rebelle"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Gardien des Whills aveugle",
+      "hint2": "Inséparable de Baze Malbus"
+    },
+    {
+      "id": "baze-malbus",
+      "name": "Baze Malbus",
+      "aliases": [
+        "Baze"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Jedha",
+      "affiliation": [
+        "Gardiens des Whills",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Ancien gardien des Whills, mercenaire",
+      "hint2": "Inséparable de Chirrut Îmwe"
+    },
+    {
+      "id": "directeur-krennic",
+      "name": "Directeur Krennic",
+      "aliases": [
+        "Orson Krennic",
+        "Krennic",
+        "Orson Callan Krennic"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Lexrul",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Directeur des armes avancées",
+      "hint2": "Supervise la construction de l'Étoile de la Mort"
+    },
+    {
+      "id": "saw-gerrera",
+      "name": "Saw Gerrera",
+      "aliases": [
+        "Saw"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Onderon",
+      "affiliation": [
+        "Partisans"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chef de guerre extrémiste",
+      "hint2": "Élève Jyn Erso après la mort de sa mère"
+    },
+    {
+      "id": "bodhi-rook",
+      "name": "Bodhi Rook",
+      "aliases": [
+        "Bodhi"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Jedha",
+      "affiliation": [
+        "Empire galactique",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Pilote de cargo impérial déserteur",
+      "hint2": "Porte le message de Galen Erso"
+    },
+    {
+      "id": "galen-erso",
+      "name": "Galen Erso",
+      "aliases": [
+        "Galen",
+        "Galen Walton Erso"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Grange",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Scientifique",
+      "hint2": "Père de Jyn, conçoit l'Étoile de la Mort"
+    },
+    {
+      "id": "chopper",
+      "name": "Chopper",
+      "aliases": [
+        "C1-10P"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Lasan",
+      "affiliation": [
+        "Spectres",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Droïde astromécano grincheux",
+      "hint2": "Droïde de Hera Syndulla"
+    },
+    {
+      "id": "lyra-erso",
+      "name": "Lyra Erso",
+      "aliases": [
+        "Lyra"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Aria Prime",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Exploratrice",
+      "hint2": "Mère de Jyn"
+    },
+    {
+      "id": "sergent-melshi",
+      "name": "Sergent Melshi",
+      "aliases": [
+        "Ruescott Melshi",
+        "Melshi"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Sergent rebelle",
+      "hint2": "Évadé de Narkina 5 avec Cassian"
+    },
+    {
+      "id": "amiral-raddus",
+      "name": "Amiral Raddus",
+      "aliases": [
+        "Raddus"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Mon Calamari",
+      "homeworld": "Mon Cala",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Amiral rebelle",
+      "hint2": "Commande la flotte rebelle à Scarif"
+    },
+    {
+      "id": "general-draven",
+      "name": "Général Draven",
+      "aliases": [
+        "Davits Draven",
+        "Draven"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Pendarr III",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chef du renseignement rebelle",
+      "hint2": "Ordonne à Cassian de tuer Galen Erso"
+    },
+    {
+      "id": "edrio-deux-tubes",
+      "name": "Edrio Deux-Tubes",
+      "aliases": [
+        "Edrio",
+        "Deux-Tubes"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Tognath",
+      "homeworld": "Yar Togna",
+      "affiliation": [
+        "Partisans"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Partisan",
+      "hint2": "Frère de Benthic"
+    },
+    {
+      "id": "benthic-deux-tubes",
+      "name": "Benthic Deux-Tubes",
+      "aliases": [
+        "Benthic",
+        "Deux-Tubes"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Tognath",
+      "homeworld": "Yar Togna",
+      "affiliation": [
+        "Partisans",
+        "Cavaliers des nuages"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Partisan",
+      "hint2": "Frère d'Edrio"
+    },
+    {
+      "id": "moroff",
+      "name": "Moroff",
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Gigoran",
+      "homeworld": "Gigor",
+      "affiliation": [
+        "Partisans"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mercenaire partisan",
+      "hint2": "Garde de Saw Gerrera"
+    },
+    {
+      "id": "pao",
+      "name": "Pao",
+      "aliases": [
+        "Paodok'Draba'Takat"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Drabatan",
+      "homeworld": "Pipada",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Commando rebelle",
+      "hint2": "Membre de l'équipe Rogue One"
+    },
+    {
+      "id": "general-merrick",
+      "name": "Général Merrick",
+      "aliases": [
+        "Antoc Merrick"
+      ],
+      "firstAppearance": "Rogue One",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Virujansi",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Chef de l'escadron Bleu",
+      "hint2": "Mène les X-wings au-dessus de Scarif"
+    },
+    {
+      "id": "rose-tico",
+      "name": "Rose Tico",
+      "aliases": [
+        "Rose"
+      ],
+      "firstAppearance": "Épisode VIII – Les Derniers Jedi",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Hays Minor",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mécanicienne de la Résistance",
+      "hint2": "Sœur de Paige Tico"
+    },
+    {
+      "id": "vice-amirale-holdo",
+      "name": "Vice-amirale Holdo",
+      "aliases": [
+        "Amilyn Holdo",
+        "Holdo"
+      ],
+      "firstAppearance": "Épisode VIII – Les Derniers Jedi",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Gatalenta",
+      "affiliation": [
+        "Résistance",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Vice-amirale de la Résistance",
+      "hint2": "Sacrifie le Raddus en hyperespace"
+    },
+    {
+      "id": "dj",
+      "name": "DJ",
+      "firstAppearance": "Épisode VIII – Les Derniers Jedi",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Pirate informatique",
+      "hint2": "Trahit Finn et Rose à Canto Bight"
+    },
+    {
+      "id": "paige-tico",
+      "name": "Paige Tico",
+      "firstAppearance": "Épisode VIII – Les Derniers Jedi",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Hays Minor",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Mitrailleuse de bombardier",
+      "hint2": "Sœur de Rose Tico"
+    },
+    {
+      "id": "bb-9e",
+      "name": "BB-9E",
+      "firstAppearance": "Épisode VIII – Les Derniers Jedi",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Premier Ordre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Droïde astromécano",
+      "hint2": "Version noire de BB-8 au service du Premier Ordre"
+    },
+    {
+      "id": "tallissan-lintra",
+      "name": "Tallissan Lintra",
+      "aliases": [
+        "Tallie"
+      ],
+      "firstAppearance": "Épisode VIII – Les Derniers Jedi",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Pippip 3",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Pilote d'A-wing",
+      "hint2": "Cheffe de l'escadron Bleu"
+    },
+    {
+      "id": "tobias-beckett",
+      "name": "Tobias Beckett",
+      "aliases": [
+        "Beckett"
+      ],
+      "firstAppearance": "Solo",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Glee Anselm",
+      "affiliation": [
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Voleur et contrebandier",
+      "hint2": "Mentor du jeune Han Solo"
+    },
+    {
+      "id": "qi-ra",
+      "name": "Qi'ra",
+      "firstAppearance": "Solo",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Lieutenante de l'Aube écarlate",
+      "hint2": "Amour de jeunesse de Han"
+    },
+    {
+      "id": "l3-37",
+      "name": "L3-37",
+      "aliases": [
+        "Elthree"
+      ],
+      "firstAppearance": "Solo",
+      "gender": "Femme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Droïde copilote militante",
+      "hint2": "Copilote de Lando"
+    },
+    {
+      "id": "dryden-vos",
+      "name": "Dryden Vos",
+      "aliases": [
+        "Vos"
+      ],
+      "firstAppearance": "Solo",
+      "gender": "Homme",
+      "species": "Quasi-humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Chef de l'Aube écarlate",
+      "hint2": "Patron de Qi'ra et Beckett"
+    },
+    {
+      "id": "enfys-nest",
+      "name": "Enfys Nest",
+      "firstAppearance": "Solo",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Cavaliers des nuages"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cheffe des Cavaliers des nuages",
+      "hint2": "Pirate masquée qui traque Beckett"
+    },
+    {
+      "id": "val",
+      "name": "Val",
+      "firstAppearance": "Solo",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Solarine",
+      "affiliation": [
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Voleuse",
+      "hint2": "Compagne de Beckett"
+    },
+    {
+      "id": "rio-durant",
+      "name": "Rio Durant",
+      "firstAppearance": "Solo",
+      "gender": "Homme",
+      "species": "Ardennien",
+      "homeworld": "Ardennia",
+      "affiliation": [
+        "Aube écarlate"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Pilote",
+      "hint2": "Pilote à quatre bras de la bande de Beckett"
+    },
+    {
+      "id": "lady-proxima",
+      "name": "Lady Proxima",
+      "aliases": [
+        "Proxima"
+      ],
+      "firstAppearance": "Solo",
+      "gender": "Femme",
+      "species": "Grindalid",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Vers blancs"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Cheffe de gang",
+      "hint2": "Exploite les orphelins de Corellia comme Han"
+    },
+    {
+      "id": "jannah",
+      "name": "Jannah",
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Kef Bir",
+      "affiliation": [
+        "Résistance",
+        "Premier Ordre"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ancienne stormtrooper, cavalière",
+      "hint2": "Cheffe de la Compagnie 77"
+    },
+    {
+      "id": "zorii-bliss",
+      "name": "Zorii Bliss",
+      "aliases": [
+        "Zorii"
+      ],
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Kijimi",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Contrebandière d'épice",
+      "hint2": "Ancienne complice de Poe"
+    },
+    {
+      "id": "babu-frik",
+      "name": "Babu Frik",
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Homme",
+      "species": "Anzellan",
+      "homeworld": "Kijimi",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mécanicien de droïdes",
+      "hint2": "Lit la mémoire de C-3PO"
+    },
+    {
+      "id": "d-o",
+      "name": "D-O",
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Petit droïde à roue",
+      "hint2": "Trouvé dans le vaisseau d'Ochi"
+    },
+    {
+      "id": "general-pryde",
+      "name": "Général Pryde",
+      "aliases": [
+        "Enric Pryde",
+        "Pryde"
+      ],
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Alsakan",
+      "affiliation": [
+        "Premier Ordre",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Allégeant général du Premier Ordre",
+      "hint2": "Ancien officier de l'Empire"
+    },
+    {
+      "id": "ochi",
+      "name": "Ochi",
+      "aliases": [
+        "Ochi de Bestoon"
+      ],
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Homme",
+      "species": "Bestoonien",
+      "homeworld": "Bestoon",
+      "affiliation": [
+        "Sith",
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Assassin",
+      "hint2": "Chargé par Palpatine de ramener Rey enfant"
+    },
+    {
+      "id": "beaumont-kin",
+      "name": "Beaumont Kin",
+      "firstAppearance": "Épisode IX – L'Ascension de Skywalker",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Lerct",
+      "affiliation": [
+        "Résistance"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Historien de la Résistance",
+      "hint2": "Explique la piste du Sith wayfinder"
+    },
+    {
+      "id": "din-djarin",
+      "name": "Din Djarin",
+      "aliases": [
+        "Mando",
+        "Le Mandalorien",
+        "Djarin"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Aq Vetina",
+      "affiliation": [
+        "Mandaloriens",
+        "Chasseurs de primes",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Chasseur de primes mandalorien",
+      "hint2": "Père adoptif de Grogu"
+    },
+    {
+      "id": "grogu",
+      "name": "Grogu",
+      "aliases": [
+        "Bébé Yoda",
+        "L'Enfant",
+        "Din Grogu"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Espèce de Yoda",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Mandaloriens",
+        "Ordre Jedi"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Enfant sensible à la Force",
+      "hint2": "Fils adoptif de Din Djarin"
+    },
+    {
+      "id": "greef-karga",
+      "name": "Greef Karga",
+      "aliases": [
+        "Karga"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chef de la guilde, puis magistrat",
+      "hint2": "Recrute Din Djarin sur Nevarro"
+    },
+    {
+      "id": "kuiil",
+      "name": "Kuiil",
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Ugnaught",
+      "homeworld": "Arvala-7",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Mandalorian S1, ép. 7"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Fermier d'humidité",
+      "hint2": "« J'ai dit ! »"
+    },
+    {
+      "id": "ig-11",
+      "name": "IG-11",
+      "aliases": [
+        "IG-12"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Mandalorian S1, ép. 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Droïde chasseur de primes reprogrammé",
+      "hint2": "Reprogrammé par Kuiil pour protéger Grogu"
+    },
+    {
+      "id": "l-armuriere",
+      "name": "L'Armurière",
+      "aliases": [
+        "Armurière",
+        "The Armorer"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Mandaloriens"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Forgeronne et cheffe de la tribu",
+      "hint2": "Guide spirituel de Din Djarin"
+    },
+    {
+      "id": "le-client",
+      "name": "Le Client",
+      "aliases": [
+        "Client",
+        "The Client"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Mandalorian S1, ép. 7"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Agent impérial",
+      "hint2": "Commande l'enlèvement de Grogu"
+    },
+    {
+      "id": "docteur-pershing",
+      "name": "Docteur Pershing",
+      "aliases": [
+        "Penn Pershing",
+        "Pershing"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Vestiges impériaux",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Scientifique cloneur",
+      "hint2": "Mène des expériences sur Grogu"
+    },
+    {
+      "id": "le-mythrol",
+      "name": "Le Mythrol",
+      "aliases": [
+        "Mythrol",
+        "The Fledgling Mythrol"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 1",
+      "gender": "Homme",
+      "species": "Mythrol",
+      "homeworld": "Nevarro",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fugitif, puis comptable",
+      "hint2": "Première prime capturée par Mando"
+    },
+    {
+      "id": "paz-vizsla",
+      "name": "Paz Vizsla",
+      "aliases": [
+        "Vizsla"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Mandalore",
+      "affiliation": [
+        "Mandaloriens"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Mandalorian S3, ép. 7"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Guerrier mandalorien",
+      "hint2": "Descendant de Tarre Vizsla"
+    },
+    {
+      "id": "cara-dune",
+      "name": "Cara Dune",
+      "aliases": [
+        "Carasynthia Dune"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Alliance rebelle",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ancienne rebelle devenue marshal",
+      "hint2": "Combat aux côtés de Mando sur Sorgan"
+    },
+    {
+      "id": "fennec-shand",
+      "name": "Fennec Shand",
+      "aliases": [
+        "Fennec"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mercenaire et tireuse d'élite",
+      "hint2": "Bras droit de Boba Fett"
+    },
+    {
+      "id": "peli-motto",
+      "name": "Peli Motto",
+      "aliases": [
+        "Peli"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mécanicienne de Mos Eisley",
+      "hint2": "Garde le vaisseau de Mando au hangar 3-5"
+    },
+    {
+      "id": "dame-grenouille",
+      "name": "Dame Grenouille",
+      "aliases": [
+        "Madame Crapaud",
+        "Frog Lady"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 5",
+      "gender": "Femme",
+      "species": "Rybet",
+      "homeworld": "Trask",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Passagère",
+      "hint2": "Transporte ses œufs jusqu'à son mari"
+    },
+    {
+      "id": "toro-calican",
+      "name": "Toro Calican",
+      "aliases": [
+        "Toro"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 5",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Chasseurs de primes"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chasseur de primes débutant",
+      "hint2": "Tente de livrer Fennec Shand"
+    },
+    {
+      "id": "migs-mayfeld",
+      "name": "Migs Mayfeld",
+      "aliases": [
+        "Mayfeld"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 6",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Woostri",
+      "affiliation": [
+        "Empire galactique",
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ancien tireur d'élite impérial, mercenaire",
+      "hint2": "Libéré de prison pour infiltrer Morak"
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "aliases": [
+        "Q9-0"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 6",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Droïde pilote",
+      "hint2": "Pilote de l'équipe de Ranzar Malk"
+    },
+    {
+      "id": "burg",
+      "name": "Burg",
+      "firstAppearance": "The Mandalorian S1, ép. 6",
+      "gender": "Homme",
+      "species": "Devaronien",
+      "homeworld": "Devaron",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mercenaire",
+      "hint2": "Membre musclé de l'équipe de Ranzar Malk"
+    },
+    {
+      "id": "moff-gideon",
+      "name": "Moff Gideon",
+      "aliases": [
+        "Gideon"
+      ],
+      "firstAppearance": "The Mandalorian S1, ép. 7",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Empire galactique",
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Mandalorian S3, ép. 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Moff impérial",
+      "hint2": "Veut le sang de Grogu"
+    },
+    {
+      "id": "cobb-vanth",
+      "name": "Cobb Vanth",
+      "aliases": [
+        "Marshal Vanth"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Marshal de Freetown",
+      "hint2": "Porte l'armure de Boba Fett"
+    },
+    {
+      "id": "carson-teva",
+      "name": "Carson Teva",
+      "aliases": [
+        "Capitaine Teva"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Nouvelle République",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Pilote de la Nouvelle République",
+      "hint2": "Capitaine de X-wing qui croise Mando"
+    },
+    {
+      "id": "bo-katan-kryze",
+      "name": "Bo-Katan Kryze",
+      "aliases": [
+        "Bo-Katan"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Mandalore",
+      "affiliation": [
+        "Mandaloriens"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Héritière du trône de Mandalore",
+      "hint2": "Reprend le Sabre noir"
+    },
+    {
+      "id": "koska-reeves",
+      "name": "Koska Reeves",
+      "aliases": [
+        "Koska"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Mandalore",
+      "affiliation": [
+        "Mandaloriens"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Guerrière mandalorienne",
+      "hint2": "Membre des Nite Owls de Bo-Katan"
+    },
+    {
+      "id": "axe-woves",
+      "name": "Axe Woves",
+      "firstAppearance": "The Mandalorian S2, ép. 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Mandalore",
+      "affiliation": [
+        "Mandaloriens"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Guerrier mandalorien",
+      "hint2": "Lieutenant de Bo-Katan"
+    },
+    {
+      "id": "elia-kane",
+      "name": "Elia Kane",
+      "aliases": [
+        "Kane"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Vestiges impériaux",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Officière impériale infiltrée",
+      "hint2": "Bras droit de Moff Gideon"
+    },
+    {
+      "id": "ahsoka-tano",
+      "name": "Ahsoka Tano",
+      "aliases": [
+        "Ahsoka",
+        "Snips",
+        "Fulcrum"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 5",
+      "gender": "Femme",
+      "species": "Togruta",
+      "homeworld": "Shili",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique",
+        "Alliance rebelle"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Ancienne Jedi",
+      "hint2": "Ancienne apprentie d'Anakin"
+    },
+    {
+      "id": "morgan-elsbeth",
+      "name": "Morgan Elsbeth",
+      "aliases": [
+        "Magistrate Elsbeth"
+      ],
+      "firstAppearance": "The Mandalorian S2, ép. 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Dathomir",
+      "affiliation": [
+        "Sœurs de la Nuit",
+        "Vestiges impériaux"
+      ],
+      "force": "Côté obscur",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Ahsoka, ép. 8"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Magistrate de Calodan",
+      "hint2": "Servante de Thrawn"
+    },
+    {
+      "id": "valin-hess",
+      "name": "Valin Hess",
+      "firstAppearance": "The Mandalorian S2, ép. 7",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Officier impérial",
+      "hint2": "Commande la raffinerie de Morak"
+    },
+    {
+      "id": "garsa-fwip",
+      "name": "Garsa Fwip",
+      "firstAppearance": "Le Livre de Boba Fett, ép. 1",
+      "gender": "Femme",
+      "species": "Twi'lek",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Le Livre de Boba Fett, ép. 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Propriétaire du Sanctuaire",
+      "hint2": "Tenancière de cantina à Mos Espa"
+    },
+    {
+      "id": "le-majordome",
+      "name": "Le Majordome",
+      "aliases": [
+        "Majordome",
+        "Mok Shaiz's majordomo"
+      ],
+      "firstAppearance": "Le Livre de Boba Fett, ép. 1",
+      "gender": "Homme",
+      "species": "Twi'lek",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Majordome du maire",
+      "hint2": "Ricane devant Boba Fett"
+    },
+    {
+      "id": "krrsantan",
+      "name": "Krrsantan",
+      "aliases": [
+        "Black Krrsantan",
+        "Krrsantan le Noir"
+      ],
+      "firstAppearance": "Le Livre de Boba Fett, ép. 2",
+      "gender": "Homme",
+      "species": "Wookiee",
+      "homeworld": "Kashyyyk",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chasseur de primes wookiee",
+      "hint2": "Garde du corps engagé par Boba Fett"
+    },
+    {
+      "id": "mok-shaiz",
+      "name": "Mok Shaiz",
+      "firstAppearance": "Le Livre de Boba Fett, ép. 2",
+      "gender": "Homme",
+      "species": "Ithorien",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Pègre"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Le Livre de Boba Fett, ép. 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Maire de Mos Espa",
+      "hint2": "Envoie son majordome voir Boba Fett"
+    },
+    {
+      "id": "drash",
+      "name": "Drash",
+      "firstAppearance": "Le Livre de Boba Fett, ép. 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Membre d'un gang de Mods",
+      "hint2": "Rejoint Boba Fett avec Skad"
+    },
+    {
+      "id": "skad",
+      "name": "Skad",
+      "firstAppearance": "Le Livre de Boba Fett, ép. 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Tatooine",
+      "affiliation": [
+        "Gang de Boba Fett"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Membre d'un gang de Mods",
+      "hint2": "Rejoint Boba Fett avec Drash"
+    },
+    {
+      "id": "cad-bane",
+      "name": "Cad Bane",
+      "aliases": [
+        "Bane"
+      ],
+      "firstAppearance": "Le Livre de Boba Fett, ép. 6",
+      "gender": "Homme",
+      "species": "Duros",
+      "homeworld": "Duro",
+      "affiliation": [
+        "Chasseurs de primes",
+        "Syndicat Pyke"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Le Livre de Boba Fett, ép. 7"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Chasseur de primes",
+      "hint2": "Ancien mentor de Boba Fett"
+    },
+    {
+      "id": "reva",
+      "name": "Reva",
+      "aliases": [
+        "Troisième Sœur",
+        "Reva Sevander"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Inquisiteurs",
+        "Empire galactique"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Inquisitrice",
+      "hint2": "Rescapée de l'attaque du Temple, traque Obi-Wan"
+    },
+    {
+      "id": "le-grand-inquisiteur",
+      "name": "Le Grand Inquisiteur",
+      "aliases": [
+        "Grand Inquisiteur",
+        "The Grand Inquisitor"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 1",
+      "gender": "Homme",
+      "species": "Pau'an",
+      "homeworld": "Utapau",
+      "affiliation": [
+        "Inquisiteurs",
+        "Empire galactique"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Obi-Wan Kenobi, ép. 2"
+        },
+        {
+          "value": "Vivant",
+          "from": "Obi-Wan Kenobi, ép. 6"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Chef des Inquisiteurs",
+      "hint2": "Ancien garde du Temple Jedi"
+    },
+    {
+      "id": "cinquieme-frere",
+      "name": "Cinquième Frère",
+      "aliases": [
+        "Fifth Brother"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 1",
+      "gender": "Homme",
+      "species": "Inconnue",
+      "homeworld": "Artemesium",
+      "affiliation": [
+        "Inquisiteurs",
+        "Empire galactique"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Inquisiteur",
+      "hint2": "Rival de Reva"
+    },
+    {
+      "id": "lola",
+      "name": "Lola",
+      "aliases": [
+        "L0-LA59"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 1",
+      "gender": "Femme",
+      "species": "Droïde",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Petit droïde de compagnie",
+      "hint2": "Droïde de la jeune Leia"
+    },
+    {
+      "id": "quatrieme-sur",
+      "name": "Quatrième Sœur",
+      "aliases": [
+        "Fourth Sister"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 2",
+      "gender": "Femme",
+      "species": "Nogratu",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Inquisiteurs",
+        "Empire galactique"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Inquisitrice",
+      "hint2": "Traque les Jedi aux côtés du Cinquième Frère"
+    },
+    {
+      "id": "haja-estree",
+      "name": "Haja Estree",
+      "aliases": [
+        "Haja"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chemin caché"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Escroc se faisant passer pour un Jedi",
+      "hint2": "Envoie Obi-Wan sur Daiyu"
+    },
+    {
+      "id": "tala-durith",
+      "name": "Tala Durith",
+      "aliases": [
+        "Tala"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Mapuzo",
+      "affiliation": [
+        "Empire galactique",
+        "Chemin caché"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Obi-Wan Kenobi, ép. 5"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Officière impériale infiltrée",
+      "hint2": "Membre du réseau du Chemin caché"
+    },
+    {
+      "id": "ned-b",
+      "name": "NED-B",
+      "firstAppearance": "Obi-Wan Kenobi, ép. 3",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chemin caché"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Obi-Wan Kenobi, ép. 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Droïde chargeur",
+      "hint2": "Droïde de Tala Durith"
+    },
+    {
+      "id": "kawlan-roken",
+      "name": "Kawlan Roken",
+      "aliases": [
+        "Roken"
+      ],
+      "firstAppearance": "Obi-Wan Kenobi, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Chemin caché"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chef du Chemin caché",
+      "hint2": "Organise la fuite des Jedi"
+    },
+    {
+      "id": "syril-karn",
+      "name": "Syril Karn",
+      "aliases": [
+        "Syril"
+      ],
+      "firstAppearance": "Andor S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Inspecteur zélé",
+      "hint2": "Traque Cassian depuis Ferrix"
+    },
+    {
+      "id": "bix-caleen",
+      "name": "Bix Caleen",
+      "aliases": [
+        "Bix"
+      ],
+      "firstAppearance": "Andor S1, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Ferrix",
+      "affiliation": [
+        "Alliance rebelle",
+        "Ferrix"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mécanicienne et revendeuse",
+      "hint2": "Amie et compagne de Cassian"
+    },
+    {
+      "id": "b2emo",
+      "name": "B2EMO",
+      "aliases": [
+        "Bee"
+      ],
+      "firstAppearance": "Andor S1, ép. 1",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Ferrix",
+      "affiliation": [
+        "Ferrix"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Droïde de récupération",
+      "hint2": "Droïde de la famille Andor"
+    },
+    {
+      "id": "brasso",
+      "name": "Brasso",
+      "firstAppearance": "Andor S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Ferrix",
+      "affiliation": [
+        "Ferrix"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 3"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Ouvrier de Ferrix",
+      "hint2": "Ami fidèle de Cassian"
+    },
+    {
+      "id": "wilmon-paak",
+      "name": "Wilmon Paak",
+      "aliases": [
+        "Wilmon"
+      ],
+      "firstAppearance": "Andor S1, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Ferrix",
+      "affiliation": [
+        "Ferrix",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Jeune rebelle de Ferrix",
+      "hint2": "Fils de Salman Paak"
+    },
+    {
+      "id": "luthen-rael",
+      "name": "Luthen Rael",
+      "aliases": [
+        "Luthen",
+        "Axis"
+      ],
+      "firstAppearance": "Andor S1, ép. 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Fondor",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 10"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Antiquaire, chef d'un réseau rebelle",
+      "hint2": "Recrute Cassian Andor"
+    },
+    {
+      "id": "maarva-andor",
+      "name": "Maarva Andor",
+      "aliases": [
+        "Maarva",
+        "Maarva Carassi Andor"
+      ],
+      "firstAppearance": "Andor S1, ép. 2",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Ferrix",
+      "affiliation": [
+        "Ferrix"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S1, ép. 10"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Récupératrice de Ferrix",
+      "hint2": "Mère adoptive de Cassian"
+    },
+    {
+      "id": "linus-mosk",
+      "name": "Linus Mosk",
+      "aliases": [
+        "Mosk"
+      ],
+      "firstAppearance": "Andor S1, ép. 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Sergent de la sécurité Pre-Mor",
+      "hint2": "Accompagne Syril sur Ferrix"
+    },
+    {
+      "id": "clem-andor",
+      "name": "Clem Andor",
+      "aliases": [
+        "Clem"
+      ],
+      "firstAppearance": "Andor S1, ép. 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Ferrix",
+      "affiliation": [
+        "Ferrix"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Récupérateur",
+      "hint2": "Père adoptif de Cassian"
+    },
+    {
+      "id": "dedra-meero",
+      "name": "Dedra Meero",
+      "aliases": [
+        "Dedra"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Superviseuse du Bureau de sécurité impériale",
+      "hint2": "Obsédée par la piste d'Axis"
+    },
+    {
+      "id": "kleya-marki",
+      "name": "Kleya Marki",
+      "aliases": [
+        "Kleya"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Assistante d'antiquaire, espionne",
+      "hint2": "Bras droit de Luthen Rael"
+    },
+    {
+      "id": "vel-sartha",
+      "name": "Vel Sartha",
+      "aliases": [
+        "Vel"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cheffe rebelle",
+      "hint2": "Cousine de Mon Mothma"
+    },
+    {
+      "id": "karis-nemik",
+      "name": "Karis Nemik",
+      "aliases": [
+        "Nemik"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S1, ép. 6"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Jeune rebelle idéaliste",
+      "hint2": "Auteur d'un manifeste"
+    },
+    {
+      "id": "major-partagaz",
+      "name": "Major Partagaz",
+      "aliases": [
+        "Lio Partagaz",
+        "Partagaz"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 12"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Chef du Bureau de sécurité impériale",
+      "hint2": "Supérieur de Dedra Meero"
+    },
+    {
+      "id": "cinta-kaz",
+      "name": "Cinta Kaz",
+      "aliases": [
+        "Cinta"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Combattante rebelle",
+      "hint2": "Compagne de Vel Sartha"
+    },
+    {
+      "id": "arvel-skeen",
+      "name": "Arvel Skeen",
+      "aliases": [
+        "Skeen"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S1, ép. 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Rebelle",
+      "hint2": "Trahit l'équipe d'Aldhani"
+    },
+    {
+      "id": "lonni-jung",
+      "name": "Lonni Jung",
+      "aliases": [
+        "Lonni"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Empire galactique",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 10"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Agent double au Bureau de sécurité",
+      "hint2": "Informateur de Luthen"
+    },
+    {
+      "id": "perrin-fertha",
+      "name": "Perrin Fertha",
+      "aliases": [
+        "Perrin"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mondain",
+      "hint2": "Mari de Mon Mothma"
+    },
+    {
+      "id": "blevin",
+      "name": "Blevin",
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Superviseur du Bureau de sécurité impériale",
+      "hint2": "Rival de Dedra Meero"
+    },
+    {
+      "id": "eedy-karn",
+      "name": "Eedy Karn",
+      "aliases": [
+        "Eedy"
+      ],
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mère au foyer",
+      "hint2": "Mère de Syril Karn"
+    },
+    {
+      "id": "taramyn-barcona",
+      "name": "Taramyn Barcona",
+      "firstAppearance": "Andor S1, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Alliance rebelle",
+        "Empire galactique"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S1, ép. 6"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Ancien stormtrooper rebelle",
+      "hint2": "Membre de l'équipe d'Aldhani"
+    },
+    {
+      "id": "leida-mothma",
+      "name": "Leida Mothma",
+      "aliases": [
+        "Leida"
+      ],
+      "firstAppearance": "Andor S1, ép. 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Adolescente traditionaliste",
+      "hint2": "Fille de Mon Mothma"
+    },
+    {
+      "id": "tay-kolma",
+      "name": "Tay Kolma",
+      "aliases": [
+        "Tay"
+      ],
+      "firstAppearance": "Andor S1, ép. 7",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Andor S2, ép. 3"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Banquier",
+      "hint2": "Ami d'enfance de Mon Mothma"
+    },
+    {
+      "id": "kino-loy",
+      "name": "Kino Loy",
+      "aliases": [
+        "Kino"
+      ],
+      "firstAppearance": "Andor S1, ép. 8",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Inconnu",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Andor S1, ép. 10"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Chef d'étage de la prison de Narkina 5",
+      "hint2": "« One way out ! »"
+    },
+    {
+      "id": "davo-sculdun",
+      "name": "Davo Sculdun",
+      "aliases": [
+        "Davo"
+      ],
+      "firstAppearance": "Andor S1, ép. 10",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Chandrila",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Banquier chandrilien",
+      "hint2": "Arrange le mariage de Leida Mothma"
+    },
+    {
+      "id": "vane",
+      "name": "Vane",
+      "firstAppearance": "The Mandalorian S3, ép. 1",
+      "gender": "Homme",
+      "species": "Nikto",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Pirates"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chef pirate",
+      "hint2": "Ancien lieutenant de Gorian Shard"
+    },
+    {
+      "id": "kelleran-beq",
+      "name": "Kelleran Beq",
+      "firstAppearance": "The Mandalorian S3, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Maître Jedi",
+      "hint2": "Sauve Grogu pendant l'Ordre 66"
+    },
+    {
+      "id": "zeb-orrelios",
+      "name": "Zeb Orrelios",
+      "aliases": [
+        "Zeb",
+        "Garazeb Orrelios"
+      ],
+      "firstAppearance": "The Mandalorian S3, ép. 5",
+      "gender": "Homme",
+      "species": "Lasat",
+      "homeworld": "Lasan",
+      "affiliation": [
+        "Spectres",
+        "Alliance rebelle",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Guerrier lasat",
+      "hint2": "Membre de l'équipage du Ghost"
+    },
+    {
+      "id": "capitaine-pellaeon",
+      "name": "Capitaine Pellaeon",
+      "aliases": [
+        "Gilad Pellaeon",
+        "Pellaeon"
+      ],
+      "firstAppearance": "The Mandalorian S3, ép. 7",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Corellia",
+      "affiliation": [
+        "Empire galactique",
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Capitaine impérial",
+      "hint2": "Siège au Conseil de l'ombre"
+    },
+    {
+      "id": "commandant-hux",
+      "name": "Commandant Hux",
+      "aliases": [
+        "Brendol Hux"
+      ],
+      "firstAppearance": "The Mandalorian S3, ép. 7",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Arkanis",
+      "affiliation": [
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Commandant impérial",
+      "hint2": "Père d'Armitage Hux"
+    },
+    {
+      "id": "hera-syndulla",
+      "name": "Hera Syndulla",
+      "aliases": [
+        "Hera"
+      ],
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Femme",
+      "species": "Twi'lek",
+      "homeworld": "Ryloth",
+      "affiliation": [
+        "Spectres",
+        "Alliance rebelle",
+        "Nouvelle République"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Générale de la Nouvelle République",
+      "hint2": "Mère de Jacen Syndulla"
+    },
+    {
+      "id": "sabine-wren",
+      "name": "Sabine Wren",
+      "aliases": [
+        "Sabine"
+      ],
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Krownest",
+      "affiliation": [
+        "Spectres",
+        "Mandaloriens",
+        "Alliance rebelle"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Guerrière mandalorienne et artiste",
+      "hint2": "Apprentie d'Ahsoka"
+    },
+    {
+      "id": "ezra-bridger",
+      "name": "Ezra Bridger",
+      "aliases": [
+        "Ezra"
+      ],
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Lothal",
+      "affiliation": [
+        "Spectres",
+        "Alliance rebelle",
+        "Ordre Jedi"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jedi exilé",
+      "hint2": "Apprenti de Kanan Jarrus"
+    },
+    {
+      "id": "baylan-skoll",
+      "name": "Baylan Skoll",
+      "aliases": [
+        "Baylan"
+      ],
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Ordre Jedi",
+        "Vestiges impériaux"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ancien Jedi mercenaire",
+      "hint2": "Maître de Shin Hati"
+    },
+    {
+      "id": "huyang",
+      "name": "Huyang",
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Ordre Jedi"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Droïde architecte de sabres",
+      "hint2": "Enseigne aux jeunes Jedi depuis des millénaires"
+    },
+    {
+      "id": "shin-hati",
+      "name": "Shin Hati",
+      "aliases": [
+        "Shin"
+      ],
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Vestiges impériaux"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mercenaire",
+      "hint2": "Apprentie de Baylan Skoll"
+    },
+    {
+      "id": "marrok",
+      "name": "Marrok",
+      "firstAppearance": "Ahsoka, ép. 1",
+      "gender": "Homme",
+      "species": "Inconnue",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Inquisiteurs",
+        "Vestiges impériaux"
+      ],
+      "force": "Côté obscur",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Ahsoka, ép. 4"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Ancien Inquisiteur mercenaire",
+      "hint2": "Guerrier masqué au service d'Elsbeth"
+    },
+    {
+      "id": "jacen-syndulla",
+      "name": "Jacen Syndulla",
+      "aliases": [
+        "Jacen"
+      ],
+      "firstAppearance": "Ahsoka, ép. 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Lothal",
+      "affiliation": [
+        "Nouvelle République"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Enfant pilote",
+      "hint2": "Fils de Hera et Kanan"
+    },
+    {
+      "id": "capitaine-rex",
+      "name": "Capitaine Rex",
+      "aliases": [
+        "Rex",
+        "CT-7567"
+      ],
+      "firstAppearance": "Ahsoka, ép. 5",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Kamino",
+      "affiliation": [
+        "République galactique",
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Capitaine clone de la 501ᵉ",
+      "hint2": "Ancien frère d'armes d'Anakin et d'Ahsoka"
+    },
+    {
+      "id": "thrawn",
+      "name": "Thrawn",
+      "aliases": [
+        "Grand Amiral Thrawn",
+        "Mitth'raw'nuruodo"
+      ],
+      "firstAppearance": "Ahsoka, ép. 6",
+      "gender": "Homme",
+      "species": "Chiss",
+      "homeworld": "Rentor",
+      "affiliation": [
+        "Empire galactique",
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Grand amiral impérial",
+      "hint2": "Ennemi juré d'Ezra"
+    },
+    {
+      "id": "capitaine-enoch",
+      "name": "Capitaine Enoch",
+      "aliases": [
+        "Enoch"
+      ],
+      "firstAppearance": "Ahsoka, ép. 6",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Vestiges impériaux"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Commandant des Night Troopers",
+      "hint2": "Garde du corps de Thrawn"
+    },
+    {
+      "id": "osha-aniseya",
+      "name": "Osha Aniseya",
+      "aliases": [
+        "Osha",
+        "Verosha Aniseya"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Brendok",
+      "affiliation": [
+        "Sorcières de Brendok",
+        "Ordre Jedi"
+      ],
+      "force": "Côté obscur",
+      "forceTimeline": [
+        {
+          "value": "Sensible à la Force"
+        },
+        {
+          "value": "Côté obscur",
+          "from": "The Acolyte, ép. 8"
+        }
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ancienne padawan, mécanicienne",
+      "hint2": "Sœur jumelle de Mae"
+    },
+    {
+      "id": "mae-aniseya",
+      "name": "Mae Aniseya",
+      "aliases": [
+        "Mae",
+        "Mae-ho Aniseya"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Brendok",
+      "affiliation": [
+        "Sorcières de Brendok"
+      ],
+      "force": "Côté obscur",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Assassine",
+      "hint2": "Sœur jumelle d'Osha"
+    },
+    {
+      "id": "maitre-sol",
+      "name": "Maître Sol",
+      "aliases": [
+        "Sol"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Acolyte, ép. 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Maître Jedi",
+      "hint2": "Ancien maître d'Osha"
+    },
+    {
+      "id": "qimir",
+      "name": "Qimir",
+      "aliases": [
+        "L'Étranger",
+        "L'Inconnu",
+        "The Stranger"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Sith",
+        "Ordre Jedi"
+      ],
+      "force": "Sith",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Seigneur Sith",
+      "hint2": "Maître de Mae"
+    },
+    {
+      "id": "indara",
+      "name": "Indara",
+      "aliases": [
+        "Maître Indara"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Maître Jedi",
+      "hint2": "Tuée par Mae dans une cantina"
+    },
+    {
+      "id": "jecki-lon",
+      "name": "Jecki Lon",
+      "aliases": [
+        "Jecki"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Femme",
+      "species": "Theelin",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Acolyte, ép. 5"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Padawan",
+      "hint2": "Apprentie de Sol"
+    },
+    {
+      "id": "yord-fandar",
+      "name": "Yord Fandar",
+      "aliases": [
+        "Yord"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Alderaan",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Acolyte, ép. 5"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Chevalier Jedi",
+      "hint2": "Ancien camarade d'Osha"
+    },
+    {
+      "id": "vernestra-rwoh",
+      "name": "Vernestra Rwoh",
+      "aliases": [
+        "Vernestra"
+      ],
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Femme",
+      "species": "Mirialan",
+      "homeworld": "Coruscant",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Maître Jedi",
+      "hint2": "Supérieure de Sol au Temple"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "firstAppearance": "The Acolyte, ép. 1",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Petit droïde réparateur",
+      "hint2": "Droïde de compagnie d'Osha"
+    },
+    {
+      "id": "kelnacca",
+      "name": "Kelnacca",
+      "firstAppearance": "The Acolyte, ép. 2",
+      "gender": "Homme",
+      "species": "Wookiee",
+      "homeworld": "Kashyyyk",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi ermite",
+      "hint2": "Jedi wookiee vivant en reclus"
+    },
+    {
+      "id": "torbin",
+      "name": "Torbin",
+      "firstAppearance": "The Acolyte, ép. 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Bonadan",
+      "affiliation": [
+        "Ordre Jedi",
+        "République galactique"
+      ],
+      "force": "Jedi",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Maître Jedi méditant",
+      "hint2": "Ancien padawan de Sol"
+    },
+    {
+      "id": "mere-aniseya",
+      "name": "Mère Aniseya",
+      "aliases": [
+        "Aniseya"
+      ],
+      "firstAppearance": "The Acolyte, ép. 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "Brendok",
+      "affiliation": [
+        "Sorcières de Brendok"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Sorcière, cheffe de clan",
+      "hint2": "Mère d'Osha et Mae"
+    },
+    {
+      "id": "mere-koril",
+      "name": "Mère Koril",
+      "aliases": [
+        "Koril"
+      ],
+      "firstAppearance": "The Acolyte, ép. 3",
+      "gender": "Femme",
+      "species": "Zabrak",
+      "homeworld": "Brendok",
+      "affiliation": [
+        "Sorcières de Brendok"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The Acolyte, ép. 7"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Sorcière",
+      "hint2": "Compagne d'Aniseya"
+    },
+    {
+      "id": "bazil",
+      "name": "Bazil",
+      "firstAppearance": "The Acolyte, ép. 4",
+      "gender": "Homme",
+      "species": "Tynnan",
+      "homeworld": "Tynna",
+      "affiliation": [
+        "Ordre Jedi"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pisteur",
+      "hint2": "Aide les Jedi à suivre Mae"
+    },
+    {
+      "id": "wim",
+      "name": "Wim",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "At Attin",
+      "affiliation": [
+        "At Attin"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Écolier rêveur",
+      "hint2": "Fils de Wendle"
+    },
+    {
+      "id": "neel",
+      "name": "Neel",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Myykien",
+      "homeworld": "At Attin",
+      "affiliation": [
+        "At Attin"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Écolier",
+      "hint2": "Meilleur ami de Wim"
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "At Attin",
+      "affiliation": [
+        "At Attin"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Écolière",
+      "hint2": "Fille de Fara"
+    },
+    {
+      "id": "jod-na-nawood",
+      "name": "Jod Na Nawood",
+      "aliases": [
+        "Jod",
+        "Crimson Jack",
+        "Capitaine Silvo"
+      ],
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Pirates"
+      ],
+      "force": "Sensible à la Force",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Pirate se faisant passer pour un Jedi",
+      "hint2": "Libéré par les enfants d'At Attin"
+    },
+    {
+      "id": "kb",
+      "name": "KB",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "At Attin",
+      "affiliation": [
+        "At Attin"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Écolière cybernétique",
+      "hint2": "Amie de Fern"
+    },
+    {
+      "id": "sm-33",
+      "name": "SM-33",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Droïde",
+      "homeworld": "Lanupa",
+      "affiliation": [
+        "Pirates"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Droïde premier maître pirate",
+      "hint2": "Ancien second du capitaine Rennod"
+    },
+    {
+      "id": "brutus",
+      "name": "Brutus",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Shistavanen",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Pirates"
+      ],
+      "force": "Non sensible",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Skeleton Crew, ép. 7"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Pirate",
+      "hint2": "Lieutenant pirate de Jod"
+    },
+    {
+      "id": "fara",
+      "name": "Fara",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "homeworld": "At Attin",
+      "affiliation": [
+        "At Attin"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Superviseuse d'At Attin",
+      "hint2": "Mère de Fern"
+    },
+    {
+      "id": "wendle",
+      "name": "Wendle",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "At Attin",
+      "affiliation": [
+        "At Attin"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Employé d'At Attin",
+      "hint2": "Père de Wim"
+    },
+    {
+      "id": "gunter",
+      "name": "Gunter",
+      "firstAppearance": "Skeleton Crew, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Pirates"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pirate",
+      "hint2": "Membre de l'équipage pirate"
+    },
+    {
+      "id": "kh-ymm",
+      "name": "Kh'ymm",
+      "firstAppearance": "Skeleton Crew, ép. 3",
+      "gender": "Femme",
+      "species": "Espèce de Kh'ymm",
+      "homeworld": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Astronome ermite",
+      "hint2": "Aide les enfants à retrouver At Attin"
+    },
+    {
+      "id": "erskin-semaj",
+      "name": "Erskin Semaj",
+      "firstAppearance": "Andor S2, ép. 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Naboo",
+      "affiliation": [
+        "Alliance rebelle"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Officier rebelle",
+      "hint2": "Membre du commandement rebelle sur Yavin"
+    },
+    {
+      "id": "lezine",
+      "name": "Lezine",
+      "firstAppearance": "Andor S2, ép. 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "homeworld": "Ghorman",
+      "affiliation": [
+        "Front de Ghorman"
+      ],
+      "force": "Non sensible",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Militant du Front de Ghorman",
+      "hint2": "Organise la résistance sur Ghorman"
+    }
+  ]
+}

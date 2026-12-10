@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -42,6 +42,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   valorant: "va",
   arcane: "ar",
   "the-boys": "tb",
+  "stranger-things": "st",
   bleach: "bl",
   "jujutsu-kaisen": "jjk",
   "demons-souls": "dso",
@@ -49,6 +50,16 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "dark-souls-3": "d3",
   "from-software": "fs",
   "dragon-ball": "dgb",
+  frieren: "frn",
+  haikyu: "hq",
+  "solo-leveling": "sl",
+  "genshin-impact": "gi",
+  "death-note": "dn",
+  hades: "hd",
+  "the-walking-dead": "twd",
+  pokemon: "pk",
+  "pokemon-dresseurs": "pkd",
+  "star-wars": "sw",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -89,6 +100,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   va: { searchPlaceholder: "Quel agent cherches-tu ?", enterLabel: "Verrouiller" },
   ar: { searchPlaceholder: "Piltover ou Zaun ?", enterLabel: "Entrée", deco: "✕" },
   tb: { searchPlaceholder: "Super ou simple humain ?", enterLabel: "Entrée", deco: "★" },
+  st: { searchPlaceholder: "Qui se cache à Hawkins ?", enterLabel: "À vous", deco: "✦" },
   bl: { searchPlaceholder: "Shinigami, Hollow ou Quincy ?", enterLabel: "Bankai !", deco: "死神" },
   jjk: { searchPlaceholder: "Exorciste ou fléau ?", enterLabel: "Exorciser", deco: "呪" },
   ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
@@ -100,6 +112,10 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bb: { searchPlaceholder: "Qui hante Yharnam cette nuit ?", enterLabel: "Chasser", deco: "☽" },
   fs: { searchPlaceholder: "Quelle âme se cache derrière la brume ?", enterLabel: "Traverser", deco: "◈" },
   dgb: { searchPlaceholder: "Quel guerrier cherches-tu ?", enterLabel: "Kaméhaméha !", deco: "★" },
+  frn: { searchPlaceholder: "Qui croises-tu sur la route du Nord ?", enterLabel: "Zoltraak", deco: "✿" }, hq: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Smash !", deco: "🏐" }, sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" }, gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" }, dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" }, hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" }, twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
+  pk: { searchPlaceholder: "Quel est ce Pokémon ?", enterLabel: "Go !", deco: " " },
+  pkd: { searchPlaceholder: "Quel dresseur te défie ?", enterLabel: "Combattre !", deco: "★" },
+  sw: { searchPlaceholder: "Jedi, Sith ou contrebandier ?", enterLabel: "Que la Force…", deco: "✦" },
   sy: { searchPlaceholder: "Qui se cache sous le symbiote ?", enterLabel: "Entrée" },
   xf: { searchPlaceholder: "Quel mutant cherches-tu ?", enterLabel: "Entrée" },
   ff: { searchPlaceholder: "Quel personnage des 4 Fantastiques ?", enterLabel: "Entrée" },
