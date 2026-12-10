@@ -6761,3 +6761,171 @@ body {
   padding-left: 1rem;
   box-shadow: inset 0 0 0 1px rgba(211, 188, 142, 0.7);
 }
+
+/* ---------- Death Note : cahier noir, lettres gothiques blanches, pages lignées à marge rouge, pomme de Ryuk ---------- */
+[data-skin="dn"] {
+  --acc: #e8e4dc;
+  --acc-ink: #0a0a0a;
+  --acc-soft: rgba(232, 228, 220, 0.12);
+  --acc-link: #ff5a6a;
+  --dn-ink: #0a0a0a;
+  --dn-paper: #e8e4dc;
+  --dn-red: #c1121f;
+  /* page lignée : lignes fines + marge rouge à gauche */
+  --dn-lines: repeating-linear-gradient(180deg, transparent 0 21px, rgba(232, 228, 220, 0.07) 21px 22px);
+  --dn-margin: linear-gradient(90deg, transparent 0 18px, rgba(193, 18, 31, 0.55) 18px 19px, transparent 19px);
+}
+[data-skin="dn"] .wd-skin-bg {
+  background:
+    radial-gradient(240px 200px at 86% 18%, rgba(193, 18, 31, 0.22), transparent 70%),
+    radial-gradient(900px 420px at 50% -10%, rgba(232, 228, 220, 0.07), transparent 70%),
+    radial-gradient(500px 300px at 10% 100%, rgba(193, 18, 31, 0.12), transparent 70%),
+    var(--dn-lines),
+    linear-gradient(180deg, #121212, #070707 60%, #000);
+}
+[data-skin="dn"] .wd-title,
+[data-skin="dn"] .wd-modal-title {
+  font-family: var(--font-fraktur), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+[data-skin="dn"] .wd-title {
+  font-size: clamp(2.4rem, 5.4vw, 3.8rem);
+  color: var(--dn-paper);
+  text-shadow: 0 2px 0 #000, 0 0 18px rgba(232, 228, 220, 0.25), 3px 3px 0 rgba(193, 18, 31, 0.6);
+}
+[data-skin="dn"] .wd-modal-title {
+  color: var(--dn-paper);
+  text-shadow: 2px 2px 0 rgba(193, 18, 31, 0.65);
+}
+/* Panneaux : couverture de cahier en cuir noir, page lignée à marge rouge */
+[data-skin="dn"] .wd-panel {
+  border: 1px solid #2b2b2b;
+  border-left: 6px solid #1b1b1b;
+  border-radius: 3px 6px 6px 3px;
+  background: var(--dn-margin), var(--dn-lines), linear-gradient(180deg, rgba(20, 20, 20, 0.97), rgba(8, 8, 8, 0.97));
+  box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.06), 0 8px 22px rgba(0, 0, 0, 0.65);
+}
+/* Cases : coin de page corné */
+[data-skin="dn"] .wd-cell {
+  border-radius: 1px;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+}
+[data-skin="dn"] .wd-th {
+  font-family: var(--font-elite), var(--font-display);
+  font-weight: 400;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dn-paper);
+}
+/* Avatars : photo d'identité épinglée au dossier */
+[data-skin="dn"] .wd-av {
+  border: 2px solid var(--dn-paper);
+  border-bottom-width: 5px;
+  border-radius: 1px;
+  box-shadow: 2px 2px 0 rgba(193, 18, 31, 0.55);
+}
+[data-skin="dn"] .wd-hint,
+[data-skin="dn"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(232, 228, 220, 0.3);
+  background-image: var(--dn-lines);
+}
+/* Recherche : on écrit un nom sur la ligne du cahier */
+[data-skin="dn"] .wd-srch {
+  border: 1px solid #2b2b2b;
+  border-bottom: 2px solid var(--dn-paper);
+  border-radius: 2px;
+  background: var(--dn-margin), linear-gradient(180deg, #161616, #0b0b0b);
+  padding-left: 0.6rem;
+}
+[data-skin="dn"] .wd-srch input {
+  font-family: var(--font-elite), var(--font-display);
+}
+[data-skin="dn"] .wd-srch:focus-within {
+  border-color: #3a3a3a;
+  border-bottom-color: var(--dn-red);
+  box-shadow: 0 6px 18px -8px rgba(193, 18, 31, 0.6);
+}
+[data-skin="dn"] .wd-srch input::placeholder {
+  color: #8d8a84;
+  font-style: italic;
+}
+[data-skin="dn"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #3a0a0f, #120304 70%);
+  font-size: 1.25rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(193, 18, 31, 0.7), 0 0 12px rgba(193, 18, 31, 0.35);
+}
+[data-skin="dn"] .wd-sug-box {
+  border: 1px solid #333;
+  border-radius: 2px;
+  background: var(--dn-lines), #0e0e0e;
+}
+[data-skin="dn"] .wd-opt[aria-selected="true"] {
+  background: rgba(193, 18, 31, 0.2);
+}
+[data-skin="dn"] .wd-modal {
+  border: 1px solid #2b2b2b;
+  border-left: 6px solid #1b1b1b;
+  border-radius: 3px 6px 6px 3px;
+  background:
+    var(--dn-margin),
+    var(--dn-lines),
+    radial-gradient(260px 160px at 92% 0%, rgba(193, 18, 31, 0.22), transparent 70%),
+    linear-gradient(180deg, #161616, #080808);
+}
+[data-skin="dn"] .wd-modal-icon {
+  border: 1px solid var(--dn-red);
+  border-radius: 50%;
+  background: #120304;
+  color: var(--dn-paper);
+}
+[data-skin="dn"] .wd-reveal {
+  border: 3px solid var(--dn-paper);
+  border-bottom-width: 10px;
+  border-radius: 1px;
+  box-shadow: 4px 4px 0 var(--dn-red), 0 0 26px rgba(193, 18, 31, 0.35);
+}
+[data-skin="dn"] .wd-name-tag {
+  border-radius: 1px;
+  font-family: var(--font-elite), var(--font-display);
+  letter-spacing: 0.03em;
+}
+[data-skin="dn"] .wd-btn {
+  border: 1px solid var(--dn-paper);
+  border-radius: 2px;
+  background: var(--dn-ink);
+  color: var(--dn-paper);
+  font-family: var(--font-elite), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--dn-red);
+}
+[data-skin="dn"] .wd-btn:hover {
+  background: #1a1a1a;
+  box-shadow: 4px 4px 0 #e0182a;
+}
+[data-skin="dn"] .wd-btn-primary {
+  background: var(--dn-paper);
+  color: var(--dn-ink);
+}
+[data-skin="dn"] .wd-btn-primary:hover {
+  background: #ffffff;
+}
+[data-skin="dn"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--dn-paper);
+  box-shadow: none;
+}

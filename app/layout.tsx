@@ -26,6 +26,7 @@ import {
   Special_Elite,
   Teko,
   Zen_Maru_Gothic,
+  UnifrakturMaguntia,
 } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -70,6 +71,7 @@ const lilita = Lilita_One({ subsets: ["latin"], weight: "400", variable: "--font
 const baskerville = Libre_Baskerville({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-baskerville", display: "swap" });
 const oxanium = Oxanium({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-oxanium", display: "swap" });
 const zenMaru = Zen_Maru_Gothic({ subsets: ["latin"], weight: ["700", "900"], variable: "--font-zen-maru", display: "swap" });
+const fraktur = UnifrakturMaguntia({ subsets: ["latin"], weight: "400", variable: "--font-fraktur", display: "swap" });
 const dela = Dela_Gothic_One({ subsets: ["latin"], weight: "400", variable: "--font-dela", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
@@ -82,7 +84,7 @@ const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", 
 const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, baskerville, kanit, oxanium, zenMaru,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, baskerville, kanit, oxanium, zenMaru, fraktur,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
