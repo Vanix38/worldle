@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -35,6 +35,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   bleach: "bl",
   "jujutsu-kaisen": "jjk",
   "demons-souls": "dso",
+  sekiro: "sk",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -80,6 +81,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
   dso: { searchPlaceholder: "Quelle âme erre dans le brouillard ?", enterLabel: "Entrée", deco: "✠" },
   dks: { searchPlaceholder: "Quelle âme croises-tu à Lordran ?", enterLabel: "Embraser", deco: "🔥" },
+  sk: { searchPlaceholder: "Qui croises-tu à Ashina ?", enterLabel: "Trancher", deco: "隻狼" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
