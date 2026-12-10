@@ -1,0 +1,1467 @@
+{
+  "id": "arcane",
+  "name": "Arcane",
+  "category": "films-series",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Genre du personnage."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Yordle, Vastaya… Orange si au moins une entrée est commune avec la cible."
+    },
+    "origin": {
+      "header": "Origine",
+      "fonction": "Classique",
+      "description": "Ville ou pays d'où vient le personnage (Piltover, Zaun, Noxus…)."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Groupes, maisons ou organisations du personnage dans la série. Orange si au moins une entrée est commune avec la cible."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu à la fin de la saison 2. Sans spoiler : un perso mort après sa 1ʳᵉ apparition reste Vivant tant que l'épisode de sa mort n'est pas coché."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "Saison 1 – Acte I": [
+          "Saison 1, épisode 1",
+          "Saison 1, épisode 2",
+          "Saison 1, épisode 3"
+        ],
+        "Saison 1 – Acte II": [
+          "Saison 1, épisode 4",
+          "Saison 1, épisode 5",
+          "Saison 1, épisode 6"
+        ],
+        "Saison 1 – Acte III": [
+          "Saison 1, épisode 7",
+          "Saison 1, épisode 8",
+          "Saison 1, épisode 9"
+        ],
+        "Saison 2 – Acte I": [
+          "Saison 2, épisode 1",
+          "Saison 2, épisode 2",
+          "Saison 2, épisode 3"
+        ],
+        "Saison 2 – Acte II": [
+          "Saison 2, épisode 4",
+          "Saison 2, épisode 5",
+          "Saison 2, épisode 6"
+        ],
+        "Saison 2 – Acte III": [
+          "Saison 2, épisode 7",
+          "Saison 2, épisode 8",
+          "Saison 2, épisode 9"
+        ]
+      },
+      "description": "Épisode de la 1ʳᵉ apparition à l'écran (flashbacks compris). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms complets, surnoms et titres, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Occupation",
+        "icon": "FaBriefcase"
+      },
+      "description": "Occupation(s) du personnage dans la série."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Lien",
+        "icon": "FaLink"
+      },
+      "description": "Lien avec un autre personnage de la série."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "species": 1.0,
+    "origin": 1.0,
+    "affiliation": 1.0,
+    "status": 1.0,
+    "firstAppearance": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.545,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "vi",
+      "name": "Vi",
+      "aliases": [
+        "Violet",
+        "516"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Gang de Vander",
+        "Exécuteurs"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Voleuse, Prisonnière, Exécutrice, Combattante de fosse",
+      "hint2": "Grande sœur protectrice, élevée par Vander"
+    },
+    {
+      "id": "jinx",
+      "name": "Jinx",
+      "aliases": [
+        "Powder",
+        "Pow-Pow"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Gang de Vander",
+        "Hommes de Silco"
+      ],
+      "status": "Inconnu",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Inventrice, Bras armé de Silco, Symbole de la révolte de Zaun",
+      "hint2": "Petite sœur d'une bagarreuse, adoptée par un baron de Zaun"
+    },
+    {
+      "id": "vander",
+      "name": "Vander",
+      "aliases": [
+        "Warwick",
+        "Le Molosse des bas-fonds"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Chimère"
+      ],
+      "speciesTimeline": [
+        {
+          "value": [
+            "Humain"
+          ]
+        },
+        {
+          "value": [
+            "Humain",
+            "Chimère"
+          ],
+          "from": "Saison 2, épisode 4"
+        }
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Gang de Vander",
+        "Révolutionnaires de Zaun"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        },
+        {
+          "value": "Vivant",
+          "from": "Saison 2, épisode 4"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Patron du Dernier Verre, Ancien révolutionnaire",
+      "hint2": "Père adoptif de deux sœurs, ancien ami de Silco"
+    },
+    {
+      "id": "silco",
+      "name": "Silco",
+      "aliases": [
+        "L'Œil de Zaun"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Hommes de Silco",
+        "Barons de la chimie",
+        "Révolutionnaires de Zaun"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 9"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Baron du crime, Industriel",
+      "hint2": "Ancien frère d'armes de Vander, père adoptif de Jinx"
+    },
+    {
+      "id": "jayce",
+      "name": "Jayce",
+      "aliases": [
+        "Jayce Talis",
+        "Conseiller Talis"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover",
+        "Académie de Piltover",
+        "Maison Talis"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Scientifique, Inventeur, Conseiller",
+      "hint2": "Partenaire de recherche de Viktor, fils de Ximena"
+    },
+    {
+      "id": "viktor",
+      "name": "Viktor",
+      "aliases": [
+        "Le Héraut",
+        "Le Héraut de la machine"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Académie de Piltover",
+        "Commune de Viktor"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Assistant de recherche, Scientifique",
+      "hint2": "Partenaire de recherche de Jayce, ancien élève de Heimerdinger"
+    },
+    {
+      "id": "caitlyn",
+      "name": "Caitlyn",
+      "aliases": [
+        "Caitlyn Kiramman",
+        "Cait",
+        "Cupcake"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Exécuteurs",
+        "Maison Kiramman"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Exécutrice, Commandante",
+      "hint2": "Fille de Cassandra et Tobias, partenaire de Vi"
+    },
+    {
+      "id": "heimerdinger",
+      "name": "Heimerdinger",
+      "aliases": [
+        "Cecil B. Heimerdinger",
+        "Heimer"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Yordle"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover",
+        "Académie de Piltover"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 7"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Doyen de l'Académie, Professeur, Inventeur",
+      "hint2": "Mentor de Jayce et Viktor, puis d'Ekko"
+    },
+    {
+      "id": "mel",
+      "name": "Mel",
+      "aliases": [
+        "Mel Medarda",
+        "Conseillère Medarda"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Noxus",
+      "affiliation": [
+        "Conseil de Piltover",
+        "Maison Medarda"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Conseillère de Piltover",
+      "hint2": "Fille d'Ambessa, sœur de Kino"
+    },
+    {
+      "id": "ekko",
+      "name": "Ekko",
+      "aliases": [
+        "Le Petit Sauveur",
+        "Little Man"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Firelights"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Chef des Firelights, Inventeur",
+      "hint2": "Ami d'enfance de Powder, protégé de Benzo"
+    },
+    {
+      "id": "sevika",
+      "name": "Sevika",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Hommes de Silco"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Bras droit de Silco, Conseillère",
+      "hint2": "Bras droit d'un baron du crime, puis rivale de Jinx"
+    },
+    {
+      "id": "singed",
+      "name": "Singed",
+      "aliases": [
+        "Dr Reveck",
+        "Corin Reveck",
+        "Le chimiste fou"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Hommes de Silco"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Scientifique, Alchimiste",
+      "hint2": "Fournisseur de Silco, ancien mentor de Viktor, père d'Orianna"
+    },
+    {
+      "id": "ambessa",
+      "name": "Ambessa",
+      "aliases": [
+        "Ambessa Medarda",
+        "Matriarche de guerre"
+      ],
+      "firstAppearance": "Saison 1, épisode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Noxus",
+      "affiliation": [
+        "Noxus",
+        "Maison Medarda"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Générale noxienne",
+      "hint2": "Mère de Mel et Kino"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus",
+      "aliases": [
+        "Shérif Marcus"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Exécuteurs",
+        "Hommes de Silco"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 7"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Exécuteur, Shérif",
+      "hint2": "Successeur de Grayson, père de Ren"
+    },
+    {
+      "id": "grayson",
+      "name": "Grayson",
+      "aliases": [
+        "Shérif Grayson"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Exécuteurs"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Shérif",
+      "hint2": "Supérieure de Marcus, alliée secrète de Vander"
+    },
+    {
+      "id": "mylo",
+      "name": "Mylo",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Gang de Vander"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Voleur",
+      "hint2": "Frère adoptif de Vi et Powder, toujours à taquiner la plus jeune"
+    },
+    {
+      "id": "claggor",
+      "name": "Claggor",
+      "aliases": [
+        "Clag"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Gang de Vander"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Voleur, Bricoleur",
+      "hint2": "Frère adoptif de Vi et Powder, le plus calme de la bande"
+    },
+    {
+      "id": "benzo",
+      "name": "Benzo",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Gang de Vander"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Prêteur sur gages",
+      "hint2": "Ami de Vander, mentor d'Ekko"
+    },
+    {
+      "id": "deckard",
+      "name": "Deckard",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Hommes de Silco"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Homme de main",
+      "hint2": "Brute rivale de la bande de Vander, cobaye du Shimmer"
+    },
+    {
+      "id": "huck",
+      "name": "Huck",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Commune de Viktor"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Accro au Shimmer, Garde de la commune",
+      "hint2": "Client du Dernier Verre, guéri par le Héraut"
+    },
+    {
+      "id": "cassandra",
+      "name": "Cassandra Kiramman",
+      "aliases": [
+        "Conseillère Kiramman"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover",
+        "Maison Kiramman"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 1"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Conseillère de Piltover",
+      "hint2": "Mère de Caitlyn, épouse de Tobias"
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Kiramman",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Maison Kiramman"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Aristocrate",
+      "hint2": "Père de Caitlyn, époux de Cassandra"
+    },
+    {
+      "id": "salo",
+      "name": "Salo",
+      "aliases": [
+        "Allira Salo",
+        "Conseiller Salo"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover",
+        "Commune de Viktor"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Conseiller de Piltover",
+      "hint2": "Conseiller rival de Jayce, guéri par le Héraut"
+    },
+    {
+      "id": "shoola",
+      "name": "Shoola",
+      "aliases": [
+        "Conseillère Shoola"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Conseillère de Piltover",
+      "hint2": "Membre du Conseil, survivante de l'attentat"
+    },
+    {
+      "id": "bolbok",
+      "name": "Bolbok",
+      "aliases": [
+        "Irius Bolbok",
+        "Conseiller Bolbok"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Inconnue"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 1"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Conseiller de Piltover",
+      "hint2": "Conseiller à la peau grisâtre, victime de l'attentat contre le Conseil"
+    },
+    {
+      "id": "hoskel",
+      "name": "Hoskel",
+      "aliases": [
+        "Torman Hoskel",
+        "Conseiller Hoskel"
+      ],
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Conseil de Piltover"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 1"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Conseiller de Piltover",
+      "hint2": "Conseiller âgé, victime de l'attentat contre le Conseil"
+    },
+    {
+      "id": "ximena",
+      "name": "Ximena Talis",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Maison Talis"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mère de famille",
+      "hint2": "Mère de Jayce"
+    },
+    {
+      "id": "elora",
+      "name": "Elora",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Maison Medarda"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Assistante",
+      "hint2": "Assistante de Mel"
+    },
+    {
+      "id": "sky",
+      "name": "Sky Young",
+      "aliases": [
+        "Sky",
+        "Mlle Young"
+      ],
+      "firstAppearance": "Saison 1, épisode 4",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Académie de Piltover"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 8"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Assistante de recherche",
+      "hint2": "Amie d'enfance et assistante de Viktor"
+    },
+    {
+      "id": "babette",
+      "name": "Babette",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Yordle"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Tenancière de maison close",
+      "hint2": "Vieille connaissance de Vander, aide Vi à retrouver sa sœur"
+    },
+    {
+      "id": "finn",
+      "name": "Finn",
+      "firstAppearance": "Saison 1, épisode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Barons de la chimie"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 9"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Baron de la chimie",
+      "hint2": "Baron qui complote dans le dos de Silco"
+    },
+    {
+      "id": "renni",
+      "name": "Renni",
+      "firstAppearance": "Saison 1, épisode 7",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Barons de la chimie"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 1"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Baronne de la chimie, Mineuse",
+      "hint2": "Baronne dont le fils travaille dans une usine"
+    },
+    {
+      "id": "chross",
+      "name": "Chross",
+      "firstAppearance": "Saison 1, épisode 7",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Barons de la chimie"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Baron de la chimie",
+      "hint2": "Baron qui emploie Isha avant qu'elle rejoigne Jinx"
+    },
+    {
+      "id": "smeech",
+      "name": "Smeech",
+      "firstAppearance": "Saison 1, épisode 7",
+      "gender": "Homme",
+      "species": [
+        "Yordle"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Barons de la chimie"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 2"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Baron de la chimie",
+      "hint2": "Baron yordle traqué par Jinx et Sevika"
+    },
+    {
+      "id": "margot",
+      "name": "Margot",
+      "aliases": [
+        "Madame Margot"
+      ],
+      "firstAppearance": "Saison 1, épisode 7",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Barons de la chimie"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Baronne de la chimie",
+      "hint2": "Baronne présente aux réunions de Silco"
+    },
+    {
+      "id": "scar",
+      "name": "Scar",
+      "firstAppearance": "Saison 1, épisode 4",
+      "gender": "Homme",
+      "species": [
+        "Chiréen"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Firelights"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Membre des Firelights",
+      "hint2": "Second d'Ekko"
+    },
+    {
+      "id": "amara",
+      "name": "Amara",
+      "firstAppearance": "Saison 1, épisode 4",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Rose Noire"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 3"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Marchande, Mage",
+      "hint2": "Riche marchande alliée en secret à des mages"
+    },
+    {
+      "id": "isha",
+      "name": "Isha",
+      "aliases": [
+        "La gamine"
+      ],
+      "firstAppearance": "Saison 2, épisode 2",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Jinxers"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 6"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Ouvrière d'usine",
+      "hint2": "Petite fille muette qui suit Jinx partout"
+    },
+    {
+      "id": "loris",
+      "name": "Loris",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Exécuteurs"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Exécuteur",
+      "hint2": "Exécuteur de l'escouade de Caitlyn"
+    },
+    {
+      "id": "maddie",
+      "name": "Maddie Nolen",
+      "aliases": [
+        "Maddie",
+        "Officier Nolen"
+      ],
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Exécuteurs"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Exécutrice",
+      "hint2": "Jeune recrue de l'escouade de Caitlyn"
+    },
+    {
+      "id": "steb",
+      "name": "Steb",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Vastaya"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Exécuteurs"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Exécuteur",
+      "hint2": "Exécuteur à cornes de l'escouade de Caitlyn"
+    },
+    {
+      "id": "rictus",
+      "name": "Rictus",
+      "firstAppearance": "Saison 1, épisode 8",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Noxus",
+      "affiliation": [
+        "Noxus"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 6"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Garde du corps",
+      "hint2": "Garde du corps d'Ambessa"
+    },
+    {
+      "id": "lest",
+      "name": "Lest",
+      "firstAppearance": "Saison 2, épisode 3",
+      "gender": "Femme",
+      "species": [
+        "Vastaya"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Soigneuse",
+      "hint2": "Soigneuse vastaya qui aide Vi et Caitlyn"
+    },
+    {
+      "id": "gert",
+      "name": "Gert",
+      "firstAppearance": "Saison 2, épisode 4",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Jinxers"
+      ],
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Jinxer",
+      "hint2": "Fan de Jinx aux cheveux teints en bleu"
+    },
+    {
+      "id": "leblanc",
+      "name": "LeBlanc",
+      "aliases": [
+        "La Sorcière illusionniste",
+        "La Trompeuse"
+      ],
+      "firstAppearance": "Saison 2, épisode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Noxus",
+      "affiliation": [
+        "Rose Noire"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Matriarche de la Rose Noire, Mage",
+      "hint2": "Ennemie jurée de la famille Medarda"
+    },
+    {
+      "id": "kino",
+      "name": "Kino Medarda",
+      "aliases": [
+        "Kino"
+      ],
+      "firstAppearance": "Saison 1, épisode 8",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Noxus",
+      "affiliation": [
+        "Maison Medarda"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Guerrier noxien",
+      "hint2": "Grand frère de Mel"
+    },
+    {
+      "id": "mion",
+      "name": "Dame Mion",
+      "aliases": [
+        "Lady Mion",
+        "Mion de Binan"
+      ],
+      "firstAppearance": "Saison 1, épisode 8",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Ionie",
+      "affiliation": [
+        "Rose Noire"
+      ],
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Noble ionienne",
+      "hint2": "Otage d'Ambessa dans un souvenir de Mel"
+    },
+    {
+      "id": "felicia",
+      "name": "Felicia",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Révolutionnaires de Zaun"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Révolutionnaire, Mineuse",
+      "hint2": "Mère de Vi et Powder"
+    },
+    {
+      "id": "orianna",
+      "name": "Orianna",
+      "aliases": [
+        "Orianna Reveck"
+      ],
+      "firstAppearance": "Saison 2, épisode 4",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Golem"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Aucune",
+      "hint2": "Fille de Singed, gardée en stase"
+    },
+    {
+      "id": "jules",
+      "name": "Jules",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Trafiquante",
+      "hint2": "Associée de Vern, sort son couteau face à Huck"
+    },
+    {
+      "id": "vern",
+      "name": "Vern",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Trafiquant",
+      "hint2": "Associé de Jules, client du Dernier Verre"
+    },
+    {
+      "id": "thieram",
+      "name": "Thieram",
+      "aliases": [
+        "Chuck"
+      ],
+      "firstAppearance": "Saison 1, épisode 6",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Hommes de Silco"
+      ],
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Barman",
+      "hint2": "Remplace Vander derrière le bar du Dernier Verre"
+    },
+    {
+      "id": "gustove",
+      "name": "Gustove",
+      "aliases": [
+        "Gustove Jowler",
+        "The Scowler"
+      ],
+      "firstAppearance": "Saison 1, épisode 3",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Hommes de Silco"
+      ],
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Homme de main, Combattant de fosse",
+      "hint2": "Colosse tatoué battu trois fois par Vi"
+    },
+    {
+      "id": "ren",
+      "name": "Ren",
+      "firstAppearance": "Saison 1, épisode 5",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "origin": "Piltover",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Enfant",
+      "hint2": "Fille de Marcus, menacée par Silco"
+    },
+    {
+      "id": "rio",
+      "name": "Rio",
+      "firstAppearance": "Saison 1, épisode 6",
+      "gender": "Femme",
+      "species": [
+        "Créature"
+      ],
+      "origin": "Zaun",
+      "affiliation": [
+        "Aucune"
+      ],
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Cobaye",
+      "hint2": "Créature régénératrice à l'origine du Shimmer"
+    }
+  ]
+}
