@@ -361,9 +361,8 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
           <p className="text-center">
             {stripAccents(`Tu as trouvé ${target.name} en ${attempts} essai${attempts > 1 ? "s" : ""} !`)}
           </p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>

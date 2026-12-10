@@ -234,9 +234,8 @@ export function OpeningGuessBoard({ universeId, answerLabel, note, answers, trac
           <p className="text-center">
             {stripAccents(`${target.label} · « ${target.title} » trouvé en ${attempts} essai${attempts > 1 ? "s" : ""} !`)}
           </p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>
