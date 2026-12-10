@@ -27,13 +27,13 @@ const SUBS = [
     importance: "films et séries Marvel Studios, Netflix, ABC, Hulu, What If…?",
   },
   { id: "ssu", name: "Sony's Spider-Man Universe", franchise: "SSU", category: "films-series", importance: "Venom, Morbius, Madame Web, Kraven" },
-  { id: "x-men-fox", name: "X-Men (films Fox)", franchise: "Fox X-Men", category: "films-series", importance: "X-Men, Wolverine, Deadpool, Logan, New Mutants" },
+  { id: "x-men-fox", name: "X-Men (films Fox)", franchise: "Fox X-Men", category: "films-series", importance: "X-Men, Wolverine, Deadpool, Logan, New Mutants, Legion, The Gifted" },
   {
     id: "quatre-fantastiques-fox",
     name: "Les 4 Fantastiques (Fox)",
     franchise: "Fox Fantastiques",
     category: "films-series",
-    importance: "films 2005 et 2007",
+    importance: "films 2005, 2007 et 2015",
   },
   { id: "spider-man-raimi", name: "Spider-Man (trilogie Raimi)", franchise: "Raimi-Verse", category: "films-series", importance: "films 2002–2007" },
   {
@@ -81,7 +81,7 @@ const INDEPENDANT_SAGA = {
 /** Dans un univers dérivé, les persos de la franchise sont plus connus : +1 cran (sauf Impossible). */
 const DIFFICULTY_UP = { Facile: "Très Facile", Moyen: "Facile", Difficile: "Moyen" };
 
-const KEEP_EARTH = new Set(["mcu", "x-men-fox"]);
+const KEEP_EARTH = new Set(["mcu", "x-men-fox", "quatre-fantastiques-fox"]);
 
 const clone = (o) => JSON.parse(JSON.stringify(o));
 const fm = src.fieldMapping;
@@ -151,6 +151,8 @@ for (const sub of SUBS) {
 
   // Ordre des œuvres limité à celles des persos de l'univers.
   const used = new Set(characters.map((c) => c.firstAppearance));
+  // Saisons de mort des statuts sans spoiler (statusTimeline) : doivent rester dans l'ordre.
+  for (const c of characters) for (const step of c.statusTimeline ?? []) if (step.from) used.add(step.from);
   mapping.firstAppearance.order = Object.fromEntries(
     Object.entries(order)
       .map(([y, list]) => [y, list.filter((l) => used.has(l))])
@@ -176,7 +178,7 @@ for (const sub of SUBS) {
     delete mapping.universe;
     for (const c of characters) delete c.universe;
   }
-  // Terre utile seulement là où le multivers compte (MCU : What If, Loki, 838… ; Fox : Logan, Deadpool 2).
+  // Terre utile seulement là où le multivers compte (MCU : What If, Loki, 838… ; Fox : Logan, Deadpool 2, Legion, The Gifted ; 4 Fantastiques : 2005 vs 2015).
   if (!KEEP_EARTH.has(sub.id) || distinct(characters, "earth") <= 1) {
     delete mapping.earth;
     for (const c of characters) delete c.earth;
