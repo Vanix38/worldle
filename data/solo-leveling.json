@@ -1,0 +1,1842 @@
+{
+  "id": "solo-leveling",
+  "name": "Solo Leveling",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Inconnu (la plupart des monstres)."
+    },
+    "race": {
+      "header": "Race",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Humain, Bête magique, Démon, Fourmi, Orc, Elfe des glaces, Dragon, Mort-vivant, Humanoïde, Statue ou Monarque. Une ombre garde la race de la créature d'origine."
+    },
+    "rank": {
+      "header": "Rang",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "description": "Rang de chasseur (ou rang de la créature d'après le wiki) : de E à S, puis Niveau national. « Aucun » pour les non-chasseurs, « ? » si inconnu. Sans spoiler : le rang de Jinwoo change avec ta progression.",
+      "order": [
+        "Aucun",
+        "Rang E",
+        "Rang D",
+        "Rang C",
+        "Rang B",
+        "Rang A",
+        "Rang S",
+        "Niveau national"
+      ]
+    },
+    "class": {
+      "header": "Classe",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Classe de chasseur : Combattant, Mage, Assassin, Tank, Soigneur, Ranger, Nécromancien… « Aucune » pour les non-chasseurs et les monstres, « ? » si inconnue."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Guildes (Chasseurs, Tigre blanc, Fiend, Draw Sword…), Associations, Armée des ombres, Château du démon, Raid de Jeju… Orange si une affiliation est commune."
+    },
+    "country": {
+      "header": "Pays",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Corée du Sud, Japon, États-Unis, Chine, ou « Autre monde » pour les créatures venues des portails."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Premier épisode de l'anime où le perso apparaît, même brièvement (flèche avant/après).",
+      "order": {
+        "Saison 1": [
+          "Épisode 1",
+          "Épisode 2",
+          "Épisode 3",
+          "Épisode 4",
+          "Épisode 5",
+          "Épisode 6",
+          "Épisode 7",
+          "Épisode 8",
+          "Épisode 9",
+          "Épisode 10",
+          "Épisode 11",
+          "Épisode 12"
+        ],
+        "Saison 2 : Arise from the Shadow": [
+          "Épisode 13",
+          "Épisode 14",
+          "Épisode 15",
+          "Épisode 16",
+          "Épisode 17",
+          "Épisode 18",
+          "Épisode 19",
+          "Épisode 20",
+          "Épisode 21",
+          "Épisode 22",
+          "Épisode 23",
+          "Épisode 24",
+          "Épisode 25"
+        ]
+      }
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Ombre (extrait par Jinwoo). Sans spoiler : un changement n'apparaît qu'une fois l'épisode où il arrive coché dans ta progression."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "ability": {
+      "header": "Capacité",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Capacité",
+        "icon": "FaBolt",
+        "order": 2
+      }
+    },
+    "arc": {
+      "header": "Arc",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Arc de sa 1ʳᵉ apparition",
+        "icon": "FaBookOpen",
+        "order": 3
+      },
+      "order": [
+        "Arc du double donjon",
+        "Arc du réveil",
+        "Arc de la trahison de Hwang Dongsuk",
+        "Arc du donjon des prisonniers",
+        "Arc du raid de Yoo Jinho",
+        "Arc du changement de classe",
+        "Arc de la porte rouge",
+        "Arc du Château du démon",
+        "Arc de la réévaluation",
+        "Arc de la Guilde des Chasseurs",
+        "Arc du retour au Château du démon",
+        "Arc de l'île de Jeju"
+      ]
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche"
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "race": 1,
+    "rank": 0.914,
+    "class": 0.857,
+    "affiliation": 1,
+    "country": 1,
+    "firstAppearance": 1,
+    "status": 1,
+    "role": 1,
+    "ability": 1,
+    "arc": 1,
+    "difficulty": 1,
+    "aliases": 0.943
+  },
+  "characters": [
+    {
+      "id": "atsushi-kumamoto",
+      "name": "Atsushi Kumamoto",
+      "aliases": [
+        "Kumamoto"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde Draw Sword",
+        "Raid de Jeju"
+      ],
+      "country": "Japon",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Chasseur japonais masqué de l'équipe de Goto",
+      "ability": "Combattant de rang S",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "baek-yoonho",
+      "name": "Baek Yoonho",
+      "aliases": [
+        "Baek Yoon-Ho"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde du Tigre blanc",
+        "Raid de Jeju"
+      ],
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Maître de la Guilde du Tigre blanc",
+      "ability": "Se transforme en tigre blanc (bestialisation)",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "baran",
+      "name": "Baran",
+      "aliases": [
+        "Roi démon Baran",
+        "Roi des démons"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Château du démon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 20",
+      "status": "Mort",
+      "role": "Roi des démons au sommet du Château du démon",
+      "ability": "Foudre blanche, chevauche une wyverne",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "baruka",
+      "name": "Baruka",
+      "aliases": [],
+      "gender": "Homme",
+      "race": "Elfe des glaces",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "role": "Chef des elfes des glaces de la porte rouge",
+      "ability": "Assassin des neiges ultra-rapide",
+      "arc": "Arc de la porte rouge",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 14"
+        }
+      ]
+    },
+    {
+      "id": "beru",
+      "name": "Beru",
+      "aliases": [
+        "Roi des fourmis",
+        "Ant King"
+      ],
+      "gender": "Homme",
+      "race": "Fourmi",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Fourmis de Jeju",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 22",
+      "status": "Vivant",
+      "role": "Roi des fourmis de Jeju devenu maréchal de l'armée des ombres",
+      "ability": "Vitesse, griffes et poison ; soigne en ombre",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Très facile",
+      "affiliationTimeline": [
+        {
+          "value": "Fourmis de Jeju"
+        },
+        {
+          "value": "Armée des ombres",
+          "from": "Épisode 25"
+        }
+      ],
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 24"
+        },
+        {
+          "value": "Ombre",
+          "from": "Épisode 25"
+        }
+      ]
+    },
+    {
+      "id": "buryura",
+      "name": "Buryura",
+      "aliases": [
+        "Arachnide géante Buryura",
+        "Araignée géante"
+      ],
+      "gender": "Inconnu",
+      "race": "Bête magique",
+      "rank": "Rang C",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Araignée géante, boss du donjon des insectes",
+      "ability": "Crache des toiles et du poison",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "cerbere",
+      "name": "Cerbère",
+      "aliases": [
+        "Cerberus",
+        "Gardien des enfers"
+      ],
+      "gender": "Inconnu",
+      "race": "Bête magique",
+      "rank": "Rang A",
+      "class": "Aucune",
+      "affiliation": "Château du démon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 7",
+      "status": "Mort",
+      "role": "Chien à trois têtes gardien de l'entrée du Château du démon",
+      "ability": "Rage du gardien",
+      "arc": "Arc du donjon des prisonniers",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cha-hae-in",
+      "name": "Cha Hae-In",
+      "aliases": [
+        "Hae-In",
+        "La danseuse"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde des Chasseurs",
+        "Raid de Jeju"
+      ],
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Vice-maîtresse de la Guilde des Chasseurs, sensible à l'odeur de mana",
+      "ability": "Escrime de rang S (« Danse de l'épée »)",
+      "arc": "Arc du double donjon",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "cho-kyuhwan",
+      "name": "Cho Kyuhwan",
+      "aliases": [
+        "Kyuhwan"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang C",
+      "class": "Mage",
+      "affiliation": "Équipe de Hwang Dongsuk",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Mage de l'équipe de Hwang Dongsuk",
+      "ability": "Magie",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "choi-jong-in",
+      "name": "Choi Jong-In",
+      "aliases": [
+        "Choi Jongin",
+        "Ultime chasseur"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Mage",
+      "affiliation": [
+        "Guilde des Chasseurs",
+        "Raid de Jeju"
+      ],
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Maître de la Guilde des Chasseurs, à lunettes et cheveux rouges",
+      "ability": "Mage de feu (« Ultime chasseur »)",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "choi-yoora",
+      "name": "Choi Yoora",
+      "aliases": [
+        "Yoora"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Aucun",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "role": "Infirmière de l'hôpital où se réveille Jinwoo",
+      "ability": "Infirmière",
+      "arc": "Arc du réveil",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "esil-radiru",
+      "name": "Esil Radiru",
+      "aliases": [
+        "Esil"
+      ],
+      "gender": "Femme",
+      "race": "Démon",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Château du démon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "role": "Princesse démone du clan Radiru qui accompagne Jinwoo",
+      "ability": "Noble démone à la lance",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gina",
+      "name": "Gina",
+      "aliases": [],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Mage",
+      "affiliation": "Guilde des Chasseurs",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 6",
+      "status": "Vivant",
+      "role": "Mage de la Guilde des Chasseurs à la cape rouge",
+      "ability": "Magie offensive",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "go-gunhee",
+      "name": "Go Gunhee",
+      "aliases": [
+        "Président Go",
+        "Go Gun-Hee"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": "Association des chasseurs coréens",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Président de l'Association des chasseurs coréens",
+      "ability": "Ancien chasseur de rang S à la force physique colossale",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "golem-de-pierre",
+      "name": "Golem de pierre",
+      "aliases": [
+        "Stone Golem"
+      ],
+      "gender": "Inconnu",
+      "race": "Bête magique",
+      "rank": "Rang D",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 4",
+      "status": "Mort",
+      "role": "Golem géant, boss d'un donjon de rang D",
+      "ability": "Force brute de pierre",
+      "arc": "Arc du réveil",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "goo-juntae",
+      "name": "Goo Juntae",
+      "aliases": [
+        "Juntae"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang D",
+      "class": "?",
+      "affiliation": "Équipe de Hwang Dongsuk",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Membre de l'équipe de Hwang Dongsuk",
+      "ability": "Chasseur de rang D",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "goto-ryuji",
+      "name": "Goto Ryuji",
+      "aliases": [
+        "Goto",
+        "Ryuji Goto"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde Draw Sword",
+        "Association des chasseurs japonais",
+        "Raid de Jeju"
+      ],
+      "country": "Japon",
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "role": "Meilleur chasseur du Japon, maître de la Guilde Draw Sword",
+      "ability": "Combattant de rang S",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Facile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 23"
+        }
+      ]
+    },
+    {
+      "id": "han-semi",
+      "name": "Han Semi",
+      "aliases": [
+        "Semi"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Soigneur",
+      "affiliation": "Guilde des Chasseurs",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Soigneuse de l'équipe d'assaut de la Guilde des Chasseurs",
+      "ability": "Soins",
+      "arc": "Arc du changement de classe",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "han-song-yi",
+      "name": "Han Song-Yi",
+      "aliases": [
+        "Song-Yi"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang E",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Meilleure amie de Jinah qui rêve de devenir chasseuse",
+      "ability": "Chasseuse éveillée de rang E",
+      "arc": "Arc du double donjon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hanekawa",
+      "name": "Hanekawa",
+      "aliases": [],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde Draw Sword",
+        "Association des chasseurs japonais",
+        "Raid de Jeju"
+      ],
+      "country": "Japon",
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "role": "Interprète de l'équipe japonaise",
+      "ability": "Chasseuse de rang A",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hwang-dongsoo",
+      "name": "Hwang Dongsoo",
+      "aliases": [
+        "Dongsoo",
+        "Hwang Dong-Soo"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": "Guilde Scavenger",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 6",
+      "status": "Vivant",
+      "role": "Chasseur de rang S installé aux États-Unis, frère de Dongsuk",
+      "ability": "Combattant de rang S assoiffé de vengeance",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hwang-dongsuk",
+      "name": "Hwang Dongsuk",
+      "aliases": [
+        "Dongsuk",
+        "Hwang Dong-Suk"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang C",
+      "class": "Tank",
+      "affiliation": "Équipe de Hwang Dongsuk",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Chef d'équipe qui abandonne Jinwoo et Jinho dans le donjon des araignées",
+      "ability": "Tank de rang C",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Moyen",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "igris",
+      "name": "Igris",
+      "aliases": [
+        "Igris le Sanguinaire",
+        "Commandant Igris",
+        "Chevalier rouge"
+      ],
+      "gender": "Homme",
+      "race": "Humanoïde",
+      "rank": "Rang A",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Chevalier en armure rouge de l'épreuve du changement de classe",
+      "ability": "Maître épéiste, chevalier d'ombre le plus fidèle",
+      "arc": "Arc du changement de classe",
+      "difficulty": "Très facile",
+      "affiliationTimeline": [
+        {
+          "value": "Aucune"
+        },
+        {
+          "value": "Armée des ombres",
+          "from": "Épisode 12"
+        }
+      ],
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Ombre",
+          "from": "Épisode 12"
+        }
+      ]
+    },
+    {
+      "id": "jinsuk",
+      "name": "Jinsuk",
+      "aliases": [
+        "Jin-Suk"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang C",
+      "class": "Ranger",
+      "affiliation": "Équipe de Hwang Dongsuk",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Archer de l'équipe de Hwang Dongsuk",
+      "ability": "Tir à l'arc",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "joo-jae-hwan",
+      "name": "Joo Jae-Hwan",
+      "aliases": [
+        "Jae-Hwan"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang D",
+      "class": "?",
+      "affiliation": "Groupe du double donjon",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Chasseur en sweat à capuche qui tente de fuir le double donjon",
+      "ability": "Chasseur de rang D",
+      "arc": "Arc du double donjon",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 2"
+        }
+      ]
+    },
+    {
+      "id": "jung-yoontae",
+      "name": "Jung Yoontae",
+      "aliases": [
+        "Yoontae"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "?",
+      "affiliation": "Guilde des Chevaliers",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Vice-maître de la Guilde des Chevaliers",
+      "ability": "Chasseur de rang A à l'épée",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kaisel",
+      "name": "Kaisel",
+      "aliases": [
+        "Kaisellin",
+        "Wyverne"
+      ],
+      "gender": "Inconnu",
+      "race": "Dragon",
+      "rank": "Rang A",
+      "class": "Aucune",
+      "affiliation": "Château du démon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "role": "Wyverne blanche de Baran devenue monture d'ombre",
+      "ability": "Vol, monture de Jinwoo",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": "Château du démon"
+        },
+        {
+          "value": "Armée des ombres",
+          "from": "Épisode 21"
+        }
+      ],
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Ombre",
+          "from": "Épisode 21"
+        }
+      ]
+    },
+    {
+      "id": "kanae-tawata",
+      "name": "Kanae Tawata",
+      "aliases": [
+        "Tawata"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde Draw Sword",
+        "Raid de Jeju"
+      ],
+      "country": "Japon",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Chasseuse japonaise de rang S de l'équipe de Goto",
+      "ability": "Combattante de rang S",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kang-jeongho",
+      "name": "Kang Jeongho",
+      "aliases": [
+        "Jeongho"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "?",
+      "class": "?",
+      "affiliation": "Groupe du double donjon",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Survivant du double donjon tué dans le donjon des prisonniers",
+      "ability": "Chasseur de bas rang",
+      "arc": "Arc du double donjon",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 9"
+        }
+      ]
+    },
+    {
+      "id": "kang-taeshik",
+      "name": "Kang Taeshik",
+      "aliases": [
+        "Taeshik",
+        "Kang Tae-Shik"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang B",
+      "class": "Assassin",
+      "affiliation": "Association des chasseurs coréens",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "role": "Inspecteur de l'Association qui assassine des chasseurs en donjon",
+      "ability": "Assassin furtif (Discrétion)",
+      "arc": "Arc du réveil",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kasaka",
+      "name": "Kasaka",
+      "aliases": [
+        "Kasaka aux crocs bleus venimeux",
+        "Serpent"
+      ],
+      "gender": "Inconnu",
+      "race": "Bête magique",
+      "rank": "Rang C",
+      "class": "Aucune",
+      "affiliation": "Aucune",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 4",
+      "status": "Mort",
+      "role": "Serpent géant, boss du premier donjon instantané",
+      "ability": "Crocs venimeux paralysants",
+      "arc": "Arc du réveil",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kim-chul",
+      "name": "Kim Chul",
+      "aliases": [
+        "Iron",
+        "Kim Cheol"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Tank",
+      "affiliation": "Guilde du Tigre blanc",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "role": "Tank arrogant du Tigre blanc devenu l'ombre « Iron »",
+      "ability": "Tank de rang A au bouclier, puis soldat d'ombre",
+      "arc": "Arc du réveil",
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": "Guilde du Tigre blanc"
+        },
+        {
+          "value": "Armée des ombres",
+          "from": "Épisode 14"
+        }
+      ],
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Ombre",
+          "from": "Épisode 14"
+        }
+      ]
+    },
+    {
+      "id": "kim-sangshik",
+      "name": "Kim Sangshik",
+      "aliases": [
+        "Kim Sang-Shik"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang D",
+      "class": "?",
+      "affiliation": "Groupe du double donjon",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Chasseur vétéran du double donjon, père de famille",
+      "ability": "Chasseur à l'épée de rang D",
+      "arc": "Arc du double donjon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laura",
+      "name": "Laura",
+      "aliases": [],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "?",
+      "class": "?",
+      "affiliation": "Guilde Scavenger",
+      "country": "États-Unis",
+      "firstAppearance": "Épisode 7",
+      "status": "Vivant",
+      "role": "Secrétaire de la Guilde Scavenger",
+      "ability": "Secrétaire impassible",
+      "arc": "Arc du donjon des prisonniers",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lee-bora",
+      "name": "Lee Bora",
+      "aliases": [
+        "Bora"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Mage",
+      "affiliation": "Guilde des Chasseurs",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 6",
+      "status": "Vivant",
+      "role": "Mage de la Guilde des Chasseurs en tenue de soubrette gothique",
+      "ability": "Magie de rang A",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lee-chul-jin",
+      "name": "Lee Chul-Jin",
+      "aliases": [
+        "Chul-Jin"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang C",
+      "class": "?",
+      "affiliation": "Équipe de Hwang Dongsuk",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Membre de l'équipe de Hwang Dongsuk",
+      "ability": "Chasseur de rang C",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "lee-eunseok",
+      "name": "Lee Eunseok",
+      "aliases": [
+        "Eunseok"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "?",
+      "affiliation": "Raid de Jeju",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "role": "Chasseur de rang S tombé lors d'un précédent raid de Jeju",
+      "ability": "Chasseur indépendant de rang S",
+      "arc": "Arc du double donjon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lee-joohee",
+      "name": "Lee Joohee",
+      "aliases": [
+        "Joohee",
+        "Lee Joo-Hee"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang B",
+      "class": "Soigneur",
+      "affiliation": "Groupe du double donjon",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Soigneuse proche de Jinwoo qui veut arrêter le métier",
+      "ability": "Soins",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "lee-minsung",
+      "name": "Lee Minsung",
+      "aliases": [
+        "Minsung"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "?",
+      "affiliation": "Guilde Fiend",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 18",
+      "status": "Vivant",
+      "role": "Acteur célèbre et vice-maître de la Guilde Fiend",
+      "ability": "Chasseur de rang A et star de télé",
+      "arc": "Arc de la Guilde des Chasseurs",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lim-tae-gyu",
+      "name": "Lim Tae-Gyu",
+      "aliases": [
+        "Lim Taegyu"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Ranger",
+      "affiliation": [
+        "Guilde Fiend",
+        "Raid de Jeju"
+      ],
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 19",
+      "status": "Vivant",
+      "role": "Maître de la Guilde Fiend",
+      "ability": "Archer de rang S",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "liu-zhigang",
+      "name": "Liu Zhigang",
+      "aliases": [
+        "Zhigang"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Niveau national",
+      "class": "Combattant",
+      "affiliation": "Aucune",
+      "country": "Chine",
+      "firstAppearance": "Épisode 25",
+      "status": "Vivant",
+      "role": "Meilleur chasseur de Chine, de niveau national",
+      "ability": "Combattant de niveau national",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ma-dongwook",
+      "name": "Ma Dongwook",
+      "aliases": [
+        "Dongwook"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Tank",
+      "affiliation": [
+        "Guilde Fame",
+        "Raid de Jeju"
+      ],
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Maître de la Guilde Fame",
+      "ability": "Tank de rang S",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "matsumoto-shigeo",
+      "name": "Matsumoto Shigeo",
+      "aliases": [
+        "Matsumoto",
+        "Président Matsumoto"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "?",
+      "class": "Aucune",
+      "affiliation": "Association des chasseurs japonais",
+      "country": "Japon",
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "role": "Président de l'Association des chasseurs japonais",
+      "ability": "Dirigeant au cigare",
+      "arc": "Arc du retour au Château du démon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "metus",
+      "name": "Metus",
+      "aliases": [
+        "Liche Metus"
+      ],
+      "gender": "Homme",
+      "race": "Mort-vivant",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Château du démon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 15",
+      "status": "Mort",
+      "role": "Liche du Château du démon",
+      "ability": "Nécromancie",
+      "arc": "Arc du Château du démon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "min-byung-gyu",
+      "name": "Min Byung-Gyu",
+      "aliases": [
+        "Byung-Gyu"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Soigneur",
+      "affiliation": "Raid de Jeju",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Meilleur soigneur de Corée, revenu pour le raid de Jeju",
+      "ability": "Soins de rang S, sauve les chasseurs blessés",
+      "arc": "Arc du double donjon",
+      "difficulty": "Moyen",
+      "affiliationTimeline": [
+        {
+          "value": "Raid de Jeju"
+        },
+        {
+          "value": [
+            "Raid de Jeju",
+            "Armée des ombres"
+          ],
+          "from": "Épisode 25"
+        }
+      ],
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 23"
+        },
+        {
+          "value": "Ombre",
+          "from": "Épisode 25"
+        }
+      ]
+    },
+    {
+      "id": "minoru-hoshino",
+      "name": "Minoru Hoshino",
+      "aliases": [
+        "Hoshino"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": [
+        "Guilde Draw Sword",
+        "Raid de Jeju"
+      ],
+      "country": "Japon",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Chasseur japonais de rang S blond de l'équipe de Goto",
+      "ability": "Combattant de rang S",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "park-beom-shik",
+      "name": "Park Beom-Shik",
+      "aliases": [
+        "Park Gi-Sool"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang D",
+      "class": "Combattant",
+      "affiliation": "Groupe du double donjon",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Chasseur du double donjon qui sauve Jinwoo d'un gobelin",
+      "ability": "Combattant de rang D",
+      "arc": "Arc du double donjon",
+      "difficulty": "Difficile",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 2"
+        }
+      ]
+    },
+    {
+      "id": "park-heejin",
+      "name": "Park Heejin",
+      "aliases": [
+        "Heejin",
+        "Park Hee-Jin"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang B",
+      "class": "Mage",
+      "affiliation": "Guilde du Tigre blanc",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 3",
+      "status": "Vivant",
+      "role": "Mage du Tigre blanc présente lors de la porte rouge",
+      "ability": "Magie de détection et de soutien",
+      "arc": "Arc du réveil",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "park-jongsoo",
+      "name": "Park Jongsoo",
+      "aliases": [
+        "Jongsoo"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Tank",
+      "affiliation": "Guilde des Chevaliers",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Maître de la Guilde des Chevaliers",
+      "ability": "Tank de rang A",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "park-kyung-hye",
+      "name": "Park Kyung-Hye",
+      "aliases": [
+        "Mère de Jinwoo"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Aucun",
+      "class": "Aucune",
+      "affiliation": "Famille Sung",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Mère de Jinwoo plongée dans le sommeil éternel",
+      "ability": "Atteinte du syndrome du sommeil éternel",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rakan",
+      "name": "Rakan",
+      "aliases": [
+        "Monarque des crocs",
+        "Roi des bêtes"
+      ],
+      "gender": "Homme",
+      "race": "Monarque",
+      "rank": "?",
+      "class": "Aucune",
+      "affiliation": "Monarques",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 25",
+      "status": "Vivant",
+      "role": "Roi des bêtes et Monarque des crocs",
+      "ability": "Transformation bestiale",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "reiji-sugimoto",
+      "name": "Reiji Sugimoto",
+      "aliases": [
+        "Sugimoto"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "?",
+      "affiliation": [
+        "Guilde Draw Sword",
+        "Association des chasseurs japonais"
+      ],
+      "country": "Japon",
+      "firstAppearance": "Épisode 22",
+      "status": "Vivant",
+      "role": "Chasseur japonais de la Guilde Draw Sword resté au Japon",
+      "ability": "Chasseur de rang S",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "reine-des-fourmis",
+      "name": "Reine des fourmis",
+      "aliases": [
+        "Ant Queen"
+      ],
+      "gender": "Femme",
+      "race": "Fourmi",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Fourmis de Jeju",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 23",
+      "status": "Mort",
+      "role": "Reine des fourmis géantes de l'île de Jeju",
+      "ability": "Pond une armée de fourmis",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "seo-jiwoo",
+      "name": "Seo Jiwoo",
+      "aliases": [
+        "Jiwoo"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Combattant",
+      "affiliation": "Guilde des Chasseurs",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "role": "Combattante de l'équipe d'assaut de la Guilde des Chasseurs",
+      "ability": "Combattante aux gantelets",
+      "arc": "Arc du changement de classe",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shin-seokjin",
+      "name": "Shin Seokjin",
+      "aliases": [
+        "Seokjin"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Mage",
+      "affiliation": "Guilde des Chasseurs",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 17",
+      "status": "Vivant",
+      "role": "Mage de l'équipe d'assaut de la Guilde des Chasseurs",
+      "ability": "Magie de feu",
+      "arc": "Arc de la Guilde des Chasseurs",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sillad",
+      "name": "Sillad",
+      "aliases": [
+        "Monarque du givre",
+        "Roi des neiges"
+      ],
+      "gender": "Homme",
+      "race": "Monarque",
+      "rank": "?",
+      "class": "Aucune",
+      "affiliation": "Monarques",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 25",
+      "status": "Vivant",
+      "role": "Roi du peuple des neiges et Monarque du givre",
+      "ability": "Glace",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "son-kihoon",
+      "name": "Son Kihoon",
+      "aliases": [
+        "Kihoon"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Tank",
+      "affiliation": "Guilde des Chasseurs",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 6",
+      "status": "Vivant",
+      "role": "Chef de l'équipe d'assaut B de la Guilde des Chasseurs",
+      "ability": "Tank de rang A",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "song-chi-yul",
+      "name": "Song Chi-Yul",
+      "aliases": [
+        "Song Chiyul",
+        "Monsieur Song"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang C",
+      "class": "Mage",
+      "affiliation": "Groupe du double donjon",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Chef du raid du double donjon, instructeur de kendo",
+      "ability": "Magie de feu",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "statue-de-dieu",
+      "name": "Statue de Dieu",
+      "aliases": [
+        "Dieu",
+        "Statue of God",
+        "Statue souriante"
+      ],
+      "gender": "Inconnu",
+      "race": "Statue",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Temple de Cartenon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Statue géante du double donjon qui massacre les chasseurs",
+      "ability": "Lance des rayons par les yeux et écrase ceux qui enfreignent les règles",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sukmin",
+      "name": "Sukmin",
+      "aliases": [
+        "Min Seok"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang D",
+      "class": "Assassin",
+      "affiliation": "Équipe de Hwang Dongsuk",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "role": "Membre de l'équipe de Hwang Dongsuk",
+      "ability": "Assassin de rang D",
+      "arc": "Arc de la trahison de Hwang Dongsuk",
+      "difficulty": "Impossible",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 6"
+        }
+      ]
+    },
+    {
+      "id": "sung-il-hwan",
+      "name": "Sung Il-Hwan",
+      "aliases": [
+        "Il-Hwan",
+        "Père de Jinwoo"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang S",
+      "class": "Combattant",
+      "affiliation": "Famille Sung",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 15",
+      "status": "Vivant",
+      "role": "Père disparu de Jinwoo, revenu d'une porte",
+      "ability": "Chasseur de rang S d'une force hors norme",
+      "arc": "Arc du Château du démon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sung-jinah",
+      "name": "Sung Jinah",
+      "aliases": [
+        "Jinah",
+        "Sung Jin-Ah"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "rank": "Aucun",
+      "class": "Aucune",
+      "affiliation": "Famille Sung",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Petite sœur lycéenne de Jinwoo",
+      "ability": "N'est pas chasseuse",
+      "arc": "Arc du double donjon",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sung-jinwoo",
+      "name": "Sung Jinwoo",
+      "aliases": [
+        "Jinwoo",
+        "Sung Jin-Woo",
+        "Jin-Woo",
+        "Le chasseur le plus faible",
+        "Monarque des ombres"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang E",
+      "class": "Combattant",
+      "affiliation": [
+        "Groupe du double donjon",
+        "Famille Sung"
+      ],
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Chasseur surnommé « le plus faible de l'humanité », choisi par le Système",
+      "ability": "Monte en niveau seul et lève une armée d'ombres (« Arise »)",
+      "arc": "Arc du double donjon",
+      "difficulty": "Très facile",
+      "rankTimeline": [
+        {
+          "value": "Rang E"
+        },
+        {
+          "value": "Rang S",
+          "from": "Épisode 19"
+        }
+      ],
+      "classTimeline": [
+        {
+          "value": "Combattant"
+        },
+        {
+          "value": "Nécromancien",
+          "from": "Épisode 12"
+        }
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Groupe du double donjon",
+            "Famille Sung"
+          ]
+        },
+        {
+          "value": [
+            "Groupe du double donjon",
+            "Famille Sung",
+            "Armée des ombres"
+          ],
+          "from": "Épisode 12"
+        },
+        {
+          "value": [
+            "Famille Sung",
+            "Armée des ombres",
+            "Guilde Ahjin"
+          ],
+          "from": "Épisode 21"
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "name": "Tank",
+      "aliases": [
+        "Ours des glaces"
+      ],
+      "gender": "Inconnu",
+      "race": "Bête magique",
+      "rank": "?",
+      "class": "Aucune",
+      "affiliation": "Armée des ombres",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 14",
+      "status": "Ombre",
+      "role": "Ours des glaces alpha devenu soldat d'ombre",
+      "ability": "Monture et force brute",
+      "arc": "Arc de la porte rouge",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "thomas-andre",
+      "name": "Thomas Andre",
+      "aliases": [
+        "Goliath"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Niveau national",
+      "class": "Tank",
+      "affiliation": "Guilde Scavenger",
+      "country": "États-Unis",
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "role": "Maître de la Guilde Scavenger, chasseur de niveau national",
+      "ability": "Corps de géant quasi indestructible",
+      "arc": "Arc de l'île de Jeju",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "tusk",
+      "name": "Tusk",
+      "aliases": [
+        "Kargalgan",
+        "Grand chaman orc"
+      ],
+      "gender": "Homme",
+      "race": "Orc",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Orcs supérieurs",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 17",
+      "status": "Vivant",
+      "role": "Grand chaman des orcs supérieurs devenu mage d'ombre",
+      "ability": "Magie de gravité et hymnes de soutien",
+      "arc": "Arc de la Guilde des Chasseurs",
+      "difficulty": "Facile",
+      "affiliationTimeline": [
+        {
+          "value": "Orcs supérieurs"
+        },
+        {
+          "value": "Armée des ombres",
+          "from": "Épisode 18"
+        }
+      ],
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Ombre",
+          "from": "Épisode 18"
+        }
+      ]
+    },
+    {
+      "id": "vulcan",
+      "name": "Vulcan",
+      "aliases": [
+        "Roi démon Vulcan"
+      ],
+      "gender": "Homme",
+      "race": "Démon",
+      "rank": "Rang S",
+      "class": "Aucune",
+      "affiliation": "Château du démon",
+      "country": "Autre monde",
+      "firstAppearance": "Épisode 15",
+      "status": "Mort",
+      "role": "Seigneur démon gardien d'un étage du Château du démon",
+      "ability": "Flammes et force démoniaque",
+      "arc": "Arc du Château du démon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "woo-jinchul",
+      "name": "Woo Jinchul",
+      "aliases": [
+        "Woo Jin-Chul"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang A",
+      "class": "Combattant",
+      "affiliation": "Association des chasseurs coréens",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Chef de l'équipe de surveillance de l'Association, en lunettes noires",
+      "ability": "Combattant de rang A chargé d'enquêter sur les chasseurs",
+      "arc": "Arc du double donjon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "yoo-jinho",
+      "name": "Yoo Jinho",
+      "aliases": [
+        "Jinho",
+        "Yoo Jin-Ho"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Rang D",
+      "class": "Tank",
+      "affiliation": "Groupe Yoojin",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "role": "Fils du patron de Yoojin Construction, fidèle « grand frère » de Jinwoo",
+      "ability": "Tank de rang D très bien équipé (et très riche)",
+      "arc": "Arc du double donjon",
+      "difficulty": "Très facile",
+      "affiliationTimeline": [
+        {
+          "value": "Groupe Yoojin"
+        },
+        {
+          "value": [
+            "Groupe Yoojin",
+            "Guilde Ahjin"
+          ],
+          "from": "Épisode 21"
+        }
+      ]
+    },
+    {
+      "id": "yoo-myunghan",
+      "name": "Yoo Myunghan",
+      "aliases": [
+        "Président Yoo"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "rank": "Aucun",
+      "class": "Aucune",
+      "affiliation": "Groupe Yoojin",
+      "country": "Corée du Sud",
+      "firstAppearance": "Épisode 8",
+      "status": "Vivant",
+      "role": "Président de Yoojin Construction et père de Jinho",
+      "ability": "Homme d'affaires",
+      "arc": "Arc du donjon des prisonniers",
+      "difficulty": "Moyen"
+    }
+  ]
+}
