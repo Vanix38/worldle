@@ -7,6 +7,7 @@ import {
   FaBook,
   FaColumns,
   FaObjectGroup,
+  FaTrophy,
 } from "react-icons/fa";
 import { Button } from "@/components/ui/Button";
 import { RulesModal } from "@/components/RulesModal";
@@ -33,6 +34,7 @@ export function GameLayout({ children }: GameLayoutProps) {
     prefix && pathname.startsWith(prefix) ? pathname.slice(prefix.length) || "/" : pathname;
   const gameUniverseMatch = pathSansBase.match(/^\/game\/([^/]+)/);
   const columnsUniverseId = gameUniverseMatch?.[1] ?? null;
+  const onLeaderboard = /^\/classement(\/|$)/.test(pathSansBase);
 
   useEffect(() => {
     if (!columnsUniverseId) {
@@ -105,6 +107,19 @@ export function GameLayout({ children }: GameLayoutProps) {
           <div className="min-w-0 flex-1" aria-hidden />
 
           <div className="flex shrink-0 items-center gap-0.5 sm:gap-2">
+            <Link
+              href="/classement"
+              title={stripAccents("Classement")}
+              aria-label={stripAccents("Classement")}
+              aria-current={onLeaderboard ? "page" : undefined}
+              className={`wd-btn inline-flex min-h-[2.5rem] shrink-0 items-center justify-center gap-1.5 rounded-xl px-2.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gray-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 sm:px-3 ${
+                onLeaderboard ? "bg-white/10 text-white" : "text-gray-300 hover:bg-gray-700/50 hover:text-white"
+              }`}
+            >
+              <FaTrophy className="h-4 w-4 text-[#ffd23f]" aria-hidden />
+              {/* Sur mobile, dans le jeu (boutons Symboles + Colonnes en plus), seulement le trophée. */}
+              <span className={columnsUniverseId ? "hidden sm:inline" : undefined}>{stripAccents("Classement")}</span>
+            </Link>
             {columnsUniverseId && hasSpecificSymbols ? (
               <Button
                 variant="ghost"
