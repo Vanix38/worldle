@@ -1,0 +1,1702 @@
+{
+  "id": "sekiro",
+  "name": "Sekiro: Shadows Die Twice",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (créatures, groupes)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ, Boss (mini-boss compris), PNJ et boss (Emma, Isshin, la Chouette) ou Protagoniste."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Immortel, Infesté, Apparition, Singe, Taureau, Serpent, Dragon, Démon… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Clan Ashina, Clan Hirata, Temple Senpou, Ministère de l'Intérieur, Palais de la Source, Sept lances d'Ashina… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Zone",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise. Orange si une zone est commune."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Feu, Foudre, Poison, Terreur, Illusion… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Début": [
+          "Prologue",
+          "Temple délabré",
+          "Faubourgs d'Ashina",
+          "Domaine Hirata",
+          "Château d'Ashina"
+        ],
+        "Zones libres": [
+          "Donjon abandonné",
+          "Temple Senpou, mont Kongo",
+          "Vallée engloutie",
+          "Profondeurs d'Ashina"
+        ],
+        "Fin du jeu": [
+          "Ashina envahie",
+          "Palais de la Source"
+        ]
+      },
+      "nonChronologicalGroups": [
+        "Zones libres"
+      ],
+      "description": "Zone où on le croise pour la première fois, dans l'ordre de progression (flèche avant/après). Les zones libres (donjon, Senpou, vallée, profondeurs) sont hors chronologie."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet ou détail lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.964
+  },
+  "characters": [
+    {
+      "id": "anayama-le-colporteur",
+      "name": "Anayama le colporteur",
+      "aliases": [
+        "Anayama",
+        "Anayama the Peddler"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Marchand peureux",
+      "place": "Faubourgs d'Ashina",
+      "item": "Un sac de marchandises",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "blaireau-au-chapeau-noir",
+      "name": "Blaireau au chapeau noir",
+      "aliases": [
+        "Badger",
+        "Blackhat Badger"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Temple délabré",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Ancien shinobi devenu marchand",
+      "place": "Château d'Ashina",
+      "item": "Des secrets de shinobi à vendre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chasseur-de-shinobi-enshin-de-misen",
+      "name": "Chasseur de shinobi Enshin de Misen",
+      "aliases": [
+        "Enshin",
+        "Shinobi Hunter Enshin of Misen"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Lancier qui traque les espions",
+      "place": "Escalier des Faubourgs d'Ashina",
+      "item": "Lance à croc",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chef-shigenori-yamauchi",
+      "name": "Chef Shigenori Yamauchi",
+      "aliases": [
+        "Shigenori Yamauchi",
+        "Leader Shigenori Yamauchi"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Chef de patrouille",
+      "place": "Réservoir d'Ashina",
+      "item": "Perle de chapelet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dame-papillon",
+      "name": "Dame Papillon",
+      "aliases": [
+        "La Dame papillon fantôme",
+        "Lady Butterfly"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Physique",
+        "Illusion"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Vieille shinobi maîtresse des illusions",
+      "place": "Pavillon du domaine Hirata",
+      "item": "Kunais et fils invisibles",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "doujun",
+      "name": "Doujun",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Temple Senpou"
+      ],
+      "region": [
+        "Donjon abandonné"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Donjon abandonné",
+      "role": "Moine qui mène des expériences cruelles",
+      "place": "Donjon abandonné",
+      "item": "Du sang de mangeur de chair",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dragon-divin",
+      "name": "Dragon divin",
+      "aliases": [
+        "Divine Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Foudre"
+      ],
+      "firstAppearance": "Palais de la Source",
+      "role": "Source de l'immortalité venue de l'Ouest",
+      "place": "Sanctuaire d'un arbre sacré",
+      "item": "Des larmes cristallisées",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "demon-de-la-haine",
+      "name": "Démon de la haine",
+      "aliases": [
+        "Demon of Hatred"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourgs d'Ashina"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "firstAppearance": "Ashina envahie",
+      "role": "Ancien shinobi consumé par la soif du sang",
+      "place": "Faubourgs d'Ashina en flammes",
+      "item": "Un bras de shinobi",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "emma-la-lame-douce",
+      "name": "Emma, la lame douce",
+      "aliases": [
+        "Emma",
+        "Emma la médecin",
+        "Emma, the Gentle Blade"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Temple délabré",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Temple délabré",
+      "role": "Médecin qui étudie la Peste du dragon",
+      "place": "Temple délabré",
+      "item": "Gourde médicinale",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "enfant-divine-du-rajeunissement",
+      "name": "Enfant divine du rajeunissement",
+      "aliases": [
+        "Enfant divine",
+        "Divine Child of Rejuvenation"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Temple Senpou"
+      ],
+      "region": [
+        "Temple Senpou, mont Kongo"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Temple Senpou, mont Kongo",
+      "role": "Fillette élevée par les moines",
+      "place": "Sanctuaire intérieur du temple Senpou",
+      "item": "Riz",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "fujioka-l-informateur",
+      "name": "Fujioka l'informateur",
+      "aliases": [
+        "Fujioka",
+        "Fujioka the Info Broker"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Temple délabré",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Marchand de rumeurs",
+      "place": "Château d'Ashina",
+      "item": "Des rumeurs à vendre",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "genichiro-ashina",
+      "name": "Genichiro Ashina",
+      "aliases": [
+        "Genichiro",
+        "Genichiro, voie de la Tomoe",
+        "Genichiro, Way of Tomoe"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "firstAppearance": "Prologue",
+      "role": "Petit-fils qui veut sauver son clan à tout prix",
+      "place": "Toit du donjon du château d'Ashina",
+      "item": "Arc et éclair de Tomoe",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "girafe-mille-pattes-long-bras",
+      "name": "Girafe Mille-pattes Long-bras",
+      "aliases": [
+        "Giraffe",
+        "Long-arm Centipede Giraffe"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Infesté"
+      ],
+      "affiliation": [
+        "Temple Senpou"
+      ],
+      "region": [
+        "Vallée engloutie"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Vallée engloutie",
+      "role": "Moine infesté par un insecte parasite",
+      "place": "Fort aux canons",
+      "item": "Des poings à griffes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "grand-serpent",
+      "name": "Grand serpent",
+      "aliases": [
+        "Great Serpent"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Serpent"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Vallée engloutie",
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Vallée engloutie",
+      "role": "Divinité géante vénérée par les habitants",
+      "place": "Sanctuaire de la vallée engloutie",
+      "item": "Kakis séchés",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "grande-carpe-coloree",
+      "name": "Grande carpe colorée",
+      "aliases": [
+        "Great Colored Carp"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Carpe"
+      ],
+      "affiliation": [
+        "Palais de la Source"
+      ],
+      "region": [
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Palais de la Source",
+      "role": "Poisson sacré nourri par les nobles",
+      "place": "Lac du Palais de la Source",
+      "item": "Les yeux rouges qu'elle donne",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "guerrier-en-armure",
+      "name": "Guerrier en armure",
+      "aliases": [
+        "Armored Warrior"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Temple Senpou, mont Kongo"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Temple Senpou, mont Kongo",
+      "role": "Étranger qui ne parle pas la langue",
+      "place": "Pont du temple Senpou",
+      "item": "Un équipement de fer occidental",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "guerrier-shichimen",
+      "name": "Guerrier Shichimen",
+      "aliases": [
+        "Shichimen Warrior"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Apparition"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Donjon abandonné",
+        "Profondeurs d'Ashina",
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Terreur"
+      ],
+      "firstAppearance": "Donjon abandonné",
+      "role": "Spectre aux sept visages",
+      "place": "Donjon abandonné",
+      "item": "Des orbes violets",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gyobu-masataka-oniwa",
+      "name": "Gyobu Masataka Oniwa",
+      "aliases": [
+        "Gyobu",
+        "Gyoubu",
+        "Gyobu Oniwa",
+        "Gyoubu Oniwa",
+        "Gyoubu Masataka Oniwa"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina",
+        "Sept lances d'Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Ancien bandit devenu général à cheval",
+      "place": "Porte du château d'Ashina",
+      "item": "Une corne brisée",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "general-kuranosuke-matsumoto",
+      "name": "Général Kuranosuke Matsumoto",
+      "aliases": [
+        "Kuranosuke Matsumoto",
+        "General Kuranosuke Matsumoto"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Général à la tête des défenses",
+      "place": "Entrée principale du château d'Ashina",
+      "item": "Perle de chapelet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "general-naomori-kawarada",
+      "name": "Général Naomori Kawarada",
+      "aliases": [
+        "Naomori Kawarada",
+        "General Naomori Kawarada"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Général qui harangue ses soldats",
+      "place": "Entrée des Faubourgs d'Ashina",
+      "item": "Perle de chapelet",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "general-tenzen-yamauchi",
+      "name": "Général Tenzen Yamauchi",
+      "aliases": [
+        "Tenzen Yamauchi",
+        "General Tenzen Yamauchi"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Général de cavalerie",
+      "place": "Mur extérieur des Faubourgs",
+      "item": "Perle de chapelet",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hanbei-l-immortel",
+      "name": "Hanbei l'Immortel",
+      "aliases": [
+        "Hanbei",
+        "Immortal Hanbei",
+        "Hanbei the Undying"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Immortel"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Temple délabré"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Temple délabré",
+      "role": "Samouraï qui ne peut pas mourir et sert de partenaire d'entraînement",
+      "place": "Temple délabré",
+      "item": "Des vers dans le corps",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "harunaga-noble-a-la-jarre",
+      "name": "Harunaga, noble à la jarre",
+      "aliases": [
+        "Harunaga",
+        "Pot Noble Harunaga"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Nobles à la jarre"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Marchand recroquevillé dans un pot",
+      "place": "Pont du domaine Hirata",
+      "item": "Écailles de carpe au trésor",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "inosuke-nogami",
+      "name": "Inosuke Nogami",
+      "aliases": [
+        "Inosuke"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Soldat blessé qui pense à sa mère",
+      "place": "Domaine Hirata",
+      "item": "Une lettre pour sa mère",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "isshin-ashina",
+      "name": "Isshin Ashina",
+      "aliases": [
+        "Isshin",
+        "Isshin Ashina le maître épéiste",
+        "Le Tengu d'Ashina",
+        "Tengu of Ashina",
+        "Sword Saint Isshin"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Vieux seigneur légendaire qui a conquis la région",
+      "place": "Tour du château d'Ashina",
+      "item": "Une gourde de saké",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jinsuke-saze-de-l-elite-d-ashina",
+      "name": "Jinsuke Saze de l'élite d'Ashina",
+      "aliases": [
+        "Jinsuke Saze",
+        "Jinsuke",
+        "Ashina Elite - Jinsuke Saze"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina",
+        "Élite d'Ashina"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Escrimeur du dégainé rapide",
+      "place": "Dojo d'Ashina",
+      "item": "Un fourreau",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jinzaemon-kumano",
+      "name": "Jinzaemon Kumano",
+      "aliases": [
+        "Jinzaemon"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Samouraï qui cherche la Religieuse",
+      "place": "Faubourgs d'Ashina",
+      "item": "Une jarre de saké",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "juzo-le-pochard",
+      "name": "Juzo le pochard",
+      "aliases": [
+        "Juzo",
+        "Juzou",
+        "Juzou the Drunkard"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Bandits"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Chef de bandits ivre",
+      "place": "Grand-rue du domaine Hirata",
+      "item": "Une gourde de saké",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "koremori-noble-a-la-jarre",
+      "name": "Koremori, noble à la jarre",
+      "aliases": [
+        "Koremori",
+        "Pot Noble Koremori"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Nobles à la jarre"
+      ],
+      "region": [
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Profondeurs d'Ashina",
+      "role": "Marchand recroquevillé dans un pot",
+      "place": "Profondeurs d'Ashina",
+      "item": "Écailles de carpe au trésor",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kotaro",
+      "name": "Kotaro",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Temple Senpou"
+      ],
+      "region": [
+        "Temple Senpou, mont Kongo"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Temple Senpou, mont Kongo",
+      "role": "Géant naïf qui cherche des enfants",
+      "place": "Temple Senpou, mont Kongo",
+      "item": "Un moulinet blanc",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kuro",
+      "name": "Kuro",
+      "aliases": [
+        "Kuro, l'Héritier divin",
+        "L'Héritier divin",
+        "Divine Heir"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Immortel"
+      ],
+      "affiliation": [
+        "Clan Hirata"
+      ],
+      "region": [
+        "Château d'Ashina",
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Prologue",
+      "role": "Jeune seigneur porteur de l'héritage du Dragon",
+      "place": "Chambre au sommet du château d'Ashina",
+      "item": "Charme protecteur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "la-chouette",
+      "name": "La Chouette",
+      "aliases": [
+        "Grand Shinobi - La Chouette",
+        "Owl",
+        "Great Shinobi Owl",
+        "Owl (Father)",
+        "La Chouette (père)",
+        "Hibou"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Hirata",
+        "Ministère de l'Intérieur"
+      ],
+      "region": [
+        "Domaine Hirata",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Père adoptif et maître du héros",
+      "place": "Château d'Ashina envahi",
+      "item": "Le Code de fer",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "le-sculpteur",
+      "name": "Le Sculpteur",
+      "aliases": [
+        "Sculpteur",
+        "Sculptor"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Temple délabré"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Temple délabré",
+      "role": "Ancien shinobi qui sculpte des bouddhas et répare ta prothèse",
+      "place": "Temple délabré",
+      "item": "Statuettes de bouddha",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "les-pilleurs-de-tombes",
+      "name": "Les pilleurs de tombes",
+      "aliases": [
+        "Pilleur de tombes",
+        "Memorial Mob"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Château d'Ashina",
+        "Donjon abandonné",
+        "Temple Senpou, mont Kongo",
+        "Vallée engloutie",
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Marchands qui fouillent les champs de bataille",
+      "place": "Falaises et champs de bataille",
+      "item": "Des souvenirs de guerriers",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "loup",
+      "name": "Loup",
+      "aliases": [
+        "Sekiro",
+        "Le Loup manchot",
+        "Wolf"
+      ],
+      "gender": "Homme",
+      "type": "Protagoniste",
+      "species": [
+        "Humain",
+        "Immortel"
+      ],
+      "affiliation": [
+        "Clan Hirata"
+      ],
+      "region": [
+        "Temple délabré",
+        "Faubourgs d'Ashina",
+        "Domaine Hirata",
+        "Château d'Ashina",
+        "Donjon abandonné",
+        "Temple Senpou, mont Kongo",
+        "Vallée engloutie",
+        "Profondeurs d'Ashina",
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Prologue",
+      "role": "Shinobi au service de l'Héritier divin",
+      "place": "Puits du réservoir d'Ashina",
+      "item": "Prothèse de shinobi",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "masanaga-le-lancier-ombre-solitaire",
+      "name": "Masanaga le Lancier, ombre solitaire",
+      "aliases": [
+        "Masanaga",
+        "Lone Shadow Masanaga",
+        "Lone Shadow Masanaga the Spear-bearer"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ministère de l'Intérieur"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Combattant d'élite venu de l'extérieur",
+      "place": "Domaine Hirata",
+      "item": "Une lance courte",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "mille-pattes-long-bras-sen-un",
+      "name": "Mille-pattes Long-bras Sen'un",
+      "aliases": [
+        "Sen'un",
+        "Long-arm Centipede Sen'un"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Infesté"
+      ],
+      "affiliation": [
+        "Temple Senpou"
+      ],
+      "region": [
+        "Temple Senpou, mont Kongo"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Temple Senpou, mont Kongo",
+      "role": "Moine infesté par un insecte parasite",
+      "place": "Temple principal du mont Kongo",
+      "item": "Des poings à griffes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "noble-de-la-brume",
+      "name": "Noble de la brume",
+      "aliases": [
+        "Mist Noble"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Palais de la Source"
+      ],
+      "region": [
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Illusion"
+      ],
+      "firstAppearance": "Profondeurs d'Ashina",
+      "role": "Noble qui crée un brouillard d'illusions",
+      "place": "Forêt cachée",
+      "item": "Un éventail",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "o-rin-de-l-eau",
+      "name": "O'rin de l'eau",
+      "aliases": [
+        "O'rin",
+        "O'Rin of the Water"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Apparition"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Terreur"
+      ],
+      "firstAppearance": "Profondeurs d'Ashina",
+      "role": "Fantôme d'une shinobi du clan Hirata",
+      "place": "Village de Mibu, au bord de l'eau",
+      "item": "Une fleur de lotus",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ogre-enchaine",
+      "name": "Ogre enchaîné",
+      "aliases": [
+        "Chained Ogre"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Ogre"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Colosse ligoté relâché sur les intrus",
+      "place": "Faubourgs d'Ashina",
+      "item": "Il a peur du feu",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ombre-solitaire-main-vile",
+      "name": "Ombre solitaire Main-vile",
+      "aliases": [
+        "Vilehand",
+        "Lone Shadow Vilehand"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ministère de l'Intérieur"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "firstAppearance": "Ashina envahie",
+      "role": "Shinobi aux griffes empoisonnées",
+      "place": "Château d'Ashina envahi",
+      "item": "Des griffes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "religieuse-corrompue",
+      "name": "Religieuse corrompue",
+      "aliases": [
+        "Religieuse corrompue illusoire",
+        "Corrupted Monk",
+        "True Corrupted Monk"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Immortel"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Profondeurs d'Ashina",
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Profondeurs d'Ashina",
+      "role": "Gardienne immortelle d'un pont",
+      "place": "Pont du village de Mibu",
+      "item": "Un masque de nô",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sabreur-de-l-ombre-solitaire",
+      "name": "Sabreur de l'ombre solitaire",
+      "aliases": [
+        "Ombre solitaire",
+        "Lone Shadow Longswordsman"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Ministère de l'Intérieur"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Assassin venu de l'extérieur",
+      "place": "Domaine Hirata",
+      "item": "Un sabre long",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sans-tete",
+      "name": "Sans-tête",
+      "aliases": [
+        "Headless"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Apparition"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Faubourgs d'Ashina",
+        "Vallée engloutie",
+        "Profondeurs d'Ashina",
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Terreur"
+      ],
+      "firstAppearance": "Faubourgs d'Ashina",
+      "role": "Esprit d'un guerrier décapité",
+      "place": "Grottes cachées sous les ponts",
+      "item": "Une ampoule spirituelle",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "shigekichi-de-la-garde-rouge",
+      "name": "Shigekichi de la Garde rouge",
+      "aliases": [
+        "Shigekichi",
+        "Shigekichi of the Red Guard"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Bandits"
+      ],
+      "region": [
+        "Domaine Hirata"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "firstAppearance": "Domaine Hirata",
+      "role": "Pillard armé d'un lance-flammes",
+      "place": "Domaine Hirata",
+      "item": "Une gerbe de feu",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "shikibu-toshikatsu-yamauchi",
+      "name": "Shikibu Toshikatsu Yamauchi",
+      "aliases": [
+        "Shikibu",
+        "Sept lances d'Ashina",
+        "Seven Ashina Spears - Shikibu Toshikatsu Yamauchi"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina",
+        "Sept lances d'Ashina"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Lancier à cheval",
+      "place": "Tour de la Lune",
+      "item": "Une lance montée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shirafuji-yeux-de-serpent",
+      "name": "Shirafuji Yeux-de-serpent",
+      "aliases": [
+        "Shirafuji",
+        "Snake Eyes Shirafuji"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Yeux-de-serpent"
+      ],
+      "region": [
+        "Vallée engloutie"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Vallée engloutie",
+      "role": "Tireuse d'élite qui garde un passage",
+      "place": "Falaise de la vallée engloutie",
+      "item": "Un mousquet",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shirahagi-yeux-de-serpent",
+      "name": "Shirahagi Yeux-de-serpent",
+      "aliases": [
+        "Shirahagi",
+        "Snake Eyes Shirahagi"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Yeux-de-serpent"
+      ],
+      "region": [
+        "Vallée engloutie",
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Vallée engloutie",
+      "role": "Tireuse d'élite qui garde un passage",
+      "place": "Village de Mibu",
+      "item": "Un mousquet",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shizu-chef-des-okami",
+      "name": "Shizu, chef des Okami",
+      "aliases": [
+        "Shizu",
+        "Okami Leader Shizu"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Okami"
+      ],
+      "region": [
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Palais de la Source",
+      "role": "Cheffe des guerrières des nuages",
+      "place": "Palais de la Source",
+      "item": "Un sabre à crochet",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "shume-masaji-oniwa",
+      "name": "Shume Masaji Oniwa",
+      "aliases": [
+        "Shume",
+        "Masaji Oniwa",
+        "Seven Ashina Spears - Shume Masaji Oniwa"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina",
+        "Sept lances d'Ashina"
+      ],
+      "region": [
+        "Faubourgs d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Ashina envahie",
+      "role": "Lancier, frère d'un général",
+      "place": "Faubourgs d'Ashina envahis",
+      "item": "Une lance montée",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "singe-gardien",
+      "name": "Singe gardien",
+      "aliases": [
+        "Singe sans tête",
+        "Headless Ape",
+        "Guardian Ape"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Singe",
+        "Immortel"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Vallée engloutie",
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Terreur"
+      ],
+      "firstAppearance": "Vallée engloutie",
+      "role": "Bête immortelle qui garde une forêt",
+      "place": "Fosse de la vallée engloutie",
+      "item": "Un mille-pattes logé dans le cou",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "singes-du-triptyque",
+      "name": "Singes du triptyque",
+      "aliases": [
+        "Singes du tryptique",
+        "Folding Screen Monkeys"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Singe"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Temple Senpou, mont Kongo"
+      ],
+      "combat": [
+        "Illusion"
+      ],
+      "firstAppearance": "Temple Senpou, mont Kongo",
+      "role": "Quatre gardiens à capturer",
+      "place": "Salle des illusions",
+      "item": "Un paravent peint",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "taureau-enflamme",
+      "name": "Taureau enflammé",
+      "aliases": [
+        "Blazing Bull"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Taureau"
+      ],
+      "affiliation": [
+        "Clan Ashina"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "firstAppearance": "Château d'Ashina",
+      "role": "Animal aux cornes chargées de paille ardente",
+      "place": "Porte du château d'Ashina",
+      "item": "Bottes de paille en feu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "taureau-sakura-du-palais",
+      "name": "Taureau sakura du Palais",
+      "aliases": [
+        "Sakura Bull",
+        "Sakura Bull of the Palace"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Taureau"
+      ],
+      "affiliation": [
+        "Palais de la Source"
+      ],
+      "region": [
+        "Palais de la Source"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Palais de la Source",
+      "role": "Taureau aux cornes fleuries",
+      "place": "Écurie du Palais de la Source",
+      "item": "Des pétales roses",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tokujiro-le-glouton",
+      "name": "Tokujiro le glouton",
+      "aliases": [
+        "Tokujiro",
+        "Tokujiro the Glutton"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Profondeurs d'Ashina"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "firstAppearance": "Profondeurs d'Ashina",
+      "role": "Ivrogne géant qui enchaîne les bouteilles",
+      "place": "Profondeurs d'Ashina",
+      "item": "Une jarre de saké",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ujinari-mizuo-de-l-elite-d-ashina",
+      "name": "Ujinari Mizuo de l'élite d'Ashina",
+      "aliases": [
+        "Ujinari Mizuo",
+        "Ujinari",
+        "Ashina Elite - Ujinari Mizuo"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Clan Ashina",
+        "Élite d'Ashina"
+      ],
+      "region": [
+        "Château d'Ashina"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Ashina envahie",
+      "role": "Escrimeur du dégainé rapide",
+      "place": "Petit dojo du château d'Ashina",
+      "item": "Un fourreau",
+      "difficulty": "Impossible"
+    }
+  ]
+}

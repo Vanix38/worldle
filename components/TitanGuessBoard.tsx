@@ -313,9 +313,8 @@ export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardPr
             {stripAccents(bonusOk ? "Bonus réussi : bon Titan !" : bonusMissText)}
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(form.titan)}</p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>

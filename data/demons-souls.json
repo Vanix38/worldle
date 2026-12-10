@@ -1,0 +1,1555 @@
+{
+  "id": "demons-souls",
+  "name": "Demon's Souls",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (démons, dragons, entités)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ, Boss, ou PNJ et boss (PNJ qu'on peut aussi affronter : Garl Vinland, Satsuki, Yurt…)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Démon, Dragon, Dregling, Monumental… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Royaume de Boletaria, Royaume de Latria, Église de Dieu, Crocs jumeaux, Gardiens de l'Ancien, Assassins… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Monde",
+      "fonction": "Multivalue",
+      "description": "Mondes où on le croise (le Nexus et les 5 archipierres). Orange si un monde est commun."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Magie, Miracles, Feu, Poison, Saignement… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Prologue et Nexus": [
+          "Prologue",
+          "Le Nexus"
+        ],
+        "Monde 1 · Palais de Boletaria": [
+          "1-1 Palais de Boletaria",
+          "1-2 Archipierre de la Phalange",
+          "1-3 Archipierre du Chevalier de la tour",
+          "1-4 Archipierre du Transperceur"
+        ],
+        "Monde 2 · Tunnel de Rochecroc": [
+          "2-1 Tunnel de Rochecroc",
+          "2-2 Archipierre de l'Araignée cuirassée",
+          "2-3 Archipierre du Rôdeur enflammé"
+        ],
+        "Monde 3 · Tour de Latria": [
+          "3-1 Tour de Latria",
+          "3-2 Archipierre de l'Idole des fous",
+          "3-3 Archipierre de l'Anthropophage"
+        ],
+        "Monde 4 · Sanctuaire des tempêtes": [
+          "4-1 Sanctuaire des tempêtes",
+          "4-2 Archipierre du Juge",
+          "4-3 Archipierre du Vieux héros"
+        ],
+        "Monde 5 · Val fangeux": [
+          "5-1 Val fangeux",
+          "5-2 Archipierre du Seigneur des sangsues",
+          "5-3 Archipierre du Colosse impur"
+        ],
+        "Fin": [
+          "Fin (sous le Nexus)"
+        ]
+      },
+      "description": "Zone (archipierre) où on le croise pour la première fois, dans l'ordre des mondes 1 à 5 (flèche avant/après)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet ou âme de démon lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 1.0
+  },
+  "characters": [
+    {
+      "id": "acolyte-de-dieu",
+      "name": "Acolyte de Dieu",
+      "aliases": [
+        "Acolyte of God"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Dieu"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Fidèle qui a abandonné son maître dans un piège",
+      "place": "Coin des disciples du Nexus",
+      "item": "Une dague",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "adoratrice-de-dieu",
+      "name": "Adoratrice de Dieu",
+      "aliases": [
+        "Worshipper of God"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Dieu"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Fidèle qui garde un éclat de pierre précieuse",
+      "place": "Coin des disciples du Nexus",
+      "item": "Pierre pâle pure",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ancienne-maitresse-royale",
+      "name": "Ancienne maîtresse royale",
+      "aliases": [
+        "Dame chantante",
+        "Once Royal Mistress",
+        "Former Noble's Wife"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Latria"
+      ],
+      "region": [
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "3-1 Tour de Latria",
+      "role": "Prisonnière qui chante dans sa cellule",
+      "place": "4ᵉ étage de la Prison de l'espoir",
+      "item": "Une chanson",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "anthropophage",
+      "name": "Anthropophage",
+      "aliases": [
+        "Anthropophages",
+        "Maneater"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Latria"
+      ],
+      "region": [
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "firstAppearance": "3-2 Archipierre de l'Idole des fous",
+      "role": "Démon ailé qui arrive en double",
+      "place": "Pont au sommet de la tour",
+      "item": "Âme de démon mixte",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "apprenti-de-freke",
+      "name": "Apprenti de Freke",
+      "aliases": [
+        "Freke's Apprentice"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Enseigne les premiers sorts",
+      "place": "Côté des mages du Nexus",
+      "item": "Sorts de base",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "araignee-cuirassee",
+      "name": "Araignée cuirassée",
+      "aliases": [
+        "Armor Spider"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tunnel de Rochecroc"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "firstAppearance": "2-1 Tunnel de Rochecroc",
+      "role": "Araignée géante cracheuse de feu",
+      "place": "Fond des mines",
+      "item": "Âme de démon dure",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "astree",
+      "name": "Astrée",
+      "aliases": [
+        "Damoiselle Astrée",
+        "Maiden Astraea"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain",
+        "Démon"
+      ],
+      "affiliation": [
+        "Église de Dieu"
+      ],
+      "region": [
+        "Val fangeux"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "5-3 Archipierre du Colosse impur",
+      "role": "Sainte devenue démon par compassion pour les damnés",
+      "place": "Fond du val, gardée par son chevalier",
+      "item": "Âme de démon de sang pur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "avant-garde",
+      "name": "Avant-garde",
+      "aliases": [
+        "Démon de l'Avant-garde",
+        "Vanguard"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Palais de Boletaria",
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "Prologue",
+      "role": "Démon du tutoriel qui tue presque toujours le héros",
+      "place": "Fond du tutoriel, puis le Sanctuaire des tempêtes",
+      "item": "Une énorme massue",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "biorr-des-crocs-jumeaux",
+      "name": "Biorr des Crocs jumeaux",
+      "aliases": [
+        "Biorr",
+        "Biorr, of the Twin Fangs"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Crocs jumeaux",
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Le Nexus",
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "1-3 Archipierre du Chevalier de la tour",
+      "role": "Chevalier prisonnier qui aide contre le Transperceur",
+      "place": "Cellule près de la cour des chevaliers",
+      "item": "Bouclier de broussailles",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "blige-le-pilleur-de-tombes",
+      "name": "Blige le pilleur de tombes",
+      "aliases": [
+        "Blige",
+        "Graverobber Blige"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "4-1 Sanctuaire des tempêtes",
+      "role": "Pilleur enfermé, devient marchand",
+      "place": "Cellule fermée à la clé de cuivre",
+      "item": "Anneau du pilleur",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "boldwin-le-forgeron",
+      "name": "Boldwin le forgeron",
+      "aliases": [
+        "Boldwin",
+        "Blacksmith Boldwin"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Forgeron",
+      "place": "Forge du Nexus",
+      "item": "Pierres d'amélioration",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chevalier-de-la-tour",
+      "name": "Chevalier de la tour",
+      "aliases": [
+        "Tower Knight"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "firstAppearance": "1-2 Archipierre de la Phalange",
+      "role": "Géant au bouclier immense, entouré d'arbalétriers",
+      "place": "Sommet des remparts",
+      "item": "Âme de démon de fer",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "colosse-impur",
+      "name": "Colosse impur",
+      "aliases": [
+        "Dirty Colossus"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Val fangeux"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "firstAppearance": "5-2 Archipierre du Seigneur des sangsues",
+      "role": "Géant couvert de mouches",
+      "place": "Bas du marais",
+      "item": "Âme de démon érodée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dieu-dragon",
+      "name": "Dieu dragon",
+      "aliases": [
+        "Dragon God"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tunnel de Rochecroc"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "firstAppearance": "2-3 Archipierre du Rôdeur enflammé",
+      "role": "Démon colossal qu'on vainc avec deux balistes",
+      "place": "Sanctuaire du dragon dans la roche",
+      "item": "Âme de démon du dragon",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "disciple-de-dieu",
+      "name": "Disciple de Dieu",
+      "aliases": [
+        "Disciple of God"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Dieu"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Enseigne les premiers miracles",
+      "place": "Coin des disciples du Nexus",
+      "item": "Miracles de base",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dragon-bleu",
+      "name": "Dragon bleu",
+      "aliases": [
+        "Blue Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "firstAppearance": "1-4 Archipierre du Transperceur",
+      "role": "Dragon qui garde le chemin du trône",
+      "place": "Pont menant au trône",
+      "item": "Grande écaille de flamme",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dragon-rouge",
+      "name": "Dragon rouge",
+      "aliases": [
+        "Red Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "firstAppearance": "1-1 Palais de Boletaria",
+      "role": "Dragon qui crache du feu sur les ponts",
+      "place": "Remparts et pont du palais",
+      "item": "Petite écaille de flamme",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ed-le-forgeron",
+      "name": "Ed le forgeron",
+      "aliases": [
+        "Ed",
+        "Blacksmith Ed"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tunnel de Rochecroc"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "2-1 Tunnel de Rochecroc",
+      "role": "Forgeron qui forge les armes d'âmes de démon",
+      "place": "Forge brûlante des mines",
+      "item": "Âme de démon rouge feu",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "femme-crasseuse",
+      "name": "Femme crasseuse",
+      "aliases": [
+        "Filthy Woman"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Val fangeux"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "5-1 Val fangeux",
+      "role": "Marchande de flèches pourries",
+      "place": "Cabane du marais",
+      "item": "Résine de pin noir",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "freke-le-clairvoyant",
+      "name": "Freke le Clairvoyant",
+      "aliases": [
+        "Sage Freke",
+        "Freke",
+        "Sage Freke, the Visionary"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus",
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "firstAppearance": "3-1 Tour de Latria",
+      "role": "Vieux sage qui enseigne la sorcellerie",
+      "place": "Cellule de la Prison de l'espoir",
+      "item": "Sorts de l'Âme",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "garl-vinland",
+      "name": "Garl Vinland",
+      "aliases": [
+        "Garl"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Dieu"
+      ],
+      "region": [
+        "Val fangeux"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "5-3 Archipierre du Colosse impur",
+      "role": "Garde du corps qui protège une sainte",
+      "place": "Fond du val",
+      "item": "Armure d'argent sombre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "guerrier-decourage",
+      "name": "Guerrier découragé",
+      "aliases": [
+        "Crestfallen Warrior"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Vétéran désabusé qui finit par perdre la raison",
+      "place": "Près de l'archipierre du premier monde",
+      "item": "Une âme rongée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "homme-crasseux",
+      "name": "Homme crasseux",
+      "aliases": [
+        "Filthy Man"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tunnel de Rochecroc"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "2-1 Tunnel de Rochecroc",
+      "role": "Marchand des mines",
+      "place": "Près de l'archipierre du tunnel",
+      "item": "Éclats de pierre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "idole-des-fous",
+      "name": "Idole des fous",
+      "aliases": [
+        "Fool's Idol"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Latria"
+      ],
+      "region": [
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "firstAppearance": "3-1 Tour de Latria",
+      "role": "Poupée adorée par les prisonniers, elle se dédouble",
+      "place": "Sanctuaire de la Prison de l'espoir",
+      "item": "Âme de démon de poupée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jeune-fille-en-noir",
+      "name": "Jeune fille en noir",
+      "aliases": [
+        "Demoiselle en noir",
+        "Maiden in Black"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Inconnu"
+      ],
+      "affiliation": [
+        "Gardiens de l'Ancien"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Elle fait monter de niveau avec les âmes",
+      "place": "Escalier central du Nexus",
+      "item": "Bougie",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "juge",
+      "name": "Juge",
+      "aliases": [
+        "Le Juge",
+        "Adjudicator"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "4-1 Sanctuaire des tempêtes",
+      "role": "Démon obèse armé d'un hachoir, un oiseau sur la tête",
+      "place": "Fond du sanctuaire",
+      "item": "Âme de démon enflée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "l-ancien",
+      "name": "L'Ancien",
+      "aliases": [
+        "Old One",
+        "La Bête ancienne",
+        "The Old One"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Entité"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Fin (sous le Nexus)",
+      "role": "Bête qui a fait naître le brouillard et les démons",
+      "place": "Sous le Nexus",
+      "item": "Pouvoir d'âme ultime",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "le-monumental",
+      "name": "Le Monumental",
+      "aliases": [
+        "Monumental",
+        "The Monumental"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Monumental"
+      ],
+      "affiliation": [
+        "Gardiens de l'Ancien"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Dernier de son peuple, explique la quête",
+      "place": "Sommet du Nexus",
+      "item": "Archipierres",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "marchand-dregling",
+      "name": "Marchand dregling",
+      "aliases": [
+        "Dregling Merchant"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Dregling"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "1-1 Palais de Boletaria",
+      "role": "Marchand caché derrière un brouillard",
+      "place": "Près du pont du palais",
+      "item": "Herbes",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "miralda-l-executrice",
+      "name": "Miralda l'exécutrice",
+      "aliases": [
+        "Miralda",
+        "Executioner Miralda"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "1-3 Archipierre du Chevalier de la tour",
+      "role": "Bourrelle fidèle au roi, a enfermé deux prisonniers",
+      "place": "Haut des marches de la fosse",
+      "item": "Croix ligotée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "moine-senile",
+      "name": "Moine sénile",
+      "aliases": [
+        "Vieux moine",
+        "Old Monk"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Latria"
+      ],
+      "region": [
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "firstAppearance": "3-3 Archipierre de l'Anthropophage",
+      "role": "Démon qui fait venir un autre joueur pour le défendre",
+      "place": "Cathédrale au sommet de Latria",
+      "item": "Âme de démon jaune",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mephistopheles",
+      "name": "Méphistophélès",
+      "aliases": [
+        "Mephistopheles"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Assassins"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Magie",
+        "Physique"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Commanditaire d'assassinats de PNJ",
+      "place": "Étage du Nexus, en tendance noire",
+      "item": "Aspire-âme",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ostrava-de-boletaria",
+      "name": "Ostrava de Boletaria",
+      "aliases": [
+        "Ostrava",
+        "Prince Ostrava",
+        "Ostrava, of Boletaria"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Le Nexus",
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "firstAppearance": "1-1 Palais de Boletaria",
+      "role": "Prince maladroit venu sauver son père",
+      "place": "Couloirs du palais, à chaque fois en danger",
+      "item": "Clé du mausolée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pat-la-hyene",
+      "name": "Pat la Hyène",
+      "aliases": [
+        "Patches",
+        "Patches la Hyène",
+        "Pat",
+        "Patches, the Hyena"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus",
+        "Tunnel de Rochecroc",
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "2-2 Archipierre de l'Araignée cuirassée",
+      "role": "Pilleur qui tend des pièges et pousse dans le vide",
+      "place": "Cité du tunnel",
+      "item": "Anneau du voleur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "phalange",
+      "name": "Phalange",
+      "aliases": [
+        "Phalanx"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "1-1 Palais de Boletaria",
+      "role": "Premier vrai boss, masse gluante hérissée de lances",
+      "place": "Devant les portes du palais",
+      "item": "Âme de démon de plomb",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "roi-allant",
+      "name": "Roi Allant",
+      "aliases": [
+        "Vrai roi Allant",
+        "Véritable roi Allant",
+        "King Allant"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Fin (sous le Nexus)",
+      "role": "Roi déchu, dernier boss presque inoffensif",
+      "place": "Sous le Nexus, près de l'Ancien",
+      "item": "Âme de l'ancien souverain",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "roi-de-la-tempete",
+      "name": "Roi de la tempête",
+      "aliases": [
+        "Roi des tempêtes",
+        "Storm King"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "4-3 Archipierre du Vieux héros",
+      "role": "Raie géante qui vole au-dessus de la plage",
+      "place": "Plage sous l'orage",
+      "item": "Âme de démon de la tempête",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "roi-illegitime",
+      "name": "Roi illégitime",
+      "aliases": [
+        "Faux roi Allant",
+        "Vieux roi Allant",
+        "False King Allant",
+        "Roi Allant (démon)",
+        "Old King Allant"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "firstAppearance": "1-4 Archipierre du Transperceur",
+      "role": "Démon à l'image du roi, il aspire les niveaux d'âme",
+      "place": "Salle du trône du palais",
+      "item": "Âme de démon royale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "rodeur-enflamme",
+      "name": "Rôdeur enflammé",
+      "aliases": [
+        "Flamelurker"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tunnel de Rochecroc"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "firstAppearance": "2-2 Archipierre de l'Araignée cuirassée",
+      "role": "Démon de magma, chaque coup embrase l'arène",
+      "place": "Mine profonde de la Cité du tunnel",
+      "item": "Âme de démon rouge feu",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "saint-urbain",
+      "name": "Saint Urbain",
+      "aliases": [
+        "Urbain"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Dieu"
+      ],
+      "region": [
+        "Le Nexus",
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "firstAppearance": "4-2 Archipierre du Juge",
+      "role": "Saint prisonnier qui enseigne les miracles",
+      "place": "Cellule piégée du Chemin rituel",
+      "item": "Umbasa",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "satsuki",
+      "name": "Satsuki",
+      "aliases": [
+        "Maître Satsuki"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "4-1 Sanctuaire des tempêtes",
+      "role": "Guerrier venu de l'Est qui cherche un sabre",
+      "place": "Entrée du sanctuaire",
+      "item": "Makoto",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "scirvir-le-vagabond",
+      "name": "Scirvir le vagabond",
+      "aliases": [
+        "Scirvir",
+        "Scirvir, the Wanderer"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tunnel de Rochecroc"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "2-1 Tunnel de Rochecroc",
+      "role": "Pilleur coincé au fond d'un puits de mine",
+      "place": "Fond d'un puits de mine",
+      "item": "Brise-os de dragon",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "seigneur-des-sangsues",
+      "name": "Seigneur des sangsues",
+      "aliases": [
+        "Leechmonger"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Val fangeux"
+      ],
+      "combat": [
+        "Physique",
+        "Saignement"
+      ],
+      "firstAppearance": "5-1 Val fangeux",
+      "role": "Démon fait de sangsues",
+      "place": "Marais du val",
+      "item": "Âme de démon grouillante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "seigneur-rydell",
+      "name": "Seigneur Rydell",
+      "aliases": [
+        "Rydell",
+        "Lord Rydell"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "3-1 Tour de Latria",
+      "role": "Prisonnier fantôme qui veut récupérer son corps",
+      "place": "Prison de l'espoir",
+      "item": "Anneau du rat terne",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "selen-vinland",
+      "name": "Selen Vinland",
+      "aliases": [
+        "Selen"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Val fangeux"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "5-2 Archipierre du Seigneur des sangsues",
+      "role": "Sœur qui cherche son frère disparu",
+      "place": "Marais du val, en tendance blanche",
+      "item": "Nouvelles de son frère",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sparkly-le-corbeau",
+      "name": "Sparkly le corbeau",
+      "aliases": [
+        "Sparkly",
+        "Corbeau",
+        "Sparkly the Crow"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Oiseau"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "4-1 Sanctuaire des tempêtes",
+      "role": "Elle échange des objets brillants",
+      "place": "Nid au point le plus haut du sanctuaire",
+      "item": "Objets brillants",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "thomas",
+      "name": "Thomas",
+      "aliases": [
+        "Thomas l'Intendant",
+        "Stockpile Thomas"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "firstAppearance": "Le Nexus",
+      "role": "Garde tes objets",
+      "place": "Au pied de l'escalier du Nexus",
+      "item": "Ornement de jade de sa fille",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "transperceur",
+      "name": "Transperceur",
+      "aliases": [
+        "Penetrator"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "firstAppearance": "1-3 Archipierre du Chevalier de la tour",
+      "role": "Chevalier démon à l'épée gigantesque",
+      "place": "Au bout de la cour des chevaliers aux yeux rouges",
+      "item": "Âme de démon d'argent",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vieux-heros",
+      "name": "Vieux héros",
+      "aliases": [
+        "Old Hero"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire des tempêtes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "4-2 Archipierre du Juge",
+      "role": "Héros aveugle qui frappe au moindre bruit",
+      "place": "Arène du Chemin rituel",
+      "item": "Âme de démon du héros",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vieux-roi-doran",
+      "name": "Vieux roi Doran",
+      "aliases": [
+        "Doran",
+        "Old King Doran"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Royaume de Boletaria"
+      ],
+      "region": [
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "1-1 Palais de Boletaria",
+      "role": "Dernier héros, fondateur légendaire du royaume",
+      "place": "Mausolée derrière le chevalier aux yeux rouges",
+      "item": "Demonbrandt",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "yuria-la-sorciere",
+      "name": "Yuria la sorcière",
+      "aliases": [
+        "Yuria",
+        "Yuria, the Witch"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Le Nexus",
+        "Palais de Boletaria"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "firstAppearance": "1-3 Archipierre du Chevalier de la tour",
+      "role": "Sorcière captive qui enseigne les sorts noirs",
+      "place": "Tour-prison du palais, il faut un déguisement",
+      "item": "Anneau de la nature magique",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "yurt-le-chef-silencieux",
+      "name": "Yurt, le chef silencieux",
+      "aliases": [
+        "Yurt",
+        "Yurt, the Silent Chief"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Assassins"
+      ],
+      "region": [
+        "Le Nexus",
+        "Tour de Latria"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "firstAppearance": "3-2 Archipierre de l'Idole des fous",
+      "role": "Assassin qui tue les PNJ du Nexus si on le libère",
+      "place": "Cage près des prisonniers en prière",
+      "item": "Armure ténébreuse",
+      "difficulty": "Moyen"
+    }
+  ]
+}
