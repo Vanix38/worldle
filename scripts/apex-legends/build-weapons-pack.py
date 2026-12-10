@@ -1,12 +1,12 @@
 """Pack Icônes « Apex Legends » (armes) : scripts/apex-legends/weapons.tsv -> data/logo-quiz/apex-legends.json
 et, avec le zip de la page telecharger-armes-apex.html dézippé : public/logo-quiz/apex-legends/logos/<id>.webp
-(glyphes du wiki recolorés en blanc, 512 px de large max).
+(glyphes du wiki en gris acier foncé (fond des cartes blanc), 512 px de large max).
 Usage : python3 -I build-weapons-pack.py [dossier dézippé]"""
 import csv, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SECTIONS = [("fusils-assaut", "Fusils d'assaut"), ("mitraillettes", "Mitraillettes"), ("mitrailleuses", "Mitrailleuses"),
             ("longue-portee", "Longue portée"), ("precision", "Fusils de précision"), ("fusils-a-pompe", "Fusils à pompe"),
-            ("pistolets", "Pistolets"), ("autres", "Grenades et armes spéciales")]
+            ("pistolets", "Pistolets"), ("autres", "Arme de légende")]
 rows = list(csv.DictReader(open(os.path.join(ROOT, "scripts/apex-legends/weapons.tsv"), encoding="utf-8"), delimiter="\t"))
 pack = {"id": "apex-legends", "name": "Apex Legends", "description": "Armes : devine l'arme d'après son icône",
         "kind": "universe", "relatedUniverseId": "apex-legends", "decoyLetterCount": 8, "sections": []}
@@ -31,7 +31,7 @@ if len(sys.argv) > 1:
         if not files: print("manque", r["id"]); continue
         im = Image.open(os.path.join(d, files[0])).convert("RGBA")
         a = im.split()[3]; bbox = a.getbbox()
-        white = Image.new("RGBA", im.size, (255, 255, 255, 255)); white.putalpha(a); white = white.crop(bbox)
+        white = Image.new("RGBA", im.size, (29, 34, 43, 255)); white.putalpha(a); white = white.crop(bbox)
         if white.width > 512: white = white.resize((512, round(white.height * 512 / white.width)), Image.LANCZOS)
         pad = 24; c = Image.new("RGBA", (white.width + 2 * pad, white.height + 2 * pad), (0, 0, 0, 0)); c.paste(white, (pad, pad))
         c.save(os.path.join(out, r["id"] + ".webp"), "WEBP", quality=90, method=6)
