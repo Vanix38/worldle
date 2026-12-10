@@ -2504,6 +2504,170 @@ body {
   background: transparent;
 }
 
+/* ---------- Bloodborne : nuit de la chasse, sang séché, lune pâle et cadres victoriens ---------- */
+[data-skin="bb"] {
+  --acc: #b3202a;
+  --acc-ink: #f3e9df;
+  --acc-soft: rgba(179, 32, 42, 0.16);
+  --acc-link: #e8b4a8;
+  --bb-blood: #8e1219;
+  --bb-bone: #e9ddcd;
+  --bb-iron: #6f7884;
+}
+[data-skin="bb"] .wd-skin-bg {
+  background:
+    radial-gradient(150px 150px at 84% 9%, rgba(236, 231, 214, 0.5), rgba(236, 231, 214, 0.1) 60%, transparent 72%),
+    radial-gradient(420px 320px at 84% 9%, rgba(190, 200, 215, 0.12), transparent 70%),
+    radial-gradient(900px 380px at 50% 112%, rgba(142, 18, 25, 0.42), transparent 70%),
+    linear-gradient(180deg, #101217, #0a0a0d 55%, #0c0607);
+}
+[data-skin="bb"] .wd-title,
+[data-skin="bb"] .wd-modal-title {
+  font-family: var(--font-fell), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--bb-bone);
+}
+[data-skin="bb"] .wd-title {
+  font-size: clamp(2.2rem, 5.2vw, 3.4rem);
+  color: #efe6da;
+  text-shadow: 0 2px 0 #000, 0 0 18px rgba(179, 32, 42, 0.55);
+}
+[data-skin="bb"] .wd-panel {
+  border-radius: 2px;
+  border: 1px solid rgba(111, 120, 132, 0.55);
+  background: linear-gradient(180deg, rgba(22, 22, 27, 0.95), rgba(12, 11, 14, 0.96));
+  outline: 1px solid rgba(142, 18, 25, 0.45);
+  outline-offset: 3px;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.95);
+}
+/* Cases : double filet de fer forgé et une goutte de sang qui perle en haut à gauche. */
+[data-skin="bb"] .wd-cell {
+  border-radius: 3px;
+  border-width: 1.5px;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.45), inset 0 0 0 4px rgba(233, 221, 205, 0.14), inset 0 -14px 20px -12px rgba(0, 0, 0, 0.55);
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+}
+[data-skin="bb"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 5px;
+  width: 6px;
+  height: 9px;
+  border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: radial-gradient(circle at 35% 65%, #e04a52, #7a0c12 70%);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.6);
+  clip-path: polygon(50% 0, 100% 55%, 100% 100%, 0 100%, 0 55%);
+  opacity: 0.85;
+}
+[data-skin="bb"] .wd-ok {
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.45), inset 0 0 0 4px rgba(233, 221, 205, 0.22), inset 0 0 16px rgba(233, 221, 205, 0.12);
+}
+[data-skin="bb"] .wd-th {
+  font-family: var(--font-fell), Georgia, serif;
+  font-style: italic;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  color: #cbbfb0;
+}
+[data-skin="bb"] .wd-av {
+  border: 1.5px solid var(--bb-iron);
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px #0a0a0d, 0 0 0 3px rgba(142, 18, 25, 0.7);
+}
+[data-skin="bb"] .wd-hint,
+[data-skin="bb"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(111, 120, 132, 0.5);
+  font-family: var(--font-fell), Georgia, serif;
+}
+[data-skin="bb"] .wd-hint[data-state="available"],
+[data-skin="bb"] .wd-hint[data-state="open"] {
+  border-color: rgba(179, 32, 42, 0.8);
+  box-shadow: 0 0 14px rgba(179, 32, 42, 0.35);
+}
+[data-skin="bb"] .wd-srch {
+  border: 1px solid rgba(111, 120, 132, 0.7);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #17171c, #0e0e11);
+  box-shadow: inset 0 0 0 3px #0e0e11, inset 0 0 0 4px rgba(142, 18, 25, 0.45);
+}
+[data-skin="bb"] .wd-srch:focus-within {
+  border-color: #c9ccd2;
+  box-shadow: inset 0 0 0 3px #0e0e11, inset 0 0 0 4px rgba(179, 32, 42, 0.8), 0 0 22px rgba(179, 32, 42, 0.35);
+}
+[data-skin="bb"] .wd-srch input {
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 1.15rem;
+}
+[data-skin="bb"] .wd-srch input::placeholder {
+  color: #8f8a86;
+  font-style: italic;
+}
+[data-skin="bb"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: #ece6d6;
+  font-size: 1.15rem;
+  text-shadow: 0 0 10px rgba(236, 231, 214, 0.8);
+}
+[data-skin="bb"] .wd-sug-box {
+  border: 1px solid rgba(111, 120, 132, 0.5);
+  border-radius: 2px;
+  background: #121216;
+}
+[data-skin="bb"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--bb-blood);
+  background: rgba(142, 18, 25, 0.14);
+}
+[data-skin="bb"] .wd-modal {
+  border: 1px solid rgba(111, 120, 132, 0.7);
+  border-radius: 2px;
+  outline: 1px solid rgba(142, 18, 25, 0.5);
+  outline-offset: -6px;
+  background: radial-gradient(500px 220px at 50% 0%, rgba(142, 18, 25, 0.2), transparent 70%), linear-gradient(180deg, #18181d, #0c0c0f);
+}
+[data-skin="bb"] .wd-modal-icon {
+  border: 1px solid var(--bb-blood);
+  border-radius: 50%;
+  background: #18181d;
+  color: #ece6d6;
+  box-shadow: 0 0 16px rgba(179, 32, 42, 0.5);
+}
+[data-skin="bb"] .wd-reveal {
+  border: 1.5px solid var(--bb-iron);
+  border-radius: 3px;
+  box-shadow: 0 0 0 5px #0a0a0d, 0 0 0 6px rgba(142, 18, 25, 0.75), 0 0 30px rgba(142, 18, 25, 0.35);
+}
+[data-skin="bb"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-fell), Georgia, serif;
+  letter-spacing: 0.04em;
+}
+[data-skin="bb"] .wd-btn {
+  border: 1px solid rgba(179, 32, 42, 0.85);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #5a0d12, #2c070a);
+  color: var(--bb-bone);
+  font-family: var(--font-fell), Georgia, serif;
+  font-size: 1.08em;
+  letter-spacing: 0.06em;
+}
+[data-skin="bb"] .wd-btn:hover {
+  border-color: #e04a52;
+  background: linear-gradient(180deg, #741219, #3a090d);
+  box-shadow: 0 0 16px rgba(179, 32, 42, 0.4);
+}
+[data-skin="bb"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
 /* ---------- Mobile ---------- */
 /* Les barres avec marges latérales (rouleaux, biseau) ne doivent pas déborder. */
 [data-skin="op"] .wd-search-wrap,
