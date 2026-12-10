@@ -48,6 +48,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "apex-legends": "jeux-video",
   valorant: "jeux-video",
   sekiro: "jeux-video",
+  "genshin-impact": "jeux-video",
   "marvel-cineverse": "films-series",
   xmen: "films-series",
   invincible: "films-series",
