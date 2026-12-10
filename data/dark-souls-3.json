@@ -1,0 +1,2201 @@
+{
+  "id": "dark-souls-3",
+  "name": "Dark Souls III",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme, Aucun (créatures, entités) ou Variable (Anri, du sexe opposé au joueur)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ, Boss (boss et envahisseurs), ou PNJ et boss (PNJ qu'on peut aussi affronter)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Mort-vivant, Géant, Dragon, Divinité, Démon, Pygmée, Squelette… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Seigneurs des Cendres, Pèlerins de Londor, Lames de la Sombrelune, Doigts de Rosaria, Veilleurs de Farron, Famille royale de Lothric, Église d'Irithyll… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Zone",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise. Orange si une zone est commune."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Magie, Feu, Foudre, Ténèbres, Givre… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "work": {
+      "header": "Œuvre",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": [
+        "Jeu de base",
+        "Ashes of Ariandel",
+        "The Ringed City"
+      ],
+      "description": "Jeu de base, DLC Ashes of Ariandel ou DLC The Ringed City (d'après la 1ʳᵉ rencontre)."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Jeu de base": [
+          "Cimetière des Cendres",
+          "Sanctuaire de Lige-Feu",
+          "Grand Mur de Lothric",
+          "Camp de Morts-vivants",
+          "Route des Sacrifices",
+          "Cathédrale des Profondeurs",
+          "Bastion de Farron",
+          "Catacombes de Carthus",
+          "Lac incandescent",
+          "Irithyll de la Vallée boréale",
+          "Donjon d'Irithyll",
+          "Capitale profanée",
+          "Anor Londo",
+          "Château de Lothric",
+          "Jardin du Roi illuminé",
+          "Sépultures oubliées",
+          "Grandes Archives",
+          "Pic du Dragon ancien",
+          "Fournaise de la Première Flamme"
+        ],
+        "Ashes of Ariandel": [
+          "Monde peint d'Ariandel"
+        ],
+        "The Ringed City": [
+          "Tas de lie",
+          "Cité encerclée"
+        ]
+      },
+      "description": "Zone où on le croise pour la première fois, dans l'ordre habituel de progression (flèche avant/après)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet ou souvenir lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "work": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.972
+  },
+  "characters": [
+    {
+      "id": "aldrich-devoreur-de-dieux",
+      "name": "Aldrich, Dévoreur de dieux",
+      "aliases": [
+        "Aldrich",
+        "Aldrich, Devourer of Gods"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Seigneurs des Cendres",
+        "Fidèles d'Aldrich"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Magie",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Seigneur des Cendres qui se nourrit d'êtres humains",
+      "place": "Anor Londo",
+      "item": "Une masse de boue noire",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "alva-chercheur-des-meprises",
+      "name": "Alva, Chercheur des Méprisés",
+      "aliases": [
+        "Alva",
+        "Alva, Seeker of the Spurned"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Irithyll de la Vallée boréale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Irithyll de la Vallée boréale",
+      "role": "Chevalier errant qui t'envahit",
+      "place": "Irithyll de la Vallée boréale",
+      "item": "Une armure ornée de liserés d'or",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "andre-le-forgeron",
+      "name": "Andre le forgeron",
+      "aliases": [
+        "Forgeron Andre",
+        "Andre d'Astora",
+        "Blacksmith Andre"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Forgeron qui renforce tes armes",
+      "place": "Sanctuaire de Lige-Feu",
+      "item": "Gemmes d'infusion",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "anri-d-astora",
+      "name": "Anri d'Astora",
+      "aliases": [
+        "Anri",
+        "Anri of Astora"
+      ],
+      "gender": "Variable",
+      "type": "PNJ et boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Route des Sacrifices",
+        "Cathédrale des Profondeurs",
+        "Catacombes de Carthus",
+        "Irithyll de la Vallée boréale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Route des Sacrifices",
+      "role": "Chevalier en quête d'un dévoreur de dieux",
+      "place": "Halte du gardien, Route des Sacrifices",
+      "item": "Une épée droite d'un royaume disparu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "arbre-geant-maudit",
+      "name": "Arbre géant maudit",
+      "aliases": [
+        "Curse-rotted Greatwood"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Arbre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Camp de Morts-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Camp de Morts-vivants",
+      "role": "Colosse végétal gonflé de malédictions",
+      "place": "Camp de Morts-vivants",
+      "item": "Des pustules blanches",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "armure-de-tueur-de-dragons",
+      "name": "Armure de Tueur de Dragons",
+      "aliases": [
+        "Dragonslayer Armour"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Armure vivante"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Château de Lothric"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Lothric",
+      "role": "Coquille vide animée",
+      "place": "Château de Lothric",
+      "item": "Grande hache et grand bouclier",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "aube-lance-de-l-eglise",
+      "name": "Aube, Lance de l'Église",
+      "aliases": [
+        "Lance de l'Église",
+        "Halflight",
+        "Spear of the Church"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Filianore"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Défenseur d'une princesse endormie",
+      "place": "Cité encerclée",
+      "item": "Une lance et une invocation d'un autre joueur",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "capitaine-yorshka",
+      "name": "Capitaine Yorshka",
+      "aliases": [
+        "Yorshka",
+        "Company Captain Yorshka"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Divinité",
+        "Dragon"
+      ],
+      "affiliation": [
+        "Lames de la Sombrelune"
+      ],
+      "region": [
+        "Irithyll de la Vallée boréale"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Irithyll de la Vallée boréale",
+      "role": "Chef enchaînée des Lames de la Sombrelune",
+      "place": "Église dans une tour d'Irithyll",
+      "item": "Serment des Lames de la Sombrelune",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chef-supreme-wolnir",
+      "name": "Chef suprême Wolnir",
+      "aliases": [
+        "Wolnir",
+        "High Lord Wolnir"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Squelette"
+      ],
+      "affiliation": [
+        "Carthus"
+      ],
+      "region": [
+        "Catacombes de Carthus"
+      ],
+      "combat": [
+        "Physique",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Catacombes de Carthus",
+      "role": "Squelette géant couvert de bracelets d'or",
+      "place": "Catacombes de Carthus",
+      "item": "Une coupe dorée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chevalier-gemissant",
+      "name": "Chevalier gémissant",
+      "aliases": [
+        "Moaning Knight"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Envahisseur qui sanglote",
+      "place": "Cité encerclée",
+      "item": "Une épée et des sanglots",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "cornyx-du-grand-marais",
+      "name": "Cornyx du Grand Marais",
+      "aliases": [
+        "Cornyx",
+        "Cornyx of the Great Swamp"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Grand Marais"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Camp de Morts-vivants"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Camp de Morts-vivants",
+      "role": "Maître pyromancien",
+      "place": "Cage du Camp de Morts-vivants",
+      "item": "Tomes de pyromancie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "creighton-le-vagabond",
+      "name": "Creighton le Vagabond",
+      "aliases": [
+        "Creighton",
+        "Creighton the Wanderer"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Irithyll de la Vallée boréale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Irithyll de la Vallée boréale",
+      "role": "Meurtrier qui t'envahit",
+      "place": "Irithyll de la Vallée boréale",
+      "item": "Un casque en forme de seau",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "danseuse-de-la-vallee-boreale",
+      "name": "Danseuse de la Vallée boréale",
+      "aliases": [
+        "Danseuse",
+        "Dancer of the Boreal Valley"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Divinité"
+      ],
+      "affiliation": [
+        "Famille royale de Lothric",
+        "Église d'Irithyll"
+      ],
+      "region": [
+        "Grand Mur de Lothric"
+      ],
+      "combat": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grand Mur de Lothric",
+      "role": "Princesse exilée aux lames ardentes",
+      "place": "Grand Mur de Lothric (après avoir placé les cendres)",
+      "item": "Lames de danse",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "diacres-des-profondeurs",
+      "name": "Diacres des Profondeurs",
+      "aliases": [
+        "Deacons of the Deep"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Fidèles d'Aldrich"
+      ],
+      "region": [
+        "Cathédrale des Profondeurs"
+      ],
+      "combat": [
+        "Magie",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cathédrale des Profondeurs",
+      "role": "Fidèles qui prient autour d'un cercueil",
+      "place": "Une cathédrale envahie de fidèles",
+      "item": "Un petit dévoreur dans le cercueil",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "dunnel-le-pyromancien-livide",
+      "name": "Dunnel le Pyromancien livide",
+      "aliases": [
+        "Dunnel",
+        "Livid Pyromancer Dunnel"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Monde peint d'Ariandel"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Ashes of Ariandel",
+      "firstAppearance": "Monde peint d'Ariandel",
+      "role": "Pyromane qui t'envahit",
+      "place": "Monde peint d'Ariandel",
+      "item": "Un cristal de pyromancie",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "eygon-de-carim",
+      "name": "Eygon de Carim",
+      "aliases": [
+        "Eygon",
+        "Eygon of Carim"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Carim"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Camp de Morts-vivants",
+        "Cathédrale des Profondeurs"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Camp de Morts-vivants",
+      "role": "Protecteur bourru d'une novice",
+      "place": "Tour du Camp de Morts-vivants",
+      "item": "Grand marteau de Morne",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "filianore",
+      "name": "Filianore",
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Divinité"
+      ],
+      "affiliation": [
+        "Église de Filianore"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Princesse endormie qui tient un œuf",
+      "place": "Une chambre au sommet de la cité",
+      "item": "Une coquille brisée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "garde-stele-du-champion",
+      "name": "Garde-stèle du Champion",
+      "aliases": [
+        "Gravetender",
+        "Champion's Gravetender and Gravetender Greatwolf"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Monde peint d'Ariandel"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Ashes of Ariandel",
+      "firstAppearance": "Monde peint d'Ariandel",
+      "role": "Gardien qui combat avec un grand loup",
+      "place": "Monde peint d'Ariandel",
+      "item": "Un grand loup",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gardienne-du-feu",
+      "name": "Gardienne du feu",
+      "aliases": [
+        "Fire Keeper"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Gardiennes du feu"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Augmente ton niveau en échange d'âmes",
+      "place": "Sanctuaire de Lige-Feu",
+      "item": "Des yeux qui voient l'Âge des Ténèbres",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "gael-le-chevalier-esclave",
+      "name": "Gaël le Chevalier esclave",
+      "aliases": [
+        "Gael",
+        "Gaël",
+        "Slave Knight Gael"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cathédrale des Profondeurs",
+        "Monde peint d'Ariandel",
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Physique",
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cathédrale des Profondeurs",
+      "role": "Esclave errant en quête de pigment",
+      "place": "Chapelle de la Cathédrale des Profondeurs",
+      "item": "Le sang de l'Âme sombre",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "gotthard-la-main-noire",
+      "name": "Gotthard la Main noire",
+      "aliases": [
+        "Gotthard",
+        "Black Hand Gotthard"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Lothric"
+      ],
+      "region": [
+        "Grandes Archives"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grandes Archives",
+      "role": "Garde du prince qu'on invoque",
+      "place": "Grandes Archives",
+      "item": "Une épée courbe et un poing de garde",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "grand-maitre-sulyvahn",
+      "name": "Grand-maître Sulyvahn",
+      "aliases": [
+        "Pontife Sulyvahn",
+        "Sulyvahn",
+        "Pontiff Sulyvahn"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église d'Irithyll"
+      ],
+      "region": [
+        "Irithyll de la Vallée boréale",
+        "Anor Londo"
+      ],
+      "combat": [
+        "Feu",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Irithyll de la Vallée boréale",
+      "role": "Pontife qui règne sur Irithyll",
+      "place": "Irithyll de la Vallée boréale",
+      "item": "Deux épées, l'une ardente et l'autre magique",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "grande-pretresse-emma",
+      "name": "Grande prêtresse Emma",
+      "aliases": [
+        "Emma",
+        "High Priestess Emma"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Lothric"
+      ],
+      "region": [
+        "Grand Mur de Lothric"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grand Mur de Lothric",
+      "role": "Prêtresse qui te demande de ramener les Seigneurs des Cendres",
+      "place": "Chapelle du Grand Mur de Lothric",
+      "item": "Bassin des vœux",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "greirat-du-camp-de-morts-vivants",
+      "name": "Greirat du Camp de Morts-vivants",
+      "aliases": [
+        "Greirat",
+        "Greirat of the Undead Settlement"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Grand Mur de Lothric"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grand Mur de Lothric",
+      "role": "Voleur que tu envoies piller",
+      "place": "Cellule du Grand Mur de Lothric",
+      "item": "Clé de cellule",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gundyr-le-champion",
+      "name": "Gundyr le Champion",
+      "aliases": [
+        "Champion Gundyr"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sépultures oubliées"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sépultures oubliées",
+      "role": "Juge d'autrefois, encore lucide",
+      "place": "Sépultures oubliées",
+      "item": "Une hallebarde",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hawkwood-le-deserteur",
+      "name": "Hawkwood le Déserteur",
+      "aliases": [
+        "Hawkwood",
+        "Hawkwood the Deserter"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Veilleurs de Farron"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Pic du Dragon ancien"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Ancien Veilleur de Farron qui a déserté",
+      "place": "Assis sur un trône du Sanctuaire de Lige-Feu",
+      "item": "Pierre de torse de dragon scintillante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "heysel-doigt-jaune",
+      "name": "Heysel Doigt-jaune",
+      "aliases": [
+        "Heysel",
+        "Yellowfinger Heysel"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts de Rosaria"
+      ],
+      "region": [
+        "Route des Sacrifices"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Route des Sacrifices",
+      "role": "Sorcière qui t'envahit",
+      "place": "Route des Sacrifices",
+      "item": "Un bâton surmonté d'un œil",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "horace-le-taciturne",
+      "name": "Horace le Taciturne",
+      "aliases": [
+        "Horace",
+        "Horace the Hushed"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Route des Sacrifices",
+        "Lac incandescent"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Route des Sacrifices",
+      "role": "Compagnon muet au casque baissé",
+      "place": "Halte du gardien, Route des Sacrifices",
+      "item": "Bouclier de Llewellyn",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "irina-de-carim",
+      "name": "Irina de Carim",
+      "aliases": [
+        "Irina",
+        "Irina of Carim"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Carim"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Camp de Morts-vivants"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Camp de Morts-vivants",
+      "role": "Novice aveugle qui enseigne les miracles",
+      "place": "Tour du Camp de Morts-vivants",
+      "item": "Tomes de miracles",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "iudex-gundyr",
+      "name": "Iudex Gundyr",
+      "aliases": [
+        "Gundyr"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cimetière des Cendres"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cimetière des Cendres",
+      "role": "Juge qui teste les Cendres",
+      "place": "Cimetière des Cendres",
+      "item": "Une épée plantée dans le dos",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "juge-argo",
+      "name": "Juge Argo",
+      "aliases": [
+        "Argo",
+        "Judicator Argo"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église de Filianore"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Gardien muet de la salle du jugement",
+      "place": "Cité encerclée",
+      "item": "Grand bouclier de garde royal",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "karla",
+      "name": "Karla",
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Donjon d'Irithyll"
+      ],
+      "combat": [
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Donjon d'Irithyll",
+      "role": "Sorcière enfermée qui enseigne les ténèbres",
+      "place": "Cellule du Donjon d'Irithyll",
+      "item": "Tome de l'abîme",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kirk-le-long-doigt",
+      "name": "Kirk le Long Doigt",
+      "aliases": [
+        "Kirk",
+        "Longfinger Kirk"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cathédrale des Profondeurs"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cathédrale des Profondeurs",
+      "role": "Chevalier des ronces qui t'envahit",
+      "place": "Cathédrale des Profondeurs",
+      "item": "Une armure couverte d'épines",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kriemhild-fille-du-cristal",
+      "name": "Kriemhild, Fille du cristal",
+      "aliases": [
+        "Kriemhild",
+        "Daughter of Crystal Kriemhild"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Château de Lothric"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Château de Lothric",
+      "role": "Sorcière qui t'envahit",
+      "place": "Château de Lothric",
+      "item": "Une robe de cristal",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "la-peintre",
+      "name": "La Peintre",
+      "aliases": [
+        "Painter",
+        "The Painter"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église d'Ariandel"
+      ],
+      "region": [
+        "Monde peint d'Ariandel"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Ashes of Ariandel",
+      "firstAppearance": "Monde peint d'Ariandel",
+      "role": "Jeune fille qui veut peindre un nouveau monde",
+      "place": "Haut d'une église du Monde peint",
+      "item": "Pigment de sang sombre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lapp-l-amnesique",
+      "name": "Lapp l'Amnésique",
+      "aliases": [
+        "Lapp",
+        "Amnesiac Lapp"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tas de lie",
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Tas de lie",
+      "role": "Chevalier qui a perdu la mémoire",
+      "place": "Prison des Tas de lie",
+      "item": "Une armure de prisonnier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "le-roi-sans-nom",
+      "name": "Le Roi sans nom",
+      "aliases": [
+        "Roi sans nom",
+        "King of the Storm",
+        "The Nameless King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Divinité"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Pic du Dragon ancien"
+      ],
+      "combat": [
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Pic du Dragon ancien",
+      "role": "Ancien dieu de la guerre et son dragon",
+      "place": "Pic du Dragon ancien",
+      "item": "Une lance de foudre",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ledo-le-chevalier-d-argent",
+      "name": "Ledo le Chevalier d'argent",
+      "aliases": [
+        "Ledo",
+        "Silver Knight Ledo"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Envahisseur à l'armure argentée",
+      "place": "Cité encerclée",
+      "item": "Un énorme marteau",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "leonhard-l-annulaire",
+      "name": "Leonhard l'Annulaire",
+      "aliases": [
+        "Leonhard",
+        "Ringfinger Leonhard"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Doigts de Rosaria"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Anor Londo"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Envahisseur qui t'apprend à tuer",
+      "place": "Sanctuaire de Lige-Feu",
+      "item": "Langue pâle",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lorian-prince-aine",
+      "name": "Lorian, Prince aîné",
+      "aliases": [
+        "Lorian",
+        "Lorian, Elder Prince"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Famille royale de Lothric"
+      ],
+      "region": [
+        "Grandes Archives"
+      ],
+      "combat": [
+        "Feu",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grandes Archives",
+      "role": "Frère aîné qui a pris la malédiction de son cadet",
+      "place": "Grandes Archives",
+      "item": "Une épée de flammes",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lothric-prince-cadet",
+      "name": "Lothric, Prince cadet",
+      "aliases": [
+        "Lothric",
+        "Lothric, Younger Prince"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Seigneurs des Cendres",
+        "Famille royale de Lothric"
+      ],
+      "region": [
+        "Grandes Archives"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grandes Archives",
+      "role": "Héritier malade qui refuse de lier la flamme",
+      "place": "Grandes Archives",
+      "item": "Un frère aîné qui le porte",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ludleth-de-courland",
+      "name": "Ludleth de Courland",
+      "aliases": [
+        "Ludleth",
+        "Ludleth of Courland"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Seigneurs des Cendres"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Seigneur des Cendres qui transpose les âmes de boss",
+      "place": "Trône du Sanctuaire de Lige-Feu",
+      "item": "Fournaise de transposition",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "maitre-d-armes",
+      "name": "Maître d'armes",
+      "aliases": [
+        "Sword Master"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Samouraï solitaire qui garde un sentier",
+      "place": "Arbre près du Sanctuaire de Lige-Feu",
+      "item": "Uchigatana",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "messire-vilhelm",
+      "name": "Messire Vilhelm",
+      "aliases": [
+        "Vilhelm",
+        "Sir Vilhelm"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église d'Ariandel"
+      ],
+      "region": [
+        "Monde peint d'Ariandel"
+      ],
+      "combat": [
+        "Physique",
+        "Ténèbres"
+      ],
+      "work": "Ashes of Ariandel",
+      "firstAppearance": "Monde peint d'Ariandel",
+      "role": "Chevalier qui garde le secret de l'église",
+      "place": "Monde peint d'Ariandel",
+      "item": "Épée Onyx",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "midir-fleau-des-tenebres",
+      "name": "Midir, Fléau des Ténèbres",
+      "aliases": [
+        "Midir",
+        "Darkeater Midir"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Dragon immortel qui dévore les ténèbres",
+      "place": "Cité encerclée",
+      "item": "Une colonne de feu noire",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "oceiros-le-roi-illumine",
+      "name": "Oceiros, le Roi illuminé",
+      "aliases": [
+        "Oceiros",
+        "Oceiros, the Consumed King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Famille royale de Lothric"
+      ],
+      "region": [
+        "Jardin du Roi illuminé"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Jardin du Roi illuminé",
+      "role": "Roi obsédé par les dragons",
+      "place": "Jardin du Roi illuminé",
+      "item": "Un enfant invisible",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ombre-pale-de-londor",
+      "name": "Ombre pâle de Londor",
+      "aliases": [
+        "Pale Shade",
+        "Londor Pale Shade"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Pèlerins de Londor"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Irithyll de la Vallée boréale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Irithyll de la Vallée boréale",
+      "role": "Assassin d'une secte de Creux",
+      "place": "Irithyll de la Vallée boréale",
+      "item": "Une cagoule pâle",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "orbeck-de-vinheim",
+      "name": "Orbeck de Vinheim",
+      "aliases": [
+        "Orbeck",
+        "Orbeck of Vinheim"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Vinheim"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Route des Sacrifices"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Route des Sacrifices",
+      "role": "Professeur de sorcellerie",
+      "place": "Ruines de la Route des Sacrifices",
+      "item": "Rouleaux de sorcellerie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patches-l-incassable",
+      "name": "Patches l'Incassable",
+      "aliases": [
+        "Patches",
+        "Unbreakable Patches"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Cathédrale des Profondeurs",
+        "Irithyll de la Vallée boréale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cathédrale des Profondeurs",
+      "role": "Pilleur traître qui te pousse dans des pièges",
+      "place": "Cathédrale des Profondeurs",
+      "item": "Un pont qui pivote",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "prince-demoniaque",
+      "name": "Prince démoniaque",
+      "aliases": [
+        "Demon Prince"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tas de lie"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Tas de lie",
+      "role": "Démons qui se relaient avant de laisser place à un prince",
+      "place": "Tas de lie",
+      "item": "Une paire de démons",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pere-ariandel",
+      "name": "Père Ariandel",
+      "aliases": [
+        "Ariandel",
+        "Father Ariandel"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Église d'Ariandel"
+      ],
+      "region": [
+        "Monde peint d'Ariandel"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Ashes of Ariandel",
+      "firstAppearance": "Monde peint d'Ariandel",
+      "role": "Vieux père qui se flagelle avec un bol de feu",
+      "place": "Église du Monde peint",
+      "item": "Un grand bol de feu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rosaria-mere-de-la-renaissance",
+      "name": "Rosaria, Mère de la Renaissance",
+      "aliases": [
+        "Rosaria",
+        "Rosaria, Mother of Rebirth"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Divinité"
+      ],
+      "affiliation": [
+        "Doigts de Rosaria"
+      ],
+      "region": [
+        "Cathédrale des Profondeurs"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Cathédrale des Profondeurs",
+      "role": "Déesse muette qui modifie ton apparence",
+      "place": "Fond de la Cathédrale des Profondeurs",
+      "item": "Langues pâles",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sage-de-cristal",
+      "name": "Sage de cristal",
+      "aliases": [
+        "Crystal Sage"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Académie de Vinheim"
+      ],
+      "region": [
+        "Route des Sacrifices"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Route des Sacrifices",
+      "role": "Sorcier qui se dédouble",
+      "place": "Route des Sacrifices",
+      "item": "Bâton de cristal",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "saint-chevalier-hodrick",
+      "name": "Saint chevalier Hodrick",
+      "aliases": [
+        "Hodrick",
+        "Holy Knight Hodrick"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Faiseurs de Monticules"
+      ],
+      "region": [
+        "Camp de Morts-vivants",
+        "Donjon d'Irithyll"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Camp de Morts-vivants",
+      "role": "Envahisseur fou qui veut agrandir sa « famille »",
+      "place": "Arbre du Camp de Morts-vivants",
+      "item": "Sceau des Faiseurs de Monticules",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "seigneurs-pygmees",
+      "name": "Seigneurs pygmées",
+      "aliases": [
+        "Pygmy Lords",
+        "Pygmy Lord"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Pygmée"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Ancêtres des humains qui gardent l'Âme sombre",
+      "place": "Cité encerclée",
+      "item": "Le sang de l'Âme sombre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "servante-du-sanctuaire",
+      "name": "Servante du sanctuaire",
+      "aliases": [
+        "Shrine Handmaid"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Sépultures oubliées"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Marchande à qui l'on apporte des cendres",
+      "place": "Sanctuaire de Lige-Feu",
+      "item": "Cendres d'umbre",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "shira-chevalier-de-filianore",
+      "name": "Shira, Chevalier de Filianore",
+      "aliases": [
+        "Shira",
+        "Shira, Knight of Filianore"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Divinité"
+      ],
+      "affiliation": [
+        "Église de Filianore"
+      ],
+      "region": [
+        "Cité encerclée"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Cité encerclée",
+      "role": "Chevalière qui protège une princesse",
+      "place": "Cité encerclée",
+      "item": "Une épée sacrée",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "siegward-de-catarina",
+      "name": "Siegward de Catarina",
+      "aliases": [
+        "Siegward",
+        "Siegward of Catarina"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Catarina"
+      ],
+      "region": [
+        "Camp de Morts-vivants",
+        "Irithyll de la Vallée boréale",
+        "Donjon d'Irithyll",
+        "Capitale profanée"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Camp de Morts-vivants",
+      "role": "Chevalier jovial qui a fait une promesse à un vieil ami",
+      "place": "Tour du Camp de Morts-vivants",
+      "item": "Une armure en forme d'oignon",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sirris-des-terres-sans-soleil",
+      "name": "Sirris des Terres sans soleil",
+      "aliases": [
+        "Sirris",
+        "Sirris of the Sunless Realms"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Lames de la Sombrelune"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Route des Sacrifices",
+        "Irithyll de la Vallée boréale",
+        "Donjon d'Irithyll"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Chevalière qui venge son grand-père",
+      "place": "Sanctuaire de Lige-Feu",
+      "item": "Anneau de l'Enfant du soleil sans soleil",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "soeur-friede",
+      "name": "Sœur Friede",
+      "aliases": [
+        "Friede",
+        "Sister Friede"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Église d'Ariandel"
+      ],
+      "region": [
+        "Monde peint d'Ariandel"
+      ],
+      "combat": [
+        "Physique",
+        "Givre"
+      ],
+      "work": "Ashes of Ariandel",
+      "firstAppearance": "Monde peint d'Ariandel",
+      "role": "Religieuse qui veut laisser le monde pourrir",
+      "place": "Église du Monde peint",
+      "item": "Une faux de givre",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "tsorig-le-pourfendeur-de-chevaliers",
+      "name": "Tsorig le Pourfendeur de chevaliers",
+      "aliases": [
+        "Tsorig",
+        "Knight Slayer Tsorig"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Lac incandescent"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Lac incandescent",
+      "role": "Envahisseur à la grande épée fumante",
+      "place": "Lac incandescent",
+      "item": "Ultra-espadon fumant",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "veilleurs-des-abysses",
+      "name": "Veilleurs des Abysses",
+      "aliases": [
+        "Veilleurs de Farron",
+        "Abyss Watchers"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Veilleurs de Farron"
+      ],
+      "region": [
+        "Bastion de Farron"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de Farron",
+      "role": "Seigneur des Cendres formé de plusieurs guerriers",
+      "place": "Bastion de Farron",
+      "item": "Grande épée de Farron et dague",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "vieille-a-la-bosse-de-pierre",
+      "name": "Vieille à la bosse de pierre",
+      "aliases": [
+        "Stone-humped Hag"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tas de lie"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Tas de lie",
+      "role": "Marchande assise au bord du gouffre",
+      "place": "Tas de lie",
+      "item": "Une bosse de pierre",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "vieux-loup-de-farron",
+      "name": "Vieux loup de Farron",
+      "aliases": [
+        "Grand loup de Farron",
+        "Old Wolf of Farron"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Loup"
+      ],
+      "affiliation": [
+        "Veilleurs de Farron"
+      ],
+      "region": [
+        "Bastion de Farron"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Bastion de Farron",
+      "role": "Loup endormi qui donne un serment",
+      "place": "Fond d'un marais empoisonné",
+      "item": "Anneau du loup",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vieux-roi-demoniaque",
+      "name": "Vieux Roi démoniaque",
+      "aliases": [
+        "Old Demon King"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Lac incandescent"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Lac incandescent",
+      "role": "Dernier vestige d'une race de démons",
+      "place": "Lac incandescent",
+      "item": "Une hache de feu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vordt-de-la-vallee-boreale",
+      "name": "Vordt de la Vallée boréale",
+      "aliases": [
+        "Vordt",
+        "Vordt of the Boreal Valley"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Église d'Irithyll"
+      ],
+      "region": [
+        "Grand Mur de Lothric"
+      ],
+      "combat": [
+        "Physique",
+        "Givre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grand Mur de Lothric",
+      "role": "Gardien qui charge comme une bête",
+      "place": "Grand Mur de Lothric",
+      "item": "Une grande massue gelée",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vouivre-ancienne",
+      "name": "Vouivre ancienne",
+      "aliases": [
+        "Ancient Wyvern"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Pic du Dragon ancien"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Pic du Dragon ancien",
+      "role": "Dragon qu'on vainc par une attaque plongeante",
+      "place": "Pic du Dragon ancien",
+      "item": "Une attaque plongeante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yhorm-le-geant",
+      "name": "Yhorm le Géant",
+      "aliases": [
+        "Yhorm",
+        "Yhorm the Giant"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Seigneurs des Cendres"
+      ],
+      "region": [
+        "Capitale profanée"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Capitale profanée",
+      "role": "Seigneur des Cendres géant",
+      "place": "Capitale profanée",
+      "item": "Grande épée « Tempête »",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "yoel-de-londor",
+      "name": "Yoel de Londor",
+      "aliases": [
+        "Yoel",
+        "Yoel of Londor"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Pèlerins de Londor"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu",
+        "Grand Mur de Lothric"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Grand Mur de Lothric",
+      "role": "Pèlerin mourant qui libère ta vraie force",
+      "place": "Près du feu « Pied du Grand Mur »",
+      "item": "Signe sombre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yuria-de-londor",
+      "name": "Yuria de Londor",
+      "aliases": [
+        "Yuria",
+        "Yuria of Londor"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Pèlerins de Londor"
+      ],
+      "region": [
+        "Sanctuaire de Lige-Feu"
+      ],
+      "combat": [
+        "Ténèbres"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire de Lige-Feu",
+      "role": "Recruteuse d'une secte de Creux",
+      "place": "Sanctuaire de Lige-Feu",
+      "item": "Une alliance de mariage (fin Usurpation du Feu)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "zoey-pyromancienne-du-desert",
+      "name": "Zoey, Pyromancienne du désert",
+      "aliases": [
+        "Zoey",
+        "Desert Pyromancer Zoey"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tas de lie"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "The Ringed City",
+      "firstAppearance": "Tas de lie",
+      "role": "Lanceuse de flammes qu'on peut invoquer",
+      "place": "Tas de lie",
+      "item": "Tenue de pyromancien du désert",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ame-des-cendres",
+      "name": "Âme des Cendres",
+      "aliases": [
+        "Soul of Cinder"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Divinité"
+      ],
+      "affiliation": [
+        "Seigneurs des Cendres"
+      ],
+      "region": [
+        "Fournaise de la Première Flamme"
+      ],
+      "combat": [
+        "Physique",
+        "Magie",
+        "Feu",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Fournaise de la Première Flamme",
+      "role": "Incarnation de tous ceux qui ont lié la flamme",
+      "place": "Fournaise de la Première Flamme",
+      "item": "Une épée en spirale",
+      "difficulty": "Très facile"
+    }
+  ]
+}

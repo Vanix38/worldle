@@ -312,18 +312,14 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
       >
         {target ? (
           <div className="space-y-4">
-            <ShareResult
-              character={target}
-              guessCount={guessRows.length}
-              newGameLabel={isDaily ? "Jouer en mode infini" : "Nouvelle partie"}
-              onNewGame={() => {
-                setVictoryModalDismissed(true);
-                if (isDaily) daily?.setMode("infinite");
-                else openNewGameModal();
-              }}
-            />
+            <ShareResult character={target} guessCount={guessRows.length} />
             <DailyRankingCard daily={daily} />
-            <GameModeSuggestions modes={modes} />
+            <GameModeSuggestions
+              modes={modes}
+              daily={daily}
+              onNewGame={openNewGameModal}
+              onDismiss={() => setVictoryModalDismissed(true)}
+            />
           </div>
         ) : null}
       </Modal>
