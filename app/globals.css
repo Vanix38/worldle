@@ -61,13 +61,6 @@ body {
   border-radius: 2px;
 }
 
-/* ---------- Habillages : variables ---------- */
-[data-skin="op"] {
-  --acc: #ffb547;
-  --acc-ink: #1a1204;
-  --acc-soft: rgba(255, 181, 71, 0.12);
-  --acc-link: #ffcf87;
-}
 [data-skin="cp"] {
   --acc: #fcee0a;
   --acc-ink: #0a0a12;
@@ -87,12 +80,7 @@ body {
     radial-gradient(900px 420px at 50% -10%, rgba(169, 155, 255, 0.14), transparent 70%),
     #07080d;
 }
-[data-skin="op"] .wd-skin-bg {
-  background:
-    radial-gradient(800px 320px at 78% 2%, rgba(249, 115, 22, 0.45), transparent 70%),
-    repeating-linear-gradient(172deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 26px),
-    linear-gradient(180deg, #0b2a55, #0a1a33 55%, #07080d);
-}
+
 [data-skin="cp"] .wd-skin-bg {
   background:
     repeating-linear-gradient(0deg, rgba(0, 240, 255, 0.05) 0 1px, transparent 1px 5px),
@@ -117,12 +105,7 @@ body {
   color: var(--acc);
   line-height: 1;
 }
-[data-skin="op"] .wd-title {
-  font-family: var(--font-pirata), serif;
-  font-weight: 400;
-  font-size: clamp(1.9rem, 4vw, 2.75rem);
-  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.55);
-}
+
 [data-skin="cp"] .wd-title {
   font-family: var(--font-orbitron), sans-serif;
   font-weight: 800;
@@ -146,9 +129,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 18px;
 }
-[data-skin="op"] .wd-panel {
-  border-color: rgba(255, 181, 71, 0.22);
-}
+
 [data-skin="cp"] .wd-panel {
   border-radius: 0;
   border-color: rgba(0, 240, 255, 0.28);
@@ -170,9 +151,7 @@ body {
 .wd-btn-primary:hover:not(:disabled) {
   filter: brightness(1.08);
 }
-[data-skin="op"] .wd-btn {
-  border-radius: 999px;
-}
+
 [data-skin="cp"] .wd-btn {
   border-radius: 0;
   clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
@@ -266,36 +245,6 @@ body {
 .wd-av {
   border: 2px solid rgba(255, 255, 255, 0.14);
   border-radius: 50%;
-}
-
-/* One Piece : voile asymétrique, double filet, sceaux ronds */
-[data-skin="op"] .wd-cell {
-  border-width: 3px;
-  border-style: double;
-  border-radius: 16px 4px 16px 4px;
-}
-[data-skin="op"] .wd-gl {
-  top: 3px;
-  right: 3px;
-  display: flex;
-  width: 17px;
-  height: 17px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.4);
-  font-size: 10px;
-}
-[data-skin="op"] .wd-th {
-  font-family: var(--font-pirata), serif;
-  font-weight: 400;
-  font-size: 0.95rem;
-  letter-spacing: 0.02em;
-  text-transform: none;
-  color: #ffd9a0;
-}
-[data-skin="op"] .wd-av {
-  border: 3px double rgba(255, 181, 71, 0.6);
 }
 
 /* Cyberpunk : coins coupés HUD, balayage, texte mono, avatar hexagonal */
@@ -498,10 +447,7 @@ body {
   border-radius: 12px;
   background: var(--acc-soft);
 }
-[data-skin="op"] .wd-hint,
-[data-skin="op"] .wd-hint-reveal {
-  border-radius: 16px 4px 16px 4px;
-}
+
 [data-skin="cp"] .wd-hint,
 [data-skin="cp"] .wd-hint-reveal {
   border-radius: 2px;
@@ -573,7 +519,6 @@ body {
 .wd-ico-neon {
   display: block;
 }
-[data-skin="op"] .wd-ico-neon,
 [data-skin="cp"] .wd-ico-neon,
 [data-skin="xm"] .wd-ico-neon,
 [data-skin="mc"] .wd-ico-neon {
@@ -595,56 +540,6 @@ body {
 .wd-opt[aria-selected="true"] {
   background: rgba(255, 255, 255, 0.06);
   box-shadow: inset 3px 0 0 var(--acc);
-}
-
-/* One Piece : parchemin entre deux rouleaux */
-[data-skin="op"] .wd-search-wrap {
-  margin-inline: 10px;
-}
-[data-skin="op"] .wd-srch {
-  padding: 0 2.25rem;
-  border: 3px double #8a6a3a;
-  border-radius: 999px;
-  background: linear-gradient(180deg, #3a2812, #24180a);
-}
-[data-skin="op"] .wd-srch:focus-within {
-  border-color: #ffb547;
-  box-shadow: 0 0 0 4px rgba(255, 181, 71, 0.2);
-}
-[data-skin="op"] .wd-srch input {
-  color: #fff4e0;
-}
-[data-skin="op"] .wd-srch input::placeholder {
-  color: #d9b98a;
-  font-style: italic;
-}
-[data-skin="op"] .wd-kbd {
-  border-color: #8a6a3a;
-  border-radius: 999px;
-  padding: 4px 10px;
-  color: #e8cfa5;
-}
-[data-skin="op"] .wd-ico-op {
-  display: block;
-}
-[data-skin="op"] .wd-rod {
-  position: absolute;
-  top: -7px;
-  bottom: -7px;
-  z-index: 1;
-  display: block;
-  width: 16px;
-  border: 2px solid #1a1208;
-  border-radius: 8px;
-  background: linear-gradient(90deg, #4a3212, #d9a55a 45%, #6b4a1c);
-}
-[data-skin="op"] .wd-sug-box {
-  border: 2px solid #8a6a3a;
-  border-radius: 20px;
-  background: #1d140a;
-}
-[data-skin="op"] .wd-opt[aria-selected="true"] {
-  background: rgba(255, 181, 71, 0.12);
 }
 
 /* Cyberpunk : invite de terminal */
@@ -780,18 +675,7 @@ body {
   line-height: 1.05;
   color: #fff;
 }
-[data-skin="op"] .wd-modal {
-  border: 3px double #ffb547;
-  border-radius: 26px;
-  background: linear-gradient(180deg, #2c1d0c, #1a1208);
-}
-[data-skin="op"] .wd-modal-title {
-  font-family: var(--font-pirata), serif;
-  font-weight: 400;
-  font-size: 2.4rem;
-  color: #ffd08a;
-  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.6);
-}
+
 [data-skin="cp"] .wd-modal {
   border: 1.5px solid rgba(0, 240, 255, 0.5);
   border-radius: 0;
@@ -832,12 +716,7 @@ body {
   background: rgba(220, 38, 38, 0.15);
   color: #fca5a5;
 }
-[data-skin="op"] .wd-modal-icon {
-  border: 3px double #ffb547;
-  border-radius: 50%;
-  background: rgba(255, 181, 71, 0.12);
-  color: #ffcf87;
-}
+
 [data-skin="cp"] .wd-modal-icon {
   border: 0;
   border-radius: 0;
@@ -860,9 +739,7 @@ body {
   border-radius: 50%;
   box-shadow: 0 0 0 8px var(--acc-soft);
 }
-[data-skin="op"] .wd-reveal {
-  border: 4px double #ffb547;
-}
+
 [data-skin="cp"] .wd-reveal {
   border: 0;
   border-radius: 0;
@@ -903,65 +780,315 @@ body {
    Habillages des autres univers
    ========================================================= */
 
-/* ---------- Naruto : rouleaux ninja, bandeau frontal ---------- */
-[data-skin="nr"] {
-  --acc: #ff8a1f;
-  --acc-ink: #1a0d02;
-  --acc-soft: rgba(255, 138, 31, 0.14);
-  --acc-link: #ffb877;
+/* ---------- One Piece : océan de nuit, planches du Going Merry, avis de recherche (parchemin) et ruban rouge du chapeau de paille ---------- */
+[data-skin="op"] {
+  --acc: #f2d49b;
+  --acc-ink: #2a1806;
+  --acc-soft: rgba(242, 212, 155, 0.14);
+  --acc-link: #f7e2b8;
+  --op-paper: #f2d49b;
+  --op-paper-dk: #d9b26b;
+  --op-ink: #3a220b;
+  --op-wood: #4a2c14;
+  --op-red: #c8172c;
+  --op-straw: #e9c25b;
+  --op-sea: #0a2a4f;
 }
+[data-skin="op"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 84% 10%, #fff3cf 0 26px, rgba(255, 228, 160, 0.35) 27px 30px, transparent 31px),
+    radial-gradient(360px 220px at 84% 10%, rgba(255, 214, 140, 0.22), transparent 70%),
+    radial-gradient(28px 14px at 50% 100%, transparent 72%, rgba(140, 200, 255, 0.07) 74% 86%, transparent 88%) 0 0 / 56px 22px,
+    radial-gradient(28px 14px at 50% 100%, transparent 72%, rgba(140, 200, 255, 0.05) 74% 86%, transparent 88%) 28px 11px / 56px 22px,
+    linear-gradient(180deg, #0f3768, #0a2547 45%, #061630 75%, #050c1b);
+}
+[data-skin="op"] .wd-title,
+[data-skin="op"] .wd-modal-title {
+  font-family: var(--font-pirata), serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+[data-skin="op"] .wd-title {
+  font-size: clamp(2rem, 4.4vw, 3rem);
+  color: var(--op-paper);
+  -webkit-text-stroke: 1px var(--op-ink);
+  text-shadow: 0 3px 0 var(--op-red), 0 6px 0 #4a0a12, 0 0 22px rgba(255, 214, 140, 0.35);
+}
+[data-skin="op"] .wd-modal-title {
+  font-size: 2.4rem;
+  color: var(--op-paper);
+  text-shadow: 0 3px 0 var(--op-red);
+}
+/* Panneaux : pont en planches, ruban rouge du chapeau de paille en haut */
+[data-skin="op"] .wd-panel {
+  border: 3px solid #2a1808;
+  border-radius: 12px;
+  background:
+    linear-gradient(var(--op-straw), var(--op-straw)) left top / 100% 3px no-repeat,
+    linear-gradient(var(--op-red), var(--op-red)) left 3px / 100% 5px no-repeat,
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.32) 0 2px, transparent 2px 64px),
+    repeating-linear-gradient(0deg, rgba(255, 220, 170, 0.025) 0 1px, transparent 1px 5px),
+    linear-gradient(180deg, rgba(62, 37, 17, 0.97), rgba(38, 22, 10, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(242, 212, 155, 0.18), 0 14px 32px -16px rgba(0, 0, 0, 0.9);
+}
+/* Cases : voile gonflée (coins asymétriques) avec rivets */
+[data-skin="op"] .wd-cell {
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 18px 4px 18px 4px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.35), inset 0 2px 0 rgba(255, 255, 255, 0.12);
+}
+[data-skin="op"] .wd-gl {
+  top: 3px;
+  right: 3px;
+  display: flex;
+  width: 17px;
+  height: 17px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  font-size: 10px;
+}
+[data-skin="op"] .wd-th {
+  font-family: var(--font-pirata), serif;
+  font-weight: 400;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--op-paper);
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.6);
+}
+/* Avatars : petit avis de recherche (cadre parchemin) */
+[data-skin="op"] .wd-av {
+  border: 3px solid var(--op-paper);
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px var(--op-ink), 2px 3px 0 rgba(0, 0, 0, 0.5);
+}
+[data-skin="op"] .wd-hint,
+[data-skin="op"] .wd-hint-reveal {
+  border-radius: 18px 4px 18px 4px;
+  border-color: rgba(242, 212, 155, 0.35);
+}
+[data-skin="op"] .wd-hint[data-state="available"],
+[data-skin="op"] .wd-hint[data-state="open"] {
+  border-color: var(--op-paper);
+  box-shadow: inset 0 4px 0 var(--op-red);
+}
+/* Recherche : parchemin entre deux rouleaux */
+[data-skin="op"] .wd-search-wrap {
+  margin-inline: 10px;
+}
+[data-skin="op"] .wd-srch {
+  padding: 0 2.25rem;
+  border: 2px solid var(--op-ink);
+  border-radius: 6px;
+  background:
+    radial-gradient(120px 40px at 15% 50%, rgba(140, 90, 30, 0.18), transparent 70%),
+    radial-gradient(90px 30px at 85% 40%, rgba(140, 90, 30, 0.15), transparent 70%),
+    linear-gradient(180deg, #f6deae, #e8c588);
+  box-shadow: inset 0 0 12px rgba(120, 70, 20, 0.45);
+}
+[data-skin="op"] .wd-srch:focus-within {
+  border-color: var(--op-red);
+  box-shadow: inset 0 0 12px rgba(120, 70, 20, 0.45), 0 0 0 3px rgba(200, 23, 44, 0.45);
+}
+[data-skin="op"] .wd-srch input {
+  color: var(--op-ink);
+  font-weight: 600;
+}
+[data-skin="op"] .wd-srch input::placeholder {
+  color: #7a5527;
+  font-style: italic;
+}
+[data-skin="op"] .wd-kbd {
+  border-color: var(--op-ink);
+  border-radius: 4px;
+  padding: 4px 10px;
+  color: var(--op-ink);
+  background: rgba(58, 34, 11, 0.08);
+}
+[data-skin="op"] .wd-ico-neon {
+  display: none;
+}
+[data-skin="op"] .wd-ico-op {
+  display: block;
+}
+[data-skin="op"] .wd-ico-op * {
+  stroke: var(--op-ink);
+}
+[data-skin="op"] .wd-ico-op path:last-child {
+  fill: var(--op-red);
+  stroke: var(--op-red);
+}
+[data-skin="op"] .wd-rod {
+  position: absolute;
+  top: -7px;
+  bottom: -7px;
+  z-index: 1;
+  display: block;
+  width: 16px;
+  border: 2px solid #1a1208;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #4a3212, #d9a55a 45%, #6b4a1c);
+}
+[data-skin="op"] .wd-sug-box {
+  border: 2px solid var(--op-paper-dk);
+  border-radius: 10px;
+  background: #24160a;
+}
+[data-skin="op"] .wd-opt[aria-selected="true"] {
+  background: rgba(242, 212, 155, 0.14);
+  box-shadow: inset 4px 0 0 var(--op-red);
+}
+/* Modale : avis de recherche « WANTED » */
+[data-skin="op"] .wd-modal {
+  border: 3px solid #2a1808;
+  border-radius: 6px;
+  background:
+    linear-gradient(var(--op-paper), var(--op-paper)) left top / 100% 10px no-repeat,
+    linear-gradient(var(--op-red), var(--op-red)) left 10px / 100% 4px no-repeat,
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0 2px, transparent 2px 70px),
+    linear-gradient(180deg, #3a2310, #22140a);
+  box-shadow: inset 0 0 0 1px rgba(242, 212, 155, 0.2), 0 30px 80px -20px rgba(0, 0, 0, 0.9);
+}
+[data-skin="op"] .wd-modal-icon {
+  border: 2px solid var(--op-ink);
+  border-radius: 50%;
+  background: var(--op-paper);
+  color: var(--op-red);
+}
+[data-skin="op"] .wd-reveal {
+  border: 6px solid var(--op-paper);
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px var(--op-ink), 0 0 0 5px var(--op-paper-dk), 6px 8px 0 rgba(0, 0, 0, 0.5);
+}
+[data-skin="op"] .wd-name-tag {
+  border-radius: 3px;
+  background: var(--op-paper);
+  color: var(--op-ink);
+  font-family: var(--font-pirata), serif;
+  font-weight: 400;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+}
+[data-skin="op"] .wd-btn {
+  border: 2px solid var(--op-ink);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f8e2b5, #e2bd78);
+  color: var(--op-ink);
+  font-family: var(--font-pirata), serif;
+  font-weight: 400;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  box-shadow: inset 0 -4px 0 var(--op-red), 0 3px 0 rgba(0, 0, 0, 0.45);
+}
+[data-skin="op"] .wd-btn:hover {
+  background: linear-gradient(180deg, #fff0cc, #ecc98a);
+}
+[data-skin="op"] .wd-btn-ghost {
+  border-color: rgba(242, 212, 155, 0.5);
+  background: transparent;
+  color: var(--op-paper);
+  box-shadow: none;
+}
+
+/* ---------- Naruto : combinaison noir et orange, spirale du clan Uzumaki, rouleaux ninja, bandeau de Konoha ---------- */
+[data-skin="nr"] {
+  --acc: #ff7a12;
+  --acc-ink: #170a01;
+  --acc-soft: rgba(255, 122, 18, 0.15);
+  --acc-link: #ffb070;
+  --nr-org: #ff7a12;
+  --nr-red: #c8102e;
+  --nr-black: #121212;
+  --nr-paper: #e9dcb8;
+  --nr-wood: linear-gradient(180deg, #8a5a2b, #5a3616 55%, #3a210c);
+  --nr-cut: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px);
+}
+/* Fond : spirale Uzumaki (anneaux rouges) + lueur orange, ciel du soir de Konoha */
 [data-skin="nr"] .wd-skin-bg {
   background:
-    radial-gradient(700px 300px at 50% 0%, rgba(255, 138, 31, 0.45), transparent 70%),
-    radial-gradient(500px 260px at 90% 30%, rgba(34, 139, 34, 0.18), transparent 70%),
-    linear-gradient(180deg, #3b1d0a, #140b06 55%, #07080d);
+    repeating-radial-gradient(circle at 86% 18%, transparent 0 18px, rgba(200, 16, 46, 0.16) 18px 21px, transparent 21px 40px),
+    radial-gradient(260px 260px at 86% 18%, rgba(18, 18, 18, 0.0), rgba(7, 8, 13, 0.85) 100%),
+    radial-gradient(900px 420px at 30% -10%, rgba(255, 122, 18, 0.4), transparent 70%),
+    radial-gradient(500px 300px at 0% 100%, rgba(46, 125, 50, 0.18), transparent 70%),
+    linear-gradient(180deg, #2a1306, #140a05 50%, #08080b);
 }
 [data-skin="nr"] .wd-title,
 [data-skin="nr"] .wd-modal-title {
   font-family: var(--font-u-naruto), var(--font-display);
   font-weight: 400;
-  color: var(--acc);
-  text-shadow: 0 3px 0 #000;
+  letter-spacing: 0.02em;
 }
 [data-skin="nr"] .wd-title {
-  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-size: clamp(2.1rem, 4.6vw, 3.1rem);
+  color: var(--nr-org);
+  -webkit-text-stroke: 1.5px var(--nr-black);
+  text-shadow: 0 3px 0 var(--nr-black), 3px 5px 0 var(--nr-red), 0 0 24px rgba(255, 122, 18, 0.4);
 }
 [data-skin="nr"] .wd-modal-title {
   font-size: 2.4rem;
-  color: #ffb877;
+  color: var(--nr-org);
+  text-shadow: 0 3px 0 var(--nr-black), 2px 4px 0 var(--nr-red);
 }
+/* Panneaux : rouleau ninja, bâtons de bois en haut et en bas, papier sombre */
 [data-skin="nr"] .wd-panel {
-  border-radius: 6px;
-  border-color: rgba(255, 138, 31, 0.3);
-  border-left: 7px solid #6b4423;
-  border-right: 7px solid #6b4423;
+  border: 0;
+  border-radius: 4px;
+  background:
+    var(--nr-wood) left top / 100% 9px no-repeat,
+    var(--nr-wood) left bottom / 100% 9px no-repeat,
+    linear-gradient(90deg, rgba(200, 16, 46, 0.55) 0 4px, transparent 4px) left top / 100% 100% no-repeat,
+    repeating-linear-gradient(0deg, rgba(233, 220, 184, 0.03) 0 1px, transparent 1px 4px),
+    linear-gradient(180deg, rgba(36, 26, 18, 0.97), rgba(22, 16, 11, 0.97));
+  box-shadow: 0 0 0 1px rgba(255, 122, 18, 0.25), 0 16px 34px -16px rgba(0, 0, 0, 0.9);
 }
 [data-skin="nr"] .wd-cell {
-  border-radius: 3px;
-  border-left-width: 6px;
-  border-right-width: 6px;
+  border-radius: 0;
+  border-width: 2px;
+  clip-path: var(--nr-cut);
 }
 [data-skin="nr"] .wd-gl {
-  right: 9px;
+  top: 4px;
+  right: 8px;
 }
 [data-skin="nr"] .wd-th {
-  color: #ffc58f;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--nr-org);
+  text-shadow: 0 1px 0 var(--nr-black);
 }
+/* Avatars : anneau orange + spirale rouge */
 [data-skin="nr"] .wd-av {
-  border: 2px solid #ff8a1f;
-  box-shadow: 0 0 0 2px #2a1608;
+  border: 3px solid var(--nr-org);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--nr-black), 0 0 0 4px var(--nr-red);
 }
 [data-skin="nr"] .wd-hint,
 [data-skin="nr"] .wd-hint-reveal {
-  border-radius: 4px;
-  border-left-width: 6px;
-  border-right-width: 6px;
+  border-radius: 0;
+  clip-path: var(--nr-cut);
+  border-color: rgba(255, 122, 18, 0.4);
 }
+[data-skin="nr"] .wd-hint[data-state="available"],
+[data-skin="nr"] .wd-hint[data-state="open"] {
+  border-color: var(--nr-org);
+  box-shadow: inset 0 -4px 0 var(--nr-red);
+}
+/* Recherche : bandeau frontal (tissu bleu nuit + plaque de métal gravée) */
 [data-skin="nr"] .wd-srch {
-  border: 2px solid #0e1730;
-  border-radius: 8px;
-  background: linear-gradient(180deg, #22386b, #14213f);
-  padding-left: 0.6rem;
+  border: 2px solid #0a1022;
+  border-radius: 4px;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #24396e, #152448 60%, #0f1a36);
+  padding-left: 0.5rem;
+}
+[data-skin="nr"] .wd-srch:focus-within {
+  border-color: var(--nr-org);
+  box-shadow: 0 0 0 3px rgba(255, 122, 18, 0.35), 0 0 20px rgba(255, 122, 18, 0.3);
 }
 [data-skin="nr"] .wd-srch input::placeholder {
   color: #aab8d8;
@@ -969,590 +1096,944 @@ body {
 [data-skin="nr"] .wd-deco {
   display: flex;
   flex: none;
-  width: 4.2rem;
-  height: 2.6rem;
+  width: 4.4rem;
+  height: 2.5rem;
   align-items: center;
   justify-content: center;
-  border: 2px solid #6b7280;
-  border-radius: 6px;
-  background: linear-gradient(180deg, #e5e7eb, #9ca3af 55%, #d1d5db);
-  box-shadow: inset 0 1px 0 #fff, 0 2px 0 #0e1730;
-  color: #374151;
+  border: 2px solid #4b5563;
+  border-radius: 5px;
+  background:
+    radial-gradient(circle at 8px 8px, #6b7280 0 2px, transparent 3px),
+    radial-gradient(circle at calc(100% - 8px) 8px, #6b7280 0 2px, transparent 3px),
+    radial-gradient(circle at 8px calc(100% - 8px), #6b7280 0 2px, transparent 3px),
+    radial-gradient(circle at calc(100% - 8px) calc(100% - 8px), #6b7280 0 2px, transparent 3px),
+    linear-gradient(180deg, #f3f4f6, #a1a8b3 55%, #d6dae0);
+  box-shadow: inset 0 1px 0 #fff, 0 2px 0 #0a1022;
+  color: #2f3540;
   font-size: 1.3rem;
-  font-weight: 700;
+  font-weight: 800;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
 }
 [data-skin="nr"] .wd-ico-neon {
   display: none;
 }
+[data-skin="nr"] .wd-kbd {
+  border-color: var(--nr-org);
+  color: #ffd2a8;
+}
 [data-skin="nr"] .wd-sug-box {
-  border: 2px solid #6b4423;
-  border-radius: 8px;
-  background: #1a1008;
+  border: 2px solid #5a3616;
+  border-radius: 4px;
+  background: #1a120b;
+}
+[data-skin="nr"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 122, 18, 0.16);
+  box-shadow: inset 4px 0 0 var(--nr-red);
 }
 [data-skin="nr"] .wd-modal {
-  border: 2px solid #6b4423;
-  border-top: 14px solid #7a4f2a;
-  border-bottom: 14px solid #7a4f2a;
-  border-radius: 6px;
-  background: linear-gradient(180deg, #24170c, #160e07);
+  border: 0;
+  border-radius: 4px;
+  background:
+    var(--nr-wood) left top / 100% 14px no-repeat,
+    var(--nr-wood) left bottom / 100% 14px no-repeat,
+    repeating-radial-gradient(circle at 100% 100%, transparent 0 14px, rgba(200, 16, 46, 0.14) 14px 17px, transparent 17px 32px),
+    linear-gradient(180deg, #2a1d12, #18110b);
+  box-shadow: 0 0 0 2px #3a210c, 0 30px 80px -20px rgba(0, 0, 0, 0.9);
 }
 [data-skin="nr"] .wd-modal-icon {
-  border: 2px solid #ff8a1f;
+  border: 3px solid var(--nr-org);
   border-radius: 50%;
-  background: rgba(255, 138, 31, 0.14);
-  color: #ffb877;
+  background: var(--nr-black);
+  color: var(--nr-org);
+  box-shadow: 0 0 0 3px var(--nr-red);
 }
 [data-skin="nr"] .wd-reveal {
-  border: 4px dashed #ff8a1f;
+  border: 4px solid var(--nr-org);
+  border-radius: 0;
+  clip-path: var(--nr-cut);
+  box-shadow: 0 0 30px rgba(255, 122, 18, 0.45);
 }
+[data-skin="nr"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-u-naruto), var(--font-display);
+  font-weight: 400;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+}
+/* Boutons : orange de la combinaison avec bande noire en bas */
 [data-skin="nr"] .wd-btn {
+  border: 2px solid var(--nr-black);
   border-radius: 4px;
+  background: linear-gradient(180deg, #ff9a3d, #ef6a00);
+  color: var(--acc-ink);
+  font-weight: 800;
+  box-shadow: inset 0 -5px 0 var(--nr-black), 0 3px 0 rgba(0, 0, 0, 0.55);
+}
+[data-skin="nr"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffb066, #ff7a12);
+}
+[data-skin="nr"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--nr-org);
+  box-shadow: inset 0 0 0 2px rgba(255, 122, 18, 0.5);
 }
 
-/* ---------- Hunter × Hunter : licence de Hunter ---------- */
+/* ---------- Hunter × Hunter : licence de Hunter (carte noire holographique), vert de Gon, éclairs de Kirua, croix « × » ---------- */
 [data-skin="hx"] {
-  --acc: #3ddc84;
-  --acc-ink: #02140a;
-  --acc-soft: rgba(61, 220, 132, 0.14);
-  --acc-link: #8ff0b8;
+  --acc: #9be15d;
+  --acc-ink: #0c1a04;
+  --acc-soft: rgba(155, 225, 93, 0.15);
+  --acc-link: #c6f29e;
+  --hx-green: #9be15d;
+  --hx-blue: #7fd4ff;
+  --hx-card: #121513;
+  --hx-holo: linear-gradient(90deg, rgba(127, 212, 255, 0.55), rgba(155, 225, 93, 0.55) 35%, rgba(255, 230, 120, 0.5) 65%, rgba(232, 140, 255, 0.5));
 }
+/* Fond : treillis de croix « × » + aura de Nen verte */
 [data-skin="hx"] .wd-skin-bg {
   background:
-    radial-gradient(800px 360px at 20% 0%, rgba(61, 220, 132, 0.26), transparent 70%),
-    radial-gradient(600px 300px at 90% 10%, rgba(250, 204, 21, 0.12), transparent 70%),
-    linear-gradient(180deg, #0b2418, #07080d);
+    repeating-linear-gradient(45deg, transparent 0 38px, rgba(155, 225, 93, 0.05) 38px 40px),
+    repeating-linear-gradient(-45deg, transparent 0 38px, rgba(155, 225, 93, 0.05) 38px 40px),
+    radial-gradient(900px 400px at 20% -8%, rgba(155, 225, 93, 0.28), transparent 70%),
+    radial-gradient(600px 320px at 95% 15%, rgba(127, 212, 255, 0.16), transparent 70%),
+    radial-gradient(900px 360px at 50% 115%, rgba(155, 225, 93, 0.14), transparent 70%),
+    linear-gradient(180deg, #0e1f12, #0a120c 55%, #07090a);
 }
 [data-skin="hx"] .wd-title,
 [data-skin="hx"] .wd-modal-title {
-  font-family: var(--font-bungee), var(--font-display);
+  font-family: var(--font-lilita), var(--font-display);
   font-weight: 400;
-  color: var(--acc);
-  text-shadow: 3px 3px 0 #000;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
 }
 [data-skin="hx"] .wd-title {
-  font-size: clamp(1.4rem, 3.4vw, 2.3rem);
+  font-size: clamp(1.7rem, 3.8vw, 2.6rem);
+  color: var(--hx-green);
+  -webkit-text-stroke: 1px #0c1a04;
+  text-shadow: 3px 3px 0 #0c1a04, 5px 5px 0 rgba(127, 212, 255, 0.7), 0 0 24px rgba(155, 225, 93, 0.45);
 }
 [data-skin="hx"] .wd-modal-title {
-  font-size: 1.8rem;
+  font-size: 1.9rem;
+  color: var(--hx-green);
+  text-shadow: 2px 2px 0 #0c1a04, 4px 4px 0 rgba(127, 212, 255, 0.6);
 }
+/* Panneaux : licence de Hunter (carte noire, bande holographique, coins arrondis) */
 [data-skin="hx"] .wd-panel {
-  border-color: rgba(61, 220, 132, 0.28);
-  border-radius: 14px;
+  border: 1px solid rgba(220, 230, 225, 0.22);
+  border-radius: 16px;
+  background:
+    var(--hx-holo) left top / 100% 4px no-repeat,
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 7px),
+    linear-gradient(160deg, rgba(30, 36, 32, 0.97), rgba(16, 19, 17, 0.97) 60%, rgba(10, 12, 11, 0.97));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.6), 0 0 30px -12px rgba(155, 225, 93, 0.5);
 }
 [data-skin="hx"] .wd-cell {
-  border-width: 1.5px;
-  border-top-width: 7px;
-  border-radius: 10px;
-}
-[data-skin="hx"] .wd-gl {
-  top: 3px;
+  border-width: 2px;
+  border-radius: 12px 3px 12px 3px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.4), inset 0 3px 0 rgba(255, 255, 255, 0.1);
 }
 [data-skin="hx"] .wd-th {
-  font-family: var(--font-bungee), var(--font-display);
+  font-family: var(--font-lilita), var(--font-display);
   font-weight: 400;
-  font-size: 0.68rem;
-  letter-spacing: 0.03em;
-  color: #8ff0b8;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--hx-green);
 }
+/* Avatars : aura de Nen (Ten) autour du portrait */
 [data-skin="hx"] .wd-av {
-  border: 2px solid #3ddc84;
-  border-radius: 10px;
+  border: 2px solid var(--hx-green);
+  border-radius: 12px;
+  box-shadow: 0 0 0 2px #0c1a04, 0 0 12px 2px rgba(155, 225, 93, 0.55);
 }
 [data-skin="hx"] .wd-hint,
 [data-skin="hx"] .wd-hint-reveal {
-  border-radius: 10px;
-  border-top-width: 5px;
+  border-radius: 14px 4px 14px 4px;
+  border-color: rgba(155, 225, 93, 0.35);
 }
+[data-skin="hx"] .wd-hint[data-state="available"],
+[data-skin="hx"] .wd-hint[data-state="open"] {
+  border-color: var(--hx-green);
+  box-shadow: 0 0 16px -4px rgba(155, 225, 93, 0.7);
+}
+/* Recherche : piste magnétique de la licence */
 [data-skin="hx"] .wd-srch {
-  border: 2px solid rgba(61, 220, 132, 0.45);
+  border: 1px solid rgba(220, 230, 225, 0.28);
   border-radius: 12px;
   background:
-    linear-gradient(180deg, #050b08 0 9px, transparent 9px),
-    #0c1a13;
+    var(--hx-holo) left bottom / 100% 3px no-repeat,
+    linear-gradient(180deg, #1c211e, #111412);
+  padding-left: 0.45rem;
 }
 [data-skin="hx"] .wd-srch:focus-within {
-  border-color: #3ddc84;
+  border-color: var(--hx-green);
+  box-shadow: 0 0 0 3px rgba(155, 225, 93, 0.25), 0 0 22px rgba(127, 212, 255, 0.25);
+}
+[data-skin="hx"] .wd-srch input::placeholder {
+  color: #9fb3a4;
 }
 [data-skin="hx"] .wd-deco {
-  display: block;
+  display: flex;
   flex: none;
-  width: 2.3rem;
-  height: 1.75rem;
-  border: 1px solid #8a6d1c;
-  border-radius: 5px;
-  background:
-    linear-gradient(90deg, transparent 45%, rgba(0, 0, 0, 0.35) 45% 55%, transparent 55%),
-    linear-gradient(0deg, transparent 45%, rgba(0, 0, 0, 0.35) 45% 55%, transparent 55%),
-    linear-gradient(135deg, #fde68a, #ca8a04);
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: radial-gradient(circle at 35% 30%, #d6ffb0, var(--hx-green) 55%, #4f8f22);
+  color: #0c1a04;
+  font-family: var(--font-lilita), var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px #0c1a04, 0 0 14px rgba(155, 225, 93, 0.6);
 }
 [data-skin="hx"] .wd-ico-neon {
   display: none;
 }
 [data-skin="hx"] .wd-sug-box {
-  border: 2px solid rgba(61, 220, 132, 0.45);
+  border: 1px solid rgba(155, 225, 93, 0.45);
   border-radius: 12px;
-  background: #0c1a13;
+  background: #121613;
+}
+[data-skin="hx"] .wd-opt[aria-selected="true"] {
+  background: rgba(155, 225, 93, 0.14);
+  box-shadow: inset 4px 0 0 var(--hx-blue);
 }
 [data-skin="hx"] .wd-modal {
-  border: 2px solid #3ddc84;
-  border-top-width: 10px;
-  border-radius: 16px;
-  background: linear-gradient(180deg, #0f2419, #08120d);
+  border: 1px solid rgba(220, 230, 225, 0.25);
+  border-radius: 20px;
+  background:
+    var(--hx-holo) left top / 100% 6px no-repeat,
+    radial-gradient(360px 200px at 100% 100%, rgba(155, 225, 93, 0.16), transparent 70%),
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 7px),
+    linear-gradient(160deg, #1e2420, #101311);
 }
 [data-skin="hx"] .wd-modal-icon {
+  border: 2px solid var(--hx-green);
   border-radius: 12px;
+  background: rgba(155, 225, 93, 0.14);
+  color: var(--hx-green);
 }
 [data-skin="hx"] .wd-reveal {
+  border: 3px solid var(--hx-green);
   border-radius: 18px;
+  box-shadow: 0 0 0 3px #0c1a04, 0 0 36px rgba(155, 225, 93, 0.55), 0 0 60px -10px rgba(127, 212, 255, 0.5);
+}
+[data-skin="hx"] .wd-name-tag {
+  border-radius: 8px;
+  font-family: var(--font-lilita), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 [data-skin="hx"] .wd-btn {
+  border: 0;
   border-radius: 10px;
+  background: linear-gradient(180deg, #b8f07f, #7cc63e);
+  color: #0c1a04;
+  font-family: var(--font-lilita), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: inset 0 -3px 0 #4a8a1c, 0 0 0 2px #0c1a04;
+}
+[data-skin="hx"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ccf79f, #8fd64f);
+  box-shadow: inset 0 -3px 0 #4a8a1c, 0 0 0 2px #0c1a04, 0 0 18px rgba(127, 212, 255, 0.55);
+}
+[data-skin="hx"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--hx-green);
+  box-shadow: inset 0 0 0 2px rgba(155, 225, 93, 0.5);
 }
 
-/* ---------- Marvel Cinéverse : bandes cinéma ---------- */
+/* ---------- Marvel Cinéverse : salle de cinéma, pellicule perforée, rouge du logo Marvel Studios, lettres blanches ---------- */
 [data-skin="mc"] {
-  --acc: #e62429;
+  --acc: #ec1d24;
   --acc-ink: #ffffff;
-  --acc-soft: rgba(230, 36, 41, 0.16);
+  --acc-soft: rgba(236, 29, 36, 0.16);
   --acc-link: #ff8a8d;
+  --mc-red: #ec1d24;
+  --mc-film: #141416;
+  /* perforations de pellicule (petits rectangles clairs sur une bande noire) */
+  --mc-perf: linear-gradient(90deg, transparent 0 6px, rgba(235, 235, 240, 0.5) 6px 16px, transparent 16px 22px) 0 50% / 22px 6px repeat-x;
 }
+/* Fond : salle obscure, faisceau du projecteur, bandes de pellicule sur les côtés */
 [data-skin="mc"] .wd-skin-bg {
   background:
-    radial-gradient(800px 360px at 50% -5%, rgba(230, 36, 41, 0.35), transparent 70%),
-    linear-gradient(180deg, #1a0607, #07080d);
+    linear-gradient(0deg, transparent 0 6px, rgba(235, 235, 240, 0.12) 6px 16px, transparent 16px 24px) 10px 0 / 10px 24px repeat-y,
+    linear-gradient(0deg, transparent 0 6px, rgba(235, 235, 240, 0.12) 6px 16px, transparent 16px 24px) calc(100% - 10px) 0 / 10px 24px repeat-y,
+    linear-gradient(90deg, #000 0 30px, transparent 30px calc(100% - 30px), #000 calc(100% - 30px)),
+    conic-gradient(from 168deg at 50% -6%, transparent 0deg, rgba(255, 240, 220, 0.07) 10deg 14deg, transparent 24deg),
+    radial-gradient(900px 380px at 50% -8%, rgba(236, 29, 36, 0.34), transparent 70%),
+    radial-gradient(1200px 300px at 50% 120%, rgba(236, 29, 36, 0.12), transparent 70%),
+    linear-gradient(180deg, #1a0708, #0c0a0b 50%, #070708);
 }
 [data-skin="mc"] .wd-title,
 [data-skin="mc"] .wd-modal-title {
   font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
   font-weight: 400;
-  color: #fff;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 [data-skin="mc"] .wd-title {
-  font-size: clamp(1.8rem, 4vw, 2.8rem);
-  text-decoration: underline 5px #e62429;
-  text-underline-offset: 8px;
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  color: #fff;
+  text-shadow: 0 0 0 #fff, 4px 4px 0 var(--mc-red), 0 0 30px rgba(236, 29, 36, 0.45);
 }
 [data-skin="mc"] .wd-modal-title {
-  font-size: 2.2rem;
+  font-size: 2.6rem;
+  color: #fff;
+  text-shadow: 3px 3px 0 var(--mc-red);
 }
+/* Panneaux : écran de cinéma encadré de pellicule (perforations en haut et en bas) */
 [data-skin="mc"] .wd-panel {
-  border-radius: 4px;
-  border-top: 7px solid #000;
-  border-bottom: 7px solid #000;
+  border: 0;
+  border-radius: 3px;
+  background:
+    var(--mc-perf),
+    linear-gradient(var(--mc-film), var(--mc-film)) left top / 100% 14px no-repeat,
+    linear-gradient(90deg, transparent 0 6px, rgba(235, 235, 240, 0.5) 6px 16px, transparent 16px 22px) 0 calc(100% - 4px) / 22px 6px repeat-x,
+    linear-gradient(var(--mc-film), var(--mc-film)) left bottom / 100% 14px no-repeat,
+    linear-gradient(180deg, rgba(26, 22, 24, 0.97), rgba(14, 12, 13, 0.97));
+  background-position: 0 4px, 0 0, 0 calc(100% - 4px), 0 100%, 0 0;
+  box-shadow: inset 0 0 0 1px rgba(236, 29, 36, 0.3), 0 18px 40px -18px rgba(0, 0, 0, 0.9);
 }
+/* Cases : format écran large, bord rouge en bas comme un plan au cinéma */
 [data-skin="mc"] .wd-cell {
-  border-width: 2px;
   border-radius: 2px;
-}
-[data-skin="mc"] .wd-ok {
-  box-shadow: inset 0 5px 0 #000, inset 0 -5px 0 #000, inset 0 0 14px rgba(52, 211, 153, 0.35);
-}
-[data-skin="mc"] .wd-part,
-[data-skin="mc"] .wd-ko {
-  box-shadow: inset 0 5px 0 #000, inset 0 -5px 0 #000;
-}
-[data-skin="mc"] .wd-gl {
-  top: 7px;
+  border-width: 1.5px;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.45), inset 0 0 18px rgba(0, 0, 0, 0.35);
 }
 [data-skin="mc"] .wd-th {
   font-family: var(--font-bebas), var(--font-display);
   font-weight: 400;
-  font-size: 1rem;
-  letter-spacing: 0.08em;
+  font-size: 0.95rem;
+  letter-spacing: 0.1em;
   color: #fff;
+  border-bottom: 2px solid var(--mc-red);
 }
 [data-skin="mc"] .wd-av {
-  border: 2px solid #e62429;
-  border-radius: 4px;
+  border: 2px solid #fff;
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px var(--mc-red);
 }
 [data-skin="mc"] .wd-hint,
 [data-skin="mc"] .wd-hint-reveal {
-  border-radius: 3px;
+  border-radius: 2px;
+  border-color: rgba(236, 29, 36, 0.4);
+}
+[data-skin="mc"] .wd-hint[data-state="available"],
+[data-skin="mc"] .wd-hint[data-state="open"] {
+  border-color: var(--mc-red);
+  box-shadow: inset 0 4px 0 var(--mc-red);
 }
 [data-skin="mc"] .wd-srch {
-  overflow: hidden;
+  border: 1px solid #3a3034;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #1d1a1c, #121011);
   padding-left: 0;
-  border: 2px solid #2a2f45;
-  border-radius: 4px;
-  background: #0d0d12;
+  overflow: hidden;
 }
 [data-skin="mc"] .wd-srch:focus-within {
-  border-color: #e62429;
+  border-color: var(--mc-red);
+  box-shadow: 0 0 0 2px rgba(236, 29, 36, 0.4), 0 0 26px rgba(236, 29, 36, 0.3);
 }
+[data-skin="mc"] .wd-srch input::placeholder {
+  color: #a8a0a3;
+}
+/* Pastille : le bloc rouge du logo Marvel Studios */
 [data-skin="mc"] .wd-deco {
   display: flex;
   flex: none;
   align-self: stretch;
   align-items: center;
-  padding: 0 1rem;
-  background: #e62429;
+  padding: 0 0.85rem;
+  background: var(--mc-red);
   color: #fff;
-  font-family: var(--font-bebas), sans-serif;
-  font-size: 1.35rem;
+  font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
+  font-size: 1.25rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+[data-skin="mc"] .wd-ico-neon {
+  display: none;
+}
 [data-skin="mc"] .wd-sug-box {
-  border: 2px solid #2a2f45;
-  border-top: 5px solid #e62429;
-  border-radius: 4px;
-  background: #0d0d12;
+  border: 1px solid rgba(236, 29, 36, 0.5);
+  border-radius: 2px;
+  background: #141113;
+}
+[data-skin="mc"] .wd-opt[aria-selected="true"] {
+  background: rgba(236, 29, 36, 0.18);
+  box-shadow: inset 4px 0 0 var(--mc-red);
 }
 [data-skin="mc"] .wd-modal {
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-top: 10px solid #000;
-  border-bottom: 10px solid #000;
-  border-radius: 6px;
-  background: linear-gradient(180deg, #1a0a0c, #0d0d12);
+  border: 0;
+  border-radius: 3px;
+  background:
+    linear-gradient(90deg, transparent 0 6px, rgba(235, 235, 240, 0.5) 6px 16px, transparent 16px 22px) 0 5px / 22px 6px repeat-x,
+    linear-gradient(var(--mc-film), var(--mc-film)) left top / 100% 16px no-repeat,
+    linear-gradient(90deg, transparent 0 6px, rgba(235, 235, 240, 0.5) 6px 16px, transparent 16px 22px) 0 calc(100% - 5px) / 22px 6px repeat-x,
+    linear-gradient(var(--mc-film), var(--mc-film)) left bottom / 100% 16px no-repeat,
+    radial-gradient(420px 220px at 50% 0%, rgba(236, 29, 36, 0.22), transparent 70%),
+    linear-gradient(180deg, #1d1719, #100d0e);
+  box-shadow: inset 0 0 0 1px rgba(236, 29, 36, 0.35), 0 30px 80px -20px rgba(0, 0, 0, 0.9);
 }
 [data-skin="mc"] .wd-modal-icon {
   border: 0;
-  border-radius: 4px;
-  background: #e62429;
+  border-radius: 2px;
+  background: var(--mc-red);
   color: #fff;
 }
 [data-skin="mc"] .wd-reveal {
-  border-radius: 6px;
+  border: 3px solid #fff;
+  border-radius: 2px;
+  box-shadow: 0 0 0 4px var(--mc-red), 0 0 40px rgba(236, 29, 36, 0.45);
 }
 [data-skin="mc"] .wd-name-tag {
-  border-radius: 2px;
+  border-radius: 0;
+  background: var(--mc-red);
+  color: #fff;
+  font-family: var(--font-u-mcu), var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1.3rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 [data-skin="mc"] .wd-btn {
-  border-radius: 3px;
-  font-family: var(--font-bebas), sans-serif;
-  font-size: 1.2rem;
-  letter-spacing: 0.06em;
+  border: 0;
+  border-radius: 0;
+  background: var(--mc-red);
+  color: #fff;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1.15rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: inset 0 -3px 0 #9c0d12;
+}
+[data-skin="mc"] .wd-btn:hover {
+  background: #ff2b33;
+  box-shadow: inset 0 -3px 0 #9c0d12, 0 0 22px rgba(236, 29, 36, 0.55);
+}
+[data-skin="mc"] .wd-btn-ghost {
+  background: transparent;
+  color: #fff;
+  box-shadow: inset 0 0 0 2px rgba(236, 29, 36, 0.6);
 }
 
-/* ---------- Marvel Rivals : interface de jeu en biais ---------- */
+/* ---------- Marvel Rivals : flux temporel violet et cyan (Timestream), interface de jeu en biais ---------- */
 [data-skin="mr"] {
-  --acc: #ffc21a;
-  --acc-ink: #1a1000;
-  --acc-soft: rgba(255, 194, 26, 0.14);
-  --acc-link: #ffd766;
+  --acc: #2ee6ff;
+  --acc-ink: #07051a;
+  --acc-soft: rgba(46, 230, 255, 0.14);
+  --acc-link: #9af2ff;
+  --mr-cyan: #2ee6ff;
+  --mr-violet: #7b3cff;
+  --mr-pink: #ff4fd8;
+  --mr-slant: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  --mr-cut: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 26px 100%, 0 calc(100% - 26px));
 }
+/* Fond : faille du flux temporel (diagonales violettes, éclat cyan) */
 [data-skin="mr"] .wd-skin-bg {
   background:
-    linear-gradient(115deg, rgba(124, 58, 237, 0.35), transparent 50%),
-    radial-gradient(700px 320px at 85% 0%, rgba(255, 194, 26, 0.25), transparent 70%),
-    linear-gradient(180deg, #160d2b, #07080d);
+    radial-gradient(1.5px 1.5px at 20% 30%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 70% 18%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 40% 70%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 85% 60%, rgba(255, 255, 255, 0.5), transparent),
+    linear-gradient(115deg, transparent 46%, rgba(46, 230, 255, 0.28) 49%, rgba(255, 255, 255, 0.35) 50%, rgba(255, 79, 216, 0.22) 51%, transparent 54%),
+    repeating-linear-gradient(115deg, rgba(123, 60, 255, 0.07) 0 2px, transparent 2px 22px),
+    radial-gradient(800px 420px at 85% -5%, rgba(123, 60, 255, 0.5), transparent 70%),
+    radial-gradient(700px 400px at 0% 100%, rgba(46, 230, 255, 0.18), transparent 70%),
+    linear-gradient(180deg, #1a0c3d, #0e0826 55%, #07051a);
 }
 [data-skin="mr"] .wd-title,
 [data-skin="mr"] .wd-modal-title {
   font-family: var(--font-u-rivals), var(--font-teko), var(--font-display);
-  font-weight: 600;
-  color: var(--acc);
-  text-transform: uppercase;
+  font-weight: 400;
+  font-style: italic;
   letter-spacing: 0.03em;
+  text-transform: uppercase;
 }
 [data-skin="mr"] .wd-title {
-  font-size: clamp(1.8rem, 4vw, 2.8rem);
-  transform: skewX(-8deg);
-  text-shadow: 3px 3px 0 #4c1d95;
+  font-size: clamp(2rem, 4.6vw, 3.1rem);
+  color: #fff;
+  text-shadow: 3px 0 0 var(--mr-violet), -2px 0 0 var(--mr-cyan), 0 0 26px rgba(46, 230, 255, 0.5);
 }
 [data-skin="mr"] .wd-modal-title {
-  font-size: 2.2rem;
+  font-size: 2.4rem;
+  color: #fff;
+  text-shadow: 3px 0 0 var(--mr-violet), -2px 0 0 var(--mr-cyan);
 }
+/* Panneaux : coins coupés en biais, liseré cyan, hachures du HUD */
 [data-skin="mr"] .wd-panel {
+  border: 0;
   border-radius: 0;
-  border-color: rgba(255, 194, 26, 0.3);
-  border-left: 5px solid #ffc21a;
-  background: linear-gradient(115deg, rgba(28, 18, 51, 0.92), rgba(10, 8, 20, 0.92));
+  clip-path: var(--mr-cut);
+  background:
+    linear-gradient(var(--mr-cyan), var(--mr-cyan)) left top / 90px 3px no-repeat,
+    linear-gradient(var(--mr-violet), var(--mr-violet)) right bottom / 90px 3px no-repeat,
+    repeating-linear-gradient(115deg, rgba(46, 230, 255, 0.04) 0 2px, transparent 2px 9px),
+    linear-gradient(160deg, rgba(36, 20, 84, 0.96), rgba(16, 10, 40, 0.97) 60%);
+  box-shadow: inset 0 0 0 1px rgba(46, 230, 255, 0.28);
 }
+/* Cases : parallélogrammes */
 [data-skin="mr"] .wd-cell {
-  border-radius: 3px;
-  transform: skewX(-7deg);
+  border-radius: 0;
+  clip-path: var(--mr-slant);
+  padding-inline: 0.7rem;
 }
-[data-skin="mr"] .wd-cell > .wd-val,
-[data-skin="mr"] .wd-cell > .wd-arw svg {
-  transform: skewX(7deg);
+[data-skin="mr"] .wd-gl {
+  right: 12px;
 }
 [data-skin="mr"] .wd-th {
   font-family: var(--font-teko), var(--font-display);
   font-weight: 600;
-  font-size: 1.05rem;
-  letter-spacing: 0.05em;
-  color: #ffc21a;
+  font-size: 1rem;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: var(--mr-cyan);
 }
 [data-skin="mr"] .wd-av {
-  border: 0;
+  border: 2px solid var(--mr-cyan);
   border-radius: 0;
-  clip-path: polygon(18% 0, 100% 0, 82% 100%, 0 100%);
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
 }
 [data-skin="mr"] .wd-hint,
 [data-skin="mr"] .wd-hint-reveal {
-  border-radius: 2px;
-  border-left-width: 5px;
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+  border-color: rgba(46, 230, 255, 0.35);
 }
-[data-skin="mr"] .wd-search-wrap {
-  margin-inline: 12px;
+[data-skin="mr"] .wd-hint[data-state="available"],
+[data-skin="mr"] .wd-hint[data-state="open"] {
+  border-color: var(--mr-cyan);
+  box-shadow: inset 0 3px 0 var(--mr-pink);
 }
 [data-skin="mr"] .wd-srch {
-  border: 2px solid rgba(255, 194, 26, 0.45);
-  border-radius: 2px;
-  background: #120c22;
-  transform: skewX(-10deg);
-}
-[data-skin="mr"] .wd-srch > * {
-  transform: skewX(10deg);
+  border: 0;
+  border-radius: 0;
+  clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  background:
+    linear-gradient(var(--mr-cyan), var(--mr-cyan)) left bottom / 100% 2px no-repeat,
+    linear-gradient(180deg, #2a1867, #170d3d);
+  padding-inline: 1.2rem;
 }
 [data-skin="mr"] .wd-srch:focus-within {
-  border-color: #ffc21a;
+  background:
+    linear-gradient(var(--mr-cyan), var(--mr-cyan)) left bottom / 100% 3px no-repeat,
+    linear-gradient(180deg, #34207c, #1d1150);
+}
+[data-skin="mr"] .wd-srch input::placeholder {
+  color: #a99fd6;
+  font-style: italic;
+}
+[data-skin="mr"] .wd-kbd {
+  border-color: var(--mr-cyan);
+  border-radius: 0;
+  color: var(--mr-cyan);
+  font-style: italic;
 }
 [data-skin="mr"] .wd-sug-box {
-  border: 2px solid rgba(255, 194, 26, 0.45);
-  border-left: 5px solid #ffc21a;
+  border: 1px solid rgba(46, 230, 255, 0.45);
   border-radius: 0;
-  background: #120c22;
+  background: #140b34;
+}
+[data-skin="mr"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(46, 230, 255, 0.22), rgba(123, 60, 255, 0.12));
+  box-shadow: inset 4px 0 0 var(--mr-cyan);
 }
 [data-skin="mr"] .wd-modal {
   border: 0;
-  border-top: 5px solid #ffc21a;
   border-radius: 0;
-  background: linear-gradient(160deg, #1c1233, #0d0a18);
-  clip-path: polygon(28px 0, 100% 0, 100% 100%, 0 100%, 0 28px);
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 34px 100%, 0 calc(100% - 34px));
+  background:
+    linear-gradient(var(--mr-cyan), var(--mr-cyan)) left top / 120px 4px no-repeat,
+    linear-gradient(var(--mr-pink), var(--mr-pink)) right bottom / 120px 4px no-repeat,
+    linear-gradient(115deg, transparent 60%, rgba(46, 230, 255, 0.12) 62%, transparent 66%),
+    linear-gradient(160deg, #2a1867, #120a32);
+  box-shadow: inset 0 0 0 1px rgba(46, 230, 255, 0.35);
 }
 [data-skin="mr"] .wd-modal-icon {
   border: 0;
   border-radius: 0;
-  background: rgba(255, 194, 26, 0.2);
-  color: #ffd766;
-  clip-path: polygon(18% 0, 100% 0, 82% 100%, 0 100%);
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  background: var(--mr-cyan);
+  color: var(--acc-ink);
 }
 [data-skin="mr"] .wd-reveal {
-  border: 0;
+  border: 3px solid var(--mr-cyan);
   border-radius: 0;
-  box-shadow: none;
-  clip-path: polygon(14% 0, 100% 0, 86% 100%, 0 100%);
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 22px 100%, 0 calc(100% - 22px));
+  box-shadow: 0 0 34px rgba(46, 230, 255, 0.5);
 }
 [data-skin="mr"] .wd-name-tag {
   border-radius: 0;
-  transform: skewX(-8deg);
-}
-[data-skin="mr"] .wd-btn {
-  border-radius: 2px;
-  transform: skewX(-8deg);
-  font-family: var(--font-teko), sans-serif;
-  font-size: 1.25rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  font-family: var(--font-u-rivals), var(--font-teko), var(--font-display);
+  font-style: italic;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
-
-/* ---------- Dead by Daylight : bords déchirés, brouillard ---------- */
-[data-skin="db"] {
-  --acc: #d7263d;
-  --acc-ink: #ffffff;
-  --acc-soft: rgba(215, 38, 61, 0.15);
-  --acc-link: #ff8f9c;
+[data-skin="mr"] .wd-btn {
+  border: 0;
+  border-radius: 0;
+  clip-path: var(--mr-slant);
+  background: linear-gradient(90deg, #5ff0ff, var(--mr-cyan) 60%, #19b8e0);
+  color: var(--acc-ink);
+  font-family: var(--font-teko), var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
+[data-skin="mr"] .wd-btn:hover {
+  background: linear-gradient(90deg, #9af7ff, #5ff0ff 60%, var(--mr-cyan));
+}
+[data-skin="mr"] .wd-btn-ghost {
+  background: rgba(123, 60, 255, 0.25);
+  color: var(--mr-cyan);
+}
+
+/* ---------- Dead by Daylight : brouillard de l'Entité, os blanchi, rouille des crochets, griffures et sang ---------- */
+[data-skin="db"] {
+  --acc: #e4dccb;
+  --acc-ink: #160b0b;
+  --acc-soft: rgba(228, 220, 203, 0.12);
+  --acc-link: #f1ebdd;
+  --db-bone: #e4dccb;
+  --db-blood: #8e0f16;
+  --db-blood-hi: #c3161f;
+  --db-rust: #6b3a1f;
+  /* bord déchiré (haut et bas irréguliers) */
+  --db-torn: polygon(0 6px, 4% 0, 9% 5px, 15% 1px, 22% 6px, 30% 0, 37% 4px, 45% 0, 52% 5px, 60% 1px, 67% 6px, 75% 0, 82% 5px, 90% 1px, 96% 5px, 100% 0, 100% calc(100% - 5px), 95% 100%, 88% calc(100% - 6px), 80% 100%, 72% calc(100% - 4px), 64% 100%, 56% calc(100% - 6px), 48% 100%, 40% calc(100% - 5px), 32% 100%, 24% calc(100% - 6px), 16% 100%, 8% calc(100% - 4px), 0 100%);
+  --db-chip: polygon(0 3px, 3px 0, calc(100% - 6px) 0, 100% 5px, 100% calc(100% - 3px), calc(100% - 3px) 100%, 5px 100%, 0 calc(100% - 6px));
+}
+/* Fond : brouillard au sol, lueur rouge de l'Entité, pattes noires griffues */
 [data-skin="db"] .wd-skin-bg {
   background:
-    radial-gradient(1000px 420px at 50% 110%, rgba(180, 190, 200, 0.14), transparent 70%),
-    radial-gradient(600px 300px at 80% 0%, rgba(215, 38, 61, 0.28), transparent 70%),
-    linear-gradient(180deg, #120609, #07080d);
+    linear-gradient(62deg, transparent 47%, rgba(0, 0, 0, 0.75) 48% 50%, transparent 51%) 85% 0 / 240px 100% no-repeat,
+    linear-gradient(118deg, transparent 47%, rgba(0, 0, 0, 0.7) 48% 50%, transparent 51%) 92% 0 / 200px 100% no-repeat,
+    radial-gradient(1200px 360px at 30% 108%, rgba(210, 215, 222, 0.22), transparent 70%),
+    radial-gradient(900px 300px at 85% 112%, rgba(200, 205, 212, 0.18), transparent 70%),
+    radial-gradient(1400px 200px at 50% 100%, rgba(220, 224, 230, 0.14), transparent 70%),
+    radial-gradient(500px 300px at 88% 0%, rgba(195, 22, 31, 0.38), transparent 70%),
+    radial-gradient(400px 260px at 5% 10%, rgba(142, 15, 22, 0.22), transparent 70%),
+    linear-gradient(180deg, #120a0b, #0d0b0c 55%, #15171a);
 }
 [data-skin="db"] .wd-title,
 [data-skin="db"] .wd-modal-title {
   font-family: var(--font-u-dbd), var(--font-elite), var(--font-display);
   font-weight: 400;
-  color: #ececec;
-  text-shadow: 0 0 18px rgba(215, 38, 61, 0.7);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 [data-skin="db"] .wd-title {
   font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: var(--db-bone);
+  text-shadow: 0 2px 0 #000, 0 0 18px rgba(195, 22, 31, 0.75), 0 0 2px var(--db-blood-hi);
 }
 [data-skin="db"] .wd-modal-title {
   font-size: 2.2rem;
+  color: var(--db-bone);
+  text-shadow: 0 0 16px rgba(195, 22, 31, 0.8);
 }
+/* Panneaux : planche déchirée, griffures rouges, taches de rouille */
 [data-skin="db"] .wd-panel {
-  border-radius: 4px;
-  border-color: rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.8);
-}
-[data-skin="db"] .wd-cell {
   border: 0;
   border-radius: 0;
-  clip-path: polygon(0 5%, 9% 0, 31% 4%, 56% 0, 79% 5%, 100% 0, 98% 32%, 100% 64%, 97% 100%, 71% 95%, 46% 100%, 22% 95%, 0 100%, 3% 64%);
+  clip-path: var(--db-torn);
+  background:
+    repeating-linear-gradient(72deg, transparent 0 60px, rgba(195, 22, 31, 0.22) 60px 61.5px, transparent 61.5px 66px, rgba(195, 22, 31, 0.16) 66px 67px, transparent 67px 140px),
+    radial-gradient(160px 90px at 8% 90%, rgba(107, 58, 31, 0.35), transparent 70%),
+    radial-gradient(200px 100px at 95% 10%, rgba(107, 58, 31, 0.28), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.015) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, rgba(30, 27, 27, 0.97), rgba(17, 15, 15, 0.97));
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.6);
 }
-[data-skin="db"] .wd-ok {
-  box-shadow: inset 0 0 0 3px #34d399, inset 0 0 16px rgba(52, 211, 153, 0.4);
-}
-[data-skin="db"] .wd-part {
-  box-shadow: inset 0 0 0 3px #fbbf24;
-}
-[data-skin="db"] .wd-ko {
-  box-shadow: inset 0 0 0 3px #f87171;
-}
-[data-skin="db"] .wd-gl {
-  top: 5px;
-  right: 7px;
+[data-skin="db"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--db-chip);
+  box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.55);
 }
 [data-skin="db"] .wd-th {
   font-family: var(--font-elite), var(--font-display);
   font-weight: 400;
   font-size: 0.8rem;
-  letter-spacing: 0.04em;
-  color: #d8d2c8;
+  letter-spacing: 0.08em;
+  color: var(--db-bone);
+  border-bottom: 1px solid var(--db-blood-hi);
 }
+/* Avatars : portrait encadré de rouille, halo rouge */
 [data-skin="db"] .wd-av {
-  border: 2px solid #5a1420;
+  border: 2px solid var(--db-rust);
   border-radius: 2px;
-  box-shadow: 0 0 0 2px #000;
+  clip-path: var(--db-chip);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.6), 0 0 10px rgba(195, 22, 31, 0.6);
 }
 [data-skin="db"] .wd-hint,
 [data-skin="db"] .wd-hint-reveal {
-  border-radius: 2px;
+  border-radius: 0;
+  clip-path: var(--db-chip);
+  border-color: rgba(228, 220, 203, 0.25);
+}
+[data-skin="db"] .wd-hint[data-state="available"],
+[data-skin="db"] .wd-hint[data-state="open"] {
+  border-color: var(--db-bone);
+  box-shadow: inset 0 -4px 0 var(--db-blood-hi);
 }
 [data-skin="db"] .wd-srch {
-  border: 0;
-  border-bottom: 3px solid #d7263d;
+  border: 1px solid #3a3233;
   border-radius: 0;
-  background: linear-gradient(180deg, rgba(20, 16, 20, 0.95), rgba(10, 8, 10, 0.95));
-  box-shadow: 0 14px 30px -14px rgba(215, 38, 61, 0.6);
+  clip-path: var(--db-chip);
+  background:
+    linear-gradient(var(--db-blood), var(--db-blood)) left bottom / 100% 3px no-repeat,
+    radial-gradient(14px 10px at 18% 100%, var(--db-blood) 0 40%, transparent 70%),
+    radial-gradient(10px 14px at 64% 100%, var(--db-blood) 0 40%, transparent 70%),
+    linear-gradient(180deg, #221d1e, #141112);
 }
 [data-skin="db"] .wd-srch:focus-within {
-  border-bottom-color: #ff4d63;
-  box-shadow: 0 14px 34px -10px rgba(215, 38, 61, 0.85);
+  border-color: var(--db-bone);
+  box-shadow: 0 0 22px rgba(195, 22, 31, 0.45);
 }
 [data-skin="db"] .wd-srch input::placeholder {
-  color: #a39a90;
-  font-family: var(--font-elite), monospace;
+  color: #9d9590;
+  font-family: var(--font-elite), var(--font-display);
+}
+[data-skin="db"] .wd-kbd {
+  border-color: var(--db-rust);
+  border-radius: 0;
+  color: var(--db-bone);
 }
 [data-skin="db"] .wd-sug-box {
-  border: 1px solid #3a0d14;
-  border-radius: 2px;
-  background: #0e0a0c;
+  border: 1px solid rgba(195, 22, 31, 0.5);
+  border-radius: 0;
+  background: #141112;
+}
+[data-skin="db"] .wd-opt[aria-selected="true"] {
+  background: rgba(142, 15, 22, 0.3);
+  box-shadow: inset 4px 0 0 var(--db-blood-hi);
 }
 [data-skin="db"] .wd-modal {
-  border: 1px solid #3a0d14;
-  border-radius: 4px;
-  background: radial-gradient(circle at 50% 0%, #2a0a10, #0b0507 70%);
+  border: 0;
+  border-radius: 0;
+  clip-path: var(--db-torn);
+  background:
+    repeating-linear-gradient(72deg, transparent 0 80px, rgba(195, 22, 31, 0.22) 80px 81.5px, transparent 81.5px 86px, rgba(195, 22, 31, 0.16) 86px 87px, transparent 87px 170px),
+    radial-gradient(500px 160px at 50% 110%, rgba(210, 215, 222, 0.14), transparent 70%),
+    linear-gradient(180deg, #221d1e, #121011);
+}
+[data-skin="db"] .wd-modal-icon {
+  border: 1px solid var(--db-blood-hi);
+  border-radius: 0;
+  clip-path: var(--db-chip);
+  background: rgba(142, 15, 22, 0.35);
+  color: var(--db-bone);
 }
 [data-skin="db"] .wd-reveal {
-  border: 3px solid #d7263d;
-  border-radius: 4px;
-  box-shadow: 0 0 34px rgba(215, 38, 61, 0.55);
+  border: 3px solid var(--db-rust);
+  border-radius: 0;
+  clip-path: var(--db-chip);
+  box-shadow: 0 0 40px rgba(195, 22, 31, 0.6);
 }
 [data-skin="db"] .wd-name-tag {
-  border-radius: 2px;
+  border-radius: 0;
+  background: var(--db-bone);
+  color: var(--acc-ink);
+  font-family: var(--font-u-dbd), var(--font-elite), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 [data-skin="db"] .wd-btn {
-  border-radius: 2px;
-  font-family: var(--font-elite), sans-serif;
-  letter-spacing: 0.03em;
+  border: 0;
+  border-radius: 0;
+  clip-path: var(--db-chip);
+  background: linear-gradient(180deg, #efe8d8, #cfc5ae);
+  color: var(--acc-ink);
+  font-family: var(--font-elite), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: inset 0 -4px 0 var(--db-blood);
+}
+[data-skin="db"] .wd-btn:hover {
+  background: linear-gradient(180deg, #fff8e8, #ddd3bc);
+  box-shadow: inset 0 -4px 0 var(--db-blood-hi), 0 0 20px rgba(195, 22, 31, 0.5);
+}
+[data-skin="db"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--db-bone);
+  box-shadow: inset 0 0 0 1px rgba(228, 220, 203, 0.4);
 }
 
-/* ---------- Invincible : costume jaune et bleu, formes rondes ---------- */
+/* ---------- Invincible : écran-titre jaune géant, costume jaune et bleu, éclaboussures de sang ---------- */
 [data-skin="iv"] {
   --acc: #ffd400;
-  --acc-ink: #0b1a33;
+  --acc-ink: #06142e;
   --acc-soft: rgba(255, 212, 0, 0.14);
   --acc-link: #ffe566;
+  --iv-yellow: #ffd400;
+  --iv-blue: #1557c9;
+  --iv-sky: #49b8ff;
+  --iv-blood: #b3101c;
 }
+/* Fond : ciel bleu nuit, traînée de vol, éclaboussures de sang */
 [data-skin="iv"] .wd-skin-bg {
   background:
-    radial-gradient(700px 320px at 50% -5%, rgba(255, 212, 0, 0.28), transparent 70%),
-    linear-gradient(180deg, #0b3a7a, #0a1f44 50%, #07080d);
+    radial-gradient(180px 120px at 10% 24%, rgba(179, 16, 28, 0.42), transparent 70%),
+    radial-gradient(16px 16px at 15% 33%, rgba(179, 16, 28, 0.65), transparent 70%),
+    radial-gradient(10px 10px at 6% 15%, rgba(179, 16, 28, 0.6), transparent 70%),
+    radial-gradient(7px 7px at 19% 18%, rgba(179, 16, 28, 0.6), transparent 70%),
+    radial-gradient(240px 140px at 90% 84%, rgba(179, 16, 28, 0.3), transparent 70%),
+    radial-gradient(12px 12px at 84% 76%, rgba(179, 16, 28, 0.6), transparent 70%),
+    linear-gradient(160deg, transparent 40%, rgba(73, 184, 255, 0.12) 46%, rgba(255, 255, 255, 0.18) 48%, rgba(73, 184, 255, 0.12) 50%, transparent 56%),
+    radial-gradient(900px 420px at 50% -10%, rgba(255, 212, 0, 0.2), transparent 70%),
+    linear-gradient(180deg, #0f3b86, #0a2457 45%, #071433 75%, #050a18);
 }
 [data-skin="iv"] .wd-title,
 [data-skin="iv"] .wd-modal-title {
   font-family: var(--font-u-invincible), var(--font-luckiest), var(--font-display);
   font-weight: 400;
-  color: var(--acc);
-  text-shadow: 0 4px 0 #1e5bb8, 0 7px 0 #000;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
+/* Titre : écran-titre jaune, contour noir, ombre bleue du costume */
 [data-skin="iv"] .wd-title {
-  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--iv-yellow);
+  -webkit-text-stroke: 1.5px #06142e;
+  text-shadow: 0 4px 0 var(--iv-blue), 0 8px 0 #06142e, 0 0 28px rgba(255, 212, 0, 0.35);
 }
 [data-skin="iv"] .wd-modal-title {
-  font-size: 2.3rem;
+  font-size: 2.6rem;
+  color: var(--iv-yellow);
+  text-shadow: 0 3px 0 var(--iv-blue), 0 6px 0 #06142e;
 }
+/* Panneaux : costume (bloc jaune en haut, corps bleu), coins arrondis, tache de sang */
 [data-skin="iv"] .wd-panel {
-  border: 2px solid rgba(255, 212, 0, 0.35);
+  border: 3px solid #06142e;
   border-radius: 22px;
-  background: rgba(8, 22, 48, 0.9);
+  background:
+    linear-gradient(var(--iv-yellow), var(--iv-yellow)) left top / 100% 6px no-repeat,
+    linear-gradient(#06142e, #06142e) left 6px / 100% 3px no-repeat,
+    radial-gradient(90px 60px at 96% 92%, rgba(179, 16, 28, 0.45), transparent 70%),
+    radial-gradient(8px 8px at 90% 82%, rgba(179, 16, 28, 0.7), transparent 70%),
+    linear-gradient(180deg, rgba(18, 52, 122, 0.95), rgba(9, 26, 66, 0.97));
+  box-shadow: 0 0 0 2px rgba(255, 212, 0, 0.35), 0 18px 40px -18px rgba(0, 0, 0, 0.9);
 }
 [data-skin="iv"] .wd-cell {
-  border-width: 3px;
-  border-radius: 18px;
-}
-[data-skin="iv"] .wd-cell::before {
-  content: "";
-  position: absolute;
-  left: 14%;
-  right: 14%;
-  top: 4px;
-  height: 3px;
-  border-radius: 3px;
-  background: rgba(255, 255, 255, 0.22);
-}
-[data-skin="iv"] .wd-gl {
-  top: 4px;
-  right: 10px;
+  border-width: 2px;
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 2px rgba(6, 20, 46, 0.55), inset 0 3px 0 rgba(255, 255, 255, 0.12);
 }
 [data-skin="iv"] .wd-th {
-  font-family: var(--font-luckiest), var(--font-display);
+  font-family: var(--font-u-invincible), var(--font-luckiest), var(--font-display);
   font-weight: 400;
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   letter-spacing: 0.04em;
-  color: #ffd400;
+  color: var(--iv-yellow);
+  text-shadow: 0 2px 0 #06142e;
 }
+/* Avatars : rond jaune cerclé de noir (le « I » du torse), lunettes bleues */
 [data-skin="iv"] .wd-av {
-  border: 3px solid #ffd400;
-  box-shadow: 0 0 0 3px #1e5bb8;
+  border: 3px solid var(--iv-yellow);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #06142e, 0 0 0 4px var(--iv-sky);
 }
 [data-skin="iv"] .wd-hint,
 [data-skin="iv"] .wd-hint-reveal {
-  border-radius: 999px;
-}
-[data-skin="iv"] .wd-hint-reveal {
+  border-width: 2px;
   border-radius: 18px;
+  border-color: rgba(255, 212, 0, 0.35);
+}
+[data-skin="iv"] .wd-hint[data-state="available"],
+[data-skin="iv"] .wd-hint[data-state="open"] {
+  border-color: var(--iv-yellow);
+  box-shadow: 0 4px 0 #06142e;
 }
 [data-skin="iv"] .wd-srch {
-  padding-left: 1.1rem;
-  gap: 1.5rem;
-  border: 3px solid #0b1a33;
+  border: 3px solid #06142e;
   border-radius: 999px;
-  background: linear-gradient(90deg, #ffd400 0 3.6rem, #0d2a52 3.6rem);
-  box-shadow: 0 0 0 3px #ffd400;
+  background: linear-gradient(180deg, var(--iv-blue), #0c3484);
+  box-shadow: 0 0 0 2px var(--iv-yellow);
+  padding-left: 0.9rem;
 }
 [data-skin="iv"] .wd-srch:focus-within {
-  border-color: #0b1a33;
-  box-shadow: 0 0 0 3px #ffd400, 0 0 0 7px rgba(255, 212, 0, 0.3);
+  box-shadow: 0 0 0 3px var(--iv-yellow), 0 0 26px rgba(255, 212, 0, 0.45);
 }
-[data-skin="iv"] .wd-ico-neon {
-  stroke: #0b1a33;
+[data-skin="iv"] .wd-srch input::placeholder {
+  color: #b8cdf5;
 }
 [data-skin="iv"] .wd-kbd {
+  border-color: var(--iv-yellow);
   border-radius: 999px;
+  color: var(--iv-yellow);
 }
 [data-skin="iv"] .wd-sug-box {
-  border: 3px solid #ffd400;
-  border-radius: 22px;
-  background: #0d2a52;
+  border: 3px solid #06142e;
+  border-radius: 18px;
+  background: #0b2152;
+  box-shadow: 0 0 0 2px rgba(255, 212, 0, 0.5);
+}
+[data-skin="iv"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 212, 0, 0.16);
+  box-shadow: inset 4px 0 0 var(--iv-yellow);
 }
 [data-skin="iv"] .wd-modal {
-  border: 3px solid #ffd400;
+  border: 3px solid #06142e;
   border-radius: 26px;
-  background: linear-gradient(180deg, #0f2f63, #0a1730);
+  background:
+    linear-gradient(var(--iv-yellow), var(--iv-yellow)) left top / 100% 10px no-repeat,
+    linear-gradient(#06142e, #06142e) left 10px / 100% 3px no-repeat,
+    radial-gradient(140px 90px at 6% 96%, rgba(179, 16, 28, 0.5), transparent 70%),
+    radial-gradient(12px 12px at 12% 86%, rgba(179, 16, 28, 0.7), transparent 70%),
+    radial-gradient(7px 7px at 18% 92%, rgba(179, 16, 28, 0.7), transparent 70%),
+    linear-gradient(180deg, #14398a, #0a1f50);
+  box-shadow: 0 0 0 3px rgba(255, 212, 0, 0.45), 0 30px 80px -20px rgba(0, 0, 0, 0.9);
 }
 [data-skin="iv"] .wd-modal-icon {
-  border: 0;
+  border: 3px solid #06142e;
   border-radius: 50%;
-  background: #ffd400;
-  color: #0b1a33;
+  background: var(--iv-yellow);
+  color: #06142e;
 }
 [data-skin="iv"] .wd-reveal {
-  border: 4px solid #ffd400;
-  box-shadow: 0 0 0 6px #1e5bb8;
+  border: 5px solid var(--iv-yellow);
+  border-radius: 24px;
+  box-shadow: 0 0 0 3px #06142e, 0 0 0 7px var(--iv-blue), 0 0 40px rgba(255, 212, 0, 0.45);
+}
+[data-skin="iv"] .wd-name-tag {
+  border-radius: 999px;
+  background: var(--iv-yellow);
+  color: #06142e;
+  font-family: var(--font-u-invincible), var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
 }
 [data-skin="iv"] .wd-btn {
+  border: 3px solid #06142e;
   border-radius: 999px;
+  background: linear-gradient(180deg, #ffe34d, var(--iv-yellow));
+  color: #06142e;
+  font-family: var(--font-luckiest), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 0 var(--iv-blue);
+}
+[data-skin="iv"] .wd-btn:hover {
+  background: linear-gradient(180deg, #fff07a, #ffe020);
+  box-shadow: 0 4px 0 var(--iv-blue), 0 0 22px rgba(255, 212, 0, 0.5);
+}
+[data-skin="iv"] .wd-btn-ghost {
+  border-color: rgba(255, 212, 0, 0.5);
+  background: transparent;
+  color: var(--iv-yellow);
+  box-shadow: none;
 }
 
 /* ---------- League of Legends : hextech, or et bleu nuit, coins biseautés ---------- */
