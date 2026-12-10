@@ -12,6 +12,7 @@ import {
 import { motion, type Variants } from "framer-motion";
 import { FaFlag, FaRedo } from "react-icons/fa";
 import { useGameState } from "@/hooks/useGameState";
+import { DailyPoolScope } from "@/contexts/SpoilerProgressContext";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { fieldColumnWidthClass } from "@/lib/field-column-width";
 import type { Character, FieldColumnWidth, UniverseId } from "@/types/game";
@@ -227,6 +228,7 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
   const victoryModalOpen = Boolean(won && target && !victoryModalDismissed);
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="min-w-0 max-w-full space-y-6">
       <DailyModeBar daily={daily} />
       <div
@@ -533,5 +535,6 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
         />
       </div>
     </div>
+    </DailyPoolScope>
   );
 }

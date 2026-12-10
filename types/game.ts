@@ -108,6 +108,13 @@ export interface FieldMappingEntry {
    */
   progressFilter?: ProgressFilterMeta;
   /**
+   * Défi du jour (le même pour tous), sur le champ de progression : dernier libellé de `order`
+   * (inclus) dont les persos peuvent être à deviner ; `null` = pas de limite. Absent = règle par
+   * défaut (la dernière partie chronologique de l'histoire est exclue, voir lib/daily-pool.ts).
+   * Sur le champ `difficulty` : difficulté max du défi (défaut « Difficile »).
+   */
+  daily?: string | null;
+  /**
    * Required for `fonction: "Indice"`.
    * Any number of Indice fields is supported (hint1, hint2, hintYear, …) —
    * unlock order follows `hint.order` then fieldMapping key order.

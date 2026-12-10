@@ -6,7 +6,7 @@ import type { Character } from "@/types/game";
 import type { FruitClue } from "@/lib/universes-data";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -94,13 +94,17 @@ interface FruitGuessBoardProps {
 
 export function FruitGuessBoard({ universeId, fruits, modes }: FruitGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => Boolean(fruits[c.id])),
     [playableCharacters, fruits]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => Boolean(fruits[c.id])).map((c) => c.id),
+    [dailyPoolCharacters, fruits]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -112,6 +116,7 @@ export function FruitGuessBoard({ universeId, fruits, modes }: FruitGuessBoardPr
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isValid: (s) => Boolean(fruits[s.targetId]),
     isFinished: (s) => s.won || s.gaveUp,
@@ -141,10 +146,10 @@ export function FruitGuessBoard({ universeId, fruits, modes }: FruitGuessBoardPr
   /** Autres persos qui ont aussi eu ce fruit (affichés avec la réponse). */
   const otherHolders = useMemo(() => {
     if (!clue || !state) return [];
-    return playableCharacters.filter(
+    return (daily?.mode === "daily" ? dailyPoolCharacters : playableCharacters).filter(
       (c) => c.id !== state.targetId && clue.fruits.every((f) => fruits[c.id]?.fruits.includes(f))
     );
-  }, [clue, state, playableCharacters, fruits]);
+  }, [daily?.mode, dailyPoolCharacters, clue, state, playableCharacters, fruits]);
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -173,6 +178,7 @@ export function FruitGuessBoard({ universeId, fruits, modes }: FruitGuessBoardPr
 
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
@@ -282,5 +288,6 @@ export function FruitGuessBoard({ universeId, fruits, modes }: FruitGuessBoardPr
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

@@ -5,7 +5,7 @@ import { FaFlag, FaLock } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { nevronImageSrc } from "@/types/nevrons";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { filterPlayableCharacters } from "@/lib/spoiler-progress";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -57,7 +57,7 @@ interface NevronGuessBoardProps {
 
 /** Mode « Nevrons » : l'image du monstre est montrée telle quelle, il faut trouver son nom. */
 export function NevronGuessBoard({ universeId, nevrons, modes }: NevronGuessBoardProps) {
-  const { progressField, selection, difficultyConfig, maxDifficulty, hydrated } = useSpoilerProgress();
+  const { progressField, selection, difficultyConfig, maxDifficulty, hydrated, filterDailyPool } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -69,6 +69,7 @@ export function NevronGuessBoard({ universeId, nevrons, modes }: NevronGuessBoar
 
   const rankingIds = useMemo(() => nevrons.map((n) => n.id), [nevrons]);
   const candidateIds = useMemo(() => candidates.map((n) => n.id), [candidates]);
+  const dailyCandidateIds = useMemo(() => filterDailyPool(nevrons).map((n) => n.id), [filterDailyPool, nevrons]);
   const { state, update, newGame, daily } = useDailyGame<NevronGameState>({
     kind: "nevron",
     themeId: universeId,
@@ -76,6 +77,7 @@ export function NevronGuessBoard({ universeId, nevrons, modes }: NevronGuessBoar
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isFinished: (s) => s.won || s.gaveUp,
     isWon: (s) => s.won,
@@ -120,6 +122,7 @@ export function NevronGuessBoard({ universeId, nevrons, modes }: NevronGuessBoar
   }
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -246,5 +249,6 @@ export function NevronGuessBoard({ universeId, nevrons, modes }: NevronGuessBoar
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

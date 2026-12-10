@@ -6,7 +6,7 @@ import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { perkImageSrc, type PerkData } from "@/types/perks";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
@@ -54,7 +54,7 @@ interface PerkGuessBoardProps {
 /** Mode « Perk » : deviner le perso (tueur ou survivant) d'après l'icône d'un de ses talents uniques. */
 export function PerkGuessBoard({ universeId, perks, modes }: PerkGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -63,6 +63,10 @@ export function PerkGuessBoard({ universeId, perks, modes }: PerkGuessBoardProps
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (perks[c.id] ?? []).some((p) => !p.hidden)),
     [playableCharacters, perks]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => (perks[c.id] ?? []).some((p) => !p.hidden)).map((c) => c.id),
+    [dailyPoolCharacters, perks]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -74,6 +78,7 @@ export function PerkGuessBoard({ universeId, perks, modes }: PerkGuessBoardProps
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId, rand) => ({
       targetId,
       perkId: pick(visiblePerks(targetId), rand).id,
@@ -139,6 +144,7 @@ export function PerkGuessBoard({ universeId, perks, modes }: PerkGuessBoardProps
   const hintsLeft = (after: number) => Math.max(0, after - errors);
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -294,5 +300,6 @@ export function PerkGuessBoard({ universeId, perks, modes }: PerkGuessBoardProps
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

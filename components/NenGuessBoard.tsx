@@ -5,7 +5,7 @@ import { FaArrowRight, FaCheck } from "react-icons/fa";
 import type { NenModeData } from "@/types/nen";
 import type { GameModes } from "@/types/game-modes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { DAILY_SLOTS, DAILY_SLOT_COUNT, dailyRanking, getParisDateKey } from "@/lib/daily";
@@ -66,7 +66,7 @@ interface NenGuessBoardProps {
 
 export function NenGuessBoard({ universeId, nen, modes }: NenGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà fini).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -74,8 +74,12 @@ export function NenGuessBoard({ universeId, nen, modes }: NenGuessBoardProps) {
     () => playableCharacters.filter((c) => Boolean(nen.targets[c.id])).map((c) => c.id),
     [playableCharacters, nen]
   );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => Boolean(nen.targets[c.id])).map((c) => c.id),
+    [dailyPoolCharacters, nen]
+  );
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
-  const rounds = Math.max(1, Math.min(nen.rounds, candidateIds.length || 1));
+  const roundsFor = (ids: string[]) => Math.max(1, Math.min(nen.rounds, ids.length || 1));
 
   const isSolved = (s: NenGameState, i: number) =>
     (s.guesses[i] ?? []).some((t) => nen.targets[s.ids[i]]?.types.includes(t));
@@ -88,10 +92,14 @@ export function NenGuessBoard({ universeId, nen, modes }: NenGuessBoardProps) {
     ready: hydrated,
     rankingIds,
     candidateIds,
-    create: (targetId, rand) => {
-      const pool = candidateIds.filter((id) => id !== targetId);
+    dailyCandidateIds,
+    create: (targetId, rand, mode) => {
+      // Défi du jour : manches tirées dans le pool commun (le même pour tous).
+      const from = mode === "daily" ? dailyCandidateIds : candidateIds;
+      const rounds = roundsFor(from);
+      const pool = from.filter((id) => id !== targetId);
       let ordered: string[];
-      if (rand === Math.random) {
+      if (mode === "infinite") {
         ordered = shuffle(pool, rand);
       } else {
         // Défi du jour : d'abord les persos du créneau du mode dans le classement du jour, puis
@@ -163,6 +171,7 @@ export function NenGuessBoard({ universeId, nen, modes }: NenGuessBoardProps) {
   };
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
@@ -313,6 +322,7 @@ export function NenGuessBoard({ universeId, nen, modes }: NenGuessBoardProps) {
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }
 

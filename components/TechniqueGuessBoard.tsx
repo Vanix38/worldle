@@ -6,7 +6,7 @@ import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { techniqueVideoSrc, type TechniqueData } from "@/types/techniques";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
@@ -47,13 +47,17 @@ interface TechniqueGuessBoardProps {
 
 export function TechniqueGuessBoard({ universeId, techniques, modes }: TechniqueGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (techniques[c.id]?.length ?? 0) > 0),
     [playableCharacters, techniques]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => (techniques[c.id]?.length ?? 0) > 0).map((c) => c.id),
+    [dailyPoolCharacters, techniques]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -65,6 +69,7 @@ export function TechniqueGuessBoard({ universeId, techniques, modes }: Technique
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId, rand) => ({
       targetId,
       file: pick(techniques[targetId], rand).file,
@@ -116,6 +121,7 @@ export function TechniqueGuessBoard({ universeId, techniques, modes }: Technique
   }
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -235,5 +241,6 @@ export function TechniqueGuessBoard({ universeId, techniques, modes }: Technique
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

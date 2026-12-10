@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { titanImageSrc, type TitanData, type TitanForm } from "@/types/titans";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
 import { maxSeenProgressRank } from "@/lib/value-timeline";
 import { rankInOrderedList } from "@/lib/orderLabelEquivalence";
@@ -51,7 +51,8 @@ interface TitanGuessBoardProps {
 
 export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated, progressField, selection } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, dailyMaxProgressRank, hydrated, progressField, selection } =
+    useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -59,15 +60,20 @@ export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardPr
    * Images déjà vues par le joueur : l'épisode de l'image doit être atteint (un Titan peut
    * apparaître bien après le perso, ex. Armin en Titan Colossal).
    */
-  const forms = useMemo(() => {
-    const maxRank = maxSeenProgressRank(progressField, selection);
-    const seen = (f: TitanForm) =>
-      maxRank === null ||
-      !f.episode ||
-      !progressField ||
-      rankInOrderedList(f.episode, progressField.order, progressField.orderLabelEquivalence) <= maxRank;
-    return Object.fromEntries(Object.entries(titans).map(([id, list]) => [id, list.filter(seen)]));
-  }, [titans, progressField, selection]);
+  const formsUpTo = useCallback(
+    (maxRank: number | null) => {
+      const seen = (f: TitanForm) =>
+        maxRank === null ||
+        !f.episode ||
+        !progressField ||
+        rankInOrderedList(f.episode, progressField.order, progressField.orderLabelEquivalence) <= maxRank;
+      return Object.fromEntries(Object.entries(titans).map(([id, list]) => [id, list.filter(seen)]));
+    },
+    [titans, progressField]
+  );
+  const forms = useMemo(() => formsUpTo(maxSeenProgressRank(progressField, selection)), [formsUpTo, progressField, selection]);
+  /** Défi du jour : images jusqu'à la limite sans spoiler commune à tous. */
+  const dailyForms = useMemo(() => formsUpTo(dailyMaxProgressRank), [formsUpTo, dailyMaxProgressRank]);
   /** Noms de Titan proposés en bonus (tous ceux de l'univers). */
   const titanNames = useMemo(
     () => [...new Set(Object.values(titans).flat().map((f) => f.titan))].sort((a, b) => a.localeCompare(b, "fr")),
@@ -77,6 +83,10 @@ export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardPr
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (forms[c.id]?.length ?? 0) > 0),
     [playableCharacters, forms]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => (dailyForms[c.id]?.length ?? 0) > 0).map((c) => c.id),
+    [dailyPoolCharacters, dailyForms]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -88,9 +98,10 @@ export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardPr
     ready: hydrated,
     rankingIds,
     candidateIds,
-    create: (targetId, rand) => ({
+    dailyCandidateIds,
+    create: (targetId, rand, mode) => ({
       targetId,
-      formNum: pick(forms[targetId], rand).num,
+      formNum: pick((mode === "daily" ? dailyForms : forms)[targetId], rand).num,
       // Plutôt vers le centre et le haut : la tête du Titan.
       focusX: between(0.3, 0.7, rand),
       focusY: between(0.2, 0.6, rand),
@@ -154,6 +165,7 @@ export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardPr
   const bonusMissText = `Bonus raté : tu as dit ${bonusGuessName}`;
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -307,5 +319,6 @@ export function TitanGuessBoard({ universeId, titans, modes }: TitanGuessBoardPr
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

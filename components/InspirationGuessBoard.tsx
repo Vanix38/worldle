@@ -6,7 +6,7 @@ import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { inspirationImageSrc, type InspirationClue, type InspirationEntry } from "@/types/inspirations";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -43,7 +43,7 @@ interface InspirationGuessBoardProps {
  */
 export function InspirationGuessBoard({ universeId, entries, clues, modes }: InspirationGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
@@ -51,6 +51,10 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
   const candidates = useMemo(
     () => playableCharacters.filter((c) => byTarget.has(c.id)),
     [playableCharacters, byTarget]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => byTarget.has(c.id)).map((c) => c.id),
+    [dailyPoolCharacters, byTarget]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -62,6 +66,7 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId) => ({ targetId, guessIds: [], won: false, gaveUp: false }),
     isValid: (s) => byTarget.has(s.targetId),
     isFinished: (s) => s.won || s.gaveUp,
@@ -106,6 +111,7 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
   }
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -247,5 +253,6 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }

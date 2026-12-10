@@ -6,7 +6,7 @@ import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
 import { splashImageSrc, type SplashData } from "@/types/splashes";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
-import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
@@ -49,13 +49,17 @@ interface SplashGuessBoardProps {
 
 export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoardProps) {
   const { characters } = useUniverseData();
-  const { playableCharacters, hydrated } = useSpoilerProgress();
+  const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
 
   const candidates = useMemo(
     () => playableCharacters.filter((c) => (splashes[c.id]?.length ?? 0) > 0),
     [playableCharacters, splashes]
+  );
+  const dailyCandidateIds = useMemo(
+    () => dailyPoolCharacters.filter((c) => (splashes[c.id]?.length ?? 0) > 0).map((c) => c.id),
+    [dailyPoolCharacters, splashes]
   );
 
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
@@ -67,6 +71,7 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
     ready: hydrated,
     rankingIds,
     candidateIds,
+    dailyCandidateIds,
     create: (targetId, rand) => ({
       targetId,
       skinNum: pick(splashes[targetId], rand).num,
@@ -134,6 +139,7 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
   const bonusMissText = `Bonus raté : tu as dit ${bonusGuessName}`;
 
   return (
+    <DailyPoolScope active={daily?.mode === "daily"}>
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
@@ -287,5 +293,6 @@ export function SplashGuessBoard({ universeId, splashes, modes }: SplashGuessBoa
         </div>
       </Modal>
     </div>
+    </DailyPoolScope>
   );
 }
