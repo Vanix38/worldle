@@ -5868,3 +5868,185 @@ body {
   color: var(--dgb-gold);
   box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
 }
+
+/* ===== Genshin Impact (gi) : nuit de Teyvat bleu nuit, cartouches crème du menu, filets or, 7 éléments ===== */
+[data-skin="gi"] {
+  --acc: #d3bc8e;
+  --acc-ink: #2b2f3d;
+  --acc-soft: rgba(211, 188, 142, 0.16);
+  --acc-link: #f0d9a8;
+  --gi-gold: #d3bc8e;
+  --gi-cream: #ece5d8;
+  --gi-ink: #4a5366;
+  --gi-night: #1c2238;
+  --gi-elements: linear-gradient(90deg, #74c2a8 0 14.3%, #fab632 14.3% 28.6%, #af8ec1 28.6% 42.9%, #a5c83b 42.9% 57.2%, #4cc2f1 57.2% 71.5%, #ef7938 71.5% 85.8%, #9fd6e3 85.8%);
+}
+[data-skin="gi"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 246, 220, 0.9) 0 1px, transparent 2px),
+    radial-gradient(circle at 78% 9%, rgba(255, 246, 220, 0.8) 0 1px, transparent 2px),
+    radial-gradient(circle at 64% 32%, rgba(255, 246, 220, 0.6) 0 1px, transparent 2px),
+    radial-gradient(circle at 30% 42%, rgba(255, 246, 220, 0.5) 0 1px, transparent 2px),
+    radial-gradient(circle at 90% 55%, rgba(255, 246, 220, 0.6) 0 1px, transparent 2px),
+    radial-gradient(520px 320px at 85% 0%, rgba(211, 188, 142, 0.22), transparent 70%),
+    radial-gradient(900px 520px at 10% 110%, rgba(76, 194, 241, 0.16), transparent 70%),
+    linear-gradient(180deg, #2a3352, #1c2238 50%, #11152a);
+}
+[data-skin="gi"] .wd-title,
+[data-skin="gi"] .wd-modal-title {
+  font-family: var(--font-zen-maru), var(--font-display);
+  font-weight: 900;
+}
+[data-skin="gi"] .wd-title {
+  font-size: clamp(1.9rem, 4.4vw, 2.8rem);
+  letter-spacing: 0.02em;
+  color: var(--gi-cream);
+  text-shadow: 0 0 18px rgba(211, 188, 142, 0.55), 0 2px 0 rgba(0, 0, 0, 0.45);
+}
+[data-skin="gi"] .wd-title::after {
+  content: "";
+  display: block;
+  width: min(16rem, 70%);
+  height: 3px;
+  margin: 0.45rem auto 0;
+  border-radius: 9999px;
+  background: var(--gi-elements);
+  opacity: 0.9;
+}
+[data-skin="gi"] .wd-modal-title {
+  color: var(--gi-gold);
+}
+/* Panneaux : cadre double fin, coins or comme les menus du jeu */
+[data-skin="gi"] .wd-panel {
+  border: 1px solid rgba(211, 188, 142, 0.55);
+  border-radius: 12px;
+  background:
+    linear-gradient(var(--gi-gold), var(--gi-gold)) left 8px top 8px / 14px 1px no-repeat,
+    linear-gradient(var(--gi-gold), var(--gi-gold)) left 8px top 8px / 1px 14px no-repeat,
+    linear-gradient(var(--gi-gold), var(--gi-gold)) right 8px bottom 8px / 14px 1px no-repeat,
+    linear-gradient(var(--gi-gold), var(--gi-gold)) right 8px bottom 8px / 1px 14px no-repeat,
+    linear-gradient(180deg, rgba(40, 48, 74, 0.95), rgba(24, 29, 48, 0.97));
+  box-shadow: inset 0 0 0 4px rgba(28, 34, 56, 0.9), inset 0 0 0 5px rgba(211, 188, 142, 0.18), 0 18px 40px -20px rgba(0, 0, 0, 0.9);
+}
+[data-skin="gi"] .wd-cell {
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgba(255, 246, 220, 0.35), inset 0 0 0 3px rgba(0, 0, 0, 0.18);
+}
+[data-skin="gi"] .wd-th {
+  font-family: var(--font-zen-maru), var(--font-display);
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--gi-gold);
+  border-bottom: 1px solid rgba(211, 188, 142, 0.5);
+}
+/* Avatars : carte de personnage (fond doré 5 étoiles, coin arrondi en bas à droite) */
+[data-skin="gi"] .wd-av {
+  border: 0;
+  border-radius: 10px 10px 22px 10px;
+  background: linear-gradient(160deg, #94631f, #c98c3d 55%, #e0a95a);
+  box-shadow: 0 0 0 2px var(--gi-cream), 0 0 0 3px rgba(74, 83, 102, 0.8), 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+[data-skin="gi"] .wd-hint,
+[data-skin="gi"] .wd-hint-reveal {
+  border-radius: 12px;
+  border-color: rgba(211, 188, 142, 0.5);
+}
+/* Recherche : cartouche crème du jeu, texte ardoise */
+[data-skin="gi"] .wd-srch {
+  border: 2px solid var(--gi-gold);
+  border-radius: 9999px;
+  background: var(--gi-cream);
+  color: var(--gi-ink);
+  padding-left: 0.4rem;
+  box-shadow: 0 0 0 3px rgba(28, 34, 56, 0.85), 0 0 0 4px rgba(211, 188, 142, 0.35);
+}
+[data-skin="gi"] .wd-srch input {
+  color: var(--gi-ink);
+}
+[data-skin="gi"] .wd-srch input::placeholder {
+  color: #8a8f9c;
+}
+[data-skin="gi"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 3px rgba(28, 34, 56, 0.85), 0 0 0 5px var(--gi-gold), 0 0 26px rgba(211, 188, 142, 0.5);
+}
+/* Pastille : étoile à quatre branches dorée */
+[data-skin="gi"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.2rem;
+  height: 2.2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 40%, #3b4560, #1c2238);
+  color: #ffe9b0;
+  font-size: 1.1rem;
+  line-height: 1;
+  text-shadow: 0 0 8px rgba(255, 220, 140, 0.9);
+  box-shadow: 0 0 0 2px var(--gi-gold);
+}
+[data-skin="gi"] .wd-kbd {
+  border-radius: 9999px;
+  background: var(--gi-night);
+  color: var(--gi-cream);
+}
+[data-skin="gi"] .wd-sug-box {
+  border: 1px solid rgba(211, 188, 142, 0.6);
+  border-radius: 12px;
+  background: #222a44;
+}
+[data-skin="gi"] .wd-opt[aria-selected="true"] {
+  background: rgba(211, 188, 142, 0.18);
+  box-shadow: inset 3px 0 0 var(--gi-gold);
+}
+[data-skin="gi"] .wd-modal {
+  border: 1px solid var(--gi-gold);
+  border-radius: 16px;
+  background:
+    linear-gradient(90deg, transparent, var(--gi-gold), transparent) center top 10px / 70% 1px no-repeat,
+    radial-gradient(420px 220px at 50% 0%, rgba(211, 188, 142, 0.16), transparent 70%),
+    linear-gradient(180deg, #2a3352, #1c2238);
+  box-shadow: inset 0 0 0 5px rgba(28, 34, 56, 0.9), inset 0 0 0 6px rgba(211, 188, 142, 0.25), 0 24px 60px -20px rgba(0, 0, 0, 0.9);
+}
+[data-skin="gi"] .wd-modal-icon {
+  border: 2px solid var(--gi-gold);
+  border-radius: 9999px;
+  background: var(--gi-night);
+  color: #ffe9b0;
+}
+[data-skin="gi"] .wd-reveal {
+  border: 3px solid var(--gi-cream);
+  border-radius: 14px 14px 30px 14px;
+  background: linear-gradient(160deg, #94631f, #c98c3d 55%, #e0a95a);
+  box-shadow: 0 0 0 2px var(--gi-gold), 0 0 34px rgba(211, 188, 142, 0.5);
+}
+[data-skin="gi"] .wd-name-tag {
+  font-family: var(--font-zen-maru), var(--font-display);
+  font-weight: 700;
+}
+/* Boutons : bouton crème du jeu avec rond ardoise à gauche */
+[data-skin="gi"] .wd-btn {
+  border: 0;
+  border-radius: 9999px;
+  background:
+    radial-gradient(circle at 1.15rem 50%, var(--gi-ink) 0 0.42rem, transparent 0.46rem),
+    var(--gi-cream);
+  padding-left: 2.1rem;
+  color: var(--gi-ink);
+  font-family: var(--font-zen-maru), var(--font-display);
+  font-weight: 700;
+  box-shadow: 0 0 0 2px rgba(28, 34, 56, 0.85), 0 0 0 3px rgba(211, 188, 142, 0.55);
+}
+[data-skin="gi"] .wd-btn:hover {
+  background:
+    radial-gradient(circle at 1.15rem 50%, #e3a72f 0 0.42rem, transparent 0.46rem),
+    #fff7e6;
+  box-shadow: 0 0 0 2px rgba(28, 34, 56, 0.85), 0 0 0 3px var(--gi-gold), 0 0 20px rgba(255, 220, 140, 0.45);
+}
+[data-skin="gi"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--gi-cream);
+  padding-left: 1rem;
+  box-shadow: inset 0 0 0 1px rgba(211, 188, 142, 0.7);
+}
