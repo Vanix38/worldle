@@ -1,0 +1,1988 @@
+{
+  "id": "hades",
+  "name": "Hades",
+  "category": "jeux-video",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (Chaos, animaux, monstres, le rocher Pierrot)."
+    },
+    "game": {
+      "header": "Jeu",
+      "fonction": "Multivalue",
+      "columnWidth": "medium",
+      "order": [
+        "Hades",
+        "Hades II"
+      ],
+      "description": "Hades (2020) et/ou Hades II (2025). Orange si le perso est dans un des deux jeux en commun."
+    },
+    "species": {
+      "header": "Nature",
+      "fonction": "Multivalue",
+      "description": "Divinité olympienne, Divinité chthonienne, Primordial, Titan, Demi-dieu, Ombre (âme d'un mort), Mortel, Nymphe, Monstre, Animal… Orange si une nature est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Maison d'Hadès, Olympe, Croisée des chemins, Enfants de Nyx, Furies, Sœurs d'argent, Titans (camp de Cronos), Champions d'Élysée… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Lieu",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise dans les deux jeux (Tartare existe dans les deux). Orange si une zone est commune."
+    },
+    "fonction": {
+      "header": "Rôle en jeu",
+      "fonction": "Multivalue",
+      "description": "Protagoniste, Bienfaits (dieux qui offrent des bienfaits), Boss, Résident (Maison d'Hadès ou Croisée des chemins), Rencontre (croisé pendant une évasion), Allié, Marchand, Familier. Orange si un rôle est commun."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Hades": {
+          "Maison d'Hadès": [
+            "Maison d'Hadès"
+          ],
+          "Évasion": [
+            "Tartare (Hades)",
+            "Asphodèle",
+            "Élysée",
+            "Temple du Styx",
+            "Surface (Hades)"
+          ]
+        },
+        "Hades II": {
+          "Croisée des chemins": [
+            "Croisée des chemins"
+          ],
+          "Enfers": [
+            "Érèbe",
+            "Océanos",
+            "Champs des Pleurs",
+            "Tartare (Hades II)"
+          ],
+          "Surface": [
+            "Cité d'Éphyre",
+            "Détroit de Thessalie",
+            "Mont Olympe",
+            "Sommet"
+          ],
+          "Fin": [
+            "Épilogue (Hades II)"
+          ]
+        }
+      },
+      "description": "Jeu puis zone où on le croise pour la première fois (Hades avant Hades II, zones dans l'ordre de l'évasion : flèche avant/après). Sert aussi aux réglages « Qu'as-tu déjà vu ? » : coche un jeu entier ou seulement les zones atteintes."
+    },
+    "title": {
+      "header": "Titre",
+      "fonction": "Indice",
+      "description": "Indice 1 : son titre dans le jeu.",
+      "hint": {
+        "prompt": "Titre",
+        "icon": "FaCrown",
+        "order": 1
+      }
+    },
+    "myth": {
+      "header": "Mythe",
+      "fonction": "Indice",
+      "description": "Indice 2 : ce que raconte la mythologie grecque (ou anecdote).",
+      "hint": {
+        "prompt": "Mythe",
+        "icon": "FaScroll",
+        "order": 2
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "game": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "fonction": 1.0,
+    "firstAppearance": 1.0,
+    "title": 1.0,
+    "myth": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.73
+  },
+  "characters": [
+    {
+      "id": "zagreus",
+      "name": "Zagreus",
+      "aliases": [
+        "Zag"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Tartare",
+        "Asphodèle",
+        "Élysée",
+        "Temple du Styx",
+        "Surface"
+      ],
+      "fonction": [
+        "Protagoniste"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Prince des Enfers",
+      "myth": "Fils d'Hadès et de Perséphone, parfois confondu avec un premier Dionysos",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "hades",
+      "name": "Hadès",
+      "aliases": [
+        "Hades"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Tartare",
+        "Temple du Styx"
+      ],
+      "fonction": [
+        "Boss",
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Dieu des morts",
+      "myth": "Reçut le monde souterrain en partage après la chute des Titans",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "persephone",
+      "name": "Perséphone",
+      "aliases": [
+        "Persephone",
+        "Coré",
+        "Koré"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne",
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Olympe"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Surface"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Surface (Hades)",
+      "title": "Reine des Enfers",
+      "myth": "Pour avoir mangé des grains de grenade, elle doit passer une partie de l'année sous terre",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx",
+      "aliases": [
+        "Night",
+        "Nuit"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Primordial"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Incarnation de la Nuit",
+      "myth": "Déesse primordiale née du Chaos, mère de nombreuses divinités sombres",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "thanatos",
+      "name": "Thanatos",
+      "aliases": [
+        "Than"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Tartare",
+        "Asphodèle",
+        "Élysée"
+      ],
+      "fonction": [
+        "Allié",
+        "Résident"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Incarnation de la Mort",
+      "myth": "Sisyphe réussit un jour à l'enchaîner, si bien que plus personne ne mourait",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "hypnos",
+      "name": "Hypnos",
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Tartare"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Incarnation du Sommeil",
+      "myth": "Frère jumeau de la Mort, il endormit Zeus à la demande d'Héra",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "charon",
+      "name": "Charon",
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Tartare",
+        "Asphodèle",
+        "Élysée",
+        "Temple du Styx",
+        "Croisée des chemins",
+        "Érèbe"
+      ],
+      "fonction": [
+        "Marchand",
+        "Boss"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Passeur du Styx",
+      "myth": "Fait traverser le fleuve aux âmes des morts contre une obole",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Croisée des chemins"
+      ]
+    },
+    {
+      "id": "megere",
+      "name": "Mégère",
+      "aliases": [
+        "Megaera",
+        "Meg"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Furies"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Tartare"
+      ],
+      "fonction": [
+        "Boss",
+        "Résident"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Première des Furies",
+      "myth": "Érinye de la jalousie, née du sang d'Ouranos",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "alecto",
+      "name": "Alecto",
+      "gender": "Femme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Furies"
+      ],
+      "region": [
+        "Tartare"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Tourmenteuse des passions",
+      "myth": "Érinye de la colère implacable, sœur des deux autres Furies",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tisiphone",
+      "name": "Tisiphone",
+      "gender": "Femme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Furies"
+      ],
+      "region": [
+        "Tartare"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Tourmenteuse des meurtriers",
+      "myth": "Érinye chargée de venger les meurtres",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "gender": "Aucun",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Primordial"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Abîme du Chaos"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Créateur primordial",
+      "myth": "Vide originel d'où naquirent Gaïa, Nyx et l'Érèbe",
+      "difficulty": "Moyen",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Roi de l'Olympe",
+      "myth": "Renversa son père Cronos et règne sur les dieux depuis l'Olympe",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "poseidon",
+      "name": "Poséidon",
+      "aliases": [
+        "Poseidon"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Dieu de la mer",
+      "myth": "Frère de Zeus et d'Hadès, maître des océans et des séismes",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "athena",
+      "name": "Athéna",
+      "aliases": [
+        "Athena",
+        "Athéné"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Déesse de la sagesse",
+      "myth": "Née tout armée du crâne de Zeus",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Mont Olympe"
+      ]
+    },
+    {
+      "id": "artemis",
+      "name": "Artémis",
+      "aliases": [
+        "Artemis"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe",
+        "Sœurs d'argent"
+      ],
+      "region": [
+        "Érèbe",
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits",
+        "Allié"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Déesse de la chasse",
+      "myth": "Sœur jumelle d'Apollon, protectrice des bêtes sauvages",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "aphrodite",
+      "name": "Aphrodite",
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Déesse de l'amour",
+      "myth": "Née de l'écume de la mer près de Cythère",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "ares",
+      "name": "Arès",
+      "aliases": [
+        "Ares"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Dieu de la guerre",
+      "myth": "Surpris avec Aphrodite dans le filet tendu par son époux",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Mont Olympe"
+      ]
+    },
+    {
+      "id": "dionysos",
+      "name": "Dionysos",
+      "aliases": [
+        "Dionysus",
+        "Bacchus",
+        "Dio"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Dieu du vin",
+      "myth": "Fils de Zeus et de Sémélé, né une seconde fois de la cuisse de son père",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Mont Olympe"
+      ]
+    },
+    {
+      "id": "hermes",
+      "name": "Hermès",
+      "aliases": [
+        "Hermes"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Tartare",
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Dieu de la rapidité",
+      "myth": "Messager des dieux et guide des âmes vers les Enfers",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "demeter",
+      "name": "Déméter",
+      "aliases": [
+        "Demeter"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Déesse des saisons",
+      "myth": "Plongea le monde dans l'hiver en cherchant sa fille enlevée",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Érèbe"
+      ]
+    },
+    {
+      "id": "hera",
+      "name": "Héra",
+      "aliases": [
+        "Hera",
+        "Junon"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Reine des Olympiens",
+      "myth": "Épouse jalouse de Zeus, elle persécuta le fils d'Alcmène toute sa vie",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "apollon",
+      "name": "Apollon",
+      "aliases": [
+        "Apollo"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Dieu de la lumière",
+      "myth": "Dieu des arts et de la musique, frère jumeau d'Artémis",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hephaistos",
+      "name": "Héphaïstos",
+      "aliases": [
+        "Hephaestus",
+        "Héphaistos",
+        "Vulcain"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Dieu de la forge",
+      "myth": "Boiteux jeté du haut de l'Olympe, époux d'Aphrodite",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hestia",
+      "name": "Hestia",
+      "aliases": [
+        "Vesta"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité olympienne"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Déesse du foyer",
+      "myth": "Aînée des enfants de Cronos, gardienne du feu sacré",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "achille",
+      "name": "Achille",
+      "aliases": [
+        "Achilles"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Ombre",
+        "Demi-dieu"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Héros oublié",
+      "myth": "Invulnérable sauf au talon, tué par une flèche de Pâris devant Troie",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "patrocle",
+      "name": "Patrocle",
+      "aliases": [
+        "Patroclus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Élysée"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Élysée",
+      "title": "Guerrier déchu",
+      "myth": "Tué par Hector alors qu'il portait l'armure de son compagnon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "thesee",
+      "name": "Thésée",
+      "aliases": [
+        "Theseus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Ombre",
+        "Demi-dieu"
+      ],
+      "affiliation": [
+        "Champions d'Élysée"
+      ],
+      "region": [
+        "Élysée"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Élysée",
+      "title": "Héros d'Athènes",
+      "myth": "Vainquit le Minotaure grâce au fil d'Ariane",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "asterion",
+      "name": "Astérion",
+      "aliases": [
+        "Asterius",
+        "Astérius",
+        "Minotaure",
+        "Minotaur"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Ombre",
+        "Monstre"
+      ],
+      "affiliation": [
+        "Champions d'Élysée"
+      ],
+      "region": [
+        "Élysée"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Élysée",
+      "title": "Taureau de Minos",
+      "myth": "Fils de Pasiphaé et d'un taureau, enfermé dans le Labyrinthe de Dédale",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dusa",
+      "name": "Dusa",
+      "gender": "Femme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Ombre",
+        "Monstre"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Gorgone dévouée",
+      "myth": "Une tête de gorgone, comme celle de Méduse tranchée par Persée",
+      "difficulty": "Moyen",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "thados",
+      "name": "Thados",
+      "aliases": [
+        "Skelly",
+        "Schelemeus",
+        "Commandant Schelemeus",
+        "Squelette"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Squelette"
+      ],
+      "affiliation": [
+        "Maison d'Hadès",
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Croisée des chemins"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Mannequin d'entraînement",
+      "myth": "Aucun mythe : personnage original du jeu, qui se prétend immortel",
+      "difficulty": "Facile",
+      "progressAlso": [
+        "Croisée des chemins"
+      ]
+    },
+    {
+      "id": "eurydice",
+      "name": "Eurydice",
+      "gender": "Femme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Asphodèle"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Asphodèle",
+      "title": "Muse insouciante",
+      "myth": "Mordue par un serpent, son époux musicien descendit la chercher aux Enfers",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "orphee",
+      "name": "Orphée",
+      "aliases": [
+        "Orpheus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Musicien de la cour",
+      "myth": "Charma les Enfers de sa lyre mais se retourna trop tôt en remontant",
+      "difficulty": "Moyen",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "sisyphe",
+      "name": "Sisyphe",
+      "aliases": [
+        "Sisyphus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tartare"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Âme tourmentée",
+      "myth": "Roi rusé de Corinthe qui trompa la Mort à deux reprises",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pierrot",
+      "name": "Pierrot",
+      "aliases": [
+        "Bouldy",
+        "Rocher"
+      ],
+      "gender": "Aucun",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Rocher"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Tartare"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Tartare (Hades)",
+      "title": "Compagnon silencieux",
+      "myth": "Le rocher que Sisyphe doit pousser éternellement au sommet d'une colline",
+      "difficulty": "Difficile",
+      "progressAlso": [
+        "Tartare (Hades II)"
+      ]
+    },
+    {
+      "id": "cerbere",
+      "name": "Cerbère",
+      "aliases": [
+        "Cerberus"
+      ],
+      "gender": "Aucun",
+      "game": [
+        "Hades",
+        "Hades II"
+      ],
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Maison d'Hadès"
+      ],
+      "region": [
+        "Maison d'Hadès",
+        "Tartare",
+        "Temple du Styx",
+        "Champs des Pleurs"
+      ],
+      "fonction": [
+        "Boss",
+        "Résident"
+      ],
+      "firstAppearance": "Maison d'Hadès",
+      "title": "Chien des Enfers",
+      "myth": "Chien à trois têtes, capturé par Héraclès lors de son dernier travail",
+      "difficulty": "Très facile",
+      "progressAlso": [
+        "Champs des Pleurs"
+      ]
+    },
+    {
+      "id": "hydre-d-os",
+      "name": "Hydre d'os",
+      "aliases": [
+        "Lernie",
+        "Bone Hydra",
+        "Hydre de Lerne",
+        "Hydre"
+      ],
+      "gender": "Aucun",
+      "game": [
+        "Hades"
+      ],
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Asphodèle"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Asphodèle",
+      "title": "Gardienne de l'Asphodèle",
+      "myth": "Monstre aux têtes qui repoussent, tué par Héraclès dans les marais de Lerne",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "melinoe",
+      "name": "Mélinoé",
+      "aliases": [
+        "Melinoë",
+        "Melinoe",
+        "Mel"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Croisée des chemins",
+        "Maison d'Hadès",
+        "Sœurs d'argent"
+      ],
+      "region": [
+        "Tartare",
+        "Croisée des chemins",
+        "Érèbe",
+        "Océanos",
+        "Champs des Pleurs",
+        "Cité d'Éphyre",
+        "Détroit de Thessalie",
+        "Mont Olympe",
+        "Sommet"
+      ],
+      "fonction": [
+        "Protagoniste"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Princesse des Enfers",
+      "myth": "Déesse des spectres et des cauchemars, fille de Perséphone dans un hymne orphique",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "hecate",
+      "name": "Hécate",
+      "aliases": [
+        "Hecate",
+        "Hékate"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Titan"
+      ],
+      "affiliation": [
+        "Croisée des chemins",
+        "Sœurs d'argent"
+      ],
+      "region": [
+        "Croisée des chemins",
+        "Érèbe"
+      ],
+      "fonction": [
+        "Boss",
+        "Résident"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Sorcière de la Croisée",
+      "myth": "Déesse des carrefours, de la magie et des torches, aida Déméter à chercher sa fille",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "selene",
+      "name": "Séléné",
+      "aliases": [
+        "Selene",
+        "Luna"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Titan"
+      ],
+      "affiliation": [
+        "Sœurs d'argent"
+      ],
+      "region": [
+        "Érèbe"
+      ],
+      "fonction": [
+        "Bienfaits"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Incarnation de la Lune",
+      "myth": "S'éprit du berger Endymion, plongé dans un sommeil éternel",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ulysse",
+      "name": "Ulysse",
+      "aliases": [
+        "Odysseus",
+        "Odyssée"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Croisée des chemins"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Tacticien vétéran",
+      "myth": "Mit dix ans à rentrer à Ithaque après la guerre de Troie",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nemesis",
+      "name": "Némésis",
+      "aliases": [
+        "Nemesis"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Croisée des chemins",
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Croisée des chemins",
+        "Érèbe",
+        "Océanos",
+        "Champs des Pleurs"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Incarnation de la Rétribution",
+      "myth": "Châtie la démesure des mortels trop orgueilleux",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "moros",
+      "name": "Moros",
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Croisée des chemins",
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Croisée des chemins"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Incarnation du Destin funeste",
+      "myth": "Fils de la Nuit, personnifie la fatalité qui mène à la mort",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dora",
+      "name": "Dora",
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Croisée des chemins"
+      ],
+      "fonction": [
+        "Résident"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Ombre apathique",
+      "myth": "Aucun mythe : personnage original du jeu, qui hante la Croisée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "circe",
+      "name": "Circé",
+      "aliases": [
+        "Circe"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité mineure"
+      ],
+      "affiliation": [
+        "Sorcières d'Hécate"
+      ],
+      "region": [
+        "Détroit de Thessalie"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Détroit de Thessalie",
+      "title": "Sorcière des métamorphoses",
+      "myth": "Changea les compagnons d'Ulysse en porcs sur son île d'Ééa",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "medee",
+      "name": "Médée",
+      "aliases": [
+        "Medea"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Mortel"
+      ],
+      "affiliation": [
+        "Sorcières d'Hécate"
+      ],
+      "region": [
+        "Croisée des chemins",
+        "Cité d'Éphyre"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Cité d'Éphyre",
+      "title": "Sorcière des ombres",
+      "myth": "Aida Jason à conquérir la Toison d'or avant de se venger de lui",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "icare",
+      "name": "Icare",
+      "aliases": [
+        "Icarus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Ombre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Détroit de Thessalie",
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Détroit de Thessalie",
+      "title": "Esprit libre",
+      "myth": "Ses ailes de cire fondirent quand il vola trop près du soleil",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "narcisse",
+      "name": "Narcisse",
+      "aliases": [
+        "Narcissus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Ombre",
+        "Demi-dieu"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Océanos"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Océanos",
+      "title": "Belle fleur",
+      "myth": "Tomba amoureux de son propre reflet dans l'eau",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "echo",
+      "name": "Écho",
+      "aliases": [
+        "Echo"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Ombre",
+        "Nymphe"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Champs des Pleurs"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Champs des Pleurs",
+      "title": "Nymphe abattue",
+      "myth": "Condamnée par Héra à ne répéter que les derniers mots des autres",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "arachne",
+      "name": "Arachné",
+      "aliases": [
+        "Arachne"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Mortel",
+        "Animal"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Croisée des chemins",
+        "Érèbe"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Tisseuse de soie",
+      "myth": "Changée en araignée par Athéna après un concours de tissage",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "heracles",
+      "name": "Héraclès",
+      "aliases": [
+        "Heracles",
+        "Hercule",
+        "Hercules"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Demi-dieu"
+      ],
+      "affiliation": [
+        "Olympe"
+      ],
+      "region": [
+        "Cité d'Éphyre",
+        "Détroit de Thessalie",
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Allié"
+      ],
+      "firstAppearance": "Cité d'Éphyre",
+      "title": "Le plus fort des hommes",
+      "myth": "Accomplit douze travaux pour expier le meurtre de sa famille",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "cronos",
+      "name": "Cronos",
+      "aliases": [
+        "Chronos",
+        "Kronos"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Titan"
+      ],
+      "affiliation": [
+        "Titans"
+      ],
+      "region": [
+        "Tartare"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Tartare (Hades II)",
+      "title": "Titan du Temps",
+      "myth": "Dévorait ses enfants à leur naissance avant d'être renversé par Zeus",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "typhon",
+      "name": "Typhon",
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Titans"
+      ],
+      "region": [
+        "Sommet"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Sommet",
+      "title": "Père de tous les monstres",
+      "myth": "Géant aux cent têtes de serpent qui osa défier Zeus",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "promethee",
+      "name": "Prométhée",
+      "aliases": [
+        "Prometheus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Titan"
+      ],
+      "affiliation": [
+        "Titans"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Mont Olympe",
+      "title": "Titan de la prévoyance",
+      "myth": "Vola le feu aux dieux pour l'offrir aux hommes, enchaîné au Caucase",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "polypheme",
+      "name": "Polyphème",
+      "aliases": [
+        "Polyphemus"
+      ],
+      "gender": "Homme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Titans"
+      ],
+      "region": [
+        "Cité d'Éphyre"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Cité d'Éphyre",
+      "title": "Cyclope infâme",
+      "myth": "Cyclope fils de Poséidon, aveuglé par Ulysse qui se faisait appeler « Personne »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "scylla",
+      "name": "Scylla",
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Titans",
+        "Scylla et les Sirènes"
+      ],
+      "region": [
+        "Océanos"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Océanos",
+      "title": "Fléau des mers",
+      "myth": "Nymphe changée en monstre par Circé, elle dévora six marins d'Ulysse",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "eris",
+      "name": "Éris",
+      "aliases": [
+        "Eris"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Détroit de Thessalie"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Détroit de Thessalie",
+      "title": "Incarnation de la Discorde",
+      "myth": "Lança la pomme d'or qui déclencha la guerre de Troie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "charybde",
+      "name": "Charybde",
+      "aliases": [
+        "Charybdis"
+      ],
+      "gender": "Aucun",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Monstre"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Détroit de Thessalie"
+      ],
+      "fonction": [
+        "Boss"
+      ],
+      "firstAppearance": "Détroit de Thessalie",
+      "title": "Gardienne du détroit",
+      "myth": "Tourbillon monstrueux face à Scylla, qui engloutit la mer trois fois par jour",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "les-moires",
+      "name": "Les Moires",
+      "aliases": [
+        "Moires",
+        "Fates",
+        "The Fates",
+        "Clotho",
+        "Lachésis",
+        "Atropos",
+        "Parques"
+      ],
+      "gender": "Femme",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Divinité chthonienne"
+      ],
+      "affiliation": [
+        "Enfants de Nyx"
+      ],
+      "region": [
+        "Croisée des chemins"
+      ],
+      "fonction": [
+        "Rencontre"
+      ],
+      "firstAppearance": "Épilogue (Hades II)",
+      "title": "Fileuses du destin",
+      "myth": "Trois sœurs qui filent, mesurent et coupent le fil de chaque vie",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "frinos",
+      "name": "Frinos",
+      "gender": "Aucun",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Animal"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Croisée des chemins"
+      ],
+      "fonction": [
+        "Familier"
+      ],
+      "firstAppearance": "Croisée des chemins",
+      "title": "Familier de Mélinoé",
+      "myth": "Un crapaud qui veille sur la tente de la princesse",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "raki",
+      "name": "Raki",
+      "gender": "Aucun",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Animal"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Érèbe"
+      ],
+      "fonction": [
+        "Familier"
+      ],
+      "firstAppearance": "Érèbe",
+      "title": "Familier de Mélinoé",
+      "myth": "Un corbeau blanc qui fréquente les fontaines de l'Érèbe",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "toula",
+      "name": "Toula",
+      "gender": "Aucun",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Animal"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Cité d'Éphyre"
+      ],
+      "fonction": [
+        "Familier"
+      ],
+      "firstAppearance": "Cité d'Éphyre",
+      "title": "Familier de Mélinoé",
+      "myth": "Une chatte sauvage tachetée qui rôde près des quais",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hecube",
+      "name": "Hécube",
+      "aliases": [
+        "Hecuba"
+      ],
+      "gender": "Aucun",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Animal"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Champs des Pleurs"
+      ],
+      "fonction": [
+        "Familier"
+      ],
+      "firstAppearance": "Champs des Pleurs",
+      "title": "Familier de Mélinoé",
+      "myth": "Une chienne noire, fidèle d'Hécate, qui patrouille seule",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gale",
+      "name": "Gale",
+      "gender": "Aucun",
+      "game": [
+        "Hades II"
+      ],
+      "species": [
+        "Animal"
+      ],
+      "affiliation": [
+        "Croisée des chemins"
+      ],
+      "region": [
+        "Mont Olympe"
+      ],
+      "fonction": [
+        "Familier"
+      ],
+      "firstAppearance": "Mont Olympe",
+      "title": "Familier de Mélinoé",
+      "myth": "Un putois qui traîne dans la boutique de Charon",
+      "difficulty": "Difficile"
+    }
+  ]
+}

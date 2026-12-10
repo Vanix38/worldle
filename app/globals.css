@@ -5868,3 +5868,196 @@ body {
   color: var(--dgb-gold);
   box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
 }
+
+/* ---------- Hades : Enfers grecs, obsidienne, sang du Styx, feuille d'or et lueur verte de Mélinoé ----------
+   Frises grecques (méandre) en filet d'or, cases à pans coupés comme les cadres de bienfaits du jeu,
+   capitales Marcellus SC. Rouge = Zagreus / Hades, vert = Mélinoé / Hades II. */
+[data-skin="hd"] {
+  --acc: #d8323c;
+  --acc-ink: #fff3e6;
+  --acc-soft: rgba(216, 50, 60, 0.16);
+  --acc-link: #f0c76a;
+  --hd-gold: #e2b04a;
+  --hd-gold-dim: rgba(226, 176, 74, 0.45);
+  --hd-blood: #9e1420;
+  --hd-styx: #5fe3b0;
+  --hd-ink: #0b0708;
+  --hd-cut: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+  --hd-key: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Cpath d='M0 10.5H24M10.5 10.5V1.5H2.5V7.5H7.5V4.5H5.5M22.5 10.5V1.5H14.5V7.5H19.5V4.5H17.5' fill='none' stroke='%23e2b04a' stroke-width='1.4'/%3E%3C/svg%3E");
+}
+[data-skin="hd"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 360px at 18% 112%, rgba(216, 50, 60, 0.42), transparent 70%),
+    radial-gradient(700px 360px at 82% 112%, rgba(95, 227, 176, 0.22), transparent 70%),
+    radial-gradient(900px 420px at 50% -10%, rgba(226, 176, 74, 0.12), transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 140px, rgba(226, 176, 74, 0.05) 140px 142px),
+    linear-gradient(180deg, #130b0c, #0b0708 55%, #0a0c0b);
+}
+[data-skin="hd"] .wd-title,
+[data-skin="hd"] .wd-modal-title {
+  font-family: var(--font-marcellus), var(--font-cinzel), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #f6e6c4;
+}
+[data-skin="hd"] .wd-title {
+  font-size: clamp(2.2rem, 5.2vw, 3.4rem);
+  background: linear-gradient(180deg, #fff1cf 10%, #e2b04a 55%, #a8661f 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 14px rgba(216, 50, 60, 0.45));
+}
+[data-skin="hd"] .wd-panel {
+  position: relative;
+  border-radius: 0;
+  border: 1px solid var(--hd-gold-dim);
+  background:
+    var(--hd-key) top left / 24px 12px repeat-x,
+    var(--hd-key) bottom left / 24px 12px repeat-x,
+    linear-gradient(180deg, rgba(26, 14, 15, 0.95), rgba(11, 7, 8, 0.97));
+  background-origin: padding-box;
+  padding-top: max(1rem, 18px);
+  padding-bottom: max(1rem, 18px);
+  box-shadow: inset 0 0 0 3px rgba(11, 7, 8, 0.9), inset 0 0 0 4px rgba(158, 20, 32, 0.55), 0 18px 40px -18px rgba(0, 0, 0, 0.95);
+}
+/* Cases : cadre de bienfait à pans coupés, filet d'or intérieur et braise au pied. */
+[data-skin="hd"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  border-width: 1.5px;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.5), inset 0 0 0 4px rgba(226, 176, 74, 0.28), inset 0 -16px 20px -12px rgba(0, 0, 0, 0.6);
+  font-family: var(--font-marcellus), Georgia, serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+}
+[data-skin="hd"] .wd-cell::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 3px;
+  width: 7px;
+  height: 7px;
+  transform: translateX(-50%) rotate(45deg);
+  border: 1px solid rgba(255, 236, 190, 0.7);
+  background: rgba(11, 7, 8, 0.55);
+  opacity: 0.8;
+}
+[data-skin="hd"] .wd-ok {
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.45), inset 0 0 0 4px rgba(255, 236, 190, 0.45), inset 0 0 18px rgba(255, 236, 190, 0.14);
+}
+[data-skin="hd"] .wd-th {
+  font-family: var(--font-marcellus), Georgia, serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  color: var(--hd-gold);
+  text-shadow: 0 1px 0 #000;
+}
+[data-skin="hd"] .wd-av {
+  border: 1.5px solid var(--hd-gold);
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  background: radial-gradient(circle at 50% 30%, #3a1517, #0b0708 75%);
+  box-shadow: inset 0 0 0 2px rgba(11, 7, 8, 0.8);
+}
+[data-skin="hd"] .wd-hint,
+[data-skin="hd"] .wd-hint-reveal {
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  border-color: var(--hd-gold-dim);
+  background: linear-gradient(180deg, #1c1011, #0d0809);
+  font-family: var(--font-marcellus), Georgia, serif;
+}
+[data-skin="hd"] .wd-hint[data-state="available"],
+[data-skin="hd"] .wd-hint[data-state="open"] {
+  border-color: var(--hd-styx);
+  box-shadow: inset 0 0 18px rgba(95, 227, 176, 0.25);
+  color: #dffbef;
+}
+[data-skin="hd"] .wd-srch {
+  border: 1px solid var(--hd-gold-dim);
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  background: linear-gradient(180deg, #1b0f10, #0d0809);
+  box-shadow: inset 0 0 0 3px #0d0809, inset 0 0 0 4px rgba(158, 20, 32, 0.6);
+}
+[data-skin="hd"] .wd-srch:focus-within {
+  border-color: var(--hd-styx);
+  box-shadow: inset 0 0 0 3px #0d0809, inset 0 0 0 4px rgba(95, 227, 176, 0.7), inset 0 0 24px rgba(95, 227, 176, 0.18);
+}
+[data-skin="hd"] .wd-srch input {
+  font-family: var(--font-marcellus), Georgia, serif;
+  font-size: 1.12rem;
+  letter-spacing: 0.03em;
+}
+[data-skin="hd"] .wd-srch input::placeholder {
+  color: #9b8466;
+}
+[data-skin="hd"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: var(--hd-gold);
+  font-size: 1.2rem;
+  text-shadow: 0 0 10px rgba(216, 50, 60, 0.9);
+}
+[data-skin="hd"] .wd-sug-box {
+  border: 1px solid var(--hd-gold-dim);
+  border-radius: 0;
+  background: #120b0c;
+}
+[data-skin="hd"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--hd-gold);
+  background: rgba(216, 50, 60, 0.16);
+}
+[data-skin="hd"] .wd-modal {
+  border: 1px solid var(--hd-gold-dim);
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  background:
+    var(--hd-key) top left / 24px 12px repeat-x,
+    radial-gradient(520px 240px at 50% 0%, rgba(216, 50, 60, 0.22), transparent 70%),
+    linear-gradient(180deg, #1b0f10, #0b0708);
+}
+[data-skin="hd"] .wd-modal-icon {
+  border: 1px solid var(--hd-gold);
+  border-radius: 0;
+  transform: rotate(45deg);
+  background: #1b0f10;
+  color: #fff1cf;
+  box-shadow: 0 0 16px rgba(216, 50, 60, 0.5);
+}
+[data-skin="hd"] .wd-modal-icon > * {
+  transform: rotate(-45deg);
+}
+[data-skin="hd"] .wd-reveal {
+  border: 1.5px solid var(--hd-gold);
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  box-shadow: inset 0 0 0 4px rgba(11, 7, 8, 0.8), inset 0 0 30px rgba(216, 50, 60, 0.35);
+}
+[data-skin="hd"] .wd-name-tag {
+  border-radius: 0;
+  font-family: var(--font-marcellus), Georgia, serif;
+  letter-spacing: 0.06em;
+}
+[data-skin="hd"] .wd-btn {
+  border: 1px solid var(--hd-gold);
+  border-radius: 0;
+  clip-path: var(--hd-cut);
+  background: linear-gradient(180deg, #a3192a, #5a0b14);
+  color: #fff1cf;
+  font-family: var(--font-marcellus), Georgia, serif;
+  letter-spacing: 0.08em;
+  text-shadow: 0 1px 0 #000;
+}
+[data-skin="hd"] .wd-btn:hover {
+  background: linear-gradient(180deg, #c42234, #6e0e19);
+  box-shadow: inset 0 0 14px rgba(255, 236, 190, 0.25);
+}
+[data-skin="hd"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  clip-path: none;
+}
