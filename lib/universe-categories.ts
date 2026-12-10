@@ -57,6 +57,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   arcane: "films-series",
   "the-boys": "films-series",
   "stranger-things": "films-series",
+  "the-walking-dead": "films-series",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {
