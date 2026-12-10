@@ -1,0 +1,572 @@
+{
+  "id": "apex-legends",
+  "name": "Apex Legends",
+  "category": "jeux-video",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Non-binaire (Bloodhound)."
+    },
+    "legendClass": {
+      "header": "Classe",
+      "fonction": "Classique",
+      "description": "Classe officielle de la légende : Assaut, Escarmouche, Reconnaissance, Soutien ou Contrôle."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "description": "Humain, Simulacre (Revenant, Ash) ou Robot (Pathfinder, un MRVN)."
+    },
+    "homeworld": {
+      "header": "Planète d'origine",
+      "fonction": "Classique",
+      "description": "Planète natale d'après le wiki (Talos, Solace, Psamathe, Gaea, Salvo, Boreas…). « Inconnue » si le jeu ne la donne pas."
+    },
+    "age": {
+      "header": "Âge",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Âge officiel ; la flèche indique si la légende est plus vieille ou plus jeune. Revenant et Ash : âge total, corps de simulacre compris. « ? » si inconnu."
+    },
+    "season": {
+      "header": "Saison",
+      "fonction": "Comparaison",
+      "order": {
+        "2019": [
+          "Saison 0",
+          "Saison 1",
+          "Saison 2",
+          "Saison 3"
+        ],
+        "2020": [
+          "Saison 4",
+          "Saison 5",
+          "Saison 6",
+          "Saison 7"
+        ],
+        "2021": [
+          "Saison 8",
+          "Saison 9",
+          "Saison 10",
+          "Saison 11"
+        ],
+        "2022": [
+          "Saison 12",
+          "Saison 13",
+          "Saison 14",
+          "Saison 15"
+        ],
+        "2023": [
+          "Saison 17",
+          "Saison 19"
+        ],
+        "2024": [
+          "Saison 21"
+        ],
+        "2025": [
+          "Saison 25"
+        ],
+        "2026": [
+          "Saison 29"
+        ]
+      },
+      "description": "Saison d'arrivée de la légende (Saison 0 = lancement, février 2019) ; la flèche indique si elle est arrivée avant ou après.",
+      "progressFilter": {
+        "title": "Quelles saisons ?",
+        "description": "Coche les saisons (ou les années) des légendes à deviner. Seules les légendes sorties à ces saisons-là pourront être à deviner.",
+        "allLabel": "Toutes les saisons (sans limite)",
+        "allSelectedSummary": "Toutes les saisons"
+      }
+    },
+    "passive": {
+      "header": "Passif",
+      "fonction": "Indice",
+      "description": "Indice 1 : nom français de la capacité passive.",
+      "hint": {
+        "prompt": "Passif",
+        "icon": "FaRunning",
+        "order": 1
+      }
+    },
+    "tactical": {
+      "header": "Tactique",
+      "fonction": "Indice",
+      "description": "Indice 2 : nom français de la capacité tactique.",
+      "hint": {
+        "prompt": "Tactique",
+        "icon": "FaCrosshairs",
+        "order": 2
+      }
+    },
+    "ultimate": {
+      "header": "Ultime",
+      "fonction": "Indice",
+      "description": "Indice 3 : nom français de la capacité ultime.",
+      "hint": {
+        "prompt": "Ultime",
+        "icon": "FaBolt",
+        "order": 3
+      }
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom (recherche uniquement)."
+    }
+  },
+  "characters": [
+    {
+      "id": "bloodhound",
+      "name": "Bloodhound",
+      "aliases": [
+        "Blóðhundr"
+      ],
+      "gender": "Non-binaire",
+      "legendClass": "Reconnaissance",
+      "species": "Humain",
+      "homeworld": "Talos",
+      "age": 40,
+      "season": "Saison 0",
+      "passive": "Traqueur",
+      "tactical": "Œil du Faiseur d'Orages",
+      "ultimate": "Cape du Faiseur d'Orages"
+    },
+    {
+      "id": "gibraltar",
+      "name": "Gibraltar",
+      "aliases": [
+        "Makoa Gibraltar"
+      ],
+      "gender": "Homme",
+      "legendClass": "Soutien",
+      "species": "Humain",
+      "homeworld": "Solace",
+      "age": 32,
+      "season": "Saison 0",
+      "passive": "Blindage d'armement",
+      "tactical": "Dôme protecteur",
+      "ultimate": "Pilonnage défensif"
+    },
+    {
+      "id": "lifeline",
+      "name": "Lifeline",
+      "aliases": [
+        "Ajay Che"
+      ],
+      "gender": "Femme",
+      "legendClass": "Soutien",
+      "species": "Humain",
+      "homeworld": "Psamathe",
+      "age": 26,
+      "season": "Saison 0",
+      "passive": "Secouriste de combat",
+      "tactical": "Drone-médecin DOC",
+      "ultimate": "Halo-DOC"
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder",
+      "aliases": [
+        "MRVN"
+      ],
+      "gender": "Homme",
+      "legendClass": "Escarmouche",
+      "species": "Robot",
+      "homeworld": "Psamathe",
+      "age": 77,
+      "season": "Saison 0",
+      "passive": "Délit d'initié",
+      "tactical": "Grappin",
+      "ultimate": "Lance-tyrolienne"
+    },
+    {
+      "id": "wraith",
+      "name": "Wraith",
+      "aliases": [
+        "Renee Hope Blasey"
+      ],
+      "gender": "Femme",
+      "legendClass": "Escarmouche",
+      "species": "Humain",
+      "homeworld": "Typhon",
+      "age": 34,
+      "season": "Saison 0",
+      "passive": "Voix du Vide",
+      "tactical": "Dans le Vide",
+      "ultimate": "Faille dimensionnelle"
+    },
+    {
+      "id": "bangalore",
+      "name": "Bangalore",
+      "aliases": [
+        "Anita Williams"
+      ],
+      "gender": "Femme",
+      "legendClass": "Assaut",
+      "species": "Humain",
+      "homeworld": "Gridiron",
+      "age": 40,
+      "season": "Saison 0",
+      "passive": "Pas de charge",
+      "tactical": "Lance-fumigène",
+      "ultimate": "Tonnerre grondant"
+    },
+    {
+      "id": "caustic",
+      "name": "Caustic",
+      "aliases": [
+        "Alexander Maxwell Nox"
+      ],
+      "gender": "Homme",
+      "legendClass": "Contrôle",
+      "species": "Humain",
+      "homeworld": "Gaea",
+      "age": 50,
+      "season": "Saison 0",
+      "passive": "Vision Nox",
+      "tactical": "Piège à gaz Nox",
+      "ultimate": "Grenade à gaz Nox"
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage",
+      "aliases": [
+        "Elliott Rodger Witt"
+      ],
+      "gender": "Homme",
+      "legendClass": "Soutien",
+      "species": "Humain",
+      "homeworld": "Solace",
+      "age": 32,
+      "season": "Saison 0",
+      "passive": "Insaisissable",
+      "tactical": "Dissuasion",
+      "ultimate": "Extravagance"
+    },
+    {
+      "id": "octane",
+      "name": "Octane",
+      "aliases": [
+        "Octavio Silva"
+      ],
+      "gender": "Homme",
+      "legendClass": "Escarmouche",
+      "species": "Humain",
+      "homeworld": "Psamathe",
+      "age": 26,
+      "season": "Saison 1",
+      "passive": "Guérison rapide",
+      "tactical": "Stimulant",
+      "ultimate": "Tremplin"
+    },
+    {
+      "id": "wattson",
+      "name": "Wattson",
+      "aliases": [
+        "Natalie Paquette"
+      ],
+      "gender": "Femme",
+      "legendClass": "Contrôle",
+      "species": "Humain",
+      "homeworld": "Solace",
+      "age": 24,
+      "season": "Saison 2",
+      "passive": "Éclair de génie",
+      "tactical": "Périmètre de sécurité",
+      "ultimate": "Pylône d'interception"
+    },
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "aliases": [
+        "Tae Joon Park",
+        "Hyeon Kim"
+      ],
+      "gender": "Homme",
+      "legendClass": "Reconnaissance",
+      "species": "Humain",
+      "homeworld": "Gaea",
+      "age": 24,
+      "season": "Saison 3",
+      "passive": "Neurolien",
+      "tactical": "Drone de surveillance",
+      "ultimate": "Drone IEM"
+    },
+    {
+      "id": "revenant",
+      "name": "Revenant",
+      "aliases": [
+        "Kaleb Cross"
+      ],
+      "gender": "Homme",
+      "legendClass": "Assaut",
+      "species": "Simulacre",
+      "homeworld": "Inconnue",
+      "age": 359,
+      "season": "Saison 4",
+      "passive": "Instinct assassin",
+      "tactical": "Attaque fantôme",
+      "ultimate": "Faux fantômes"
+    },
+    {
+      "id": "loba",
+      "name": "Loba",
+      "aliases": [
+        "Loba Andrade"
+      ],
+      "gender": "Femme",
+      "legendClass": "Soutien",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "age": 36,
+      "season": "Saison 5",
+      "passive": "Regard aiguisé",
+      "tactical": "Monte-en-l'air",
+      "ultimate": "Boutique du Marché noir"
+    },
+    {
+      "id": "rampart",
+      "name": "Rampart",
+      "aliases": [
+        "Ramya Parekh"
+      ],
+      "gender": "Femme",
+      "legendClass": "Contrôle",
+      "species": "Humain",
+      "homeworld": "Gaea",
+      "age": 23,
+      "season": "Saison 6",
+      "passive": "Bricoleuse de combat",
+      "tactical": "Champ de force",
+      "ultimate": "Mitrailleuse montée « Sheila »"
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "aliases": [
+        "Mary Somers"
+      ],
+      "gender": "Femme",
+      "legendClass": "Escarmouche",
+      "species": "Humain",
+      "homeworld": "Psamathe",
+      "age": 39,
+      "season": "Saison 7",
+      "passive": "Spationaute",
+      "tactical": "Ascenseur de gravité",
+      "ultimate": "Trou noir"
+    },
+    {
+      "id": "fuse",
+      "name": "Fuse",
+      "aliases": [
+        "Walter Fitzroy Jr."
+      ],
+      "gender": "Homme",
+      "legendClass": "Assaut",
+      "species": "Humain",
+      "homeworld": "Salvo",
+      "age": 55,
+      "season": "Saison 8",
+      "passive": "Grenadier",
+      "tactical": "Bombe à dispersion",
+      "ultimate": "Gros lot"
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "aliases": [
+        "Kairi Imahara"
+      ],
+      "gender": "Femme",
+      "legendClass": "Reconnaissance",
+      "species": "Humain",
+      "homeworld": "Angelia",
+      "age": 31,
+      "season": "Saison 9",
+      "passive": "Jetpack",
+      "tactical": "Salve de missiles",
+      "ultimate": "Saut céleste"
+    },
+    {
+      "id": "seer",
+      "name": "Seer",
+      "aliases": [
+        "Obi Edolasim"
+      ],
+      "gender": "Homme",
+      "legendClass": "Reconnaissance",
+      "species": "Humain",
+      "homeworld": "Boreas",
+      "age": 27,
+      "season": "Saison 10",
+      "passive": "Attrape-cœur",
+      "tactical": "Centre d'attention",
+      "ultimate": "Exposition"
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "aliases": [
+        "Ashleigh Reid"
+      ],
+      "gender": "Femme",
+      "legendClass": "Assaut",
+      "species": "Simulacre",
+      "homeworld": "Inconnue",
+      "age": "~122",
+      "season": "Saison 11",
+      "passive": "Prédation implacable",
+      "tactical": "Piège à arc",
+      "ultimate": "Rupture phasique"
+    },
+    {
+      "id": "mad-maggie",
+      "name": "Mad Maggie",
+      "aliases": [
+        "Margaret Kōhere",
+        "Maggie"
+      ],
+      "gender": "Femme",
+      "legendClass": "Assaut",
+      "species": "Humain",
+      "homeworld": "Salvo",
+      "age": 56,
+      "season": "Saison 12",
+      "passive": "Colère de la guerre",
+      "tactical": "Pointe perçante",
+      "ultimate": "Boule de démolition"
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle",
+      "aliases": [
+        "Jackson Williams"
+      ],
+      "gender": "Homme",
+      "legendClass": "Soutien",
+      "species": "Humain",
+      "homeworld": "Gridiron",
+      "age": 41,
+      "season": "Saison 13",
+      "passive": "Médecine de guerre",
+      "tactical": "Bouclier mobile",
+      "ultimate": "Mur fortifié"
+    },
+    {
+      "id": "vantage",
+      "name": "Vantage",
+      "aliases": [
+        "Xiomara Contreras"
+      ],
+      "gender": "Femme",
+      "legendClass": "Reconnaissance",
+      "species": "Humain",
+      "homeworld": "Págos",
+      "age": 19,
+      "season": "Saison 14",
+      "passive": "Viseur de précision",
+      "tactical": "Redéploiement ailé",
+      "ultimate": "Marque de la snipeuse"
+    },
+    {
+      "id": "catalyst",
+      "name": "Catalyst",
+      "aliases": [
+        "Tressa Crystal Smith"
+      ],
+      "gender": "Femme",
+      "legendClass": "Contrôle",
+      "species": "Humain",
+      "homeworld": "Boreas",
+      "age": 30,
+      "season": "Saison 15",
+      "passive": "Renforcement",
+      "tactical": "Bande perçante",
+      "ultimate": "Ferrobarrière"
+    },
+    {
+      "id": "ballistic",
+      "name": "Ballistic",
+      "aliases": [
+        "August Montgomery Brinkman"
+      ],
+      "gender": "Homme",
+      "legendClass": "Assaut",
+      "species": "Humain",
+      "homeworld": "Gaea",
+      "age": 63,
+      "season": "Saison 17",
+      "passive": "Bandoulière",
+      "tactical": "Sifflement",
+      "ultimate": "Tempête"
+    },
+    {
+      "id": "conduit",
+      "name": "Conduit",
+      "aliases": [
+        "Rowenna Valentina Coffey Divina"
+      ],
+      "gender": "Femme",
+      "legendClass": "Soutien",
+      "species": "Humain",
+      "homeworld": "Nexus",
+      "age": 27,
+      "season": "Saison 19",
+      "passive": "Sauvetage rapide",
+      "tactical": "Transfert radieux",
+      "ultimate": "Barricade d'énergie"
+    },
+    {
+      "id": "alter",
+      "name": "Alter",
+      "aliases": [
+        "YingLing Lui"
+      ],
+      "gender": "Femme",
+      "legendClass": "Escarmouche",
+      "species": "Humain",
+      "homeworld": "Inconnue",
+      "age": "?",
+      "season": "Saison 21",
+      "passive": "Cadeau de la Faille",
+      "tactical": "Passage du Vide",
+      "ultimate": "Nexus du Vide"
+    },
+    {
+      "id": "sparrow",
+      "name": "Sparrow",
+      "aliases": [
+        "Enea Davide Guarino"
+      ],
+      "gender": "Homme",
+      "legendClass": "Reconnaissance",
+      "species": "Humain",
+      "homeworld": "Psamathe",
+      "age": 20,
+      "season": "Saison 25",
+      "passive": "Double saut",
+      "tactical": "Fléchette traqueuse",
+      "ultimate": "Flèche ultime"
+    },
+    {
+      "id": "axle",
+      "name": "Axle",
+      "aliases": [
+        "Isa Wegner"
+      ],
+      "gender": "Femme",
+      "legendClass": "Escarmouche",
+      "species": "Humain",
+      "homeworld": "Salvo",
+      "age": 28,
+      "season": "Saison 29",
+      "passive": "Dérapage",
+      "tactical": "Nitroportail",
+      "ultimate": "Impulsion"
+    }
+  ]
+}
