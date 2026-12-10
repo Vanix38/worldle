@@ -1,0 +1,1359 @@
+{
+ "id": "assassination-classroom",
+ "name": "Assassination Classroom",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme ou Femme (Ritsu : avatar féminin)."
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Multivalue",
+   "columnWidth": "medium",
+   "description": "Élève, Enseignant, Assassin, Agent du gouvernement, Scientifique, Parent, Civil, Voyou, Mascotte. Orange si un rôle est commun."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Classe 3-E, Bâtiment principal (collège Kunugigaoka), Cinq Virtuoses, Ministère de la Défense, Assassins à gages, Alliance de Shiro, Famille Shiota, Garderie Wakaba… « Aucune » sinon. Orange si une affiliation est commune."
+  },
+  "hair": {
+   "header": "Cheveux",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Couleur des cheveux dans l'anime (« Chauve » ou « Aucun » pour Koro-sensei et Kunudon)."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm d'après le wiki ; « ? » si inconnue."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît (flèche avant/après). Épisodes 1 à 22 = saison 1, 23 à 47 = saison 2.",
+   "order": {
+    "Saison 1": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11",
+     "Épisode 12",
+     "Épisode 13",
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22"
+    ],
+    "Saison 2": [
+     "Épisode 23",
+     "Épisode 24",
+     "Épisode 25",
+     "Épisode 26",
+     "Épisode 27",
+     "Épisode 28",
+     "Épisode 29",
+     "Épisode 30",
+     "Épisode 31",
+     "Épisode 32",
+     "Épisode 33",
+     "Épisode 34",
+     "Épisode 35",
+     "Épisode 36",
+     "Épisode 37",
+     "Épisode 38",
+     "Épisode 39",
+     "Épisode 40",
+     "Épisode 41",
+     "Épisode 42",
+     "Épisode 43",
+     "Épisode 44",
+     "Épisode 45",
+     "Épisode 46",
+     "Épisode 47"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant ou Mort. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "skill": {
+   "header": "Spécialité",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Spécialité",
+    "icon": "FaCrosshairs",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Rentrée de la classe 3-E",
+    "Voyage scolaire à Kyoto",
+    "Élèves transférés",
+    "Fin du premier trimestre",
+    "Vacances sur l'île",
+    "Rentrée d'automne et Dieu de la Mort",
+    "Festival et examens d'automne",
+    "Le passé de Koro-sensei",
+    "Remise des diplômes"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "role": 1,
+  "affiliation": 1,
+  "hair": 1,
+  "size": 0.667,
+  "firstAppearance": 1,
+  "status": 1,
+  "skill": 1,
+  "link": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.857
+ },
+ "characters": [
+  {
+   "id": "aguri-yukimura",
+   "name": "Aguri Yukimura",
+   "aliases": [
+    "Aguri"
+   ],
+   "gender": "Femme",
+   "role": "Enseignant",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 165,
+   "firstAppearance": "Épisode 37",
+   "status": "Mort",
+   "skill": "Professeure dévouée aux t-shirts improbables",
+   "link": "Ancienne professeure principale de la 3-E, sœur de Kayano",
+   "arc": "Le passé de Koro-sensei",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "akira-takaoka",
+   "name": "Akira Takaoka",
+   "aliases": [
+    "Takaoka"
+   ],
+   "gender": "Homme",
+   "role": [
+    "Enseignant",
+    "Agent du gouvernement"
+   ],
+   "affiliation": "Ministère de la Défense",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 13",
+   "status": "Vivant",
+   "skill": "Éducation par la terreur",
+   "link": "Prof de sport remplaçant, ennemi juré de Karasuma",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "chosuke-takada",
+   "name": "Chosuke Takada",
+   "aliases": [
+    "Takada"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Bâtiment principal",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "skill": "Harceler la classe E",
+   "link": "Duo de brutes avec Tanaka",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "dieu-de-la-mort",
+   "name": "Dieu de la Mort",
+   "aliases": [
+    "Le Faucheur",
+    "Shinigami",
+    "Second Dieu de la Mort",
+    "Fleuriste"
+   ],
+   "gender": "Homme",
+   "role": "Assassin",
+   "affiliation": [
+    "Assassins à gages",
+    "Alliance de Shiro"
+   ],
+   "hair": "Gris",
+   "size": "?",
+   "firstAppearance": "Épisode 23",
+   "status": "Mort",
+   "skill": "Le meilleur assassin du monde",
+   "link": "Assassin légendaire déguisé en fleuriste",
+   "arc": "Rentrée d'automne et Dieu de la Mort",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 45"
+    }
+   ]
+  },
+  {
+   "id": "gakuho-asano",
+   "name": "Gakuho Asano",
+   "aliases": [
+    "Asano",
+    "Directeur Asano"
+   ],
+   "gender": "Homme",
+   "role": "Enseignant",
+   "affiliation": "Bâtiment principal",
+   "hair": "Brun",
+   "size": 183,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "skill": "Manipulation et pédagogie implacable",
+   "link": "Directeur du collège Kunugigaoka, créateur du système de la classe E",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "gakushu-asano",
+   "name": "Gakushu Asano",
+   "aliases": [
+    "Asano"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": [
+    "Bâtiment principal",
+    "Cinq Virtuoses"
+   ],
+   "hair": "Roux",
+   "size": 175,
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "skill": "Premier de l'école dans toutes les matières",
+   "link": "Fils du directeur, chef des Cinq Virtuoses",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "gastro",
+   "name": "Gastro",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Assassin",
+   "affiliation": "Assassins à gages",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "skill": "Tireur qui goûte ses balles",
+   "link": "Assassin au pistolet de l'hôtel de l'île",
+   "arc": "Vacances sur l'île",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "grip",
+   "name": "Grip",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Assassin",
+   "affiliation": "Assassins à gages",
+   "hair": "Blond",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "skill": "Étrangler à mains nues",
+   "link": "Assassin de l'île qui termine ses phrases par « nu »",
+   "arc": "Vacances sur l'île",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "hideki-mizuguchi",
+   "name": "Hideki Mizuguchi",
+   "aliases": [
+    "Mizuguchi"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Aucune",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 47",
+   "status": "Vivant",
+   "skill": "Délinquant en chef",
+   "link": "Élève difficile de la classe de Nagisa devenu prof",
+   "arc": "Remise des diplômes",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "hinano-kurahashi",
+   "name": "Hinano Kurahashi",
+   "aliases": [
+    "Kurahashi"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Roux",
+   "size": 149,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Passionnée d'insectes et de nature",
+   "link": "Amoureuse de Karasuma",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "hinata-okano",
+   "name": "Hinata Okano",
+   "aliases": [
+    "Okano"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Brun",
+   "size": 147,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Gymnaste, maîtresse des coups de pied",
+   "link": "Amie d'enfance de Maehara",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "hiromi-shiota",
+   "name": "Hiromi Shiota",
+   "aliases": [
+    "Mère de Nagisa"
+   ],
+   "gender": "Femme",
+   "role": "Parent",
+   "affiliation": "Famille Shiota",
+   "hair": "Bleu",
+   "size": 173,
+   "firstAppearance": "Épisode 31",
+   "status": "Vivant",
+   "skill": "Mère obsédée par le succès de son fils",
+   "link": "Mère de Nagisa",
+   "arc": "Festival et examens d'automne",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "hiroto-maehara",
+   "name": "Hiroto Maehara",
+   "aliases": [
+    "Maehara"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Roux",
+   "size": 175,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Dragueur et sportif",
+   "link": "Meilleur ami d'Isogai",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "irina-jelavic",
+   "name": "Irina Jelavić",
+   "aliases": [
+    "Bitch-sensei",
+    "Bitch",
+    "Irina Jelavic"
+   ],
+   "gender": "Femme",
+   "role": [
+    "Enseignant",
+    "Assassin"
+   ],
+   "affiliation": "Classe 3-E",
+   "hair": "Blond",
+   "size": 170,
+   "firstAppearance": "Épisode 4",
+   "status": "Vivant",
+   "skill": "Séduction et maîtrise de dix langues",
+   "link": "Assassin engagée comme prof d'anglais de la 3-E",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "itona-horibe",
+   "name": "Itona Horibe",
+   "aliases": [
+    "Itona"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Blanc",
+   "size": 160,
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "skill": "Tentacules et électronique",
+   "link": "Se présente comme le « petit frère » de Koro-sensei",
+   "arc": "Élèves transférés",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kaede-kayano",
+   "name": "Kaede Kayano",
+   "aliases": [
+    "Kayano",
+    "Akari Yukimura",
+    "Haruna Mase"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Vert",
+   "size": 143,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Actrice de talent, adore les puddings",
+   "link": "Voisine de table de Nagisa, a donné son surnom à Koro-sensei",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "karma-akabane",
+   "name": "Karma Akabane",
+   "aliases": [
+    "Karma"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Rouge",
+   "size": 175,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "skill": "Génie des études et de la provocation",
+   "link": "Élève turbulent revenu de suspension, rival de Gakushu",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "kazutaka-shindo",
+   "name": "Kazutaka Shindo",
+   "aliases": [
+    "Shindo"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Bâtiment principal",
+   "hair": "Noir",
+   "size": 180,
+   "firstAppearance": "Épisode 12",
+   "status": "Vivant",
+   "skill": "Capitaine de l'équipe de base-ball",
+   "link": "Ancien coéquipier de Sugino",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kensaku-ono",
+   "name": "Kensaku Ono",
+   "aliases": [
+    "Ono"
+   ],
+   "gender": "Homme",
+   "role": "Enseignant",
+   "affiliation": "Bâtiment principal",
+   "hair": "Brun",
+   "size": 172,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Mépriser la classe E",
+   "link": "Professeur principal de la 3-D",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Bâtiment principal",
+   "hair": "Blond",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "skill": "Colosse du combat de poteaux",
+   "link": "Élève étranger recruté par Gakushu pour la fête sportive",
+   "arc": "Rentrée d'automne et Dieu de la Mort",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kirara-hazama",
+   "name": "Kirara Hazama",
+   "aliases": [
+    "Hazama"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 157,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Littérature sombre et insultes",
+   "link": "Seule fille du groupe de Terasaka",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kiyoshi-terai",
+   "name": "Kiyoshi Terai",
+   "aliases": [
+    "Terai"
+   ],
+   "gender": "Homme",
+   "role": "Enseignant",
+   "affiliation": "Bâtiment principal",
+   "hair": "Gris",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "status": "Vivant",
+   "skill": "Entraîneur de base-ball",
+   "link": "Conseiller du club de base-ball du collège",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "koki-mimura",
+   "name": "Koki Mimura",
+   "aliases": [
+    "Mimura"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Roux",
+   "size": 166,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Montage vidéo",
+   "link": "Cameraman de la classe",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "koro-sensei",
+   "name": "Koro-sensei",
+   "aliases": [
+    "Korosensei",
+    "Koro"
+   ],
+   "gender": "Homme",
+   "role": "Enseignant",
+   "affiliation": "Classe 3-E",
+   "hair": "Aucun",
+   "size": 300,
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "skill": "Se déplace à Mach 20 et peut se régénérer",
+   "link": "Professeur principal de la 3-E qui menace de détruire la Terre",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 46"
+    }
+   ]
+  },
+  {
+   "id": "kotaro-takebayashi",
+   "name": "Kotaro Takebayashi",
+   "aliases": [
+    "Takebayashi"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 173,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Otaku et expert en explosifs",
+   "link": "A failli retourner au bâtiment principal",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kunudon",
+   "name": "Kunudon",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Mascotte",
+   "affiliation": "Bâtiment principal",
+   "hair": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "skill": "Annoncer les événements du collège",
+   "link": "Mascotte du collège Kunugigaoka",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "lovro-brovski",
+   "name": "Lovro Brovski",
+   "aliases": [
+    "Lovro"
+   ],
+   "gender": "Homme",
+   "role": "Assassin",
+   "affiliation": "Assassins à gages",
+   "hair": "Noir",
+   "size": 171,
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "skill": "Recruteur et formateur d'assassins",
+   "link": "Ancien maître d'Irina, donne des cours à la 3-E",
+   "arc": "Élèves transférés",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "manami-okuda",
+   "name": "Manami Okuda",
+   "aliases": [
+    "Okuda"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Violet",
+   "size": 149,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Chimie et poisons",
+   "link": "Prépare des poisons pour Koro-sensei",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "masayoshi-kimura",
+   "name": "Masayoshi Kimura",
+   "aliases": [
+    "Kimura",
+    "Justice"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 161,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Le plus rapide à la course",
+   "link": "Déteste son prénom « Justice »",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "matsukata",
+   "name": "Matsukata",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Civil",
+   "affiliation": "Garderie Wakaba",
+   "hair": "Gris",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Vivant",
+   "skill": "Directeur de garderie",
+   "link": "Blessé par accident par la 3-E, qui doit l'aider",
+   "arc": "Rentrée d'automne et Dieu de la Mort",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "megu-kataoka",
+   "name": "Megu Kataoka",
+   "aliases": [
+    "Kataoka",
+    "Meg Kataoka"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 170,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Nageuse émérite et leader née",
+   "link": "Déléguée féminine de la 3-E",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "nagisa-shiota",
+   "name": "Nagisa Shiota",
+   "aliases": [
+    "Nagisa"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": [
+    "Classe 3-E",
+    "Famille Shiota"
+   ],
+   "hair": "Bleu",
+   "size": 159,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Talent caché pour l'assassinat (« soif de sang »)",
+   "link": "Narrateur, tient un carnet sur les points faibles de Koro-sensei",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "natsuhiko-koyama",
+   "name": "Natsuhiko Koyama",
+   "aliases": [
+    "Koyama"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": [
+    "Bâtiment principal",
+    "Cinq Virtuoses"
+   ],
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "skill": "Biologie",
+   "link": "Membre des Cinq Virtuoses, rival d'Okuda",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "nise-onaga",
+   "name": "Nise Onaga",
+   "aliases": [
+    "Fausse Ritsu"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Violet",
+   "size": 155,
+   "firstAppearance": "Épisode 33",
+   "status": "Vivant",
+   "skill": "Remplacer Ritsu à l'examen",
+   "link": "Remplaçante de Ritsu en chair et en os",
+   "arc": "Festival et examens d'automne",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "nobuta-tanaka",
+   "name": "Nobuta Tanaka",
+   "aliases": [
+    "Tanaka"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Bâtiment principal",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "skill": "Harceler la classe E",
+   "link": "Duo de brutes avec Takada",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "pere-de-nagisa",
+   "name": "Père de Nagisa",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Parent",
+   "affiliation": "Famille Shiota",
+   "hair": "Bleu",
+   "size": "?",
+   "firstAppearance": "Épisode 23",
+   "status": "Vivant",
+   "skill": "Consultant en gestion",
+   "link": "Père divorcé de Nagisa",
+   "arc": "Rentrée d'automne et Dieu de la Mort",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "red-eye",
+   "name": "Red Eye",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Assassin",
+   "affiliation": "Assassins à gages",
+   "hair": "Blond",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "skill": "Tireur d'élite",
+   "link": "Sniper engagé pendant le voyage scolaire",
+   "arc": "Voyage scolaire à Kyoto",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ren-sakakibara",
+   "name": "Ren Sakakibara",
+   "aliases": [
+    "Sakakibara"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": [
+    "Bâtiment principal",
+    "Cinq Virtuoses"
+   ],
+   "hair": "Brun",
+   "size": 180,
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "skill": "Séducteur, fort en lettres classiques",
+   "link": "Membre des Cinq Virtuoses",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "rikuto-ikeda",
+   "name": "Rikuto Ikeda",
+   "aliases": [
+    "Ikeda"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "École préparatoire Asano",
+   "hair": "Blond",
+   "size": "?",
+   "firstAppearance": "Épisode 35",
+   "status": "Mort",
+   "skill": "Élève prometteur",
+   "link": "Ancien élève de Gakuho Asano, mort par suicide",
+   "arc": "Festival et examens d'automne",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "rinka-hayami",
+   "name": "Rinka Hayami",
+   "aliases": [
+    "Hayami"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Roux",
+   "size": 158,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Tireuse d'élite",
+   "link": "Duo de snipers avec Chiba",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "rio-nakamura",
+   "name": "Rio Nakamura",
+   "aliases": [
+    "Nakamura"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Blond",
+   "size": 162,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Parle couramment anglais",
+   "link": "Taquine Nagisa avec Karma",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ritsu",
+   "name": "Ritsu",
+   "aliases": [
+    "Batterie fixe autonome de pensée artificielle"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Violet",
+   "size": 170,
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "skill": "Intelligence artificielle et canons intégrés",
+   "link": "Élève transférée sous forme de borne d'arcade",
+   "arc": "Élèves transférés",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ryoma-terasaka",
+   "name": "Ryoma Terasaka",
+   "aliases": [
+    "Terasaka"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 180,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Force brute",
+   "link": "Chef de la bande de la 3-E, un temps manipulé par Shiro",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ryuki",
+   "name": "Ryuki",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Voyou",
+   "affiliation": "Aucune",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "skill": "Kidnappeur de lycéennes",
+   "link": "Voyou qui enlève Kanzaki et Kayano à Kyoto",
+   "arc": "Voyage scolaire à Kyoto",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "ryunosuke-chiba",
+   "name": "Ryunosuke Chiba",
+   "aliases": [
+    "Chiba"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 172,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Meilleur tireur d'élite de la classe",
+   "link": "Garçon dont les yeux sont cachés par sa frange",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "sakura-kiyashiki",
+   "name": "Sakura Kiyashiki",
+   "aliases": [
+    "Sakura"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Garderie Wakaba",
+   "hair": "Rose",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Vivant",
+   "skill": "Écolière qui sèche l'école",
+   "link": "Élève particulière de Nagisa à la garderie",
+   "arc": "Rentrée d'automne et Dieu de la Mort",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "shiro",
+   "name": "Shiro",
+   "aliases": [
+    "Kotaro Yanagisawa",
+    "Yanagisawa"
+   ],
+   "gender": "Homme",
+   "role": "Scientifique",
+   "affiliation": "Alliance de Shiro",
+   "hair": "Noir",
+   "size": 172,
+   "firstAppearance": "Épisode 10",
+   "status": "Mort",
+   "skill": "Recherche sur l'antimatière et les tentacules",
+   "link": "Tuteur masqué d'Itona",
+   "arc": "Élèves transférés",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 45"
+    }
+   ]
+  },
+  {
+   "id": "smog",
+   "name": "Smog",
+   "aliases": [],
+   "gender": "Homme",
+   "role": "Assassin",
+   "affiliation": "Assassins à gages",
+   "hair": "Brun",
+   "size": "?",
+   "firstAppearance": "Épisode 17",
+   "status": "Vivant",
+   "skill": "Poisons et gaz",
+   "link": "Empoisonneur de l'île déguisé en barman",
+   "arc": "Vacances sur l'île",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "sosuke-sugaya",
+   "name": "Sosuke Sugaya",
+   "aliases": [
+    "Sugaya"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Gris",
+   "size": 179,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Artiste, maquillage et camouflage",
+   "link": "Peint les déguisements de la classe",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "sumire-hara",
+   "name": "Sumire Hara",
+   "aliases": [
+    "Hara"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Brun",
+   "size": 156,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Cuisinière et couturière",
+   "link": "Membre du groupe de Terasaka",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "suzume-sonokawa",
+   "name": "Suzume Sonokawa",
+   "aliases": [
+    "Sonokawa"
+   ],
+   "gender": "Femme",
+   "role": "Agent du gouvernement",
+   "affiliation": "Ministère de la Défense",
+   "hair": "Noir",
+   "size": 163,
+   "firstAppearance": "Épisode 33",
+   "status": "Vivant",
+   "skill": "Secrétaire du ministère",
+   "link": "Subordonnée de Karasuma",
+   "arc": "Festival et examens d'automne",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "tadaomi-karasuma",
+   "name": "Tadaomi Karasuma",
+   "aliases": [
+    "Karasuma"
+   ],
+   "gender": "Homme",
+   "role": [
+    "Enseignant",
+    "Agent du gouvernement"
+   ],
+   "affiliation": [
+    "Classe 3-E",
+    "Ministère de la Défense"
+   ],
+   "hair": "Noir",
+   "size": 180,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Instructeur d'élite au combat",
+   "link": "Prof de sport de la 3-E envoyé par le gouvernement",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "taiga-okajima",
+   "name": "Taiga Okajima",
+   "aliases": [
+    "Okajima"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Chauve",
+   "size": 168,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Pervers, expert en pièges",
+   "link": "Partage les magazines de Koro-sensei",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "taisei-yoshida",
+   "name": "Taisei Yoshida",
+   "aliases": [
+    "Yoshida"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Brun",
+   "size": 173,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Mécanique et motos",
+   "link": "Membre du groupe de Terasaka, ami d'Itona",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "takuya-muramatsu",
+   "name": "Takuya Muramatsu",
+   "aliases": [
+    "Muramatsu"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Blond",
+   "size": 176,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Cuisine de ramen",
+   "link": "Fils d'un restaurant de ramen, du groupe de Terasaka",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "teppei-araki",
+   "name": "Teppei Araki",
+   "aliases": [
+    "Araki"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": [
+    "Bâtiment principal",
+    "Cinq Virtuoses"
+   ],
+   "hair": "Vert",
+   "size": "?",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "skill": "Présentateur, culture générale",
+   "link": "Membre des Cinq Virtuoses du club de radio",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "toka-yada",
+   "name": "Toka Yada",
+   "aliases": [
+    "Yada"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Brun",
+   "size": 161,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Négociatrice, élève d'Irina",
+   "link": "Amie proche de Kurahashi",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "tomohito-sugino",
+   "name": "Tomohito Sugino",
+   "aliases": [
+    "Sugino"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 173,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Lanceur de base-ball",
+   "link": "Meilleur ami de Nagisa, amoureux de Kanzaki",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "tomoya-seo",
+   "name": "Tomoya Seo",
+   "aliases": [
+    "Seo"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": [
+    "Bâtiment principal",
+    "Cinq Virtuoses"
+   ],
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "skill": "Anglais, a étudié à l'étranger",
+   "link": "Membre des Cinq Virtuoses, rival de Nakamura",
+   "arc": "Fin du premier trimestre",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "yuji-norita",
+   "name": "Yuji Norita",
+   "aliases": [
+    "Norita"
+   ],
+   "gender": "Homme",
+   "role": "Civil",
+   "affiliation": "Aucune",
+   "hair": "Noir",
+   "size": "?",
+   "firstAppearance": "Épisode 20",
+   "status": "Vivant",
+   "skill": "Blogueur culinaire",
+   "link": "Vacancier croisé par la 3-E sur l'île",
+   "arc": "Vacances sur l'île",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yukiko-kanzaki",
+   "name": "Yukiko Kanzaki",
+   "aliases": [
+    "Kanzaki"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 159,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Championne secrète de jeux vidéo",
+   "link": "Élève modèle du groupe de Nagisa en voyage scolaire",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "yuma-isogai",
+   "name": "Yuma Isogai",
+   "aliases": [
+    "Isogai"
+   ],
+   "gender": "Homme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Noir",
+   "size": 172,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Délégué de classe, travaille en secret pour sa famille",
+   "link": "Délégué masculin de la 3-E",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "yuzuki-fuwa",
+   "name": "Yuzuki Fuwa",
+   "aliases": [
+    "Fuwa"
+   ],
+   "gender": "Femme",
+   "role": "Élève",
+   "affiliation": "Classe 3-E",
+   "hair": "Violet",
+   "size": 160,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "skill": "Fan de mangas et détective en herbe",
+   "link": "Lit le Jump avec Koro-sensei",
+   "arc": "Rentrée de la classe 3-E",
+   "difficulty": "Moyen"
+  }
+ ]
+}
