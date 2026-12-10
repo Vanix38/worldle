@@ -8592,3 +8592,189 @@ body {
   color: #ff8a2a;
   box-shadow: inset 0 0 0 1px rgba(209,26,31,0.16);
 }
+
+/* ---------- Vinland Saga : mer du Nord, voile rayée rouge et lin du drakkar, bouclier rond, entrelacs runiques ---------- */
+[data-skin="vs"] {
+  --acc: #e6d7b8;
+  --acc-ink: #13202a;
+  --acc-soft: rgba(230, 215, 184, 0.12);
+  --acc-link: #e0705c;
+  --vs-sea: #13202a;
+  --vs-linen: #e6d7b8;
+  --vs-sail: #a8322a;
+  --vs-wood: #5a3d26;
+  /* voile du drakkar : bandes rouges et lin */
+  --vs-stripes: repeating-linear-gradient(90deg, var(--vs-sail) 0 14px, var(--vs-linen) 14px 28px);
+  /* entrelacs : chevrons croisés comme une bordure tissée */
+  --vs-knot: repeating-linear-gradient(45deg, rgba(230, 215, 184, 0.09) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(-45deg, rgba(230, 215, 184, 0.09) 0 2px, transparent 2px 9px);
+  /* houle */
+  --vs-waves: repeating-radial-gradient(circle at 50% 120%, transparent 0 16px, rgba(160, 196, 206, 0.06) 16px 18px);
+}
+[data-skin="vs"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 300px at 50% -8%, rgba(230, 215, 184, 0.1), transparent 70%),
+    radial-gradient(420px 260px at 88% 12%, rgba(168, 50, 42, 0.18), transparent 70%),
+    radial-gradient(600px 320px at 8% 105%, rgba(90, 140, 150, 0.16), transparent 70%),
+    var(--vs-waves),
+    linear-gradient(180deg, #1d2f3b, #12202a 55%, #0a141b);
+}
+[data-skin="vs"] .wd-title,
+[data-skin="vs"] .wd-modal-title {
+  font-family: var(--font-uncial), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+[data-skin="vs"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--vs-linen);
+  text-shadow: 0 2px 0 #0a141b, 3px 3px 0 var(--vs-sail), 0 0 22px rgba(230, 215, 184, 0.18);
+}
+[data-skin="vs"] .wd-modal-title {
+  color: var(--vs-linen);
+  text-shadow: 2px 2px 0 var(--vs-sail);
+}
+/* Panneaux : coque de drakkar (bordé de bois) avec liseré de voile rayée en haut */
+[data-skin="vs"] .wd-panel {
+  position: relative;
+  border: 1px solid rgba(230, 215, 184, 0.22);
+  border-top: 0;
+  border-radius: 4px 4px 14px 14px;
+  background:
+    linear-gradient(180deg, transparent 0 4px, transparent 4px),
+    var(--vs-knot),
+    linear-gradient(180deg, rgba(29, 45, 56, 0.96), rgba(14, 24, 31, 0.97));
+  box-shadow: inset 0 4px 0 0 var(--vs-sail), inset 0 -3px 0 rgba(90, 61, 38, 0.8), 0 10px 24px rgba(0, 0, 0, 0.55);
+}
+[data-skin="vs"] .wd-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  border-radius: 4px 4px 0 0;
+  background: var(--vs-stripes);
+  pointer-events: none;
+}
+/* Cases : planches taillées à la hache (coins biseautés) */
+[data-skin="vs"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px);
+}
+[data-skin="vs"] .wd-th {
+  font-family: var(--font-uncial), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  color: var(--vs-linen);
+}
+/* Avatars : bouclier rond viking (bord métal, bois) */
+[data-skin="vs"] .wd-av {
+  border: 3px solid #8b97a0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--vs-wood), 0 0 0 4px rgba(168, 50, 42, 0.8), 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+[data-skin="vs"] .wd-hint,
+[data-skin="vs"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(230, 215, 184, 0.3);
+  background-image: var(--vs-knot);
+}
+/* Recherche : planche de bord avec voile rayée à gauche */
+[data-skin="vs"] .wd-srch {
+  border: 1px solid rgba(230, 215, 184, 0.3);
+  border-radius: 3px 3px 12px 12px;
+  background:
+    linear-gradient(90deg, transparent 0 5px, transparent 5px),
+    linear-gradient(180deg, #1f3240, #13202a);
+  box-shadow: inset 5px 0 0 var(--vs-sail), inset 0 -2px 0 var(--vs-wood);
+}
+[data-skin="vs"] .wd-srch input {
+  font-family: var(--font-baskerville), var(--font-display);
+}
+[data-skin="vs"] .wd-srch:focus-within {
+  border-color: var(--vs-linen);
+  box-shadow: inset 5px 0 0 var(--vs-sail), 0 6px 20px -8px rgba(168, 50, 42, 0.7);
+}
+[data-skin="vs"] .wd-srch input::placeholder {
+  color: #9aa7ad;
+  font-style: italic;
+}
+/* Déco : rune ᚠ sur bouclier rond rouge et lin */
+[data-skin="vs"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: conic-gradient(var(--vs-sail) 0 25%, var(--vs-linen) 0 50%, var(--vs-sail) 0 75%, var(--vs-linen) 0);
+  color: var(--vs-sea);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: 0 0 3px var(--vs-linen), 0 0 6px var(--vs-linen);
+  box-shadow: inset 0 0 0 3px #8b97a0, 0 0 0 2px var(--vs-wood);
+}
+[data-skin="vs"] .wd-sug-box {
+  border: 1px solid rgba(230, 215, 184, 0.28);
+  border-radius: 3px 3px 10px 10px;
+  background: var(--vs-knot), #13202a;
+}
+[data-skin="vs"] .wd-opt[aria-selected="true"] {
+  background: rgba(168, 50, 42, 0.28);
+}
+[data-skin="vs"] .wd-modal {
+  border: 1px solid rgba(230, 215, 184, 0.28);
+  border-radius: 4px 4px 16px 16px;
+  background:
+    var(--vs-knot),
+    radial-gradient(300px 160px at 92% 0%, rgba(168, 50, 42, 0.25), transparent 70%),
+    linear-gradient(180deg, #1d2f3b, #0e1820);
+  box-shadow: inset 0 5px 0 var(--vs-sail), 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+[data-skin="vs"] .wd-modal-icon {
+  border: 2px solid #8b97a0;
+  border-radius: 50%;
+  background: var(--vs-sail);
+  color: var(--vs-linen);
+}
+[data-skin="vs"] .wd-reveal {
+  border: 4px solid #8b97a0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--vs-wood), 0 0 0 8px var(--vs-sail), 0 0 30px rgba(230, 215, 184, 0.25);
+}
+[data-skin="vs"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-uncial), var(--font-display);
+}
+[data-skin="vs"] .wd-btn {
+  border: 1px solid var(--vs-linen);
+  border-radius: 3px 3px 10px 10px;
+  background: linear-gradient(180deg, #24394a, #172631);
+  color: var(--vs-linen);
+  font-family: var(--font-uncial), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  box-shadow: inset 0 3px 0 var(--vs-sail), 0 3px 0 var(--vs-wood);
+}
+[data-skin="vs"] .wd-btn:hover {
+  background: linear-gradient(180deg, #2c4557, #1b2c38);
+}
+[data-skin="vs"] .wd-btn-primary {
+  background: var(--vs-linen);
+  color: var(--vs-sea);
+  box-shadow: inset 0 3px 0 var(--vs-sail), 0 3px 0 var(--vs-wood);
+}
+[data-skin="vs"] .wd-btn-primary:hover {
+  background: #f3e7cc;
+}
+[data-skin="vs"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--vs-linen);
+  box-shadow: none;
+}
