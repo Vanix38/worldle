@@ -353,6 +353,7 @@ export function GridBoard({ universeId, fields, modes }: GridBoardProps) {
                   onSubmit={handleGuess}
                   guessedIds={usedIds}
                   noun={noun}
+                  allCharacters
                   className="w-full"
                 />
               </div>
