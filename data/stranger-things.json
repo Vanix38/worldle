@@ -1,0 +1,3526 @@
+{
+  "id": "stranger-things",
+  "name": "Stranger Things",
+  "category": "films-series",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme. « Aucun » pour les créatures de l'Upside Down."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Humain ou Créature (monstres de l'Upside Down)."
+    },
+    "powers": {
+      "header": "Pouvoirs",
+      "fonction": "Multivalue",
+      "description": "Pouvoirs psychiques (Télékinésie, Télépathie, Illusions…). « Aucun » sinon. Orange si au moins un pouvoir est commun. Sans spoiler : un pouvoir obtenu en cours de série n'apparaît qu'une fois l'épisode coché."
+    },
+    "residence": {
+      "header": "Lieu",
+      "fonction": "Classique",
+      "description": "Lieu de vie principal : Hawkins, Indiana (hors Hawkins), Californie, Russie, Upside Down…"
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Famille, groupe ou organisation (La Bande, Laboratoire de Hawkins, Hellfire Club, Soviétiques…). « Aucune » sinon. Orange si au moins une entrée est commune."
+    },
+    "seasons": {
+      "header": "Saisons",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de saisons (sur 5) où le personnage apparaît à l'écran, flashbacks compris. La flèche indique s'il en faut plus ou moins."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu à la fin de la saison 5. Sans spoiler : un perso mort après sa 1ʳᵉ apparition reste Vivant tant que l'épisode de sa mort n'est pas coché."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "Saison 1": [
+          "Saison 1, épisode 1",
+          "Saison 1, épisode 2",
+          "Saison 1, épisode 3",
+          "Saison 1, épisode 4",
+          "Saison 1, épisode 5",
+          "Saison 1, épisode 6",
+          "Saison 1, épisode 7",
+          "Saison 1, épisode 8"
+        ],
+        "Saison 2": [
+          "Saison 2, épisode 1",
+          "Saison 2, épisode 2",
+          "Saison 2, épisode 3",
+          "Saison 2, épisode 4",
+          "Saison 2, épisode 5",
+          "Saison 2, épisode 6",
+          "Saison 2, épisode 7",
+          "Saison 2, épisode 8",
+          "Saison 2, épisode 9"
+        ],
+        "Saison 3": [
+          "Saison 3, épisode 1",
+          "Saison 3, épisode 2",
+          "Saison 3, épisode 3",
+          "Saison 3, épisode 4",
+          "Saison 3, épisode 5",
+          "Saison 3, épisode 6",
+          "Saison 3, épisode 7",
+          "Saison 3, épisode 8"
+        ],
+        "Saison 4": [
+          "Saison 4, épisode 1",
+          "Saison 4, épisode 2",
+          "Saison 4, épisode 3",
+          "Saison 4, épisode 4",
+          "Saison 4, épisode 5",
+          "Saison 4, épisode 6",
+          "Saison 4, épisode 7",
+          "Saison 4, épisode 8",
+          "Saison 4, épisode 9"
+        ],
+        "Saison 5": [
+          "Saison 5, épisode 1",
+          "Saison 5, épisode 2",
+          "Saison 5, épisode 3",
+          "Saison 5, épisode 4",
+          "Saison 5, épisode 5",
+          "Saison 5, épisode 6",
+          "Saison 5, épisode 7",
+          "Saison 5, épisode 8"
+        ]
+      },
+      "description": "Épisode de la 1ʳᵉ apparition à l'écran (flashbacks compris). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms VO, surnoms et numéros de cobaye, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Occupation",
+        "icon": "FaBriefcase"
+      },
+      "description": "Occupation(s) du personnage dans la série."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Lien",
+        "icon": "FaLink"
+      },
+      "description": "Lien avec un autre personnage de la série."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "species": 1.0,
+    "powers": 1.0,
+    "residence": 1.0,
+    "affiliation": 1.0,
+    "seasons": 1.0,
+    "status": 1.0,
+    "firstAppearance": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.304,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "eleven",
+      "name": "Onze",
+      "aliases": [
+        "Eleven",
+        "El",
+        "Jane Hopper",
+        "Jane Ives",
+        "011"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Télékinésie",
+        "Télépathie"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "La Bande",
+        "Laboratoire de Hawkins",
+        "Famille Hopper"
+      ],
+      "seasons": 5,
+      "status": "Inconnu",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Saison 5, épisode 8"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Cobaye du laboratoire, Élève",
+      "hint2": "Fille biologique d'une ancienne cobaye, adoptée par le chef de la police"
+    },
+    {
+      "id": "mike",
+      "name": "Mike Wheeler",
+      "aliases": [
+        "Michael Wheeler",
+        "Paladin"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "La Bande",
+        "Famille Wheeler",
+        "Hellfire Club"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève, Maître du jeu",
+      "hint2": "Petit ami de la fille aux pouvoirs, meneur de la bande"
+    },
+    {
+      "id": "will",
+      "name": "Will Byers",
+      "aliases": [
+        "William Byers",
+        "Will le Sage",
+        "Le Zombie"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Télékinésie"
+      ],
+      "powersTimeline": [
+        {
+          "value": [
+            "Aucun"
+          ]
+        },
+        {
+          "value": [
+            "Télékinésie"
+          ],
+          "from": "Saison 5, épisode 4"
+        }
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "La Bande",
+        "Famille Byers"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève, Dessinateur",
+      "hint2": "Disparu dans l'Upside Down, cadet de sa famille"
+    },
+    {
+      "id": "dustin",
+      "name": "Dustin Henderson",
+      "aliases": [
+        "Dusty-bun"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "La Bande",
+        "Scoops Troop",
+        "Hellfire Club"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève, Inventeur",
+      "hint2": "A adopté une étrange créature de l'Upside Down"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas Sinclair",
+      "aliases": [
+        "Stalker"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "La Bande",
+        "Famille Sinclair",
+        "Hellfire Club"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève, Joueur de basket",
+      "hint2": "Grand frère d'une petite sœur insolente"
+    },
+    {
+      "id": "joyce",
+      "name": "Joyce Byers",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Byers",
+        "Melvald's"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Vendeuse au Melvald's",
+      "hint2": "Mère prête à tout pour retrouver son fils disparu"
+    },
+    {
+      "id": "hopper",
+      "name": "Jim Hopper",
+      "aliases": [
+        "Hop",
+        "Chef Hopper",
+        "James Hopper",
+        "L'Américain"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Police de Hawkins",
+        "Famille Hopper",
+        "Prison de Kamtchatka"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Chef de la police, Prisonnier",
+      "hint2": "Père adoptif de la fille aux pouvoirs"
+    },
+    {
+      "id": "nancy",
+      "name": "Nancy Wheeler",
+      "aliases": [
+        "Nance"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Wheeler",
+        "Hawkins Post"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Lycéenne, Journaliste",
+      "hint2": "Grande sœur d'un membre de la bande, tireuse d'élite"
+    },
+    {
+      "id": "jonathan",
+      "name": "Jonathan Byers",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Byers",
+        "Hawkins Post"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Lycéen, Photographe",
+      "hint2": "Grand frère d'un garçon disparu"
+    },
+    {
+      "id": "steve",
+      "name": "Steve Harrington",
+      "aliases": [
+        "Le roi Steve",
+        "Steve la Coiffe"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Scoops Troop",
+        "Lycée de Hawkins"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Lycéen, Vendeur de glaces, Employé de vidéoclub",
+      "hint2": "Ex-petit ami populaire devenu baby-sitter de la bande"
+    },
+    {
+      "id": "max",
+      "name": "Max Mayfield",
+      "aliases": [
+        "Maxine Mayfield",
+        "Mad Max"
+      ],
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "La Bande"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève, Skateuse",
+      "hint2": "Demi-sœur d'un lycéen violent"
+    },
+    {
+      "id": "robin",
+      "name": "Robin Buckley",
+      "aliases": [
+        "Rob",
+        "Rockin' Robin"
+      ],
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Scoops Troop"
+      ],
+      "seasons": 3,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Lycéenne, Vendeuse de glaces, Employée de vidéoclub",
+      "hint2": "Collègue et meilleure amie de l'ancien roi du lycée"
+    },
+    {
+      "id": "eddie",
+      "name": "Eddie Munson",
+      "aliases": [
+        "Eddie le Banni",
+        "Le Monstre"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Hellfire Club"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 9"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Lycéen, Maître du jeu, Guitariste",
+      "hint2": "Chef d'un club de jeu de rôle accusé de meurtre"
+    },
+    {
+      "id": "vecna",
+      "name": "Vecna",
+      "aliases": [
+        "Henry Creel",
+        "One",
+        "001",
+        "Mr. Whatsit"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Télékinésie",
+        "Télépathie"
+      ],
+      "residence": "Upside Down",
+      "affiliation": [
+        "Upside Down",
+        "Laboratoire de Hawkins",
+        "Famille Creel"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 8"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Cobaye du laboratoire, Aide-soignant",
+      "hint2": "Tout premier cobaye du laboratoire"
+    },
+    {
+      "id": "demogorgon",
+      "name": "Le Démogorgon",
+      "aliases": [
+        "Demogorgon"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Aucun",
+      "species": "Créature",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Upside Down",
+      "affiliation": [
+        "Upside Down"
+      ],
+      "seasons": 3,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 8"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Prédateur",
+      "hint2": "Nommé d'après un monstre de jeu de rôle par la bande"
+    },
+    {
+      "id": "billy",
+      "name": "Billy Hargrove",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Les Flagellés",
+        "Famille Hargrove"
+      ],
+      "seasons": 3,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 8"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Lycéen, Maître-nageur",
+      "hint2": "Demi-frère violent d'une skateuse"
+    },
+    {
+      "id": "erica",
+      "name": "Erica Sinclair",
+      "firstAppearance": "Saison 2, épisode 2",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Sinclair",
+        "Scoops Troop",
+        "Hellfire Club"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Élève",
+      "hint2": "Petite sœur insolente d'un membre de la bande"
+    },
+    {
+      "id": "mindflayer",
+      "name": "Le Flagelleur mental",
+      "aliases": [
+        "Mind Flayer",
+        "L'ombre",
+        "Le Monstre de l'ombre"
+      ],
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Aucun",
+      "species": "Créature",
+      "powers": [
+        "Contrôle mental"
+      ],
+      "residence": "Upside Down",
+      "affiliation": [
+        "Upside Down"
+      ],
+      "seasons": 4,
+      "status": "Inconnu",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Saison 5, épisode 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Entité",
+      "hint2": "Possède un garçon revenu de l'Upside Down"
+    },
+    {
+      "id": "brenner",
+      "name": "Martin Brenner",
+      "aliases": [
+        "Papa",
+        "Dr Brenner"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins",
+        "Gouvernement américain"
+      ],
+      "seasons": 3,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Scientifique, Directeur du laboratoire",
+      "hint2": "Figure paternelle des enfants cobayes"
+    },
+    {
+      "id": "owens",
+      "name": "Sam Owens",
+      "aliases": [
+        "Dr Owens"
+      ],
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Nevada",
+      "affiliation": [
+        "Laboratoire de Hawkins",
+        "Gouvernement américain"
+      ],
+      "seasons": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Directeur du laboratoire, Scientifique",
+      "hint2": "Allié de la fille aux pouvoirs après le départ de son « papa »"
+    },
+    {
+      "id": "bob",
+      "name": "Bob Newby",
+      "aliases": [
+        "Bob le Super-héros"
+      ],
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "RadioShack"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Gérant de RadioShack",
+      "hint2": "Petit ami d'une mère de famille"
+    },
+    {
+      "id": "murray",
+      "name": "Murray Bauman",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Journaliste, Détective privé, Conspirationniste",
+      "hint2": "Allié paranoïaque qui parle russe"
+    },
+    {
+      "id": "kali",
+      "name": "Kali",
+      "aliases": [
+        "Huit",
+        "Eight",
+        "008",
+        "Kali Prasad"
+      ],
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Illusions"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Gang de Kali",
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 4,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 8"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Cobaye du laboratoire, Criminelle",
+      "hint2": "Sœur de laboratoire de la fille aux pouvoirs"
+    },
+    {
+      "id": "alexei",
+      "name": "Alexei",
+      "aliases": [
+        "Smirnoff"
+      ],
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 7"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Scientifique",
+      "hint2": "Scientifique russe fan de Slurpee à la cerise"
+    },
+    {
+      "id": "barb",
+      "name": "Barbara Holland",
+      "aliases": [
+        "Barb"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Holland",
+        "Lycée de Hawkins"
+      ],
+      "seasons": 5,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 3"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Lycéenne",
+      "hint2": "Meilleure amie d'une lycéenne, oubliée près d'une piscine"
+    },
+    {
+      "id": "argyle",
+      "name": "Argyle",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Californie",
+      "affiliation": [
+        "Surfer Boy Pizza",
+        "Lycée de Lenora Hills"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Livreur de pizzas, Lycéen",
+      "hint2": "Meilleur ami d'un grand frère en Californie"
+    },
+    {
+      "id": "karen",
+      "name": "Karen Wheeler",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Wheeler"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mère au foyer",
+      "hint2": "Mère de trois enfants"
+    },
+    {
+      "id": "dart",
+      "name": "D'Artagnan",
+      "aliases": [
+        "Dart"
+      ],
+      "firstAppearance": "Saison 1, épisode 8",
+      "gender": "Aucun",
+      "species": "Créature",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Upside Down"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 2, épisode 9"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Animal de compagnie",
+      "hint2": "Bébé démogorgon adopté par un collégien"
+    },
+    {
+      "id": "dmitri",
+      "name": "Dmitri Antonov",
+      "aliases": [
+        "Enzo"
+      ],
+      "firstAppearance": "Saison 4, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Prison de Kamtchatka",
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Gardien de prison",
+      "hint2": "Gardien russe qui aide un prisonnier américain"
+    },
+    {
+      "id": "yuri",
+      "name": "Yuri Ismaylov",
+      "aliases": [
+        "Le contrebandier de beurre de cacahuète"
+      ],
+      "firstAppearance": "Saison 4, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Alaska",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "hint1": "Contrebandier, Pilote",
+      "hint2": "Pilote fan de beurre de cacahuète"
+    },
+    {
+      "id": "chrissy",
+      "name": "Chrissy Cunningham",
+      "aliases": [
+        "Chris"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins",
+        "Famille Cunningham"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 1"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Lycéenne, Pom-pom girl",
+      "hint2": "Première victime de la malédiction d'un nouveau monstre"
+    },
+    {
+      "id": "jason",
+      "name": "Jason Carver",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 9"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Lycéen, Capitaine de basket",
+      "hint2": "Petit ami endeuillé d'une pom-pom girl"
+    },
+    {
+      "id": "holly",
+      "name": "Holly Wheeler",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Wheeler",
+        "École primaire de Hawkins"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Élève",
+      "hint2": "Petite sœur de deux Wheeler"
+    },
+    {
+      "id": "ted",
+      "name": "Ted Wheeler",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Wheeler"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Père de famille",
+      "hint2": "Père de trois enfants, souvent endormi"
+    },
+    {
+      "id": "kay",
+      "name": "Dr Kay",
+      "aliases": [
+        "Kay",
+        "La Main noire",
+        "Vampire"
+      ],
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Armée américaine",
+        "Gouvernement américain"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Scientifique, Générale",
+      "hint2": "Successeure du « papa » à la tête des recherches"
+    },
+    {
+      "id": "sullivan",
+      "name": "Jack Sullivan",
+      "aliases": [
+        "Lieutenant-colonel Sullivan"
+      ],
+      "firstAppearance": "Saison 4, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Armée américaine"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Lieutenant-colonel",
+      "hint2": "Militaire qui traque la fille aux pouvoirs"
+    },
+    {
+      "id": "derek",
+      "name": "Derek Turnbow",
+      "aliases": [
+        "Dipshit Derek",
+        "Delightful Derek"
+      ],
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Turnbow",
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "vickie",
+      "name": "Vickie Dunne",
+      "aliases": [
+        "Vic"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins",
+        "Hôpital de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Lycéenne, Infirmière",
+      "hint2": "Coup de cœur d'une employée de vidéoclub"
+    },
+    {
+      "id": "claudia",
+      "name": "Claudia Henderson",
+      "firstAppearance": "Saison 1, épisode 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Henderson"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mère au foyer",
+      "hint2": "Mère d'un collégien, maîtresse d'un chat"
+    },
+    {
+      "id": "callahan",
+      "name": "Phil Callahan",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Police de Hawkins"
+      ],
+      "seasons": 4,
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "hint1": "Policier",
+      "hint2": "Adjoint du chef de la police"
+    },
+    {
+      "id": "powell",
+      "name": "Calvin Powell",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Police de Hawkins"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Policier, Chef de la police",
+      "hint2": "Adjoint puis successeur du chef de la police"
+    },
+    {
+      "id": "clarke",
+      "name": "Scott Clarke",
+      "aliases": [
+        "M. Clarke"
+      ],
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Collège de Hawkins"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Professeur de sciences",
+      "hint2": "Professeur préféré de la bande"
+    },
+    {
+      "id": "terry",
+      "name": "Terry Ives",
+      "firstAppearance": "Saison 1, épisode 6",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Famille Ives",
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ancienne cobaye",
+      "hint2": "Mère biologique de la fille aux pouvoirs"
+    },
+    {
+      "id": "grigori",
+      "name": "Grigori",
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 8"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Tueur à gages",
+      "hint2": "Tueur russe qui ressemble à Terminator"
+    },
+    {
+      "id": "lonnie",
+      "name": "Lonnie Byers",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Famille Byers"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "hint1": "Aucune",
+      "hint2": "Père absent de deux garçons"
+    },
+    {
+      "id": "connie",
+      "name": "Connie Frazier",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins",
+        "Gouvernement américain"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 8"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Agent spécial",
+      "hint2": "Agente du laboratoire qui piège un restaurateur"
+    },
+    {
+      "id": "benny",
+      "name": "Benny Hammond",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 1"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Restaurateur",
+      "hint2": "Premier adulte à aider la fille au crâne rasé"
+    },
+    {
+      "id": "heather",
+      "name": "Heather Holloway",
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Les Flagellés",
+        "Famille Holloway"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 6"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Maître-nageuse, Lycéenne",
+      "hint2": "Collègue de piscine d'un maître-nageur possédé"
+    },
+    {
+      "id": "patrick",
+      "name": "Patrick McKinney",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 5"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Lycéen, Joueur de basket",
+      "hint2": "Coéquipier du capitaine de basket"
+    },
+    {
+      "id": "andy",
+      "name": "Andy Harper",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéen, Joueur de basket",
+      "hint2": "Coéquipier du capitaine de basket"
+    },
+    {
+      "id": "chance",
+      "name": "Chance",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéen, Joueur de basket",
+      "hint2": "Coéquipier du capitaine de basket"
+    },
+    {
+      "id": "gareth",
+      "name": "Gareth",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Hellfire Club"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéen, Batteur",
+      "hint2": "Batteur du groupe d'un chef de club de jeu de rôle"
+    },
+    {
+      "id": "jeff",
+      "name": "Jeff",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Hellfire Club"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéen, Guitariste",
+      "hint2": "Guitariste du groupe d'un chef de club de jeu de rôle"
+    },
+    {
+      "id": "fred",
+      "name": "Fred Benson",
+      "aliases": [
+        "Freddie"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 2"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Lycéen, Journaliste",
+      "hint2": "Collègue de journal d'une lycéenne enquêtrice"
+    },
+    {
+      "id": "melnikov",
+      "name": "Melnikov",
+      "aliases": [
+        "Le Directeur"
+      ],
+      "firstAppearance": "Saison 4, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Prison de Kamtchatka",
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 9"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Directeur de prison",
+      "hint2": "Directeur d'une prison soviétique"
+    },
+    {
+      "id": "oleg",
+      "name": "Oleg",
+      "firstAppearance": "Saison 4, épisode 5",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Prison de Kamtchatka"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 7"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Prisonnier",
+      "hint2": "Codétenu d'un Américain en Russie"
+    },
+    {
+      "id": "ivan",
+      "name": "Ivan",
+      "firstAppearance": "Saison 4, épisode 5",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Prison de Kamtchatka",
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 8"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Gardien de prison",
+      "hint2": "Gardien russe d'une prison soviétique"
+    },
+    {
+      "id": "russiandemo",
+      "name": "Le Démogorgon russe",
+      "aliases": [
+        "Russian Demogorgon"
+      ],
+      "firstAppearance": "Saison 3, épisode 8",
+      "gender": "Aucun",
+      "species": "Créature",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Upside Down",
+        "Soviétiques"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 9"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Prédateur",
+      "hint2": "Monstre gardé en captivité par les Soviétiques"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Creel",
+      "firstAppearance": "Saison 4, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Famille Creel",
+        "Asile de Pennhurst"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ancien soldat, Interné",
+      "hint2": "Père accusé du massacre de sa famille"
+    },
+    {
+      "id": "virginia",
+      "name": "Virginia Creel",
+      "firstAppearance": "Saison 4, épisode 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Creel"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Mère au foyer",
+      "hint2": "Mère du tout premier cobaye"
+    },
+    {
+      "id": "alice",
+      "name": "Alice Creel",
+      "firstAppearance": "Saison 4, épisode 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Creel"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Enfant",
+      "hint2": "Petite sœur du tout premier cobaye"
+    },
+    {
+      "id": "susan",
+      "name": "Susan Hargrove",
+      "firstAppearance": "Saison 2, épisode 8",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Hargrove"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Guichetière de banque",
+      "hint2": "Mère d'une skateuse"
+    },
+    {
+      "id": "neil",
+      "name": "Neil Hargrove",
+      "firstAppearance": "Saison 2, épisode 8",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Hargrove"
+      ],
+      "seasons": 2,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Agent de sécurité",
+      "hint2": "Père violent d'un maître-nageur"
+    },
+    {
+      "id": "keith",
+      "name": "Keith",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Family Video"
+      ],
+      "seasons": 2,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Employé de vidéoclub, Employé de salle d'arcade",
+      "hint2": "Vendeur de jeux vidéo qui adore les Cheetos"
+    },
+    {
+      "id": "tommy",
+      "name": "Tommy H.",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéen",
+      "hint2": "Ex-meilleur ami du roi du lycée"
+    },
+    {
+      "id": "carol",
+      "name": "Carol Perkins",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéenne",
+      "hint2": "Petite amie d'un lycéen moqueur"
+    },
+    {
+      "id": "florence",
+      "name": "Florence",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Police de Hawkins"
+      ],
+      "seasons": 3,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Secrétaire",
+      "hint2": "Secrétaire du commissariat"
+    },
+    {
+      "id": "sara",
+      "name": "Sara Hopper",
+      "firstAppearance": "Saison 1, épisode 8",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Hopper"
+      ],
+      "seasons": 3,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Enfant",
+      "hint2": "Fille disparue du chef de la police"
+    },
+    {
+      "id": "becky",
+      "name": "Becky Ives",
+      "firstAppearance": "Saison 1, épisode 6",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Famille Ives"
+      ],
+      "seasons": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Aucune",
+      "hint2": "Tante biologique de la fille aux pouvoirs"
+    },
+    {
+      "id": "ray",
+      "name": "Ray Carroll",
+      "firstAppearance": "Saison 2, épisode 5",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 3,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Aide-soignant",
+      "hint2": "Ancien employé du laboratoire traqué par d'anciennes cobayes"
+    },
+    {
+      "id": "axel",
+      "name": "Axel",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Gang de Kali"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Criminel",
+      "hint2": "Membre du gang d'une cobaye"
+    },
+    {
+      "id": "wayne",
+      "name": "Wayne Munson",
+      "aliases": [
+        "Oncle Wayne"
+      ],
+      "firstAppearance": "Saison 4, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ouvrier",
+      "hint2": "Oncle d'un chef de club de jeu de rôle"
+    },
+    {
+      "id": "larry",
+      "name": "Larry Kline",
+      "firstAppearance": "Saison 3, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Mairie de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maire",
+      "hint2": "Maire corrompu de Hawkins"
+    },
+    {
+      "id": "tom",
+      "name": "Tom Holloway",
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Les Flagellés",
+        "Famille Holloway",
+        "Hawkins Post"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Patron de journal",
+      "hint2": "Patron d'un journal local, père d'une maître-nageuse"
+    },
+    {
+      "id": "bruce",
+      "name": "Bruce Lowe",
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Les Flagellés",
+        "Hawkins Post"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Journaliste",
+      "hint2": "Journaliste macho d'un journal local"
+    },
+    {
+      "id": "doris_driscoll",
+      "name": "Doris Driscoll",
+      "aliases": [
+        "Mme Driscoll"
+      ],
+      "firstAppearance": "Saison 3, épisode 2",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Les Flagellés"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Retraitée",
+      "hint2": "Vieille dame qui se plaint de rats affamés"
+    },
+    {
+      "id": "zharkov",
+      "name": "Dr Zharkov",
+      "firstAppearance": "Saison 3, épisode 6",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 6"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Médecin, Tortionnaire",
+      "hint2": "Médecin russe qui menace de torturer des adolescents"
+    },
+    {
+      "id": "ozerov",
+      "name": "Ozerov",
+      "firstAppearance": "Saison 3, épisode 6",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Colonel",
+      "hint2": "Officier russe de la base secrète"
+    },
+    {
+      "id": "harmon",
+      "name": "Harmon",
+      "firstAppearance": "Saison 4, épisode 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Californie",
+      "affiliation": [
+        "Gouvernement américain"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 4, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Agent",
+      "hint2": "Agent chargé de protéger une famille en Californie"
+    },
+    {
+      "id": "wallace",
+      "name": "Wallace",
+      "firstAppearance": "Saison 4, épisode 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Californie",
+      "affiliation": [
+        "Gouvernement américain"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Agent",
+      "hint2": "Agent chargé de protéger une famille en Californie"
+    },
+    {
+      "id": "stinson",
+      "name": "Ellen Stinson",
+      "firstAppearance": "Saison 4, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Nevada",
+      "affiliation": [
+        "Gouvernement américain"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Agent",
+      "hint2": "Agente au service d'un ancien directeur du laboratoire"
+    },
+    {
+      "id": "akers",
+      "name": "Robert Akers",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Armée américaine"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 8"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Lieutenant",
+      "hint2": "Militaire de la quarantaine de Hawkins"
+    },
+    {
+      "id": "ramirez",
+      "name": "Luis Ramirez",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Armée américaine"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 4"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Sergent",
+      "hint2": "Militaire de la quarantaine de Hawkins"
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Californie",
+      "affiliation": [
+        "Lycée de Lenora Hills"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéenne",
+      "hint2": "Harceleuse d'une nouvelle élève en Californie"
+    },
+    {
+      "id": "jake",
+      "name": "Jake",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Californie",
+      "affiliation": [
+        "Lycée de Lenora Hills"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Lycéen",
+      "hint2": "Petit ami d'une harceleuse"
+    },
+    {
+      "id": "suzie",
+      "name": "Suzie Bingham",
+      "aliases": [
+        "Suzie-Poo",
+        "Suzie Bingham"
+      ],
+      "firstAppearance": "Saison 3, épisode 8",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Utah",
+      "affiliation": [
+        "Famille Bingham"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lycéenne, Hackeuse",
+      "hint2": "Petite amie éloignée d'un collégien"
+    },
+    {
+      "id": "eden",
+      "name": "Eden Bingham",
+      "firstAppearance": "Saison 4, épisode 6",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Utah",
+      "affiliation": [
+        "Famille Bingham"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Grande sœur d'une hackeuse"
+    },
+    {
+      "id": "mrbingham",
+      "name": "M. Bingham",
+      "firstAppearance": "Saison 4, épisode 6",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Utah",
+      "affiliation": [
+        "Famille Bingham"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Religieux",
+      "hint2": "Père d'une famille très nombreuse"
+    },
+    {
+      "id": "two",
+      "name": "Deux",
+      "aliases": [
+        "Two",
+        "002"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Pouvoirs psychiques"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Cobaye du laboratoire",
+      "hint2": "Cobaye qui méprise la fille aux pouvoirs"
+    },
+    {
+      "id": "three",
+      "name": "Trois",
+      "aliases": [
+        "Three",
+        "003"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Pouvoirs psychiques"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Cobaye du laboratoire",
+      "hint2": "Cobaye du laboratoire"
+    },
+    {
+      "id": "four",
+      "name": "Quatre",
+      "aliases": [
+        "Four",
+        "004"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Pouvoirs psychiques"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Cobaye du laboratoire",
+      "hint2": "Cobaye du laboratoire"
+    },
+    {
+      "id": "five",
+      "name": "Cinq",
+      "aliases": [
+        "Five",
+        "005"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Pouvoirs psychiques"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Cobaye du laboratoire",
+      "hint2": "Cobaye du laboratoire"
+    },
+    {
+      "id": "six",
+      "name": "Six",
+      "aliases": [
+        "006"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Pouvoirs psychiques"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Cobaye du laboratoire",
+      "hint2": "Cobaye du laboratoire"
+    },
+    {
+      "id": "ten",
+      "name": "Dix",
+      "aliases": [
+        "Ten",
+        "010"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Pouvoirs psychiques"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Cobaye du laboratoire",
+      "hint2": "Cobaye du laboratoire"
+    },
+    {
+      "id": "ellis",
+      "name": "Dr Ellis",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Scientifique",
+      "hint2": "Chercheuse tuée lors du massacre du laboratoire"
+    },
+    {
+      "id": "shepard",
+      "name": "Shepard",
+      "firstAppearance": "Saison 1, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 1, épisode 4"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Scientifique",
+      "hint2": "Scientifique envoyé explorer l'Upside Down"
+    },
+    {
+      "id": "donald",
+      "name": "Donald Melvald",
+      "firstAppearance": "Saison 1, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Melvald's"
+      ],
+      "seasons": 2,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Commerçant",
+      "hint2": "Patron d'une mère de famille"
+    },
+    {
+      "id": "coleman",
+      "name": "Russell Coleman",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Collège de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Principal du collège",
+      "hint2": "Principal du collège de la bande"
+    },
+    {
+      "id": "troy",
+      "name": "Troy Walsh",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Collège de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Élève",
+      "hint2": "Harceleur de la bande au collège"
+    },
+    {
+      "id": "dante",
+      "name": "James Dante",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Collège de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Complice d'un harceleur de collège"
+    },
+    {
+      "id": "mrswalsh",
+      "name": "Mme Walsh",
+      "firstAppearance": "Saison 1, épisode 7",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Mère d'un harceleur"
+    },
+    {
+      "id": "jennifer",
+      "name": "Jennifer Hayes",
+      "firstAppearance": "Saison 1, épisode 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Collège de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe en pleurs à des funérailles"
+    },
+    {
+      "id": "holland_m",
+      "name": "Marsha Holland",
+      "firstAppearance": "Saison 1, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Holland"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Mère d'une lycéenne disparue"
+    },
+    {
+      "id": "holland_p",
+      "name": "M. Holland",
+      "firstAppearance": "Saison 1, épisode 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Holland"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Père d'une lycéenne disparue"
+    },
+    {
+      "id": "diane",
+      "name": "Diane",
+      "firstAppearance": "Saison 1, épisode 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "New York",
+      "affiliation": [
+        "Famille Hopper"
+      ],
+      "seasons": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Ex-femme du chef de la police"
+    },
+    {
+      "id": "charles",
+      "name": "Charles Sinclair",
+      "firstAppearance": "Saison 1, épisode 5",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Sinclair"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Père de famille",
+      "hint2": "Père d'un membre de la bande"
+    },
+    {
+      "id": "sue",
+      "name": "Sue Sinclair",
+      "firstAppearance": "Saison 1, épisode 5",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Sinclair"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mère de famille",
+      "hint2": "Mère d'un membre de la bande"
+    },
+    {
+      "id": "marissa",
+      "name": "Marissa",
+      "firstAppearance": "Saison 1, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 4,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Bibliothécaire",
+      "hint2": "Ex-petite amie du chef de la police"
+    },
+    {
+      "id": "obannon",
+      "name": "David O'Bannon",
+      "firstAppearance": "Saison 1, épisode 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Laboratoire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Policier d'État",
+      "hint2": "Faux policier qui fait disparaître un corps"
+    },
+    {
+      "id": "nicole",
+      "name": "Nicole",
+      "firstAppearance": "Saison 1, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Lycéenne",
+      "hint2": "Amie d'un lycéen moqueur"
+    },
+    {
+      "id": "tina",
+      "name": "Tina",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Lycéenne",
+      "hint2": "Organisatrice d'une fête d'Halloween"
+    },
+    {
+      "id": "cynthia",
+      "name": "Cynthia",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Petite amie d'un père absent"
+    },
+    {
+      "id": "earl",
+      "name": "Earl",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Client du Melvald's"
+    },
+    {
+      "id": "gary",
+      "name": "Gary",
+      "firstAppearance": "Saison 1, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Médecin légiste",
+      "hint2": "Légiste qui pratique une fausse autopsie"
+    },
+    {
+      "id": "brenda",
+      "name": "Brenda Wood",
+      "firstAppearance": "Saison 1, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Présentatrice",
+      "hint2": "Présentatrice du journal télévisé"
+    },
+    {
+      "id": "merrill",
+      "name": "Merrill Wright",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Fermier",
+      "hint2": "Fermier dont les citrouilles pourrissent"
+    },
+    {
+      "id": "dottie",
+      "name": "Dottie",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Gang de Kali"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Criminelle",
+      "hint2": "Membre du gang d'une cobaye"
+    },
+    {
+      "id": "funshine",
+      "name": "Funshine",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Gang de Kali"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Criminel",
+      "hint2": "Membre du gang d'une cobaye"
+    },
+    {
+      "id": "mick",
+      "name": "Mick",
+      "firstAppearance": "Saison 2, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Illinois",
+      "affiliation": [
+        "Gang de Kali"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 5, épisode 5"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Criminelle",
+      "hint2": "Membre du gang d'une cobaye"
+    },
+    {
+      "id": "stacey",
+      "name": "Stacey Albright",
+      "firstAppearance": "Saison 2, épisode 9",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Collège de Hawkins"
+      ],
+      "seasons": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Collégienne humiliée par la fille aux pouvoirs"
+    },
+    {
+      "id": "doris",
+      "name": "Doris",
+      "firstAppearance": "Saison 3, épisode 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Hôpital de Hawkins"
+      ],
+      "seasons": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Réceptionniste",
+      "hint2": "Réceptionniste de l'hôpital"
+    },
+    {
+      "id": "janet",
+      "name": "Janet Holloway",
+      "aliases": [
+        "Mme Holloway"
+      ],
+      "firstAppearance": "Saison 3, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Les Flagellés",
+        "Famille Holloway"
+      ],
+      "seasons": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Saison 3, épisode 6"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Mère au foyer",
+      "hint2": "Mère d'une maître-nageuse"
+    },
+    {
+      "id": "winnie",
+      "name": "Winnie Kline",
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Aucune"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Femme du maire"
+    },
+    {
+      "id": "stepanov",
+      "name": "Stepanov",
+      "aliases": [
+        "Camarade général"
+      ],
+      "firstAppearance": "Saison 3, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Russie",
+      "affiliation": [
+        "Soviétiques"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Général du KGB",
+      "hint2": "Général russe qui veut ouvrir une porte"
+    },
+    {
+      "id": "laura",
+      "name": "Laura Cunningham",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Cunningham"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Mère d'une pom-pom girl"
+    },
+    {
+      "id": "phillip",
+      "name": "Phillip Cunningham",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Cunningham"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Père d'une pom-pom girl"
+    },
+    {
+      "id": "daniels",
+      "name": "Glenn Daniels",
+      "firstAppearance": "Saison 4, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Police de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Policier",
+      "hint2": "Policier de Hawkins"
+    },
+    {
+      "id": "kelley",
+      "name": "Marsha Kelley",
+      "aliases": [
+        "Mme Kelley"
+      ],
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Conseillère d'orientation",
+      "hint2": "Conseillère d'orientation du lycée"
+    },
+    {
+      "id": "hatch",
+      "name": "Anthony Hatch",
+      "firstAppearance": "Saison 4, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Indiana (hors Hawkins)",
+      "affiliation": [
+        "Asile de Pennhurst"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Directeur d'asile",
+      "hint2": "Directeur d'un asile psychiatrique"
+    },
+    {
+      "id": "tammy",
+      "name": "Tammy Thompson",
+      "firstAppearance": "Saison 4, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chanteuse, Lycéenne",
+      "hint2": "Ancien béguin d'une employée de vidéoclub"
+    },
+    {
+      "id": "cathy",
+      "name": "Cathy Owens",
+      "firstAppearance": "Saison 4, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Nevada",
+      "affiliation": [
+        "Famille Owens"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Femme d'un ancien directeur du laboratoire"
+    },
+    {
+      "id": "danny",
+      "name": "Danny Harrington",
+      "firstAppearance": "Saison 5, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Lycéen",
+      "hint2": "Père d'un ancien roi du lycée, vu en 1959"
+    },
+    {
+      "id": "missharris",
+      "name": "Miss Harris",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Institutrice",
+      "hint2": "Institutrice de la petite Wheeler"
+    },
+    {
+      "id": "higgins",
+      "name": "Jeremy Higgins",
+      "firstAppearance": "Saison 5, épisode 8",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Lycée de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Proviseur",
+      "hint2": "Proviseur lors de la remise des diplômes"
+    },
+    {
+      "id": "tina_t",
+      "name": "Tina Turnbow",
+      "firstAppearance": "Saison 5, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Turnbow"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Grande sœur d'un écolier insupportable"
+    },
+    {
+      "id": "ken",
+      "name": "Ken Turnbow",
+      "firstAppearance": "Saison 5, épisode 3",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Turnbow"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Agent immobilier",
+      "hint2": "Père d'un écolier insupportable"
+    },
+    {
+      "id": "mrsturnbow",
+      "name": "Mme Turnbow",
+      "firstAppearance": "Saison 5, épisode 3",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "Famille Turnbow"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Mère d'un écolier insupportable"
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Meilleure amie de la petite Wheeler"
+    },
+    {
+      "id": "debbie",
+      "name": "Debbie Miller",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Meilleure amie de la petite Wheeler"
+    },
+    {
+      "id": "roger",
+      "name": "Roger Ames",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua Gunn",
+      "aliases": [
+        "Josh"
+      ],
+      "firstAppearance": "Saison 5, épisode 4",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "benji",
+      "name": "Benji Barker",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "thomas",
+      "name": "Thomas Hall",
+      "firstAppearance": "Saison 5, épisode 2",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "ashley",
+      "name": "Ashley Klein",
+      "firstAppearance": "Saison 5, épisode 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "rebecca",
+      "name": "Rebecca",
+      "firstAppearance": "Saison 5, épisode 4",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "glenn",
+      "name": "Glenn Stickler",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Homme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "valerie",
+      "name": "Valerie",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    },
+    {
+      "id": "wendy",
+      "name": "Wendy",
+      "firstAppearance": "Saison 5, épisode 1",
+      "gender": "Femme",
+      "species": "Humain",
+      "powers": [
+        "Aucun"
+      ],
+      "residence": "Hawkins",
+      "affiliation": [
+        "École primaire de Hawkins"
+      ],
+      "seasons": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Camarade de classe de la petite Wheeler"
+    }
+  ]
+}

@@ -10,10 +10,14 @@ import {
   Chakra_Petch,
   IM_Fell_English_SC,
   Inter,
+  Kanit,
   Luckiest_Guy,
+  Marcellus,
   Dela_Gothic_One,
+  Libre_Baskerville,
   Lilita_One,
   Orbitron,
+  Oxanium,
   Permanent_Marker,
   Pirata_One,
   Rubik_Dirt,
@@ -21,6 +25,7 @@ import {
   Shippori_Mincho_B1,
   Special_Elite,
   Teko,
+  Zen_Maru_Gothic,
   UnifrakturMaguntia,
 } from "next/font/google";
 import localFont from "next/font/local";
@@ -59,9 +64,13 @@ const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600"
 const rubikDirt = Rubik_Dirt({ subsets: ["latin"], weight: "400", variable: "--font-rubik-dirt", display: "swap" });
 const anton = Anton({ subsets: ["latin"], weight: "400", variable: "--font-anton", display: "swap" });
 const marker = Permanent_Marker({ subsets: ["latin"], weight: "400", variable: "--font-marker", display: "swap" });
+const marcellus = Marcellus({ subsets: ["latin"], weight: "400", variable: "--font-marcellus", display: "swap" });
 const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
 const fell = IM_Fell_English_SC({ subsets: ["latin"], weight: "400", variable: "--font-fell", display: "swap" });
 const lilita = Lilita_One({ subsets: ["latin"], weight: "400", variable: "--font-lilita", display: "swap" });
+const baskerville = Libre_Baskerville({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-baskerville", display: "swap" });
+const oxanium = Oxanium({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-oxanium", display: "swap" });
+const zenMaru = Zen_Maru_Gothic({ subsets: ["latin"], weight: ["700", "900"], variable: "--font-zen-maru", display: "swap" });
 const fraktur = UnifrakturMaguntia({ subsets: ["latin"], weight: "400", variable: "--font-fraktur", display: "swap" });
 const dela = Dela_Gothic_One({ subsets: ["latin"], weight: "400", variable: "--font-dela", display: "swap" });
 
@@ -72,8 +81,10 @@ const uRivals = localFont({ src: "../public/universes/marvel-rivals/font.ttf", v
 const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", variable: "--font-u-dbd", display: "swap" });
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
+const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
+
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, fraktur,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, baskerville, kanit, oxanium, zenMaru, fraktur,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
