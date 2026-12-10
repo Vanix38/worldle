@@ -5868,3 +5868,169 @@ body {
   color: var(--dgb-gold);
   box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
 }
+
+/* ---------- The Walking Dead : survie poisseuse (vert rôdeur, ruban adhésif, barbelés de la prison, sang séché, pochoir militaire) ---------- */
+[data-skin="twd"] {
+  --acc: #9cb860;
+  --acc-ink: #0c0f0a;
+  --acc-soft: rgba(156, 184, 96, 0.14);
+  --acc-link: #c2d98c;
+  --twd-green: #9cb860;
+  --twd-blood: #7d1410;
+  --twd-tape: linear-gradient(180deg, rgba(205, 205, 196, 0.92), rgba(160, 160, 150, 0.9));
+  /* Barbelés : fil horizontal + nœuds en X réguliers */
+  --twd-wire:
+    linear-gradient(transparent 45%, #8c8f86 45% 55%, transparent 55%) 0 0 / 100% 100%,
+    repeating-linear-gradient(45deg, transparent 0 9px, #8c8f86 9px 11px, transparent 11px 22px),
+    repeating-linear-gradient(-45deg, transparent 0 9px, #8c8f86 9px 11px, transparent 11px 22px);
+  --twd-rough: polygon(0 2px, 6% 0, 18% 2px, 33% 0, 51% 2px, 68% 0, 84% 2px, 100% 0, 100% calc(100% - 2px), 91% 100%, 74% calc(100% - 2px), 58% 100%, 39% calc(100% - 2px), 22% 100%, 8% calc(100% - 2px), 0 100%);
+}
+[data-skin="twd"] .wd-skin-bg {
+  background:
+    radial-gradient(60px 44px at 88% 16%, rgba(125, 20, 16, 0.5), transparent 70%),
+    radial-gradient(8px 8px at 84% 24%, rgba(125, 20, 16, 0.6), transparent 70%),
+    radial-gradient(5px 5px at 92% 9%, rgba(125, 20, 16, 0.6), transparent 70%),
+    radial-gradient(90px 60px at 7% 82%, rgba(110, 16, 12, 0.35), transparent 70%),
+    radial-gradient(7px 7px at 12% 74%, rgba(110, 16, 12, 0.55), transparent 70%),
+    radial-gradient(900px 420px at 50% -10%, rgba(120, 150, 70, 0.22), transparent 70%),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.012) 0 2px, transparent 2px 7px),
+    linear-gradient(180deg, #171c14, #0f130d 55%, #090b08);
+}
+[data-skin="twd"] .wd-title,
+[data-skin="twd"] .wd-modal-title {
+  font-family: var(--font-stencil), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="twd"] .wd-title {
+  font-size: clamp(2.3rem, 5.2vw, 3.6rem);
+  color: #e9e6da;
+  text-shadow: 2px 2px 0 #0c0f0a, 0 0 24px rgba(156, 184, 96, 0.25);
+}
+[data-skin="twd"] .wd-modal-title {
+  color: #e9e6da;
+  text-shadow: 0 0 12px rgba(156, 184, 96, 0.35);
+}
+/* Panneaux : planche de survie, deux bouts de ruban adhésif en haut */
+[data-skin="twd"] .wd-panel {
+  position: relative;
+  border: 1px solid rgba(156, 184, 96, 0.22);
+  border-radius: 2px;
+  background:
+    var(--twd-tape) 18px -4px / 64px 14px no-repeat,
+    var(--twd-tape) calc(100% - 18px) -4px / 64px 14px no-repeat,
+    radial-gradient(500px 160px at 50% 0%, rgba(156, 184, 96, 0.08), transparent 70%),
+    linear-gradient(180deg, rgba(30, 36, 26, 0.96), rgba(16, 20, 14, 0.97));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 0 40px rgba(0, 0, 0, 0.35);
+}
+/* Cases : bords déchirés + coin taché */
+[data-skin="twd"] .wd-cell {
+  border-radius: 0;
+  clip-path: var(--twd-rough);
+}
+[data-skin="twd"] .wd-th {
+  font-family: var(--font-stencil), var(--font-display);
+  font-weight: 400;
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  color: #d7dcc2;
+}
+/* Avatars : photo de disparu scotchée au mur */
+[data-skin="twd"] .wd-av {
+  border: 3px solid #e4e0d2;
+  border-bottom-width: 7px;
+  border-radius: 1px;
+  box-shadow: 2px 3px 0 rgba(0, 0, 0, 0.45);
+  transform: rotate(-2deg);
+}
+[data-skin="twd"] .wd-hint,
+[data-skin="twd"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(156, 184, 96, 0.35);
+}
+[data-skin="twd"] .wd-srch {
+  border: 2px solid rgba(156, 184, 96, 0.3);
+  border-radius: 2px;
+  background: linear-gradient(180deg, #1d2419, #12160f);
+  padding-left: 0.55rem;
+}
+[data-skin="twd"] .wd-srch:focus-within {
+  border-color: var(--twd-green);
+  box-shadow: 0 0 16px rgba(156, 184, 96, 0.35);
+}
+[data-skin="twd"] .wd-srch input::placeholder {
+  color: #9aa38a;
+}
+/* Pastille : X tracé à la bombe, comme sur les maisons fouillées */
+[data-skin="twd"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background: radial-gradient(circle at 40% 40%, #2a3322, #141911);
+  color: #c9302a;
+  font-family: var(--font-marker), var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(201, 48, 42, 0.5);
+  box-shadow: inset 0 0 0 1px rgba(156, 184, 96, 0.35);
+}
+[data-skin="twd"] .wd-sug-box {
+  border: 1px solid rgba(156, 184, 96, 0.35);
+  border-radius: 2px;
+  background: #151a12;
+}
+[data-skin="twd"] .wd-opt[aria-selected="true"] {
+  background: rgba(156, 184, 96, 0.18);
+}
+/* Modales : rangée de barbelés de la prison en haut */
+[data-skin="twd"] .wd-modal {
+  border: 1px solid rgba(156, 184, 96, 0.3);
+  border-radius: 2px;
+  background:
+    var(--twd-wire),
+    radial-gradient(20px 14px at 92% 88%, rgba(125, 20, 16, 0.45), transparent 70%),
+    radial-gradient(420px 200px at 50% 0%, rgba(156, 184, 96, 0.12), transparent 70%),
+    linear-gradient(180deg, #1f261b, #10140e);
+  background-size: 100% 10px, 22px 10px, 22px 10px, auto, auto, auto;
+  background-repeat: no-repeat, repeat-x, repeat-x, no-repeat, no-repeat, no-repeat;
+}
+[data-skin="twd"] .wd-modal-icon {
+  border: 2px solid #e4e0d2;
+  background: var(--twd-green);
+  color: #0c0f0a;
+}
+[data-skin="twd"] .wd-reveal {
+  border: 4px solid #e4e0d2;
+  border-bottom-width: 12px;
+  box-shadow: 0 0 0 2px rgba(125, 20, 16, 0.7), 0 0 26px rgba(0, 0, 0, 0.6);
+}
+[data-skin="twd"] .wd-name-tag {
+  font-family: var(--font-stencil), var(--font-display);
+  letter-spacing: 0.05em;
+}
+[data-skin="twd"] .wd-btn {
+  border: 0;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #a9c56c, #6f8a3c);
+  color: #0c0f0a;
+  font-family: var(--font-stencil), var(--font-display);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.3);
+}
+[data-skin="twd"] .wd-btn:hover {
+  background: linear-gradient(180deg, #bbd47f, #7f9b48);
+  box-shadow: 0 0 14px rgba(156, 184, 96, 0.45);
+}
+[data-skin="twd"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--acc-link);
+  box-shadow: inset 0 0 0 2px rgba(156, 184, 96, 0.5);
+}

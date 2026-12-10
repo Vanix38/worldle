@@ -17,6 +17,7 @@ import {
   Permanent_Marker,
   Pirata_One,
   Rubik_Dirt,
+  Saira_Stencil_One,
   Share_Tech_Mono,
   Shippori_Mincho_B1,
   Special_Elite,
@@ -56,6 +57,7 @@ const shippori = Shippori_Mincho_B1({ subsets: ["latin"], weight: ["700", "800"]
 const fellEn = IM_Fell_English({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-fell-en", display: "swap" });
 const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-cormorant", display: "swap" });
 const rubikDirt = Rubik_Dirt({ subsets: ["latin"], weight: "400", variable: "--font-rubik-dirt", display: "swap" });
+const stencil = Saira_Stencil_One({ subsets: ["latin"], weight: "400", variable: "--font-stencil", display: "swap" });
 const anton = Anton({ subsets: ["latin"], weight: "400", variable: "--font-anton", display: "swap" });
 const marker = Permanent_Marker({ subsets: ["latin"], weight: "400", variable: "--font-marker", display: "swap" });
 const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
@@ -71,7 +73,7 @@ const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", v
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, stencil, anton, marker, dela, lilita, fell, fellEn,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
