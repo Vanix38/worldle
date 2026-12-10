@@ -15,6 +15,7 @@ import { getLaughUniverseIds } from "@/lib/laughs-data";
 import { getInspirationUniverseIds } from "@/lib/inspirations-data";
 import { getPosterUniverseIds } from "@/lib/posters-data";
 import { getPerkUniverseIds } from "@/lib/perks-data";
+import { getProUniverseIds } from "@/lib/pros-data";
 
 /**
  * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
@@ -282,6 +283,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  pro: () => {
+    const ids = new Set(getProUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({
+        kind: "pro",
+        id: u.id,
+        name: u.name,
+        href: `/pro/${u.id}`,
+        themes: [u.id],
+      }));
+  },
   grille: () =>
     getUniverses()
       .filter((u) => u.gridFields)
@@ -321,7 +334,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "implant", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "technique", "splash", "puzzle", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "implant", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
