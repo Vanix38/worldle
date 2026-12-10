@@ -1,0 +1,1839 @@
+{
+ "id": "death-note",
+ "name": "Death Note",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme ou Femme."
+  },
+  "species": {
+   "header": "Espèce",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Humain ou Shinigami (dieu de la mort)."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Cellule d'enquête, Police japonaise, FBI, SPK, Wammy's House, Mafia, Groupe Yotsuba, Médias, Partisans de Kira, Famille Yagami, Royaume des Shinigami, Criminels… « Aucune » sinon. Orange si une affiliation est commune."
+  },
+  "deathNoteKiller": {
+   "header": "Tueur au Death Note",
+   "fonction": "Classique",
+   "columnWidth": "medium",
+   "description": "Oui si le perso tue quelqu'un en écrivant son nom dans un Death Note dans l'anime."
+  },
+  "shinigamiEyes": {
+   "header": "Yeux de Shinigami",
+   "fonction": "Classique",
+   "columnWidth": "medium",
+   "description": "Oui si le perso voit le nom et la durée de vie des gens (Shinigami, ou humain qui a passé l'échange des yeux)."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm d'après le wiki ; « ? » si inconnue."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît (flèche avant/après).",
+   "order": {
+    "Première partie (Kira contre L)": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11",
+     "Épisode 12",
+     "Épisode 13",
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22",
+     "Épisode 23",
+     "Épisode 24",
+     "Épisode 25"
+    ],
+    "Seconde partie (Near et Mello)": [
+     "Épisode 26",
+     "Épisode 27",
+     "Épisode 28",
+     "Épisode 29",
+     "Épisode 30",
+     "Épisode 31",
+     "Épisode 32",
+     "Épisode 33",
+     "Épisode 34",
+     "Épisode 35",
+     "Épisode 36",
+     "Épisode 37"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant ou Mort. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "occupation": {
+   "header": "Occupation",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Occupation",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Arc de Kira contre L",
+    "Arc du second Kira",
+    "Arc Yotsuba",
+    "Arc de Mello et de la Mafia",
+    "Arc de Mikami et Takada"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "species": 1,
+  "affiliation": 1,
+  "deathNoteKiller": 1,
+  "shinigamiEyes": 1,
+  "size": 0.481,
+  "firstAppearance": 1,
+  "status": 1,
+  "occupation": 1,
+  "link": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.195
+ },
+ "characters": [
+  {
+   "id": "aiber",
+   "name": "Aiber",
+   "aliases": [
+    "Thierry Morrello"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Cellule d'enquête",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 189,
+   "firstAppearance": "Épisode 18",
+   "status": "Mort",
+   "occupation": "Escroc professionnel",
+   "link": "Infiltré chez Yotsuba pour L",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "anthony-rester",
+   "name": "Anthony Rester",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "SPK",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 193,
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "occupation": "Commandant du SPK",
+   "link": "Bras droit de Near",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "arayoshi-hatori",
+   "name": "Arayoshi Hatori",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 166,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Vice-président du marketing de Yotsuba",
+   "link": "Veut quitter les réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 20"
+    }
+   ]
+  },
+  {
+   "id": "armonia-justin-beyondormason",
+   "name": "Armonia Justin Beyondormason",
+   "aliases": [
+    "Justin"
+   ],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 4",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort de haut rang",
+   "link": "Conseille à Sidoh de récupérer son cahier",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "calikarcha",
+   "name": "Calikarcha",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort à huit yeux",
+   "link": "Écrit dans son cahier au premier épisode",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "deridovely",
+   "name": "Deridovely",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort joueur",
+   "link": "Joue aux dés avec Gook",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "eddie",
+   "name": "Eddie",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Mort",
+   "occupation": "Mafieux",
+   "link": "Surveille l'otage Takimura",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 29"
+    }
+   ]
+  },
+  {
+   "id": "eiichi-takahashi",
+   "name": "Eiichi Takahashi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 181,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Vice-président de Yotsuba",
+   "link": "Membre des réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "ellickson-gardner",
+   "name": "Ellickson Gardner",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "SPK",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Mort",
+   "occupation": "Agent du SPK",
+   "link": "Victime du massacre du SPK",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 28"
+    }
+   ]
+  },
+  {
+   "id": "eriko-aizawa",
+   "name": "Eriko Aizawa",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "occupation": "Mère au foyer",
+   "link": "Épouse de Shuichi Aizawa",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "gelus",
+   "name": "Gelus",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "status": "Mort",
+   "occupation": "Dieu de la mort",
+   "link": "Mort par amour pour Misa",
+   "arc": "Arc du second Kira",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "george-sairas",
+   "name": "George Sairas",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Gouvernement américain",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "occupation": "Président des États-Unis",
+   "link": "Crée le SPK avec Near",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ginzo-kaneboshi",
+   "name": "Ginzo Kaneboshi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 21",
+   "status": "Mort",
+   "occupation": "Président d'une société financière",
+   "link": "Tué au profit de Yotsuba",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "gook",
+   "name": "Gook",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort paresseux",
+   "link": "Perd aux jeux contre Deridovely",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "halle-lidner",
+   "name": "Halle Lidner",
+   "aliases": [
+    "Halle Bullook"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "SPK",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 180,
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "occupation": "Ex-agente des services secrets",
+   "link": "Garde du corps de Takada, informatrice de Mello",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "harceleur-de-misa",
+   "name": "Harceleur de Misa",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "status": "Mort",
+   "occupation": "Fan obsessionnel",
+   "link": "Tué par Gelus pour sauver Misa",
+   "arc": "Arc du second Kira",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "hideki-ide",
+   "name": "Hideki Ide",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Police japonaise"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 170,
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "occupation": "Policier",
+   "link": "Ami d'Aizawa, revient dans la cellule",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "hideki-ryuga",
+   "name": "Hideki Ryuga",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Médias",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Idole de la pop et acteur",
+   "link": "Nom emprunté par L",
+   "arc": "Arc du second Kira",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "hirokazu-ukita",
+   "name": "Hirokazu Ukita",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Police japonaise"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 161,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "occupation": "Policier fumeur",
+   "link": "Fonce seul à Sakura TV",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 11"
+    }
+   ]
+  },
+  {
+   "id": "hitoshi-demegawa",
+   "name": "Hitoshi Demegawa",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Médias",
+    "Partisans de Kira"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 164,
+   "firstAppearance": "Épisode 10",
+   "status": "Mort",
+   "occupation": "Directeur de Sakura TV",
+   "link": "Diffuse les cassettes de Kira",
+   "arc": "Arc du second Kira",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 31"
+    }
+   ]
+  },
+  {
+   "id": "ill-ratt",
+   "name": "Ill Ratt",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "SPK",
+    "Mafia"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Mort",
+   "occupation": "Agent du SPK",
+   "link": "Espion de la Mafia au SPK",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 28"
+    }
+   ]
+  },
+  {
+   "id": "jack-neylon",
+   "name": "Jack Neylon",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 168,
+   "firstAppearance": "Épisode 28",
+   "status": "Mort",
+   "occupation": "Mafieux",
+   "link": "Bras droit de Mello",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 29"
+    }
+   ]
+  },
+  {
+   "id": "john-mcenroe",
+   "name": "John McEnroe",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "FBI",
+    "SPK"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "occupation": "Agent du FBI",
+   "link": "Réclame le Death Note à la police japonaise",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kanzo-mogi",
+   "name": "Kanzo Mogi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Police japonaise"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 188,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "occupation": "Policier taciturne",
+   "link": "Faux manager de Misa",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kiichiro-osoreda",
+   "name": "Kiichiro Osoreda",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Criminels",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 4",
+   "status": "Mort",
+   "occupation": "Pirate du bus",
+   "link": "Utilisé par Light pour piéger Raye Penber",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kiyomi-takada",
+   "name": "Kiyomi Takada",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": [
+    "Médias",
+    "Partisans de Kira"
+   ],
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Non",
+   "size": 166,
+   "firstAppearance": "Épisode 14",
+   "status": "Mort",
+   "occupation": "Présentatrice, porte-parole de Kira",
+   "link": "Ex-petite amie de Light à l'université",
+   "arc": "Arc du second Kira",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 35"
+    }
+   ]
+  },
+  {
+   "id": "koki-tanakabara",
+   "name": "Koki Tanakabara",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Médias",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 11",
+   "status": "Vivant",
+   "occupation": "Présentateur de NHN",
+   "link": "Commente l'affaire des cassettes de Kira",
+   "arc": "Arc du second Kira",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "koreyoshi-kitamura",
+   "name": "Koreyoshi Kitamura",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Police japonaise",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "occupation": "Directeur général de la police",
+   "link": "Supérieur de Soichiro",
+   "arc": "Arc du second Kira",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kurou-otoharada",
+   "name": "Kurou Otoharada",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Criminels",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "occupation": "Preneur d'otages",
+   "link": "Première victime de Light",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kyle-block",
+   "name": "Kyle Block",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Mort",
+   "occupation": "Pilote de ligne",
+   "link": "Détourne l'avion de Soichiro",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kyoko",
+   "name": "Kyoko",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "occupation": "Étudiante à To-Oh",
+   "link": "Admiratrice de « Hideki Ryuga » (L)",
+   "arc": "Arc du second Kira",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "kyosuke-higuchi",
+   "name": "Kyosuke Higuchi",
+   "aliases": [
+    "Kira de Yotsuba",
+    "Troisième Kira"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Oui",
+   "size": 169,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Directeur du développement chez Yotsuba",
+   "link": "Troisième Kira",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 24"
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "name": "L",
+   "aliases": [
+    "Ryuzaki",
+    "L Lawliet",
+    "Hideki Ryuga (pseudonyme)"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Wammy's House"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 179,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "occupation": "Détective mondialement connu",
+   "link": "Rival de Light, protégé de Watari",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 25"
+    }
+   ]
+  },
+  {
+   "id": "light-yagami",
+   "name": "Light Yagami",
+   "aliases": [
+    "Kira",
+    "Raito Yagami"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Famille Yagami"
+   ],
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Non",
+   "size": 179,
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "occupation": "Étudiant surdoué",
+   "link": "Fils de Soichiro Yagami",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 37"
+    }
+   ]
+  },
+  {
+   "id": "lind-l-tailor",
+   "name": "Lind L. Tailor",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Criminels",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "occupation": "Condamné à mort",
+   "link": "Faux L à la télévision",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "masahiko-kida",
+   "name": "Masahiko Kida",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 169,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Vice-président des droits et du planning de Yotsuba",
+   "link": "Membre des réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "matt",
+   "name": "Matt",
+   "aliases": [
+    "Mail Jeevas"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Wammy's House",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 168,
+   "firstAppearance": "Épisode 32",
+   "status": "Mort",
+   "occupation": "Hacker fan de jeux vidéo",
+   "link": "Complice de Mello",
+   "arc": "Arc de Mikami et Takada",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 35"
+    }
+   ]
+  },
+  {
+   "id": "mello",
+   "name": "Mello",
+   "aliases": [
+    "Mihael Keehl",
+    "M"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Wammy's House",
+    "Mafia"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 171,
+   "firstAppearance": "Épisode 26",
+   "status": "Mort",
+   "occupation": "Chef de la Mafia",
+   "link": "Successeur de L, rival de Near",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 35"
+    }
+   ]
+  },
+  {
+   "id": "miller",
+   "name": "Miller",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Mort",
+   "occupation": "Mafieux incompétent",
+   "link": "Cobaye pour tester le Death Note",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "misa-amane",
+   "name": "Misa Amane",
+   "aliases": [
+    "Misa-Misa",
+    "Second Kira"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Partisans de Kira",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Oui",
+   "size": 152,
+   "firstAppearance": "Épisode 11",
+   "status": "Vivant",
+   "occupation": "Mannequin et actrice",
+   "link": "Petite amie de Light",
+   "arc": "Arc du second Kira",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "nakajima",
+   "name": "Nakajima",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 35",
+   "status": "Vivant",
+   "occupation": "Assistante au parquet",
+   "link": "Collègue de Mikami",
+   "arc": "Arc de Mikami et Takada",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "naomi-misora",
+   "name": "Naomi Misora",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "FBI",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 171,
+   "firstAppearance": "Épisode 5",
+   "status": "Mort",
+   "occupation": "Ex-agente du FBI",
+   "link": "Fiancée de Raye Penber",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 7"
+    }
+   ]
+  },
+  {
+   "id": "near",
+   "name": "Near",
+   "aliases": [
+    "Nate River",
+    "N"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Wammy's House",
+    "SPK"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 155,
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "occupation": "Chef du SPK",
+   "link": "Successeur de L, rival de Mello",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "nishinaka",
+   "name": "Nishinaka",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Médias",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "occupation": "Réalisateur de cinéma",
+   "link": "Dirige le film de Misa",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "nori",
+   "name": "Nori",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 21",
+   "status": "Vivant",
+   "occupation": "Infirmière",
+   "link": "Amie de Misa qui échange ses vêtements avec elle",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "pedoro-kollet",
+   "name": "Pedoro Kollet",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "status": "Mort",
+   "occupation": "Mafieux",
+   "link": "Surveille l'otage Takimura",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 29"
+    }
+   ]
+  },
+  {
+   "id": "raye-penber",
+   "name": "Raye Penber",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "FBI",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 180,
+   "firstAppearance": "Épisode 3",
+   "status": "Mort",
+   "occupation": "Agent du FBI",
+   "link": "Fiancé de Naomi Misora",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 5"
+    }
+   ]
+  },
+  {
+   "id": "reiji-namikawa",
+   "name": "Reiji Namikawa",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 181,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Vice-président des ventes de Yotsuba",
+   "link": "Membre des réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "rem",
+   "name": "Rem",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 11",
+   "status": "Mort",
+   "occupation": "Dieu de la mort",
+   "link": "Veille sur Misa Amane",
+   "arc": "Arc du second Kira",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 25"
+    }
+   ]
+  },
+  {
+   "id": "rod-ross",
+   "name": "Rod Ross",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 190,
+   "firstAppearance": "Épisode 27",
+   "status": "Mort",
+   "occupation": "Parrain de la Mafia",
+   "link": "Allié de Mello",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 29"
+    }
+   ]
+  },
+  {
+   "id": "roger-ruvie",
+   "name": "Roger Ruvie",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Wammy's House",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 169,
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "occupation": "Directeur de la Wammy's House",
+   "link": "Successeur de Watari auprès de Near",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ryo",
+   "name": "Ryo",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Lycéen",
+   "link": "Camarade de Light racketté par Sudou",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "ryuk",
+   "name": "Ryuk",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Oui",
+   "size": 230,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort qui s'ennuie",
+   "link": "A laissé tomber son Death Note chez les humains",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "sachiko-yagami",
+   "name": "Sachiko Yagami",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Famille Yagami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 158,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Mère au foyer",
+   "link": "Mère de Light et de Sayu",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "sasaki",
+   "name": "Sasaki",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 4",
+   "status": "Vivant",
+   "occupation": "Chauffeur de bus",
+   "link": "Otage d'Osoreda",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "sayu-yagami",
+   "name": "Sayu Yagami",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Famille Yagami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 163,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "occupation": "Collégienne puis étudiante",
+   "link": "Petite sœur de Light",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "shingo-mido",
+   "name": "Shingo Mido",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 175,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Vice-président de la stratégie de Yotsuba",
+   "link": "Membre des réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "shuichi-aizawa",
+   "name": "Shuichi Aizawa",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Police japonaise"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 183,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "occupation": "Policier, futur chef de la cellule",
+   "link": "Père d'Eriko, soupçonne Light",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "sidoh",
+   "name": "Sidoh",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort peureux",
+   "link": "Propriétaire du Death Note volé par Ryuk",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "soichiro-yagami",
+   "name": "Soichiro Yagami",
+   "aliases": [
+    "Chef Yagami"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Police japonaise",
+    "Famille Yagami"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": 181,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "occupation": "Directeur de la police judiciaire",
+   "link": "Père de Light et de Sayu",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 29"
+    }
+   ]
+  },
+  {
+   "id": "stephen-gevanni",
+   "name": "Stephen Gevanni",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "SPK",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 182,
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "occupation": "Agent du SPK",
+   "link": "Suit et file Mikami",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "steve-mason",
+   "name": "Steve Mason",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "FBI",
+    "SPK"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 5",
+   "status": "Mort",
+   "occupation": "Directeur du FBI",
+   "link": "Supérieur de Raye Penber",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 28"
+    }
+   ]
+  },
+  {
+   "id": "sudou",
+   "name": "Sudou",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Voyou du cours du soir",
+   "link": "Racketteur de Ryo",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "suguru-shimura",
+   "name": "Suguru Shimura",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 172,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Directeur du personnel de Yotsuba",
+   "link": "Membre des réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "takeshi-ooi",
+   "name": "Takeshi Ooi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Groupe Yotsuba",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 188,
+   "firstAppearance": "Épisode 17",
+   "status": "Mort",
+   "occupation": "Vice-président de VT Enterprises (Yotsuba)",
+   "link": "Membre des réunions du jeudi",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "takuo-shibuimaru",
+   "name": "Takuo Shibuimaru",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Criminels",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "occupation": "Motard voyou",
+   "link": "Deuxième victime de Light",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "teru-mikami",
+   "name": "Teru Mikami",
+   "aliases": [
+    "X-Kira"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Partisans de Kira",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Oui",
+   "size": 175,
+   "firstAppearance": "Épisode 31",
+   "status": "Mort",
+   "occupation": "Procureur",
+   "link": "Disciple choisi par Light",
+   "arc": "Arc de Mikami et Takada",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 37"
+    }
+   ]
+  },
+  {
+   "id": "touta-matsuda",
+   "name": "Touta Matsuda",
+   "aliases": [
+    "Matsu",
+    "Taro Matsui"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Police japonaise"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 174,
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "occupation": "Policier maladroit",
+   "link": "Benjamin de la cellule d'enquête",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "watari",
+   "name": "Watari",
+   "aliases": [
+    "Quillsh Wammy"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": [
+    "Cellule d'enquête",
+    "Wammy's House"
+   ],
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 175,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "occupation": "Inventeur et assistant de L",
+   "link": "Fondateur de la Wammy's House",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 25"
+    }
+   ]
+  },
+  {
+   "id": "wedy",
+   "name": "Wedy",
+   "aliases": [
+    "Merrie Kenwood"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Cellule d'enquête",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": 170,
+   "firstAppearance": "Épisode 18",
+   "status": "Mort",
+   "occupation": "Cambrioleuse",
+   "link": "Pose les caméras pour L",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 26"
+    }
+   ]
+  },
+  {
+   "id": "y462",
+   "name": "Y462",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Oui",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Mort",
+   "occupation": "Mafieux masqué",
+   "link": "Échange Sayu contre le Death Note",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "yonegoro-nusumi",
+   "name": "Yonegoro Nusumi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Criminels",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 5",
+   "status": "Mort",
+   "occupation": "Serveur dans un café",
+   "link": "Tué devant Raye Penber",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yoshi",
+   "name": "Yoshi",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Médias",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "occupation": "Manager",
+   "link": "Première manager de Misa",
+   "arc": "Arc du second Kira",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yumi-aizawa",
+   "name": "Yumi Aizawa",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "occupation": "Écolière",
+   "link": "Fille de Shuichi Aizawa",
+   "arc": "Arc Yotsuba",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yuri",
+   "name": "Yuri",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "affiliation": "Aucune",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 4",
+   "status": "Vivant",
+   "occupation": "Lycéenne",
+   "link": "Rendez-vous de Light à Spaceland",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "zakk-irius",
+   "name": "Zakk Irius",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "affiliation": "Mafia",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Non",
+   "size": "?",
+   "firstAppearance": "Épisode 28",
+   "status": "Mort",
+   "occupation": "Mafieux",
+   "link": "Accompagne Soichiro dans l'avion",
+   "arc": "Arc de Mello et de la Mafia",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 29"
+    }
+   ]
+  },
+  {
+   "id": "zellogi",
+   "name": "Zellogi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Shinigami",
+   "affiliation": "Royaume des Shinigami",
+   "deathNoteKiller": "Non",
+   "shinigamiEyes": "Oui",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Dieu de la mort curieux",
+   "link": "S'intéresse aux humains de Ryuk",
+   "arc": "Arc de Kira contre L",
+   "difficulty": "Difficile"
+  }
+ ]
+}
