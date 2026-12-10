@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaArrowRight, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaUserAlt, FaUserSecret } from "react-icons/fa";
+import { FaAppleAlt, FaArrowRight, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
@@ -31,6 +31,7 @@ export const GAME_MODE_KINDS: Record<
   technique: { label: "Technique", icon: FaFire, suggestion: (n) => `Technique ${n}`, daily: true },
   splash: { label: "Splash art", icon: FaImage, suggestion: (n) => `Splash art ${n}`, daily: true },
   puzzle: { label: "Puzzle", icon: FaPuzzlePiece, suggestion: (n) => `Puzzle splash art ${n}` },
+  lignee: { label: "Lignée de skin", icon: FaTshirt, suggestion: (n) => `Lignée de skin ${n}`, daily: true },
   citation: { label: "Citation", icon: FaQuoteLeft, suggestion: (n) => `Citation ${n}`, daily: true },
   emoji: { label: "Emoji", icon: FaSmile, suggestion: (n) => `Emoji ${n}`, daily: true },
   fruit: { label: "Fruit du démon", icon: FaAppleAlt, suggestion: (n) => `Fruit du démon ${n}`, daily: true },
