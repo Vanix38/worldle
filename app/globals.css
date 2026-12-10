@@ -7288,3 +7288,333 @@ body {
   color: var(--acc-link);
   box-shadow: inset 0 0 0 2px rgba(156, 184, 96, 0.5);
 }
+
+/* ---------- Pokémon : Pokédex rouge, écran LCD vert de la Game Boy, Poké Ball, police pixel ---------- */
+[data-skin="pk"] {
+  --acc: #e3350d;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(227, 53, 13, 0.16);
+  --acc-link: #ff8a6b;
+  --pk-red: #dc0a2d;
+  --pk-dark: #8b0016;
+  --pk-lcd: #9bbc0f;
+  --pk-lcd-dark: #0f380f;
+  --pk-blue: #30a7d7;
+}
+[data-skin="pk"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 46px, rgba(255, 255, 255, 0.035) 47px 52px, transparent 53px) 0 0 / 220px 220px,
+    linear-gradient(transparent 108px, rgba(255, 255, 255, 0.03) 108px 112px, transparent 112px) 0 0 / 220px 220px,
+    radial-gradient(900px 480px at 50% -10%, rgba(220, 10, 45, 0.35), transparent 70%),
+    radial-gradient(700px 500px at 100% 110%, rgba(48, 167, 215, 0.2), transparent 70%),
+    linear-gradient(180deg, #2a0a10, #170609 55%, #0c0306);
+}
+[data-skin="pk"] .wd-title,
+[data-skin="pk"] .wd-modal-title {
+  font-family: var(--font-press-start), var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+[data-skin="pk"] .wd-title {
+  font-size: clamp(1.15rem, 3vw, 1.9rem);
+  color: #ffcb05;
+  -webkit-text-stroke: 1px #1d3d8f;
+  text-shadow: 3px 3px 0 #3466af, 5px 5px 0 #1d2c5e;
+}
+[data-skin="pk"] .wd-modal-title {
+  font-size: 1rem;
+  color: #ffcb05;
+  text-shadow: 2px 2px 0 #3466af;
+}
+/* Panneaux : coque rouge du Pokédex, charnière et vis */
+[data-skin="pk"] .wd-panel {
+  border: 3px solid #1a0508;
+  border-radius: 14px 14px 14px 30px;
+  background:
+    radial-gradient(circle at 16px 16px, #fff 0 3px, #30a7d7 4px 7px, #0d4f6b 8px 9px, transparent 10px),
+    radial-gradient(circle at 34px 14px, #ff4b4b 0 3px, #5b0010 4px, transparent 5px),
+    radial-gradient(circle at 48px 14px, #ffd33d 0 3px, #5b4200 4px, transparent 5px),
+    radial-gradient(circle at 62px 14px, #49d15c 0 3px, #0d4f18 4px, transparent 5px),
+    linear-gradient(180deg, #e0213e, #b5001d 60%, #8b0016);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.25), inset 0 -4px 0 rgba(0, 0, 0, 0.3), 0 16px 34px -18px rgba(0, 0, 0, 0.9);
+}
+[data-skin="pk"] .wd-cell {
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.4), inset 0 2px 0 rgba(255, 255, 255, 0.18);
+}
+[data-skin="pk"] .wd-th {
+  font-family: var(--font-press-start), var(--font-display);
+  font-size: 0.55rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--pk-lcd-dark);
+  background: var(--pk-lcd);
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #306230;
+}
+/* Avatars : Poké Ball (haut rouge, bas blanc, bande noire) */
+[data-skin="pk"] .wd-av {
+  border: 3px solid #111;
+  border-radius: 9999px;
+  background:
+    linear-gradient(180deg, transparent calc(50% - 2px), #111 calc(50% - 2px) calc(50% + 2px), transparent calc(50% + 2px)),
+    linear-gradient(180deg, #ee1515 50%, #f4f4f4 50%);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.4), 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+[data-skin="pk"] .wd-hint,
+[data-skin="pk"] .wd-hint-reveal {
+  border-radius: 10px;
+  border: 3px solid #1a0508;
+  background: linear-gradient(180deg, #c3d96b, #8bac0f);
+  color: var(--pk-lcd-dark);
+}
+/* Recherche : écran LCD vert */
+[data-skin="pk"] .wd-srch {
+  border: 3px solid #1a0508;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #c3d96b, #9bbc0f);
+  box-shadow: inset 0 0 0 3px #306230;
+  color: var(--pk-lcd-dark);
+}
+[data-skin="pk"] .wd-srch input {
+  color: var(--pk-lcd-dark);
+  font-weight: 700;
+}
+[data-skin="pk"] .wd-srch input::placeholder {
+  color: #306230;
+}
+[data-skin="pk"] .wd-srch:focus-within {
+  box-shadow: inset 0 0 0 3px #306230, 0 0 0 3px var(--pk-red), 0 0 22px rgba(220, 10, 45, 0.5);
+}
+[data-skin="pk"] .wd-kbd {
+  font-family: var(--font-press-start), var(--font-display);
+  font-size: 0.55rem;
+  color: var(--pk-lcd-dark);
+  border-color: #306230;
+}
+/* Pastille : Poké Ball */
+[data-skin="pk"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 9999px;
+  border: 2px solid #111;
+  background:
+    radial-gradient(circle, #fff 0 4px, #111 5px 7px, transparent 8px),
+    linear-gradient(180deg, transparent calc(50% - 1.5px), #111 calc(50% - 1.5px) calc(50% + 1.5px), transparent calc(50% + 1.5px)),
+    linear-gradient(180deg, #ee1515 50%, #f4f4f4 50%);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+[data-skin="pk"] .wd-sug-box {
+  border: 3px solid #1a0508;
+  border-radius: 10px;
+  background: #e9f1c7;
+  color: var(--pk-lcd-dark);
+}
+[data-skin="pk"] .wd-opt {
+  color: var(--pk-lcd-dark);
+}
+[data-skin="pk"] .wd-opt[aria-selected="true"] {
+  background: var(--pk-lcd);
+  box-shadow: inset 4px 0 0 var(--pk-red);
+}
+[data-skin="pk"] .wd-modal {
+  border: 3px solid #1a0508;
+  border-radius: 16px 16px 16px 34px;
+  background:
+    linear-gradient(#1a0508, #1a0508) left 54px / 100% 3px no-repeat,
+    linear-gradient(180deg, #e0213e 0 54px, #2a0a10 54px);
+}
+[data-skin="pk"] .wd-modal-icon {
+  border: 2px solid #111;
+  border-radius: 9999px;
+  background:
+    linear-gradient(180deg, transparent calc(50% - 2px), #111 calc(50% - 2px) calc(50% + 2px), transparent calc(50% + 2px)),
+    linear-gradient(180deg, #ee1515 50%, #f4f4f4 50%);
+  color: #111;
+}
+[data-skin="pk"] .wd-reveal {
+  border: 4px solid #1a0508;
+  background: radial-gradient(circle at 50% 55%, #ffffff 0 30%, #d8ecf5 70%);
+  box-shadow: 0 0 0 4px var(--pk-red), 0 0 34px rgba(220, 10, 45, 0.5);
+}
+[data-skin="pk"] .wd-name-tag {
+  font-family: var(--font-press-start), var(--font-display);
+  font-size: 0.8rem;
+  background: var(--pk-lcd);
+  color: var(--pk-lcd-dark);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 2px #306230;
+}
+[data-skin="pk"] .wd-btn {
+  border: 2px solid #1a0508;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #ff4b5c, #dc0a2d 55%, #a80020);
+  color: #fff;
+  font-family: var(--font-press-start), var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.35), 0 3px 0 #1a0508;
+}
+[data-skin="pk"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff6b78, #ee1f3f 55%, #b8002a);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.35), 0 3px 0 #1a0508, 0 0 18px rgba(255, 75, 92, 0.55);
+}
+[data-skin="pk"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: #ffcb05;
+  box-shadow: none;
+}
+
+/* ---------- Dresseurs Pokémon : carte de dresseur bleue, badges d'arène, ciel et jaune du logo ---------- */
+[data-skin="pkd"] {
+  --acc: #ffcb05;
+  --acc-ink: #13235b;
+  --acc-soft: rgba(255, 203, 5, 0.16);
+  --acc-link: #ffe27a;
+  --pkd-yellow: #ffcb05;
+  --pkd-blue: #2a75bb;
+  --pkd-navy: #13235b;
+  --pkd-sky: #7ec8f2;
+}
+[data-skin="pkd"] .wd-skin-bg {
+  background:
+    conic-gradient(from 45deg at 50% 50%, rgba(255, 203, 5, 0.06) 0 25%, transparent 25% 50%, rgba(255, 203, 5, 0.06) 50% 75%, transparent 75%) 0 0 / 64px 64px,
+    radial-gradient(900px 500px at 50% -12%, rgba(126, 200, 242, 0.35), transparent 70%),
+    radial-gradient(700px 520px at 0% 110%, rgba(255, 203, 5, 0.16), transparent 70%),
+    linear-gradient(180deg, #1c3f86, #13235b 55%, #0a1434);
+}
+[data-skin="pkd"] .wd-title,
+[data-skin="pkd"] .wd-modal-title {
+  font-family: var(--font-fredoka), var(--font-display);
+  font-weight: 700;
+}
+[data-skin="pkd"] .wd-title {
+  font-size: clamp(2rem, 4.6vw, 3rem);
+  color: var(--pkd-yellow);
+  -webkit-text-stroke: 2px var(--pkd-blue);
+  paint-order: stroke fill;
+  text-shadow: 0 4px 0 #1d4f8f, 0 7px 0 var(--pkd-navy), 0 0 24px rgba(255, 203, 5, 0.35);
+}
+[data-skin="pkd"] .wd-modal-title {
+  color: var(--pkd-yellow);
+  text-shadow: 0 2px 0 var(--pkd-blue);
+}
+/* Panneaux : carte de dresseur (bande titre et rangée de badges) */
+[data-skin="pkd"] .wd-panel {
+  border: 3px solid var(--pkd-yellow);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at calc(100% - 18px) 16px, #e8e8f0 0 5px, #8d8da0 6px, transparent 7px),
+    radial-gradient(circle at calc(100% - 36px) 16px, #4ab0ff 0 5px, #1d4f8f 6px, transparent 7px),
+    radial-gradient(circle at calc(100% - 54px) 16px, #ff7a3d 0 5px, #8a2d00 6px, transparent 7px),
+    radial-gradient(circle at calc(100% - 72px) 16px, #7fd36b 0 5px, #2b6b1f 6px, transparent 7px),
+    linear-gradient(180deg, rgba(42, 117, 187, 0.95) 0 32px, transparent 32px),
+    linear-gradient(180deg, rgba(25, 55, 120, 0.97), rgba(14, 30, 72, 0.98));
+  box-shadow: 0 0 0 2px var(--pkd-navy), 0 16px 36px -18px rgba(0, 0, 0, 0.9);
+}
+[data-skin="pkd"] .wd-cell {
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.3), inset 0 3px 0 rgba(255, 255, 255, 0.16);
+}
+[data-skin="pkd"] .wd-th {
+  font-family: var(--font-fredoka), var(--font-display);
+  font-weight: 700;
+  font-size: 0.78rem;
+  color: var(--pkd-navy);
+  background: var(--pkd-yellow);
+  border-radius: 9999px;
+}
+/* Avatars : médaillon façon badge d'arène */
+[data-skin="pkd"] .wd-av {
+  border: 3px solid var(--pkd-yellow);
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 35%, #bfe6ff, #7ec8f2 60%, #2a75bb);
+  box-shadow: 0 0 0 2px var(--pkd-navy), 0 0 12px rgba(255, 203, 5, 0.45);
+}
+[data-skin="pkd"] .wd-hint,
+[data-skin="pkd"] .wd-hint-reveal {
+  border-radius: 16px;
+  border-color: rgba(255, 203, 5, 0.55);
+}
+[data-skin="pkd"] .wd-srch {
+  border: 3px solid var(--pkd-yellow);
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #1f4b9a, #13235b);
+  padding-left: 0.4rem;
+}
+[data-skin="pkd"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 3px var(--pkd-blue), 0 0 24px rgba(255, 203, 5, 0.45);
+}
+[data-skin="pkd"] .wd-srch input::placeholder {
+  color: #a9c8ee;
+}
+/* Pastille : badge étoile */
+[data-skin="pkd"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.2rem;
+  height: 2.2rem;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  background: linear-gradient(160deg, #fff1a8, var(--pkd-yellow) 45%, #c98f00);
+  color: var(--pkd-navy);
+  font-size: 1rem;
+  line-height: 1;
+}
+[data-skin="pkd"] .wd-sug-box {
+  border: 3px solid var(--pkd-yellow);
+  border-radius: 16px;
+  background: #13235b;
+}
+[data-skin="pkd"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 203, 5, 0.18);
+  box-shadow: inset 4px 0 0 var(--pkd-yellow);
+}
+[data-skin="pkd"] .wd-modal {
+  border: 3px solid var(--pkd-yellow);
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, var(--pkd-blue) 0 46px, transparent 46px),
+    radial-gradient(420px 220px at 50% 0%, rgba(126, 200, 242, 0.25), transparent 70%),
+    linear-gradient(180deg, #1c3f86, #0e1e48);
+}
+[data-skin="pkd"] .wd-modal-icon {
+  border: 0;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  background: linear-gradient(160deg, #fff1a8, var(--pkd-yellow) 45%, #c98f00);
+  color: var(--pkd-navy);
+}
+[data-skin="pkd"] .wd-reveal {
+  border: 4px solid var(--pkd-yellow);
+  box-shadow: 0 0 0 3px var(--pkd-blue), 0 0 34px rgba(255, 203, 5, 0.45);
+}
+[data-skin="pkd"] .wd-name-tag {
+  font-family: var(--font-fredoka), var(--font-display);
+  font-weight: 700;
+  background: var(--pkd-yellow);
+  color: var(--pkd-navy);
+  border-radius: 9999px;
+}
+[data-skin="pkd"] .wd-btn {
+  border: 0;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #ffe066, var(--pkd-yellow) 55%, #e0a800);
+  color: var(--pkd-navy);
+  font-family: var(--font-fredoka), var(--font-display);
+  font-weight: 700;
+  box-shadow: inset 0 -3px 0 #b58200, 0 0 0 2px var(--pkd-blue);
+}
+[data-skin="pkd"] .wd-btn:hover {
+  box-shadow: inset 0 -3px 0 #b58200, 0 0 0 2px var(--pkd-blue), 0 0 20px rgba(255, 203, 5, 0.55);
+}
+[data-skin="pkd"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--pkd-yellow);
+  box-shadow: inset 0 0 0 2px rgba(255, 203, 5, 0.6);
+}
