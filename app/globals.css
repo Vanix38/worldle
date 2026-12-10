@@ -3439,3 +3439,151 @@ body {
   clip-path: none;
   text-shadow: none;
 }
+
+/* ---------- The Boys : propagande Vought (bleu nuit, étoiles, cape du Protecteur) + éclaboussures de sang ---------- */
+[data-skin="tb"] {
+  --acc: #4f9dff;
+  --acc-ink: #050b18;
+  --acc-soft: rgba(79, 157, 255, 0.15);
+  --acc-link: #8fc1ff;
+  --tb-blue: #4f9dff;
+  --tb-red: #d1121f;
+  --tb-cape: repeating-linear-gradient(90deg, #d1121f 0 6px, #f4f6fb 6px 12px);
+}
+[data-skin="tb"] .wd-skin-bg {
+  background:
+    radial-gradient(14px 12px at 82% 18%, rgba(170, 8, 18, 0.55), transparent 70%),
+    radial-gradient(5px 5px at 85% 23%, rgba(170, 8, 18, 0.6), transparent 70%),
+    radial-gradient(3px 3px at 79% 13%, rgba(170, 8, 18, 0.6), transparent 70%),
+    radial-gradient(26px 20px at 9% 76%, rgba(150, 6, 14, 0.4), transparent 70%),
+    radial-gradient(6px 6px at 13% 70%, rgba(150, 6, 14, 0.5), transparent 70%),
+    radial-gradient(900px 420px at 50% -8%, rgba(40, 90, 200, 0.45), transparent 70%),
+    radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1.6px) 0 0 / 22px 22px,
+    linear-gradient(180deg, #0a1630, #060d1d 55%, #03070f);
+}
+[data-skin="tb"] .wd-title,
+[data-skin="tb"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="tb"] .wd-title {
+  font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+  color: #f4f6fb;
+  text-shadow: 0 2px 0 #050b18, 0 0 22px rgba(79, 157, 255, 0.45);
+}
+[data-skin="tb"] .wd-modal-title {
+  color: #f4f6fb;
+  text-shadow: 0 0 14px rgba(79, 157, 255, 0.5);
+}
+/* Panneaux : brochure Vought, liseré rayé rouge et blanc de la cape en haut */
+[data-skin="tb"] .wd-panel {
+  border: 1px solid rgba(143, 193, 255, 0.28);
+  border-radius: 4px;
+  background:
+    var(--tb-cape) left top / 100% 3px no-repeat,
+    radial-gradient(500px 160px at 50% 0%, rgba(79, 157, 255, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(14, 28, 58, 0.96), rgba(6, 13, 29, 0.97));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+/* Cases : badge « certifié Vought » à coins coupés */
+[data-skin="tb"] .wd-cell {
+  border-radius: 3px;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+[data-skin="tb"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0.1em;
+  color: #cfe2ff;
+}
+[data-skin="tb"] .wd-av {
+  border: 2px solid #f4f6fb;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px var(--tb-blue), 3px 3px 0 2px var(--tb-red);
+}
+[data-skin="tb"] .wd-hint,
+[data-skin="tb"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(143, 193, 255, 0.4);
+}
+[data-skin="tb"] .wd-srch {
+  border: 2px solid rgba(143, 193, 255, 0.35);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #0f1f40, #08112a);
+  padding-left: 0.55rem;
+}
+[data-skin="tb"] .wd-srch:focus-within {
+  border-color: var(--tb-blue);
+  box-shadow: 0 0 18px rgba(79, 157, 255, 0.45);
+}
+[data-skin="tb"] .wd-srch input::placeholder {
+  color: #9fb3d6;
+}
+[data-skin="tb"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle, #1b3d7a, #0a1630);
+  color: #f4f6fb;
+  font-size: 1.35rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px #f4f6fb, 0 0 0 2px var(--tb-red);
+}
+[data-skin="tb"] .wd-sug-box {
+  border: 1px solid rgba(143, 193, 255, 0.4);
+  border-radius: 4px;
+  background: #0a1630;
+}
+[data-skin="tb"] .wd-opt[aria-selected="true"] {
+  background: rgba(79, 157, 255, 0.2);
+}
+[data-skin="tb"] .wd-modal {
+  border: 1px solid rgba(143, 193, 255, 0.35);
+  border-radius: 6px;
+  background:
+    var(--tb-cape) left top / 100% 4px no-repeat,
+    radial-gradient(18px 14px at 92% 88%, rgba(170, 8, 18, 0.45), transparent 70%),
+    radial-gradient(420px 200px at 50% 0%, rgba(79, 157, 255, 0.2), transparent 70%),
+    linear-gradient(180deg, #102244, #070e20);
+}
+[data-skin="tb"] .wd-modal-icon {
+  border: 2px solid #f4f6fb;
+  background: var(--tb-blue);
+  color: #050b18;
+}
+[data-skin="tb"] .wd-reveal {
+  border: 3px solid #f4f6fb;
+  box-shadow: 0 0 0 3px var(--tb-blue), 0 0 26px rgba(79, 157, 255, 0.5);
+}
+[data-skin="tb"] .wd-name-tag {
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+[data-skin="tb"] .wd-btn {
+  border: 0;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #5aa8ff, #2a6fd6);
+  color: #fff;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.25);
+}
+[data-skin="tb"] .wd-btn:hover {
+  background: linear-gradient(180deg, #74b6ff, #3a80e6);
+  box-shadow: 0 0 16px rgba(79, 157, 255, 0.55);
+}
+[data-skin="tb"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--acc-link);
+  box-shadow: none;
+}
