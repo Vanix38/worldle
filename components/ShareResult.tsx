@@ -12,7 +12,8 @@ import { CharacterAvatar } from "@/components/CharacterAvatar";
 interface ShareResultProps {
   character: Character;
   guessCount: number;
-  onNewGame: () => void;
+  /** Sans ce bouton quand la fenêtre propose déjà la suite (voir GameModeSuggestions). */
+  onNewGame?: () => void;
   /** Libellé du bouton (« Jouer en mode infini » après le défi du jour). */
   newGameLabel?: string;
 }
@@ -149,16 +150,18 @@ export function ShareResult({ character, guessCount, onNewGame, newGameLabel = "
         </Button>
       </div>
 
-      <Button
-        variant="success"
-        size="md"
-        type="button"
-        className="inline-flex w-full items-center justify-center gap-2"
-        onClick={onNewGame}
-        aria-label={stripAccents(newGameLabel)}
-      >
-        {stripAccents(newGameLabel)}
-      </Button>
+      {onNewGame ? (
+        <Button
+          variant="success"
+          size="md"
+          type="button"
+          className="inline-flex w-full items-center justify-center gap-2"
+          onClick={onNewGame}
+          aria-label={stripAccents(newGameLabel)}
+        >
+          {stripAccents(newGameLabel)}
+        </Button>
+      ) : null}
     </div>
   );
 }

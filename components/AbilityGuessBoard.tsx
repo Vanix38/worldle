@@ -277,9 +277,8 @@ export function AbilityGuessBoard({ universeId, abilities, keys = LOL_ABILITY_KE
             </p>
           ) : null}
           <p className="text-center text-sm text-gray-300">{stripAccents(abilityLabel)}</p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>
