@@ -4078,28 +4078,30 @@ body {
   color: var(--ed-cyan);
 }
 
-/* ---------- Dark Souls III : cendres et braises de la Première Flamme ---------- */
-/* Gris cendre froid + braise orange (distinct de l'or d'Elden Ring), pierre ébréchée, capitales Cinzel. */
+/* ---------- Dark Souls III : Irithyll de la Vallée boréale, lune et givre ---------- */
+/* Ardoise nocturne + givre turquoise et lune pâle (distinct de l'or d'Elden Ring, du feu de Dark Souls / Sekiro
+   et du bleu des âmes de Demon's Souls), pierre ébréchée, capitales Cinzel. */
 [data-skin="d3"] {
-  --acc: #e0773a;
-  --acc-ink: #120b07;
-  --acc-soft: rgba(224, 119, 58, 0.14);
-  --acc-link: #f3c39a;
-  --d3-ash: #8f8a82;
-  --d3-bone: #ddd6c8;
-  --d3-ember: #ff8a3d;
+  --acc: #5fd1c2;
+  --acc-ink: #061210;
+  --acc-soft: rgba(95, 209, 194, 0.14);
+  --acc-link: #b9efe7;
+  --d3-ash: #7f8c99;
+  --d3-bone: #e4eef0;
+  --d3-frost: #7fe3d5;
   --d3-chip: polygon(0 4px, 4px 0, 38% 0, 41% 2px, 44% 0, calc(100% - 5px) 0, 100% 5px, 100% 62%, calc(100% - 2px) 65%, 100% 68%, 100% calc(100% - 3px), calc(100% - 3px) 100%, 30% 100%, 27% calc(100% - 2px), 24% 100%, 3px 100%, 0 calc(100% - 4px));
 }
 [data-skin="d3"] .wd-skin-bg {
   background:
-    radial-gradient(3px 3px at 12% 82%, rgba(255, 150, 70, 0.8), transparent 70%),
-    radial-gradient(2px 2px at 27% 64%, rgba(255, 170, 90, 0.7), transparent 70%),
-    radial-gradient(2px 2px at 71% 77%, rgba(255, 140, 60, 0.75), transparent 70%),
-    radial-gradient(3px 3px at 86% 58%, rgba(255, 160, 80, 0.6), transparent 70%),
-    radial-gradient(2px 2px at 54% 88%, rgba(255, 130, 50, 0.7), transparent 70%),
-    radial-gradient(900px 380px at 50% 112%, rgba(214, 90, 30, 0.38), transparent 70%),
-    radial-gradient(700px 500px at 50% -10%, rgba(150, 150, 150, 0.10), transparent 70%),
-    linear-gradient(180deg, #151515, #0d0c0b 55%, #0a0806);
+    radial-gradient(3px 3px at 12% 82%, rgba(170, 240, 232, 0.8), transparent 70%),
+    radial-gradient(2px 2px at 27% 64%, rgba(210, 248, 244, 0.7), transparent 70%),
+    radial-gradient(2px 2px at 71% 77%, rgba(150, 230, 222, 0.75), transparent 70%),
+    radial-gradient(3px 3px at 86% 58%, rgba(200, 245, 240, 0.6), transparent 70%),
+    radial-gradient(2px 2px at 54% 88%, rgba(140, 220, 212, 0.7), transparent 70%),
+    radial-gradient(260px 260px at 82% 6%, rgba(230, 244, 246, 0.16), transparent 70%),
+    radial-gradient(900px 380px at 50% 112%, rgba(60, 150, 150, 0.30), transparent 70%),
+    radial-gradient(700px 500px at 50% -10%, rgba(120, 150, 170, 0.12), transparent 70%),
+    linear-gradient(180deg, #121821, #0b1016 55%, #080b0f);
 }
 [data-skin="d3"] .wd-title,
 [data-skin="d3"] .wd-modal-title {
@@ -4111,21 +4113,21 @@ body {
 }
 [data-skin="d3"] .wd-title {
   font-size: clamp(1.9rem, 4.6vw, 3rem);
-  text-shadow: 0 0 2px #000, 0 2px 0 #000, 0 0 22px rgba(255, 120, 50, 0.35);
+  text-shadow: 0 0 2px #000, 0 2px 0 #000, 0 0 22px rgba(95, 209, 194, 0.35);
 }
 [data-skin="d3"] .wd-panel {
   border-radius: 0;
-  border: 1px solid rgba(143, 138, 130, 0.45);
-  border-bottom-color: rgba(224, 119, 58, 0.55);
-  background: linear-gradient(180deg, rgba(26, 25, 24, 0.95), rgba(14, 13, 12, 0.96));
-  box-shadow: 0 1px 0 rgba(255, 138, 61, 0.25), 0 18px 40px -20px rgba(0, 0, 0, 0.95);
+  border: 1px solid rgba(127, 140, 153, 0.45);
+  border-bottom-color: rgba(95, 209, 194, 0.55);
+  background: linear-gradient(180deg, rgba(22, 30, 40, 0.95), rgba(11, 16, 22, 0.96));
+  box-shadow: 0 1px 0 rgba(127, 227, 213, 0.25), 0 18px 40px -20px rgba(0, 0, 0, 0.95);
 }
 /* Cases en pierre ébréchée avec une braise qui couve en bas. */
 [data-skin="d3"] .wd-cell {
   border-radius: 0;
   border-width: 1.5px;
   clip-path: var(--d3-chip);
-  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.35), inset 0 -10px 14px -10px rgba(255, 120, 50, 0.35);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.35), inset 0 -10px 14px -10px rgba(95, 209, 194, 0.35);
   font-family: var(--font-cinzel), Georgia, serif;
   font-size: 0.78rem;
   font-weight: 700;
@@ -4139,10 +4141,10 @@ body {
   width: 40%;
   height: 1px;
   transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent, rgba(255, 150, 70, 0.75), transparent);
+  background: linear-gradient(90deg, transparent, rgba(170, 240, 232, 0.75), transparent);
 }
 [data-skin="d3"] .wd-ok {
-  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.3), inset 0 -14px 18px -10px rgba(255, 150, 70, 0.5);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.3), inset 0 -14px 18px -10px rgba(170, 240, 232, 0.5);
 }
 [data-skin="d3"] .wd-th {
   font-family: var(--font-cinzel), Georgia, serif;
@@ -4150,34 +4152,34 @@ body {
   font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #b9b2a5;
+  color: #a9bac6;
 }
 [data-skin="d3"] .wd-av {
   border: 1.5px solid var(--d3-ash);
   border-radius: 2px;
-  box-shadow: 0 0 0 2px #0d0c0b, 0 4px 12px -2px rgba(255, 120, 50, 0.45);
+  box-shadow: 0 0 0 2px #0b1016, 0 4px 12px -2px rgba(95, 209, 194, 0.45);
 }
 [data-skin="d3"] .wd-hint,
 [data-skin="d3"] .wd-hint-reveal {
   border-radius: 0;
-  border-color: rgba(143, 138, 130, 0.45);
+  border-color: rgba(127, 140, 153, 0.45);
   font-family: var(--font-cinzel), Georgia, serif;
   font-weight: 600;
 }
 [data-skin="d3"] .wd-hint[data-state="available"],
 [data-skin="d3"] .wd-hint[data-state="open"] {
-  border-color: rgba(224, 119, 58, 0.7);
-  box-shadow: 0 0 14px rgba(255, 120, 50, 0.28);
+  border-color: rgba(95, 209, 194, 0.7);
+  box-shadow: 0 0 14px rgba(95, 209, 194, 0.28);
 }
 [data-skin="d3"] .wd-srch {
-  border: 1px solid rgba(143, 138, 130, 0.55);
+  border: 1px solid rgba(127, 140, 153, 0.55);
   border-radius: 0;
-  background: linear-gradient(180deg, #1a1918, #100f0e);
-  box-shadow: inset 0 -1px 0 rgba(255, 138, 61, 0.35);
+  background: linear-gradient(180deg, #17202a, #0d131a);
+  box-shadow: inset 0 -1px 0 rgba(127, 227, 213, 0.35);
 }
 [data-skin="d3"] .wd-srch:focus-within {
-  border-color: var(--d3-ember);
-  box-shadow: inset 0 -1px 0 var(--d3-ember), 0 0 22px rgba(255, 120, 50, 0.3);
+  border-color: var(--d3-frost);
+  box-shadow: inset 0 -1px 0 var(--d3-frost), 0 0 22px rgba(95, 209, 194, 0.3);
 }
 [data-skin="d3"] .wd-srch input {
   font-family: var(--font-cinzel), Georgia, serif;
@@ -4186,42 +4188,42 @@ body {
   letter-spacing: 0.04em;
 }
 [data-skin="d3"] .wd-srch input::placeholder {
-  color: #8a847a;
+  color: #7d8c98;
 }
 [data-skin="d3"] .wd-deco {
   display: flex;
   flex: none;
   align-items: center;
   justify-content: center;
-  color: var(--d3-ember);
+  color: var(--d3-frost);
   font-size: 1.15rem;
-  text-shadow: 0 0 10px rgba(255, 120, 50, 0.9);
+  text-shadow: 0 0 10px rgba(95, 209, 194, 0.9);
 }
 [data-skin="d3"] .wd-sug-box {
-  border: 1px solid rgba(143, 138, 130, 0.45);
+  border: 1px solid rgba(127, 140, 153, 0.45);
   border-radius: 0;
-  background: #121110;
+  background: #0f151c;
 }
 [data-skin="d3"] .wd-opt[aria-selected="true"] {
-  box-shadow: inset 2px 0 0 var(--d3-ember);
-  background: rgba(224, 119, 58, 0.08);
+  box-shadow: inset 2px 0 0 var(--d3-frost);
+  background: rgba(95, 209, 194, 0.08);
 }
 [data-skin="d3"] .wd-modal {
-  border: 1px solid rgba(143, 138, 130, 0.6);
+  border: 1px solid rgba(127, 140, 153, 0.6);
   border-radius: 0;
-  background: radial-gradient(520px 240px at 50% 110%, rgba(214, 90, 30, 0.22), transparent 70%), linear-gradient(180deg, #1a1918, #0d0c0b);
+  background: radial-gradient(520px 240px at 50% 110%, rgba(60, 150, 150, 0.22), transparent 70%), linear-gradient(180deg, #17202a, #0b1016);
 }
 [data-skin="d3"] .wd-modal-icon {
-  border: 1px solid var(--d3-ember);
+  border: 1px solid var(--d3-frost);
   border-radius: 50%;
-  background: #1a1918;
-  color: var(--d3-ember);
-  box-shadow: 0 0 16px rgba(255, 120, 50, 0.45);
+  background: #17202a;
+  color: var(--d3-frost);
+  box-shadow: 0 0 16px rgba(95, 209, 194, 0.45);
 }
 [data-skin="d3"] .wd-reveal {
   border: 1.5px solid var(--d3-ash);
   border-radius: 0;
-  box-shadow: 0 0 0 5px #0d0c0b, 0 0 0 6px rgba(224, 119, 58, 0.45), 0 10px 34px rgba(255, 120, 50, 0.3);
+  box-shadow: 0 0 0 5px #0b1016, 0 0 0 6px rgba(95, 209, 194, 0.45), 0 10px 34px rgba(95, 209, 194, 0.3);
 }
 [data-skin="d3"] .wd-name-tag {
   border-radius: 0;
@@ -4231,9 +4233,9 @@ body {
   text-transform: uppercase;
 }
 [data-skin="d3"] .wd-btn {
-  border: 1px solid rgba(143, 138, 130, 0.7);
+  border: 1px solid rgba(127, 140, 153, 0.7);
   border-radius: 0;
-  background: linear-gradient(180deg, #24211e, #141210);
+  background: linear-gradient(180deg, #1d2834, #111820);
   color: var(--d3-bone);
   font-family: var(--font-cinzel), Georgia, serif;
   font-weight: 700;
@@ -4241,9 +4243,9 @@ body {
   text-transform: uppercase;
 }
 [data-skin="d3"] .wd-btn:hover {
-  border-color: var(--d3-ember);
-  color: #fff1e4;
-  box-shadow: 0 0 16px rgba(255, 120, 50, 0.35);
+  border-color: var(--d3-frost);
+  color: #effbf9;
+  box-shadow: 0 0 16px rgba(95, 209, 194, 0.35);
 }
 [data-skin="d3"] .wd-btn-ghost {
   border-color: transparent;
