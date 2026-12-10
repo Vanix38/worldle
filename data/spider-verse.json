@@ -1,0 +1,913 @@
+{
+  "id": "spider-verse",
+  "name": "Spider-Verse",
+  "category": "films-series",
+  "fieldMapping": {
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "description": "État du personnage à la dernière œuvre prise en compte (films d'animation Sony). Valeurs possibles : Décédé, En Vie, Inconnu."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Espèce ou type (humain, Asgardien, Kree, etc.). Orange si au moins une entrée est commune avec la cible."
+    },
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "description": "Genre du personnage. Valeurs possibles : Femme, Homme."
+    },
+    "alignment": {
+      "header": "Alignement",
+      "fonction": "Classique",
+      "description": "Camp moral du personnage. Valeurs : gentil, méchant, neutre."
+    },
+    "abilities": {
+      "header": "Capacités",
+      "fonction": "Multivalue",
+      "description": "Pouvoirs, compétences ou particularités du personnage à l’écran (liste). Orange si au moins une entrée est commune avec la cible."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Classique",
+      "description": "Organisation ou équipe principale (Avengers, Wakanda, etc.)."
+    },
+    "firstAppearance": {
+      "header": "Première apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "2018": [
+          "Venom",
+          "Spider-Man : New Generation"
+        ],
+        "2023": [
+          "Spider-Man : Across the Spider-Verse"
+        ]
+      },
+      "description": "Première œuvre de la franchise où le personnage apparaît ; la colonne compare l'ordre de sortie. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "hint1": {
+      "header": "Année de sortie",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Année (première apparition à l'écran)",
+        "icon": "FaCalendarAlt",
+        "order": 1
+      },
+      "description": "Indice : année de première apparition à l’écran."
+    },
+    "actor": {
+      "header": "Acteur",
+      "fonction": "Recherche",
+      "description": "Nom de l’acteur ou doubleur, utilisé pour la recherche (non affiché dans la grille ni en indice)."
+    },
+    "hint3": {
+      "header": "Films et œuvres",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Films et œuvres",
+        "icon": "FaFilm",
+        "order": 2
+      },
+      "description": "Indice : films et séries où le personnage apparaît."
+    },
+    "hint4": {
+      "header": "Initiales",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Initiales du nom",
+        "icon": "FaFont",
+        "order": 3
+      },
+      "description": "Indice final : initiales du nom du personnage."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Alias et noms alternatifs utilisés pour la recherche (non affichés dans la grille)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "order": [
+        "Très Facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Choix de difficulté au setup uniquement (pas une colonne de jeu). Ordre : Très Facile → Impossible."
+    }
+  },
+  "characters": [
+    {
+      "id": "miles_morales-spider_verse-8311B",
+      "name": "Miles Morales",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "M.M.",
+      "alignment": "gentil",
+      "actor": "Shameik Moore"
+    },
+    {
+      "id": "gwen_stacy-spider_verse-8311B",
+      "name": "Gwen Stacy",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Gwen",
+        "Ghost-Spider",
+        "Spider-Woman",
+        "Gwen Stacy"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "G.S.",
+      "alignment": "gentil",
+      "actor": "Hailee Steinfeld"
+    },
+    {
+      "id": "peter_b_parker-spider_verse-8311B",
+      "name": "Peter B. Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Man",
+        "Spidey",
+        "Peter Benjamin Parker",
+        "Peter Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Intellectuelles",
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "P.B.P.",
+      "alignment": "gentil",
+      "actor": "Jake Johnson"
+    },
+    {
+      "id": "spider_cochon-spider_verse-8311B",
+      "name": "Spider-Cochon",
+      "status": "En Vie",
+      "aliases": [
+        "Peter Porker",
+        "Spider-Ham"
+      ],
+      "species": [
+        "Cochon",
+        "Mutant"
+      ],
+      "gender": "Homme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Ham : Piégé dans un Jambon, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "S.C.",
+      "alignment": "gentil",
+      "actor": "John Mulaney"
+    },
+    {
+      "id": "spider_noir-spider_verse-8311B",
+      "name": "Spider-Noir",
+      "status": "En Vie",
+      "aliases": [
+        "Peter Parker",
+        "Spider-Man Noir"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "S.N.",
+      "alignment": "gentil",
+      "actor": "Nicolas Cage"
+    },
+    {
+      "id": "peni_parker-spider_verse-8311B",
+      "name": "Peni Parker",
+      "status": "En Vie",
+      "aliases": [
+        "SP//dr",
+        "Peni Parker"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Intellectuelles",
+        "Technologiques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "P.P.",
+      "alignment": "gentil",
+      "actor": "Kimiko Glenn"
+    },
+    {
+      "id": "miguel_o_hara-spider_verse-8311B",
+      "name": "Miguel O'Hara",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Man 2099"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Spider Gang (Spider-Verse)",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "M.O.",
+      "alignment": "neutre",
+      "actor": "Oscar Isaac"
+    },
+    {
+      "id": "spot-spider_verse-8311B",
+      "name": "Spot",
+      "status": "En Vie",
+      "aliases": [
+        "La Tache",
+        "The Spot",
+        "Jonathan Ohnn"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Alchemax",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Intellectuelles",
+        "Multiverselles",
+        "Téléportation"
+      ],
+      "difficulty": "Facile",
+      "hint4": "S.",
+      "alignment": "méchant",
+      "actor": "Jason Schwartzman"
+    },
+    {
+      "id": "wilson_fisk-spider_verse-1610",
+      "name": "Wilson Fisk (Spider-Verse · Terre-1610)",
+      "status": "En Vie",
+      "aliases": [
+        "Le Caïd",
+        "Kingpin",
+        "Wilson Grant Fisk",
+        "Wilson Fisk"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Wilson Fisk",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "W.F.",
+      "alignment": "méchant",
+      "actor": "Liev Schreiber"
+    },
+    {
+      "id": "aaron_davis-spider_verse-8311B",
+      "name": "Aaron Davis",
+      "status": "Décédé",
+      "aliases": [
+        "Le Rôdeur",
+        "Prowler",
+        "Aaron Davis"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Wilson Fisk",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Technologiques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "A.D.",
+      "alignment": "méchant",
+      "actor": "Mahershala Ali"
+    },
+    {
+      "id": "rio_morales-spider_verse-8311B",
+      "name": "Rio Morales",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint4": "R.M.",
+      "alignment": "gentil",
+      "actor": "Luna Lauren Velez"
+    },
+    {
+      "id": "jefferson_morales-spider_verse-8311B",
+      "name": "Jefferson Morales",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "NYPD",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation, Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Policières"
+      ],
+      "difficulty": "Facile",
+      "hint4": "J.M.",
+      "alignment": "gentil",
+      "actor": "Brian Tyree Henry"
+    },
+    {
+      "id": "abner_jenkins-spider_verse-8311B",
+      "name": "Abner Jenkins",
+      "status": "En Vie",
+      "aliases": [
+        "Beetle"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "A.J.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "alonzo_lonnie_lincoln-spider_verse-8311B",
+      "name": "Alonzo \"Lonnie\" Lincoln",
+      "status": "En Vie",
+      "aliases": [
+        "Tombstone",
+        "Lonnie Lincoln",
+        "Alonzo \"Lonnie\" Lincoln"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Alchemax",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "A.L.L.",
+      "alignment": "méchant",
+      "actor": "Marvin Jones III"
+    },
+    {
+      "id": "antonio_rodriguez-spider_verse-8311B",
+      "name": "Antonio Rodriguez",
+      "status": "En Vie",
+      "aliases": [
+        "Armadillo"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "A.R.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "benjamin_ben_parker-spider_verse-8311B",
+      "name": "Benjamin \"Ben\" Parker",
+      "status": "Décédé",
+      "aliases": [
+        "Uncle Ben",
+        "Benjamin \"Ben\" Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "B.B.P.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "blackie_drago-spider_verse-8311B",
+      "name": "Blackie Drago",
+      "status": "En Vie",
+      "aliases": [
+        "Vulture"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "B.D.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "c_weber-spider_verse-8311B",
+      "name": "C. Weber",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Brooklyn Visions Academy",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "C.W.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "dmitri_smerdyakov-spider_verse-8311B",
+      "name": "Dmitri Smerdyakov",
+      "status": "En Vie",
+      "aliases": [
+        "Chameleon",
+        "Dmitri Smerdyakov"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "D.S.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "eugene_patilio-spider_verse-8311B",
+      "name": "Eugene Patilio",
+      "status": "En Vie",
+      "aliases": [
+        "Frog-Man"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "E.P.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "ganke_lee-spider_verse-8311B",
+      "name": "Ganke Lee",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "G.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "hammerhead-spider_verse-8311B",
+      "name": "Hammerhead",
+      "status": "En Vie",
+      "aliases": [
+        "Tête de Marteau",
+        "Joseph",
+        "Hammerhead"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Empire de Wilson Fisk",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [
+        "Direction criminelle",
+        "Surhumaines"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "H.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "herman_schultz-spider_verse-8311B",
+      "name": "Herman Schultz",
+      "status": "En Vie",
+      "aliases": [
+        "Shocker",
+        "Herman Schultz"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "H.S.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "jessica_drew-spider_verse-8311B",
+      "name": "Jessica Drew",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Woman"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Spider-Society",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "J.D.",
+      "alignment": "gentil",
+      "actor": "Issa Rae"
+    },
+    {
+      "id": "john_jonah_jameson_jr-spider_verse-8311B",
+      "name": "J. Jonah Jameson Jr.",
+      "status": "En Vie",
+      "aliases": [
+        "Triple J",
+        "J.J.J.",
+        "John Jonah Jameson Jr."
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "GRVN",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "J.J.J.J.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "maria_morales-spider_verse-8311B",
+      "name": "Maria Morales",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.M.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "mary_jane_mj_parker_nee_watson-spider_verse-8311B",
+      "name": "Mary Jane \"MJ\" Parker, née Watson",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.J.M.P.N.W.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "maximus_gargan-spider_verse-8311B",
+      "name": "Maximus Gargan",
+      "status": "En Vie",
+      "aliases": [
+        "Scorpion",
+        "Maximus Gargan"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [
+        "Technologiques",
+        "Surhumaines"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "M.G.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "maxwell_markham-spider_verse-8311B",
+      "name": "Maxwell Markham",
+      "status": "En Vie",
+      "aliases": [
+        "Grizzly"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : Across the Spider-Verse",
+      "hint1": "2023",
+      "hint3": "Spider-Man : Across the Spider-Verse",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.M.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "maybelle_may_parker_nee_reilly-spider_verse-8311B",
+      "name": "May Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Tante May",
+        "Maybelle Parker",
+        "May Parker"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "M.P.",
+      "alignment": "gentil",
+      "actor": "Lily Tomlin"
+    },
+    {
+      "id": "calleros-spider_verse-8311B",
+      "name": "Calleros",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Brooklyn Visions Academy",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "C.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "norman_norm_osborn-spider_verse-8311B",
+      "name": "Norman \"Norm\" Osborn",
+      "status": "Décédé",
+      "aliases": [
+        "Green Goblin"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "N.N.O.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "dr_olivia_liv_octavius-spider_verse-8311B",
+      "name": "Dr. Olivia \"Liv\" Octavius",
+      "status": "En Vie",
+      "aliases": [
+        "Doctor Octopus",
+        "Doc Ock"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "D.O.L.O.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "radioactive_spider-spider_verse-8311B",
+      "name": "Radioactive Spider",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "A spider mutate",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "richard_fisk-spider_verse-8311B",
+      "name": "Richard Fisk",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.F.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "rose-spider_verse-8311B",
+      "name": "Rose",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stan_lee-spider_verse-8311B",
+      "name": "Stan Lee",
+      "status": "En Vie",
+      "aliases": [
+        "Stan Lee"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Venom",
+      "hint1": "2018",
+      "hint3": "Venom",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "vanessa_fisk_nee_marianna-spider_verse-8311B",
+      "name": "Vanessa Fisk, née Marianna",
+      "status": "Décédé",
+      "aliases": [
+        "Vanessa Fisk",
+        "Marianna"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Wilson Fisk",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "V.F.N.M.",
+      "alignment": "neutre",
+      "actor": "Lake Bell"
+    },
+    {
+      "id": "wilson_fisk-spider_verse-8311B",
+      "name": "Wilson Fisk (Spider-Verse · Terre-8311B)",
+      "status": "En Vie",
+      "aliases": [
+        "Kingpin",
+        "Wilson Fisk"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Wilson Fisk",
+      "firstAppearance": "Spider-Man : New Generation",
+      "hint1": "2018",
+      "hint3": "Spider-Man : New Generation",
+      "abilities": [
+        "Surhumaines",
+        "Direction criminelle"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "W.F.",
+      "alignment": "méchant",
+      "actor": "Liev Schreiber"
+    }
+  ]
+}

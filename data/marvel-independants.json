@@ -1,0 +1,3183 @@
+{
+  "id": "marvel-independants",
+  "name": "Marvel : films indépendants",
+  "category": "films-series",
+  "fieldMapping": {
+    "universe": {
+      "header": "Saga",
+      "fonction": "Classique",
+      "description": "Saga de films du personnage : Blade, Daredevil (avec Elektra), Ghost Rider, Punisher ou Homme-Chose."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "description": "État du personnage à la dernière œuvre prise en compte (Blade, Daredevil, Elektra, Ghost Rider, Punisher, Homme-Chose). Valeurs possibles : Décédé, En Vie, Inconnu."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Espèce ou type (humain, Asgardien, Kree, etc.). Orange si au moins une entrée est commune avec la cible."
+    },
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "description": "Genre du personnage. Valeurs possibles : Femme, Homme."
+    },
+    "alignment": {
+      "header": "Alignement",
+      "fonction": "Classique",
+      "description": "Camp moral du personnage. Valeurs : gentil, méchant, neutre."
+    },
+    "abilities": {
+      "header": "Capacités",
+      "fonction": "Multivalue",
+      "description": "Pouvoirs, compétences ou particularités du personnage à l’écran (liste). Orange si au moins une entrée est commune avec la cible."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Classique",
+      "description": "Organisation ou équipe principale (Avengers, Wakanda, etc.)."
+    },
+    "firstAppearance": {
+      "header": "Première apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "1998": [
+          "Blade"
+        ],
+        "2002": [
+          "Blade II"
+        ],
+        "2003": [
+          "Daredevil"
+        ],
+        "2004": [
+          "Blade : Trinity",
+          "Le Punisher"
+        ],
+        "2005": [
+          "Elektra",
+          "Homme-Chose"
+        ],
+        "2006": [
+          "Blade : La Série (Saison 1)"
+        ],
+        "2007": [
+          "Ghost Rider"
+        ],
+        "2008": [
+          "Punisher: War Zone"
+        ],
+        "2012": [
+          "Ghost Rider : L'Esprit de vengeance"
+        ]
+      },
+      "description": "Première œuvre de la franchise où le personnage apparaît ; la colonne compare l'ordre de sortie. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "hint1": {
+      "header": "Année de sortie",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Année (première apparition à l'écran)",
+        "icon": "FaCalendarAlt",
+        "order": 1
+      },
+      "description": "Indice : année de première apparition à l’écran."
+    },
+    "actor": {
+      "header": "Acteur",
+      "fonction": "Recherche",
+      "description": "Nom de l’acteur ou doubleur, utilisé pour la recherche (non affiché dans la grille ni en indice)."
+    },
+    "hint3": {
+      "header": "Films et œuvres",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Films et œuvres",
+        "icon": "FaFilm",
+        "order": 2
+      },
+      "description": "Indice : films et séries où le personnage apparaît."
+    },
+    "hint4": {
+      "header": "Initiales",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Initiales du nom",
+        "icon": "FaFont",
+        "order": 3
+      },
+      "description": "Indice final : initiales du nom du personnage."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Alias et noms alternatifs utilisés pour la recherche (non affichés dans la grille)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "order": [
+        "Très Facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Choix de difficulté au setup uniquement (pas une colonne de jeu). Ordre : Très Facile → Impossible."
+    }
+  },
+  "characters": [
+    {
+      "id": "eric_brooks-independants-26320",
+      "name": "Eric Brooks (Blade)",
+      "status": "En Vie",
+      "aliases": [
+        "Blade",
+        "Eric Brooks"
+      ],
+      "species": [
+        "Humain",
+        "Vampire"
+      ],
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade, Blade II, Blade : Trinity, Deadpool & Wolverine",
+      "abilities": [
+        "Monstrueuses",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Très Facile",
+      "hint4": "E.B.",
+      "alignment": "gentil",
+      "actor": "Wesley Snipes"
+    },
+    {
+      "id": "matt_murdock-independants-701306",
+      "name": "Matt Murdock",
+      "aliases": [
+        "Daredevil",
+        "Le Démon de Hell's Kitchen",
+        "Matt Murdock"
+      ],
+      "status": "En Vie",
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil, Elektra",
+      "abilities": [
+        "Surhumaines",
+        "Arts Martiaux"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Facile",
+      "hint4": "M.M.",
+      "alignment": "gentil",
+      "actor": "Ben Affleck"
+    },
+    {
+      "id": "wilson_fisk-independants-701306",
+      "name": "Wilson Fisk",
+      "status": "En Vie",
+      "aliases": [
+        "Le Caïd",
+        "Kingpin",
+        "Wilson Grant Fisk",
+        "Wilson Fisk"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Crime organisé",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Facile",
+      "hint4": "W.F.",
+      "alignment": "méchant",
+      "actor": "Michael Clarke Duncan"
+    },
+    {
+      "id": "bullseye-independants-701306",
+      "name": "Bullseye",
+      "status": "En Vie",
+      "aliases": [
+        "Bullseye",
+        "Lester"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Militaires",
+        "Arts Martiaux"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Facile",
+      "hint4": "B.",
+      "alignment": "méchant",
+      "actor": "Colin Farrell"
+    },
+    {
+      "id": "foggy_nelson-independants-701306",
+      "name": "Foggy Nelson",
+      "status": "En Vie",
+      "aliases": [
+        "Foggy",
+        "Franklin Nelson",
+        "Foggy Nelson"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Nelson & Murdock",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Intellectuelles"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "F.N.",
+      "alignment": "gentil",
+      "actor": "Jon Favreau"
+    },
+    {
+      "id": "stick-independants-701306",
+      "name": "Stick",
+      "status": "En Vie",
+      "aliases": [
+        "Stick",
+        "Maître Stick (films Fox)"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Ordre du Chaste",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [
+        "Arts Martiaux",
+        "Mystiques"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "gentil",
+      "actor": "Terence Stamp"
+    },
+    {
+      "id": "kirigi-independants-701306",
+      "name": "Kirigi",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "La Main",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [
+        "Arts Martiaux",
+        "Vitesse"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Facile",
+      "hint4": "K.",
+      "alignment": "méchant",
+      "actor": "Will Yun Lee"
+    },
+    {
+      "id": "elektra_natchios-independants-701306",
+      "name": "Elektra Natchios",
+      "aliases": [
+        "Elektra",
+        "Elektra Natchios"
+      ],
+      "status": "En Vie",
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil, Elektra, Deadpool & Wolverine",
+      "abilities": [
+        "Arts Martiaux",
+        "Mystiques"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Facile",
+      "hint4": "E.N.",
+      "alignment": "neutre",
+      "actor": "Jennifer Garner"
+    },
+    {
+      "id": "johnny_blaze-independants-121347",
+      "name": "Johnny Blaze",
+      "aliases": [
+        "Ghost Rider",
+        "Motard Fantôme"
+      ],
+      "status": "En Vie",
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider, Ghost Rider : L'Esprit de vengeance",
+      "abilities": [
+        "Démoniaques",
+        "Pyrokinésiques",
+        "Mystiques"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Très Facile",
+      "hint4": "J.B.",
+      "alignment": "neutre",
+      "actor": "Nicolas Cage"
+    },
+    {
+      "id": "blackheart-independants-121347",
+      "name": "Blackheart",
+      "status": "Décédé",
+      "aliases": [
+        "Cœur Noir",
+        "Blackheart"
+      ],
+      "species": "Démon",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [
+        "Démoniaques",
+        "Magiques"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "B.",
+      "alignment": "méchant",
+      "actor": "Wes Bentley"
+    },
+    {
+      "id": "mephistopheles-independants-121347",
+      "name": "Méphistophélès",
+      "status": "En Vie",
+      "aliases": [
+        "Méphisto",
+        "Mephistopheles",
+        "Le Diable",
+        "Roarke"
+      ],
+      "species": "Démon",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider, Ghost Rider : L'Esprit de vengeance",
+      "abilities": [
+        "Démoniaques",
+        "Magiques"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "méchant",
+      "actor": "Peter Fonda, Ciarán Hinds"
+    },
+    {
+      "id": "carter_slade-independants-121347",
+      "name": "Carter Slade",
+      "status": "Décédé",
+      "aliases": [
+        "Ghost Rider",
+        "Cavalier Fantôme",
+        "Phantom Rider"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [
+        "Démoniaques",
+        "Magiques"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Facile",
+      "hint4": "C.S.",
+      "alignment": "gentil",
+      "actor": "Sam Elliott"
+    },
+    {
+      "id": "mack-independants-121347",
+      "name": "Mack",
+      "status": "En Vie",
+      "aliases": [
+        "Mack"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "gentil",
+      "actor": "Donal Logue"
+    },
+    {
+      "id": "frank_castle-independants-47281",
+      "name": "Frank Castle (Punisher: War Zone)",
+      "status": "En Vie",
+      "aliases": [
+        "Le Punisher",
+        "Punisher",
+        "Frank Castle"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Militaires",
+        "Arts Martiaux"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "F.C.",
+      "alignment": "gentil",
+      "actor": "Ray Stevenson"
+    },
+    {
+      "id": "billy_russotti-independants-47281",
+      "name": "Billy Russotti",
+      "aliases": [
+        "Jigsaw",
+        "The Beaut",
+        "Billy Russoti"
+      ],
+      "status": "Décédé",
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Organisation criminelle",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Militaires"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Facile",
+      "hint4": "B.R.",
+      "alignment": "méchant",
+      "actor": "Dominic West"
+    },
+    {
+      "id": "james_russotti-independants-47281",
+      "name": "James Russotti",
+      "status": "Décédé",
+      "aliases": [
+        "Loony Bin Jim",
+        "LBJ",
+        "James Russoti"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Organisation criminelle",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "J.R.",
+      "alignment": "méchant",
+      "actor": "Doug Hutchison"
+    },
+    {
+      "id": "paul_budiansky-independants-47281",
+      "name": "Paul Budiansky",
+      "status": "En Vie",
+      "aliases": [
+        "Paul Budiansky"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "FBI",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Policières"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "P.B.",
+      "alignment": "gentil",
+      "actor": "Colin Salmon"
+    },
+    {
+      "id": "martin_soap-independants-47281",
+      "name": "Martin Soap",
+      "status": "En Vie",
+      "aliases": [
+        "Detective Soap",
+        "Martin Soap"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "NYPD",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Policières"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "M.S.",
+      "alignment": "gentil",
+      "actor": "Dash Mihok"
+    },
+    {
+      "id": "frank_castle-independants-58732",
+      "name": "Frank Castle (Le Punisher)",
+      "status": "En Vie",
+      "aliases": [
+        "Le Punisher",
+        "Punisher",
+        "Frank Castle"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Militaires",
+        "Arts Martiaux"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "F.C.",
+      "alignment": "gentil",
+      "actor": "Thomas Jane"
+    },
+    {
+      "id": "howard_saint-independants-58732",
+      "name": "Howard Saint",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Organisation criminelle Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Direction criminelle"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Très Facile",
+      "hint4": "H.S.",
+      "alignment": "méchant",
+      "actor": "John Travolta"
+    },
+    {
+      "id": "quentin_glass-independants-58732",
+      "name": "Quentin Glass",
+      "status": "Décédé",
+      "aliases": [
+        "Quentin Glass"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Organisation criminelle Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Direction criminelle"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "Q.G.",
+      "alignment": "méchant",
+      "actor": "Will Patton"
+    },
+    {
+      "id": "ted_sallis-independants-58460",
+      "name": "Ted Sallis (Homme-Chose, 2005)",
+      "aliases": [
+        "Ted Sallis",
+        "Homme-Chose",
+        "Man-Thing"
+      ],
+      "status": "Décédé",
+      "species": "Créature des marais",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [
+        "Monstrueuses"
+      ],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "T.S.",
+      "alignment": "méchant",
+      "actor": "Conan Stevens"
+    },
+    {
+      "id": "jared_nomak-independants-26320",
+      "name": "Jared Nomak",
+      "status": "Décédé",
+      "aliases": [
+        "Nomak",
+        "Jared Nomak"
+      ],
+      "species": [
+        "Mutant",
+        "Vampire"
+      ],
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Monstrueuses",
+        "Surhumaines"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "J.N.",
+      "alignment": "méchant",
+      "actor": "Luke Goss"
+    },
+    {
+      "id": "drake-independants-26320",
+      "name": "Drake",
+      "aliases": [
+        "Dracula"
+      ],
+      "status": "Décédé",
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Vampires",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Monstrueuses",
+        "Métamorphose"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "D.",
+      "alignment": "méchant",
+      "actor": "Dominic Purcell"
+    },
+    {
+      "id": "abigail_whistler-independants-26320",
+      "name": "Abigail Whistler",
+      "status": "En Vie",
+      "aliases": [
+        "Abby",
+        "Abigail Whistler"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Équipe de Blade",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Militaires",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "A.W.",
+      "alignment": "gentil",
+      "actor": "Jessica Biel"
+    },
+    {
+      "id": "abraham_whistler-independants-26320",
+      "name": "Abraham Whistler",
+      "status": "En Vie",
+      "aliases": [
+        "Whistler",
+        "Poppy",
+        "Abraham Whistler"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Équipe de Blade",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade, Blade II, Blade : Trinity",
+      "abilities": [
+        "Militaires",
+        "Intellectuelles"
+      ],
+      "universe": "Blade",
+      "difficulty": "Très Facile",
+      "hint4": "A.W.",
+      "alignment": "gentil",
+      "actor": "Kris Kristofferson"
+    },
+    {
+      "id": "asad-independants-26320",
+      "name": "Asad",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "A.",
+      "alignment": "neutre",
+      "actor": "Danny John-Jules"
+    },
+    {
+      "id": "asher_talos-independants-26320",
+      "name": "Asher Talos",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Famille Talos",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "A.T.",
+      "alignment": "méchant",
+      "actor": "Callum Keith Rennie"
+    },
+    {
+      "id": "carter_kounen-independants-26320",
+      "name": "Carter Kounen",
+      "status": "Décédé",
+      "aliases": [
+        "Carter Kounen"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Maison Damaskinos",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Intellectuelles"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "C.K.",
+      "alignment": "méchant",
+      "actor": "Karel Roden"
+    },
+    {
+      "id": "charlotte-independants-26320",
+      "name": "Charlotte",
+      "status": "Décédé",
+      "aliases": [
+        "Charlotte"
+      ],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "chase-independants-26320",
+      "name": "Chase",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Marcus Van Sciver",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "chupa-independants-26320",
+      "name": "Chupa",
+      "status": "Décédé",
+      "aliases": [
+        "Chupa"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Régénération"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": "Matt Schulze"
+    },
+    {
+      "id": "crease-independants-26320",
+      "name": "Crease",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "curtis_webb-independants-26320",
+      "name": "Curtis Webb",
+      "status": "Décédé",
+      "aliases": [
+        "Curtis Webb"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "C.W.",
+      "alignment": "neutre",
+      "actor": "Tim Guinee"
+    },
+    {
+      "id": "danica_talos-independants-26320",
+      "name": "Danica Talos",
+      "status": "Décédé",
+      "aliases": [
+        "Danica Talos"
+      ],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "Maison Talos",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Surhumaines",
+        "Régénération"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "D.T.",
+      "alignment": "méchant",
+      "actor": "Parker Posey"
+    },
+    {
+      "id": "danny_milano-independants-26320",
+      "name": "Danny Milano",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "D.M.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "deacon_frost-independants-26320",
+      "name": "Deacon Frost",
+      "status": "Décédé",
+      "aliases": [
+        "Deacon Frost",
+        "La Magra"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [
+        "Monstrueuses",
+        "Surhumaines"
+      ],
+      "universe": "Blade",
+      "difficulty": "Très Facile",
+      "hint4": "D.F.",
+      "alignment": "méchant",
+      "actor": "Stephen Dorff"
+    },
+    {
+      "id": "dieter_reinhardt-independants-26320",
+      "name": "Dieter Reinhardt",
+      "status": "Décédé",
+      "aliases": [
+        "Reinhardt",
+        "Dieter Reinhardt"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Régénération"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "D.R.",
+      "alignment": "méchant",
+      "actor": "Ron Perlman"
+    },
+    {
+      "id": "eli_damaskinos-independants-26320",
+      "name": "Eli Damaskinos",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "E.D.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "gilles_de_rais-independants-26320",
+      "name": "Gilles de Rais",
+      "status": "Décédé",
+      "aliases": [
+        "White Prince",
+        "Prince"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "G.D.R.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "gitano_dragonetti-independants-26320",
+      "name": "Gitano Dragonetti",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "G.D.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "hannibal_king-independants-26320",
+      "name": "Hannibal King",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "H.K.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "isabella_van_sciver-independants-26320",
+      "name": "Isabella Van Sciver",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "I.V.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "jarko_grimwood-independants-26320",
+      "name": "Jarko Grimwood",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "J.G.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "jennifer-independants-26320",
+      "name": "Jennifer",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "J.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "josh_frohmeyer-independants-26320",
+      "name": "Josh Frohmeyer",
+      "status": "Décédé",
+      "aliases": [
+        "Scud",
+        "Toad Boy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Équipe de Blade",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Technologiques"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "J.F.",
+      "alignment": "gentil",
+      "actor": "Norman Reedus"
+    },
+    {
+      "id": "karen_jenson-independants-26320",
+      "name": "Karen Jenson",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [
+        "Intellectuelles",
+        "Sciences"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "K.J.",
+      "alignment": "gentil",
+      "actor": "N'Bushe Wright"
+    },
+    {
+      "id": "krista_starr-independants-26320",
+      "name": "Krista Starr",
+      "status": "En Vie",
+      "aliases": [
+        "Catherine",
+        "Carol"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "K.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "lighthammer-independants-26320",
+      "name": "Lighthammer",
+      "status": "Décédé",
+      "aliases": [
+        "Lighthammer"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "L.",
+      "alignment": "méchant",
+      "actor": "Daz Crawford"
+    },
+    {
+      "id": "lisa_starr-independants-26320",
+      "name": "Lisa Starr",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "L.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "magra-independants-26320",
+      "name": "Magra",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Blood God",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "M.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "marcus_van_sciver-independants-26320",
+      "name": "Marcus Van Sciver",
+      "status": "En Vie",
+      "aliases": [
+        "Shopkeep",
+        "Marcus Van Sciver"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "House of Chthon",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "M.V.S.",
+      "alignment": "méchant",
+      "actor": "Neil Jackson"
+    },
+    {
+      "id": "martin_vreede-independants-26320",
+      "name": "Martin Vreede",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "M.V.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "mercury-independants-26320",
+      "name": "Mercury",
+      "status": "Décédé",
+      "aliases": [
+        "Mercury"
+      ],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "Deacon Frost",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [
+        "Surhumaines",
+        "Monstrueuses"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "méchant",
+      "actor": "Arly Jover"
+    },
+    {
+      "id": "nyssa_damaskinos-independants-26320",
+      "name": "Nyssa Damaskinos",
+      "status": "Décédé",
+      "aliases": [
+        "Nyssa"
+      ],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Facile",
+      "hint4": "N.D.",
+      "alignment": "gentil",
+      "actor": "Leonor Varela"
+    },
+    {
+      "id": "officer_krieger-independants-26320",
+      "name": "Officer Krieger",
+      "status": "Décédé",
+      "aliases": [
+        "Officer Kreiger"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "O.K.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "pearl-independants-26320",
+      "name": "Pearl",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "P.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "priest-independants-26320",
+      "name": "Priest",
+      "status": "Décédé",
+      "aliases": [
+        "Priest"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Moyen",
+      "hint4": "P.",
+      "alignment": "méchant",
+      "actor": "Tony Curran"
+    },
+    {
+      "id": "quinn-independants-26320",
+      "name": "Quinn",
+      "status": "Décédé",
+      "aliases": [
+        "Mr. Crispy"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "Q.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "racquel-independants-26320",
+      "name": "Racquel",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "R.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "ray_collins-independants-26320",
+      "name": "Ray Collins",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "R.C.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "ray_cumberland-independants-26320",
+      "name": "Ray Cumberland",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "F.B.I.",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "R.C.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "robert_brooks-independants-26320",
+      "name": "Robert Brooks",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "R.B.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "rush-independants-26320",
+      "name": "Rush",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "R.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "shen_lu_wei-independants-26320",
+      "name": "Shen Lu Wei",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Blade",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "S.L.W.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "snowman-independants-26320",
+      "name": "Snowman",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "sommerfield-independants-26320",
+      "name": "Sommerfield",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "taylor-independants-26320",
+      "name": "Taylor",
+      "status": "En Vie",
+      "aliases": [
+        "Mr. Taylor",
+        "Taylor"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "T.",
+      "alignment": "neutre",
+      "actor": "Malcolm Stewart"
+    },
+    {
+      "id": "vanessa_brooks-independants-26320",
+      "name": "Vanessa Brooks",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "Vampires",
+      "firstAppearance": "Blade",
+      "hint1": "1998",
+      "hint3": "Blade",
+      "abilities": [
+        "Monstrueuses",
+        "Surhumaines"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "V.B.",
+      "alignment": "méchant",
+      "actor": "Sanaa Lathan"
+    },
+    {
+      "id": "verlaine-independants-26320",
+      "name": "Verlaine",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Vampire",
+      "gender": "Femme",
+      "affiliation": "Bloodpack",
+      "firstAppearance": "Blade II",
+      "hint1": "2002",
+      "hint3": "Blade II",
+      "abilities": [
+        "Surhumaines",
+        "Arts Martiaux"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "V.",
+      "alignment": "méchant",
+      "actor": "Marit Velle Kile"
+    },
+    {
+      "id": "werewolf-independants-26320",
+      "name": "Werewolf",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Werewolf",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Métamorphose",
+        "Animales"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "W.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "wilson_hale-independants-26320",
+      "name": "Wilson Hale",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "FBI",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Policières"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "W.H.",
+      "alignment": "gentil",
+      "actor": "Michael Anthony Rawlins"
+    },
+    {
+      "id": "xedric_demacherlier-independants-26320",
+      "name": "Xedric Demacherlier",
+      "status": "Décédé",
+      "aliases": [
+        "Steppin' Razor"
+      ],
+      "species": "Vampire",
+      "gender": "Homme",
+      "affiliation": "Vampires",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [
+        "Surhumaines",
+        "Monstrueuses"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "X.D.",
+      "alignment": "méchant",
+      "actor": "Bokeem Woodbine"
+    },
+    {
+      "id": "zack_starr-independants-26320",
+      "name": "Zack Starr",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Équipe de Blade",
+      "firstAppearance": "Blade : La Série (Saison 1)",
+      "hint1": "2006",
+      "hint3": "Blade : La Série (Saison 1)",
+      "abilities": [
+        "Espionnage"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "Z.S.",
+      "alignment": "gentil",
+      "actor": "David Kopp"
+    },
+    {
+      "id": "zoe_sommerfield-independants-26320",
+      "name": "Zoe Sommerfield",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Nightstalkers",
+      "firstAppearance": "Blade : Trinity",
+      "hint1": "2004",
+      "hint3": "Blade : Trinity",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Blade",
+      "difficulty": "Impossible",
+      "hint4": "Z.S.",
+      "alignment": "neutre",
+      "actor": "Haili Page"
+    },
+    {
+      "id": "abby_miller-independants-701306",
+      "name": "Abby Miller",
+      "status": "En Vie",
+      "aliases": [
+        "Le Trésor",
+        "The Treasure",
+        "Abby Miller"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Les Chastes",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [
+        "Arts Martiaux"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "A.M.",
+      "alignment": "gentil",
+      "actor": "Kirsten Prout"
+    },
+    {
+      "id": "benjamin_ben_urich-independants-701306",
+      "name": "Ben Urich",
+      "status": "En Vie",
+      "aliases": [
+        "Ben Urich",
+        "Benjamin Urich"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "New York Post",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Intellectuelles"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "B.U.",
+      "alignment": "gentil",
+      "actor": "Joe Pantoliano"
+    },
+    {
+      "id": "daunte_jackson-independants-701306",
+      "name": "Daunte Jackson",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "D.J.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "edward_eddie_fallon-independants-701306",
+      "name": "Edward Fallon",
+      "status": "En Vie",
+      "aliases": [
+        "Fixer",
+        "Eddie Fallon",
+        "Edward Fallon"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "E.F.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "jonathan_jack_murdock-independants-701306",
+      "name": "Jack Murdock",
+      "status": "Décédé",
+      "aliases": [
+        "Battlin' Jack",
+        "The Devil",
+        "Jonathan Murdock",
+        "Jack Murdock"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "J.M.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "jose_quesada-independants-701306",
+      "name": "Jose Quesada",
+      "status": "Décédé",
+      "aliases": [
+        "Jose Quesada"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "J.Q.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "josie-independants-701306",
+      "name": "Josie",
+      "status": "En Vie",
+      "aliases": [
+        "Josie"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "J.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "karen_page-independants-701306",
+      "name": "Karen Page",
+      "status": "En Vie",
+      "aliases": [
+        "Karen Page"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Nelson and Murdock",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "K.P.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "lisa_tazio-independants-701306",
+      "name": "Lisa Tazio",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "L.T.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "mark_miller-independants-701306",
+      "name": "Mark Miller",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Facile",
+      "hint4": "M.M.",
+      "alignment": "neutre",
+      "actor": "Goran Visnjic"
+    },
+    {
+      "id": "mccabe-independants-701306",
+      "name": "McCabe",
+      "status": "Décédé",
+      "aliases": [
+        "McCabe"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Elektra",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "gentil",
+      "actor": "Colin Cunningham"
+    },
+    {
+      "id": "nikolas_natchios-independants-701306",
+      "name": "Nikolas Natchios",
+      "status": "Décédé",
+      "aliases": [
+        "Nikolas Natchios"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Moyen",
+      "hint4": "N.N.",
+      "alignment": "neutre",
+      "actor": "Erick Avari"
+    },
+    {
+      "id": "robert_mckenzie-independants-701306",
+      "name": "Robert McKenzie",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "R.M.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "roshi-independants-701306",
+      "name": "Roshi",
+      "status": "En Vie",
+      "aliases": [
+        "Master Roshi"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "The Hand",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "R.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "stan_lee-independants-701306",
+      "name": "Stan Lee (Daredevil)",
+      "status": "En Vie",
+      "aliases": [
+        "Stan Lee"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "S.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stone-independants-701306",
+      "name": "Stone",
+      "status": "Décédé",
+      "aliases": [
+        "Stone"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "The Hand",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "tudo_sokuto-independants-701306",
+      "name": "Tudo Sokuto",
+      "status": "Décédé",
+      "aliases": [
+        "Tattoo"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "La Main",
+      "firstAppearance": "Elektra",
+      "hint1": "2005",
+      "hint3": "Elektra",
+      "abilities": [
+        "Mystiques",
+        "Arts Martiaux"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "T.S.",
+      "alignment": "méchant",
+      "actor": "Chris Ackerman"
+    },
+    {
+      "id": "wesley_owen_welch-independants-701306",
+      "name": "Wesley Owen Welch",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Wilson Fisk",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "W.O.W.",
+      "alignment": "méchant",
+      "actor": "Leland Orser"
+    },
+    {
+      "id": "william_everett-independants-701306",
+      "name": "William Everett",
+      "status": "En Vie",
+      "aliases": [
+        "Father Everett"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Daredevil",
+      "hint1": "2003",
+      "hint3": "Daredevil",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Daredevil",
+      "difficulty": "Impossible",
+      "hint4": "W.E.",
+      "alignment": "gentil",
+      "actor": "Derrick O'Connor"
+    },
+    {
+      "id": "abigor-independants-121347",
+      "name": "Abigor",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Démon",
+      "gender": "Homme",
+      "affiliation": "Blackheart",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "A.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "barton_blaze-independants-121347",
+      "name": "Barton Blaze",
+      "status": "Décédé",
+      "aliases": [
+        "Barton Blaze"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "B.B.",
+      "alignment": "neutre",
+      "actor": "Brett Cullen"
+    },
+    {
+      "id": "benedict-independants-121347",
+      "name": "Benedict",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Ghost Rider : L'Esprit de vengeance",
+      "hint1": "2012",
+      "hint3": "Ghost Rider : L'Esprit de vengeance",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "B.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "daniel_danny_ketch-independants-121347",
+      "name": "Daniel \"Danny\" Ketch",
+      "status": "En Vie",
+      "aliases": [
+        "Anti-Christ"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Ghost Rider : L'Esprit de vengeance",
+      "hint1": "2012",
+      "hint3": "Ghost Rider : L'Esprit de vengeance",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "D.D.K.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "edwards-independants-121347",
+      "name": "Edwards",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "E.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "gressil-independants-121347",
+      "name": "Gressil",
+      "status": "Décédé",
+      "aliases": [
+        "Gressil"
+      ],
+      "species": "Démon",
+      "gender": "Homme",
+      "affiliation": "Blackheart",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [
+        "Démoniaques"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "G.",
+      "alignment": "méchant",
+      "actor": "Laurence Breuls"
+    },
+    {
+      "id": "jack_dolan-independants-121347",
+      "name": "Jack Dolan",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "J.D.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "methodius-independants-121347",
+      "name": "Methodius",
+      "status": "Décédé",
+      "aliases": [
+        "Methodius"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Ordre des moines",
+      "firstAppearance": "Ghost Rider : L'Esprit de vengeance",
+      "hint1": "2012",
+      "hint3": "Ghost Rider : L'Esprit de vengeance",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "méchant",
+      "actor": "Christopher Lambert"
+    },
+    {
+      "id": "moreau-independants-121347",
+      "name": "Moreau",
+      "status": "Décédé",
+      "aliases": [
+        "Moreau"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Ordre des moines",
+      "firstAppearance": "Ghost Rider : L'Esprit de vengeance",
+      "hint1": "2012",
+      "hint3": "Ghost Rider : L'Esprit de vengeance",
+      "abilities": [
+        "Mystiques"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "M.",
+      "alignment": "gentil",
+      "actor": "Idris Elba"
+    },
+    {
+      "id": "nadya_ketch-independants-121347",
+      "name": "Nadya Ketch",
+      "status": "En Vie",
+      "aliases": [
+        "Nadya Ketch",
+        "Nadya"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Ghost Rider : L'Esprit de vengeance",
+      "hint1": "2012",
+      "hint3": "Ghost Rider : L'Esprit de vengeance",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Moyen",
+      "hint4": "N.K.",
+      "alignment": "neutre",
+      "actor": "Violante Placido"
+    },
+    {
+      "id": "roxanne_simpson-independants-121347",
+      "name": "Roxanne Simpson",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "R.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stuart-independants-121347",
+      "name": "Stuart",
+      "status": "En Vie",
+      "aliases": [
+        "Stuart"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "3News",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "wallow-independants-121347",
+      "name": "Wallow",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Démon",
+      "gender": "Homme",
+      "affiliation": "Blackheart",
+      "firstAppearance": "Ghost Rider",
+      "hint1": "2007",
+      "hint3": "Ghost Rider",
+      "abilities": [
+        "Démoniaques",
+        "Monstrueuses"
+      ],
+      "universe": "Ghost Rider",
+      "difficulty": "Impossible",
+      "hint4": "W.",
+      "alignment": "méchant",
+      "actor": "Daniel Frederiksen"
+    },
+    {
+      "id": "angela_donatelli-independants-47281",
+      "name": "Angela Donatelli",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "A.D.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "carlos-independants-47281",
+      "name": "Carlos",
+      "status": "Décédé",
+      "aliases": [
+        "Carlos"
+      ],
+      "species": "",
+      "gender": "Homme",
+      "affiliation": "The Punisher",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "C.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "carmine_gazzera-independants-47281",
+      "name": "Carmine Gazzera",
+      "status": "Décédé",
+      "aliases": [
+        "Pittsy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "C.G.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "cristu_bulat-independants-47281",
+      "name": "Cristu Bulat",
+      "status": "En Vie",
+      "aliases": [
+        "Cristu Bulat"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Famille Bulat",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "C.B.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "francis_david_frank_castle_jr-independants-47281",
+      "name": "Francis David \"Frank\" Castle Jr.",
+      "status": "Décédé",
+      "aliases": [
+        "Francis David \"Frank\" Castle Jr."
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "F.D.F.C.J.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "gaitano_cesare-independants-47281",
+      "name": "Gaitano Cesare",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "G.C.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "grace_donatelli-independants-47281",
+      "name": "Grace Donatelli",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "G.D.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "ink-independants-47281",
+      "name": "Ink",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Jigsaw",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "I.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "linus_lieberman-independants-47281",
+      "name": "Linus Lieberman",
+      "status": "Décédé",
+      "aliases": [
+        "Microchip",
+        "Micro",
+        "Linus Lieberman"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Le Punisher",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Technologiques",
+        "Intellectuelles"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "L.L.",
+      "alignment": "gentil",
+      "actor": "Wayne Knight"
+    },
+    {
+      "id": "lisa_barbara_castle-independants-47281",
+      "name": "Lisa Barbara Castle",
+      "status": "Décédé",
+      "aliases": [
+        "Lisa Barbara Castle"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "L.B.C.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "mrs_lieberman-independants-47281",
+      "name": "Mrs. Lieberman",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "M.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "nicky_donatelli-independants-47281",
+      "name": "Nicky Donatelli",
+      "status": "Décédé",
+      "aliases": [
+        "Nicky Donatelli",
+        "Nicky"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "FBI",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Policières"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "N.D.",
+      "alignment": "gentil",
+      "actor": "Romano Orzari"
+    },
+    {
+      "id": "tiberiu_bulat-independants-47281",
+      "name": "Tiberiu Bulat",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Punisher: War Zone",
+      "hint1": "2008",
+      "hint3": "Punisher: War Zone",
+      "abilities": [
+        "Direction criminelle"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "T.B.",
+      "alignment": "méchant",
+      "actor": "Aubert Pallascio"
+    },
+    {
+      "id": "alonzo_lonnie_lincoln-independants-58732",
+      "name": "Alonzo \"Lonnie\" Lincoln",
+      "status": "Décédé",
+      "aliases": [
+        "Tombstone",
+        "Lonnie Lincoln",
+        "Alonzo \"Lonnie\" Lincoln"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Direction criminelle"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "A.L.L.",
+      "alignment": "méchant",
+      "actor": "Tom Nowicki"
+    },
+    {
+      "id": "david_dave_daniels-independants-58732",
+      "name": "David Daniels",
+      "status": "En Vie",
+      "aliases": [
+        "Spacker Dave",
+        "Dave Daniels",
+        "David A. Grayson"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "D.D.",
+      "alignment": "neutre",
+      "actor": "John Pinette"
+    },
+    {
+      "id": "elizabeth_castle-independants-58732",
+      "name": "Elizabeth Castle",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "E.C.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "francis_frank_castle_sr-independants-58732",
+      "name": "Francis \"Frank\" Castle Sr.",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "F.F.C.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "harry_heck_thornton-independants-58732",
+      "name": "Harry Thornton",
+      "status": "Décédé",
+      "aliases": [
+        "Heck",
+        "Harry Heck"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Howard Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "H.T.",
+      "alignment": "méchant",
+      "actor": "Mark Collie"
+    },
+    {
+      "id": "ivan_vassilovitch_dragovsky-independants-58732",
+      "name": "Ivan Vassilovitch Dragovsky",
+      "status": "Décédé",
+      "aliases": [
+        "Le Russe",
+        "Russian",
+        "The Russian"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Howard Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Surhumaines"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "I.V.D.",
+      "alignment": "méchant",
+      "actor": "Kevin Nash"
+    },
+    {
+      "id": "james_jimmy_weeks-independants-58732",
+      "name": "Jimmy Weeks",
+      "status": "Décédé",
+      "aliases": [
+        "Jimmy",
+        "James Weeks"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "FBI",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Policières"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "J.W.",
+      "alignment": "gentil",
+      "actor": "A. Russell Andrews"
+    },
+    {
+      "id": "joan-independants-58732",
+      "name": "Joan",
+      "status": "En Vie",
+      "aliases": [
+        "Joan"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "J.",
+      "alignment": "neutre",
+      "actor": "Rebecca Romijn"
+    },
+    {
+      "id": "joe_toro-independants-58732",
+      "name": "Joe Toro",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Formerly:",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "J.T.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "john_saint-independants-58732",
+      "name": "John Saint",
+      "status": "Décédé",
+      "aliases": [
+        "John Saint"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Organisation criminelle Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "J.S.",
+      "alignment": "méchant",
+      "actor": "James Carpinello"
+    },
+    {
+      "id": "livia_saint-independants-58732",
+      "name": "Livia Saint",
+      "status": "Décédé",
+      "aliases": [
+        "Livia Saint"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Famille Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "L.S.",
+      "alignment": "méchant",
+      "actor": "Laura Harring"
+    },
+    {
+      "id": "maria_castle-independants-58732",
+      "name": "Maria Castle",
+      "status": "Décédé",
+      "aliases": [
+        "Maria Castle"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "M.C.",
+      "alignment": "neutre",
+      "actor": "Samantha Mathis"
+    },
+    {
+      "id": "micky_duka-independants-58732",
+      "name": "Micky Duka",
+      "status": "En Vie",
+      "aliases": [
+        "Micky Duka",
+        "Micky"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Howard Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Moyen",
+      "hint4": "M.D.",
+      "alignment": "gentil",
+      "actor": "Will Patton"
+    },
+    {
+      "id": "mike_toro-independants-58732",
+      "name": "Mike Toro",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Formerly:",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "M.T.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "robert_saint-independants-58732",
+      "name": "Robert Saint",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Howard Saint",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "R.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stanley_richard_bumpo-independants-58732",
+      "name": "Stanley Richard Bumpo",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "S.R.B.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "william_will_castle-independants-58732",
+      "name": "William \"Will\" Castle",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "Le Punisher",
+      "hint1": "2004",
+      "hint3": "Le Punisher",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Punisher",
+      "difficulty": "Impossible",
+      "hint4": "W.W.C.",
+      "alignment": "neutre",
+      "actor": "Marcus Johns"
+    },
+    {
+      "id": "billy_james-independants-58460",
+      "name": "Billy James",
+      "status": "Décédé",
+      "aliases": [
+        "Billy Boy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "B.J.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "kyle_williams-independants-58460",
+      "name": "Kyle Williams",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [
+        "Policières"
+      ],
+      "universe": "Homme-Chose",
+      "difficulty": "Facile",
+      "hint4": "K.W.",
+      "alignment": "gentil",
+      "actor": "Matthew Le Nevez"
+    },
+    {
+      "id": "rodney_thibadeaux-independants-58460",
+      "name": "Rodney Thibadeaux",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "R.T.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "sarah-independants-58460",
+      "name": "Sarah",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "steve_gerber-independants-58460",
+      "name": "Steve Gerber",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "",
+      "gender": "Homme",
+      "affiliation": "Schist oil-drilling company",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "S.G.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "teri_elizabeth_richards-independants-58460",
+      "name": "Teri Elizabeth Richards",
+      "status": "En Vie",
+      "aliases": [
+        "Teri Richards"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "T.E.R.",
+      "alignment": "neutre",
+      "actor": "Rachael Taylor"
+    },
+    {
+      "id": "val_mayerik-independants-58460",
+      "name": "Val Mayerik",
+      "status": "En Vie",
+      "aliases": [
+        "Val Mayerick"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Bywater",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "V.M.",
+      "alignment": "neutre",
+      "actor": "Brett Leonard"
+    },
+    {
+      "id": "wayne_thibadeoux-independants-58460",
+      "name": "Wayne Thibadeoux",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Homme-Chose",
+      "hint1": "2005",
+      "hint3": "Homme-Chose",
+      "abilities": [
+        "Aucune"
+      ],
+      "universe": "Homme-Chose",
+      "difficulty": "Impossible",
+      "hint4": "W.T.",
+      "alignment": "méchant",
+      "actor": "John Batchelor"
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "id": "amazing-spider-man",
+  "name": "The Amazing Spider-Man",
+  "category": "films-series",
+  "fieldMapping": {
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "description": "État du personnage à la dernière œuvre prise en compte (films 2012 et 2014). Valeurs possibles : Décédé, En Vie, Inconnu."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Espèce ou type (humain, Asgardien, Kree, etc.). Orange si au moins une entrée est commune avec la cible."
+    },
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "description": "Genre du personnage. Valeurs possibles : Femme, Homme."
+    },
+    "alignment": {
+      "header": "Alignement",
+      "fonction": "Classique",
+      "description": "Camp moral du personnage. Valeurs : gentil, méchant, neutre."
+    },
+    "abilities": {
+      "header": "Capacités",
+      "fonction": "Multivalue",
+      "description": "Pouvoirs, compétences ou particularités du personnage à l’écran (liste). Orange si au moins une entrée est commune avec la cible."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Classique",
+      "description": "Organisation ou équipe principale (Avengers, Wakanda, etc.)."
+    },
+    "firstAppearance": {
+      "header": "Première apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "2012": [
+          "The Amazing Spider-Man"
+        ],
+        "2014": [
+          "The Amazing Spider-Man 2"
+        ]
+      },
+      "description": "Première œuvre de la franchise où le personnage apparaît ; la colonne compare l'ordre de sortie. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "hint1": {
+      "header": "Année de sortie",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Année (première apparition à l'écran)",
+        "icon": "FaCalendarAlt",
+        "order": 1
+      },
+      "description": "Indice : année de première apparition à l’écran."
+    },
+    "actor": {
+      "header": "Acteur",
+      "fonction": "Recherche",
+      "description": "Nom de l’acteur ou doubleur, utilisé pour la recherche (non affiché dans la grille ni en indice)."
+    },
+    "hint3": {
+      "header": "Films et œuvres",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Films et œuvres",
+        "icon": "FaFilm",
+        "order": 2
+      },
+      "description": "Indice : films et séries où le personnage apparaît."
+    },
+    "hint4": {
+      "header": "Initiales",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Initiales du nom",
+        "icon": "FaFont",
+        "order": 3
+      },
+      "description": "Indice final : initiales du nom du personnage."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Alias et noms alternatifs utilisés pour la recherche (non affichés dans la grille)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "order": [
+        "Très Facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Choix de difficulté au setup uniquement (pas une colonne de jeu). Ordre : Très Facile → Impossible."
+    }
+  },
+  "characters": [
+    {
+      "id": "max_dillon-webb_verse-120703",
+      "name": "Max Dillon",
+      "status": "En Vie",
+      "aliases": [
+        "Electro",
+        "Maxwell Dillon"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2, Spider-Man : No Way Home",
+      "abilities": [
+        "Energétiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "M.D.",
+      "alignment": "méchant",
+      "actor": "Jamie Foxx"
+    },
+    {
+      "id": "curt_connors-webb_verse-120703",
+      "name": "Curt Connors",
+      "status": "En Vie",
+      "aliases": [
+        "Le Lézard",
+        "Lizard",
+        "Dr. Connors",
+        "Curtis Connors",
+        "Curt Connors"
+      ],
+      "species": "Mutate",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, Spider-Man : No Way Home",
+      "abilities": [
+        "Monstrueuses",
+        "Intellectuelles",
+        "Biochimiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "C.C.",
+      "alignment": "méchant",
+      "actor": "Rhys Ifans"
+    },
+    {
+      "id": "peter_parker-webb_verse-120703",
+      "name": "Peter Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Spider-Man",
+        "Spidey",
+        "The Amazing Spider-Man",
+        "Peter Benjamin Parker",
+        "Peter-Three",
+        "Peter Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2, Spider-Man : No Way Home",
+      "abilities": [
+        "Intellectuelles",
+        "Surhumaines",
+        "Biochimiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "P.P.",
+      "alignment": "gentil",
+      "actor": "Andrew Garfield"
+    },
+    {
+      "id": "may_parker-webb_verse-120703",
+      "name": "May Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Tante May",
+        "May Reilly Parker",
+        "May Parker"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint4": "M.P.",
+      "alignment": "gentil",
+      "actor": "Sally Field"
+    },
+    {
+      "id": "ben_parker-webb_verse-120703",
+      "name": "Ben Parker",
+      "status": "Décédé",
+      "aliases": [
+        "Oncle Ben",
+        "Uncle Ben",
+        "Benjamin Parker",
+        "Ben Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint4": "B.P.",
+      "alignment": "gentil",
+      "actor": "Martin Sheen"
+    },
+    {
+      "id": "gwen_stacy-webb_verse-120703",
+      "name": "Gwen Stacy",
+      "status": "Décédé",
+      "aliases": [
+        "Gwendolyne Maxine Stacy",
+        "Gwen Stacy"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "G.S.",
+      "alignment": "gentil",
+      "actor": "Emma Stone"
+    },
+    {
+      "id": "harry_osborn-webb_verse-120703",
+      "name": "Harry Osborn",
+      "status": "En Vie",
+      "aliases": [
+        "Le Bouffon Vert",
+        "Green Goblin",
+        "Harold Theopolis Osborn",
+        "Harry Osborn"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [
+        "Surhumaines",
+        "Technologiques",
+        "Biochimiques"
+      ],
+      "difficulty": "Facile",
+      "hint4": "H.O.",
+      "alignment": "méchant",
+      "actor": "Dane DeHaan"
+    },
+    {
+      "id": "aleksei_sytsevich-webb_verse-120703",
+      "name": "Aleksei Sytsevich",
+      "status": "En Vie",
+      "aliases": [
+        "Le Rhino",
+        "Rhino",
+        "Aleksei Sytsevich"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [
+        "Technologiques",
+        "Surhumaines"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "A.S.",
+      "alignment": "méchant",
+      "actor": "Paul Giamatti"
+    },
+    {
+      "id": "george_stacy-webb_verse-120703",
+      "name": "George Stacy",
+      "status": "Décédé",
+      "aliases": [
+        "Capitaine Stacy",
+        "Captain Stacy",
+        "George Stacy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "NYPD",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Policières"
+      ],
+      "difficulty": "Facile",
+      "hint4": "G.S.",
+      "alignment": "gentil",
+      "actor": "Denis Leary"
+    },
+    {
+      "id": "richard_parker-webb_verse-120703",
+      "name": "Richard Parker",
+      "status": "Décédé",
+      "aliases": [
+        "Docteur Parker",
+        "Dr. Parker",
+        "Richard Laurence Parker",
+        "Richard Parker"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Intellectuelles"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "R.P.",
+      "alignment": "neutre",
+      "actor": "Campbell Scott"
+    },
+    {
+      "id": "alistair_smythe-webb_verse-120703",
+      "name": "Alistair Smythe",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "A.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "ashley_kafka-webb_verse-120703",
+      "name": "Ashley Kafka",
+      "status": "Décédé",
+      "aliases": [
+        "Dr. Kafka",
+        "Ashley Kafka"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Institut Ravencroft",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [
+        "Sciences"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "A.K.",
+      "alignment": "méchant",
+      "actor": "Marton Csokas"
+    },
+    {
+      "id": "carradine-webb_verse-120703",
+      "name": "Carradine",
+      "status": "En Vie",
+      "aliases": [
+        "Carradine"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "C.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "donald_menken-webb_verse-120703",
+      "name": "Donald Menken",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "D.M.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "eva_predelson-webb_verse-120703",
+      "name": "Eva Predelson",
+      "status": "En Vie",
+      "aliases": [
+        "Eva Predelsson"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "E.P.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "felicia_hardy-webb_verse-120703",
+      "name": "Felicia Hardy",
+      "status": "En Vie",
+      "aliases": [
+        "Chatte Noire",
+        "Black Cat",
+        "Felicia",
+        "Felicia Hardy"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "F.H.",
+      "alignment": "neutre",
+      "actor": "Felicity Jones"
+    },
+    {
+      "id": "genetically_modified_spider-webb_verse-120703",
+      "name": "Genetically Modified Spider",
+      "status": "Décédé",
+      "aliases": [
+        "Oscorp Spider",
+        "Radioactive Spider"
+      ],
+      "species": "A common house spider mutate",
+      "gender": "Femme",
+      "affiliation": "Oscorp Industries",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "G.M.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "gustav_fiers-webb_verse-120703",
+      "name": "Gustav Fiers",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "G.F.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "harold_harry_osborn-webb_verse-120703",
+      "name": "Harold Osborn",
+      "status": "En Vie",
+      "aliases": [
+        "Le Bouffon Vert",
+        "Green Goblin",
+        "Harry Osborn",
+        "Harold Theopolis Osborn",
+        "Harold Osborn"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [
+        "Surhumaines",
+        "Technologiques",
+        "Biochimiques"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "H.O.",
+      "alignment": "méchant",
+      "actor": "Dane DeHaan"
+    },
+    {
+      "id": "helen_stacy-webb_verse-120703",
+      "name": "Helen Stacy",
+      "status": "En Vie",
+      "aliases": [
+        "Helen Stacy"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "H.S.",
+      "alignment": "neutre",
+      "actor": "Kari Coleman"
+    },
+    {
+      "id": "howard_stacy-webb_verse-120703",
+      "name": "Howard Stacy",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "H.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "kinetic_artificial_reactive_intelligence-webb_verse-120703",
+      "name": "Kinetic Artificial Reactive Intelligence",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Artificial Intelligence",
+      "gender": "Femme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "K.A.R.I.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "mary_parker_nee_fitzpatrick-webb_verse-120703",
+      "name": "Mary Parker, née Fitzpatrick",
+      "status": "Décédé",
+      "aliases": [
+        "Mary Parker, née Fitzpatrick"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.P.N.F.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "maybelle_may_parker_nee_reilly-webb_verse-120703",
+      "name": "Maybelle Parker",
+      "status": "En Vie",
+      "aliases": [
+        "Tante May",
+        "May Parker",
+        "Maybelle Parker"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Facile",
+      "hint4": "M.P.",
+      "alignment": "gentil",
+      "actor": "Sally Field"
+    },
+    {
+      "id": "missy_kallenback-webb_verse-120703",
+      "name": "Missy Kallenback",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "M.K.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "norman_osborn-webb_verse-120703",
+      "name": "Norman Osborn",
+      "status": "Décédé",
+      "aliases": [
+        "Norman Osborn"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man 2",
+      "hint1": "2014",
+      "hint3": "The Amazing Spider-Man 2",
+      "abilities": [
+        "Intellectuelles"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "N.O.",
+      "alignment": "méchant",
+      "actor": "Chris Cooper"
+    },
+    {
+      "id": "philip_stacy-webb_verse-120703",
+      "name": "Philip Stacy",
+      "status": "En Vie",
+      "aliases": [
+        "Philip Stacy",
+        "Phillip Stacy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man, The Amazing Spider-Man 2",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "P.S.",
+      "alignment": "neutre",
+      "actor": "Charlie DePew"
+    },
+    {
+      "id": "rajit_ratha-webb_verse-120703",
+      "name": "Rajit Ratha",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.R.",
+      "alignment": "méchant",
+      "actor": ""
+    },
+    {
+      "id": "rodrigo_guevara-webb_verse-120703",
+      "name": "Rodrigo Guevara",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "",
+      "gender": "Homme",
+      "affiliation": "Oscorp",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.G.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "sally_avril-webb_verse-120703",
+      "name": "Sally Avril",
+      "status": "En Vie",
+      "aliases": [
+        "Sally Avril"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.A.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "simon_stacy-webb_verse-120703",
+      "name": "Simon Stacy",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.S.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stan_lee-webb_verse-120703",
+      "name": "Stan Lee",
+      "status": "En Vie",
+      "aliases": [
+        "Stan Lee"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "william_billy_connors-webb_verse-120703",
+      "name": "William \"Billy\" Connors",
+      "status": "En Vie",
+      "aliases": [
+        "Billy"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "The Amazing Spider-Man",
+      "hint1": "2012",
+      "hint3": "The Amazing Spider-Man",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "W.B.C.",
+      "alignment": "neutre",
+      "actor": "Miles Elliot"
+    }
+  ]
+}

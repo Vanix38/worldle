@@ -32,6 +32,14 @@ const SPECIFIC_SYMBOLS_SHARED_FROM: Record<string, string> = {
   "one-piece-manga": "one-piece-anime",
   "cyberpunk-2077": "cyberpunk",
   "cyberpunk-edgerunners": "cyberpunk",
+  "mcu": "marvel-cineverse",
+  "ssu": "marvel-cineverse",
+  "x-men-fox": "marvel-cineverse",
+  "quatre-fantastiques-fox": "marvel-cineverse",
+  "spider-man-raimi": "marvel-cineverse",
+  "amazing-spider-man": "marvel-cineverse",
+  "spider-verse": "marvel-cineverse",
+  "marvel-independants": "marvel-cineverse",
 };
 
 /** Aligné sur `normalizeComparable` dans specific-symbols-display (accents retirés, espaces → tirets). */

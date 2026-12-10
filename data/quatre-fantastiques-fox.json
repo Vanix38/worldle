@@ -1,0 +1,575 @@
+{
+  "id": "quatre-fantastiques-fox",
+  "name": "Les 4 Fantastiques (Fox)",
+  "category": "films-series",
+  "fieldMapping": {
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "description": "État du personnage à la dernière œuvre prise en compte (films 2005 et 2007). Valeurs possibles : Décédé, En Vie, Inconnu."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Espèce ou type (humain, Asgardien, Kree, etc.). Orange si au moins une entrée est commune avec la cible."
+    },
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "description": "Genre du personnage. Valeurs possibles : Femme, Homme."
+    },
+    "alignment": {
+      "header": "Alignement",
+      "fonction": "Classique",
+      "description": "Camp moral du personnage. Valeurs : gentil, méchant, neutre."
+    },
+    "abilities": {
+      "header": "Capacités",
+      "fonction": "Multivalue",
+      "description": "Pouvoirs, compétences ou particularités du personnage à l’écran (liste). Orange si au moins une entrée est commune avec la cible."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Classique",
+      "description": "Organisation ou équipe principale (Avengers, Wakanda, etc.)."
+    },
+    "firstAppearance": {
+      "header": "Première apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "2005": [
+          "4 Fantastiques"
+        ],
+        "2007": [
+          "Les 4 Fantastiques et le Surfer d'Argent"
+        ]
+      },
+      "description": "Première œuvre de la franchise où le personnage apparaît ; la colonne compare l'ordre de sortie. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "hint1": {
+      "header": "Année de sortie",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Année (première apparition à l'écran)",
+        "icon": "FaCalendarAlt",
+        "order": 1
+      },
+      "description": "Indice : année de première apparition à l’écran."
+    },
+    "actor": {
+      "header": "Acteur",
+      "fonction": "Recherche",
+      "description": "Nom de l’acteur ou doubleur, utilisé pour la recherche (non affiché dans la grille ni en indice)."
+    },
+    "hint3": {
+      "header": "Films et œuvres",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Films et œuvres",
+        "icon": "FaFilm",
+        "order": 2
+      },
+      "description": "Indice : films et séries où le personnage apparaît."
+    },
+    "hint4": {
+      "header": "Initiales",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Initiales du nom",
+        "icon": "FaFont",
+        "order": 3
+      },
+      "description": "Indice final : initiales du nom du personnage."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Alias et noms alternatifs utilisés pour la recherche (non affichés dans la grille)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "order": [
+        "Très Facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Choix de difficulté au setup uniquement (pas une colonne de jeu). Ordre : Très Facile → Impossible."
+    }
+  },
+  "characters": [
+    {
+      "id": "reed_richards-fox_fantastiques-121698",
+      "name": "Reed Richards",
+      "status": "En Vie",
+      "aliases": [
+        "Monsieur Fantastique",
+        "Mister Fantastic",
+        "Mr. Fantastic",
+        "Reed Richards"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "4 Fantastiques",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Surhumaines",
+        "Intellectuelles"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "R.R.",
+      "alignment": "gentil",
+      "actor": "Ioan Gruffudd"
+    },
+    {
+      "id": "susan_storm-fox_fantastiques-121698",
+      "name": "Susan Storm",
+      "aliases": [
+        "Femme Invisible",
+        "Invisible Woman",
+        "Sue Storm",
+        "Susan Richards",
+        "Susan Storm"
+      ],
+      "status": "En Vie",
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "4 Fantastiques",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Energétiques",
+        "Surhumaines"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "S.S.",
+      "alignment": "gentil",
+      "actor": "Jessica Alba"
+    },
+    {
+      "id": "johnny_storm-fox_fantastiques-121698",
+      "name": "Johnny Storm",
+      "aliases": [
+        "La Torche Humaine",
+        "Human Torch",
+        "Torche Humaine",
+        "Johnny Storm"
+      ],
+      "status": "En Vie",
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "4 Fantastiques",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Pyrokinésiques"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "J.S.",
+      "alignment": "gentil",
+      "actor": "Chris Evans"
+    },
+    {
+      "id": "ben_grimm-fox_fantastiques-121698",
+      "name": "Ben Grimm",
+      "status": "En Vie",
+      "aliases": [
+        "La Chose",
+        "The Thing",
+        "Benjamin Jacob Grimm",
+        "Ben Grimm"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "4 Fantastiques",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Surhumaines",
+        "Militaires"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "B.G.",
+      "alignment": "gentil",
+      "actor": "Michael Chiklis"
+    },
+    {
+      "id": "victor_von_doom-fox_fantastiques-121698",
+      "name": "Victor von Doom",
+      "aliases": [
+        "Docteur Doom",
+        "Doctor Doom",
+        "Victor von Doom"
+      ],
+      "status": "En Vie",
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Latverie",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Energétiques",
+        "Technologiques",
+        "Surhumaines",
+        "Intellectuelles"
+      ],
+      "difficulty": "Très Facile",
+      "hint4": "V.V.D.",
+      "alignment": "méchant",
+      "actor": "Julian McMahon"
+    },
+    {
+      "id": "norrin_radd-fox_fantastiques-121698",
+      "name": "Norrin Radd",
+      "status": "En Vie",
+      "aliases": [
+        "Surfer d'Argent",
+        "Silver Surfer",
+        "Norrin Radd"
+      ],
+      "species": "Alien",
+      "gender": "Homme",
+      "affiliation": "Galactus",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Cosmiques",
+        "Aliennnes"
+      ],
+      "difficulty": "Facile",
+      "hint4": "N.R.",
+      "alignment": "gentil",
+      "actor": "Doug Jones, Laurence Fishburne"
+    },
+    {
+      "id": "galactus-fox_fantastiques-121698",
+      "name": "Galactus",
+      "aliases": [
+        "Galactus",
+        "Galan"
+      ],
+      "status": "En Vie",
+      "species": "Entité Cosmique",
+      "gender": "Homme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Cosmiques",
+        "Omniscientes"
+      ],
+      "difficulty": "Facile",
+      "hint4": "G.",
+      "alignment": "méchant",
+      "actor": "Effets numériques"
+    },
+    {
+      "id": "alicia_masters-fox_fantastiques-121698",
+      "name": "Alicia Masters",
+      "status": "En Vie",
+      "aliases": [
+        "Alicia Masters",
+        "Alicia Reiss Masters"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Indépendant(e)",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "A.M.",
+      "alignment": "gentil",
+      "actor": "Kerry Washington"
+    },
+    {
+      "id": "benjamin_jacob_ben_grimm-fox_fantastiques-121698",
+      "name": "Benjamin Jacob \"Ben\" Grimm",
+      "status": "En Vie",
+      "aliases": [
+        "La Chose",
+        "The Thing",
+        "Thing",
+        "Benny",
+        "Ben Grimm"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "4 Fantastiques",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques, Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Surhumaines",
+        "Militaires"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "B.J.B.G.",
+      "alignment": "gentil",
+      "actor": "Michael Chiklis"
+    },
+    {
+      "id": "debbie_mcilvane-fox_fantastiques-121698",
+      "name": "Debbie McIlvane",
+      "status": "En Vie",
+      "aliases": [
+        "Debs",
+        "Debbie McIlvane"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Civil",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "D.M.",
+      "alignment": "neutre",
+      "actor": "Laurie Holden"
+    },
+    {
+      "id": "frankie_raye-fox_fantastiques-121698",
+      "name": "Frankie Raye",
+      "status": "En Vie",
+      "aliases": [
+        "Capitaine Raye",
+        "Captain Raye",
+        "Frankie Raye"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "Armée américaine",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [
+        "Militaires"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "F.R.",
+      "alignment": "gentil",
+      "actor": "Beau Garrett"
+    },
+    {
+      "id": "humanoid_experimental_robot_b_type_integrated_electronics-fox_fantastiques-121698",
+      "name": "Humanoid Experimental Robot B-Type Integrated Electronics",
+      "status": "En Vie",
+      "aliases": [
+        "H.E.R.B.I.E."
+      ],
+      "species": "Artificiel",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "H.E.R.B.T.I.E.",
+      "alignment": "gentil",
+      "actor": ""
+    },
+    {
+      "id": "james_jimmy_o_hoolihan-fox_fantastiques-121698",
+      "name": "James \"Jimmy\" O'Hoolihan",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "J.J.O.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "juliette_d_angelo-fox_fantastiques-121698",
+      "name": "Juliette D'Angelo",
+      "status": "En Vie",
+      "aliases": [
+        "Julie Angel"
+      ],
+      "species": "",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "J.D.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "leonard_kirk-fox_fantastiques-121698",
+      "name": "Leonard Kirk",
+      "status": "En Vie",
+      "aliases": [
+        "Leonard Kirk"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Von Doom Industries",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "L.K.",
+      "alignment": "gentil",
+      "actor": "Hamish Linklater"
+    },
+    {
+      "id": "ned_cecil-fox_fantastiques-121698",
+      "name": "Ned Cecil",
+      "status": "Décédé",
+      "aliases": [
+        "Ned Cecil"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "Civil",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Moyen",
+      "hint4": "N.C.",
+      "alignment": "neutre",
+      "actor": "Michael Kopsa"
+    },
+    {
+      "id": "nicole-fox_fantastiques-121698",
+      "name": "Nicole",
+      "status": "En Vie",
+      "aliases": [
+        "Nicole"
+      ],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "N.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "kelly-fox_fantastiques-121698",
+      "name": "Kelly",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Femme",
+      "affiliation": "",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "K.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "roberta-fox_fantastiques-121698",
+      "name": "Roberta",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Holographic Receptionist",
+      "gender": "Femme",
+      "affiliation": "Fantastic Four",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "R.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "stan_lee-fox_fantastiques-121698",
+      "name": "Stan Lee",
+      "status": "En Vie",
+      "aliases": [
+        "Stan Lee"
+      ],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "S.L.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "t_hager-fox_fantastiques-121698",
+      "name": "T. Hager",
+      "status": "Décédé",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "",
+      "firstAppearance": "Les 4 Fantastiques et le Surfer d'Argent",
+      "hint1": "2007",
+      "hint3": "Les 4 Fantastiques et le Surfer d'Argent",
+      "abilities": [],
+      "difficulty": "Impossible",
+      "hint4": "T.H.",
+      "alignment": "neutre",
+      "actor": ""
+    },
+    {
+      "id": "william_willie_lumpkin-fox_fantastiques-121698",
+      "name": "William \"Willie\" Lumpkin",
+      "status": "En Vie",
+      "aliases": [],
+      "species": "Humain",
+      "gender": "Homme",
+      "affiliation": "United States Postal Service",
+      "firstAppearance": "4 Fantastiques",
+      "hint1": "2005",
+      "hint3": "4 Fantastiques",
+      "abilities": [
+        "Aucune"
+      ],
+      "difficulty": "Impossible",
+      "hint4": "W.W.L.",
+      "alignment": "neutre",
+      "actor": "Stan Lee"
+    }
+  ]
+}
