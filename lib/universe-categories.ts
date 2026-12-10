@@ -53,7 +53,6 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   hades: "jeux-video",
   pokemon: "jeux-video",
   "pokemon-dresseurs": "jeux-video",
-  "marvel-cineverse": "films-series",
   "marvel-cineverse": "divers",
   "mcu": "films-series",
   "ssu": "films-series",
