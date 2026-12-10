@@ -5868,3 +5868,178 @@ body {
   color: var(--dgb-gold);
   box-shadow: inset 0 0 0 2px rgba(255, 138, 31, 0.6);
 }
+
+/* ---------- Haikyu!! : noir et orange Karasuno, parquet de gymnase, lignes du terrain et filet ---------- */
+[data-skin="hq"] {
+  --acc: #ff6b13;
+  --acc-ink: #140a03;
+  --acc-soft: rgba(255, 107, 19, 0.15);
+  --acc-link: #ff9a57;
+  --hq-orange: #ff6b13;
+  --hq-black: #111114;
+  --hq-white: #f4f1ea;
+  --hq-wood: #c98a4b;
+  /* maille du filet (fils blancs en losange) */
+  --hq-net: repeating-linear-gradient(45deg, rgba(244, 241, 234, 0.22) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(-45deg, rgba(244, 241, 234, 0.22) 0 1px, transparent 1px 9px);
+  /* bande blanche du haut du filet */
+  --hq-tape: linear-gradient(180deg, var(--hq-white), #d9d4c8);
+}
+[data-skin="hq"] .wd-skin-bg {
+  background:
+    /* projecteurs du gymnase */
+    radial-gradient(700px 320px at 50% -10%, rgba(255, 196, 120, 0.2), transparent 70%),
+    radial-gradient(260px 200px at 8% 6%, rgba(255, 107, 19, 0.18), transparent 70%),
+    /* ligne d'attaque et ligne centrale du terrain */
+    linear-gradient(180deg, transparent calc(62% - 2px), rgba(244, 241, 234, 0.16) calc(62% - 2px) calc(62% + 2px), transparent calc(62% + 2px)),
+    linear-gradient(90deg, transparent calc(50% - 2px), rgba(244, 241, 234, 0.1) calc(50% - 2px) calc(50% + 2px), transparent calc(50% + 2px)),
+    /* lames de parquet */
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 58px),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px 7px),
+    linear-gradient(180deg, rgba(10, 10, 12, 0.72), rgba(10, 10, 12, 0.9) 60%, #0a0a0c),
+    linear-gradient(90deg, #6e4423, #7d4e29 30%, #6a4121 60%, #7a4b27);
+}
+[data-skin="hq"] .wd-title,
+[data-skin="hq"] .wd-modal-title {
+  font-family: var(--font-kanit), var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+[data-skin="hq"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: var(--hq-white);
+  -webkit-text-stroke: 1px var(--hq-black);
+  text-shadow: 3px 3px 0 var(--hq-orange), 6px 6px 0 var(--hq-black);
+}
+[data-skin="hq"] .wd-modal-title {
+  color: var(--hq-orange);
+  text-shadow: 2px 2px 0 var(--hq-black);
+}
+/* Panneaux : maillot noir de Karasuno, liseré orange en haut et bande blanche du filet */
+[data-skin="hq"] .wd-panel {
+  border: 1px solid #2c2c33;
+  border-top: 0;
+  border-radius: 6px;
+  background:
+    var(--hq-tape) 0 0 / 100% 5px no-repeat,
+    linear-gradient(180deg, var(--hq-orange), var(--hq-orange)) 0 5px / 100% 3px no-repeat,
+    var(--hq-net) 0 8px / 100% 14px no-repeat,
+    linear-gradient(180deg, rgba(24, 24, 28, 0.97), rgba(14, 14, 17, 0.97));
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+/* Cases : plaque de numéro de maillot, coin arrondi + biais sportif */
+[data-skin="hq"] .wd-cell {
+  border-radius: 7px 2px 7px 2px;
+}
+[data-skin="hq"] .wd-th {
+  font-family: var(--font-kanit), var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--hq-orange);
+}
+/* Avatars : ballon de volley (bandes orange / blanc) */
+[data-skin="hq"] .wd-av {
+  border-radius: 50%;
+  border: 2px solid var(--hq-white);
+  box-shadow: 0 0 0 2px var(--hq-orange), 0 3px 8px rgba(0, 0, 0, 0.45);
+}
+[data-skin="hq"] .wd-hint,
+[data-skin="hq"] .wd-hint-reveal {
+  border-radius: 8px 2px 8px 2px;
+  border-color: rgba(255, 107, 19, 0.5);
+}
+[data-skin="hq"] .wd-srch {
+  border: 2px solid #2f2f36;
+  border-left: 6px solid var(--hq-orange);
+  border-radius: 6px;
+  background: linear-gradient(180deg, #1d1d22, #121215);
+  padding-left: 0.55rem;
+}
+[data-skin="hq"] .wd-srch:focus-within {
+  border-color: var(--hq-orange);
+  box-shadow: 0 0 18px rgba(255, 107, 19, 0.35), 4px 4px 0 var(--hq-white);
+}
+[data-skin="hq"] .wd-srch input::placeholder {
+  color: #a8a29a;
+}
+/* Pastille : ballon de volley */
+[data-skin="hq"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.35rem;
+  line-height: 1;
+  background:
+    radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55), transparent 45%),
+    conic-gradient(from 20deg, var(--hq-orange) 0 120deg, var(--hq-white) 120deg 240deg, #2a5bd7 240deg 360deg);
+  box-shadow: inset 0 0 0 2px var(--hq-black), 2px 2px 0 var(--hq-orange);
+}
+[data-skin="hq"] .wd-sug-box {
+  border: 1px solid rgba(255, 107, 19, 0.5);
+  border-radius: 6px;
+  background: #141417;
+}
+[data-skin="hq"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 107, 19, 0.18);
+}
+[data-skin="hq"] .wd-modal {
+  border: 1px solid #2c2c33;
+  border-top: 0;
+  border-radius: 8px;
+  background:
+    var(--hq-tape) 0 0 / 100% 5px no-repeat,
+    linear-gradient(180deg, var(--hq-orange), var(--hq-orange)) 0 5px / 100% 3px no-repeat,
+    var(--hq-net) 0 8px / 100% 16px no-repeat,
+    radial-gradient(280px 170px at 90% 100%, rgba(255, 107, 19, 0.2), transparent 70%),
+    linear-gradient(180deg, #1d1d22, #101013);
+}
+[data-skin="hq"] .wd-modal-icon {
+  border: 2px solid var(--hq-white);
+  border-radius: 50%;
+  background: var(--hq-orange);
+  color: var(--hq-black);
+}
+[data-skin="hq"] .wd-reveal {
+  border: 3px solid var(--hq-orange);
+  border-radius: 10px 3px 10px 3px;
+  box-shadow: 0 0 0 3px var(--hq-black), 0 0 24px rgba(255, 107, 19, 0.45);
+}
+[data-skin="hq"] .wd-name-tag {
+  border-radius: 4px;
+  font-family: var(--font-kanit), var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+[data-skin="hq"] .wd-btn {
+  border: 0;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #ff8a3d, #e8560a);
+  color: var(--hq-black);
+  font-family: var(--font-kanit), var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--hq-white), 3px 3px 0 1px var(--hq-black);
+  transform: skewX(-6deg);
+}
+[data-skin="hq"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff9d5a, #f2620f);
+}
+[data-skin="hq"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--hq-orange);
+  box-shadow: inset 0 0 0 2px rgba(255, 107, 19, 0.6);
+  transform: none;
+}
