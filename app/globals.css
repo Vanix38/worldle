@@ -7618,3 +7618,177 @@ body {
   color: var(--pkd-yellow);
   box-shadow: inset 0 0 0 2px rgba(255, 203, 5, 0.6);
 }
+/* ═══ Star Wars : espace profond, jaune du générique, hologrammes bleus, sabres laser ═══ */
+[data-skin="sw"] {
+  --acc: #ffe81f;
+  --acc-ink: #0b0b0b;
+  --acc-soft: rgba(255, 232, 31, 0.14);
+  --acc-link: #ffef6b;
+  --sw-yellow: #ffe81f;
+  --sw-holo: #6fd3ff;
+  --sw-saber-blue: #3ab0ff;
+  --sw-saber-red: #ff2b2b;
+  --sw-steel: #9aa6b2;
+}
+/* Ciel étoilé : champs d'étoiles répétés + nébuleuse discrète */
+[data-skin="sw"] .wd-skin-bg {
+  background:
+    radial-gradient(1.2px 1.2px at 12% 18%, #fff 50%, transparent 51%) 0 0 / 220px 220px,
+    radial-gradient(1px 1px at 63% 41%, rgba(255, 255, 255, 0.85) 50%, transparent 51%) 0 0 / 170px 170px,
+    radial-gradient(1.6px 1.6px at 37% 77%, #fff 50%, transparent 51%) 0 0 / 310px 310px,
+    radial-gradient(1px 1px at 85% 9%, rgba(190, 220, 255, 0.9) 50%, transparent 51%) 0 0 / 130px 130px,
+    radial-gradient(900px 420px at 80% -10%, rgba(58, 176, 255, 0.12), transparent 70%),
+    radial-gradient(700px 500px at 0% 110%, rgba(255, 43, 43, 0.08), transparent 70%),
+    linear-gradient(180deg, #02030a, #05070f 60%, #000);
+}
+[data-skin="sw"] .wd-title,
+[data-skin="sw"] .wd-modal-title {
+  font-family: var(--font-orbitron), var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+/* Titre : logo du générique, jaune évidé */
+[data-skin="sw"] .wd-title {
+  font-size: clamp(1.8rem, 4.2vw, 2.8rem);
+  letter-spacing: 0.14em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--sw-yellow);
+  text-shadow: 0 0 18px rgba(255, 232, 31, 0.35);
+}
+[data-skin="sw"] .wd-modal-title {
+  color: var(--sw-yellow);
+  letter-spacing: 0.08em;
+}
+/* Panneaux : console holographique (lignes de balayage + coins de HUD) */
+[data-skin="sw"] .wd-panel {
+  border: 1px solid rgba(111, 211, 255, 0.35);
+  border-radius: 6px;
+  background:
+    linear-gradient(var(--sw-holo), var(--sw-holo)) left top / 18px 2px no-repeat,
+    linear-gradient(var(--sw-holo), var(--sw-holo)) left top / 2px 18px no-repeat,
+    linear-gradient(var(--sw-holo), var(--sw-holo)) right bottom / 18px 2px no-repeat,
+    linear-gradient(var(--sw-holo), var(--sw-holo)) right bottom / 2px 18px no-repeat,
+    repeating-linear-gradient(180deg, rgba(111, 211, 255, 0.045) 0 1px, transparent 1px 4px),
+    linear-gradient(180deg, rgba(10, 18, 32, 0.95), rgba(4, 7, 14, 0.97));
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.7), 0 18px 40px -20px rgba(0, 0, 0, 0.95), 0 0 30px -14px rgba(111, 211, 255, 0.55);
+}
+[data-skin="sw"] .wd-cell {
+  border-radius: 4px;
+  clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16), inset 0 2px 0 rgba(255, 255, 255, 0.1);
+}
+[data-skin="sw"] .wd-th {
+  font-family: var(--font-orbitron), var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sw-yellow);
+  border-bottom: 1px solid rgba(255, 232, 31, 0.45);
+}
+/* Avatars : hublot métallique */
+[data-skin="sw"] .wd-av {
+  border: 2px solid var(--sw-steel);
+  border-radius: 9999px;
+  box-shadow: 0 0 0 2px #0b0f16, 0 0 0 4px rgba(154, 166, 178, 0.35), 0 0 12px rgba(111, 211, 255, 0.35);
+}
+[data-skin="sw"] .wd-hint,
+[data-skin="sw"] .wd-hint-reveal {
+  border-radius: 6px;
+  border-color: rgba(111, 211, 255, 0.4);
+  background-image: repeating-linear-gradient(180deg, rgba(111, 211, 255, 0.05) 0 1px, transparent 1px 4px);
+}
+/* Recherche : poignée de sabre laser, la lame s'allume au focus */
+[data-skin="sw"] .wd-srch {
+  border: 1px solid rgba(154, 166, 178, 0.6);
+  border-radius: 9999px;
+  background:
+    linear-gradient(90deg, #2a2f36, #5d6670 40%, #2a2f36) left center / 0.55rem 100% no-repeat,
+    linear-gradient(180deg, #0d1420, #070b12);
+  padding-left: 0.9rem;
+  transition: box-shadow 0.25s, border-color 0.25s;
+}
+[data-skin="sw"] .wd-srch:focus-within {
+  border-color: #d8f1ff;
+  box-shadow: 0 0 0 2px var(--sw-saber-blue), 0 0 14px 2px rgba(58, 176, 255, 0.85), 0 0 36px 6px rgba(58, 176, 255, 0.35);
+}
+[data-skin="sw"] .wd-srch input::placeholder {
+  color: #8fa3bb;
+}
+/* Pastille : symbole de l'Alliance rebelle, rouge comme un sabre Sith */
+[data-skin="sw"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.2rem;
+  height: 2.2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 50%, #1a0606 0 55%, #3a0b0b 100%);
+  color: var(--sw-saber-red);
+  font-size: 1rem;
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(255, 43, 43, 0.9);
+  box-shadow: 0 0 0 1px rgba(255, 43, 43, 0.6), 0 0 12px rgba(255, 43, 43, 0.45);
+}
+[data-skin="sw"] .wd-sug-box {
+  border: 1px solid rgba(111, 211, 255, 0.45);
+  border-radius: 6px;
+  background: repeating-linear-gradient(180deg, rgba(111, 211, 255, 0.04) 0 1px, transparent 1px 4px), #060a12;
+}
+[data-skin="sw"] .wd-opt[aria-selected="true"] {
+  background: rgba(58, 176, 255, 0.14);
+  box-shadow: inset 3px 0 0 var(--sw-saber-blue), inset 4px 0 8px rgba(58, 176, 255, 0.6);
+}
+[data-skin="sw"] .wd-modal {
+  border: 1px solid rgba(255, 232, 31, 0.55);
+  border-radius: 8px;
+  background:
+    repeating-linear-gradient(180deg, rgba(111, 211, 255, 0.035) 0 1px, transparent 1px 4px),
+    radial-gradient(420px 220px at 50% 0%, rgba(255, 232, 31, 0.1), transparent 70%),
+    linear-gradient(180deg, #0b111c, #03050a);
+  box-shadow: 0 0 40px -10px rgba(255, 232, 31, 0.35);
+}
+[data-skin="sw"] .wd-modal-icon {
+  border: 1px solid var(--sw-yellow);
+  border-radius: 9999px;
+  background: #0b0b0b;
+  color: var(--sw-yellow);
+}
+/* Révélation : hologramme bleu */
+[data-skin="sw"] .wd-reveal {
+  border: 2px solid var(--sw-holo);
+  box-shadow: 0 0 0 4px rgba(111, 211, 255, 0.18), 0 0 34px rgba(111, 211, 255, 0.55);
+}
+[data-skin="sw"] .wd-name-tag {
+  font-family: var(--font-orbitron), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+/* Boutons : jaune du générique, coins biseautés */
+[data-skin="sw"] .wd-btn {
+  border: 0;
+  border-radius: 2px;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  background: linear-gradient(180deg, #fff07a, var(--sw-yellow) 55%, #d9c200);
+  color: #0b0b0b;
+  font-family: var(--font-orbitron), var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+[data-skin="sw"] .wd-btn:hover {
+  background: linear-gradient(180deg, #fff6a8, #fff04d 55%, #e6cf00);
+  box-shadow: 0 0 22px rgba(255, 232, 31, 0.55);
+}
+[data-skin="sw"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--sw-yellow);
+  box-shadow: inset 0 0 0 1px rgba(255, 232, 31, 0.6);
+}
+[data-skin="sw"] .wd-kbd {
+  border-color: rgba(255, 232, 31, 0.5);
+  color: var(--sw-yellow);
+  font-family: var(--font-orbitron), var(--font-display);
+}
