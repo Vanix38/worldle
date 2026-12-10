@@ -1,6 +1,9 @@
 """Build data/the-walking-dead.json from the Walking Dead Wiki snapshot.
 
-Usage: python3 build_twd.py <wiki-snapshot.json> <ids.json> <overrides.json> <out.json>
+Usage: python3 build_twd.py <wiki-snapshot.json> <ids.json> <overrides.json> <out.json> <communities.json>
+
+communities.json comes from communities.py (guessed community timeline per wiki page);
+overrides.json « community » (a timeline) replaces it for a character.
 """
 import json, re, sys, datetime, collections, unicodedata
 
@@ -8,6 +11,7 @@ snap = json.load(open(sys.argv[1]))
 ids = json.load(open(sys.argv[2]))
 ov = json.load(open(sys.argv[3]))
 OUT = sys.argv[4]
+COMM = json.load(open(sys.argv[5]))
 
 SER = {
     'TV Series Episodes': ('TWD', 'The Walking Dead'),
@@ -130,8 +134,10 @@ for title, imgid in ids.items():
     ch['firstAppearance'] = o.get('first') or apps[0]
     ch['series'] = series_full
     ch['gender'] = {'Male': 'Homme', 'Female': 'Femme'}.get(f.get('gender', '').strip(), 'Inconnu')
-    grp = sorted({GROUPS[x] for x in c['cats'] if x in GROUPS and not GROUPS[x].startswith(('Groupe ', 'Camp de', 'Communauté de'))})
-    ch['groups'] = o.get('groups') or grp or ['Aucun']
+    tl = o.get('community') or COMM.get(title) or [{'value': 'Aucun'}]
+    ch['community'] = tl[-1]['value']
+    if len(tl) > 1:
+        ch['communityTimeline'] = tl
     ch['status'] = o.get('status') or status
     if ch['status'] == 'Mort' and 'statusTimeline' not in o:
         m = re.search(r'\[\[([^\]|]*)', f.get('death episode', ''))
@@ -147,6 +153,7 @@ for title, imgid in ids.items():
     ch['hint1'] = actor or 'Inconnu'
     ch['hint2'] = initials(name)
     ch['_n'] = n
+    ch['_title'] = title
     chars.append(ch)
 
 # Disambiguate same display names with the series of first appearance.
@@ -164,8 +171,8 @@ fm = {
     'series': {'header': 'Séries', 'fonction': 'Multivalue',
                'description': 'Séries de la franchise où le personnage apparaît à l\'écran (The Walking Dead, Fear the Walking Dead, World Beyond, Dead City, Daryl Dixon, The Ones Who Live, Tales of the Walking Dead). Orange si une série est commune.'},
     'gender': {'header': 'Genre', 'fonction': 'Classique', 'columnWidth': 'small', 'description': 'Homme ou Femme.'},
-    'groups': {'header': 'Communautés', 'fonction': 'Multivalue',
-               'description': 'Groupes et communautés dont le personnage a fait partie (Alexandria, Hilltop, Sauveurs, Chuchoteurs, Commonwealth, République civique…). « Aucun » sinon. Orange si au moins une est commune.'},
+    'community': {'header': 'Communauté', 'fonction': 'Classique',
+                  'description': "Communauté ou groupe dont le personnage fait partie (Alexandria, Hilltop, Sauveurs, Chuchoteurs, Commonwealth, République civique…), « Aucun » sinon. Sans spoiler : c'est sa communauté au dernier épisode que tu as coché, elle change s'il en rejoint une autre plus tard."},
     'status': {'header': 'Statut', 'fonction': 'Classique', 'columnWidth': 'small',
                'description': "Vivant, Mort ou Inconnu (les morts revenus en rôdeur comptent comme Mort). Sans spoiler : un personnage mort après sa 1ʳᵉ apparition reste Vivant tant que l'épisode de sa mort n'est pas coché."},
     'firstAppearance': {'header': '1ʳᵉ apparition', 'fonction': 'Comparaison', 'order': ORDER,
@@ -186,4 +193,6 @@ prev = {k: round(sum(1 for c in out_chars if c.get(k) not in (None, [], '')) / l
 out = {'id': 'the-walking-dead', 'name': 'The Walking Dead', 'fieldMapping': fm, 'fieldPrevalence': prev, 'characters': out_chars}
 json.dump(out, open(OUT, 'w'), ensure_ascii=False, indent=2)
 json.dump({c['id']: c['_img'] for c in chars}, open('imgmap.json', 'w'), indent=0)
+if len(sys.argv) > 6:
+    json.dump([[c['_title'], c['name'], c['_n'], c.get('communityTimeline') or [{'value': c['community']}]] for c in chars], open(sys.argv[6], 'w'), ensure_ascii=False)
 print(len(out_chars), collections.Counter(c['difficulty'] for c in out_chars), sum(1 for c in out_chars if 'statusTimeline' in c))

@@ -13,10 +13,10 @@
       "columnWidth": "small",
       "description": "Homme ou Femme."
     },
-    "groups": {
-      "header": "Communautés",
-      "fonction": "Multivalue",
-      "description": "Groupes et communautés dont le personnage a fait partie (Alexandria, Hilltop, Sauveurs, Chuchoteurs, Commonwealth, République civique…). « Aucun » sinon. Orange si au moins une est commune."
+    "community": {
+      "header": "Communauté",
+      "fonction": "Classique",
+      "description": "Communauté ou groupe dont le personnage fait partie (Alexandria, Hilltop, Sauveurs, Chuchoteurs, Commonwealth, République civique…), « Aucun » sinon. Sans spoiler : c'est sa communauté au dernier épisode que tu as coché, elle change s'il en rejoint une autre plus tard."
     },
     "status": {
       "header": "Statut",
@@ -492,7 +492,7 @@
   "fieldPrevalence": {
     "series": 1.0,
     "gender": 1.0,
-    "groups": 1.0,
+    "community": 1.0,
     "status": 1.0,
     "firstAppearance": 1.0,
     "difficulty": 1.0,
@@ -527,21 +527,47 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Abbaye de Sainte-Bernadette",
-        "Alexandria",
-        "Camp d'Atlanta",
-        "Claimers",
-        "Commonwealth",
-        "Faucheurs",
-        "Ferme des Greene",
-        "Hilltop",
-        "La Prison",
-        "Le Royaume",
-        "Meridian",
-        "Sauveurs",
-        "Terminus",
-        "Union de l'Espoir"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S9, ép. 6"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "Daryl Dixon S1, ép. 1"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -567,16 +593,51 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Camp d'Atlanta",
-        "Commonwealth",
-        "Ferme des Greene",
-        "La Prison",
-        "Le Royaume",
-        "Oceanside",
-        "Sauveurs",
-        "Terminus"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 4"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S6, ép. 14"
+        },
+        {
+          "value": "Le Royaume",
+          "from": "TWD S7, ép. 2"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "Daryl Dixon S2, ép. 1"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -605,17 +666,43 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Ferme des Greene",
-        "Hilltop",
-        "La Prison",
-        "Meridian",
-        "Nouvelle Babylone",
-        "Terminus",
-        "The Bricks",
-        "Wardens"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Ferme des Greene"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S7, ép. 5"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S9, ép. 6"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 17"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S11, ép. 24"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -647,15 +734,47 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Camp d'Atlanta",
-        "Cold Storage",
-        "Commonwealth",
-        "Ferme des Greene",
-        "La Prison",
-        "République civique",
-        "Terminus"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Camp d'Atlanta",
+          "from": "TWD S1, ép. 3"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 2"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "République civique",
+          "from": "TWD S11, ép. 24"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TOWL S1, ép. 6"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -679,13 +798,43 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "La Prison",
-        "République civique",
-        "Terminus",
-        "Woodbury"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 3"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S3, ép. 4"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 7"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S10, ép. 13"
+        },
+        {
+          "value": "République civique",
+          "from": "TOWL S1, ép. 3"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TOWL S1, ép. 6"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -706,12 +855,23 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "La Caravane",
-        "Le Royaume",
-        "PADRE",
-        "Valley Town"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S6, ép. 1"
+        },
+        {
+          "value": "Le Royaume",
+          "from": "TWD S7, ép. 2"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S8, ép. 16"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Très facile",
@@ -730,11 +890,15 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Sauveurs",
-        "Terminus"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -766,10 +930,19 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "La Prison"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "La Prison"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -790,12 +963,31 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Chuchoteurs",
-        "Commonwealth",
-        "Nouvelle Babylone",
-        "Sauveurs"
+      "community": "Nouvelle Babylone",
+      "communityTimeline": [
+        {
+          "value": "Sauveurs"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S9, ép. 1"
+        },
+        {
+          "value": "Chuchoteurs",
+          "from": "TWD S10, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 12"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S11, ép. 13"
+        },
+        {
+          "value": "Nouvelle Babylone",
+          "from": "Dead City S2, ép. 1"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -818,11 +1010,27 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Sauveurs",
-        "Terminus"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Sauveurs",
+          "from": "TWD S7, ép. 11"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S8, ép. 16"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -839,13 +1047,35 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Camp d'Atlanta",
-        "Cold Storage",
-        "Ferme des Greene",
-        "La Prison",
-        "Terminus"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 2"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -874,17 +1104,31 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Broke Jaw Ranch",
-        "El Bazar",
-        "Hôtel Rosarito",
-        "La Caravane",
-        "Pionniers",
-        "Proctors",
-        "Stade Dell Diamond",
-        "Valley Town",
-        "Vignoble Abigail"
+      "community": "Barrage Gonzalez",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vignoble Abigail",
+          "from": "Fear S2, ép. 6"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 1"
+        },
+        {
+          "value": "Stade Dell Diamond",
+          "from": "Fear S6, ép. 2"
+        },
+        {
+          "value": "Vignoble Abigail",
+          "from": "Fear S7, ép. 7"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S8, ép. 6"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -904,10 +1148,15 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Sauveurs"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -929,17 +1178,39 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez",
-        "El Bazar",
-        "Hôtel Rosarito",
-        "La Caravane",
-        "MADRE",
-        "PADRE",
-        "Pionniers",
-        "Stade Dell Diamond",
-        "Tour de Strand",
-        "Vignoble Abigail"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vignoble Abigail",
+          "from": "Fear S2, ép. 6"
+        },
+        {
+          "value": "Hôtel Rosarito",
+          "from": "Fear S3, ép. 2"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 3"
+        },
+        {
+          "value": "Stade Dell Diamond",
+          "from": "Fear S4, ép. 2"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 15"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S6, ép. 16"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S7, ép. 8"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -960,12 +1231,35 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Camp d'Atlanta",
-        "Ferme des Greene",
-        "La Prison",
-        "Terminus"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -992,9 +1286,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Ross Marquand",
@@ -1015,9 +1307,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "MADRE"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Sauveurs"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S8, ép. 16"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -1032,10 +1330,19 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Hilltop",
-        "Terminus"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S9, ép. 6"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1063,14 +1370,27 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Broke Jaw Ranch",
-        "El Bazar",
-        "Hôtel Rosarito",
-        "PADRE",
-        "Stade Dell Diamond",
-        "Vignoble Abigail"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vignoble Abigail",
+          "from": "Fear S2, ép. 6"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 1"
+        },
+        {
+          "value": "Stade Dell Diamond",
+          "from": "Fear S4, ép. 2"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S7, ép. 16"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -1096,11 +1416,19 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Le Royaume"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Le Royaume"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S10, ép. 1"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -1119,15 +1447,23 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Gearheads",
-        "La Caravane",
-        "MADRE",
-        "PADRE",
-        "Pionniers",
-        "Valley Town",
-        "Vignoble Abigail"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 3"
+        },
+        {
+          "value": "Valley Town",
+          "from": "Fear S6, ép. 2"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S7, ép. 4"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -1147,16 +1483,23 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Broke Jaw Ranch",
-        "Gearheads",
-        "La Caravane",
-        "La Colonia",
-        "MADRE",
-        "Pionniers",
-        "Stade Dell Diamond",
-        "Tank Town",
-        "Valley Town"
+      "community": "Gearheads",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Broke Jaw Ranch",
+          "from": "Fear S3, ép. 2"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S6, ép. 6"
+        },
+        {
+          "value": "Gearheads",
+          "from": "Fear S8, ép. 8"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Très facile",
@@ -1171,11 +1514,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Le Royaume"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Le Royaume"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 1"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1190,13 +1537,31 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Hilltop",
-        "La Prison",
-        "Sauveurs",
-        "Terminus",
-        "Woodbury"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 10"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 16"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S7, ép. 5"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1226,16 +1591,31 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Caravane",
-        "MADRE",
-        "PADRE",
-        "Pionniers",
-        "Stade Dell Diamond",
-        "Tank Town",
-        "Tour de Strand",
-        "Valley Town",
-        "Vautours"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vautours",
+          "from": "Fear S4, ép. 6"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S6, ép. 6"
+        },
+        {
+          "value": "Valley Town",
+          "from": "Fear S6, ép. 9"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S7, ép. 3"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S7, ép. 15"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1255,13 +1635,23 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Broke Jaw Ranch",
-        "El Bazar",
-        "La Colonia",
-        "Stade Dell Diamond",
-        "Vignoble Abigail"
+      "community": "Barrage Gonzalez",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vignoble Abigail",
+          "from": "Fear S2, ép. 6"
+        },
+        {
+          "value": "Broke Jaw Ranch",
+          "from": "Fear S3, ép. 1"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S4, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1289,8 +1679,19 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 17"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S11, ép. 24"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1310,10 +1711,23 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Ferme des Greene",
-        "Hôpital Grady",
-        "La Prison"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Ferme des Greene"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1337,9 +1751,19 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Hilltop"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S6, ép. 1"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S7, ép. 5"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1367,14 +1791,23 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Gearheads",
-        "La Caravane",
-        "Pionniers",
-        "Stade Dell Diamond",
-        "Tour de Strand",
-        "Valley Town",
-        "Vautours"
+      "community": "Gearheads",
+      "communityTimeline": [
+        {
+          "value": "Vautours"
+        },
+        {
+          "value": "Valley Town",
+          "from": "Fear S6, ép. 2"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S7, ép. 4"
+        },
+        {
+          "value": "Gearheads",
+          "from": "Fear S8, ép. 7"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1404,9 +1837,19 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Ferme des Greene",
-        "La Prison"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Ferme des Greene"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1433,11 +1876,23 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Le Royaume"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S7, ép. 16"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S8, ép. 8"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 23"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1455,10 +1910,27 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Camp d'Atlanta",
-        "Ferme des Greene",
-        "Woodbury"
+      "community": "Woodbury",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 3"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1485,10 +1957,19 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S9, ép. 6"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 11"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1507,11 +1988,19 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Chuchoteurs",
-        "Hilltop",
-        "Le Royaume"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Chuchoteurs"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S9, ép. 11"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S10, ép. 1"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1529,9 +2018,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Terminus"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 12"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1555,8 +2050,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Hilltop"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S9, ép. 6"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1571,9 +2073,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Dalton Baxter",
@@ -1587,10 +2087,23 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S9, ép. 6"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S10, ép. 12"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 22"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1608,9 +2121,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Maggie Grace",
@@ -1627,12 +2138,27 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Caravane",
-        "PADRE",
-        "Pionniers",
-        "Tour de Strand",
-        "Valley Town"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 15"
+        },
+        {
+          "value": "Valley Town",
+          "from": "Fear S6, ép. 12"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S7, ép. 10"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S7, ép. 15"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1659,11 +2185,27 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Camp d'Atlanta",
-        "Cold Storage",
-        "Ferme des Greene",
-        "La Prison"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1690,9 +2232,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Eleanor Matsuura",
@@ -1706,10 +2246,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Hilltop",
-        "Sauveurs"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Sauveurs"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S9, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1736,9 +2281,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Caravane",
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 13"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1762,11 +2313,19 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Le Royaume"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S8, ép. 11"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S11, ép. 24"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1786,8 +2345,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Sauveurs"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S7, ép. 8"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1805,8 +2371,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S8, ép. 6"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1834,9 +2407,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -1859,13 +2430,19 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Gearheads",
-        "La Caravane",
-        "MADRE",
-        "Pionniers",
-        "Tank Town",
-        "Valley Town"
+      "community": "Tank Town",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 13"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S6, ép. 6"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -1880,9 +2457,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Inconnu",
       "difficulty": "Facile",
       "hint1": "Kenric Green",
@@ -1903,9 +2478,19 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S8, ép. 6"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S2, ép. 5"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -1934,10 +2519,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth"
-      ],
+      "community": "Alexandria",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Antony Azor",
@@ -1951,9 +2533,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -1976,9 +2556,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Seven",
@@ -1992,8 +2570,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S6, ép. 7"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Facile",
@@ -2011,9 +2596,23 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 10"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 16"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2037,11 +2636,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Sauveurs"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Alexandria"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 3"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -2056,9 +2659,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Facile",
       "hint1": "Warren Franks",
@@ -2075,9 +2676,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop",
-        "Le Royaume"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S8, ép. 11"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2101,10 +2708,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2127,11 +2731,19 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Broke Jaw Ranch",
-        "El Bazar",
-        "Tribu Hopi",
-        "Vignoble Abigail"
+      "community": "Broke Jaw Ranch",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vignoble Abigail",
+          "from": "Fear S2, ép. 6"
+        },
+        {
+          "value": "Broke Jaw Ranch",
+          "from": "Fear S3, ép. 7"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2156,10 +2768,19 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Camp d'Atlanta",
-        "Cold Storage",
-        "Ferme des Greene"
+      "community": "Ferme des Greene",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 2"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2189,10 +2810,27 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Camp d'Atlanta",
-        "Ferme des Greene",
-        "La Prison"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S2, ép. 13"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2221,9 +2859,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hôtel Rosarito",
-        "Vignoble Abigail"
+      "community": "Hôtel Rosarito",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Hôtel Rosarito",
+          "from": "Fear S2, ép. 13"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2247,9 +2891,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Terri Joe Kennedy",
@@ -2266,9 +2908,23 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Broke Jaw Ranch"
+      "community": "Broke Jaw Ranch",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Broke Jaw Ranch",
+          "from": "Fear S3, ép. 2"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 16"
+        },
+        {
+          "value": "Broke Jaw Ranch",
+          "from": "Fear S8, ép. 10"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2300,9 +2956,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Chuchoteurs"
-      ],
+      "community": "Chuchoteurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2325,9 +2979,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Mandi Christine Kerr",
@@ -2341,9 +2993,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Okea Eme-Akwari",
@@ -2357,9 +3007,19 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Campus Colony",
-        "Endlings"
+      "community": "Campus Colony",
+      "communityTimeline": [
+        {
+          "value": "Campus Colony"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S1, ép. 2"
+        },
+        {
+          "value": "Campus Colony",
+          "from": "World Beyond S2, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -2378,10 +3038,23 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Campus Colony",
-        "Endlings",
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "République civique"
+        },
+        {
+          "value": "Campus Colony",
+          "from": "World Beyond S1, ép. 5"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S1, ép. 6"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S1, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Facile",
@@ -2396,10 +3069,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Campus Colony",
-        "Endlings"
-      ],
+      "community": "Endlings",
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Aliyah Royale",
@@ -2420,8 +3090,15 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Woodbury"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Woodbury"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S3, ép. 16"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2445,9 +3122,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison",
-        "Terminus"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "La Prison"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2475,10 +3158,19 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "Campus Colony",
-        "Endlings",
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "Campus Colony"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S1, ép. 2"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S1, ép. 4"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2502,9 +3194,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Inconnu",
       "difficulty": "Moyen",
       "hint1": "James Chen",
@@ -2523,10 +3213,27 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Camp d'Atlanta",
-        "La Prison",
-        "Woodbury"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 3"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 3"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S3, ép. 9"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 10"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2550,12 +3257,23 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Caravane",
-        "Pionniers",
-        "Tank Town",
-        "Tour de Strand",
-        "Valley Town"
+      "community": "Tour de Strand",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 15"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S6, ép. 6"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S7, ép. 12"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2579,9 +3297,19 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Camp d'Atlanta",
-        "Ferme des Greene"
+      "community": "Ferme des Greene",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Ferme des Greene",
+          "from": "TWD S2, ép. 4"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2609,9 +3337,15 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Campus Colony",
-        "Endlings"
+      "community": "Endlings",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S1, ép. 2"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -2629,13 +3363,27 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Gearheads",
-        "La Caravane",
-        "MADRE",
-        "Pionniers",
-        "Tank Town",
-        "Tour de Strand"
+      "community": "Tour de Strand",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S5, ép. 8"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 13"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S6, ép. 6"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S7, ép. 14"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -2650,9 +3398,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Vignoble Abigail"
-      ],
+      "community": "Vignoble Abigail",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2675,9 +3421,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2700,9 +3444,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop",
-        "Oceanside"
+      "community": "Oceanside",
+      "communityTimeline": [
+        {
+          "value": "Hilltop"
+        },
+        {
+          "value": "Oceanside",
+          "from": "TWD S11, ép. 22"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2726,10 +3476,19 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Campus Colony",
-        "Endlings",
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S1, ép. 2"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S1, ép. 4"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -2744,10 +3503,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Sauveurs"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2770,9 +3526,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Inconnu",
       "difficulty": "Moyen",
       "hint1": "Peter Zimmerman",
@@ -2789,10 +3543,19 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "PADRE",
-        "Tour de Strand",
-        "Valley Town"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Valley Town"
+        },
+        {
+          "value": "Tour de Strand",
+          "from": "Fear S7, ép. 13"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S7, ép. 16"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Moyen",
@@ -2810,9 +3573,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2837,9 +3598,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2862,9 +3621,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2887,8 +3644,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 13"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -2912,9 +3676,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2941,9 +3703,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S10, ép. 20"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -2958,12 +3726,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Oceanside"
-      ],
+      "community": "Commonwealth",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -2989,9 +3752,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Commonwealth",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Michael James Shaw",
@@ -3009,10 +3770,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Nouvelle Babylone",
-        "Sauveurs"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3035,9 +3793,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Oceanside"
-      ],
+      "community": "Oceanside",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mimi Kirkland",
@@ -3057,9 +3813,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Chuchoteurs"
-      ],
+      "community": "Chuchoteurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3082,9 +3836,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Jamel Vaughn",
@@ -3098,10 +3850,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone",
-        "The Bricks"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3124,9 +3873,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3152,9 +3899,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Gaius Charles",
@@ -3168,9 +3913,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop",
-        "Sauveurs"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S8, ép. 16"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -3194,9 +3945,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3219,12 +3968,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Autumn Azul",
@@ -3238,9 +3982,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Inconnu",
       "difficulty": "Moyen",
       "hint1": "Karen Ceesay",
@@ -3254,8 +3996,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Woodbury"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S3, ép. 16"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -3279,9 +4028,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3304,9 +4051,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Micah King",
@@ -3320,9 +4065,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3345,9 +4088,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Woodbury"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S3, ép. 16"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -3375,10 +4124,19 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Campus Colony",
-        "Endlings",
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "République civique"
+        },
+        {
+          "value": "Campus Colony",
+          "from": "World Beyond S1, ép. 4"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S1, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -3398,9 +4156,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Commonwealth"
-      ],
+      "community": "Commonwealth",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Margot Bingham",
@@ -3415,8 +4171,15 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Camp d'Atlanta"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -3440,9 +4203,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Oceanside"
-      ],
+      "community": "Oceanside",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Sydney Park",
@@ -3456,9 +4217,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3485,9 +4244,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Broke Jaw Ranch"
-      ],
+      "community": "Broke Jaw Ranch",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3510,9 +4267,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Hôpital Grady"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 11"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -3539,9 +4302,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Endlings"
-      ],
+      "community": "Endlings",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3564,9 +4325,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3592,9 +4351,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Eleni and Elijah Carrillo",
@@ -3608,9 +4365,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Romain Levi",
@@ -3627,9 +4382,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3653,9 +4406,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Medina Senghore",
@@ -3672,9 +4423,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Oceanside"
-      ],
+      "community": "Oceanside",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3697,9 +4446,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Broke Jaw Ranch"
-      ],
+      "community": "Broke Jaw Ranch",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3722,9 +4469,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3750,9 +4495,19 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Pionniers",
-        "Valley Town"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Valley Town",
+          "from": "Fear S6, ép. 7"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S6, ép. 15"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -3776,9 +4531,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3801,9 +4554,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Julia Ormond",
@@ -3817,11 +4568,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Abbaye de Sainte-Bernadette",
-        "Demimonde",
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3844,11 +4591,19 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Gearheads",
-        "MADRE",
-        "Pionniers",
-        "Valley Town"
+      "community": "Valley Town",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 13"
+        },
+        {
+          "value": "Valley Town",
+          "from": "Fear S6, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -3863,9 +4618,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3888,9 +4641,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3913,9 +4664,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Ferme des Greene"
-      ],
+      "community": "Ferme des Greene",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3938,9 +4687,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -3963,9 +4710,19 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Abbaye de Sainte-Bernadette",
-        "Union de l'Espoir"
+      "community": "Union de l'Espoir",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Abbaye de Sainte-Bernadette",
+          "from": "Daryl Dixon S1, ép. 6"
+        },
+        {
+          "value": "Union de l'Espoir",
+          "from": "Daryl Dixon S2, ép. 2"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Moyen",
@@ -3980,9 +4737,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Commonwealth"
-      ],
+      "community": "Commonwealth",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4005,8 +4760,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Prison"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "La Prison"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4030,11 +4792,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth",
-        "Hilltop",
-        "Le Royaume"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Le Royaume"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S10, ép. 12"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -4049,12 +4815,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Caravane",
-        "Pionniers",
-        "Tank Town",
-        "Valley Town"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Moyen",
       "hint1": "Ethan Suess",
@@ -4071,9 +4832,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Woodbury"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S4, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4097,9 +4864,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4122,9 +4887,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Ferme des Greene"
-      ],
+      "community": "Ferme des Greene",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4150,9 +4913,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Woodbury"
-      ],
+      "community": "Woodbury",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4181,8 +4942,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 14"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4206,11 +4974,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Chuchoteurs",
-        "Commonwealth",
-        "Hilltop"
+      "community": "Chuchoteurs",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Chuchoteurs",
+          "from": "TWD S10, ép. 12"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -4225,10 +4997,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Caravane",
-        "Pionniers",
-        "Tank Town"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 13"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Moyen",
@@ -4243,9 +5020,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4268,9 +5043,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4296,9 +5069,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Woodbury"
-      ],
+      "community": "Woodbury",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4321,9 +5092,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Oceanside"
-      ],
+      "community": "Oceanside",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4349,11 +5118,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Broke Jaw Ranch",
-        "El Bazar",
-        "Tribu Hopi"
+      "community": "Barrage Gonzalez",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 16"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Moyen",
@@ -4371,8 +5144,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Chuchoteurs"
+      "community": "Chuchoteurs",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Chuchoteurs",
+          "from": "TWD S10, ép. 5"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4399,9 +5179,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Woodbury"
-      ],
+      "community": "Woodbury",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4424,9 +5202,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4452,9 +5228,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Commonwealth",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Laila Robins",
@@ -4472,11 +5246,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez",
-        "Broke Jaw Ranch",
-        "El Bazar",
-        "Tribu Hopi"
+      "community": "Barrage Gonzalez",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Barrage Gonzalez",
+          "from": "Fear S3, ép. 10"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Moyen",
@@ -4491,9 +5269,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4516,9 +5292,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4541,13 +5315,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Gearheads",
-        "La Caravane",
-        "MADRE",
-        "Pionniers",
-        "Valley Town"
-      ],
+      "community": "La Caravane",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Raja Afghani",
@@ -4562,9 +5330,7 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4587,9 +5353,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4612,9 +5376,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Broke Jaw Ranch"
-      ],
+      "community": "Broke Jaw Ranch",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4640,9 +5402,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4665,10 +5425,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Caravane",
-        "Pionniers",
-        "Tank Town"
+      "community": "Tank Town",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Tank Town",
+          "from": "Fear S5, ép. 13"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Moyen",
@@ -4683,9 +5448,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Eriq Ebouaney",
@@ -4699,9 +5462,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Hilltop"
+      "community": "Hilltop",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Hilltop",
+          "from": "TWD S11, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4725,8 +5494,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S6, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4750,9 +5526,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4775,9 +5549,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4800,9 +5572,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Faucheurs",
-        "Meridian"
+      "community": "Faucheurs",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Faucheurs",
+          "from": "TWD S11, ép. 4"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4826,9 +5604,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4851,9 +5627,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4876,9 +5650,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Valley Town"
-      ],
+      "community": "Valley Town",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4901,9 +5673,15 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Abbaye de Sainte-Bernadette",
-        "Union de l'Espoir"
+      "community": "Union de l'Espoir",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Union de l'Espoir",
+          "from": "Daryl Dixon S2, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -4927,9 +5705,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4952,10 +5728,15 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Campus Colony",
-        "Endlings",
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "Campus Colony"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S1, ép. 10"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Moyen",
@@ -4970,9 +5751,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison"
-      ],
+      "community": "La Prison",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -4996,9 +5775,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5021,10 +5798,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Endlings",
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5047,9 +5821,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5072,9 +5844,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Endlings"
-      ],
+      "community": "Endlings",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Anna Khaja",
@@ -5088,8 +5858,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 16"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Difficile",
@@ -5107,9 +5884,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Broke Jaw Ranch"
-      ],
+      "community": "Broke Jaw Ranch",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5132,9 +5907,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Tour de Strand"
-      ],
+      "community": "Tour de Strand",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5157,12 +5930,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Hilltop",
-        "Meridian",
-        "Wardens"
-      ],
+      "community": "Meridian",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Gloria DeWeese",
@@ -5176,9 +5944,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Raúl Castillo",
@@ -5195,9 +5961,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5224,9 +5988,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5249,8 +6011,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Prison"
+      "community": "Aucun",
+      "communityTimeline": [
+        {
+          "value": "La Prison"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S4, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -5274,9 +6043,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Aldis Hodge",
@@ -5290,10 +6057,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5316,9 +6080,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Tamara Austin",
@@ -5335,9 +6097,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "MADRE",
-        "PADRE"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S8, ép. 10"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Difficile",
@@ -5355,9 +6123,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison"
-      ],
+      "community": "La Prison",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5380,10 +6146,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Pionniers",
-        "Valley Town"
-      ],
+      "community": "Valley Town",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5406,9 +6169,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5431,9 +6192,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Marcus Tyler Estes",
@@ -5447,8 +6206,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S8, ép. 8"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -5476,9 +6242,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5501,9 +6265,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Brandon Fobbs",
@@ -5517,9 +6279,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
+      "community": "Woodbury",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 11"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -5543,9 +6311,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Joshua Hernandez",
@@ -5559,9 +6325,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Hôtel Rosarito"
-      ],
+      "community": "Hôtel Rosarito",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Karen Bethzabe",
@@ -5575,9 +6339,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5600,9 +6362,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5625,9 +6385,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria",
-        "Sauveurs"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Sauveurs"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S9, ép. 14"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -5651,9 +6417,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "République civique"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S6, ép. 3"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Difficile",
@@ -5668,9 +6440,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hôtel Rosarito"
-      ],
+      "community": "Hôtel Rosarito",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Ramses Jimenez",
@@ -5687,9 +6457,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5712,8 +6480,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Oceanside"
+      "community": "Oceanside",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Oceanside",
+          "from": "TWD S10, ép. 16"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -5737,9 +6512,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Kenneth Ford",
@@ -5753,9 +6526,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5778,9 +6549,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5807,9 +6576,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5835,9 +6602,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5864,9 +6629,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Chelle Ramos",
@@ -5880,9 +6643,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5906,9 +6667,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Chloé Aktas",
@@ -5926,9 +6685,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Ian Anthony Dale",
@@ -5945,9 +6702,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Kristina Ellery",
@@ -5961,9 +6716,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -5986,9 +6739,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Colonia"
-      ],
+      "community": "La Colonia",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6011,9 +6762,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Christina Brucato",
@@ -6027,9 +6776,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Camp d'Atlanta"
-      ],
+      "community": "Camp d'Atlanta",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6052,9 +6799,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6080,9 +6825,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Eduardo Noriega",
@@ -6096,8 +6839,15 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Endlings"
+      "community": "Endlings",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S2, ép. 5"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Difficile",
@@ -6112,9 +6862,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6137,9 +6885,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6162,9 +6908,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Stade Dell Diamond"
-      ],
+      "community": "Stade Dell Diamond",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6190,9 +6934,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6215,9 +6957,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Gissette Valentin",
@@ -6231,9 +6971,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6259,9 +6997,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Óscar Jaenada",
@@ -6275,8 +7011,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "PADRE"
+      "community": "PADRE",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "PADRE",
+          "from": "Fear S8, ép. 4"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -6303,9 +7046,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6329,9 +7070,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Terminus"
-      ],
+      "community": "Terminus",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6354,9 +7093,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6379,9 +7116,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Pedro Bachura",
@@ -6399,9 +7134,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop",
-        "Sauveurs"
+      "community": "Sauveurs",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Sauveurs",
+          "from": "TWD S7, ép. 14"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -6425,8 +7166,15 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Union de l'Espoir"
+      "community": "Union de l'Espoir",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Union de l'Espoir",
+          "from": "Daryl Dixon S2, ép. 2"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -6450,9 +7198,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Camp d'Atlanta"
-      ],
+      "community": "Camp d'Atlanta",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6475,9 +7221,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6503,9 +7247,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6528,10 +7270,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Broke Jaw Ranch",
-        "Tribu Hopi"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6554,9 +7293,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Candela Saitta",
@@ -6570,9 +7307,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6600,9 +7335,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6625,9 +7358,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6650,9 +7381,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6675,9 +7404,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6700,9 +7427,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Yassmine Othman",
@@ -6719,9 +7444,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Vautours"
-      ],
+      "community": "Vautours",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6744,8 +7467,15 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
+      "community": "Alexandria",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Alexandria",
+          "from": "TWD S5, ép. 13"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -6769,9 +7499,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hôtel Rosarito"
-      ],
+      "community": "Hôtel Rosarito",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6794,9 +7522,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Alexandra Masangkay",
@@ -6811,9 +7537,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6839,9 +7563,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Woodbury"
-      ],
+      "community": "Woodbury",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6864,9 +7586,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Hugo Arbués",
@@ -6880,10 +7600,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Hilltop"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6909,9 +7626,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6934,9 +7649,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Armando Buika",
@@ -6950,9 +7663,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -6975,9 +7686,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7005,9 +7714,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7030,9 +7737,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Triston Dye",
@@ -7046,9 +7751,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "El Bazar",
-        "Proctors"
+      "community": "Proctors",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Proctors",
+          "from": "Fear S3, ép. 14"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7072,9 +7783,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7100,9 +7809,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Emily Brinks",
@@ -7116,9 +7823,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7141,9 +7846,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Demimonde"
-      ],
+      "community": "Demimonde",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7166,9 +7869,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7191,9 +7892,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
+      "community": "Woodbury",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S3, ép. 11"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7218,9 +7925,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7243,9 +7948,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7268,9 +7971,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7293,9 +7994,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7318,9 +8017,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Anna Gras",
@@ -7334,10 +8031,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Meridian",
-        "Wardens"
+      "community": "Meridian",
+      "communityTimeline": [
+        {
+          "value": "Alexandria"
+        },
+        {
+          "value": "Meridian",
+          "from": "TWD S11, ép. 1"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7364,9 +8066,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7389,9 +8089,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Dennis Daniel",
@@ -7405,9 +8103,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7433,9 +8129,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Barrage Gonzalez"
-      ],
+      "community": "Barrage Gonzalez",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7458,9 +8152,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Woodbury"
-      ],
+      "community": "Woodbury",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7483,8 +8175,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Vautours"
+      "community": "Vautours",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Vautours",
+          "from": "Fear S4, ép. 7"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7508,9 +8207,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Colonia"
-      ],
+      "community": "La Colonia",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7533,9 +8230,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Hilltop"
-      ],
+      "community": "Hilltop",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7558,9 +8253,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7583,9 +8276,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison"
-      ],
+      "community": "La Prison",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7611,9 +8302,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7641,9 +8330,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Sydney Lemmon",
@@ -7657,9 +8344,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Caravane",
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 15"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7683,9 +8376,19 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Prison",
-        "Woodbury"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Woodbury",
+          "from": "TWD S4, ép. 3"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S4, ép. 10"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7710,9 +8413,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "Claimers"
-      ],
+      "community": "Claimers",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7738,9 +8439,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Commonwealth"
-      ],
+      "community": "Commonwealth",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Demetrios J. Stavropoulos",
@@ -7754,9 +8453,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Sauveurs"
-      ],
+      "community": "Sauveurs",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7779,8 +8476,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Commonwealth"
+      "community": "Commonwealth",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Commonwealth",
+          "from": "TWD S11, ép. 24"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Difficile",
@@ -7795,9 +8499,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Le Royaume"
-      ],
+      "community": "Le Royaume",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7823,9 +8525,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Barrage Gonzalez"
-      ],
+      "community": "Barrage Gonzalez",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7848,8 +8548,15 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Prison"
+      "community": "La Prison",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "La Prison",
+          "from": "TWD S4, ép. 2"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -7873,9 +8580,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "L'Alcázar"
-      ],
+      "community": "L'Alcázar",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7898,9 +8603,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Miguel Robles",
@@ -7917,9 +8620,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Pionniers"
-      ],
+      "community": "Pionniers",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7945,9 +8646,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -7970,8 +8669,15 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
+      "community": "République civique",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "République civique",
+          "from": "World Beyond S2, ép. 3"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Difficile",
@@ -7986,9 +8692,19 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Camp d'Atlanta",
-        "Sauveurs"
+      "community": "Sauveurs",
+      "communityTimeline": [
+        {
+          "value": "Camp d'Atlanta"
+        },
+        {
+          "value": "Aucun",
+          "from": "TWD S1, ép. 6"
+        },
+        {
+          "value": "Sauveurs",
+          "from": "TWD S8, ép. 3"
+        }
       ],
       "status": "Mort",
       "statusTimeline": [
@@ -8015,9 +8731,7 @@
         "The Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Ferme des Greene"
-      ],
+      "community": "Ferme des Greene",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8040,9 +8754,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8065,9 +8777,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "La Caravane",
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 15"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Difficile",
@@ -8082,9 +8800,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Demimonde"
-      ],
+      "community": "Demimonde",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8107,9 +8823,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8132,9 +8846,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Endlings"
-      ],
+      "community": "Endlings",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8157,9 +8869,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8182,9 +8892,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8207,8 +8915,15 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Union de l'Espoir"
+      "community": "Union de l'Espoir",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Union de l'Espoir",
+          "from": "Daryl Dixon S2, ép. 6"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Difficile",
@@ -8226,9 +8941,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Allan Edwards",
@@ -8242,9 +8955,15 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "La Caravane",
-        "Pionniers"
+      "community": "Pionniers",
+      "communityTimeline": [
+        {
+          "value": "La Caravane"
+        },
+        {
+          "value": "Pionniers",
+          "from": "Fear S5, ép. 13"
+        }
       ],
       "status": "Inconnu",
       "difficulty": "Difficile",
@@ -8259,9 +8978,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria"
-      ],
+      "community": "Alexandria",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8284,9 +9001,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Victor McCrory Dobro",
@@ -8300,10 +9015,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Alexandria",
-        "Commonwealth"
-      ],
+      "community": "Commonwealth",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8326,9 +9038,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Irina Björklund",
@@ -8342,9 +9052,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Kevin Carroll",
@@ -8361,9 +9069,7 @@
         "Fear the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Stade Dell Diamond"
-      ],
+      "community": "Stade Dell Diamond",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8386,9 +9092,7 @@
         "The Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Terrence James",
@@ -8402,9 +9106,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Hada Nieto",
@@ -8418,9 +9120,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8446,10 +9146,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Endlings",
-        "République civique"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Susan Savoie",
@@ -8463,9 +9160,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Difficile",
       "hint1": "Manish Dayal",
@@ -8479,9 +9174,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8504,9 +9197,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8532,9 +9223,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8557,9 +9246,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8582,9 +9269,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Greta Fernández",
@@ -8598,9 +9283,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "The Bricks"
-      ],
+      "community": "The Bricks",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8623,9 +9306,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8648,9 +9329,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Braxton Hale",
@@ -8664,9 +9343,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chrystal Boursin",
@@ -8683,9 +9360,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8708,9 +9383,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8738,9 +9411,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "S.J. Ovaska",
@@ -8757,9 +9428,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Ioana Alfonso",
@@ -8773,9 +9442,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8801,9 +9468,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Filippo Sbalchiero",
@@ -8820,9 +9485,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Krystina Alabado",
@@ -8839,9 +9502,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8864,9 +9525,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8889,9 +9548,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8914,9 +9571,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Adrian M. Mompoint",
@@ -8930,9 +9585,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Bobby Cius",
@@ -8946,9 +9599,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "John Luterman",
@@ -8962,9 +9613,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -8987,9 +9636,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Impossible",
       "hint1": "Rick Dumont",
@@ -9006,9 +9653,15 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Endlings",
-        "République civique"
+      "community": "Endlings",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Endlings",
+          "from": "World Beyond S2, ép. 9"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Impossible",
@@ -9023,9 +9676,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9048,9 +9699,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9073,9 +9722,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9098,9 +9745,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Kellen Joseph Quinn",
@@ -9114,9 +9759,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Claudio Bandini",
@@ -9130,9 +9773,7 @@
         "The Ones Who Live"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9155,9 +9796,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Christina Marie Karis",
@@ -9174,9 +9813,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9199,9 +9836,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9224,9 +9859,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9249,9 +9882,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Adrienne Holden",
@@ -9265,9 +9896,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Pamela Shaddock",
@@ -9281,9 +9910,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9306,9 +9933,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9331,9 +9956,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Demimonde"
-      ],
+      "community": "Demimonde",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Unknown",
@@ -9350,9 +9973,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9375,9 +9996,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "L'Alcázar"
-      ],
+      "community": "L'Alcázar",
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Unknown",
@@ -9391,10 +10010,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone",
-        "The Bricks"
-      ],
+      "community": "The Bricks",
       "status": "Inconnu",
       "difficulty": "Impossible",
       "hint1": "Pallavi Sastry",
@@ -9408,9 +10024,7 @@
         "The Ones Who Live"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9433,9 +10047,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Jack Young",
@@ -9453,9 +10065,7 @@
         "Dead City"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9478,9 +10088,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Brandon Rush",
@@ -9494,9 +10102,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9519,8 +10125,15 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Union de l'Espoir"
+      "community": "Union de l'Espoir",
+      "communityTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Union de l'Espoir",
+          "from": "Daryl Dixon S1, ép. 4"
+        }
       ],
       "status": "Vivant",
       "difficulty": "Impossible",
@@ -9535,9 +10148,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Demimonde"
-      ],
+      "community": "Demimonde",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Theo MoonCat",
@@ -9551,9 +10162,7 @@
         "World Beyond"
       ],
       "gender": "Femme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ry Chase",
@@ -9567,9 +10176,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "Endlings"
-      ],
+      "community": "Endlings",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9592,9 +10199,7 @@
         "Daryl Dixon"
       ],
       "gender": "Homme",
-      "groups": [
-        "Union de l'Espoir"
-      ],
+      "community": "Union de l'Espoir",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9617,9 +10222,7 @@
         "Daryl Dixon"
       ],
       "gender": "Femme",
-      "groups": [
-        "Demimonde"
-      ],
+      "community": "Demimonde",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Shanice Sloan",
@@ -9633,9 +10236,7 @@
         "World Beyond"
       ],
       "gender": "Homme",
-      "groups": [
-        "République civique"
-      ],
+      "community": "République civique",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9658,9 +10259,7 @@
         "Dead City"
       ],
       "gender": "Femme",
-      "groups": [
-        "Nouvelle Babylone"
-      ],
+      "community": "Nouvelle Babylone",
       "status": "Mort",
       "statusTimeline": [
         {
@@ -9683,9 +10282,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Poppy Liu",
@@ -9699,9 +10296,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Impossible",
       "hint1": "Parker Posey",
@@ -9718,9 +10313,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Anthony Edwards",
@@ -9734,9 +10327,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Jessie T. Usher",
@@ -9750,9 +10341,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Olivia Munn",
@@ -9766,9 +10355,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Inconnu",
       "difficulty": "Impossible",
       "hint1": "Jillian Bell",
@@ -9782,9 +10369,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Femme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Daniella Pineda",
@@ -9802,9 +10387,7 @@
         "Tales of the Walking Dead"
       ],
       "gender": "Homme",
-      "groups": [
-        "Aucun"
-      ],
+      "community": "Aucun",
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Terry Crews",
