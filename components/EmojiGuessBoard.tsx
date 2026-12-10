@@ -233,9 +233,8 @@ export function EmojiGuessBoard({ universeId, emojis, modes }: EmojiGuessBoardPr
               `Tu as trouvé ${target.name} en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
             )}
           </p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>

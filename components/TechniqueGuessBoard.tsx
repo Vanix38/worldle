@@ -235,9 +235,8 @@ export function TechniqueGuessBoard({ universeId, techniques, modes }: Technique
             )}
           </p>
           <p className="text-center text-sm text-gray-300">{stripAccents(technique.name)}</p>
-          <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} className="w-full" />
           <DailyRankingCard daily={daily} />
-          <GameModeSuggestions modes={modes} />
+          <GameModeSuggestions modes={modes} daily={daily} onNewGame={() => newGame(target.id)} />
         </div>
       </Modal>
     </div>
