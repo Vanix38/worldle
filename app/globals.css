@@ -8592,3 +8592,197 @@ body {
   color: #ff8a2a;
   box-shadow: inset 0 0 0 1px rgba(209,26,31,0.16);
 }
+
+/* ---------- Harry Potter : plafond enchanté de la Grande Salle (bougies flottantes), carte du Maraudeur, baguette et sceau de cire ---------- */
+[data-skin="hp"] {
+  --acc: #e9b949;
+  --acc-ink: #170d04;
+  --acc-soft: rgba(233, 185, 73, 0.14);
+  --acc-link: #f3d27e;
+  --hp-gold: #e9b949;
+  --hp-glow: rgba(255, 196, 92, 0.55);
+  --hp-scarlet: #7f0909;
+  --hp-ink: #3b2412;
+  --hp-parch: #e8d8b0;
+  --hp-night: #0c1230;
+}
+/* Fond : ciel étoilé enchanté + bougies flottantes (flamme + halo) */
+[data-skin="hp"] .wd-skin-bg {
+  background:
+    radial-gradient(3px 7px at 14% 22%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 14% 23%, rgba(255, 190, 90, 0.18), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 14% 25.4% / 6px 34px no-repeat,
+    radial-gradient(3px 7px at 38% 12%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 38% 13%, rgba(255, 190, 90, 0.16), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 38.2% 14.6% / 6px 30px no-repeat,
+    radial-gradient(3px 7px at 66% 18%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 66% 19%, rgba(255, 190, 90, 0.16), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 66.2% 21% / 6px 36px no-repeat,
+    radial-gradient(3px 7px at 86% 30%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 86% 31%, rgba(255, 190, 90, 0.16), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 86.3% 33.5% / 6px 28px no-repeat,
+    radial-gradient(1.5px 1.5px at 22% 8%, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 52% 30%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 74% 6%, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 92% 14%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 6% 40%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1200px 520px at 50% -10%, rgba(60, 80, 160, 0.45), transparent 70%),
+    radial-gradient(900px 400px at 50% 110%, rgba(127, 9, 9, 0.35), transparent 70%),
+    linear-gradient(180deg, #0a0f2a, #0c1230 50%, #150b10);
+}
+/* Titre : lettres dorées à la feuille, éclair sous le titre */
+[data-skin="hp"] .wd-title,
+[data-skin="hp"] .wd-modal-title {
+  font-family: var(--font-almendra), var(--font-fell-en), Georgia, serif;
+  font-weight: 700;
+}
+[data-skin="hp"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, #fff3c9 0%, #f2cd6b 38%, #b67d1c 62%, #f7dc8a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #2a1604) drop-shadow(0 0 14px var(--hp-glow));
+}
+[data-skin="hp"] .wd-modal-title {
+  color: #f6e2a6;
+  text-shadow: 0 0 12px var(--hp-glow), 0 2px 0 #2a1604;
+}
+/* Panneaux : bois sombre de la Grande Salle, liseré parchemin et coins de reliure dorés */
+[data-skin="hp"] .wd-panel {
+  border: 0;
+  border-radius: 6px;
+  background:
+    linear-gradient(135deg, var(--hp-gold) 0 10px, transparent 10px) top left / 22px 22px no-repeat,
+    linear-gradient(225deg, var(--hp-gold) 0 10px, transparent 10px) top right / 22px 22px no-repeat,
+    linear-gradient(45deg, var(--hp-gold) 0 10px, transparent 10px) bottom left / 22px 22px no-repeat,
+    linear-gradient(315deg, var(--hp-gold) 0 10px, transparent 10px) bottom right / 22px 22px no-repeat,
+    repeating-linear-gradient(92deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, rgba(34, 22, 16, 0.97), rgba(18, 13, 20, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(232, 216, 176, 0.35), inset 0 0 0 4px rgba(18, 13, 20, 0.9), inset 0 0 0 5px rgba(233, 185, 73, 0.35), 0 0 26px rgba(255, 190, 90, 0.1);
+}
+/* Cases : vitrail de Poudlard (coin supérieur en arc brisé) */
+[data-skin="hp"] .wd-cell {
+  border-radius: 46% 46% 6px 6px / 22% 22% 6px 6px;
+  box-shadow: inset 0 0 0 1px rgba(255, 233, 180, 0.12), inset 0 -10px 16px rgba(0, 0, 0, 0.28);
+}
+[data-skin="hp"] .wd-th {
+  font-family: var(--font-almendra), var(--font-fell-en), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--hp-parch);
+  text-shadow: 0 0 6px rgba(255, 190, 90, 0.35);
+}
+/* Avatars : portrait animé dans un cadre ovale doré */
+[data-skin="hp"] .wd-av {
+  border: 3px solid #c9973a;
+  border-radius: 50% / 46%;
+  box-shadow: 0 0 0 2px #3b2412, 0 0 0 3px #e9b949, 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+/* Indices : parchemin de la carte du Maraudeur (encre brune, pas en pointillés) */
+[data-skin="hp"] .wd-hint,
+[data-skin="hp"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(232, 216, 176, 0.5);
+  font-family: var(--font-fell-en), Georgia, serif;
+  background-image: repeating-linear-gradient(90deg, rgba(232, 216, 176, 0.18) 0 6px, transparent 6px 12px);
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  background-position: bottom;
+}
+/* Barre de recherche : baguette en bois (pointe qui s'allume au focus : Lumos) */
+[data-skin="hp"] .wd-srch {
+  border: 1px solid #5a3a1e;
+  border-radius: 999px 12px 12px 999px;
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 7px),
+    linear-gradient(180deg, #4a2e17, #2a170a 60%, #1c0f06);
+  box-shadow: inset 0 1px 0 rgba(255, 220, 160, 0.18), 0 3px 0 #0d0703;
+  padding-left: 0.5rem;
+}
+[data-skin="hp"] .wd-srch:focus-within {
+  border-color: var(--hp-gold);
+  box-shadow: 0 0 18px var(--hp-glow), inset 0 1px 0 rgba(255, 220, 160, 0.25);
+}
+[data-skin="hp"] .wd-srch input::placeholder {
+  color: #c9b28a;
+  font-family: var(--font-fell-en), Georgia, serif;
+  font-style: italic;
+}
+/* Sceau de cire écarlate avec l'éclair */
+[data-skin="hp"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 46% 54% 50% 50% / 52% 46% 54% 48%;
+  background: radial-gradient(circle at 38% 32%, #c8322a, var(--hp-scarlet) 55%, #3e0303);
+  color: #f6d27a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.22), inset 0 0 0 5px rgba(255, 120, 100, 0.18), 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+[data-skin="hp"] .wd-sug-box {
+  border: 1px solid rgba(233, 185, 73, 0.4);
+  border-radius: 6px;
+  background: #140d12;
+}
+[data-skin="hp"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(233, 185, 73, 0.24), rgba(127, 9, 9, 0.18));
+}
+/* Modales : la nuit sur Poudlard (ciel bleu nuit, bordure dorée) */
+[data-skin="hp"] .wd-modal {
+  border: 0;
+  border-radius: 8px;
+  background:
+    radial-gradient(1.5px 1.5px at 18% 20%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 72% 14%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 86% 52%, rgba(255, 255, 255, 0.6), transparent 60%),
+    radial-gradient(420px 200px at 50% 0, rgba(255, 190, 90, 0.18), transparent 70%),
+    linear-gradient(180deg, #121a3e, #0b0f24);
+  box-shadow: inset 0 0 0 1px rgba(233, 185, 73, 0.55), inset 0 0 0 5px #0b0f24, inset 0 0 0 6px rgba(233, 185, 73, 0.25), 0 0 40px rgba(255, 190, 90, 0.15);
+}
+[data-skin="hp"] .wd-modal-icon {
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #c8322a, var(--hp-scarlet) 60%, #3e0303);
+  color: #f6d27a;
+  box-shadow: 0 0 14px rgba(200, 50, 42, 0.5);
+}
+[data-skin="hp"] .wd-reveal {
+  border: 6px solid #c9973a;
+  border-radius: 50% / 46%;
+  box-shadow: 0 0 0 3px #3b2412, 0 0 0 5px #e9b949, 0 0 30px var(--hp-glow);
+}
+[data-skin="hp"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-almendra), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+[data-skin="hp"] .wd-btn {
+  border: 1px solid #f3d27e;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #a3121a, #6a0608);
+  color: #fbe6a8;
+  font-family: var(--font-almendra), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 0 #2a0203;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.25), 0 0 12px rgba(233, 185, 73, 0.25);
+}
+[data-skin="hp"] .wd-btn:hover {
+  background: linear-gradient(180deg, #bf1a22, #7f0909);
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.25), 0 0 20px var(--hp-glow);
+}
+[data-skin="hp"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--hp-gold);
+  border-color: rgba(233, 185, 73, 0.5);
+  box-shadow: none;
+}
