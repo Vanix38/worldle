@@ -30,6 +30,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   haikyu: "anime",
   "jujutsu-kaisen": "anime",
   frieren: "anime",
+  "sword-art-online": "anime",
   "solo-leveling": "anime",
   "cyberpunk-edgerunners": "anime",
   cyberpunk: "divers",

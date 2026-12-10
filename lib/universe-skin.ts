@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "sao" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -51,6 +51,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "from-software": "fs",
   "dragon-ball": "dgb",
   frieren: "frn",
+  "sword-art-online": "sao",
   haikyu: "hq",
   "solo-leveling": "sl",
   "genshin-impact": "gi",
@@ -112,6 +113,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bb: { searchPlaceholder: "Qui hante Yharnam cette nuit ?", enterLabel: "Chasser", deco: "☽" },
   fs: { searchPlaceholder: "Quelle âme se cache derrière la brume ?", enterLabel: "Traverser", deco: "◈" },
   dgb: { searchPlaceholder: "Quel guerrier cherches-tu ?", enterLabel: "Kaméhaméha !", deco: "★" },
+  sao: { searchPlaceholder: "Joueur, PNJ ou Fluctlight ?", enterLabel: "Link start !", deco: "◆" },
   frn: { searchPlaceholder: "Qui croises-tu sur la route du Nord ?", enterLabel: "Zoltraak", deco: "✿" }, hq: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Smash !", deco: "🏐" }, sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" }, gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" }, dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" }, hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" }, twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
   pk: { searchPlaceholder: "Quel est ce Pokémon ?", enterLabel: "Go !", deco: " " },
   pkd: { searchPlaceholder: "Quel dresseur te défie ?", enterLabel: "Combattre !", deco: "★" },
