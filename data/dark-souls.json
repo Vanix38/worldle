@@ -1,0 +1,2294 @@
+{
+  "id": "dark-souls",
+  "name": "Dark Souls",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (démons, dragons, créatures)."
+    },
+    "type": {
+      "header": "Type",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "PNJ, Boss, ou PNJ et boss (PNJ qu'on peut affronter ou invoquer : Solaire, Lautrec, Patches…)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Mort-vivant, Dieu, Démon, Dragon, Géant, Serpent primordial, Lignée d'Izalith… Orange si une espèce est commune."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Serments (Guerrier solaire, Voie immaculée, Lame de la Lune noire, Spectre sombre…), Famille de Gwyn, Chevaliers de Gwyn, Seigneurs, Izalith, Oolacile… « Aucune » sinon. Orange si une affiliation est commune."
+    },
+    "region": {
+      "header": "Zone",
+      "fonction": "Multivalue",
+      "description": "Zones où on le croise. Orange si une zone est commune."
+    },
+    "combat": {
+      "header": "Affinité de combat",
+      "fonction": "Multivalue",
+      "description": "Physique, Magie, Miracles, Pyromancie, Feu, Foudre, Ténèbres, Poison, Saignement, Malédiction… « Aucun » pour les PNJ qui ne se battent pas. Orange si une affinité est commune."
+    },
+    "work": {
+      "header": "Œuvre",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": [
+        "Jeu de base",
+        "Artorias of the Abyss"
+      ],
+      "description": "Jeu de base ou DLC Artorias of the Abyss."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Jeu de base": [
+          "Refuge nord des Mort-vivants",
+          "Sanctuaire du Lige-feu",
+          "Village des Mort-vivants",
+          "Paroisse des Mort-vivants",
+          "Jardin de Noiresouche",
+          "Bassin de Noiresouche",
+          "Profondeurs",
+          "Hameau du Crépuscule",
+          "Grande Carcasse",
+          "Lac de cendres",
+          "Forteresse de Sen",
+          "Anor Londo",
+          "Monde peint d'Ariamis",
+          "Ruines de la Nouvelle Londo",
+          "Vallée des Drakes",
+          "Archives du Duc",
+          "Grotte de cristal",
+          "Catacombes",
+          "Tombeau des Géants",
+          "Ruines démoniaques",
+          "Izalith la Perdue",
+          "Kiln de la Première Flamme"
+        ],
+        "Artorias of the Abyss": [
+          "Sanctuaire d'Oolacile",
+          "Forêt royale",
+          "Ville d'Oolacile",
+          "Gouffre des Abysses"
+        ]
+      },
+      "description": "Zone où on le croise pour la première fois, dans l'ordre habituel de progression (flèche avant/après)."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "description": "Indice 1 : rôle dans le jeu.",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "place": {
+      "header": "Lieu",
+      "fonction": "Indice",
+      "description": "Indice 2 : lieu précis de la rencontre.",
+      "hint": {
+        "prompt": "Lieu",
+        "icon": "FaMapMarkerAlt",
+        "order": 2
+      }
+    },
+    "item": {
+      "header": "Objet",
+      "fonction": "Indice",
+      "description": "Indice 3 : objet ou souvenir lié au personnage.",
+      "hint": {
+        "prompt": "Objet",
+        "icon": "FaGem",
+        "order": 3
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "type": 1.0,
+    "species": 1.0,
+    "affiliation": 1.0,
+    "region": 1.0,
+    "combat": 1.0,
+    "work": 1.0,
+    "firstAppearance": 1.0,
+    "role": 1.0,
+    "place": 1.0,
+    "item": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.946
+  },
+  "characters": [
+    {
+      "id": "alvina-du-bois-de-noiresouche",
+      "name": "Alvina du Bois de Noiresouche",
+      "aliases": [
+        "Alvina",
+        "Alvina of the Darkroot Wood"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Chat"
+      ],
+      "affiliation": [
+        "Chasseur sylvestre"
+      ],
+      "region": [
+        "Jardin de Noiresouche"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Jardin de Noiresouche",
+      "role": "Chatte qui protège la tombe d'un chevalier",
+      "place": "Au cœur d'une forêt",
+      "item": "Anneau de chat",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "anastacia-d-astora",
+      "name": "Anastacia d'Astora",
+      "aliases": [
+        "Gardienne du Feu",
+        "Fire Keeper",
+        "Anastacia of Astora"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Gardienne muette du feu",
+      "place": "Cachot sous le sanctuaire",
+      "item": "Âme de Gardienne du Feu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "andre-d-astora",
+      "name": "André d'Astora",
+      "aliases": [
+        "André",
+        "Andre",
+        "Andre of Astora"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Paroisse des Mort-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Paroisse des Mort-vivants",
+      "role": "Forgeron",
+      "place": "Église de la Paroisse",
+      "item": "Marteau de forgeron",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "artorias-le-marcheur-des-abysses",
+      "name": "Artorias le Marcheur des Abysses",
+      "aliases": [
+        "Artorias",
+        "Chevalier Artorias",
+        "Knight Artorias"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Inconnu"
+      ],
+      "affiliation": [
+        "Chevaliers de Gwyn"
+      ],
+      "region": [
+        "Forêt royale"
+      ],
+      "combat": [
+        "Physique",
+        "Ténèbres"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Forêt royale",
+      "role": "Chevalier corrompu par l'Abîme",
+      "place": "Forêt royale",
+      "item": "Bouclier gravé d'un loup",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "chester-le-merveilleux",
+      "name": "Chester le Merveilleux",
+      "aliases": [
+        "Chester",
+        "Marvelous Chester"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forêt royale",
+        "Ville d'Oolacile"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Forêt royale",
+      "role": "Marchand mystérieux venu d'une autre époque",
+      "place": "Forêt royale",
+      "item": "Arbalète d'avant-bras",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "chevalier-lautrec-de-carim",
+      "name": "Chevalier Lautrec de Carim",
+      "aliases": [
+        "Lautrec",
+        "Knight Lautrec of Carim"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Paroisse des Mort-vivants",
+        "Anor Londo"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Chevalier dévoué à Fina qui assassine la Gardienne du Feu",
+      "place": "Cellule de la Paroisse",
+      "item": "Anneau de la faveur et de la protection",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chevaliere-de-la-lune-noire",
+      "name": "Chevalière de la Lune noire",
+      "aliases": [
+        "Darkmoon Knightess",
+        "Firekeeper d'Anor Londo"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Lame de la Lune noire"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Gardienne du feu qui veille sur un dieu caché",
+      "place": "Feu de camp d'Anor Londo",
+      "item": "Âme de Gardienne du Feu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ciaran-lame-du-seigneur",
+      "name": "Ciaran, Lame du Seigneur",
+      "aliases": [
+        "Ciaran",
+        "Lord's Blade Ciaran"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Inconnu"
+      ],
+      "affiliation": [
+        "Chevaliers de Gwyn"
+      ],
+      "region": [
+        "Ville d'Oolacile"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Ville d'Oolacile",
+      "role": "Assassin masqué de Gwyn",
+      "place": "Tombe de Sif",
+      "item": "Dague dorée empoisonnée",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "domhnall-de-zena",
+      "name": "Domhnall de Zena",
+      "aliases": [
+        "Domhnall",
+        "Domhnall of Zena"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Profondeurs"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Marchand d'armures de pèlerins défunts",
+      "place": "Profondeurs",
+      "item": "Armure de pèlerin d'un pays lointain",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dragon-beant",
+      "name": "Dragon Béant",
+      "aliases": [
+        "Gaping Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Profondeurs"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Profondeurs",
+      "role": "Dragon dévoré par la faim",
+      "place": "Fond des Profondeurs",
+      "item": "Clé du Hameau",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "dragon-de-pierre",
+      "name": "Dragon de pierre",
+      "aliases": [
+        "Everlasting Dragon",
+        "Stone Dragon"
+      ],
+      "gender": "Aucun",
+      "type": "PNJ",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Voie du dragon"
+      ],
+      "region": [
+        "Lac de cendres"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Lac de cendres",
+      "role": "Dernier dragon éternel",
+      "place": "Lac de cendres",
+      "item": "Signe de dragon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dusk-d-oolacile",
+      "name": "Dusk d'Oolacile",
+      "aliases": [
+        "Dusk",
+        "Princesse Dusk",
+        "Dusk of Oolacile"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Oolacile"
+      ],
+      "region": [
+        "Bassin de Noiresouche",
+        "Sanctuaire d'Oolacile"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Sanctuaire d'Oolacile",
+      "role": "Princesse sauvée par l'Élu",
+      "place": "Prisonnière d'un golem de cristal",
+      "item": "Sorts de magie ancienne",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "decharge-incessante",
+      "name": "Décharge incessante",
+      "aliases": [
+        "Ceaseless Discharge"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Démon",
+        "Lignée d'Izalith"
+      ],
+      "affiliation": [
+        "Izalith"
+      ],
+      "region": [
+        "Ruines démoniaques"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines démoniaques",
+      "role": "Frère de la Sorcière du Chaos",
+      "place": "Bords de la lave des Ruines démoniaques",
+      "item": "Bâton de démon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "demon-capra",
+      "name": "Démon Capra",
+      "aliases": [
+        "Capra Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village des Mort-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Village des Mort-vivants",
+      "role": "Démon chèvre accompagné de chiens",
+      "place": "Bas-Village des Mort-vivants",
+      "item": "Clé des Profondeurs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "demon-centipede",
+      "name": "Démon Centipède",
+      "aliases": [
+        "Centipede Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Ruines démoniaques"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines démoniaques",
+      "role": "Démon fait de chair et de lave",
+      "place": "Lac de lave des Ruines démoniaques",
+      "item": "Anneau de serpent orange",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "demon-du-refuge",
+      "name": "Démon du Refuge",
+      "aliases": [
+        "Asylum Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Refuge nord des Mort-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Refuge nord des Mort-vivants",
+      "role": "Gardien de la prison",
+      "place": "Grande salle de la prison",
+      "item": "Clé du grand portail",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "demon-errant",
+      "name": "Démon errant",
+      "aliases": [
+        "Stray Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Refuge nord des Mort-vivants"
+      ],
+      "combat": [
+        "Physique",
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Refuge nord des Mort-vivants",
+      "role": "Démon tapi sous le sol",
+      "place": "Sous la grande salle du Refuge",
+      "item": "Anneau de Résistance",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "demon-pyrosage",
+      "name": "Démon Pyrosage",
+      "aliases": [
+        "Demon Firesage"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Ruines démoniaques"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines démoniaques",
+      "role": "Démon gardien des ruines",
+      "place": "Ruines démoniaques",
+      "item": "Démon de feu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "demon-taureau",
+      "name": "Démon Taureau",
+      "aliases": [
+        "Taurus Demon"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village des Mort-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Village des Mort-vivants",
+      "role": "Démon qui bloque un rempart",
+      "place": "Rempart du Village des Mort-vivants",
+      "item": "Hache de démon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "eingyi",
+      "name": "Eingyi",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Serviteur du Chaos",
+        "Grand Marais"
+      ],
+      "region": [
+        "Hameau du Crépuscule"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hameau du Crépuscule",
+      "role": "Serviteur au dos couvert d'œufs",
+      "place": "Antre de la Sorcière du Chaos",
+      "item": "Couronne d'œufs",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth",
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Champignon"
+      ],
+      "affiliation": [
+        "Oolacile"
+      ],
+      "region": [
+        "Sanctuaire d'Oolacile"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Sanctuaire d'Oolacile",
+      "role": "Champignon gardienne de la princesse",
+      "place": "Sanctuaire d'Oolacile",
+      "item": "Bouclier de mousse",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "forgeron-geant",
+      "name": "Forgeron géant",
+      "aliases": [
+        "Giant Blacksmith"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Anor Londo"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Artisan des armes des dieux",
+      "place": "Atelier d'Anor Londo",
+      "item": "Enclume gigantesque",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "foyer-du-chaos",
+      "name": "Foyer du Chaos",
+      "aliases": [
+        "Bed of Chaos"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Démon",
+        "Lignée d'Izalith"
+      ],
+      "affiliation": [
+        "Izalith",
+        "Seigneurs"
+      ],
+      "region": [
+        "Izalith la Perdue"
+      ],
+      "combat": [
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Izalith la Perdue",
+      "role": "Origine de tous les démons",
+      "place": "Izalith la Perdue",
+      "item": "Âme de Seigneur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "frampt-chercheur-de-rois",
+      "name": "Frampt, chercheur de rois",
+      "aliases": [
+        "Frampt",
+        "Kingseeker Frampt"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Serpent primordial"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Kiln de la Première Flamme"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Serpent qui guide l'Élu vers le Calice royal",
+      "place": "Sanctuaire du Lige-feu, après les deux cloches",
+      "item": "Calice royal",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gardien-du-sanctuaire",
+      "name": "Gardien du Sanctuaire",
+      "aliases": [
+        "Sanctuary Guardian"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Chimère"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire d'Oolacile"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Sanctuaire d'Oolacile",
+      "role": "Chimère qui garde l'entrée d'une cité",
+      "place": "Entrée de la cité d'Oolacile",
+      "item": "Queue de gardien",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gargouilles-de-la-cloche",
+      "name": "Gargouilles de la cloche",
+      "aliases": [
+        "Bell Gargoyles"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Gargouille"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Paroisse des Mort-vivants"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Paroisse des Mort-vivants",
+      "role": "Gardiennes du toit de l'église",
+      "place": "Toit de l'Église des Mort-vivants",
+      "item": "Hallebarde et queue de gargouille",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "golem-de-fer",
+      "name": "Golem de Fer",
+      "aliases": [
+        "Iron Golem"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Golem"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse de Sen"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Sen",
+      "role": "Gardien au sommet d'une forteresse",
+      "place": "Toit de la Forteresse de Sen",
+      "item": "Fragment d'âme de Seigneur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gough-oeil-de-faucon",
+      "name": "Gough Œil-de-faucon",
+      "aliases": [
+        "Gough",
+        "Hawkeye Gough"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Chevaliers de Gwyn"
+      ],
+      "region": [
+        "Ville d'Oolacile"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Ville d'Oolacile",
+      "role": "Archer aveugle, un des quatre chevaliers",
+      "place": "Tour de garde d'Oolacile",
+      "item": "Arc de dragon",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "grand-loup-gris-sif",
+      "name": "Grand loup gris Sif",
+      "aliases": [
+        "Sif",
+        "Great Grey Wolf Sif"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Loup"
+      ],
+      "affiliation": [
+        "Chevaliers de Gwyn"
+      ],
+      "region": [
+        "Jardin de Noiresouche",
+        "Forêt royale"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Jardin de Noiresouche",
+      "role": "Fidèle compagnon qui garde la tombe de son maître",
+      "place": "Tombe d'un chevalier",
+      "item": "Une épée dans la gueule",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "griggs-de-vinheim",
+      "name": "Griggs de Vinheim",
+      "aliases": [
+        "Griggs",
+        "Griggs of Vinheim"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "École de Vinheim"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Village des Mort-vivants"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Élève sorcier de Logan",
+      "place": "Enfermé dans une maison du Village",
+      "item": "Le chapeau de son maître",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "guerrier-desabuse",
+      "name": "Guerrier désabusé",
+      "aliases": [
+        "Crestfallen Warrior"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Ruines de la Nouvelle Londo"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Vétéran sceptique et blasé",
+      "place": "Près du feu de camp du sanctuaire",
+      "item": "Flamme de soin",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gwendolin-le-soleil-noir",
+      "name": "Gwendolin le Soleil noir",
+      "aliases": [
+        "Gwyndolin",
+        "Gwendolin",
+        "Dark Sun Gwyndolin"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Dieu"
+      ],
+      "affiliation": [
+        "Famille de Gwyn",
+        "Lame de la Lune noire"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Dieu de la lune élevé comme une fille",
+      "place": "Tombe des dieux d'Anor Londo",
+      "item": "Catalyseur doré",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gwyn-seigneur-des-cendres",
+      "name": "Gwyn, Seigneur des Cendres",
+      "aliases": [
+        "Gwyn",
+        "Seigneur Gwyn",
+        "Gwyn, Lord of Cinder"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dieu"
+      ],
+      "affiliation": [
+        "Famille de Gwyn",
+        "Seigneurs"
+      ],
+      "region": [
+        "Kiln de la Première Flamme"
+      ],
+      "combat": [
+        "Physique",
+        "Feu"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Kiln de la Première Flamme",
+      "role": "Ancien seigneur de la lumière, consumé par le Feu",
+      "place": "Kiln de la Première Flamme",
+      "item": "Âme de Seigneur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "gwynevere-princesse-du-soleil",
+      "name": "Gwynevere, Princesse du Soleil",
+      "aliases": [
+        "Gwynevere",
+        "Gwynevere, Princess of Sunlight"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Dieu"
+      ],
+      "affiliation": [
+        "Famille de Gwyn",
+        "Garde de la Princesse"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Fille de Gwyn qui confie le Calice royal (une illusion)",
+      "place": "Chambre de la reine d'Anor Londo",
+      "item": "Calice royal",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "havel-le-roc",
+      "name": "Havel le Roc",
+      "aliases": [
+        "Havel",
+        "Havel the Rock"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village des Mort-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Village des Mort-vivants",
+      "role": "Évêque guerrier enfermé dans une tour",
+      "place": "Tour du Village des Mort-vivants",
+      "item": "Anneau de pierre qui augmente la charge",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ingward",
+      "name": "Ingward",
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Nouvelle Londo"
+      ],
+      "region": [
+        "Ruines de la Nouvelle Londo"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines de la Nouvelle Londo",
+      "role": "Gardien du sceau de la Nouvelle Londo",
+      "place": "Tour de la Nouvelle Londo",
+      "item": "Clé du sceau",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kaathe-rodeur-des-tenebres",
+      "name": "Kaathe, rôdeur des ténèbres",
+      "aliases": [
+        "Kaathe",
+        "Darkstalker Kaathe"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Serpent primordial"
+      ],
+      "affiliation": [
+        "Spectre sombre"
+      ],
+      "region": [
+        "Ruines de la Nouvelle Londo",
+        "Kiln de la Première Flamme"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines de la Nouvelle Londo",
+      "role": "Serpent qui pousse à laisser mourir le Feu",
+      "place": "Fond de l'Abîme",
+      "item": "Anneau de serpent",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kalameet-le-dragon-noir",
+      "name": "Kalameet le Dragon noir",
+      "aliases": [
+        "Kalameet",
+        "Black Dragon Kalameet"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forêt royale"
+      ],
+      "combat": [
+        "Feu",
+        "Malédiction"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Forêt royale",
+      "role": "Dernier dragon ancien",
+      "place": "Vallée de la Forêt royale",
+      "item": "Grande épée de cristal",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kirk-chevalier-des-epines",
+      "name": "Kirk, chevalier des Épines",
+      "aliases": [
+        "Kirk",
+        "Kirk, Knight of Thorns"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Serviteur du Chaos"
+      ],
+      "region": [
+        "Hameau du Crépuscule",
+        "Ruines démoniaques",
+        "Izalith la Perdue"
+      ],
+      "combat": [
+        "Physique",
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hameau du Crépuscule",
+      "role": "Envahisseur qui protège la Sorcière du Chaos",
+      "place": "Hameau du Crépuscule",
+      "item": "Armure hérissée de pointes",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laurentius-du-grand-marais",
+      "name": "Laurentius du Grand Marais",
+      "aliases": [
+        "Laurentius",
+        "Laurentius of the Great Swamp"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Grand Marais"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Profondeurs"
+      ],
+      "combat": [
+        "Pyromancie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Maître pyromancien",
+      "place": "Tonneau des Profondeurs",
+      "item": "Flamme de pyromancien",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "logan-au-grand-chapeau",
+      "name": "Logan au grand chapeau",
+      "aliases": [
+        "Logan",
+        "Big Hat Logan"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "École de Vinheim"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Forteresse de Sen",
+        "Archives du Duc"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Sorcier légendaire obsédé par la connaissance",
+      "place": "Cage de la Forteresse de Sen",
+      "item": "Couvre-chef de sorcier à larges bords",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "manus-pere-des-abysses",
+      "name": "Manus, Père des Abysses",
+      "aliases": [
+        "Manus",
+        "Manus, Father of the Abyss"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Gouffre des Abysses"
+      ],
+      "combat": [
+        "Ténèbres",
+        "Magie"
+      ],
+      "work": "Artorias of the Abyss",
+      "firstAppearance": "Gouffre des Abysses",
+      "role": "Origine de l'Abîme",
+      "place": "Fond du gouffre",
+      "item": "Pendentif brisé",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "marchand-desabuse",
+      "name": "Marchand désabusé",
+      "aliases": [
+        "Crestfallen Merchant"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse de Sen"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Sen",
+      "role": "Marchand qui tient boutique au sommet d'un piège",
+      "place": "Forteresse de Sen",
+      "item": "Clé de la cage",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "marchand-mort-vivant",
+      "name": "Marchand mort-vivant",
+      "aliases": [
+        "Undead Merchant",
+        "Undead Male Merchant"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Village des Mort-vivants"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Village des Mort-vivants",
+      "role": "Marchand évidé qui vend des Âmes et des boucliers",
+      "place": "Rempart du village",
+      "item": "Clé du réservoir",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "marchande-morte-vivante",
+      "name": "Marchande morte-vivante",
+      "aliases": [
+        "Undead Female Merchant"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Archives du Duc"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Archives du Duc",
+      "role": "Vendeuse cachée sous un escalier",
+      "place": "Archives du Duc",
+      "item": "Bougie d'Anor Londo",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mildred-la-mangeuse-d-hommes",
+      "name": "Mildred la Mangeuse d'hommes",
+      "aliases": [
+        "Mildred",
+        "Maneater Mildred"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Hameau du Crépuscule"
+      ],
+      "combat": [
+        "Physique",
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hameau du Crépuscule",
+      "role": "Envahisseuse du marais",
+      "place": "Hameau du Crépuscule",
+      "item": "Couperet de boucher",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "nico-de-thorolund",
+      "name": "Nico de Thorolund",
+      "aliases": [
+        "Nico",
+        "Nico of Thorolund"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Voie immaculée"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Garde du corps d'une jeune noble",
+      "place": "Sanctuaire du Lige-feu",
+      "item": "Armure de clerc",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ornstein-le-tueur-de-dragons",
+      "name": "Ornstein le Tueur de dragons",
+      "aliases": [
+        "Ornstein",
+        "Dragon Slayer Ornstein"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Inconnu"
+      ],
+      "affiliation": [
+        "Chevaliers de Gwyn"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Capitaine des quatre chevaliers",
+      "place": "Cathédrale d'Anor Londo",
+      "item": "Lance chevaleresque crépitante",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "oscar-chevalier-d-astora",
+      "name": "Oscar, chevalier d'Astora",
+      "aliases": [
+        "Oscar",
+        "Chevalier d'Astora",
+        "Oscar, Knight of Astora"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Refuge nord des Mort-vivants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Refuge nord des Mort-vivants",
+      "role": "Chevalier mourant qui te libère",
+      "place": "Cellule du Refuge",
+      "item": "Fiole d'Estus et clé du Refuge",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "paladin-leeroy",
+      "name": "Paladin Leeroy",
+      "aliases": [
+        "Leeroy"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Voie immaculée"
+      ],
+      "region": [
+        "Catacombes",
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Catacombes",
+      "role": "Guerrier saint invocable",
+      "place": "Catacombes",
+      "item": "Grand bouclier de lumière",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "papillon-clair-de-lune",
+      "name": "Papillon Clair de Lune",
+      "aliases": [
+        "Moonlight Butterfly"
+      ],
+      "gender": "Aucun",
+      "type": "Boss",
+      "species": [
+        "Papillon"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Jardin de Noiresouche"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Jardin de Noiresouche",
+      "role": "Créature d'un sorcier",
+      "place": "Tour du Jardin de Noiresouche",
+      "item": "Couronne magique scintillante",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patches",
+      "name": "Patches",
+      "aliases": [
+        "Patches la Hyène",
+        "Patches the Hyena"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Fourbe qui pousse les aventuriers dans des trous",
+      "place": "Tombeau des Géants",
+      "item": "Un coup de pied dans le dos",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "petrus-de-thorolund",
+      "name": "Petrus de Thorolund",
+      "aliases": [
+        "Petrus",
+        "Petrus of Thorolund"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Voie immaculée"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Clerc qui enseigne les miracles et trahit ceux qu'il escorte",
+      "place": "Sanctuaire du Lige-feu",
+      "item": "Masse de clerc",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "priscilla-la-metissee",
+      "name": "Priscilla la Métissée",
+      "aliases": [
+        "Priscilla",
+        "Crossbreed Priscilla"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Hybride"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Monde peint d'Ariamis"
+      ],
+      "combat": [
+        "Magie",
+        "Saignement"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Monde peint d'Ariamis",
+      "role": "Métisse qui peut devenir invisible",
+      "place": "Monde peint d'Ariamis",
+      "item": "Faux de vie",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "quatre-rois",
+      "name": "Quatre Rois",
+      "aliases": [
+        "Four Kings"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Spectre sombre",
+        "Nouvelle Londo"
+      ],
+      "region": [
+        "Ruines de la Nouvelle Londo"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines de la Nouvelle Londo",
+      "role": "Souverains déchus dévorés par l'Abîme",
+      "place": "L'Abîme",
+      "item": "Fragment d'âme de Seigneur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "quelana-d-izalith",
+      "name": "Quelana d'Izalith",
+      "aliases": [
+        "Quelana",
+        "Quelana of Izalith"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Lignée d'Izalith"
+      ],
+      "affiliation": [
+        "Izalith"
+      ],
+      "region": [
+        "Hameau du Crépuscule"
+      ],
+      "combat": [
+        "Pyromancie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hameau du Crépuscule",
+      "role": "Fille du Chaos qui a enseigné la pyromancie",
+      "place": "Marais du Hameau du Crépuscule",
+      "item": "Pyromancies du Chaos",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "reah-de-thorolund",
+      "name": "Reah de Thorolund",
+      "aliases": [
+        "Reah",
+        "Rhea",
+        "Reah of Thorolund"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Voie immaculée"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Paroisse des Mort-vivants",
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Héritière d'une noble famille de clercs",
+      "place": "Sanctuaire du Lige-feu",
+      "item": "Talisman de clerc",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rickert-de-vinheim",
+      "name": "Rickert de Vinheim",
+      "aliases": [
+        "Rickert",
+        "Rickert of Vinheim"
+      ],
+      "gender": "Homme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "École de Vinheim"
+      ],
+      "region": [
+        "Ruines de la Nouvelle Londo"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Ruines de la Nouvelle Londo",
+      "role": "Prisonnier qui améliore les catalyseurs",
+      "place": "Cellule inondée de la Nouvelle Londo",
+      "item": "Cristal azur",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "roi-xanthous-jeremiah",
+      "name": "Roi Xanthous Jeremiah",
+      "aliases": [
+        "Jeremiah",
+        "Xanthous King, Jeremiah"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Monde peint d'Ariamis"
+      ],
+      "combat": [
+        "Pyromancie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Monde peint d'Ariamis",
+      "role": "Envahisseur au gigantesque turban jaune",
+      "place": "Monde peint d'Ariamis",
+      "item": "Pyromancie Jet de flammes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "seath-l-ecorche",
+      "name": "Seath l'Écorché",
+      "aliases": [
+        "Seath",
+        "Seath the Scaleless"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Dragon"
+      ],
+      "affiliation": [
+        "Anor Londo"
+      ],
+      "region": [
+        "Archives du Duc",
+        "Grotte de cristal"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Archives du Duc",
+      "role": "Dragon traître qui a cherché l'immortalité",
+      "place": "Grotte de cristal",
+      "item": "Fragment de Seigneur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "seigneur-des-tombes-nito",
+      "name": "Seigneur des tombes Nito",
+      "aliases": [
+        "Nito",
+        "Gravelord Nito"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Squelette"
+      ],
+      "affiliation": [
+        "Serviteur des tombes",
+        "Seigneurs"
+      ],
+      "region": [
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Physique",
+        "Poison"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Tombeau des Géants",
+      "role": "Premier des morts",
+      "place": "Tombeau des Géants",
+      "item": "Âme de Seigneur",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "shiva-de-l-est",
+      "name": "Shiva de l'Est",
+      "aliases": [
+        "Shiva",
+        "Shiva of the East"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Chasseur sylvestre"
+      ],
+      "region": [
+        "Jardin de Noiresouche",
+        "Catacombes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Jardin de Noiresouche",
+      "role": "Marchand venu d'un pays lointain qui convoite une arme",
+      "place": "Jardin de Noiresouche",
+      "item": "Lame du Chaos",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sieglinde-de-catarina",
+      "name": "Sieglinde de Catarina",
+      "aliases": [
+        "Sieglinde",
+        "Sieglinde of Catarina"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Chevaliers de Catarina"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Archives du Duc"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Fille à la recherche de son père",
+      "place": "Cellule des Archives du Duc",
+      "item": "Anneau de lumière solaire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "siegmeyer-de-catarina",
+      "name": "Siegmeyer de Catarina",
+      "aliases": [
+        "Siegmeyer",
+        "Chevalier-oignon",
+        "Siegmeyer of Catarina"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Chevaliers de Catarina"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Hameau du Crépuscule",
+        "Forteresse de Sen",
+        "Anor Londo",
+        "Izalith la Perdue"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Chevalier jovial qui fait la sieste en pleine aventure",
+      "place": "Devant une porte de la Forteresse de Sen",
+      "item": "Armure en forme d'oignon",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "smough-le-bourreau",
+      "name": "Smough le Bourreau",
+      "aliases": [
+        "Smough",
+        "Executioner Smough"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Géant"
+      ],
+      "affiliation": [
+        "Anor Londo"
+      ],
+      "region": [
+        "Anor Londo"
+      ],
+      "combat": [
+        "Physique",
+        "Foudre"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Anor Londo",
+      "role": "Exécuteur glouton qui broyait ses victimes",
+      "place": "Cathédrale d'Anor Londo",
+      "item": "Énorme marteau",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "solaire-d-astora",
+      "name": "Solaire d'Astora",
+      "aliases": [
+        "Solaire",
+        "Praise the Sun",
+        "Solaire of Astora"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Guerrier solaire"
+      ],
+      "region": [
+        "Village des Mort-vivants",
+        "Paroisse des Mort-vivants",
+        "Hameau du Crépuscule",
+        "Anor Londo",
+        "Izalith la Perdue"
+      ],
+      "combat": [
+        "Physique",
+        "Miracles"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Village des Mort-vivants",
+      "role": "Chevalier en quête de son propre soleil",
+      "place": "Pont du Village des Mort-vivants",
+      "item": "Un symbole du soleil sur son tabard",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sorciere-beatrice",
+      "name": "Sorcière Béatrice",
+      "aliases": [
+        "Béatrice",
+        "Beatrice",
+        "Witch Beatrice"
+      ],
+      "gender": "Femme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Jardin de Noiresouche",
+        "Ruines de la Nouvelle Londo"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Jardin de Noiresouche",
+      "role": "Sorcière invocable contre les boss",
+      "place": "Jardin de Noiresouche",
+      "item": "Grand chapeau pointu",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sorciere-d-izalith",
+      "name": "Sorcière d'Izalith",
+      "aliases": [
+        "Witch of Izalith"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Lignée d'Izalith"
+      ],
+      "affiliation": [
+        "Izalith",
+        "Seigneurs"
+      ],
+      "region": [
+        "Izalith la Perdue"
+      ],
+      "combat": [
+        "Pyromancie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Izalith la Perdue",
+      "role": "Seigneur qui a créé la Flamme du Chaos",
+      "place": "Cinématique d'introduction",
+      "item": "Âme de Seigneur",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sorciere-du-chaos-quelaag",
+      "name": "Sorcière du Chaos Quelaag",
+      "aliases": [
+        "Quelaag",
+        "Chaos Witch Quelaag"
+      ],
+      "gender": "Femme",
+      "type": "Boss",
+      "species": [
+        "Lignée d'Izalith"
+      ],
+      "affiliation": [
+        "Izalith"
+      ],
+      "region": [
+        "Hameau du Crépuscule"
+      ],
+      "combat": [
+        "Feu",
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hameau du Crépuscule",
+      "role": "Moitié femme, moitié araignée",
+      "place": "Antre au fond du marais",
+      "item": "Cloche de l'éveil",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "soeur-de-quelaag",
+      "name": "Sœur de Quelaag",
+      "aliases": [
+        "Belle Dame",
+        "Fair Lady",
+        "Quelaag's Sister"
+      ],
+      "gender": "Femme",
+      "type": "PNJ",
+      "species": [
+        "Lignée d'Izalith"
+      ],
+      "affiliation": [
+        "Serviteur du Chaos",
+        "Izalith"
+      ],
+      "region": [
+        "Hameau du Crépuscule"
+      ],
+      "combat": [
+        "Aucun"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Hameau du Crépuscule",
+      "role": "Fille aveugle et malade qui avale l'humanité",
+      "place": "Antre de la Sorcière du Chaos",
+      "item": "Humanité",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tarkus-de-fer-noir",
+      "name": "Tarkus de fer noir",
+      "aliases": [
+        "Tarkus",
+        "Black Iron Tarkus"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Forteresse de Sen",
+        "Anor Londo"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Forteresse de Sen",
+      "role": "Chevalier en lourde armure à invoquer",
+      "place": "Forteresse de Sen",
+      "item": "Grande épée et armure de fer",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vamos",
+      "name": "Vamos",
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Squelette"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Catacombes"
+      ],
+      "combat": [
+        "Physique"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Catacombes",
+      "role": "Forgeron squelette",
+      "place": "Catacombes",
+      "item": "Braise de feu",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "vince-de-thorolund",
+      "name": "Vince de Thorolund",
+      "aliases": [
+        "Vince",
+        "Vince of Thorolund"
+      ],
+      "gender": "Homme",
+      "type": "PNJ et boss",
+      "species": [
+        "Humain",
+        "Mort-vivant"
+      ],
+      "affiliation": [
+        "Voie immaculée"
+      ],
+      "region": [
+        "Sanctuaire du Lige-feu",
+        "Tombeau des Géants"
+      ],
+      "combat": [
+        "Miracles"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Sanctuaire du Lige-feu",
+      "role": "Garde du corps d'une jeune noble",
+      "place": "Sanctuaire du Lige-feu",
+      "item": "Armure de clerc",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "virevent",
+      "name": "Virevent",
+      "aliases": [
+        "Pinwheel"
+      ],
+      "gender": "Homme",
+      "type": "Boss",
+      "species": [
+        "Humain"
+      ],
+      "affiliation": [
+        "Aucune"
+      ],
+      "region": [
+        "Catacombes"
+      ],
+      "combat": [
+        "Magie"
+      ],
+      "work": "Jeu de base",
+      "firstAppearance": "Catacombes",
+      "role": "Nécromancien aux trois masques",
+      "place": "Catacombes",
+      "item": "Masque de père, mère et enfant",
+      "difficulty": "Moyen"
+    }
+  ]
+}
