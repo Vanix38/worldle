@@ -16,7 +16,7 @@ function formatCountdown(ms: number): string {
   return h > 0 ? `${h} h ${String(m).padStart(2, "0")}` : `${m} min`;
 }
 
-function useCountdown(): string {
+export function useCountdown(): string {
   const [left, setLeft] = useState<number | null>(null);
   useEffect(() => {
     const tick = () => setLeft(msUntilParisMidnight());
