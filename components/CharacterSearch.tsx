@@ -71,6 +71,11 @@ interface CharacterSearchProps {
   placeholder?: string;
   /** Étiquette du champ et de la liste, ex. « personnage », « objet ». */
   noun?: string;
+  /**
+   * Proposer tous les personnages de l'univers, sans le filtre « Qu'as-tu déjà vu ? » /
+   * difficulté du mode classique (ex. Grille, dont les réponses viennent de tout l'univers).
+   */
+  allCharacters?: boolean;
 }
 
 export function CharacterSearch({
@@ -84,8 +89,9 @@ export function CharacterSearch({
   options,
   placeholder,
   noun = "personnage",
+  allCharacters = false,
 }: CharacterSearchProps) {
-  const { searchFieldKeys } = useUniverseData();
+  const { searchFieldKeys, characters } = useUniverseData();
   const skinCopy = getSkinCopy(getUniverseSkin(universeId));
   const { playableCharacters } = useSpoilerProgress();
   const [query, setQuery] = useState("");
@@ -101,13 +107,14 @@ export function CharacterSearch({
       setOpen(false);
       return;
     }
-    const list = searchCharacters(options ?? playableCharacters, query, options ? [] : searchFieldKeys).filter(
+    const pool = options ?? (allCharacters ? characters : playableCharacters);
+    const list = searchCharacters(pool, query, options ? [] : searchFieldKeys).filter(
       (c) => !guessedIds.includes(c.id)
     );
     setResults(list);
     setSelectedIndex(0);
     setOpen(list.length > 0);
-  }, [query, options, playableCharacters, guessedIds, searchFieldKeys]);
+  }, [query, options, allCharacters, characters, playableCharacters, guessedIds, searchFieldKeys]);
 
   useEffect(() => {
     if (!open || !listRef.current) return;
