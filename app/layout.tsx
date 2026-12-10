@@ -8,6 +8,7 @@ import {
   Chakra_Petch,
   Inter,
   Luckiest_Guy,
+  Dela_Gothic_One,
   Orbitron,
   Pirata_One,
   Share_Tech_Mono,
@@ -48,6 +49,7 @@ const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "700"], variable: "-
 const shippori = Shippori_Mincho_B1({ subsets: ["latin"], weight: ["700", "800"], variable: "--font-shippori", display: "swap" });
 const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-cormorant", display: "swap" });
 const luckiest = Luckiest_Guy({ subsets: ["latin"], weight: "400", variable: "--font-luckiest", display: "swap" });
+const dela = Dela_Gothic_One({ subsets: ["latin"], weight: "400", variable: "--font-dela", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
 const uNaruto = localFont({ src: "../public/universes/naruto/font.ttf", variable: "--font-u-naruto", display: "swap" });
@@ -57,7 +59,7 @@ const uDbd = localFont({ src: "../public/universes/dead-by-daylight/font.ttf", v
 const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", variable: "--font-u-invincible", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, dela,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 
