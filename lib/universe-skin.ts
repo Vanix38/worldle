@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "one-piece-manga": "op",
@@ -24,6 +24,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "elden-ring": "er",
   "black-clover": "bc",
   overwatch: "ow",
+  "apex-legends": "ap",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -59,6 +60,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   er: { searchPlaceholder: "Qui croises-tu dans l'Entre-terre ?", enterLabel: "Entrée", deco: "✦" },
   bc: { searchPlaceholder: "Quel mage cherches-tu ?", enterLabel: "Entrée", deco: "♣" },
   ow: { searchPlaceholder: "Quel héros rejoint la mêlée ?", enterLabel: "Valider" },
+  ap: { searchPlaceholder: "Quelle légende rejoint ton escouade ?", enterLabel: "Sauter", deco: "▲" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {

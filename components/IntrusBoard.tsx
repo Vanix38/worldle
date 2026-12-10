@@ -75,7 +75,7 @@ interface IntrusBoardProps {
 export function IntrusBoard({ universeId, fields, imageIds, modes }: IntrusBoardProps) {
   const { characters, fieldMapping } = useUniverseData();
   const skin = getUniverseSkin(universeId);
-  const noun = skin === "lol" ? "champions" : skin === "ow" ? "héros" : "personnages";
+  const noun = skin === "lol" ? "champions" : skin === "ow" ? "héros" : skin === "ap" ? "légendes" : "personnages";
   const [state, setState] = useState<IntrusGameState | null>(null);
   const [failed, setFailed] = useState(false);
 

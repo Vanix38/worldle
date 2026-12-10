@@ -29,6 +29,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "clair-obscur": "jeux-video",
   "marvel-rivals": "jeux-video",
   overwatch: "jeux-video",
+  "apex-legends": "jeux-video",
   "marvel-cineverse": "films-series",
   xmen: "films-series",
   invincible: "films-series",
