@@ -10959,3 +10959,174 @@ body {
   color: var(--bsd-amber);
   box-shadow: none;
 }
+
+/* ---------- Moi, quand je me réincarne en Slime (ts) : gelée de slime turquoise translucide, bulles, or du Grand Sage, coins arrondis « gélatineux » ---------- */
+[data-skin="ts"] {
+  --acc: #4fe3d6;
+  --acc-ink: #032421;
+  --acc-soft: rgba(79, 227, 214, 0.15);
+  --acc-link: #9ff5ec;
+  --ts-gel: #4fe3d6;
+  --ts-gel-deep: #1aa9b8;
+  --ts-foam: #d9fffb;
+  --ts-sage: #f4c95d;
+  --ts-night: #06202a;
+  --ts-line: rgba(79, 227, 214, 0.5);
+  /* reflet brillant d'une gelée (haut-gauche) */
+  --ts-gloss: radial-gradient(120px 40px at 18% 0%, rgba(217, 255, 251, 0.28), transparent 70%);
+  --ts-blob: 20px 26px 18px 28px / 24px 18px 28px 20px;
+}
+[data-skin="ts"] .wd-skin-bg {
+  background:
+    radial-gradient(circle at 12% 22%, rgba(217, 255, 251, 0.35) 0 3px, transparent 4px),
+    radial-gradient(circle at 16% 30%, rgba(217, 255, 251, 0.25) 0 2px, transparent 3px),
+    radial-gradient(circle at 84% 16%, rgba(217, 255, 251, 0.3) 0 4px, transparent 5px),
+    radial-gradient(circle at 78% 62%, rgba(217, 255, 251, 0.2) 0 3px, transparent 4px),
+    radial-gradient(circle at 40% 80%, rgba(217, 255, 251, 0.18) 0 2px, transparent 3px),
+    radial-gradient(560px 320px at 50% 105%, rgba(79, 227, 214, 0.32), transparent 70%),
+    radial-gradient(380px 240px at 50% 20%, rgba(26, 169, 184, 0.22), transparent 70%),
+    radial-gradient(300px 200px at 92% 90%, rgba(244, 201, 93, 0.12), transparent 70%),
+    linear-gradient(180deg, #082a36, #05161e 60%, #030c11);
+}
+[data-skin="ts"] .wd-title,
+[data-skin="ts"] .wd-modal-title {
+  font-family: var(--font-baloo), var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--ts-foam);
+}
+[data-skin="ts"] .wd-title {
+  font-size: clamp(2rem, 4.8vw, 3.2rem);
+  text-shadow: 0 2px 0 var(--ts-gel-deep), 0 4px 0 rgba(3, 36, 33, 0.8), 0 0 24px rgba(79, 227, 214, 0.55);
+}
+/* Titre de fenêtre façon notification du Grand Sage : 《 … 》 */
+[data-skin="ts"] .wd-modal-title::before {
+  content: "《 ";
+  color: var(--ts-sage);
+}
+[data-skin="ts"] .wd-modal-title::after {
+  content: " 》";
+  color: var(--ts-sage);
+}
+/* Panneaux : bloc de gelée translucide, bords irréguliers et reflet */
+[data-skin="ts"] .wd-panel {
+  border: 2px solid var(--ts-line);
+  border-radius: var(--ts-blob);
+  background:
+    var(--ts-gloss),
+    radial-gradient(220px 120px at 100% 100%, rgba(79, 227, 214, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(10, 52, 62, 0.92), rgba(5, 26, 34, 0.94));
+  box-shadow: 0 6px 0 rgba(3, 36, 33, 0.55), 0 0 22px rgba(79, 227, 214, 0.22), inset 0 -6px 14px rgba(79, 227, 214, 0.12), inset 0 2px 0 rgba(217, 255, 251, 0.12);
+}
+[data-skin="ts"] .wd-cell {
+  border-radius: 12px;
+  box-shadow: inset 0 2px 0 rgba(217, 255, 251, 0.18), inset 0 -3px 0 rgba(3, 36, 33, 0.35);
+}
+[data-skin="ts"] .wd-th {
+  font-family: var(--font-baloo), var(--font-display);
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  color: var(--ts-gel);
+}
+[data-skin="ts"] .wd-av {
+  border: 2px solid var(--ts-gel);
+  border-radius: 50% 50% 46% 46% / 58% 58% 42% 42%;
+  box-shadow: 0 0 0 2px rgba(3, 36, 33, 0.8), 0 0 12px rgba(79, 227, 214, 0.5);
+}
+[data-skin="ts"] .wd-hint,
+[data-skin="ts"] .wd-hint-reveal {
+  border: 2px solid var(--ts-line);
+  border-radius: 18px;
+  background: var(--ts-gloss), linear-gradient(180deg, rgba(12, 58, 68, 0.95), rgba(6, 30, 38, 0.95));
+  box-shadow: 0 4px 0 rgba(3, 36, 33, 0.5), 0 0 12px rgba(79, 227, 214, 0.18);
+}
+[data-skin="ts"] .wd-hint-reveal {
+  border-color: var(--ts-sage);
+  box-shadow: 0 4px 0 rgba(3, 36, 33, 0.5), 0 0 16px rgba(244, 201, 93, 0.35);
+}
+[data-skin="ts"] .wd-srch {
+  border: 2px solid var(--ts-line);
+  border-radius: 999px;
+  background: var(--ts-gloss), linear-gradient(180deg, #0b3540, #061d25);
+  padding-left: 0.55rem;
+}
+[data-skin="ts"] .wd-srch:focus-within {
+  border-color: var(--ts-gel);
+  box-shadow: 0 0 0 2px rgba(79, 227, 214, 0.35), 0 0 22px rgba(79, 227, 214, 0.45);
+}
+[data-skin="ts"] .wd-srch input::placeholder {
+  color: #7fb9b4;
+}
+/* Pastille : petit slime (goutte de gelée avec reflet) */
+[data-skin="ts"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.1rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 44% 44% / 62% 62% 38% 38%;
+  background:
+    radial-gradient(10px 6px at 32% 26%, rgba(255, 255, 255, 0.85), transparent 70%),
+    radial-gradient(circle at 50% 70%, var(--ts-gel), var(--ts-gel-deep));
+  box-shadow: 0 3px 0 rgba(3, 36, 33, 0.6), 0 0 12px rgba(79, 227, 214, 0.55);
+  font-size: 0.95rem;
+  line-height: 1;
+}
+[data-skin="ts"] .wd-sug-box {
+  border: 2px solid var(--ts-line);
+  border-radius: 18px;
+  background: #072630;
+  box-shadow: 0 0 18px rgba(79, 227, 214, 0.25);
+}
+[data-skin="ts"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(79, 227, 214, 0.26), rgba(244, 201, 93, 0.1));
+}
+[data-skin="ts"] .wd-modal {
+  border: 2px solid var(--ts-gel);
+  border-radius: var(--ts-blob);
+  background:
+    var(--ts-gloss),
+    radial-gradient(300px 180px at 90% 100%, rgba(244, 201, 93, 0.14), transparent 70%),
+    linear-gradient(180deg, #0c3a46, #051a22);
+  box-shadow: 0 8px 0 rgba(3, 36, 33, 0.6), 0 0 32px rgba(79, 227, 214, 0.4);
+}
+[data-skin="ts"] .wd-modal-icon {
+  border: 2px solid var(--ts-sage);
+  border-radius: 50%;
+  background: rgba(244, 201, 93, 0.12);
+  color: var(--ts-sage);
+  box-shadow: 0 0 12px rgba(244, 201, 93, 0.45);
+}
+[data-skin="ts"] .wd-reveal {
+  border: 2px solid var(--ts-gel);
+  border-radius: 24px;
+  box-shadow: 0 0 0 4px rgba(3, 36, 33, 0.85), 0 0 28px rgba(79, 227, 214, 0.55), 0 0 60px rgba(244, 201, 93, 0.2);
+}
+[data-skin="ts"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-baloo), var(--font-display);
+  font-weight: 800;
+}
+[data-skin="ts"] .wd-btn {
+  border: 2px solid var(--ts-gel);
+  border-radius: 999px;
+  background:
+    radial-gradient(60px 14px at 30% 10%, rgba(255, 255, 255, 0.45), transparent 70%),
+    linear-gradient(180deg, var(--ts-gel), var(--ts-gel-deep));
+  color: var(--acc-ink);
+  font-family: var(--font-baloo), var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 0 #0b5f68, 0 0 14px rgba(79, 227, 214, 0.4);
+}
+[data-skin="ts"] .wd-btn:hover {
+  transform: translateY(1px);
+  box-shadow: 0 3px 0 #0b5f68, 0 0 20px rgba(79, 227, 214, 0.6);
+}
+[data-skin="ts"] .wd-btn-ghost {
+  background: transparent;
+  box-shadow: none;
+  color: var(--ts-gel);
+}

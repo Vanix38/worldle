@@ -43,6 +43,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "re-zero": "anime",
   "sword-art-online": "anime",
   "solo-leveling": "anime",
+  tensura: "anime",
   "cyberpunk-edgerunners": "anime",
   cyberpunk: "divers",
   "cyberpunk-2077": "jeux-video",
