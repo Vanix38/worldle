@@ -71,6 +71,8 @@ def entry(e):
 for e in crews+orgs: conv(e)
 pack={"id":"one-piece","name":"One Piece","description":"Jolly Roger des équipages pirates","kind":"universe",
  "relatedUniverseId":["one-piece-manga","one-piece-anime"],"decoyLetterCount":8,
+ "tabs":[{"id":"equipages","name":"Équipages","sections":["equipages"]},
+         {"id":"autres","name":"Autres drapeaux","sections":["organisations"]}],
  "sections":[{"id":"equipages","name":"Équipages pirates","logos":[entry(e) for e in crews]},
              {"id":"organisations","name":"Autres drapeaux","logos":[entry(e) for e in orgs]}]}
 lines=json.dumps(pack,ensure_ascii=False,indent=2)
