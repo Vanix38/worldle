@@ -23,14 +23,18 @@ import {
   Pirata_One,
   Press_Start_2P,
   Fredoka,
+  Righteous,
   Rubik_Dirt,
+  Russo_One,
   Saira_Stencil_One,
   Share_Tech_Mono,
   Shippori_Mincho_B1,
   Special_Elite,
   Teko,
   Zen_Maru_Gothic,
+  Mochiy_Pop_One,
   UnifrakturMaguntia,
+  Shojumaru,
 } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -76,10 +80,14 @@ const lilita = Lilita_One({ subsets: ["latin"], weight: "400", variable: "--font
 const baskerville = Libre_Baskerville({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-baskerville", display: "swap" });
 const oxanium = Oxanium({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-oxanium", display: "swap" });
 const zenMaru = Zen_Maru_Gothic({ subsets: ["latin"], weight: ["700", "900"], variable: "--font-zen-maru", display: "swap" });
+const mochiy = Mochiy_Pop_One({ subsets: ["latin"], weight: "400", variable: "--font-mochiy", display: "swap" });
 const fraktur = UnifrakturMaguntia({ subsets: ["latin"], weight: "400", variable: "--font-fraktur", display: "swap" });
 const marcellusSc = Marcellus_SC({ subsets: ["latin"], weight: "400", variable: "--font-marcellus-sc", display: "swap" });
 const pressStart = Press_Start_2P({ subsets: ["latin"], weight: "400", variable: "--font-press-start", display: "swap" });
+const righteous = Righteous({ subsets: ["latin"], weight: "400", variable: "--font-righteous", display: "swap" });
 const fredoka = Fredoka({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-fredoka", display: "swap" });
+const shojumaru = Shojumaru({ subsets: ["latin"], weight: "400", variable: "--font-shojumaru", display: "swap" });
+const russo = Russo_One({ subsets: ["latin"], weight: "400", variable: "--font-russo", display: "swap" });
 const dela = Dela_Gothic_One({ subsets: ["latin"], weight: "400", variable: "--font-dela", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
@@ -92,7 +100,7 @@ const uInvincible = localFont({ src: "../public/universes/invincible/font.otf", 
 const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka, righteous, mochiy, russo, shojumaru,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 

@@ -3,9 +3,10 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "bex";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "bex" | "sxf" | "onk" | "drs" | "trv";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
+  "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
   cyberpunk: "cp",
@@ -55,11 +56,14 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "solo-leveling": "sl",
   "genshin-impact": "gi",
   "death-note": "dn",
+  "dr-stone": "drs",
+  "spy-family": "sxf",
   hades: "hd",
   "the-walking-dead": "twd",
   pokemon: "pk",
   "pokemon-dresseurs": "pkd",
   "star-wars": "sw",
+  "tokyo-revengers": "trv",
   "blue-exorcist": "bex",
 };
 
@@ -113,7 +117,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bb: { searchPlaceholder: "Qui hante Yharnam cette nuit ?", enterLabel: "Chasser", deco: "☽" },
   fs: { searchPlaceholder: "Quelle âme se cache derrière la brume ?", enterLabel: "Traverser", deco: "◈" },
   dgb: { searchPlaceholder: "Quel guerrier cherches-tu ?", enterLabel: "Kaméhaméha !", deco: "★" },
-  frn: { searchPlaceholder: "Qui croises-tu sur la route du Nord ?", enterLabel: "Zoltraak", deco: "✿" }, hq: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Smash !", deco: "🏐" }, sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" }, gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" }, dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" }, hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" }, twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
+  frn: { searchPlaceholder: "Qui croises-tu sur la route du Nord ?", enterLabel: "Zoltraak", deco: "✿" }, hq: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Smash !", deco: "🏐" }, sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" }, gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" }, dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" }, sxf: { searchPlaceholder: "Qui se cache derrière cette couverture ?", enterLabel: "Waku waku !", deco: "🥜" }, hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" }, twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
   pk: { searchPlaceholder: "Quel est ce Pokémon ?", enterLabel: "Go !", deco: " " },
   pkd: { searchPlaceholder: "Quel dresseur te défie ?", enterLabel: "Combattre !", deco: "★" },
   sw: { searchPlaceholder: "Jedi, Sith ou contrebandier ?", enterLabel: "Que la Force…", deco: "✦" },
@@ -124,6 +128,9 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   as: { searchPlaceholder: "Qui croise la route de Spider-Man ?", enterLabel: "Entrée" },
   sv: { searchPlaceholder: "Qui vient de quelle Terre ?", enterLabel: "Go !" },
   mi: { searchPlaceholder: "Quel personnage cherches-tu ?", enterLabel: "Entrée" },
+  trv: { searchPlaceholder: "Quel voyou de Shibuya cherches-tu ?", enterLabel: "Bagarre !", deco: "🏍" },
+  drs: { searchPlaceholder: "Qui vas-tu dépétrifier ?", enterLabel: "Dépétrifier", deco: "⚗" },
+  onk: { searchPlaceholder: "Qui est ton oshi ?", enterLabel: "Mon oshi !", deco: "★" },
   bex: { searchPlaceholder: "Exorciste ou démon ?", enterLabel: "Exorciser", deco: "✝" },
 };
 
