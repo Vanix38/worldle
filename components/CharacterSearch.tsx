@@ -72,8 +72,10 @@ interface CharacterSearchProps {
   /** Étiquette du champ et de la liste, ex. « personnage », « objet ». */
   noun?: string;
   /**
-   * Proposer tous les personnages de l'univers, sans le filtre « Qu'as-tu déjà vu ? » /
-   * difficulté du mode classique (ex. Grille, dont les réponses viennent de tout l'univers).
+   * Données brutes de l'univers au lieu des valeurs « sans spoiler ». Dans tous les cas, la
+   * recherche propose TOUS les personnages de l'univers (règle de Vanix) : aussi ceux hors des
+   * réglages (« Qu'as-tu déjà vu ? », difficulté, défi du jour) ou qui ne peuvent pas être la
+   * réponse du mode (sans compétence, sans arme…). Un mauvais choix compte comme une erreur.
    */
   allCharacters?: boolean;
 }
@@ -93,7 +95,7 @@ export function CharacterSearch({
 }: CharacterSearchProps) {
   const { searchFieldKeys, characters } = useUniverseData();
   const skinCopy = getSkinCopy(getUniverseSkin(universeId));
-  const { playableCharacters } = useSpoilerProgress();
+  const { spoilerSafeCharacters } = useSpoilerProgress();
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<Character[]>([]);
   const [selectedIndex, setSelectedIndex] = useState(0);
@@ -107,14 +109,14 @@ export function CharacterSearch({
       setOpen(false);
       return;
     }
-    const pool = options ?? (allCharacters ? characters : playableCharacters);
+    const pool = options ?? (allCharacters ? characters : spoilerSafeCharacters);
     const list = searchCharacters(pool, query, options ? [] : searchFieldKeys).filter(
       (c) => !guessedIds.includes(c.id)
     );
     setResults(list);
     setSelectedIndex(0);
     setOpen(list.length > 0);
-  }, [query, options, allCharacters, characters, playableCharacters, guessedIds, searchFieldKeys]);
+  }, [query, options, allCharacters, characters, spoilerSafeCharacters, guessedIds, searchFieldKeys]);
 
   useEffect(() => {
     if (!open || !listRef.current) return;
