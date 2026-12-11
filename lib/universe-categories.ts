@@ -35,6 +35,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   frieren: "anime",
   "spy-family": "anime",
   "blue-exorcist": "anime",
+  "re-zero": "anime",
   "solo-leveling": "anime",
   "cyberpunk-edgerunners": "anime",
   cyberpunk: "divers",
