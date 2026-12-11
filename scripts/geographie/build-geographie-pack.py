@@ -3,6 +3,9 @@
 
 Usage : python3 -I scripts/geographie/build-geographie-pack.py <world-countries/package> <dossier drapeaux anciens>
 (lancer d'abord build-silhouettes.py : les silhouettes présentes sont ajoutées à l'onglet « Silhouettes »)
+Option : --monuments <dossier> = photos des monuments (NN.jpg, depuis
+project-files/geographie-monuments/telecharger-monuments.html) pour l'onglet « Monuments » :
+une photo d'un monument célèbre, il faut deviner le PAYS (monuments.tsv).
 
 - Drapeaux actuels : paquet npm `world-countries` (countries.json + data/<cca3>.svg),
   noms / alias / difficulté dans countries.tsv, continent = `region` du paquet.
@@ -82,6 +85,15 @@ def find_source(folder: Path, stem: str) -> Path:
     raise SystemExit(f"Fichier manquant : {folder}/{stem}.*")
 
 
+def to_webp(src: Path, dest: Path):
+    """Photo de monument → webp 720 px de large max (pip pillow)."""
+    from PIL import Image
+
+    im = Image.open(src).convert("RGB")
+    im.thumbnail((720, 720))
+    im.save(dest, "WEBP", quality=80)
+
+
 def entry(logo_id, name, aliases, difficulty):
     e = {"id": logo_id, "name": name}
     if aliases:
@@ -91,11 +103,17 @@ def entry(logo_id, name, aliases, difficulty):
 
 
 def main():
-    wc_dir, old_dir = Path(sys.argv[1]), Path(sys.argv[2])
+    args = sys.argv[1:]
+    monuments_dir = None
+    if "--monuments" in args:
+        i = args.index("--monuments")
+        monuments_dir = Path(args[i + 1])
+        del args[i : i + 2]
+    wc_dir, old_dir = Path(args[0]), Path(args[1])
     countries = {c["cca3"]: c for c in json.loads((wc_dir / "countries.json").read_text(encoding="utf-8"))}
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for old in OUT_DIR.iterdir():
-        if not old.name.startswith("silhouette-"):
+        if not old.name.startswith("silhouette-") and not (monuments_dir is None and old.name.startswith("monument-")):
             old.unlink()
 
     by_continent = {cid: [] for cid, _, _ in CONTINENTS}
@@ -124,15 +142,41 @@ def main():
         alias_list = [a for a in aliases.split("|") if a]
         by_old[section].append(entry(logo_id, name, alias_list, difficulty))
 
+    # Monuments : photo → pays (même nom / alias que le drapeau du pays).
+    country_rows = {r[0]: r for r in read_tsv(HERE / "countries.tsv")}
+    mon_by_continent = {cid: [] for cid, _, _ in CONTINENTS}
+    for n, title, cca3, difficulty in read_tsv(HERE / "monuments.tsv"):
+        mon_id = f"monument-{int(n):02d}"
+        if monuments_dir is not None:
+            src = next((p for p in monuments_dir.glob(f"{int(n):02d}.*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")), None)
+            if src is None:
+                print("Monument sans photo :", n, title)
+                continue
+            for old in OUT_DIR.glob(f"{mon_id}.*"):
+                old.unlink()
+            to_webp(src, OUT_DIR / f"{mon_id}.webp")
+        elif not (OUT_DIR / f"{mon_id}.webp").exists():
+            continue
+        _, name, aliases, *_ = country_rows[cca3]
+        alias_list = [a for a in aliases.split("|") if a]
+        mon_by_continent[region_to_id[countries[cca3]["region"]]].append(entry(mon_id, name, alias_list, difficulty))
+
     sections = (
         [{"id": cid, "name": label, "logos": by_continent[cid]} for cid, label, _ in CONTINENTS]
         + [{"id": sid, "name": label, "logos": by_old[key]} for sid, label, key in OLD_SECTIONS]
         + [{"id": f"silhouettes-{cid}", "name": label, "logos": sil_by_continent[cid]} for cid, label, _ in CONTINENTS]
+        + [{"id": f"monuments-{cid}", "name": label, "logos": mon_by_continent[cid]} for cid, label, _ in CONTINENTS]
     )
+    sections = [sec for sec in sections if sec["logos"]]
+    present = {sec["id"] for sec in sections}
     tabs = [
         {"id": "drapeaux", "name": "Drapeaux", "sections": [cid for cid, _, _ in CONTINENTS] + [sid for sid, _, _ in OLD_SECTIONS]},
         {"id": "silhouettes", "name": "Silhouettes", "sections": [f"silhouettes-{cid}" for cid, _, _ in CONTINENTS]},
+        {"id": "monuments", "name": "Monuments", "sections": [f"monuments-{cid}" for cid, _, _ in CONTINENTS]},
     ]
+    for tab in tabs:
+        tab["sections"] = [sid for sid in tab["sections"] if sid in present]
+    tabs = [tab for tab in tabs if tab["sections"]]
     head = {
         "id": PACK,
         "name": "Géographie",
@@ -169,6 +213,7 @@ def main():
     print("Pays :", total, {k: len(v) for k, v in by_continent.items()})
     print("Anciens :", {k: len(v) for k, v in by_old.items()})
     print("Silhouettes :", {k: len(v) for k, v in sil_by_continent.items()})
+    print("Monuments :", {k: len(v) for k, v in mon_by_continent.items()})
 
 
 if __name__ == "__main__":
