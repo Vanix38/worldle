@@ -180,14 +180,6 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
     [dailyPoolCharacters, tracks]
   );
 
-  // Si toutes les musiques sont celles d'un même rôle (ex. les tueurs de DBD), on ne propose que ce rôle.
-  const guessRole = useMemo(() => {
-    const roles = new Set(characters.filter((c) => tracks[c.id]).map((c) => String(c.role ?? "")));
-    if (roles.size !== 1) return undefined;
-    const [role] = [...roles];
-    return role || undefined;
-  }, [characters, tracks]);
-
   const rankingIds = useMemo(() => characters.map((c) => c.id), [characters]);
   const candidateIds = useMemo(() => candidates.map((c) => c.id), [candidates]);
   const { state, update, newGame, daily } = useDailyGame<MusicGameState>({
@@ -204,11 +196,6 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
     isWon: (s) => s.won,
     getAttempts: (s) => s.guessIds.length + s.skips,
   });
-  const guessOptions = useMemo(() => {
-    if (!guessRole) return undefined;
-    const pool = daily?.mode === "daily" ? dailyPoolCharacters : playableCharacters;
-    return pool.filter((c) => String(c.role ?? "") === guessRole);
-  }, [guessRole, daily?.mode, dailyPoolCharacters, playableCharacters]);
 
   useEffect(() => setVictoryDismissed(true), [daily?.mode]);
 
@@ -316,7 +303,6 @@ export function MusicGuessBoard({ universeId, tracks, modes }: MusicGuessBoardPr
             universeId={universeId}
             onSubmit={handleGuess}
             guessedIds={state.guessIds}
-            options={guessOptions}
             size="lg"
             className="w-full"
           />
