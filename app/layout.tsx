@@ -41,6 +41,7 @@ import {
   Uncial_Antiqua,
   Yuji_Syuku,
   Kaisei_Decol,
+  Cabin_Sketch,
 } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -88,6 +89,7 @@ const oxanium = Oxanium({ subsets: ["latin"], weight: ["500", "700"], variable: 
 const zenMaru = Zen_Maru_Gothic({ subsets: ["latin"], weight: ["700", "900"], variable: "--font-zen-maru", display: "swap" });
 const mochiy = Mochiy_Pop_One({ subsets: ["latin"], weight: "400", variable: "--font-mochiy", display: "swap" });
 const uncial = Uncial_Antiqua({ subsets: ["latin"], weight: "400", variable: "--font-uncial", display: "swap" });
+const cabinSketch = Cabin_Sketch({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-cabin-sketch", display: "swap" });
 const fraktur = UnifrakturMaguntia({ subsets: ["latin"], weight: "400", variable: "--font-fraktur", display: "swap" });
 const marcellusSc = Marcellus_SC({ subsets: ["latin"], weight: "400", variable: "--font-marcellus-sc", display: "swap" });
 const pressStart = Press_Start_2P({ subsets: ["latin"], weight: "400", variable: "--font-press-start", display: "swap" });
@@ -112,7 +114,7 @@ const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600", "800"], 
 const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka, exo, yuji, kaisei, uncial, almendra, playfair, righteous, mochiy, russo, shojumaru,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, cabinSketch, stencil, pressStart, fredoka, exo, yuji, kaisei, uncial, almendra, playfair, righteous, mochiy, russo, shojumaru,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 

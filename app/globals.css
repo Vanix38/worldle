@@ -10601,3 +10601,178 @@ body {
   box-shadow: none;
   color: var(--sao-silver);
 }
+
+/* ---------- Assassination Classroom : tableau noir vert de la classe 3-E, craie blanche, lune en croissant,
+   Koro-sensei jaune en touches, couteaux anti-prof vert caoutchouc, cases-cibles ---------- */
+[data-skin="acl"] {
+  --acc: #f4d23c;
+  --acc-ink: #1d2a1f;
+  --acc-soft: rgba(244, 210, 60, 0.14);
+  --acc-link: #9ee37d;
+  --acl-board: #1f3a2c;
+  --acl-board-dark: #13261c;
+  --acl-chalk: #eef1ea;
+  --acl-yellow: #f4d23c;
+  --acl-knife: #6fd34a;
+  --acl-wood: #7a4f2a;
+  --acl-purple: #3b2a52;
+  /* poussière de craie : traînées horizontales effacées */
+  --acl-dust:
+    repeating-linear-gradient(176deg, transparent 0 34px, rgba(238, 241, 234, 0.035) 34px 36px, transparent 36px 70px),
+    radial-gradient(420px 80px at 30% 40%, rgba(238, 241, 234, 0.05), transparent 70%),
+    radial-gradient(380px 70px at 75% 70%, rgba(238, 241, 234, 0.04), transparent 70%);
+}
+[data-skin="acl"] .wd-skin-bg {
+  background:
+    radial-gradient(180px 180px at 84% 14%, rgba(244, 210, 60, 0.22), transparent 62%),
+    radial-gradient(120px 120px at 80% 12%, rgba(19, 38, 28, 0.9), transparent 64%),
+    var(--acl-dust),
+    radial-gradient(900px 500px at 50% 110%, rgba(59, 42, 82, 0.35), transparent 70%),
+    linear-gradient(180deg, #1c3428, #13261c 65%, #0c1912);
+}
+[data-skin="acl"] .wd-title,
+[data-skin="acl"] .wd-modal-title {
+  font-family: var(--font-cabin-sketch), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+[data-skin="acl"] .wd-title {
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  color: var(--acl-chalk);
+  text-shadow: 0 0 1px rgba(238, 241, 234, 0.9), 0 0 14px rgba(238, 241, 234, 0.18), 3px 3px 0 rgba(244, 210, 60, 0.45);
+}
+[data-skin="acl"] .wd-modal-title {
+  color: var(--acl-chalk);
+  text-shadow: 2px 2px 0 rgba(244, 210, 60, 0.5);
+}
+/* Panneaux : tableau noir dans son cadre en bois, rebord à craie en bas */
+[data-skin="acl"] .wd-panel {
+  border: 6px solid var(--acl-wood);
+  border-bottom-width: 10px;
+  border-radius: 4px;
+  background: var(--acl-dust), linear-gradient(180deg, rgba(31, 58, 44, 0.97), rgba(19, 38, 28, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.45), inset 0 0 30px rgba(0, 0, 0, 0.35), 0 10px 24px rgba(0, 0, 0, 0.55);
+}
+/* Cases : trait de craie irrégulier */
+[data-skin="acl"] .wd-cell {
+  border-radius: 6px 3px 7px 2px / 3px 7px 2px 6px;
+  box-shadow: inset 0 0 0 1px rgba(238, 241, 234, 0.25);
+}
+[data-skin="acl"] .wd-th {
+  font-family: var(--font-cabin-sketch), var(--font-display);
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.03em;
+  color: var(--acl-chalk);
+  text-decoration: underline wavy rgba(244, 210, 60, 0.55) 1px;
+  text-underline-offset: 4px;
+}
+/* Avatars : dans le viseur (cible) */
+[data-skin="acl"] .wd-av {
+  border: 2px solid var(--acl-chalk);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--acl-board-dark), 0 0 0 5px rgba(111, 211, 74, 0.8);
+}
+[data-skin="acl"] .wd-hint,
+[data-skin="acl"] .wd-hint-reveal {
+  border-radius: 6px 3px 7px 2px / 3px 7px 2px 6px;
+  border-color: rgba(238, 241, 234, 0.35);
+  border-style: dashed;
+  background-image: var(--acl-dust);
+}
+/* Recherche : ligne écrite à la craie, curseur couteau vert */
+[data-skin="acl"] .wd-srch {
+  border: 2px solid rgba(238, 241, 234, 0.55);
+  border-radius: 10px 4px 12px 3px / 4px 12px 3px 10px;
+  background: var(--acl-dust), linear-gradient(180deg, #213e2f, #15291e);
+}
+[data-skin="acl"] .wd-srch input {
+  font-family: var(--font-cabin-sketch), var(--font-display);
+  font-size: 1.05rem;
+  color: var(--acl-chalk);
+}
+[data-skin="acl"] .wd-srch input::placeholder {
+  color: rgba(238, 241, 234, 0.5);
+}
+[data-skin="acl"] .wd-srch:focus-within {
+  border-color: var(--acl-knife);
+  box-shadow: 0 0 0 3px rgba(111, 211, 74, 0.2), 0 6px 18px -8px rgba(111, 211, 74, 0.6);
+}
+/* Déco : la lune détruite à 70 % */
+[data-skin="acl"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 60% 40%, #2a2340, #120f1d 70%);
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(244, 210, 60, 0.6), 0 0 14px rgba(244, 210, 60, 0.3);
+}
+[data-skin="acl"] .wd-sug-box {
+  border: 4px solid var(--acl-wood);
+  border-radius: 4px;
+  background: var(--acl-dust), var(--acl-board);
+}
+[data-skin="acl"] .wd-opt[aria-selected="true"] {
+  background: rgba(244, 210, 60, 0.16);
+}
+[data-skin="acl"] .wd-modal {
+  border: 6px solid var(--acl-wood);
+  border-bottom-width: 12px;
+  border-radius: 4px;
+  background:
+    radial-gradient(160px 160px at 92% 6%, rgba(244, 210, 60, 0.2), transparent 65%),
+    var(--acl-dust),
+    linear-gradient(180deg, #1f3a2c, #13261c);
+}
+[data-skin="acl"] .wd-modal-icon {
+  border: 2px solid var(--acl-yellow);
+  border-radius: 50%;
+  background: var(--acl-board-dark);
+  color: var(--acl-yellow);
+}
+/* Révélation : photo de classe épinglée au tableau, viseur vert */
+[data-skin="acl"] .wd-reveal {
+  border: 4px solid var(--acl-chalk);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px var(--acl-board-dark), 0 0 0 9px var(--acl-knife), 0 0 28px rgba(244, 210, 60, 0.35);
+}
+[data-skin="acl"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-cabin-sketch), var(--font-display);
+  font-weight: 700;
+}
+/* Boutons : couteau anti-prof en caoutchouc vert */
+[data-skin="acl"] .wd-btn {
+  border: 2px solid #3d8a26;
+  border-radius: 4px 14px 14px 4px;
+  background: linear-gradient(180deg, #7fe05a, #4fae2e);
+  color: #0f2a0a;
+  font-family: var(--font-cabin-sketch), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 3px 0 #2c6a18;
+}
+[data-skin="acl"] .wd-btn:hover {
+  background: linear-gradient(180deg, #92ec6e, #5cc136);
+}
+[data-skin="acl"] .wd-btn-primary {
+  border-color: #b8951a;
+  background: linear-gradient(180deg, #ffe36a, #f0c623);
+  color: #2a2008;
+  box-shadow: 0 3px 0 #9c7a10;
+}
+[data-skin="acl"] .wd-btn-primary:hover {
+  background: linear-gradient(180deg, #fff08f, #f6d43e);
+}
+[data-skin="acl"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--acl-chalk);
+  box-shadow: none;
+}
