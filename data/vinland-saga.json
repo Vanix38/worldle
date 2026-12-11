@@ -1,0 +1,1579 @@
+{
+ "id": "vinland-saga",
+ "name": "Vinland Saga",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme ou Femme."
+  },
+  "origin": {
+   "header": "Origine",
+   "fonction": "Multivalue",
+   "columnWidth": "medium",
+   "description": "Peuple d'origine : Danois, Islandais, Anglais, Gallois, Norvégien, Groenlandais, Franc… Orange si une origine est commune."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Bande d'Askeladd, Jomsvikings, Armée danoise, Famille royale danoise, Garde de Canute, Famille de Thors, Village islandais, Ferme de Ketil, Invités (gardes de la ferme), Royaume d'Angleterre… Orange si une affiliation est commune."
+  },
+  "condition": {
+   "header": "Condition",
+   "fonction": "Classique",
+   "columnWidth": "medium",
+   "description": "Royauté, Noblesse, Guerrier, Clergé, Libre ou Esclave. Sans spoiler : un changement (ex. devenir esclave) n'apparaît qu'une fois l'épisode coché dans ta progression."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm d'après le guide officiel (wiki) ; « ? » si inconnue."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît (flèche avant/après).",
+   "order": {
+    "Saison 1 (Prologue, la guerre)": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11",
+     "Épisode 12",
+     "Épisode 13",
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22",
+     "Épisode 23",
+     "Épisode 24"
+    ],
+    "Saison 2 (La ferme de Ketil)": [
+     "Épisode 25",
+     "Épisode 26",
+     "Épisode 27",
+     "Épisode 28",
+     "Épisode 29",
+     "Épisode 30",
+     "Épisode 31",
+     "Épisode 32",
+     "Épisode 33",
+     "Épisode 34",
+     "Épisode 35",
+     "Épisode 36",
+     "Épisode 37",
+     "Épisode 38",
+     "Épisode 39",
+     "Épisode 40",
+     "Épisode 41",
+     "Épisode 42",
+     "Épisode 43",
+     "Épisode 44",
+     "Épisode 45",
+     "Épisode 46",
+     "Épisode 47",
+     "Épisode 48"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant ou Mort. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Rôle",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Islande",
+    "La bande d'Askeladd",
+    "Le pont de Londres",
+    "L'escorte du prince Canute",
+    "Gainsborough",
+    "L'esclavage",
+    "Gardar et Arnheid",
+    "La bataille de la ferme"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "origin": 1,
+  "affiliation": 1,
+  "condition": 1,
+  "size": 0.408,
+  "firstAppearance": 1,
+  "status": 1,
+  "role": 1,
+  "link": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.451
+ },
+ "characters": [
+  {
+   "id": "ethelred",
+   "name": "Æthelred II",
+   "aliases": [
+    "Ethelred II",
+    "Æthelred le Malavisé"
+   ],
+   "gender": "Homme",
+   "origin": "Anglais",
+   "affiliation": "Royaume d'Angleterre",
+   "condition": "Royauté",
+   "size": "?",
+   "firstAppearance": "Épisode 29",
+   "status": "Mort",
+   "role": "Roi d'Angleterre",
+   "link": "Père d'Edmond Côte-de-Fer",
+   "arc": "L'esclavage",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ake",
+   "name": "Ake",
+   "aliases": [
+    "Áki"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Bande d'Askeladd",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Mort",
+   "role": "Mercenaire de la bande d'Askeladd",
+   "link": "Tué par Tore",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "anne",
+   "name": "Anne",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Anglais",
+   "affiliation": "Royaume d'Angleterre",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "role": "Seule survivante d'un village massacré",
+   "link": "Recueillie par Willibald",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ari",
+   "name": "Ari",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Libre",
+   "size": 170,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Jeune homme du village islandais",
+   "link": "Ami de Thors, épouse plus tard Ylva",
+   "arc": "Islande",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "arnheid",
+   "name": "Arnheid",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Esclave",
+   "size": 155,
+   "firstAppearance": "Épisode 25",
+   "status": "Mort",
+   "role": "Esclave favorite du maître de la ferme",
+   "link": "Épouse de Gardar",
+   "arc": "L'esclavage",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 43"
+    }
+   ]
+  },
+  {
+   "id": "asgeir",
+   "name": "Asgeir",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Guerrier",
+   "size": 170,
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "role": "Second de Thorkell",
+   "link": "Fidèle soldat de Thorkell",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "askeladd",
+   "name": "Askeladd",
+   "aliases": [
+    "Lucius Artorius Castus",
+    "Asheraddo"
+   ],
+   "gender": "Homme",
+   "origin": [
+    "Danois",
+    "Gallois"
+   ],
+   "affiliation": [
+    "Bande d'Askeladd",
+    "Armée danoise"
+   ],
+   "condition": "Guerrier",
+   "size": 170,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Chef d'une bande de mercenaires vikings",
+   "link": "A tué le père de Thorfinn",
+   "arc": "Islande",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 24"
+    }
+   ]
+  },
+  {
+   "id": "asser",
+   "name": "Asser",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Gallois",
+   "affiliation": "Pays de Galles",
+   "condition": "Noblesse",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "status": "Vivant",
+   "role": "Émissaire gallois",
+   "link": "Négocie avec Askeladd",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "atli",
+   "name": "Atli",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Bande d'Askeladd",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Mercenaire de la bande d'Askeladd",
+   "link": "Frère de Torgrim",
+   "arc": "Islande",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "badger",
+   "name": "Badger",
+   "aliases": [
+    "Blaireau",
+    "Anaguma"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": 170,
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "role": "« Invité » qui provoque Thorfinn",
+   "link": "Membre de la bande de Snake",
+   "arc": "L'esclavage",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "bjorn",
+   "name": "Bjorn",
+   "aliases": [
+    "Björn"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Bande d'Askeladd",
+   "condition": "Guerrier",
+   "size": 180,
+   "firstAppearance": "Épisode 2",
+   "status": "Mort",
+   "role": "Berserker et bras droit d'Askeladd",
+   "link": "Ami de toujours d'Askeladd",
+   "arc": "Islande",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 21"
+    }
+   ]
+  },
+  {
+   "id": "brodd",
+   "name": "Brodd",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 36",
+   "status": "Mort",
+   "role": "Soldat du roi arrogant",
+   "link": "Tué par Olmar",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "bug-eyes",
+   "name": "Bug-Eyes",
+   "aliases": [
+    "Yeux globuleux"
+   ],
+   "gender": "Homme",
+   "origin": "Groenlandais",
+   "affiliation": "Équipage de Leif",
+   "condition": "Libre",
+   "size": 175,
+   "firstAppearance": "Épisode 35",
+   "status": "Vivant",
+   "role": "Marin qui voyage avec Leif",
+   "link": "Fils adoptif de Leif",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "canute",
+   "name": "Canute",
+   "aliases": [
+    "Knut",
+    "Cnut",
+    "Canute Svenson",
+    "Prince Canute",
+    "Roi Canute"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Famille royale danoise",
+    "Armée danoise"
+   ],
+   "condition": "Royauté",
+   "size": 170,
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "role": "Prince puis roi d'Angleterre et du Danemark",
+   "link": "Fils cadet du roi Sweyn",
+   "arc": "Le pont de Londres",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "drott",
+   "name": "Drott",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Garde de Canute",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 45",
+   "status": "Vivant",
+   "role": "Garde du corps colossal de Canute",
+   "link": "Frappe Thorfinn à cent reprises",
+   "arc": "La bataille de la ferme",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "eadric",
+   "name": "Eadric",
+   "aliases": [
+    "Eadric Streona"
+   ],
+   "gender": "Homme",
+   "origin": "Anglais",
+   "affiliation": "Royaume d'Angleterre",
+   "condition": "Noblesse",
+   "size": "?",
+   "firstAppearance": "Épisode 29",
+   "status": "Vivant",
+   "role": "Comte anglais qui change de camp",
+   "link": "Se rallie à Canute",
+   "arc": "L'esclavage",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ear",
+   "name": "Ear",
+   "aliases": [
+    "L'Oreille"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Bande d'Askeladd",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 5",
+   "status": "Mort",
+   "role": "Éclaireur à l'ouïe extraordinaire",
+   "link": "Membre de la bande d'Askeladd",
+   "arc": "La bande d'Askeladd",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "edmund",
+   "name": "Edmond Côte-de-Fer",
+   "aliases": [
+    "Edmund Ironside",
+    "Edmond II"
+   ],
+   "gender": "Homme",
+   "origin": "Anglais",
+   "affiliation": "Royaume d'Angleterre",
+   "condition": "Royauté",
+   "size": "?",
+   "firstAppearance": "Épisode 29",
+   "status": "Mort",
+   "role": "Roi d'Angleterre",
+   "link": "Fils d'Æthelred II, rival de Canute",
+   "arc": "L'esclavage",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "einar",
+   "name": "Einar",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Anglais",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Libre",
+   "size": 184,
+   "firstAppearance": "Épisode 24",
+   "status": "Vivant",
+   "role": "Esclave qui rêve de cultiver sa propre terre",
+   "link": "Ami et compagnon d'esclavage de Thorfinn",
+   "arc": "Gainsborough",
+   "difficulty": "Très facile",
+   "conditionTimeline": [
+    {
+     "value": "Libre"
+    },
+    {
+     "value": "Esclave",
+     "from": "Épisode 25"
+    },
+    {
+     "value": "Libre",
+     "from": "Épisode 47"
+    }
+   ]
+  },
+  {
+   "id": "emma",
+   "name": "Emma",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Anglais",
+   "affiliation": "Village d'Einar",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 25",
+   "status": "Vivant",
+   "role": "Paysanne d'un village anglais",
+   "link": "Mère d'Einar et de Lotta",
+   "arc": "L'esclavage",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "estrid",
+   "name": "Estrid",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Danois",
+   "affiliation": "Famille royale danoise",
+   "condition": "Royauté",
+   "size": "?",
+   "firstAppearance": "Épisode 34",
+   "status": "Vivant",
+   "role": "Princesse du Danemark",
+   "link": "Sœur de Canute et épouse de Wulf",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "faxi",
+   "name": "Faxi",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Garçon du village islandais",
+   "link": "Ami d'enfance de Thorfinn",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "floki",
+   "name": "Floki",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Jomsvikings",
+   "condition": "Guerrier",
+   "size": 170,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Commandant des Jomsvikings",
+   "link": "A engagé Askeladd pour tuer Thors",
+   "arc": "Islande",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "aliases": [
+    "Renard",
+    "Kitsune"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": 175,
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "role": "« Invité » rusé de la ferme",
+   "link": "Bras droit de Snake",
+   "arc": "L'esclavage",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "gardar",
+   "name": "Gardar",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Esclave",
+   "size": 180,
+   "firstAppearance": "Épisode 25",
+   "status": "Mort",
+   "role": "Esclave évadé qui massacre ses poursuivants",
+   "link": "Mari d'Arnheid",
+   "arc": "L'esclavage",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 41"
+    }
+   ]
+  },
+  {
+   "id": "gorm",
+   "name": "Gorm",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Noblesse",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "role": "Seigneur avide d'or du Jutland",
+   "link": "Oncle d'Askeladd",
+   "arc": "Le pont de Londres",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "gratianus",
+   "name": "Gratianus",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Gallois",
+   "affiliation": "Pays de Galles",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "status": "Vivant",
+   "role": "Capitaine de l'armée de Morgannwg",
+   "link": "Accueille Askeladd au pays de Galles",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "grim",
+   "name": "Grim",
+   "aliases": [
+    "Grimm"
+   ],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Jeune homme du village islandais",
+   "link": "Veut devenir guerrier comme Thors",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "gunnar",
+   "name": "Gunnar",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Noblesse",
+   "size": 175,
+   "firstAppearance": "Épisode 20",
+   "status": "Vivant",
+   "role": "Conseiller politique de Canute",
+   "link": "Frère cadet de Ragnar",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "hakon",
+   "name": "Hakon",
+   "aliases": [
+    "Harkon"
+   ],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Jeune homme du village islandais",
+   "link": "Amoureux d'Ylva",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "haldor",
+   "name": "Haldor",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 23",
+   "status": "Vivant",
+   "role": "Guerrier danois installé en Angleterre",
+   "link": "Gardien à Gainsborough",
+   "arc": "Gainsborough",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "halfdan",
+   "name": "Halfdan",
+   "aliases": [
+    "Halfdan l'Enchaîneur"
+   ],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Noblesse",
+   "size": 170,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Riche propriétaire qui enchaîne ses esclaves",
+   "link": "Chef de village voisin de Thors",
+   "arc": "Islande",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "harald",
+   "name": "Harald",
+   "aliases": [
+    "Harald II",
+    "Roi Harald",
+    "Prince Harald"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Famille royale danoise",
+   "condition": "Royauté",
+   "size": "?",
+   "firstAppearance": "Épisode 15",
+   "status": "Mort",
+   "role": "Roi du Danemark",
+   "link": "Frère aîné de Canute",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 34"
+    }
+   ]
+  },
+  {
+   "id": "harald-norvege",
+   "name": "Harald de Norvège",
+   "aliases": [
+    "Roi Harald",
+    "King Harald"
+   ],
+   "gender": "Homme",
+   "origin": "Norvégien",
+   "affiliation": "Royaume de Norvège",
+   "condition": "Royauté",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "role": "Roi de Norvège",
+   "link": "Ennemi des Jomsvikings à Hjörungavágr",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "helga",
+   "name": "Helga",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Islandais",
+   "affiliation": [
+    "Famille de Thors",
+    "Village islandais"
+   ],
+   "condition": "Libre",
+   "size": 150,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Mère de famille en Islande",
+   "link": "Mère de Thorfinn et épouse de Thors",
+   "arc": "Islande",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "hjalti",
+   "name": "Hjalti",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Esclaves",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 38",
+   "status": "Mort",
+   "role": "Bébé",
+   "link": "Fils d'Arnheid et Gardar",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "hordaland",
+   "name": "Hordaland",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Norvégien",
+   "affiliation": "Esclaves",
+   "condition": "Esclave",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "role": "Esclave venue de Norvège",
+   "link": "Esclave de Gorm, parle avec Thorfinn",
+   "arc": "Le pont de Londres",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "jabbathe",
+   "name": "Jabbathe",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Franc",
+   "affiliation": "Francs",
+   "condition": "Noblesse",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "role": "Général franc qui engage Askeladd",
+   "link": "Allié d'Askeladd en Francie",
+   "arc": "La bande d'Askeladd",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ketil",
+   "name": "Ketil",
+   "aliases": [
+    "Ketil Poing de fer",
+    "Iron Fist Ketil"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Noblesse",
+   "size": 175,
+   "firstAppearance": "Épisode 25",
+   "status": "Vivant",
+   "role": "Riche propriétaire d'une grande ferme",
+   "link": "Maître de Thorfinn et d'Einar",
+   "arc": "L'esclavage",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "kjallakr",
+   "name": "Kjallakr",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Esclaves",
+   "condition": "Noblesse",
+   "size": "?",
+   "firstAppearance": "Épisode 37",
+   "status": "Mort",
+   "role": "Fermier propriétaire d'esclaves",
+   "link": "Ancien maître de Gardar",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "leif",
+   "name": "Leif Erikson",
+   "aliases": [
+    "Leif Ericson",
+    "Leif le Chanceux"
+   ],
+   "gender": "Homme",
+   "origin": "Groenlandais",
+   "affiliation": "Équipage de Leif",
+   "condition": "Libre",
+   "size": 152,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Explorateur qui a découvert le Vinland",
+   "link": "Ami de Thors, cherche Thorfinn depuis des années",
+   "arc": "Islande",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "lizard",
+   "name": "Lizard",
+   "aliases": [
+    "Lézard",
+    "Tokage"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 37",
+   "status": "Mort",
+   "role": "« Invité » de la bande de Snake",
+   "link": "Tué par Gardar",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "lotta",
+   "name": "Lotta",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Anglais",
+   "affiliation": "Village d'Einar",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 25",
+   "status": "Mort",
+   "role": "Jeune fille d'un village anglais",
+   "link": "Petite sœur d'Einar",
+   "arc": "L'esclavage",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "lydia",
+   "name": "Lydia",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Gallois",
+   "affiliation": "Esclaves",
+   "condition": "Esclave",
+   "size": "?",
+   "firstAppearance": "Épisode 13",
+   "status": "Mort",
+   "role": "Esclave galloise malade",
+   "link": "Mère d'Askeladd",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "magni",
+   "name": "Magni",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Jeune homme du village islandais",
+   "link": "Veut devenir guerrier comme Thors",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "mole",
+   "name": "Mole",
+   "aliases": [
+    "Taupe",
+    "Mogura"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 39",
+   "status": "Vivant",
+   "role": "« Invité » de la bande de Snake",
+   "link": "Membre de la bande de Snake",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "mols",
+   "name": "Mols",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Groenlandais",
+   "affiliation": "Équipage de Leif",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 3",
+   "status": "Vivant",
+   "role": "Marin qui voyage avec Leif",
+   "link": "Fils de Leif",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "mord",
+   "name": "Mord",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": "Village islandais",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Jeune homme du village islandais",
+   "link": "Veut devenir guerrier comme Thors",
+   "arc": "Islande",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "oddny",
+   "name": "Oddny",
+   "aliases": [
+    "Oddný"
+   ],
+   "gender": "Femme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "role": "Jeune fille du domaine de Ketil",
+   "link": "Amoureuse d'Olmar",
+   "arc": "L'esclavage",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "olaf",
+   "name": "Olaf",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 22",
+   "status": "Mort",
+   "role": "Chef de clan danois brutal",
+   "link": "Père d'Askeladd, tué par son fils",
+   "arc": "Gainsborough",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "olmar",
+   "name": "Olmar",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Noblesse",
+   "size": 170,
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "role": "Fils cadet qui rêve d'être un guerrier",
+   "link": "Fils de Ketil",
+   "arc": "L'esclavage",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "pater",
+   "name": "Pater",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Libre",
+   "size": 165,
+   "firstAppearance": "Épisode 25",
+   "status": "Vivant",
+   "role": "Contremaître de la ferme",
+   "link": "Surveille les esclaves de Ketil",
+   "arc": "L'esclavage",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ragnar",
+   "name": "Ragnar",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Armée danoise",
+   "condition": "Guerrier",
+   "size": 175,
+   "firstAppearance": "Épisode 8",
+   "status": "Mort",
+   "role": "Précepteur et protecteur de Canute",
+   "link": "Frère aîné de Gunnar",
+   "arc": "Le pont de Londres",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 15"
+    }
+   ]
+  },
+  {
+   "id": "rat",
+   "name": "Rat",
+   "aliases": [
+    "Nezumi"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 42",
+   "status": "Vivant",
+   "role": "« Invité » de la bande de Snake",
+   "link": "Membre de la bande de Snake",
+   "arc": "La bataille de la ferme",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "snake",
+   "name": "Snake",
+   "aliases": [
+    "Serpent",
+    "Hebi"
+   ],
+   "gender": "Homme",
+   "origin": "Inconnu",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": 172,
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "role": "Chef des « Invités » qui gardent la ferme",
+   "link": "Ancien guerrier de Miklagard",
+   "arc": "L'esclavage",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "sparrow",
+   "name": "Sparrow",
+   "aliases": [
+    "Moineau",
+    "Suzume"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 42",
+   "status": "Vivant",
+   "role": "« Invité » de la bande de Snake",
+   "link": "Membre de la bande de Snake",
+   "arc": "La bataille de la ferme",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "spider",
+   "name": "Spider",
+   "aliases": [
+    "Araignée",
+    "Kumo"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 39",
+   "status": "Vivant",
+   "role": "Chef des gardes de la ferme",
+   "link": "Membre de la bande de Snake",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "sture",
+   "name": "Sture",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 31",
+   "status": "Vivant",
+   "role": "Garçon voleur courageux",
+   "link": "Frère aîné de Thora",
+   "arc": "L'esclavage",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "sverkel",
+   "name": "Sverkel",
+   "aliases": [
+    "Sverkell"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Libre",
+   "size": 145,
+   "firstAppearance": "Épisode 27",
+   "status": "Vivant",
+   "role": "Vieillard bourru qui cultive son champ",
+   "link": "Père de Ketil",
+   "arc": "L'esclavage",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "sweyn",
+   "name": "Sweyn",
+   "aliases": [
+    "Sweyn à la Barbe fourchue",
+    "Sven",
+    "Sweyn Forkbeard"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Famille royale danoise",
+    "Armée danoise"
+   ],
+   "condition": "Royauté",
+   "size": 167,
+   "firstAppearance": "Épisode 8",
+   "status": "Mort",
+   "role": "Roi du Danemark qui conquiert l'Angleterre",
+   "link": "Père de Canute",
+   "arc": "Le pont de Londres",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 24"
+    }
+   ]
+  },
+  {
+   "id": "thora",
+   "name": "Thora",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Danois",
+   "affiliation": "Ferme de Ketil",
+   "condition": "Libre",
+   "size": "?",
+   "firstAppearance": "Épisode 31",
+   "status": "Vivant",
+   "role": "Fillette qui vole par faim",
+   "link": "Petite sœur de Sture",
+   "arc": "L'esclavage",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "thorfinn",
+   "name": "Thorfinn",
+   "aliases": [
+    "Thorfinn Karlsefni",
+    "Thorfinn Thorsson",
+    "Fils de Thors"
+   ],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": [
+    "Famille de Thors",
+    "Bande d'Askeladd",
+    "Ferme de Ketil"
+   ],
+   "condition": "Libre",
+   "size": 155,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Guerrier aux deux dagues devenu esclave",
+   "link": "Fils de Thors, veut venger son père",
+   "arc": "Islande",
+   "difficulty": "Très facile",
+   "conditionTimeline": [
+    {
+     "value": "Guerrier"
+    },
+    {
+     "value": "Esclave",
+     "from": "Épisode 25"
+    },
+    {
+     "value": "Libre",
+     "from": "Épisode 47"
+    }
+   ]
+  },
+  {
+   "id": "thorgil",
+   "name": "Thorgil",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Ferme de Ketil",
+    "Armée danoise"
+   ],
+   "condition": "Guerrier",
+   "size": 176,
+   "firstAppearance": "Épisode 31",
+   "status": "Vivant",
+   "role": "Ancien thegn de Thorkell, violent et fier",
+   "link": "Fils aîné de Ketil",
+   "arc": "L'esclavage",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "thorkell",
+   "name": "Thorkell",
+   "aliases": [
+    "Thorkell le Grand",
+    "Thorkell the Tall"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Jomsvikings",
+    "Armée danoise"
+   ],
+   "condition": "Guerrier",
+   "size": 230,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Géant viking qui ne vit que pour le combat",
+   "link": "Oncle de Helga, ancien camarade de Thors",
+   "arc": "Islande",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "thors",
+   "name": "Thors",
+   "aliases": [
+    "Thors Snorresson",
+    "Troll de Jom"
+   ],
+   "gender": "Homme",
+   "origin": "Islandais",
+   "affiliation": [
+    "Famille de Thors",
+    "Jomsvikings",
+    "Village islandais"
+   ],
+   "condition": "Libre",
+   "size": 180,
+   "firstAppearance": "Épisode 1",
+   "status": "Mort",
+   "role": "Ancien Jomsviking devenu fermier pacifiste",
+   "link": "Père de Thorfinn",
+   "arc": "Islande",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 4"
+    }
+   ]
+  },
+  {
+   "id": "tore",
+   "name": "Tore",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Bande d'Askeladd",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Mort",
+   "role": "Mercenaire irascible de la bande d'Askeladd",
+   "link": "A tué Ake",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "torgrim",
+   "name": "Torgrim",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": "Bande d'Askeladd",
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "status": "Vivant",
+   "role": "Mercenaire de la bande d'Askeladd",
+   "link": "Frère d'Atli",
+   "arc": "Islande",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "wild-dog",
+   "name": "Wild Dog",
+   "aliases": [
+    "Chien sauvage",
+    "Yamainu"
+   ],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Invités",
+    "Ferme de Ketil"
+   ],
+   "condition": "Guerrier",
+   "size": "?",
+   "firstAppearance": "Épisode 39",
+   "status": "Vivant",
+   "role": "« Invité » de la bande de Snake",
+   "link": "Membre de la bande de Snake",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "willibald",
+   "name": "Willibald",
+   "aliases": [
+    "Le prêtre",
+    "Le moine"
+   ],
+   "gender": "Homme",
+   "origin": "Franc",
+   "affiliation": [
+    "Église",
+    "Armée danoise"
+   ],
+   "condition": "Clergé",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "role": "Prêtre ivrogne qui cherche l'amour véritable",
+   "link": "Accompagne le prince Canute",
+   "arc": "L'escorte du prince Canute",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "wulf",
+   "name": "Wulf",
+   "aliases": [],
+   "gender": "Homme",
+   "origin": "Danois",
+   "affiliation": [
+    "Famille royale danoise",
+    "Garde de Canute"
+   ],
+   "condition": "Noblesse",
+   "size": 175,
+   "firstAppearance": "Épisode 34",
+   "status": "Vivant",
+   "role": "Chef des thegns du roi",
+   "link": "Mari d'Estrid, beau-frère de Canute",
+   "arc": "Gardar et Arnheid",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ylva",
+   "name": "Ylva",
+   "aliases": [],
+   "gender": "Femme",
+   "origin": "Islandais",
+   "affiliation": [
+    "Famille de Thors",
+    "Village islandais"
+   ],
+   "condition": "Libre",
+   "size": 165,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "S'occupe de la ferme familiale",
+   "link": "Grande sœur de Thorfinn",
+   "arc": "Islande",
+   "difficulty": "Facile"
+  }
+ ]
+}
