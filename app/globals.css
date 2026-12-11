@@ -9702,3 +9702,173 @@ body {
   color: var(--rz-silver);
   box-shadow: inset 2px 0 0 var(--rz-rem), inset -2px 0 0 var(--rz-ram), inset 0 0 0 1px rgba(238, 241, 251, 0.35);
 }
+
+/* ---------- The Promised Neverland (manga) : Grace Field la nuit — forêt, mur d'enceinte et grille, uniformes blancs, matricules tatoués, fleur Vida ---------- */
+[data-skin="tpn"] {
+  --acc: #bfe6c9;
+  --acc-ink: #07130f;
+  --acc-soft: rgba(191, 230, 201, 0.12);
+  --acc-link: #e8546a;
+  --tpn-night: #07130f;
+  --tpn-forest: #0f241b;
+  --tpn-uniform: #f3f0e6;
+  --tpn-vida: #c8102e;
+  /* grille du portail de Grace Field : barreaux fins verticaux */
+  --tpn-bars: repeating-linear-gradient(90deg, transparent 0 26px, rgba(243, 240, 230, 0.05) 26px 28px);
+  /* mur d'enceinte : rangées de pierres */
+  --tpn-wall: repeating-linear-gradient(180deg, transparent 0 13px, rgba(0, 0, 0, 0.28) 13px 14px);
+}
+[data-skin="tpn"] .wd-skin-bg {
+  background:
+    radial-gradient(160px 160px at 84% 12%, rgba(243, 240, 230, 0.35), rgba(243, 240, 230, 0.06) 45%, transparent 70%),
+    radial-gradient(900px 380px at 50% 110%, rgba(15, 60, 38, 0.65), transparent 70%),
+    radial-gradient(420px 260px at 8% 92%, rgba(200, 16, 46, 0.12), transparent 70%),
+    var(--tpn-bars),
+    linear-gradient(180deg, #0c1d17, #07130f 55%, #040a08);
+}
+[data-skin="tpn"] .wd-title,
+[data-skin="tpn"] .wd-modal-title {
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+[data-skin="tpn"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--tpn-uniform);
+  text-shadow: 0 2px 0 #000, 0 0 22px rgba(191, 230, 201, 0.25);
+}
+[data-skin="tpn"] .wd-modal-title {
+  color: var(--tpn-uniform);
+  text-shadow: 0 0 14px rgba(191, 230, 201, 0.3);
+}
+/* Panneaux : uniforme blanc bordé de vert forêt, liseré façon col de chemise */
+[data-skin="tpn"] .wd-panel {
+  border: 1px solid rgba(191, 230, 201, 0.22);
+  border-top: 3px double rgba(243, 240, 230, 0.55);
+  border-radius: 4px;
+  background: var(--tpn-bars), linear-gradient(180deg, rgba(16, 38, 29, 0.96), rgba(7, 19, 15, 0.97));
+  box-shadow: inset 0 1px 0 rgba(243, 240, 230, 0.08), 0 10px 26px rgba(0, 0, 0, 0.6);
+}
+/* Cases : pierre du mur d'enceinte, angles légèrement biseautés */
+[data-skin="tpn"] .wd-cell {
+  border-radius: 3px;
+  clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
+}
+/* En-têtes : matricule tatoué dans le cou */
+[data-skin="tpn"] .wd-th {
+  font-family: var(--font-mono), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tpn-uniform);
+}
+/* Avatars : photo d'orphelin, cadre blanc et liseré vert */
+[data-skin="tpn"] .wd-av {
+  border: 2px solid var(--tpn-uniform);
+  border-radius: 6px;
+  box-shadow: 0 0 0 2px var(--tpn-forest), 0 0 0 3px rgba(191, 230, 201, 0.5);
+}
+[data-skin="tpn"] .wd-hint,
+[data-skin="tpn"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(191, 230, 201, 0.32);
+  background-image: var(--tpn-wall);
+}
+/* Recherche : le mur à franchir, avec la fleur Vida qui rougit au focus */
+[data-skin="tpn"] .wd-srch {
+  border: 1px solid rgba(191, 230, 201, 0.3);
+  border-radius: 4px;
+  background: var(--tpn-wall), linear-gradient(180deg, #13281f, #0a1813);
+}
+[data-skin="tpn"] .wd-srch input {
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+}
+[data-skin="tpn"] .wd-srch:focus-within {
+  border-color: rgba(232, 84, 106, 0.7);
+  box-shadow: 0 0 0 1px rgba(200, 16, 46, 0.4), 0 8px 22px -10px rgba(200, 16, 46, 0.7);
+}
+[data-skin="tpn"] .wd-srch input::placeholder {
+  color: #8fa89a;
+}
+/* Pastille : matricule 63194 d'Emma, tatoué à l'encre */
+[data-skin="tpn"] .wd-deco {
+  display: flex;
+  flex: none;
+  height: 2rem;
+  padding: 0 0.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background: var(--tpn-uniform);
+  color: #1a1a1a;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25), 0 0 10px rgba(191, 230, 201, 0.25);
+}
+[data-skin="tpn"] .wd-sug-box {
+  border: 1px solid rgba(191, 230, 201, 0.25);
+  border-radius: 4px;
+  background: var(--tpn-bars), #0b1a14;
+}
+[data-skin="tpn"] .wd-opt[aria-selected="true"] {
+  background: rgba(191, 230, 201, 0.14);
+}
+[data-skin="tpn"] .wd-modal {
+  border: 1px solid rgba(191, 230, 201, 0.25);
+  border-top: 3px double rgba(243, 240, 230, 0.55);
+  border-radius: 6px;
+  background:
+    radial-gradient(240px 160px at 92% 0%, rgba(243, 240, 230, 0.12), transparent 70%),
+    var(--tpn-bars),
+    linear-gradient(180deg, #132a20, #07130f);
+}
+[data-skin="tpn"] .wd-modal-icon {
+  border: 1px solid var(--acc);
+  border-radius: 50%;
+  background: var(--tpn-forest);
+  color: var(--tpn-uniform);
+}
+[data-skin="tpn"] .wd-reveal {
+  border: 3px solid var(--tpn-uniform);
+  border-radius: 8px;
+  box-shadow: 0 0 0 4px var(--tpn-forest), 0 0 0 6px var(--acc), 0 0 30px rgba(191, 230, 201, 0.3);
+}
+[data-skin="tpn"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+}
+[data-skin="tpn"] .wd-btn {
+  border: 1px solid rgba(191, 230, 201, 0.5);
+  border-radius: 4px;
+  background: var(--tpn-forest);
+  color: var(--tpn-uniform);
+  font-family: var(--font-playfair), var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 3px 0 #040a08;
+}
+[data-skin="tpn"] .wd-btn:hover {
+  background: #173528;
+  border-color: var(--acc);
+}
+[data-skin="tpn"] .wd-btn-primary {
+  background: var(--tpn-uniform);
+  color: var(--tpn-night);
+  border-color: var(--tpn-uniform);
+}
+[data-skin="tpn"] .wd-btn-primary:hover {
+  background: #ffffff;
+}
+[data-skin="tpn"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--tpn-uniform);
+  box-shadow: none;
+}
