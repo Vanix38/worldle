@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Silhouettes des pays pour le pack Icônes « Géographie » (onglet Silhouettes).
 
-Usage : python3 scripts/geographie/build-silhouettes.py <world-countries/package> <kosovo.geo.json>
+Usage : python3 scripts/geographie/build-silhouettes.py <world-countries/package> <kosovo.geo.json> <disputed.geojson>
 (pip install shapely)
 
 - Contours : data/<cca3>.geo.json du paquet npm `world-countries` ; le Kosovo (absent
   du paquet) vient de `world-atlas` countries-50m (topojson → GeoJSON).
+- États partiellement reconnus de territories.tsv (Abkhazie, Transnistrie…) : Natural Earth
+  ne_10m_admin_0_disputed_areas.geojson (github.com/nvkelso/natural-earth-vector, dossier geojson),
+  champ BRK_NAME → silhouette-territoire-<id>.svg.
 - Projection de Mercator (la forme que l'on connaît sur les cartes), antiméridien géré.
 - Les îles minuscules ou lointaines sont retirées (Canaries, Galápagos, Hawaï…), pour
   garder la forme reconnaissable du pays.
@@ -28,6 +31,14 @@ SIZE = 1000  # côté de la boîte de dessin (viewBox)
 EXCLUDED = {"VAT", "MCO", "NRU", "TUV", "MHL", "KIR", "MDV", "FSM", "PLW", "SYC", "TON", "STP"}
 # Pays dont on garde seulement le plus gros morceau (ex. États-Unis sans l'Alaska).
 LARGEST_ONLY = {"USA"}
+# territories.tsv id → BRK_NAME de Natural Earth.
+NE_NAMES = {
+    "abkhazie": "Abkhazia",
+    "ossetie-du-sud": "South Ossetia",
+    "transnistrie": "Transnistria",
+    "chypre-du-nord": "N. Cyprus",
+    "somaliland": "Somaliland",
+}
 
 
 def mercator(lon, lat, z=None):
@@ -92,6 +103,7 @@ def to_svg(geom):
 def main():
     wc = Path(sys.argv[1])
     kosovo = json.loads(Path(sys.argv[2]).read_text())
+    disputed = json.loads(Path(sys.argv[3]).read_text())["features"]
     countries = {c["cca3"]: c for c in json.loads((wc / "countries.json").read_text(encoding="utf-8"))}
     for old in OUT.glob("silhouette-*"):
         old.unlink()
@@ -112,6 +124,12 @@ def main():
         geom = transform(mercator, geom)
         cca2 = countries[cca3]["cca2"].lower()
         (OUT / f"silhouette-{cca2}.svg").write_text(to_svg(geom), encoding="utf-8")
+        n += 1
+    for tid, ne_name in NE_NAMES.items():
+        feats = [f for f in disputed if f["properties"].get("BRK_NAME") == ne_name]
+        geom = unary_union([shape(f["geometry"]) for f in feats]).buffer(0)
+        geom = transform(mercator, keep_main_parts(geom, tid))
+        (OUT / f"silhouette-territoire-{tid}.svg").write_text(to_svg(geom), encoding="utf-8")
         n += 1
     print("Silhouettes :", n)
 

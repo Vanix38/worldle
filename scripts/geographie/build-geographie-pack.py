@@ -160,7 +160,12 @@ def main():
         elif not (OUT_DIR / f"{logo_id}.svg").exists():
             print("Drapeau manquant :", tid)
             continue
-        by_continent[TERRITORIES[0]].append(entry(logo_id, name, [a for a in aliases.split("|") if a], difficulty))
+        alias_list = [a for a in aliases.split("|") if a]
+        by_continent[TERRITORIES[0]].append(entry(logo_id, name, alias_list, difficulty))
+        sil_id = f"silhouette-{logo_id}"
+        if (OUT_SIL_DIR / f"{sil_id}.svg").exists():
+            sil_diff = DIFFICULTIES[min(DIFFICULTIES.index(difficulty) + 1, 4)]
+            sil_by_continent[TERRITORIES[0]].append(entry(sil_id, name, alias_list, sil_diff))
 
     by_old = {key: [] for _, _, key in OLD_SECTIONS}
     for n, (stem, section, name, aliases, difficulty, _commons) in enumerate(read_tsv(HERE / "old-flags.tsv"), 1):
