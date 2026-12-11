@@ -50,6 +50,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   lignee: 7,
   // Partage le créneau de « musique » / « opening » : League of Legends n'a ni l'un ni l'autre.
   son: 8,
+  // Créneau 10 (titan / nevron) : League of Legends n'a ni l'un ni l'autre et utilise déjà 0 à 9.
+  kit: 10,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
