@@ -17,6 +17,7 @@ import {
   Marcellus,
   Marcellus_SC,
   Dela_Gothic_One,
+  Exo_2,
   Libre_Baskerville,
   Lilita_One,
   Orbitron,
@@ -97,6 +98,7 @@ const russo = Russo_One({ subsets: ["latin"], weight: "400", variable: "--font-r
 const almendra = Almendra({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-almendra", display: "swap" });
 const yuji = Yuji_Syuku({ subsets: ["latin"], weight: "400", variable: "--font-yuji", display: "swap" });
 const kaisei = Kaisei_Decol({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-kaisei", display: "swap" });
+const exo = Exo_2({ subsets: ["latin"], weight: ["700", "800"], style: ["normal", "italic"], variable: "--font-exo", display: "swap" });
 const dela = Dela_Gothic_One({ subsets: ["latin"], weight: "400", variable: "--font-dela", display: "swap" });
 
 /* Polices propres à chaque univers (titres et titres de modales). */
@@ -110,7 +112,7 @@ const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600", "800"], 
 const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, yuji, kaisei, stencil, pressStart, fredoka, uncial, almendra, playfair, righteous, mochiy, russo, shojumaru,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka, exo, yuji, kaisei, uncial, almendra, playfair, righteous, mochiy, russo, shojumaru,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 

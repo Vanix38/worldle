@@ -10430,3 +10430,174 @@ body {
   color: var(--hp-paper);
   box-shadow: none;
 }
+
+/* ===== Sword Art Online (sao) : ciel d'Aincrad au crépuscule, fenêtres de menu argentées, accent orange du système, barre de vie ===== */
+[data-skin="sao"] {
+  --acc: #f7a13a;
+  --acc-ink: #1a1208;
+  --acc-soft: rgba(247, 161, 58, 0.15);
+  --acc-link: #ffc77a;
+  --sao-orange: #f7a13a;
+  --sao-silver: #dfe6ee;
+  --sao-steel: #8fa3b8;
+  --sao-slate: #18212e;
+  --sao-line: rgba(223, 230, 238, 0.38);
+  /* barre de vie : vert → jaune → rouge */
+  --sao-hp: linear-gradient(90deg, #6fe04a 0 62%, #e8d43a 62% 84%, #e3483c 84%);
+}
+[data-skin="sao"] .wd-skin-bg {
+  background:
+    radial-gradient(260px 150px at 50% 10%, rgba(255, 214, 150, 0.18), transparent 70%),
+    conic-gradient(from 180deg at 50% 30%, transparent 0 172deg, rgba(223, 230, 238, 0.06) 175deg 185deg, transparent 188deg),
+    repeating-linear-gradient(180deg, rgba(143, 163, 184, 0.05) 0 2px, transparent 2px 26px),
+    radial-gradient(900px 420px at 50% 115%, rgba(247, 161, 58, 0.22), transparent 70%),
+    linear-gradient(180deg, #0c1422 0%, #172338 45%, #2b2a3d 78%, #3a2b2a 100%);
+}
+[data-skin="sao"] .wd-title,
+[data-skin="sao"] .wd-modal-title {
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sao-silver);
+}
+[data-skin="sao"] .wd-title {
+  font-size: clamp(1.9rem, 4.6vw, 3.1rem);
+  background: linear-gradient(180deg, #ffffff 0%, #dfe6ee 45%, #8fa3b8 52%, #e9eef4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 0 rgba(10, 16, 26, 0.9)) drop-shadow(0 0 14px rgba(247, 161, 58, 0.35));
+}
+[data-skin="sao"] .wd-modal-title {
+  text-shadow: 0 2px 0 rgba(10, 16, 26, 0.9);
+}
+/* Panneaux : fenêtre de menu du jeu (bandeau argenté + liseré orange) */
+[data-skin="sao"] .wd-panel {
+  border: 1px solid var(--sao-line);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(223, 230, 238, 0.16), rgba(223, 230, 238, 0.04) 34px, transparent 35px),
+    linear-gradient(180deg, rgba(24, 33, 46, 0.95), rgba(14, 20, 30, 0.95));
+  box-shadow: inset 0 3px 0 -1px var(--sao-orange), 0 10px 30px rgba(3, 6, 12, 0.55), 0 0 0 1px rgba(3, 6, 12, 0.7);
+}
+[data-skin="sao"] .wd-cell {
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(223, 230, 238, 0.14), inset 0 -3px 0 rgba(247, 161, 58, 0.4);
+}
+[data-skin="sao"] .wd-th {
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sao-silver);
+  border-bottom: 2px solid transparent;
+  border-image: var(--sao-hp) 1;
+}
+[data-skin="sao"] .wd-av {
+  border: 2px solid var(--sao-silver);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--sao-slate), 0 0 0 3px var(--sao-orange);
+}
+[data-skin="sao"] .wd-hint,
+[data-skin="sao"] .wd-hint-reveal {
+  border: 1px solid var(--sao-line);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(223, 230, 238, 0.14), transparent 26px),
+    linear-gradient(180deg, #1c2636, #111822);
+  box-shadow: inset 0 2px 0 -1px var(--sao-orange), 0 6px 16px rgba(3, 6, 12, 0.45);
+}
+[data-skin="sao"] .wd-srch {
+  border: 1px solid var(--sao-line);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #202b3c, #121a26);
+  padding-left: 0.65rem;
+}
+[data-skin="sao"] .wd-srch:focus-within {
+  border-color: var(--sao-orange);
+  box-shadow: 0 0 0 1px var(--sao-orange), 0 0 18px rgba(247, 161, 58, 0.35);
+}
+[data-skin="sao"] .wd-srch input::placeholder {
+  color: #8796a8;
+}
+/* Pastille ronde du menu principal (bouton de menu du jeu) */
+[data-skin="sao"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #c9d3de 60%, #8fa3b8);
+  color: #2a3442;
+  font-size: 1rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px var(--sao-slate), 0 0 0 3px var(--sao-orange), 0 4px 10px rgba(3, 6, 12, 0.6);
+}
+[data-skin="sao"] .wd-sug-box {
+  border: 1px solid var(--sao-line);
+  border-radius: 10px;
+  background: #121a26;
+  box-shadow: inset 0 2px 0 -1px var(--sao-orange), 0 10px 24px rgba(3, 6, 12, 0.6);
+}
+[data-skin="sao"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(247, 161, 58, 0.28), rgba(247, 161, 58, 0.06));
+}
+[data-skin="sao"] .wd-modal {
+  border: 1px solid var(--sao-line);
+  border-radius: 12px;
+  background:
+    linear-gradient(180deg, rgba(223, 230, 238, 0.18), rgba(223, 230, 238, 0.05) 48px, transparent 49px),
+    radial-gradient(320px 180px at 50% 110%, rgba(247, 161, 58, 0.18), transparent 70%),
+    linear-gradient(180deg, #1c2636, #0f151f);
+  box-shadow: inset 0 3px 0 -1px var(--sao-orange), 0 20px 50px rgba(3, 6, 12, 0.7);
+}
+[data-skin="sao"] .wd-modal-icon {
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #c9d3de 60%, #8fa3b8);
+  color: #2a3442;
+  box-shadow: 0 0 0 3px var(--sao-orange);
+}
+[data-skin="sao"] .wd-reveal {
+  border: 2px solid var(--sao-silver);
+  border-radius: 12px;
+  box-shadow: 0 0 0 3px var(--sao-slate), 0 0 0 5px var(--sao-orange), 0 0 40px rgba(247, 161, 58, 0.35);
+}
+[data-skin="sao"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.05em;
+}
+[data-skin="sao"] .wd-btn {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f2f5f8, #c4cfdb);
+  color: #1d2633;
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 0 0 2px rgba(3, 6, 12, 0.6), 0 4px 12px rgba(3, 6, 12, 0.5);
+}
+[data-skin="sao"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffd59a, #f7a13a);
+  color: #1a1208;
+  box-shadow: 0 0 0 2px rgba(3, 6, 12, 0.6), 0 0 18px rgba(247, 161, 58, 0.55);
+}
+[data-skin="sao"] .wd-btn-primary {
+  background: linear-gradient(180deg, #ffc777, #f7a13a 55%, #d9781c);
+  color: #1a1208;
+}
+[data-skin="sao"] .wd-btn-ghost {
+  background: transparent;
+  box-shadow: none;
+  color: var(--sao-silver);
+}
