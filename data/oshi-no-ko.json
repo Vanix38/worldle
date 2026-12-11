@@ -1,0 +1,1370 @@
+{
+ "id": "oshi-no-ko",
+ "name": "Oshi no Ko",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme ou Femme."
+  },
+  "hair": {
+   "header": "Cheveux",
+   "fonction": "Classique",
+   "columnWidth": "medium",
+   "description": "Couleur de cheveux dans l'anime (« Inconnu » si toujours cachés : masque, bonnet, capuche)."
+  },
+  "profession": {
+   "header": "Métier",
+   "fonction": "Multivalue",
+   "description": "Idole, Comédien (acteur ou actrice), Mannequin, Créateur de contenu, Réalisateur, Producteur, Manager, Mangaka… Orange si un métier est commun."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Agence, troupe ou groupe : Ichigo Production, B-Komachi (1ʳᵉ génération ou nouveau), Compagnie Lala Lai, Sonic Stage Productions, Lycée Youtou… « Aucune » sinon."
+  },
+  "projects": {
+   "header": "Projets",
+   "fonction": "Multivalue",
+   "description": "Œuvres dans l'anime auxquelles le perso participe (acteur, auteur ou équipe) : Sweet Today, LoveforReal, Tokyo Blade, Dig Deep! One Chance. « Aucun » sinon."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm d'après le wiki ; « ? » si inconnue."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît (flèche avant/après).",
+   "order": {
+    "Saison 1": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11"
+    ],
+    "Saison 2": [
+     "Épisode 12",
+     "Épisode 13",
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22",
+     "Épisode 23",
+     "Épisode 24"
+    ],
+    "Saison 3": [
+     "Épisode 25",
+     "Épisode 26",
+     "Épisode 27",
+     "Épisode 28",
+     "Épisode 29",
+     "Épisode 30",
+     "Épisode 31",
+     "Épisode 32",
+     "Épisode 33",
+     "Épisode 34",
+     "Épisode 35"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant, Mort ou Réincarné. Sans spoiler : un changement n'apparaît qu'une fois l'épisode où il est révélé coché dans ta progression."
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Rôle",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Enfance",
+    "Show-business",
+    "Téléréalité",
+    "Premier concert",
+    "Pièce 2.5D (Tokyo Blade)",
+    "Vie privée",
+    "Têtes d'affiche (Dig Deep!)",
+    "Scandale",
+    "Film"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "hair": 1,
+  "profession": 1,
+  "affiliation": 1,
+  "projects": 1,
+  "size": 0.344,
+  "firstAppearance": 1,
+  "status": 1,
+  "role": 1,
+  "link": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.525
+ },
+ "characters": [
+  {
+   "id": "abiko-samejima",
+   "name": "Abiko Samejima",
+   "aliases": [
+    "Abiko"
+   ],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": "Mangaka",
+   "affiliation": "Aucune",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Mangaka de Tokyo Blade",
+   "link": "Ancienne assistante de Yoriko Kichijoji",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "ai-hoshino",
+   "name": "Ai Hoshino",
+   "aliases": [
+    "Ai"
+   ],
+   "gender": "Femme",
+   "hair": "Violet",
+   "profession": [
+    "Idole",
+    "Comédien"
+   ],
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": 151,
+   "firstAppearance": "Épisode 1",
+   "role": "Idole star du B-Komachi",
+   "link": "Mère secrète des jumeaux",
+   "arc": "Enfance",
+   "difficulty": "Très facile",
+   "status": "Mort"
+  },
+  {
+   "id": "airi-himekawa",
+   "name": "Airi Himekawa",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 21",
+   "role": "Grande actrice d'autrefois",
+   "link": "Mère de Taiki",
+   "arc": "Vie privée",
+   "difficulty": "Moyen",
+   "status": "Mort"
+  },
+  {
+   "id": "akane-kurokawa",
+   "name": "Akane Kurokawa",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Bleu",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": [
+    "LoveforReal",
+    "Tokyo Blade"
+   ],
+   "size": 163,
+   "firstAppearance": "Épisode 5",
+   "role": "Actrice de génie, adepte de la méthode",
+   "link": "Petite amie d'Aqua dans la téléréalité",
+   "arc": "Show-business",
+   "difficulty": "Très facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "anemone",
+   "name": "Anemone",
+   "aliases": [
+    "Anemone Monemone"
+   ],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": "Créateur de contenu",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 23",
+   "role": "Influenceuse de Miyazaki",
+   "link": "Amie de MEM-cho",
+   "arc": "Vie privée",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "aqua-hoshino",
+   "name": "Aqua Hoshino",
+   "aliases": [
+    "Aquamarine Hoshino",
+    "Akua"
+   ],
+   "gender": "Homme",
+   "hair": "Blond",
+   "profession": "Comédien",
+   "affiliation": "Ichigo Production",
+   "projects": [
+    "Sweet Today",
+    "LoveforReal",
+    "Tokyo Blade"
+   ],
+   "size": 172,
+   "firstAppearance": "Épisode 1",
+   "role": "Acteur froid et calculateur",
+   "link": "Fils d'Ai, frère jumeau de Ruby",
+   "arc": "Enfance",
+   "difficulty": "Très facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "ari",
+   "name": "Ari",
+   "aliases": [
+    "Aripyan"
+   ],
+   "gender": "Femme",
+   "hair": "Vert",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Idole à la barrette hamster",
+   "link": "Membre du premier B-Komachi",
+   "arc": "Enfance",
+   "difficulty": "Impossible",
+   "status": "Vivant"
+  },
+  {
+   "id": "frill-shiranui",
+   "name": "Frill Shiranui",
+   "aliases": [
+    "Furiru"
+   ],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": [
+    "Comédien",
+    "Mannequin"
+   ],
+   "affiliation": "Lycée Youtou",
+   "projects": "Aucun",
+   "size": 163,
+   "firstAppearance": "Épisode 4",
+   "role": "Star aux multiples talents",
+   "link": "Camarade de classe de Ruby",
+   "arc": "Show-business",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "goa",
+   "name": "GOA",
+   "aliases": [
+    "Goa"
+   ],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Scénariste",
+   "affiliation": "Aucune",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Scénariste de théâtre",
+   "link": "Adapte Tokyo Blade sur scène",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "goro-amamiya",
+   "name": "Goro Amamiya",
+   "aliases": [
+    "Gorou Amamiya",
+    "Gorô Amamiya"
+   ],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Médecin",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": 177,
+   "firstAppearance": "Épisode 1",
+   "role": "Gynécologue de campagne fan d'Ai",
+   "link": "Médecin qui devait accoucher Ai",
+   "arc": "Enfance",
+   "difficulty": "Très facile",
+   "status": "Réincarné"
+  },
+  {
+   "id": "hikaru-kamiki",
+   "name": "Hikaru Kamiki",
+   "aliases": [
+    "Kamiki"
+   ],
+   "gender": "Homme",
+   "hair": "Blond",
+   "profession": [
+    "Comédien",
+    "Directeur d'agence"
+   ],
+   "affiliation": [
+    "Compagnie Lala Lai",
+    "Kamiki Productions"
+   ],
+   "projects": "Aucun",
+   "size": 178,
+   "firstAppearance": "Épisode 22",
+   "role": "Patron d'agence mystérieux",
+   "link": "Père biologique des jumeaux",
+   "arc": "Vie privée",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "hikaru-kanzaki",
+   "name": "Hikaru Kanzaki",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Manager",
+   "affiliation": "Ichigo Production",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "role": "Employé d'Ichigo Production",
+   "link": "Aqua emprunte son identité",
+   "arc": "Show-business",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "himura",
+   "name": "Himura",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Compositeur",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 21",
+   "role": "Compositeur et ancien artiste",
+   "link": "Compositeur des chansons du B-Komachi",
+   "arc": "Vie privée",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "ichigo-saito",
+   "name": "Ichigo Saito",
+   "aliases": [
+    "Ichigo Saitou",
+    "Ichigo Saitô"
+   ],
+   "gender": "Homme",
+   "hair": "Blond",
+   "profession": [
+    "Manager",
+    "Directeur d'agence"
+   ],
+   "affiliation": "Ichigo Production",
+   "projects": "Aucun",
+   "size": 165,
+   "firstAppearance": "Épisode 1",
+   "role": "Agent d'Ai et fondateur d'agence",
+   "link": "Mari de Miyako",
+   "arc": "Enfance",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "kana-arima",
+   "name": "Kana Arima",
+   "aliases": [
+    "Loli-senpai"
+   ],
+   "gender": "Femme",
+   "hair": "Roux",
+   "profession": [
+    "Comédien",
+    "Idole"
+   ],
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (nouveau)"
+   ],
+   "projects": [
+    "Sweet Today",
+    "Tokyo Blade"
+   ],
+   "size": 150,
+   "firstAppearance": "Épisode 1",
+   "role": "Ancienne enfant star « qui pleure en 10 secondes »",
+   "link": "Amie d'enfance d'Aqua",
+   "arc": "Enfance",
+   "difficulty": "Très facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "kazuhiko-itano",
+   "name": "Kazuhiko Itano",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Journaliste",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 29",
+   "role": "Paparazzi d'un hebdomadaire",
+   "link": "Traque Kana pour un scoop",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "kengo-morimoto",
+   "name": "Kengo Morimoto",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Gris",
+   "profession": "Musicien",
+   "affiliation": "Aucune",
+   "projects": "LoveforReal",
+   "size": 180,
+   "firstAppearance": "Épisode 5",
+   "role": "Membre d'un groupe de rock",
+   "link": "Participant de LoveforReal",
+   "arc": "Show-business",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "kiiro-hayashibara",
+   "name": "Kiiro Hayashibara",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Acteur de la troupe Lala Lai",
+   "link": "Joue Kan dans Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "koyuki-yoshidomi",
+   "name": "Koyuki Yoshidomi",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Brun",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Actrice de la troupe Lala Lai",
+   "link": "Joue Ajiro dans Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "kyun",
+   "name": "Kyun",
+   "aliases": [
+    "Kyunpan"
+   ],
+   "gender": "Femme",
+   "hair": "Blond",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Idole à la barrette pingouin",
+   "link": "Membre du premier B-Komachi",
+   "arc": "Enfance",
+   "difficulty": "Impossible",
+   "status": "Vivant"
+  },
+  {
+   "id": "lara",
+   "name": "Lara",
+   "aliases": [
+    "Rara"
+   ],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": "Idole",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "role": "Idole d'une petite agence",
+   "link": "Croise Ruby lors du recrutement",
+   "arc": "Show-business",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "mako-azami",
+   "name": "Mako Azami",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Violet",
+   "profession": "Comédien",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 29",
+   "role": "Actrice amie de Kana",
+   "link": "Présente Kana au réalisateur Shima",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "mana-suzushiro",
+   "name": "Mana Suzushiro",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Brun",
+   "profession": "Idole",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 11",
+   "role": "Idole qui arrête après le concert",
+   "link": "Spectatrice du Japan Idol Festival",
+   "arc": "Premier concert",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "marina-tendoji",
+   "name": "Marina Tendoji",
+   "aliases": [
+    "Marina Tendouji",
+    "Marina Tendôji"
+   ],
+   "gender": "Femme",
+   "hair": "Brun",
+   "profession": "Aucune",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 34",
+   "role": "Mère distante d'une fillette malade",
+   "link": "Mère de Sarina",
+   "arc": "Film",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "masanori-shima",
+   "name": "Masanori Shima",
+   "aliases": [
+    "Shima"
+   ],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Réalisateur",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 29",
+   "role": "Réalisateur primé et coureur de jupons",
+   "link": "Au cœur du scandale de Kana",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "masashi-tanaka",
+   "name": "Masashi Tanaka",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Recruteur",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 2",
+   "role": "Recruteur d'une agence douteuse",
+   "link": "Veut faire de Ruby une idole",
+   "arc": "Show-business",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "masaya-kaburagi",
+   "name": "Masaya Kaburagi",
+   "aliases": [
+    "Kaburagi"
+   ],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Producteur",
+   "affiliation": "Dot TV!",
+   "projects": [
+    "Sweet Today",
+    "LoveforReal"
+   ],
+   "size": 180,
+   "firstAppearance": "Épisode 3",
+   "role": "Producteur de télé",
+   "link": "Producteur de Sweet Today et LoveforReal",
+   "arc": "Show-business",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "mei-adashino",
+   "name": "Mei Adashino",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Gris",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Actrice de la troupe Lala Lai",
+   "link": "Joue Tome dans Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "meimei",
+   "name": "Meimei",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Roux",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Idole à la barrette chat",
+   "link": "Membre du premier B-Komachi",
+   "arc": "Enfance",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "meiya",
+   "name": "Meiya",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Blanc",
+   "profession": "Cosplayeur",
+   "affiliation": "Aucune",
+   "projects": "Dig Deep! One Chance",
+   "size": "?",
+   "firstAppearance": "Épisode 26",
+   "role": "Cosplayeuse au double visage",
+   "link": "Invitée de Dig Deep! One Chance",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "melt-narushima",
+   "name": "Melt Narushima",
+   "aliases": [
+    "Meruto"
+   ],
+   "gender": "Homme",
+   "hair": "Violet",
+   "profession": [
+    "Comédien",
+    "Mannequin"
+   ],
+   "affiliation": "Sonic Stage Productions",
+   "projects": [
+    "Sweet Today",
+    "Tokyo Blade"
+   ],
+   "size": 172,
+   "firstAppearance": "Épisode 3",
+   "role": "Mannequin devenu acteur",
+   "link": "Partenaire de Kana dans Sweet Today",
+   "arc": "Show-business",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "mem-cho",
+   "name": "MEM-cho",
+   "aliases": [
+    "Mem-Cho",
+    "Memcho"
+   ],
+   "gender": "Femme",
+   "hair": "Blond",
+   "profession": [
+    "Créateur de contenu",
+    "Idole"
+   ],
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (nouveau)"
+   ],
+   "projects": "LoveforReal",
+   "size": 155,
+   "firstAppearance": "Épisode 5",
+   "role": "YouTubeuse qui cache son âge",
+   "link": "Membre du nouveau B-Komachi",
+   "arc": "Show-business",
+   "difficulty": "Très facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "mimi-yoshizumi",
+   "name": "Mimi Yoshizumi",
+   "aliases": [
+    "Nekomimi",
+    "Komimi Suzune"
+   ],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": [
+    "Cosplayeur",
+    "Créateur de contenu"
+   ],
+   "affiliation": "Aucune",
+   "projects": "Dig Deep! One Chance",
+   "size": "?",
+   "firstAppearance": "Épisode 26",
+   "role": "Jeune cosplayeuse et VTubeuse",
+   "link": "Sœur de Shun Yoshizumi",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "mimoji-kote",
+   "name": "Mimoji Kote",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Inconnu",
+   "profession": "Réalisateur",
+   "affiliation": "Aucune",
+   "projects": "Dig Deep! One Chance",
+   "size": "?",
+   "firstAppearance": "Épisode 27",
+   "role": "Réalisateur en chef d'une émission web",
+   "link": "Chef de Dig Deep! One Chance",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "minami-kotobuki",
+   "name": "Minami Kotobuki",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Rose",
+   "profession": "Mannequin",
+   "affiliation": "Lycée Youtou",
+   "projects": "Dig Deep! One Chance",
+   "size": 163,
+   "firstAppearance": "Épisode 4",
+   "role": "Modèle de gravure",
+   "link": "Camarade de classe de Ruby",
+   "arc": "Show-business",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "mio-honda",
+   "name": "Mio Honda",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": "Manager",
+   "affiliation": "SA Entertainment",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 32",
+   "role": "Manager de SA Entertainment",
+   "link": "Manager de Yura Katayose",
+   "arc": "Scandale",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "miyako-saito",
+   "name": "Miyako Saito",
+   "aliases": [
+    "Miyako Saitou",
+    "Miyako Saitô",
+    "Miyaemon"
+   ],
+   "gender": "Femme",
+   "hair": "Rose",
+   "profession": [
+    "Manager",
+    "Directeur d'agence"
+   ],
+   "affiliation": "Ichigo Production",
+   "projects": "Aucun",
+   "size": 167,
+   "firstAppearance": "Épisode 1",
+   "role": "Présidente d'Ichigo Production",
+   "link": "Mère adoptive des jumeaux",
+   "arc": "Enfance",
+   "difficulty": "Très facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "nino",
+   "name": "Nino",
+   "aliases": [
+    "Fuyuko Niino"
+   ],
+   "gender": "Femme",
+   "hair": "Violet",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Ancienne idole jalouse d'Ai",
+   "link": "Membre fondatrice du B-Komachi",
+   "arc": "Enfance",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "nobuyuki-kumano",
+   "name": "Nobuyuki Kumano",
+   "aliases": [
+    "Nobu"
+   ],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Danseur",
+   "affiliation": "Aucune",
+   "projects": "LoveforReal",
+   "size": 175,
+   "firstAppearance": "Épisode 5",
+   "role": "Danseur lycéen",
+   "link": "Participant de LoveforReal",
+   "arc": "Show-business",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "osamu-kurokawa",
+   "name": "Osamu Kurokawa",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Policier",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 18",
+   "role": "Policier",
+   "link": "Père d'Akane",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "pieyon",
+   "name": "Pieyon",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Inconnu",
+   "profession": "Créateur de contenu",
+   "affiliation": "Ichigo Production",
+   "projects": "Aucun",
+   "size": 190,
+   "firstAppearance": "Épisode 5",
+   "role": "YouTubeur fitness à tête de poussin",
+   "link": "Coach du nouveau B-Komachi",
+   "arc": "Show-business",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "rio-mitano",
+   "name": "Rio Mitano",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Acteur de la troupe Lala Lai",
+   "link": "Membre de la distribution de Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "ruby-hoshino",
+   "name": "Ruby Hoshino",
+   "aliases": [
+    "Rubii"
+   ],
+   "gender": "Femme",
+   "hair": "Blond",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (nouveau)"
+   ],
+   "projects": "Dig Deep! One Chance",
+   "size": 158,
+   "firstAppearance": "Épisode 1",
+   "role": "Centre du nouveau B-Komachi",
+   "link": "Fille d'Ai, sœur jumelle d'Aqua",
+   "arc": "Enfance",
+   "difficulty": "Très facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "ryoma-funato",
+   "name": "Ryoma Funato",
+   "aliases": [
+    "Ryouma Funato",
+    "Ryôma Funato"
+   ],
+   "gender": "Homme",
+   "hair": "Blond",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Acteur de la troupe Lala Lai",
+   "link": "Membre de la distribution de Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "ryosuke-sugano",
+   "name": "Ryosuke Sugano",
+   "aliases": [
+    "Ryôsuke Sugano",
+    "Le harceleur"
+   ],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Étudiant",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Fan obsessionnel d'Ai",
+   "link": "Meurtrier d'Ai",
+   "arc": "Enfance",
+   "difficulty": "Facile",
+   "status": "Mort"
+  },
+  {
+   "id": "sakuya-kamoshida",
+   "name": "Sakuya Kamoshida",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Blond",
+   "profession": "Comédien",
+   "affiliation": "Aucune",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Acteur star du 2.5D",
+   "link": "Joue Monme dans Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "sarina-tendoji",
+   "name": "Sarina Tendoji",
+   "aliases": [
+    "Sarina Tendouji",
+    "Sarina Tendôji"
+   ],
+   "gender": "Femme",
+   "hair": "Inconnu",
+   "profession": "Aucune",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": 147,
+   "firstAppearance": "Épisode 1",
+   "role": "Jeune patiente fan d'Ai",
+   "link": "Patiente du Dr Amamiya",
+   "arc": "Enfance",
+   "difficulty": "Facile",
+   "status": "Réincarné",
+   "statusTimeline": [
+    {
+     "value": "Mort"
+    },
+    {
+     "value": "Réincarné",
+     "from": "Épisode 2"
+    }
+   ]
+  },
+  {
+   "id": "seijuro-uehara",
+   "name": "Seijuro Uehara",
+   "aliases": [
+    "Seijûrô Uehara"
+   ],
+   "gender": "Homme",
+   "hair": "Gris",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 21",
+   "role": "Acteur d'autrefois",
+   "link": "Mari d'Airi Himekawa",
+   "arc": "Vie privée",
+   "difficulty": "Moyen",
+   "status": "Mort"
+  },
+  {
+   "id": "shun-yoshizumi",
+   "name": "Shun Yoshizumi",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Manager",
+   "affiliation": "Aucune",
+   "projects": "Dig Deep! One Chance",
+   "size": "?",
+   "firstAppearance": "Épisode 25",
+   "role": "Ancien assistant réalisateur",
+   "link": "Frère et manager de Mimi",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "sumiaki-raida",
+   "name": "Sumiaki Raida",
+   "aliases": [
+    "Raida"
+   ],
+   "gender": "Homme",
+   "hair": "Blond",
+   "profession": [
+    "Producteur",
+    "Directeur d'agence"
+   ],
+   "affiliation": "Magic Floor",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 11",
+   "role": "Représentant de Magic Floor",
+   "link": "Producteur de la pièce Tokyo Blade",
+   "arc": "Premier concert",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "taiki-himekawa",
+   "name": "Taiki Himekawa",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Comédien",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Acteur primé de la troupe Lala Lai",
+   "link": "Joue Blade dans Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "taishi-gotanda",
+   "name": "Taishi Gotanda",
+   "aliases": [
+    "Gotanda",
+    "Le réalisateur"
+   ],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Réalisateur",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": 180,
+   "firstAppearance": "Épisode 1",
+   "role": "Réalisateur de films primé",
+   "link": "Mentor d'Aqua depuis l'enfance",
+   "arc": "Enfance",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "takamine",
+   "name": "Takamine",
+   "aliases": [
+    "Takamii"
+   ],
+   "gender": "Femme",
+   "hair": "Brun",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Idole à la barrette chien",
+   "link": "Membre fondatrice du B-Komachi",
+   "arc": "Enfance",
+   "difficulty": "Difficile",
+   "status": "Vivant"
+  },
+  {
+   "id": "tanji-yamanaka",
+   "name": "Tanji Yamanaka",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Comédien",
+   "affiliation": "Aucune",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Acteur doublure aux répétitions",
+   "link": "Remplace Taiki aux répétitions de Tokyo Blade",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Impossible",
+   "status": "Vivant"
+  },
+  {
+   "id": "tetsu-urushibara",
+   "name": "Tetsu Urushibara",
+   "aliases": [],
+   "gender": "Homme",
+   "hair": "Brun",
+   "profession": "Réalisateur",
+   "affiliation": "Aucune",
+   "projects": "Dig Deep! One Chance",
+   "size": "?",
+   "firstAppearance": "Épisode 26",
+   "role": "Réalisateur sans scrupules",
+   "link": "Réalisateur de Dig Deep! One Chance",
+   "arc": "Têtes d'affiche (Dig Deep!)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "toshiro-kindaichi",
+   "name": "Toshiro Kindaichi",
+   "aliases": [
+    "Toshirou Kindaichi",
+    "Toshirô Kindaichi",
+    "Kin-chan"
+   ],
+   "gender": "Homme",
+   "hair": "Noir",
+   "profession": "Metteur en scène",
+   "affiliation": "Compagnie Lala Lai",
+   "projects": "Tokyo Blade",
+   "size": "?",
+   "firstAppearance": "Épisode 12",
+   "role": "Metteur en scène de la troupe Lala Lai",
+   "link": "Père adoptif de Taiki",
+   "arc": "Pièce 2.5D (Tokyo Blade)",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "tsukuyomi",
+   "name": "Tsukuyomi",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Blanc",
+   "profession": "Comédien",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 23",
+   "role": "Mystérieuse fillette entourée de corbeaux",
+   "link": "Connaît le secret des jumeaux",
+   "arc": "Vie privée",
+   "difficulty": "Facile",
+   "status": "Vivant"
+  },
+  {
+   "id": "watanabe",
+   "name": "Watanabe",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Brun",
+   "profession": "Idole",
+   "affiliation": [
+    "Ichigo Production",
+    "B-Komachi (1ʳᵉ génération)"
+   ],
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 1",
+   "role": "Idole à la barrette grenouille",
+   "link": "Membre fondatrice du B-Komachi",
+   "arc": "Enfance",
+   "difficulty": "Impossible",
+   "status": "Vivant"
+  },
+  {
+   "id": "yoriko-kichijoji",
+   "name": "Yoriko Kichijoji",
+   "aliases": [
+    "Yoriko Kichijouji",
+    "Yoriko Kichijôji"
+   ],
+   "gender": "Femme",
+   "hair": "Brun",
+   "profession": "Mangaka",
+   "affiliation": "Aucune",
+   "projects": "Sweet Today",
+   "size": 165,
+   "firstAppearance": "Épisode 3",
+   "role": "Mangaka de Sweet Today",
+   "link": "Mentor d'Abiko Samejima",
+   "arc": "Show-business",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "yuki-sumi",
+   "name": "Yuki Sumi",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Noir",
+   "profession": "Mannequin",
+   "affiliation": "Aucune",
+   "projects": "LoveforReal",
+   "size": 163,
+   "firstAppearance": "Épisode 5",
+   "role": "Mannequin lycéenne",
+   "link": "Participante de LoveforReal",
+   "arc": "Show-business",
+   "difficulty": "Moyen",
+   "status": "Vivant"
+  },
+  {
+   "id": "yura-katayose",
+   "name": "Yura Katayose",
+   "aliases": [],
+   "gender": "Femme",
+   "hair": "Bleu",
+   "profession": "Comédien",
+   "affiliation": "Aucune",
+   "projects": "Aucun",
+   "size": "?",
+   "firstAppearance": "Épisode 24",
+   "role": "Actrice populaire",
+   "link": "Victime de Kamiki",
+   "arc": "Vie privée",
+   "difficulty": "Moyen",
+   "status": "Mort"
+  }
+ ]
+}

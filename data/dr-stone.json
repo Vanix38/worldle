@@ -1,0 +1,1984 @@
+{
+ "id": "dr-stone",
+ "name": "Dr. Stone",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme, Femme, Inconnu (François) ou Aucun (Why-man)."
+  },
+  "species": {
+   "header": "Espèce",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Humain, Chien (Chalk) ou Machine (Why-man)."
+  },
+  "era": {
+   "header": "Naissance",
+   "fonction": "Classique",
+   "columnWidth": "medium",
+   "description": "Né avant la pétrification de l'humanité (réveillé ou astronaute de l'ISS) ou après, dans le monde de pierre."
+  },
+  "nationality": {
+   "header": "Nationalité",
+   "fonction": "Multivalue",
+   "columnWidth": "medium",
+   "description": "Japonaise, Américaine, Russe… Orange si une nationalité est commune."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Royaume de la Science, Village d'Ishigami, Empire de Tsukasa, Royaume de la Pétrification, Colonie américaine, Groupe Nanami, Station spatiale internationale… (anciennes incluses). Orange si une affiliation est commune."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm d'après le wiki ; « ? » si inconnue."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît (flèche avant/après).",
+   "order": {
+    "Saison 1": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11",
+     "Épisode 12",
+     "Épisode 13",
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22",
+     "Épisode 23",
+     "Épisode 24"
+    ],
+    "Saison 2 : Stone Wars": [
+     "Épisode 25",
+     "Épisode 26",
+     "Épisode 27",
+     "Épisode 28",
+     "Épisode 29",
+     "Épisode 30",
+     "Épisode 31",
+     "Épisode 32",
+     "Épisode 33",
+     "Épisode 34",
+     "Épisode 35"
+    ],
+    "Épisode spécial": [
+     "Spécial « Ryusui »"
+    ],
+    "Saison 3 : New World": [
+     "Épisode 36",
+     "Épisode 37",
+     "Épisode 38",
+     "Épisode 39",
+     "Épisode 40",
+     "Épisode 41",
+     "Épisode 42",
+     "Épisode 43",
+     "Épisode 44",
+     "Épisode 45",
+     "Épisode 46",
+     "Épisode 47",
+     "Épisode 48",
+     "Épisode 49",
+     "Épisode 50",
+     "Épisode 51",
+     "Épisode 52",
+     "Épisode 53",
+     "Épisode 54",
+     "Épisode 55",
+     "Épisode 56",
+     "Épisode 57"
+    ],
+    "Saison 4 : Science Future": [
+     "Épisode 58",
+     "Épisode 59",
+     "Épisode 60",
+     "Épisode 61",
+     "Épisode 62",
+     "Épisode 63",
+     "Épisode 64",
+     "Épisode 65",
+     "Épisode 66",
+     "Épisode 67",
+     "Épisode 68",
+     "Épisode 69",
+     "Épisode 70",
+     "Épisode 71",
+     "Épisode 72",
+     "Épisode 73",
+     "Épisode 74",
+     "Épisode 75",
+     "Épisode 76",
+     "Épisode 77",
+     "Épisode 78",
+     "Épisode 79",
+     "Épisode 80",
+     "Épisode 81",
+     "Épisode 82",
+     "Épisode 83",
+     "Épisode 84",
+     "Épisode 85",
+     "Épisode 86",
+     "Épisode 87",
+     "Épisode 88",
+     "Épisode 89",
+     "Épisode 90",
+     "Épisode 91",
+     "Épisode 92",
+     "Épisode 93",
+     "Épisode 94"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant ou Mort (la pétrification ne compte pas). Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "occupation": {
+   "header": "Occupation",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Occupation",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Arc du réveil",
+    "Arc contre Tsukasa",
+    "Arc du Royaume de la Science",
+    "Arc du Grand Tournoi",
+    "Arc des origines du village",
+    "Arc contre Hyoga",
+    "Arc des communications (Stone Wars)",
+    "Arc de l'ère des explorations",
+    "Arc de l'Île au trésor",
+    "Arc de la Nouvelle Amérique",
+    "Arc de l'Amérique du Sud",
+    "Arc du nouveau monde de pierre",
+    "Arc du tour du monde",
+    "Arc de la mission lunaire"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "species": 1,
+  "era": 1,
+  "nationality": 1,
+  "affiliation": 1,
+  "size": 0.6,
+  "firstAppearance": 1,
+  "status": 1,
+  "occupation": 1,
+  "link": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.494
+ },
+ "characters": [
+  {
+   "id": "akashi",
+   "name": "Akashi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Empire de Tsukasa",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Mort",
+   "occupation": "Soldat de l'Empire de Tsukasa",
+   "link": "Soldat sacrifié par Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "alabaster",
+   "name": "Alabaster",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "occupation": "Villageois",
+   "link": "Père de Ruby, Sapphire et Garnet",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "alumi",
+   "name": "Alumi",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Vieille dame du village",
+   "link": "Femme de Natri, mère de Carbo",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "amaryllis",
+   "name": "Amaryllis",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Royaume de la Pétrification",
+    "Royaume de la Science"
+   ],
+   "size": 160,
+   "firstAppearance": "Épisode 42",
+   "status": "Vivant",
+   "occupation": "Servante du palais",
+   "link": "Prétendue rescapée qui guide Senku sur l'île",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "argo",
+   "name": "Argo",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "occupation": "Combattant du Grand Tournoi",
+   "link": "Participant du Grand Tournoi",
+   "arc": "Arc du Grand Tournoi",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "azura",
+   "name": "Azura",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Habitante du village d'Ishigami",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "beryl",
+   "name": "Beryl",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Femme de Carbo",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "brody-dudley",
+   "name": "Brody Dudley",
+   "aliases": [
+    "Brody"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 182,
+   "firstAppearance": "Épisode 64",
+   "status": "Vivant",
+   "occupation": "Mécanicien, ancien militaire",
+   "link": "Chef mécanicien de Xeno",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "byakuya-ishigami",
+   "name": "Byakuya Ishigami",
+   "aliases": [
+    "Byakuya"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Station spatiale internationale",
+    "Village d'Ishigami"
+   ],
+   "size": 179,
+   "firstAppearance": "Épisode 4",
+   "status": "Mort",
+   "occupation": "Astronaute de la JAXA",
+   "link": "Père adoptif de Senku, fondateur du village",
+   "arc": "Arc contre Tsukasa",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "carbo",
+   "name": "Carbo",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageois",
+   "link": "Fils de Natri et Alumi, mari de Beryl",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "carlos-barrios",
+   "name": "Carlos Barrios",
+   "aliases": [
+    "Carlos"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 185,
+   "firstAppearance": "Épisode 63",
+   "status": "Vivant",
+   "occupation": "Chauffeur",
+   "link": "Garde du corps de Luna",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "chalk",
+   "name": "Chalk",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Chien",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Chien de Suika",
+   "link": "Shiba inu de Suika",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "charlotte-bony",
+   "name": "Charlotte Bony",
+   "aliases": [
+    "Charlotte"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": "Colonie américaine",
+   "size": 172,
+   "firstAppearance": "Épisode 68",
+   "status": "Vivant",
+   "occupation": "Pilote de chasse",
+   "link": "Pilote de la Colonie américaine",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "chef-royaume-petrification",
+   "name": "Chef du Royaume de la Pétrification",
+   "aliases": [
+    "Le Maître",
+    "Ancien chef de l'île"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Royaume de la Pétrification",
+   "size": "?",
+   "firstAppearance": "Épisode 48",
+   "status": "Mort",
+   "occupation": "Ancien chef de l'île",
+   "link": "Père de Soyuz, statue décapitée",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "chelsea-childe",
+   "name": "Chelsea Childe",
+   "aliases": [
+    "Chelsea"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": "Royaume de la Science",
+   "size": 148,
+   "firstAppearance": "Épisode 71",
+   "status": "Vivant",
+   "occupation": "Géographe de génie",
+   "link": "Cartographe de l'expédition vers le Sud",
+   "arc": "Arc de l'Amérique du Sud",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "chrome",
+   "name": "Chrome",
+   "aliases": [
+    "Le sorcier du village"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 170,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Sorcier autoproclamé, futur scientifique",
+   "link": "Disciple de Senku, amoureux de Ruri",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "connie-lee",
+   "name": "Connie Lee",
+   "aliases": [
+    "Connie"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": "Station spatiale internationale",
+   "size": 155,
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "occupation": "Astronaute de la NASA",
+   "link": "Femme de Shamil, ancêtre du village",
+   "arc": "Arc des origines du village",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "darya-nikitina",
+   "name": "Darya Nikitina",
+   "aliases": [
+    "Darya"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Russe",
+   "affiliation": "Station spatiale internationale",
+   "size": 163,
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "occupation": "Cosmonaute et médecin",
+   "link": "Femme de Yakov, membre de l'équipage de Byakuya",
+   "arc": "Arc des origines du village",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "en",
+   "name": "En",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Petite fille du village",
+   "link": "Femme de Sagan, mère de Ganen",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "francois",
+   "name": "François",
+   "aliases": [
+    "Francois"
+   ],
+   "gender": "Inconnu",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Inconnue",
+   "affiliation": [
+    "Groupe Nanami",
+    "Royaume de la Science"
+   ],
+   "size": 160,
+   "firstAppearance": "Épisode 37",
+   "status": "Vivant",
+   "occupation": "Majordome et cuisinier",
+   "link": "Majordome de Ryusui",
+   "arc": "Arc de l'ère des explorations",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ganen",
+   "name": "Ganen",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageois",
+   "link": "Fils de Sagan et En",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "garnet",
+   "name": "Garnet",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Fille d'Alabaster, sœur de Ruby et Sapphire",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "gen-asagiri",
+   "name": "Gen Asagiri",
+   "aliases": [
+    "Gen"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 175,
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "occupation": "Mentaliste",
+   "link": "Espion envoyé par Tsukasa",
+   "arc": "Arc contre Tsukasa",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "genbu",
+   "name": "Genbu",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "occupation": "Combattant du Grand Tournoi",
+   "link": "Participant du Grand Tournoi",
+   "arc": "Arc du Grand Tournoi",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "ginro",
+   "name": "Ginro",
+   "aliases": [
+    "Gin"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 162,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Garde du village, un peu lâche",
+   "link": "Petit frère de Kinro",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "gozan",
+   "name": "Gozan",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Empire de Tsukasa",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Mort",
+   "occupation": "Soldat de l'Empire de Tsukasa",
+   "link": "Soldat sacrifié par Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "hagane",
+   "name": "Hagane",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 10",
+   "status": "Vivant",
+   "occupation": "Villageois",
+   "link": "Habitant du village d'Ishigami",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "homura-momiji",
+   "name": "Homura Momiji",
+   "aliases": [
+    "Homura"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 145,
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "occupation": "Ancienne gymnaste, espionne",
+   "link": "Bras droit de Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "hyoga",
+   "name": "Hyoga",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 189,
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "occupation": "Maître de la lance",
+   "link": "Lieutenant de Tsukasa qui finit par le trahir",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ibara",
+   "name": "Ibara",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Royaume de la Pétrification",
+   "size": 207,
+   "firstAppearance": "Épisode 43",
+   "status": "Vivant",
+   "occupation": "Ministre du Royaume de la Pétrification",
+   "link": "Usurpateur qui contrôle le rayon pétrifiant",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Arbitre du Grand Tournoi",
+   "link": "Bras droit du chef Kokuyo",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "joel-gear",
+   "name": "Joel Gear",
+   "aliases": [
+    "Joel"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": "Royaume de la Science",
+   "size": 168,
+   "firstAppearance": "Épisode 73",
+   "status": "Vivant",
+   "occupation": "Horloger et ingénieur",
+   "link": "Artisan de précision recruté par Senku",
+   "arc": "Arc de l'Amérique du Sud",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kaseki",
+   "name": "Kaseki",
+   "aliases": [
+    "Papy Kaseki"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 155,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Artisan du village",
+   "link": "Vieux maître qui façonne le verre et les machines de Senku",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "kinro",
+   "name": "Kinro",
+   "aliases": [
+    "Kin"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 180,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Garde du village au sens strict des règles",
+   "link": "Grand frère de Ginro",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "kirisame",
+   "name": "Kirisame",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Royaume de la Pétrification",
+    "Royaume de la Science"
+   ],
+   "size": 164,
+   "firstAppearance": "Épisode 43",
+   "status": "Vivant",
+   "occupation": "Pétrificatrice des forces spéciales",
+   "link": "Garde loyale du Royaume de la Pétrification",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kohaku",
+   "name": "Kohaku",
+   "aliases": [
+    "La lionne"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 160,
+   "firstAppearance": "Épisode 4",
+   "status": "Vivant",
+   "occupation": "Guerrière du village",
+   "link": "Fille de Kokuyo, sœur de Ruri",
+   "arc": "Arc contre Tsukasa",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "kokuyo",
+   "name": "Kokuyo",
+   "aliases": [
+    "Le chef du village"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 181,
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Chef du village d'Ishigami",
+   "link": "Père de Ruri et Kohaku",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kujaku",
+   "name": "Kujaku",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Habitante du village d'Ishigami",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "kyoichiro",
+   "name": "Kyoichiro",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Empire de Tsukasa",
+   "size": "?",
+   "firstAppearance": "Épisode 18",
+   "status": "Mort",
+   "occupation": "Soldat de l'Empire de Tsukasa",
+   "link": "Soldat sacrifié par Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 19"
+    }
+   ]
+  },
+  {
+   "id": "leonard-maxwell",
+   "name": "Leonard Maxwell",
+   "aliases": [
+    "Leonard"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": "Colonie américaine",
+   "size": 184,
+   "firstAppearance": "Épisode 71",
+   "status": "Vivant",
+   "occupation": "Opérateur radar d'élite",
+   "link": "Soldat de Stanley",
+   "arc": "Arc de l'Amérique du Sud",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "lillian-weinberg",
+   "name": "Lillian Weinberg",
+   "aliases": [
+    "Lillian"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": "Station spatiale internationale",
+   "size": 165,
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "occupation": "Chanteuse et astronaute",
+   "link": "Compagne de Byakuya, ancêtre du village",
+   "arc": "Arc des origines du village",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "luna-wright",
+   "name": "Luna Wright",
+   "aliases": [
+    "Luna"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 165,
+   "firstAppearance": "Épisode 63",
+   "status": "Vivant",
+   "occupation": "Étudiante en médecine",
+   "link": "Amoureuse de Senku",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "magma",
+   "name": "Magma",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 186,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Colosse de l'équipe de force",
+   "link": "Rival de Kohaku au Grand Tournoi",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "mantle",
+   "name": "Mantle",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 151,
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Villageois sournois",
+   "link": "Acolyte de Magma",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "matsukaze",
+   "name": "Matsukaze",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Royaume de la Pétrification",
+    "Royaume de la Science"
+   ],
+   "size": 173,
+   "firstAppearance": "Épisode 48",
+   "status": "Vivant",
+   "occupation": "Garde du corps, samouraï",
+   "link": "Samouraï pétrifié depuis des siècles sur l'île",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "max-adams",
+   "name": "Max Adams",
+   "aliases": [
+    "Max"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 160,
+   "firstAppearance": "Épisode 63",
+   "status": "Vivant",
+   "occupation": "Garde du corps",
+   "link": "Garde du corps de Luna",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "maya-biggs",
+   "name": "Maya Biggs",
+   "aliases": [
+    "Maya"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 200,
+   "firstAppearance": "Épisode 62",
+   "status": "Vivant",
+   "occupation": "Ancienne championne de MMA",
+   "link": "Soldate de Xeno",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "minami-hokutozai",
+   "name": "Minami Hokutozai",
+   "aliases": [
+    "Minami"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 166,
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "occupation": "Journaliste et photographe",
+   "link": "A recommandé Ryusui à Senku",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "mirai-shishio",
+   "name": "Mirai Shishio",
+   "aliases": [
+    "Mirai"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Royaume de la Science",
+   "size": 139,
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "occupation": "Petite sœur plongée dans le coma",
+   "link": "Petite sœur de Tsukasa",
+   "arc": "Arc contre Tsukasa",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "morito",
+   "name": "Morito",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Empire de Tsukasa",
+   "size": "?",
+   "firstAppearance": "Épisode 18",
+   "status": "Mort",
+   "occupation": "Soldat de l'Empire de Tsukasa",
+   "link": "Soldat sacrifié par Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 19"
+    }
+   ]
+  },
+  {
+   "id": "moz",
+   "name": "Moz",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Royaume de la Pétrification",
+    "Royaume de la Science"
+   ],
+   "size": 182,
+   "firstAppearance": "Épisode 43",
+   "status": "Vivant",
+   "occupation": "Guerrier des forces spéciales",
+   "link": "Le plus fort guerrier de l'île",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "namari",
+   "name": "Namari",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Artiste",
+   "link": "Habitante du village d'Ishigami",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "natri",
+   "name": "Natri",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Vieillard du village",
+   "link": "Mari d'Alumi, père de Carbo",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "nikki-hanada",
+   "name": "Nikki Hanada",
+   "aliases": [
+    "Nikki"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 180,
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "occupation": "Lutteuse de l'équipe de force",
+   "link": "Grande fan de Lillian Weinberg",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "oarashi",
+   "name": "Oarashi",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Royaume de la Pétrification",
+    "Royaume de la Science"
+   ],
+   "size": 183,
+   "firstAppearance": "Épisode 45",
+   "status": "Vivant",
+   "occupation": "Garde du palais",
+   "link": "Soldat des forces spéciales de l'île",
+   "arc": "Arc de l'Île au trésor",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ren",
+   "name": "Ren",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Empire de Tsukasa",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Mort",
+   "occupation": "Soldat de l'Empire de Tsukasa",
+   "link": "Soldat sacrifié par Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Fille d'Alabaster, sœur de Sapphire et Garnet",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ruri",
+   "name": "Ruri",
+   "aliases": [
+    "La prêtresse"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 160,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Prêtresse du village",
+   "link": "Fille aînée de Kokuyo, malade sauvée par Senku",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ryusui-nanami",
+   "name": "Ryusui Nanami",
+   "aliases": [
+    "Ryusui"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Groupe Nanami",
+    "Royaume de la Science"
+   ],
+   "size": 187,
+   "firstAppearance": "Épisode 35",
+   "status": "Vivant",
+   "occupation": "Capitaine du Perseus",
+   "link": "Héritier du groupe Nanami, obsédé par l'argent",
+   "arc": "Arc des communications (Stone Wars)",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "sagan",
+   "name": "Sagan",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "occupation": "Combattant du Grand Tournoi",
+   "link": "Mari d'En, père de Ganen",
+   "arc": "Arc du Grand Tournoi",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "sai-nanami",
+   "name": "Sai Nanami",
+   "aliases": [
+    "Sai"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": [
+    "Japonaise",
+    "Indienne"
+   ],
+   "affiliation": [
+    "Groupe Nanami",
+    "Royaume de la Science"
+   ],
+   "size": 181,
+   "firstAppearance": "Épisode 83",
+   "status": "Vivant",
+   "occupation": "Programmeur",
+   "link": "Grand frère de Ryusui",
+   "arc": "Arc du tour du monde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "sango",
+   "name": "Sango",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Femme de Sho",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "sapphire",
+   "name": "Sapphire",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Fille d'Alabaster, sœur de Ruby et Garnet",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "senku-ishigami",
+   "name": "Senku Ishigami",
+   "aliases": [
+    "Senku"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Royaume de la Science",
+    "Village d'Ishigami"
+   ],
+   "size": 171,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Scientiste de génie",
+   "link": "Fils adoptif de Byakuya Ishigami",
+   "arc": "Arc du réveil",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "shamil-volkov",
+   "name": "Shamil Volkov",
+   "aliases": [
+    "Shamil"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Russe",
+   "affiliation": [
+    "Station spatiale internationale",
+    "Village d'Ishigami"
+   ],
+   "size": 180,
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "occupation": "Cosmonaute et pilote",
+   "link": "Mari de Connie, ancêtre du village",
+   "arc": "Arc des origines du village",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "shirogane",
+   "name": "Shirogane",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Mère de Kinro et Ginro",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "sho",
+   "name": "Sho",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Pêcheur",
+   "link": "Mari de Sango",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "shovel",
+   "name": "Shovel",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 8",
+   "status": "Vivant",
+   "occupation": "Petite fille du village",
+   "link": "Habitante du village d'Ishigami",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "soyuz",
+   "name": "Soyuz",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Pétrification",
+    "Royaume de la Science"
+   ],
+   "size": 179,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Membre de l'équipe de force",
+   "link": "Fils caché de l'ancien chef de l'île, mari d'Amaryllis",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "stanley-snyder",
+   "name": "Stanley Snyder",
+   "aliases": [
+    "Stanley"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 180,
+   "firstAppearance": "Épisode 61",
+   "status": "Vivant",
+   "occupation": "Ancien Navy SEAL, tireur d'élite",
+   "link": "Garde du corps et ami d'enfance de Xeno",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "suika",
+   "name": "Suika",
+   "aliases": [
+    "Masque de pastèque"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": 119,
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Éclaireuse de l'équipe d'information",
+   "link": "Porte un melon sur la tête pour cacher sa myopie",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "suzu",
+   "name": "Suzu",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 94",
+   "status": "Vivant",
+   "occupation": "Petite fille du village",
+   "link": "Habitante du village d'Ishigami",
+   "arc": "Arc de la mission lunaire",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "taiju-oki",
+   "name": "Taiju Oki",
+   "aliases": [
+    "Taiju"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Royaume de la Science",
+   "size": 189,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Lycéen à l'endurance surhumaine",
+   "link": "Meilleur ami de Senku, amoureux de Yuzuriha",
+   "arc": "Arc du réveil",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "tetsuya-kinomoto",
+   "name": "Tetsuya Kinomoto",
+   "aliases": [
+    "Tetsuya"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Royaume de la Science",
+   "size": 155,
+   "firstAppearance": "Épisode 35",
+   "status": "Vivant",
+   "occupation": "Mangaka",
+   "link": "Dessine les avis de recherche du Royaume de la Science",
+   "arc": "Arc des communications (Stone Wars)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "titan",
+   "name": "Titan",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Village d'Ishigami",
+    "Royaume de la Science"
+   ],
+   "size": "?",
+   "firstAppearance": "Épisode 13",
+   "status": "Vivant",
+   "occupation": "Villageois costaud",
+   "link": "Ouvrier du Royaume de la Science",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "tsukasa-shishio",
+   "name": "Tsukasa Shishio",
+   "aliases": [
+    "Tsukasa",
+    "Le primate le plus fort du lycée"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 195,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Combattant le plus fort du lycée",
+   "link": "Grand frère de Mirai",
+   "arc": "Arc du réveil",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "turquoise",
+   "name": "Turquoise",
+   "aliases": [],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 7",
+   "status": "Vivant",
+   "occupation": "Villageoise",
+   "link": "Accompagne Jasper auprès du chef",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ukyo-saionji",
+   "name": "Ukyo Saionji",
+   "aliases": [
+    "Ukyo"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 173,
+   "firstAppearance": "Épisode 19",
+   "status": "Vivant",
+   "occupation": "Archer à l'ouïe surhumaine, ancien sonariste",
+   "link": "Rejoint Senku pour éviter des morts",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "unmo",
+   "name": "Unmo",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Après la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Village d'Ishigami",
+   "size": "?",
+   "firstAppearance": "Épisode 13",
+   "status": "Vivant",
+   "occupation": "Joueur de tambour",
+   "link": "Habitant du village d'Ishigami",
+   "arc": "Arc du Royaume de la Science",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "why-man",
+   "name": "Why-man",
+   "aliases": [
+    "Whyman",
+    "Médusa"
+   ],
+   "gender": "Aucun",
+   "species": "Machine",
+   "era": "Inconnue",
+   "nationality": "Inconnue",
+   "affiliation": "Colonie des Médusas",
+   "size": 10,
+   "firstAppearance": "Épisode 82",
+   "status": "Vivant",
+   "occupation": "Mystérieux signal venu de la Lune",
+   "link": "Responsable de la pétrification de l'humanité",
+   "arc": "Arc du nouveau monde de pierre",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "xeno-houston-wingfield",
+   "name": "Xeno Houston Wingfield",
+   "aliases": [
+    "Xeno",
+    "Dr. Xeno"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Américaine",
+   "affiliation": [
+    "Colonie américaine",
+    "Royaume de la Science"
+   ],
+   "size": 180,
+   "firstAppearance": "Épisode 61",
+   "status": "Vivant",
+   "occupation": "Scientifique de la NASA",
+   "link": "Ancien mentor de Senku, dirige la Colonie américaine",
+   "arc": "Arc de la Nouvelle Amérique",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "yakov-nikitin",
+   "name": "Yakov Nikitin",
+   "aliases": [
+    "Yakov"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Russe",
+   "affiliation": "Station spatiale internationale",
+   "size": 167,
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "occupation": "Cosmonaute et médecin",
+   "link": "Mari de Darya, membre de l'équipage de Byakuya",
+   "arc": "Arc des origines du village",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 17"
+    }
+   ]
+  },
+  {
+   "id": "yo-uei",
+   "name": "Yo Uei",
+   "aliases": [
+    "Yo"
+   ],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": [
+    "Empire de Tsukasa",
+    "Royaume de la Science"
+   ],
+   "size": 177,
+   "firstAppearance": "Épisode 24",
+   "status": "Vivant",
+   "occupation": "Ancien policier",
+   "link": "Garde de l'Empire de Tsukasa qui change de camp",
+   "arc": "Arc des communications (Stone Wars)",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "aliases": [],
+   "gender": "Homme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Empire de Tsukasa",
+   "size": "?",
+   "firstAppearance": "Épisode 19",
+   "status": "Mort",
+   "occupation": "Soldat de l'Empire de Tsukasa",
+   "link": "Soldat sacrifié par Hyoga",
+   "arc": "Arc contre Hyoga",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yuzuriha-ogawa",
+   "name": "Yuzuriha Ogawa",
+   "aliases": [
+    "Yuzuriha"
+   ],
+   "gender": "Femme",
+   "species": "Humain",
+   "era": "Avant la pétrification",
+   "nationality": "Japonaise",
+   "affiliation": "Royaume de la Science",
+   "size": 150,
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "occupation": "Couturière du club de travaux manuels",
+   "link": "Amie d'enfance de Taiju",
+   "arc": "Arc du réveil",
+   "difficulty": "Très facile"
+  }
+ ]
+}
