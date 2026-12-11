@@ -52,6 +52,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   son: 8,
   // Créneau 10 (titan / nevron) : League of Legends n'a ni l'un ni l'autre et utilise déjà 0 à 9.
   kit: 10,
+  // Partage le créneau d'« arène » : aucun univers n'a les deux modes (arène = Elden Ring, Clair Obscur ; iconique = Cyberpunk).
+  iconique: 11,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
