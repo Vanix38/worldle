@@ -1,26 +1,20 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { useEffect, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
-import { isProgressConfigured } from "@/lib/spoiler-progress";
 
 interface SpoilerProgressGateProps {
   universeId: string;
   children: ReactNode;
 }
 
-export function SpoilerProgressGate({ universeId, children }: SpoilerProgressGateProps) {
-  const { progressField, selection, hydrated } = useSpoilerProgress();
-  const router = useRouter();
-  const configured = isProgressConfigured(progressField, selection);
-
-  useEffect(() => {
-    if (!hydrated) return;
-    if (progressField && !configured) {
-      router.replace(`/game/${universeId}/setup`);
-    }
-  }, [hydrated, progressField, configured, universeId, router]);
+/**
+ * Attend que les réglages du joueur soient chargés. Plus de renvoi automatique vers le setup :
+ * on arrive toujours sur le défi du jour, et l'écran de réglages ne s'ouvre qu'en cliquant sur
+ * « Jouer en mode infini » (voir hooks/useDailyGame.ts).
+ */
+export function SpoilerProgressGate({ children }: SpoilerProgressGateProps) {
+  const { hydrated } = useSpoilerProgress();
 
   if (!hydrated) {
     return (
@@ -28,10 +22,6 @@ export function SpoilerProgressGate({ universeId, children }: SpoilerProgressGat
         Chargement…
       </div>
     );
-  }
-
-  if (progressField && !configured) {
-    return null;
   }
 
   return <>{children}</>;

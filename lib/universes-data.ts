@@ -257,9 +257,12 @@ export interface UniverseListItem {
   category: UniverseCategory;
 }
 
-/** Lien d'entrée du mode dle : le setup seulement si l'univers en a un, sinon le jeu directement. */
-export function getUniverseEntryHref(u: Pick<UniverseListItem, "id" | "needsSetup">): string {
-  return u.needsSetup ? `/game/${u.id}/setup` : `/game/${u.id}`;
+/**
+ * Lien d'entrée du mode dle : toujours le jeu (défi du jour d'abord). Le setup ne s'ouvre qu'en
+ * passant au mode infini (Vanix, 12-11).
+ */
+export function getUniverseEntryHref(u: Pick<UniverseListItem, "id">): string {
+  return `/game/${u.id}`;
 }
 
 /**

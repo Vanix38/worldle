@@ -15,6 +15,7 @@ import {
   getDifficultyConfig,
   getProgressFieldConfig,
   loadSpoilerProgress,
+  isProgressConfigured,
   resolveMaxDifficulty,
   selectionFromPersisted,
   type DifficultyConfig,
@@ -50,6 +51,13 @@ export interface SpoilerProgressContextValue {
   /** Rang max de progression du défi du jour (null = pas de limite). */
   dailyMaxProgressRank: number | null;
   hydrated: boolean;
+  /** Univers de ces réglages. */
+  universeId: string;
+  /**
+   * Le mode infini demande d'abord l'écran de réglages (setup) : univers avec progression et/ou
+   * difficulté, et rien d'enregistré pour lui. Le défi du jour, lui, n'en a jamais besoin.
+   */
+  setupRequired: boolean;
   setSelection: (selection: SpoilerProgressSelection) => void;
   setMaxDifficulty: (label: string) => void;
 }
@@ -73,6 +81,7 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
   const [selection, setSelectionState] = useState<SpoilerProgressSelection | null>(null);
   const [maxDifficulty, setMaxDifficultyState] = useState<string | null>(null);
   const [hydrated, setHydrated] = useState(false);
+  const [hasSaved, setHasSaved] = useState(false);
 
   useEffect(() => {
     const saved = loadSpoilerProgress(universeId);
@@ -86,6 +95,10 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
     }
 
     setMaxDifficultyState(resolveMaxDifficulty(saved, difficultyConfig));
+    setHasSaved(
+      saved !== null &&
+        (!progressField || isProgressConfigured(progressField, selectionFromPersisted(saved, progressField))),
+    );
     setHydrated(true);
   }, [universeId, progressField, difficultyConfig]);
 
@@ -129,6 +142,8 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
     hydrated,
   ]);
 
+  const setupRequired = hydrated && Boolean(progressField || difficultyConfig) && !hasSaved;
+
   const value = useMemo<SpoilerProgressContextValue>(
     () => ({
       progressField,
@@ -142,10 +157,14 @@ export function SpoilerProgressProvider({ children }: { children: ReactNode }) {
       filterDailyPool: filterDaily,
       dailyMaxProgressRank: dailyRank,
       hydrated,
+      universeId,
+      setupRequired,
       setSelection,
       setMaxDifficulty,
     }),
     [
+      universeId,
+      setupRequired,
       dailyCharacters,
       dailyPoolCharacters,
       filterDaily,
@@ -185,6 +204,11 @@ export function DailyPoolScope({ active, children }: { active: boolean; children
     [active, ctx],
   );
   return <SpoilerProgressContext.Provider value={value}>{children}</SpoilerProgressContext.Provider>;
+}
+
+/** Comme useSpoilerProgress, mais null hors d'un univers (modes sans réglages). */
+export function useOptionalSpoilerProgress(): SpoilerProgressContextValue | null {
+  return useContext(SpoilerProgressContext);
 }
 
 export function useSpoilerProgress(): SpoilerProgressContextValue {

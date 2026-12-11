@@ -1,6 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import { useOptionalSpoilerProgress } from "@/contexts/SpoilerProgressContext";
+import { setupPageHref } from "@/lib/setup-return";
 import { dailySeed, getParisDateKey, pickDailyId, seededRandom } from "@/lib/daily";
 import {
   getLocalPlayer,
@@ -128,6 +131,16 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
   const fns = useRef(options);
   fns.current = options;
 
+  // Écran de réglages (setup) : jamais pour le défi du jour, seulement en passant au mode infini
+  // (Vanix, 12-11), dans les modes dont le mode infini suit les réglages du joueur (ceux qui ont
+  // un pool du défi à part, `dailyCandidateIds`).
+  const spoiler = useOptionalSpoilerProgress();
+  const setupRequired = options.dailyCandidateIds !== undefined && Boolean(spoiler?.setupRequired);
+  const setupRequiredRef = useRef(setupRequired);
+  setupRequiredRef.current = setupRequired;
+  const router = useRouter();
+  const pathname = usePathname();
+
   const candidateSet = useMemo(() => new Set(candidateIds), [candidateIds]);
   const dailySet = useMemo(() => new Set(dailyIds), [dailyIds]);
   const isPlayable = useCallback(
@@ -165,7 +178,9 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
     setDaily(next);
     setMeta(nextMeta);
     const done = next ? isFinished(next) : false;
-    setModeState((prev) => (done ? prev ?? "infinite" : "daily"));
+    // Défi déjà fini : on reprend le mode infini, sauf s'il faut d'abord les réglages (on reste
+    // sur le défi terminé, le bouton « Jouer en mode infini » mène au setup).
+    setModeState((prev) => (done ? prev ?? (setupRequiredRef.current ? "daily" : "infinite") : "daily"));
   }, [ready, dateKey, kind, themeId, dailyKey, rankingIds, dailySet]);
 
   const newInfiniteGame = useCallback(
@@ -200,9 +215,13 @@ export function useDailyGame<S extends { targetId: string }>(options: Options<S>
     (next: PlayMode) => {
       // Défi du jour d'abord ; une fois terminé, on ne revient plus dessus avant minuit.
       if (next === "infinite" ? !dailyDone : dailyDone) return;
+      if (next === "infinite" && setupRequired && spoiler) {
+        router.push(setupPageHref(spoiler.universeId, pathname));
+        return;
+      }
       setModeState(next);
     },
-    [dailyDone]
+    [dailyDone, setupRequired, spoiler, router, pathname]
   );
 
   const state = mode === "daily" ? daily : mode === "infinite" ? infinite : null;

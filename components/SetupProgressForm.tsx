@@ -19,7 +19,8 @@ import {
   type SpoilerProgressSelection,
 } from "@/lib/spoiler-progress";
 import { Button } from "@/components/ui/Button";
-import { FaChevronDown, FaChevronUp } from "react-icons/fa";
+import { setupReturnPath } from "@/lib/setup-return";
+import { FaChevronDown, FaChevronUp, FaInfinity } from "react-icons/fa";
 
 interface SetupProgressFormProps {
   universeId: string;
@@ -255,6 +256,11 @@ export function SetupProgressForm({ universeId }: SetupProgressFormProps) {
   const [allSeen, setAllSeen] = useState(false);
   const [seenSet, setSeenSet] = useState<Set<string>>(() => new Set());
   const [difficultyChoice, setDifficultyChoice] = useState<string>("");
+  // Page du mode d'où l'on vient (« Jouer en mode infini »), sinon le jeu de l'univers.
+  const [returnPath, setReturnPath] = useState(`/game/${universeId}`);
+  useEffect(() => {
+    setReturnPath(setupReturnPath(universeId, window.location.search));
+  }, [universeId]);
 
   const difficultyConfig = useMemo(
     () => getDifficultyConfig({ id: universeId, name: "", characters, fieldMapping }),
@@ -363,24 +369,31 @@ export function SetupProgressForm({ universeId }: SetupProgressFormProps) {
     clearGameStorageForUniverse(universeId);
     setSelection(selectionToSave);
     if (maxDiff) setMaxDifficulty(maxDiff);
-    router.push(`/game/${universeId}`);
+    router.push(returnPath);
   };
 
   return (
     <form onSubmit={handleSubmit} className="mx-auto max-w-lg space-y-5">
-      {alreadyConfigured ? (
-        <div className="text-center">
-          <Link
-            href={`/game/${universeId}`}
-            className="text-sm font-medium text-gray-400 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500"
-          >
-            {stripAccents("← Retour à la partie")}
-          </Link>
-          <p className="mt-2 text-xs text-amber-400/90">
-            {stripAccents("Enregistrer relance une nouvelle partie.")}
+      <div className="space-y-2 text-center">
+        <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-gray-900/70 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-gray-200">
+          <FaInfinity className="h-3 w-3" aria-hidden />
+          {stripAccents("Réglages du mode infini")}
+        </p>
+        <p className="text-xs text-gray-400">
+          {stripAccents("Le défi du jour est le même pour tout le monde : ces réglages ne servent qu'au mode infini.")}
+        </p>
+        <Link
+          href={returnPath}
+          className="block text-sm font-medium text-gray-400 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500"
+        >
+          {stripAccents("← Retour au jeu")}
+        </Link>
+        {alreadyConfigured ? (
+          <p className="text-xs text-amber-400/90">
+            {stripAccents("Enregistrer relance une nouvelle partie infinie.")}
           </p>
-        </div>
-      ) : null}
+        ) : null}
+      </div>
 
       {progressField ? (
         <>
