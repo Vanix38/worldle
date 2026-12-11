@@ -4,6 +4,7 @@ import type {
   LogoQuizPack,
   LogoQuizPackListItem,
   LogoQuizSection,
+  LogoQuizSectionGroup,
 } from "@/types/logo-quiz";
 import {
   difficultyRank,
@@ -191,6 +192,7 @@ function isValidPackEnvelope(obj: unknown): obj is {
   name: string;
   logos?: unknown;
   sections?: unknown;
+  tabs?: unknown;
   kind?: unknown;
   description?: unknown;
   relatedUniverseId?: unknown;
@@ -203,6 +205,35 @@ function isValidPackEnvelope(obj: unknown): obj is {
   const hasLogos = Array.isArray(o.logos);
   const hasSections = Array.isArray(o.sections);
   return hasLogos || hasSections;
+}
+
+/**
+ * Onglets d'un pack (JSON `tabs`: [{ id, name, sections: [ids de sections] }]).
+ * Chaque section listée reçoit son onglet (`group`) et les sections sont remises
+ * dans l'ordre des onglets ; une section qui n'est dans aucun onglet forme le sien.
+ */
+function applyPackTabs(sections: LogoQuizSection[], rawTabs: unknown): LogoQuizSection[] {
+  if (!Array.isArray(rawTabs) || rawTabs.length === 0) return sections;
+  const ordered: LogoQuizSection[] = [];
+  const used = new Set<string>();
+  for (const tabRaw of rawTabs) {
+    if (!tabRaw || typeof tabRaw !== "object") continue;
+    const t = tabRaw as Record<string, unknown>;
+    if (typeof t.id !== "string" || !t.id.trim()) continue;
+    if (typeof t.name !== "string" || !t.name.trim()) continue;
+    if (!Array.isArray(t.sections)) continue;
+    const group: LogoQuizSectionGroup = { id: t.id.trim(), name: t.name.trim() };
+    for (const sectionId of t.sections) {
+      const section = sections.find((s) => s.id === sectionId);
+      if (!section || used.has(section.id)) continue;
+      used.add(section.id);
+      ordered.push({ ...section, group });
+    }
+  }
+  for (const section of sections) {
+    if (!used.has(section.id)) ordered.push(section);
+  }
+  return ordered;
 }
 
 function parsePack(raw: unknown, enrichImages: boolean): LogoQuizPack | null {
@@ -223,13 +254,10 @@ function parsePack(raw: unknown, enrichImages: boolean): LogoQuizPack | null {
       if (!Array.isArray(s.logos)) continue;
       const sectionLogos = parseLogoList(s.logos, packId, enrichImages, seenIds);
       if (sectionLogos.length === 0) continue;
-      sections.push({
-        id: s.id.trim(),
-        name: s.name.trim(),
-        logos: sectionLogos,
-      });
-      logos.push(...sectionLogos);
+      sections.push({ id: s.id.trim(), name: s.name.trim(), logos: sectionLogos });
     }
+    sections = applyPackTabs(sections, raw.tabs);
+    logos = sections.flatMap((s) => s.logos);
     if (sections.length === 0) sections = undefined;
   } else if (Array.isArray(raw.logos)) {
     logos = parseLogoList(raw.logos, packId, enrichImages, seenIds);

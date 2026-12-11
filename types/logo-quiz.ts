@@ -30,6 +30,18 @@ export interface LogoQuizSection {
   id: string;
   name: string;
   logos: LogoEntry[];
+  /**
+   * Tab of the pack page holding this section (JSON: top-level `tabs`,
+   * e.g. { "id": "objets", "name": "Objets", "sections": ["objets", "anciens-objets"] }).
+   * Without tabs, the pack page shows every section in one list.
+   */
+  group?: LogoQuizSectionGroup;
+}
+
+/** Tab of a pack page (groups consecutive sections). */
+export interface LogoQuizSectionGroup {
+  id: string;
+  name: string;
 }
 
 /** Raw / loaded logo quiz pack. */

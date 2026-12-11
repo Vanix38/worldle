@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
-import type { LogoQuizPack } from "@/types/logo-quiz";
+import type { LogoQuizPack, LogoQuizSection } from "@/types/logo-quiz";
 import type { GameModes } from "@/types/game-modes";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { LogoQuizBoard } from "@/components/logo-quiz/LogoQuizBoard";
@@ -12,6 +12,13 @@ interface LogoQuizPlayPageClientProps {
   pack: LogoQuizPack;
   logoId: string;
   modes?: GameModes | null;
+}
+
+/** Nom de section, précédé de son onglet quand il ne le dit pas déjà (« Silhouettes · Europe »). */
+function sectionTitle(section: LogoQuizSection): string {
+  const tab = section.group?.name;
+  if (!tab || section.name.toLowerCase().startsWith(tab.toLowerCase())) return section.name;
+  return `${tab} · ${section.name}`;
 }
 
 export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPageClientProps) {
@@ -24,7 +31,7 @@ export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPage
   const logoIndex = sectionLogos.findIndex((l) => l.id === logoId);
   const title =
     logoIndex >= 0
-      ? `${section ? section.name : pack.name} · ${logoIndex + 1}/${sectionLogos.length}`
+      ? `${section ? sectionTitle(section) : pack.name} · ${logoIndex + 1}/${sectionLogos.length}`
       : pack.name;
 
   return (
@@ -63,7 +70,7 @@ export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPage
         <header className={`mb-6 flex items-center gap-2 ${themed ? "flex-wrap sm:flex-nowrap" : ""}`}>
           <div className={`flex min-w-0 justify-start ${themed ? "flex-1 sm:w-28 sm:flex-none" : "flex-1"}`}>
             <Link
-              href={`/logo/${pack.id}`}
+              href={`/logo/${pack.id}${section?.group ? `#${section.group.id}` : ""}`}
               className={`min-h-[2.75rem] min-w-[2.75rem] text-sm transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 ${themed ? "inline-flex items-center font-semibold text-[var(--acc-link)]" : "font-medium text-gray-400"}`}
             >
               {stripAccents("← Liste")}
