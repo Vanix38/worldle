@@ -9140,3 +9140,176 @@ body {
   color: #ffd1ea;
   box-shadow: none;
 }
+
+/* ---------- Spy × Family : dossier d'espion rétro années 60, trame pop, rose Anya + vert Eden, tampon « TOP SECRET » ---------- */
+[data-skin="sxf"] {
+  --acc: #ff8fb8;
+  --acc-ink: #1a1220;
+  --acc-soft: rgba(255, 143, 184, 0.14);
+  --acc-link: #ffb3cf;
+  --sxf-pink: #ff8fb8;
+  --sxf-mint: #7fd8c4;
+  --sxf-eden: #1f4a40;
+  --sxf-cream: #f6ecd9;
+  --sxf-ink: #14202a;
+  --sxf-red: #d8453c;
+  /* trame de points façon affiche pop */
+  --sxf-dots: radial-gradient(circle, rgba(246, 236, 217, 0.07) 1.2px, transparent 1.6px) 0 0 / 9px 9px;
+  /* liseré de dossier : bande verte Eden + filet rose */
+  --sxf-stripe: linear-gradient(90deg, var(--sxf-eden) 0 5px, var(--sxf-pink) 5px 7px, transparent 7px);
+}
+[data-skin="sxf"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 340px at 85% 12%, rgba(255, 143, 184, 0.2), transparent 70%),
+    radial-gradient(620px 380px at 8% 90%, rgba(127, 216, 196, 0.16), transparent 70%),
+    var(--sxf-dots),
+    linear-gradient(160deg, #18323a, #10222b 55%, #0b171e);
+}
+[data-skin="sxf"] .wd-title,
+[data-skin="sxf"] .wd-modal-title {
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+[data-skin="sxf"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: var(--sxf-cream);
+  text-shadow: 3px 3px 0 var(--sxf-pink), 6px 6px 0 rgba(31, 74, 64, 0.9);
+}
+[data-skin="sxf"] .wd-modal-title {
+  color: var(--sxf-cream);
+  text-shadow: 2px 2px 0 var(--sxf-pink);
+}
+/* Panneaux : chemise cartonnée de dossier avec onglet en haut à gauche */
+[data-skin="sxf"] .wd-panel {
+  border: 1px solid rgba(246, 236, 217, 0.18);
+  border-radius: 4px 14px 14px 14px;
+  background: var(--sxf-stripe), var(--sxf-dots), linear-gradient(180deg, rgba(27, 52, 60, 0.96), rgba(16, 32, 40, 0.97));
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35), 5px 5px 0 rgba(255, 143, 184, 0.25), 0 12px 26px rgba(0, 0, 0, 0.5);
+}
+/* Cases : fiche bristol aux coins arrondis, coin supérieur droit coupé comme un trombone */
+[data-skin="sxf"] .wd-cell {
+  border-radius: 8px;
+  clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
+}
+[data-skin="sxf"] .wd-th {
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sxf-mint);
+}
+/* Avatars : photo d'identité de dossier, cadre crème, ombre rose */
+[data-skin="sxf"] .wd-av {
+  border: 3px solid var(--sxf-cream);
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 var(--sxf-pink);
+}
+[data-skin="sxf"] .wd-hint,
+[data-skin="sxf"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: rgba(127, 216, 196, 0.45);
+  background-image: var(--sxf-dots);
+}
+/* Recherche : étiquette de dossier « CLASSIFIÉ » */
+[data-skin="sxf"] .wd-srch {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 999px;
+  background: var(--sxf-dots), linear-gradient(180deg, #1b343c, #12252e);
+  box-shadow: 4px 4px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-srch input {
+  font-family: var(--font-fredoka), var(--font-display);
+  font-weight: 600;
+}
+[data-skin="sxf"] .wd-srch:focus-within {
+  border-color: var(--sxf-pink);
+  box-shadow: 4px 4px 0 var(--sxf-pink), 0 0 22px rgba(255, 143, 184, 0.35);
+}
+[data-skin="sxf"] .wd-srch input::placeholder {
+  color: #9fb4b4;
+  font-style: italic;
+}
+[data-skin="sxf"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffd2e2, var(--sxf-pink) 70%);
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px var(--sxf-cream), 2px 2px 0 3px var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-sug-box {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 12px;
+  background: var(--sxf-dots), #12252e;
+  box-shadow: 4px 4px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 143, 184, 0.2);
+}
+/* Modales : dossier ouvert avec tampon rouge « TOP SECRET » en filigrane */
+[data-skin="sxf"] .wd-modal {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 4px 16px 16px 16px;
+  background:
+    var(--sxf-stripe),
+    radial-gradient(150px 70px at 88% 10%, rgba(216, 69, 60, 0.28), transparent 70%),
+    var(--sxf-dots),
+    linear-gradient(180deg, #1c3740, #10212a);
+  box-shadow: 6px 6px 0 var(--sxf-pink), 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+[data-skin="sxf"] .wd-modal-icon {
+  border: 2px solid var(--sxf-red);
+  border-radius: 50%;
+  background: var(--sxf-cream);
+  color: var(--sxf-red);
+  transform: rotate(-8deg);
+}
+[data-skin="sxf"] .wd-reveal {
+  border: 4px solid var(--sxf-cream);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 var(--sxf-pink), 12px 12px 0 var(--sxf-eden), 0 0 30px rgba(255, 143, 184, 0.35);
+}
+[data-skin="sxf"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-righteous), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="sxf"] .wd-btn {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 999px;
+  background: var(--sxf-eden);
+  color: var(--sxf-cream);
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--sxf-pink);
+}
+[data-skin="sxf"] .wd-btn:hover {
+  background: #275b4f;
+  box-shadow: 4px 4px 0 #ffa6c7;
+  transform: translate(-1px, -1px);
+}
+[data-skin="sxf"] .wd-btn-primary {
+  background: var(--sxf-pink);
+  color: var(--sxf-ink);
+  box-shadow: 3px 3px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-btn-primary:hover {
+  background: #ffa6c7;
+  box-shadow: 4px 4px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--sxf-cream);
+  box-shadow: none;
+}
