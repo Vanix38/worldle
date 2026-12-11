@@ -78,6 +78,9 @@ const UNKNOWN = new Set(
   ].map(normalizeVitality),
 );
 
+/** Statuts particuliers affichés en texte dans la colonne Statut (pas d'icône « ? »). */
+const PLAIN_TEXT = new Set(["reincarne", "reincarnee", "reincarnes", "reincarnees"].map(normalizeVitality));
+
 /** Retourne la catégorie si la valeur est un libellé vitalité connu, sinon null (afficher le texte brut). */
 export function classifyVitalityValue(raw: string | number): VitalityKind | null {
   const s = normalizeVitality(String(raw ?? ""));
@@ -110,6 +113,6 @@ export function resolveVitalityDisplay(
   if (!isStatusFieldKey(fieldKey)) return null;
   if (SHOWN_AS_TEXT.has(normalizeVitality(String(raw ?? "")))) return null;
   const s = String(raw ?? "").trim();
-  if (!s) return null;
+  if (!s || PLAIN_TEXT.has(normalizeVitality(s))) return null;
   return "unknown";
 }
