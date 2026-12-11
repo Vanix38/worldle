@@ -11130,3 +11130,175 @@ body {
   box-shadow: none;
   color: var(--ts-gel);
 }
+
+/* ---------- World of Warcraft : interface d'Azeroth (infobulles bleu nuit à liseré argent, cadres de bronze rivetés, texte de quête jaune, boutons rouges, qualité épique violette) ---------- */
+[data-skin="wow"] {
+  --acc: #a335ee;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(163, 53, 238, 0.18);
+  --acc-link: #ffd100;
+  --wow-gold: #ffd100;
+  --wow-bronze: #b4874a;
+  --wow-bronze-dim: rgba(180, 135, 74, 0.55);
+  --wow-tip: rgba(4, 9, 34, 0.94);
+  --wow-tip-line: #a4adc4;
+  --wow-epic: #a335ee;
+  --wow-leg: #ff8000;
+  --wow-rivets:
+    radial-gradient(circle at 7px 7px, #f3d79c 0 1.6px, #6b4a22 2.4px, transparent 3.2px),
+    radial-gradient(circle at calc(100% - 7px) 7px, #f3d79c 0 1.6px, #6b4a22 2.4px, transparent 3.2px),
+    radial-gradient(circle at 7px calc(100% - 7px), #f3d79c 0 1.6px, #6b4a22 2.4px, transparent 3.2px),
+    radial-gradient(circle at calc(100% - 7px) calc(100% - 7px), #f3d79c 0 1.6px, #6b4a22 2.4px, transparent 3.2px);
+}
+[data-skin="wow"] .wd-skin-bg {
+  background:
+    radial-gradient(900px 420px at 50% -8%, rgba(120, 170, 255, 0.22), transparent 70%),
+    radial-gradient(600px 300px at 12% 110%, rgba(163, 53, 238, 0.25), transparent 70%),
+    radial-gradient(600px 300px at 88% 110%, rgba(255, 128, 0, 0.16), transparent 70%),
+    linear-gradient(180deg, #0a1430, #060b1c 55%, #04060f);
+}
+[data-skin="wow"] .wd-title,
+[data-skin="wow"] .wd-modal-title {
+  font-family: var(--font-metamorphous), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--wow-gold);
+}
+[data-skin="wow"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.3rem);
+  background: linear-gradient(180deg, #fff6c2 8%, #ffd100 45%, #c77a12 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #1a0d00) drop-shadow(0 0 12px rgba(80, 140, 255, 0.45));
+}
+/* Panneaux : fenêtre d'interface en pierre sombre, cadre de bronze double et rivets d'angle. */
+[data-skin="wow"] .wd-panel {
+  position: relative;
+  border-radius: 10px;
+  border: 2px solid var(--wow-bronze);
+  background:
+    var(--wow-rivets),
+    linear-gradient(180deg, rgba(20, 22, 32, 0.96), rgba(9, 10, 16, 0.98));
+  box-shadow: inset 0 0 0 2px #2a1c0c, inset 0 0 0 3px rgba(243, 215, 156, 0.35), 0 0 0 1px #000, 0 18px 40px -18px rgba(0, 0, 0, 0.95);
+}
+/* Cases : infobulle bleu nuit à liseré argenté, comme les objets du jeu. */
+[data-skin="wow"] .wd-cell {
+  border-radius: 5px;
+  border-width: 1.5px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.55), inset 0 0 0 3px rgba(164, 173, 196, 0.35), inset 0 -14px 18px -12px rgba(0, 0, 0, 0.6);
+  font-size: 0.9rem;
+  text-shadow: 0 1px 1px #000;
+}
+[data-skin="wow"] .wd-ok {
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.5), inset 0 0 0 3px rgba(255, 209, 0, 0.55), inset 0 0 16px rgba(255, 209, 0, 0.2);
+}
+[data-skin="wow"] .wd-th {
+  font-family: var(--font-metamorphous), Georgia, serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--wow-gold);
+  text-shadow: 0 1px 0 #000;
+}
+[data-skin="wow"] .wd-av {
+  border: 2px solid var(--wow-bronze);
+  border-radius: 6px;
+  background: radial-gradient(circle at 50% 30%, #1c2a52, #060b1c 75%);
+  box-shadow: inset 0 0 0 1px #000, 0 0 0 1px #000;
+}
+/* Indices : infobulle d'objet, liseré épique violet quand l'indice est prêt. */
+[data-skin="wow"] .wd-hint,
+[data-skin="wow"] .wd-hint-reveal {
+  border-radius: 6px;
+  border-color: var(--wow-tip-line);
+  background: var(--wow-tip);
+  font-family: var(--font-metamorphous), Georgia, serif;
+}
+[data-skin="wow"] .wd-hint[data-state="available"],
+[data-skin="wow"] .wd-hint[data-state="open"] {
+  border-color: var(--wow-epic);
+  box-shadow: inset 0 0 18px rgba(163, 53, 238, 0.35), 0 0 10px rgba(163, 53, 238, 0.35);
+  color: #f1e3ff;
+}
+[data-skin="wow"] .wd-srch {
+  border: 2px solid var(--wow-bronze);
+  border-radius: 8px;
+  background: var(--wow-rivets), var(--wow-tip);
+  box-shadow: inset 0 0 0 2px #000, inset 0 0 0 3px rgba(164, 173, 196, 0.35);
+}
+[data-skin="wow"] .wd-srch:focus-within {
+  border-color: var(--wow-gold);
+  box-shadow: inset 0 0 0 2px #000, inset 0 0 0 3px rgba(255, 209, 0, 0.6), inset 0 0 22px rgba(80, 140, 255, 0.2);
+}
+[data-skin="wow"] .wd-srch input {
+  font-family: var(--font-metamorphous), Georgia, serif;
+  font-size: 1.08rem;
+}
+[data-skin="wow"] .wd-srch input::placeholder {
+  color: #8f97ad;
+}
+[data-skin="wow"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: var(--wow-gold);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-shadow: 0 0 8px rgba(255, 209, 0, 0.8), 0 1px 0 #000;
+}
+[data-skin="wow"] .wd-sug-box {
+  border: 1.5px solid var(--wow-tip-line);
+  border-radius: 6px;
+  background: rgba(4, 9, 34, 0.97);
+}
+[data-skin="wow"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--wow-gold);
+  background: rgba(120, 170, 255, 0.14);
+}
+[data-skin="wow"] .wd-modal {
+  border: 2px solid var(--wow-bronze);
+  border-radius: 10px;
+  background:
+    var(--wow-rivets),
+    radial-gradient(520px 240px at 50% 0%, rgba(80, 140, 255, 0.2), transparent 70%),
+    linear-gradient(180deg, #141826, #07090f);
+  box-shadow: inset 0 0 0 2px #2a1c0c, inset 0 0 0 3px rgba(243, 215, 156, 0.35);
+}
+[data-skin="wow"] .wd-modal-icon {
+  border: 2px solid var(--wow-bronze);
+  border-radius: 8px;
+  background: radial-gradient(circle at 50% 35%, #2b1a46, #0b0716);
+  color: var(--wow-gold);
+  box-shadow: 0 0 0 1px #000, 0 0 16px rgba(163, 53, 238, 0.55);
+}
+[data-skin="wow"] .wd-reveal {
+  border: 2px solid var(--wow-leg);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 2px #000, inset 0 0 28px rgba(255, 128, 0, 0.35), 0 0 18px rgba(255, 128, 0, 0.35);
+}
+[data-skin="wow"] .wd-name-tag {
+  border-radius: 4px;
+  font-family: var(--font-metamorphous), Georgia, serif;
+  color: var(--wow-leg);
+}
+/* Boutons : bouton rouge de l'interface, texte jaune. */
+[data-skin="wow"] .wd-btn {
+  border: 1.5px solid #3a0805;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #c2251b 0%, #8a120c 48%, #5c0805 52%, #761009 100%);
+  color: var(--wow-gold);
+  font-family: var(--font-metamorphous), Georgia, serif;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 1px #000;
+  box-shadow: inset 0 0 0 1px rgba(255, 200, 120, 0.35), 0 0 0 1px #000;
+}
+[data-skin="wow"] .wd-btn:hover {
+  background: linear-gradient(180deg, #e0382a 0%, #a8180f 48%, #700a06 52%, #8e140c 100%);
+  color: #fff3a8;
+}
+[data-skin="wow"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}
