@@ -10776,3 +10776,186 @@ body {
   color: var(--acl-chalk);
   box-shadow: none;
 }
+
+/* ---------- Bungo Stray Dogs : Yokohama la nuit, papier à manuscrit (genkō yōshi), lampadaire ambré du tigre ----------
+   Bleu nuit du port, quadrillage sépia des feuilles de manuscrit (les persos sont des écrivains),
+   rayures de tigre (Atsushi) sur les boutons, bandages blancs de Dazai sur les avatars, Zen Antique. */
+[data-skin="bsd"] {
+  --acc: #e8b04a;
+  --acc-ink: #10151f;
+  --acc-soft: rgba(232, 176, 74, 0.13);
+  --acc-link: #f2c66d;
+  --bsd-night: #0d1626;
+  --bsd-navy: #16233a;
+  --bsd-amber: #e8b04a;
+  --bsd-paper: #f1e6cf;
+  --bsd-sepia: #9a6b3a;
+  /* quadrillage de manuscrit japonais : cases carrées + colonne vide tous les 10 */
+  --bsd-grid:
+    repeating-linear-gradient(90deg, transparent 0 17px, rgba(232, 176, 74, 0.08) 17px 18px),
+    repeating-linear-gradient(180deg, transparent 0 17px, rgba(232, 176, 74, 0.08) 17px 18px);
+  --bsd-tiger: repeating-linear-gradient(115deg, transparent 0 10px, rgba(16, 21, 31, 0.22) 10px 14px, transparent 14px 22px);
+  --bsd-bandage: repeating-linear-gradient(160deg, #f4f1ea 0 5px, #dcd6c8 5px 6px);
+}
+[data-skin="bsd"] .wd-skin-bg {
+  background:
+    radial-gradient(260px 220px at 82% 16%, rgba(232, 176, 74, 0.28), transparent 70%),
+    radial-gradient(700px 300px at 50% 110%, rgba(64, 120, 170, 0.22), transparent 70%),
+    radial-gradient(420px 260px at 8% 30%, rgba(232, 176, 74, 0.08), transparent 70%),
+    var(--bsd-grid),
+    linear-gradient(180deg, #0a1120, var(--bsd-night) 55%, #060a12);
+}
+[data-skin="bsd"] .wd-title,
+[data-skin="bsd"] .wd-modal-title {
+  font-family: var(--font-zen-antique), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+[data-skin="bsd"] .wd-title {
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  line-height: 1.25;
+  padding-bottom: 0.15em;
+  color: var(--bsd-paper);
+  text-shadow: 0 2px 0 #000, 0 0 22px rgba(232, 176, 74, 0.35), 3px 3px 0 rgba(154, 107, 58, 0.7);
+}
+[data-skin="bsd"] .wd-modal-title {
+  color: var(--bsd-paper);
+  text-shadow: 2px 2px 0 rgba(154, 107, 58, 0.7);
+}
+/* Panneaux : feuille de manuscrit posée sur le bureau de l'Agence, coin d'encre ambré */
+[data-skin="bsd"] .wd-panel {
+  border: 1px solid rgba(232, 176, 74, 0.35);
+  border-top: 3px solid var(--bsd-amber);
+  border-radius: 2px;
+  background:
+    linear-gradient(90deg, transparent calc(100% - 26px), rgba(232, 176, 74, 0.1) calc(100% - 26px)),
+    var(--bsd-grid),
+    linear-gradient(180deg, rgba(22, 35, 58, 0.97), rgba(11, 18, 31, 0.97));
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5), 0 10px 26px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+/* Cases : case de manuscrit (carré à filet intérieur) */
+[data-skin="bsd"] .wd-cell {
+  border-radius: 0;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.12), inset 0 0 0 3px rgba(0, 0, 0, 0.25);
+}
+[data-skin="bsd"] .wd-th {
+  font-family: var(--font-zen-antique), var(--font-display);
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: var(--bsd-amber);
+  border-bottom: 1px solid rgba(232, 176, 74, 0.45);
+}
+/* Avatars : cadre bandé comme les bras de Dazai */
+[data-skin="bsd"] .wd-av {
+  border: 3px solid transparent;
+  border-radius: 2px;
+  background: var(--bsd-bandage) border-box;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6), 2px 3px 0 rgba(232, 176, 74, 0.45);
+}
+[data-skin="bsd"] .wd-hint,
+[data-skin="bsd"] .wd-hint-reveal {
+  border-radius: 2px;
+  border-color: rgba(232, 176, 74, 0.35);
+  background-image: var(--bsd-grid);
+}
+/* Recherche : ligne d'écriture à la plume, soulignée d'ambre */
+[data-skin="bsd"] .wd-srch {
+  border: 1px solid rgba(232, 176, 74, 0.3);
+  border-bottom: 2px solid var(--bsd-amber);
+  border-radius: 2px;
+  background: var(--bsd-grid), linear-gradient(180deg, #182640, #0d1626);
+}
+[data-skin="bsd"] .wd-srch input {
+  font-family: var(--font-zen-antique), var(--font-display);
+  letter-spacing: 0.02em;
+}
+[data-skin="bsd"] .wd-srch:focus-within {
+  border-color: rgba(232, 176, 74, 0.6);
+  box-shadow: 0 0 0 1px rgba(232, 176, 74, 0.35), 0 8px 22px -8px rgba(232, 176, 74, 0.55);
+}
+[data-skin="bsd"] .wd-srch input::placeholder {
+  color: #8f9bb0;
+  font-style: italic;
+}
+/* Sceau « 虎 » (tigre) au tampon ambré */
+[data-skin="bsd"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background: var(--bsd-tiger), linear-gradient(135deg, #f2c66d, #c98a2a);
+  color: #10151f;
+  font-family: var(--font-zen-antique), serif;
+  font-size: 1.2rem;
+  line-height: 1;
+  transform: rotate(-4deg);
+  box-shadow: inset 0 0 0 2px rgba(16, 21, 31, 0.6), 0 0 14px rgba(232, 176, 74, 0.35);
+}
+[data-skin="bsd"] .wd-sug-box {
+  border: 1px solid rgba(232, 176, 74, 0.35);
+  border-radius: 2px;
+  background: var(--bsd-grid), #0f1829;
+}
+[data-skin="bsd"] .wd-opt[aria-selected="true"] {
+  background: rgba(232, 176, 74, 0.16);
+}
+[data-skin="bsd"] .wd-modal {
+  border: 1px solid rgba(232, 176, 74, 0.4);
+  border-top: 4px solid var(--bsd-amber);
+  border-radius: 2px;
+  background:
+    radial-gradient(260px 180px at 90% 0%, rgba(232, 176, 74, 0.2), transparent 70%),
+    var(--bsd-grid),
+    linear-gradient(180deg, #182640, #0a1120);
+}
+[data-skin="bsd"] .wd-modal-icon {
+  border: 1px solid var(--bsd-amber);
+  border-radius: 3px;
+  background: #10151f;
+  color: var(--bsd-amber);
+}
+[data-skin="bsd"] .wd-reveal {
+  border: 4px solid transparent;
+  border-radius: 2px;
+  background: var(--bsd-bandage) border-box;
+  box-shadow: 0 0 0 1px #000, 5px 5px 0 var(--bsd-amber), 0 0 30px rgba(232, 176, 74, 0.35);
+}
+[data-skin="bsd"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-zen-antique), var(--font-display);
+  letter-spacing: 0.03em;
+}
+/* Boutons : pelage du tigre blanc ambré */
+[data-skin="bsd"] .wd-btn {
+  border: 1px solid rgba(232, 176, 74, 0.6);
+  border-radius: 2px;
+  background: var(--bsd-navy);
+  color: var(--bsd-paper);
+  font-family: var(--font-zen-antique), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  box-shadow: 2px 2px 0 rgba(154, 107, 58, 0.8);
+}
+[data-skin="bsd"] .wd-btn:hover {
+  background: #1f3150;
+  box-shadow: 3px 3px 0 var(--bsd-amber);
+}
+[data-skin="bsd"] .wd-btn-primary {
+  border-color: #c98a2a;
+  background: var(--bsd-tiger), linear-gradient(180deg, #f2c66d, #d99a36);
+  color: #10151f;
+}
+[data-skin="bsd"] .wd-btn-primary:hover {
+  background: var(--bsd-tiger), linear-gradient(180deg, #ffd88a, #e8b04a);
+}
+[data-skin="bsd"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--bsd-amber);
+  box-shadow: none;
+}

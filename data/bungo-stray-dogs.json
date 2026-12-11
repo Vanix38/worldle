@@ -1,0 +1,2149 @@
+{
+ "id": "bungo-stray-dogs",
+ "name": "Bungo Stray Dogs",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme, Femme ou Inconnu (Q)."
+  },
+  "affiliation": {
+   "header": "Affiliation",
+   "fonction": "Multivalue",
+   "description": "Agence des détectives armés, Mafia portuaire, Lézard noir, La Guilde, Rats de la Maison des morts, Décadence de l'Ange, Hunting Dogs, Département des capacités spéciales, Mimic, Moutons, Police… « Aucune » sinon. Orange si une affiliation est commune. Sans spoiler : certaines affiliations changent avec ta progression."
+  },
+  "ability": {
+   "header": "Don",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Oui si le perso possède un don (capacité surnaturelle). Ranpo et Lovecraft : Non. Elise : Incarnation d'un don."
+  },
+  "country": {
+   "header": "Pays",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Pays d'origine du perso (celui de l'écrivain dont il porte le nom) : Japon, États-Unis, Russie, France, Royaume-Uni, Canada, Irlande, Ukraine… « Inconnu » sinon."
+  },
+  "inspiration": {
+   "header": "Inspiré de",
+   "fonction": "Classique",
+   "columnWidth": "medium",
+   "description": "Écrivain réel (Dazai, Poe…), personnalité réelle non écrivain (Fukuzawa…), personnage de fiction (Naomi, Elise…) ou Aucune."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode où le perso apparaît, même brièvement (flèche avant/après). L'OVA et le film Dead Apple se placent entre les saisons 2 et 3.",
+   "nonChronologicalGroups": [
+    "OVA et film"
+   ],
+   "order": {
+    "Saison 1": [
+     "Saison 1, ép. 1",
+     "Saison 1, ép. 2",
+     "Saison 1, ép. 3",
+     "Saison 1, ép. 4",
+     "Saison 1, ép. 5",
+     "Saison 1, ép. 6",
+     "Saison 1, ép. 7",
+     "Saison 1, ép. 8",
+     "Saison 1, ép. 9",
+     "Saison 1, ép. 10",
+     "Saison 1, ép. 11",
+     "Saison 1, ép. 12"
+    ],
+    "Saison 2": [
+     "Saison 2, ép. 1",
+     "Saison 2, ép. 2",
+     "Saison 2, ép. 3",
+     "Saison 2, ép. 4",
+     "Saison 2, ép. 5",
+     "Saison 2, ép. 6",
+     "Saison 2, ép. 7",
+     "Saison 2, ép. 8",
+     "Saison 2, ép. 9",
+     "Saison 2, ép. 10",
+     "Saison 2, ép. 11",
+     "Saison 2, ép. 12"
+    ],
+    "OVA et film": [
+     "OVA : Hitori Ayumu",
+     "Film : Dead Apple"
+    ],
+    "Saison 3": [
+     "Saison 3, ép. 1",
+     "Saison 3, ép. 2",
+     "Saison 3, ép. 3",
+     "Saison 3, ép. 4",
+     "Saison 3, ép. 5",
+     "Saison 3, ép. 6",
+     "Saison 3, ép. 7",
+     "Saison 3, ép. 8",
+     "Saison 3, ép. 9",
+     "Saison 3, ép. 10",
+     "Saison 3, ép. 11",
+     "Saison 3, ép. 12"
+    ],
+    "Saison 4": [
+     "Saison 4, ép. 1",
+     "Saison 4, ép. 2",
+     "Saison 4, ép. 3",
+     "Saison 4, ép. 4",
+     "Saison 4, ép. 5",
+     "Saison 4, ép. 6",
+     "Saison 4, ép. 7",
+     "Saison 4, ép. 8",
+     "Saison 4, ép. 9",
+     "Saison 4, ép. 10",
+     "Saison 4, ép. 11",
+     "Saison 4, ép. 12",
+     "Saison 4, ép. 13"
+    ],
+    "Saison 5": [
+     "Saison 5, ép. 1",
+     "Saison 5, ép. 2",
+     "Saison 5, ép. 3",
+     "Saison 5, ép. 4",
+     "Saison 5, ép. 5",
+     "Saison 5, ép. 6",
+     "Saison 5, ép. 7",
+     "Saison 5, ép. 8",
+     "Saison 5, ép. 9",
+     "Saison 5, ép. 10",
+     "Saison 5, ép. 11"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant, Mort ou Vampire. Sans spoiler : une mort ou une morsure n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Rôle",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "abilityName": {
+   "header": "Nom du don",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Don",
+    "icon": "FaFeatherAlt",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Arc de la Mafia portuaire",
+    "Arc de l'Apôtre azur",
+    "Arc de la Guilde",
+    "Arc de l'Âge sombre",
+    "OVA Hitori Ayumu",
+    "Film Dead Apple",
+    "Arc des quinze ans",
+    "Arc de l'après-Guilde",
+    "Arc du Cannibalisme",
+    "Arc des origines de l'Agence",
+    "Arc du Crime parfait",
+    "Arc des Hunting Dogs",
+    "Arc du Casino céleste",
+    "Arc de la révélation de Kamui",
+    "Arc de l'invasion des vampires"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "affiliation": 1,
+  "ability": 1,
+  "country": 1,
+  "inspiration": 1,
+  "firstAppearance": 1,
+  "status": 1,
+  "role": 1,
+  "abilityName": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.955
+ },
+ "characters": [
+  {
+   "id": "ace",
+   "name": "Ace",
+   "aliases": [
+    "As",
+    "Ēsu"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Inconnu",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 4",
+   "status": "Mort",
+   "role": "Cadre de la Mafia qui joue aux jeux de hasard",
+   "abilityName": "La Folie du Roi des joyaux : transforme la vie des gens en joyaux",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "agatha-christie",
+   "name": "Agatha Christie",
+   "aliases": [
+    "Dame Agatha Christie",
+    "Agatha"
+   ],
+   "gender": "Femme",
+   "affiliation": "Ordre de la Tour de l'Horloge",
+   "ability": "Oui",
+   "country": "Royaume-Uni",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Film : Dead Apple",
+   "status": "Vivant",
+   "role": "Chef de l'Ordre de la Tour de l'Horloge",
+   "abilityName": "Ils étaient dix",
+   "arc": "Film Dead Apple",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "akiko-yosano",
+   "name": "Akiko Yosano",
+   "aliases": [
+    "Yosano Akiko",
+    "Yosano",
+    "Ange de la mort"
+   ],
+   "gender": "Femme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 1",
+   "status": "Vivant",
+   "role": "Médecin de l'Agence, ancienne infirmière militaire",
+   "abilityName": "Tu ne mourras point : guérit toute blessure d'un patient à l'article de la mort",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "alexander-pushkin",
+   "name": "Alexander Pushkin",
+   "aliases": [
+    "Alexandre Pouchkine",
+    "Pouchkine",
+    "Pushkin"
+   ],
+   "gender": "Homme",
+   "affiliation": "Rats de la Maison des morts",
+   "ability": "Oui",
+   "country": "Russie",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 3, ép. 11",
+   "status": "Vivant",
+   "role": "Membre peureux des Rats qui répand un virus",
+   "abilityName": "Le Festin pendant la peste : un virus mortel à distance",
+   "arc": "Arc du Cannibalisme",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ancien-boss-port-mafia",
+   "name": "Ancien boss de la Mafia portuaire",
+   "aliases": [
+    "Ancien boss",
+    "Boss précédent"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 9",
+   "status": "Mort",
+   "role": "Vieux boss tyrannique tué par Mori",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "andre-gide",
+   "name": "André Gide",
+   "aliases": [
+    "Gide",
+    "Andre Gide"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mimic",
+   "ability": "Oui",
+   "country": "France",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 3",
+   "status": "Vivant",
+   "role": "Chef du groupe de soldats déchus Mimic",
+   "abilityName": "La Porte étroite : voit quelques secondes dans le futur",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "ango-sakaguchi",
+   "name": "Ango Sakaguchi",
+   "aliases": [
+    "Sakaguchi Ango",
+    "Ango"
+   ],
+   "gender": "Homme",
+   "affiliation": "Département des capacités spéciales",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 1",
+   "status": "Vivant",
+   "role": "Agent du gouvernement à lunettes, ancien espion dans la Mafia",
+   "abilityName": "Discours sur la décadence : lit les souvenirs des objets",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "arthur-rimbaud",
+   "name": "Arthur Rimbaud",
+   "aliases": [
+    "Rimbaud",
+    "Randou"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "France",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 3, ép. 1",
+   "status": "Vivant",
+   "role": "Ancien espion français devenu cadre de la Mafia, toujours frileux",
+   "abilityName": "Illuminations : ouvre un espace dimensionnel",
+   "arc": "Arc des quinze ans",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 3, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "atsushi-nakajima",
+   "name": "Atsushi Nakajima",
+   "aliases": [
+    "Nakajima Atsushi",
+    "Atsushi",
+    "Homme-tigre",
+    "Jinko"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 1",
+   "status": "Vivant",
+   "role": "Orphelin recruté par l'Agence, il se transforme en tigre blanc",
+   "abilityName": "La Bête sous la lune : se change en tigre blanc qui régénère ses blessures",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "aya-koda",
+   "name": "Aya Koda",
+   "aliases": [
+    "Aya Kōda",
+    "Kōda Aya",
+    "Aya"
+   ],
+   "gender": "Femme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "OVA : Hitori Ayumu",
+   "status": "Vivant",
+   "role": "Fillette au caractère bien trempé que l'Agence protège",
+   "abilityName": "Aucun",
+   "arc": "OVA Hitori Ayumu",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "bram-stoker",
+   "name": "Bram Stoker",
+   "aliases": [
+    "Bram",
+    "Stoker"
+   ],
+   "gender": "Homme",
+   "affiliation": "Décadence de l'Ange",
+   "ability": "Oui",
+   "country": "Irlande",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 5, ép. 2",
+   "status": "Vivant",
+   "role": "Vampire de la Décadence de l'Ange, réduit à une tête au début",
+   "abilityName": "Dracula : transforme ceux qu'il mord en vampires",
+   "arc": "Arc de la révélation de Kamui",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "buichiro-shirase",
+   "name": "Buichiro Shirase",
+   "aliases": [
+    "Buichirō Shirase",
+    "Shirase"
+   ],
+   "gender": "Homme",
+   "affiliation": "Moutons",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 2",
+   "status": "Vivant",
+   "role": "Chef des Moutons, ami d'enfance de Chuya",
+   "abilityName": "Aucun",
+   "arc": "Arc des quinze ans",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "chuya-nakahara",
+   "name": "Chuya Nakahara",
+   "aliases": [
+    "Chūya Nakahara",
+    "Nakahara Chūya",
+    "Chuya",
+    "Double Noir"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 9",
+   "status": "Vivant",
+   "role": "Cadre de la Mafia portuaire au chapeau, ancien partenaire de Dazai",
+   "abilityName": "Sur ce chagrin souillé : manipule la gravité",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 7"
+    },
+    {
+     "value": "Vivant",
+     "from": "Saison 5, ép. 11"
+    }
+   ]
+  },
+  {
+   "id": "directeur-orphelinat",
+   "name": "Directeur de l'orphelinat",
+   "aliases": [
+    "Directeur",
+    "Directeur de l'orphelinat d'Atsushi"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 10",
+   "status": "Vivant",
+   "role": "Directeur sévère de l'orphelinat où Atsushi a grandi",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 3, ép. 6"
+    }
+   ]
+  },
+  {
+   "id": "doppo-kunikida",
+   "name": "Doppo Kunikida",
+   "aliases": [
+    "Kunikida Doppo",
+    "Kunikida"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 1",
+   "status": "Vivant",
+   "role": "Détective à lunettes qui vit selon son carnet d'« Idéaux »",
+   "abilityName": "Le Poète sans pareil : matérialise ce qu'il écrit dans son carnet",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "edgar-allan-poe",
+   "name": "Edgar Allan Poe",
+   "aliases": [
+    "Poe",
+    "Edgar Poe"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 10",
+   "status": "Vivant",
+   "role": "Romancier de la Guilde, rival auto-proclamé de Ranpo",
+   "abilityName": "Le Chat noir de la rue Morgue : enferme ses lecteurs dans un roman",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "egawa",
+   "name": "Egawa",
+   "aliases": [
+    "Madame Egawa"
+   ],
+   "gender": "Femme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 4, ép. 1",
+   "status": "Vivant",
+   "role": "Gérante du théâtre de la première enquête de Ranpo",
+   "abilityName": "Aucun",
+   "arc": "Arc des origines de l'Agence",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "elise",
+   "name": "Elise",
+   "aliases": [
+    "Élise"
+   ],
+   "gender": "Femme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Incarnation d'un don",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 11",
+   "status": "Vivant",
+   "role": "Petite fille en robe rouge toujours aux côtés de Mori",
+   "abilityName": "Elle est le don de Mori (Vita Sexualis)",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "francis-fitzgerald",
+   "name": "Francis Scott Key Fitzgerald",
+   "aliases": [
+    "Fitzgerald",
+    "Francis Fitzgerald",
+    "Scott Fitzgerald"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 10",
+   "status": "Vivant",
+   "role": "Milliardaire à la tête de la Guilde",
+   "abilityName": "Le Magnifique Fitzgerald : l'argent dépensé décuple sa force",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "fyodor-dostoevsky",
+   "name": "Fyodor Dostoevsky",
+   "aliases": [
+    "Fiodor Dostoïevski",
+    "Dostoïevski",
+    "Fyodor",
+    "Démon Fiodor"
+   ],
+   "gender": "Homme",
+   "affiliation": "Rats de la Maison des morts",
+   "ability": "Oui",
+   "country": "Russie",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 12",
+   "status": "Vivant",
+   "role": "Chef des Rats de la Maison des morts, génie criminel",
+   "abilityName": "Crime et Châtiment : tue quiconque le touche",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Très facile",
+   "affiliationTimeline": [
+    {
+     "value": "Rats de la Maison des morts"
+    },
+    {
+     "value": [
+      "Rats de la Maison des morts",
+      "Décadence de l'Ange"
+     ],
+     "from": "Saison 5, ép. 2"
+    }
+   ],
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 5, ép. 11"
+    }
+   ]
+  },
+  {
+   "id": "gerant-cafe-uzumaki",
+   "name": "Gérant du café Uzumaki",
+   "aliases": [
+    "Patron du café Uzumaki",
+    "Le gérant"
+   ],
+   "gender": "Homme",
+   "affiliation": "Café Uzumaki",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 5",
+   "status": "Vivant",
+   "role": "Patron moustachu du café sous l'Agence",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "gin-akutagawa",
+   "name": "Gin Akutagawa",
+   "aliases": [
+    "Akutagawa Gin",
+    "Gin"
+   ],
+   "gender": "Femme",
+   "affiliation": [
+    "Mafia portuaire",
+    "Lézard noir"
+   ],
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 4",
+   "status": "Vivant",
+   "role": "Assassin masquée du Lézard noir, sœur d'Akutagawa",
+   "abilityName": "Aucun (lames et assassinat)",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "herman-melville",
+   "name": "Herman Melville",
+   "aliases": [
+    "Melville"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Vieux membre de la Guilde qui commande la baleine volante",
+   "abilityName": "Moby Dick : une baleine blanche géante qui vole",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "lovecraft",
+   "name": "Howard Phillips Lovecraft",
+   "aliases": [
+    "Lovecraft",
+    "H. P. Lovecraft"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Non",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Membre endormi de la Guilde aux tentacules",
+   "abilityName": "Grand Ancien : ce n'est pas un don, c'est sa vraie nature",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ichiyo-higuchi",
+   "name": "Ichiyo Higuchi",
+   "aliases": [
+    "Ichiyō Higuchi",
+    "Higuchi Ichiyō",
+    "Higuchi"
+   ],
+   "gender": "Femme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Inconnu",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 3",
+   "status": "Vivant",
+   "role": "Subordonnée dévouée d'Akutagawa, en tailleur et lunettes bleues",
+   "abilityName": "Inconnu (elle se bat au pistolet)",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "ivan-goncharov",
+   "name": "Ivan Goncharov",
+   "aliases": [
+    "Ivan Gontcharov",
+    "Goncharov"
+   ],
+   "gender": "Homme",
+   "affiliation": "Rats de la Maison des morts",
+   "ability": "Oui",
+   "country": "Russie",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 3, ép. 11",
+   "status": "Vivant",
+   "role": "Serviteur dévoué de Fyodor au crâne brûlé",
+   "abilityName": "Le Ravin : manipule la roche et la terre",
+   "arc": "Arc du Cannibalisme",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "james-l",
+   "name": "James L.",
+   "aliases": [
+    "James"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Non",
+   "country": "États-Unis",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 1, ép. 12",
+   "status": "Mort",
+   "role": "Secrétaire de la Guilde envoyé à Yokohama",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "john-steinbeck",
+   "name": "John Steinbeck",
+   "aliases": [
+    "Steinbeck"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Fils de fermier de la Guilde",
+   "abilityName": "Les Raisins de la colère : greffe des vignes sur son corps et celui des autres",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "jun-mitamura",
+   "name": "Jun Mitamura",
+   "aliases": [
+    "Mitamura"
+   ],
+   "gender": "Homme",
+   "affiliation": [
+    "Police",
+    "V"
+   ],
+   "ability": "Inconnu",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 4, ép. 2",
+   "status": "Vivant",
+   "role": "Policier qui enlève le jeune Ranpo pour l'organisation V",
+   "abilityName": "Aucun",
+   "arc": "Arc des origines de l'Agence",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 4, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "junichiro-tanizaki",
+   "name": "Junichiro Tanizaki",
+   "aliases": [
+    "Jun'ichirō Tanizaki",
+    "Tanizaki Jun'ichirō",
+    "Tanizaki"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 2",
+   "status": "Vivant",
+   "role": "Détective roux, prêt à tout pour sa sœur",
+   "abilityName": "Neige légère : crée des illusions qui cachent ou déguisent",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "karl",
+   "name": "Karl",
+   "aliases": [
+    "Raton laveur de Poe"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Non",
+   "country": "États-Unis",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 10",
+   "status": "Vivant",
+   "role": "Raton laveur de compagnie d'Edgar Allan Poe",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "karma",
+   "name": "Karma",
+   "aliases": [
+    "Kaaruma"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 4",
+   "status": "Mort",
+   "role": "Jeune subordonné d'Ace qui admire Dazai",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "katai-tayama",
+   "name": "Katai Tayama",
+   "aliases": [
+    "Tayama Katai",
+    "Katai"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 3, ép. 5",
+   "status": "Vivant",
+   "role": "Hacker reclus qui ne quitte jamais son futon",
+   "abilityName": "Futon : pirate tout appareil électronique",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "katsumi",
+   "name": "Katsumi",
+   "aliases": [],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 2",
+   "status": "Vivant",
+   "role": "Un des orphelins recueillis par Oda",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "kenji-miyazawa",
+   "name": "Kenji Miyazawa",
+   "aliases": [
+    "Miyazawa Kenji",
+    "Kenji"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 1",
+   "status": "Vivant",
+   "role": "Jeune détective de la campagne, toujours souriant",
+   "abilityName": "Ne pas plier sous la pluie : force surhumaine quand il a faim",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kirako-haruno",
+   "name": "Kirako Haruno",
+   "aliases": [
+    "Haruno Kirako",
+    "Haruno"
+   ],
+   "gender": "Femme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 2",
+   "status": "Vivant",
+   "role": "Secrétaire de l'Agence",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kosuke",
+   "name": "Kosuke",
+   "aliases": [
+    "Kōsuke"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 2",
+   "status": "Vivant",
+   "role": "Un des orphelins recueillis par Oda",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "koyo-ozaki",
+   "name": "Koyo Ozaki",
+   "aliases": [
+    "Kōyō Ozaki",
+    "Ozaki Kōyō",
+    "Kōyō",
+    "Ane-san"
+   ],
+   "gender": "Femme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Cadre de la Mafia en kimono, mentor de Kyoka",
+   "abilityName": "Le Démon doré : un démon doré armé d'un sabre",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "kyoka-izumi",
+   "name": "Kyoka Izumi",
+   "aliases": [
+    "Kyōka Izumi",
+    "Izumi Kyōka",
+    "Kyoka"
+   ],
+   "gender": "Femme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 4",
+   "status": "Vivant",
+   "role": "Jeune assassin de la Mafia qui rejoint l'Agence",
+   "abilityName": "Neige démoniaque : un démon armé d'un sabre qui obéit au téléphone",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile",
+   "affiliationTimeline": [
+    {
+     "value": "Mafia portuaire"
+    },
+    {
+     "value": "Agence des détectives armés",
+     "from": "Saison 2, ép. 6"
+    }
+   ]
+  },
+  {
+   "id": "kyusaku-yumeno",
+   "name": "Kyusaku Yumeno",
+   "aliases": [
+    "Kyūsaku Yumeno",
+    "Yumeno Kyūsaku",
+    "Q"
+   ],
+   "gender": "Inconnu",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 7",
+   "status": "Vivant",
+   "role": "Enfant au don si dangereux que la Mafia le garde enfermé",
+   "abilityName": "Dogra Magra : rend fou quiconque l'a blessé",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "louisa-may-alcott",
+   "name": "Louisa May Alcott",
+   "aliases": [
+    "Louisa",
+    "Alcott"
+   ],
+   "gender": "Femme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 7",
+   "status": "Vivant",
+   "role": "Stratège timide de la Guilde",
+   "abilityName": "Les Quatre Filles du docteur March : planifie tout en un instant",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "lucy-montgomery",
+   "name": "Lucy Maud Montgomery",
+   "aliases": [
+    "Lucy",
+    "Montgomery",
+    "Lucy Montgomery"
+   ],
+   "gender": "Femme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "Canada",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 12",
+   "status": "Vivant",
+   "role": "Orpheline de la Guilde devenue serveuse au café Uzumaki",
+   "abilityName": "Anne des abysses rouges : enferme les gens dans la chambre d'Anne",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Facile",
+   "affiliationTimeline": [
+    {
+     "value": "La Guilde"
+    },
+    {
+     "value": "Café Uzumaki",
+     "from": "Saison 3, ép. 5"
+    }
+   ]
+  },
+  {
+   "id": "maitre-carlyle",
+   "name": "Maître Carlyle",
+   "aliases": [
+    "Carlyle",
+    "Thomas Carlyle"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Royaume-Uni",
+   "inspiration": "Écrivain",
+   "firstAppearance": "OVA : Hitori Ayumu",
+   "status": "Vivant",
+   "role": "Vieil artisan étranger dans l'OVA Hitori Ayumu",
+   "abilityName": "Aucun",
+   "arc": "OVA Hitori Ayumu",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "margaret-mitchell",
+   "name": "Margaret Mitchell",
+   "aliases": [
+    "Mitchell"
+   ],
+   "gender": "Femme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Membre aristocrate de la Guilde",
+   "abilityName": "Autant en emporte le vent : manipule le vent",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "mark-twain",
+   "name": "Mark Twain",
+   "aliases": [
+    "Twain"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Tireur d'élite de la Guilde",
+   "abilityName": "Huck Finn et Tom Sawyer : deux doubles qui tirent pour lui",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "mere-de-kyoka",
+   "name": "Mère de Kyoka",
+   "aliases": [
+    "Mère de Kyōka Izumi"
+   ],
+   "gender": "Femme",
+   "affiliation": "Gouvernement",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 6",
+   "status": "Mort",
+   "role": "Assassin du gouvernement, mère de Kyoka",
+   "abilityName": "Neige démoniaque (transmise ensuite à Kyoka)",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "michizo-tachihara",
+   "name": "Michizo Tachihara",
+   "aliases": [
+    "Michizō Tachihara",
+    "Tachihara Michizō",
+    "Tachihara"
+   ],
+   "gender": "Homme",
+   "affiliation": [
+    "Mafia portuaire",
+    "Lézard noir"
+   ],
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 4",
+   "status": "Vivant",
+   "role": "Membre roux du Lézard noir, en réalité espion des Hunting Dogs",
+   "abilityName": "Souvenir du cœur de l'hiver : contrôle le métal",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Moyen",
+   "affiliationTimeline": [
+    {
+     "value": [
+      "Mafia portuaire",
+      "Lézard noir"
+     ]
+    },
+    {
+     "value": [
+      "Mafia portuaire",
+      "Hunting Dogs"
+     ],
+     "from": "Saison 4, ép. 10"
+    }
+   ],
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "minoura",
+   "name": "Minoura",
+   "aliases": [
+    "Commissaire Minoura"
+   ],
+   "gender": "Homme",
+   "affiliation": "Police",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 5",
+   "status": "Vivant",
+   "role": "Commissaire de police qui travaille avec Ranpo",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "motojiro-kajii",
+   "name": "Motojiro Kajii",
+   "aliases": [
+    "Motojirō Kajii",
+    "Kajii Motojirō",
+    "Kajii",
+    "Le bombardier au citron"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 8",
+   "status": "Vivant",
+   "role": "Savant fou de la Mafia qui adore les citrons",
+   "abilityName": "Citron : ses bombes-citrons ne lui font aucun mal",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "mushitaro-oguri",
+   "name": "Mushitaro Oguri",
+   "aliases": [
+    "Mushitarō Oguri",
+    "Oguri Mushitarō",
+    "Mushitarō",
+    "Effaceur de preuves"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 4",
+   "status": "Vivant",
+   "role": "Effaceur de preuves au service du crime",
+   "abilityName": "Le Crime parfait : fait disparaître toute preuve",
+   "arc": "Arc du Crime parfait",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "naomi-tanizaki",
+   "name": "Naomi Tanizaki",
+   "aliases": [
+    "Tanizaki Naomi",
+    "Naomi"
+   ],
+   "gender": "Femme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 2",
+   "status": "Vivant",
+   "role": "Étudiante et assistante de l'Agence, collée à son frère",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "nathaniel-hawthorne",
+   "name": "Nathaniel Hawthorne",
+   "aliases": [
+    "Hawthorne"
+   ],
+   "gender": "Homme",
+   "affiliation": "La Guilde",
+   "ability": "Oui",
+   "country": "États-Unis",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 5",
+   "status": "Vivant",
+   "role": "Pasteur de la Guilde, très pieux",
+   "abilityName": "La Lettre écarlate : son sang devient des lettres tranchantes",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "nikolai-gogol",
+   "name": "Nikolai Gogol",
+   "aliases": [
+    "Nikolaï Gogol",
+    "Gogol",
+    "Le Clown"
+   ],
+   "gender": "Homme",
+   "affiliation": "Décadence de l'Ange",
+   "ability": "Oui",
+   "country": "Ukraine",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 5",
+   "status": "Vivant",
+   "role": "Clown de la Décadence de l'Ange qui veut être libre",
+   "abilityName": "Le Manteau : relie deux points de l'espace par sa cape",
+   "arc": "Arc du Crime parfait",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "nobuko-sasaki",
+   "name": "Nobuko Sasaki",
+   "aliases": [
+    "Sasaki Nobuko",
+    "Sasaki",
+    "Messagère azur",
+    "Apôtre azur"
+   ],
+   "gender": "Femme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnalité réelle",
+   "firstAppearance": "Saison 1, ép. 6",
+   "status": "Vivant",
+   "role": "Chercheuse universitaire, la terroriste « Apôtre azur »",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Apôtre azur",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 1, ép. 7"
+    }
+   ]
+  },
+  {
+   "id": "ochi-fukuchi",
+   "name": "Ochi Fukuchi",
+   "aliases": [
+    "Ōchi Fukuchi",
+    "Fukuchi Ōchi",
+    "Fukuchi",
+    "Kamui"
+   ],
+   "gender": "Homme",
+   "affiliation": "Hunting Dogs",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 3",
+   "status": "Vivant",
+   "role": "Capitaine des Hunting Dogs et ami d'enfance de Fukuzawa",
+   "abilityName": "Le Lion du miroir : multiplie la puissance des armes qu'il tient",
+   "arc": "Arc des origines de l'Agence",
+   "difficulty": "Facile",
+   "affiliationTimeline": [
+    {
+     "value": "Hunting Dogs"
+    },
+    {
+     "value": [
+      "Hunting Dogs",
+      "Décadence de l'Ange"
+     ],
+     "from": "Saison 5, ép. 2"
+    }
+   ],
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 5, ép. 11"
+    }
+   ]
+  },
+  {
+   "id": "ogai-mori",
+   "name": "Ogai Mori",
+   "aliases": [
+    "Ōgai Mori",
+    "Mori Ōgai",
+    "Mori",
+    "Boss"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 11",
+   "status": "Vivant",
+   "role": "Boss de la Mafia portuaire, ancien médecin militaire",
+   "abilityName": "Vita Sexualis : fait apparaître Elise",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "osamu-dazai",
+   "name": "Osamu Dazai",
+   "aliases": [
+    "Dazai Osamu",
+    "Dazai"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 1",
+   "status": "Vivant",
+   "role": "Détective obsédé par le suicide, ancien cadre de la Mafia portuaire",
+   "abilityName": "La Déchéance d'un homme : annule tout don qu'il touche",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "pere-de-kyoka",
+   "name": "Père de Kyoka",
+   "aliases": [
+    "Père de Kyōka Izumi"
+   ],
+   "gender": "Homme",
+   "affiliation": "Gouvernement",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 6",
+   "status": "Mort",
+   "role": "Ancien espion du gouvernement, père de Kyoka",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "ranpo-edogawa",
+   "name": "Ranpo Edogawa",
+   "aliases": [
+    "Edogawa Ranpo",
+    "Ranpo",
+    "Le plus grand détective"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 1",
+   "status": "Vivant",
+   "role": "Génie de la déduction, pilier de l'Agence, gourmand de bonbons",
+   "abilityName": "Super Déduction : ce n'est pas un don, il croit en avoir un",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "roi-azur",
+   "name": "Roi azur",
+   "aliases": [
+    "Azure King",
+    "Le Roi bleu"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 1, ép. 7",
+   "status": "Mort",
+   "role": "Ancien fonctionnaire devenu terroriste, aimé de Nobuko Sasaki",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Apôtre azur",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "rokuzo-taguchi",
+   "name": "Rokuzo Taguchi",
+   "aliases": [
+    "Rokuzō Taguchi",
+    "Taguchi Rokuzō",
+    "Rokuzō"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 6",
+   "status": "Vivant",
+   "role": "Jeune informateur qui venge son père",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Apôtre azur",
+   "difficulty": "Difficile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 1, ép. 7"
+    }
+   ]
+  },
+  {
+   "id": "ryunosuke-akutagawa",
+   "name": "Ryunosuke Akutagawa",
+   "aliases": [
+    "Ryūnosuke Akutagawa",
+    "Akutagawa Ryūnosuke",
+    "Akutagawa",
+    "Chien enragé de la Mafia"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 2",
+   "status": "Vivant",
+   "role": "Tueur de la Mafia portuaire, ancien disciple de Dazai",
+   "abilityName": "Rashōmon : son manteau devient une bête noire qui dévore tout",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "ryuro-hirotsu",
+   "name": "Ryuro Hirotsu",
+   "aliases": [
+    "Ryūrō Hirotsu",
+    "Hirotsu Ryūrō",
+    "Hirotsu"
+   ],
+   "gender": "Homme",
+   "affiliation": [
+    "Mafia portuaire",
+    "Lézard noir"
+   ],
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 1, ép. 4",
+   "status": "Vivant",
+   "role": "Vieux gentleman qui commande le Lézard noir",
+   "abilityName": "Camélia tombant : repousse violemment ce qu'il touche",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "saigiku-jono",
+   "name": "Saigiku Jono",
+   "aliases": [
+    "Saigiku Jōno",
+    "Jōno Saigiku",
+    "Jōno"
+   ],
+   "gender": "Homme",
+   "affiliation": "Hunting Dogs",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 6",
+   "status": "Vivant",
+   "role": "Membre aveugle et sadique des Hunting Dogs",
+   "abilityName": "Larmes inestimables : se fond dans l'ombre, sens surhumains",
+   "arc": "Arc des Hunting Dogs",
+   "difficulty": "Moyen",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Vampire",
+     "from": "Saison 5, ép. 5"
+    }
+   ]
+  },
+  {
+   "id": "sakunosuke-oda",
+   "name": "Sakunosuke Oda",
+   "aliases": [
+    "Oda Sakunosuke",
+    "Odasaku",
+    "Oda"
+   ],
+   "gender": "Homme",
+   "affiliation": "Mafia portuaire",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 1",
+   "status": "Vivant",
+   "role": "Mafieux qui refuse de tuer, meilleur ami de Dazai",
+   "abilityName": "Sans faille : voit quelques secondes dans le futur",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 4"
+    }
+   ]
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura",
+   "aliases": [],
+   "gender": "Femme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 2",
+   "status": "Vivant",
+   "role": "La seule fille parmi les orphelins d'Oda",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "santoka-taneda",
+   "name": "Santoka Taneda",
+   "aliases": [
+    "Santōka Taneda",
+    "Taneda Santōka",
+    "Taneda"
+   ],
+   "gender": "Homme",
+   "affiliation": "Département des capacités spéciales",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 2, ép. 4",
+   "status": "Vivant",
+   "role": "Directeur du Département des capacités spéciales",
+   "abilityName": "Grêle dans le bol à aumône",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "secretaire-sk",
+   "name": "Secrétaire de S&K",
+   "aliases": [
+    "Secrétaire de la société S&K"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 4, ép. 1",
+   "status": "Mort",
+   "role": "Secrétaire d'entreprise tué devant le jeune Ranpo",
+   "abilityName": "Aucun",
+   "arc": "Arc des origines de l'Agence",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "shinji",
+   "name": "Shinji",
+   "aliases": [],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 2",
+   "status": "Vivant",
+   "role": "Un des orphelins recueillis par Oda",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "shosaku-katsura",
+   "name": "Shosaku Katsura",
+   "aliases": [
+    "Shōsaku Katsura",
+    "Katsura"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "OVA : Hitori Ayumu",
+   "status": "Vivant",
+   "role": "Jeune homme qui veut épouser la fille d'un artisan",
+   "abilityName": "Aucun",
+   "arc": "OVA Hitori Ayumu",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "shunzen-tachihara",
+   "name": "Shunzen Tachihara",
+   "aliases": [
+    "Tachihara Shunzen",
+    "Le soldat"
+   ],
+   "gender": "Homme",
+   "affiliation": "Armée",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 4, ép. 9",
+   "status": "Mort",
+   "role": "Soldat de la Grande Guerre soigné par Yosano, frère de Michizo",
+   "abilityName": "Souvenir du cœur de l'hiver (contrôle du métal)",
+   "arc": "Arc des Hunting Dogs",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "sigma",
+   "name": "Sigma",
+   "aliases": [
+    "Shiguma",
+    "Le directeur"
+   ],
+   "gender": "Homme",
+   "affiliation": [
+    "Décadence de l'Ange",
+    "Casino céleste"
+   ],
+   "ability": "Oui",
+   "country": "Inconnu",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 4, ép. 12",
+   "status": "Vivant",
+   "role": "Directeur du Casino céleste",
+   "abilityName": "Échange d'informations (sans nom) : donne et reçoit une information en touchant quelqu'un",
+   "arc": "Arc du Casino céleste",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "soseki-natsume",
+   "name": "Soseki Natsume",
+   "aliases": [
+    "Sōseki Natsume",
+    "Natsume Sōseki",
+    "Natsume",
+    "Maître Natsume"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 3, ép. 11",
+   "status": "Vivant",
+   "role": "Légendaire mentor de Fukuzawa et Mori",
+   "abilityName": "Je suis un chat : se change en chat tigré",
+   "arc": "Arc du Cannibalisme",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "sugimoto",
+   "name": "Sugimoto",
+   "aliases": [
+    "Agent Sugimoto",
+    "Shoichi Sugimoto"
+   ],
+   "gender": "Homme",
+   "affiliation": "Police",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 5",
+   "status": "Vivant",
+   "role": "Jeune policier qui a tué sa collègue",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "tj-eckleburg",
+   "name": "T. J. Eckleburg",
+   "aliases": [
+    "Eckleburg",
+    "TJ Eckleburg"
+   ],
+   "gender": "Homme",
+   "affiliation": "Manhasset Security",
+   "ability": "Non",
+   "country": "États-Unis",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 3, ép. 7",
+   "status": "Vivant",
+   "role": "Ingénieur génial d'une entreprise de sécurité",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "takuichi-aoki",
+   "name": "Takuichi Aoki",
+   "aliases": [
+    "Aoki Takuichi",
+    "Aoki"
+   ],
+   "gender": "Homme",
+   "affiliation": "Département des capacités spéciales",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 2, ép. 7",
+   "status": "Vivant",
+   "role": "Agent du Département des capacités spéciales",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "tatsuhiko-shibusawa",
+   "name": "Tatsuhiko Shibusawa",
+   "aliases": [
+    "Shibusawa Tatsuhiko",
+    "Shibusawa",
+    "Le collectionneur"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Film : Dead Apple",
+   "status": "Mort",
+   "role": "Collectionneur de dons, méchant de Dead Apple",
+   "abilityName": "Draconia : brouillard qui sépare les gens de leur don",
+   "arc": "Film Dead Apple",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "teruko-okura",
+   "name": "Teruko Okura",
+   "aliases": [
+    "Teruko Ōkura",
+    "Ōkura Teruko",
+    "Teruko"
+   ],
+   "gender": "Femme",
+   "affiliation": "Hunting Dogs",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 7",
+   "status": "Vivant",
+   "role": "Vice-capitaine des Hunting Dogs à l'apparence d'enfant",
+   "abilityName": "Le Souffle de l'âme : rajeunit ou vieillit ce qu'elle touche",
+   "arc": "Arc des Hunting Dogs",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "tetcho-suehiro",
+   "name": "Tetcho Suehiro",
+   "aliases": [
+    "Tetchō Suehiro",
+    "Suehiro Tetchō",
+    "Tetchō"
+   ],
+   "gender": "Homme",
+   "affiliation": "Hunting Dogs",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 7",
+   "status": "Vivant",
+   "role": "Sabreur des Hunting Dogs, très distrait",
+   "abilityName": "Fleurs de prunier sous la neige : son sabre traverse tout",
+   "arc": "Arc des Hunting Dogs",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "tokio-murakami",
+   "name": "Tokio Murakami",
+   "aliases": [
+    "Murakami"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 4, ép. 1",
+   "status": "Vivant",
+   "role": "Acteur de théâtre dans la première enquête de Ranpo",
+   "abilityName": "Aucun",
+   "arc": "Arc des origines de l'Agence",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "tom-buchanan",
+   "name": "Tom Buchanan",
+   "aliases": [
+    "Buchanan"
+   ],
+   "gender": "Homme",
+   "affiliation": "Manhasset Security",
+   "ability": "Non",
+   "country": "États-Unis",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 3, ép. 7",
+   "status": "Vivant",
+   "role": "Président de Manhasset Security",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'après-Guilde",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "tonan",
+   "name": "Tonan",
+   "aliases": [
+    "Tonan-sensei"
+   ],
+   "gender": "Homme",
+   "affiliation": "Gouvernement",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 4, ép. 6",
+   "status": "Vivant",
+   "role": "Vice-ministre de la Justice qui veut faire tomber l'Agence",
+   "abilityName": "Aucun",
+   "arc": "Arc des Hunting Dogs",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "yachiyo-murakoso",
+   "name": "Yachiyo Murakoso",
+   "aliases": [
+    "Murakoso Yachiyo",
+    "Murakoso"
+   ],
+   "gender": "Femme",
+   "affiliation": "Département des capacités spéciales",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 2, ép. 7",
+   "status": "Vivant",
+   "role": "Agente du Département, assistante d'Ango",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Guilde",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "yamagiwa",
+   "name": "Yamagiwa",
+   "aliases": [
+    "Ryoko Yamagiwa"
+   ],
+   "gender": "Femme",
+   "affiliation": "Police",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Personnage de fiction",
+   "firstAppearance": "Saison 1, ép. 5",
+   "status": "Mort",
+   "role": "Policière retrouvée morte dans la rivière",
+   "abilityName": "Aucun",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "yokomizo",
+   "name": "Yokomizo",
+   "aliases": [
+    "Seishi Yokomizo"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Écrivain",
+   "firstAppearance": "Saison 4, ép. 4",
+   "status": "Mort",
+   "role": "Auteur de romans policiers ami de Mushitaro",
+   "abilityName": "Aucun",
+   "arc": "Arc du Crime parfait",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "yu",
+   "name": "Yu",
+   "aliases": [
+    "Yū"
+   ],
+   "gender": "Homme",
+   "affiliation": "Aucune",
+   "ability": "Non",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 2, ép. 2",
+   "status": "Vivant",
+   "role": "Le plus jeune des orphelins d'Oda",
+   "abilityName": "Aucun",
+   "arc": "Arc de l'Âge sombre",
+   "difficulty": "Impossible",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Saison 2, ép. 3"
+    }
+   ]
+  },
+  {
+   "id": "yuan",
+   "name": "Yuan",
+   "aliases": [],
+   "gender": "Femme",
+   "affiliation": "Moutons",
+   "ability": "Inconnu",
+   "country": "Japon",
+   "inspiration": "Aucune",
+   "firstAppearance": "Saison 3, ép. 2",
+   "status": "Vivant",
+   "role": "Membre des Moutons qui en veut à Chuya",
+   "abilityName": "Aucun connu",
+   "arc": "Arc des quinze ans",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "yukichi-fukuzawa",
+   "name": "Yukichi Fukuzawa",
+   "aliases": [
+    "Fukuzawa Yukichi",
+    "Fukuzawa",
+    "Le Loup argenté"
+   ],
+   "gender": "Homme",
+   "affiliation": "Agence des détectives armés",
+   "ability": "Oui",
+   "country": "Japon",
+   "inspiration": "Personnalité réelle",
+   "firstAppearance": "Saison 1, ép. 2",
+   "status": "Vivant",
+   "role": "Président et fondateur de l'Agence, maître sabreur",
+   "abilityName": "Tous les hommes sont égaux : régule les dons de ses subordonnés",
+   "arc": "Arc de la Mafia portuaire",
+   "difficulty": "Facile"
+  }
+ ]
+}

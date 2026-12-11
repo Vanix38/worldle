@@ -32,6 +32,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "vinland-saga": "anime",
   "hells-paradise": "anime",
   "assassination-classroom": "anime",
+  "bungo-stray-dogs": "anime",
   bleach: "anime",
   "dragon-ball": "anime",
   haikyu: "anime",

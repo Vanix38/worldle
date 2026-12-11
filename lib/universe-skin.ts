@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "oshi-no-ko": "onk",
@@ -72,6 +72,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "blue-exorcist": "bex",
   "re-zero": "rz",
   "the-promised-neverland": "tpn",
+  "bungo-stray-dogs": "bsd",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -136,6 +137,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   hp: { searchPlaceholder: "Qui a débarqué sur Shinsenkyō ?", enterLabel: "Trancher", deco: "🪷" },
   sao: { searchPlaceholder: "Joueur, PNJ ou Fluctlight ?", enterLabel: "Link start !", deco: "◆" },
   acl: { searchPlaceholder: "Qui est dans le viseur de la 3-E ?", enterLabel: "Tirer", deco: "🌙" },
+  bsd: { searchPlaceholder: "Quel écrivain croises-tu à Yokohama ?", enterLabel: "Don !", deco: "虎" },
   pk: { searchPlaceholder: "Quel est ce Pokémon ?", enterLabel: "Go !", deco: " " },
   pkd: { searchPlaceholder: "Quel dresseur te défie ?", enterLabel: "Combattre !", deco: "★" },
   tpn: { searchPlaceholder: "Orphelin, Maman ou démon ?", enterLabel: "Je promets", deco: "63194" },
