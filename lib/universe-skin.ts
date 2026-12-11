@@ -3,9 +3,10 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "sao" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "sao" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
+  "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
   cyberpunk: "cp",
@@ -43,6 +44,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   arcane: "ar",
   "the-boys": "tb",
   "stranger-things": "st",
+  "harry-potter": "hpt",
   bleach: "bl",
   "jujutsu-kaisen": "jjk",
   "demons-souls": "dso",
@@ -56,11 +58,19 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "solo-leveling": "sl",
   "genshin-impact": "gi",
   "death-note": "dn",
+  "dr-stone": "drs",
+  "spy-family": "sxf",
+  "vinland-saga": "vs",
+  "hells-paradise": "hp",
   hades: "hd",
   "the-walking-dead": "twd",
   pokemon: "pk",
   "pokemon-dresseurs": "pkd",
   "star-wars": "sw",
+  "tokyo-revengers": "trv",
+  "blue-exorcist": "bex",
+  "re-zero": "rz",
+  "the-promised-neverland": "tpn",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -102,6 +112,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   ar: { searchPlaceholder: "Piltover ou Zaun ?", enterLabel: "Entrée", deco: "✕" },
   tb: { searchPlaceholder: "Super ou simple humain ?", enterLabel: "Entrée", deco: "★" },
   st: { searchPlaceholder: "Qui se cache à Hawkins ?", enterLabel: "À vous", deco: "✦" },
+  hpt: { searchPlaceholder: "Quel sorcier cherches-tu ?", enterLabel: "Accio !", deco: "ϟ" },
   bl: { searchPlaceholder: "Shinigami, Hollow ou Quincy ?", enterLabel: "Bankai !", deco: "死神" },
   jjk: { searchPlaceholder: "Exorciste ou fléau ?", enterLabel: "Exorciser", deco: "呪" },
   ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
@@ -113,10 +124,19 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bb: { searchPlaceholder: "Qui hante Yharnam cette nuit ?", enterLabel: "Chasser", deco: "☽" },
   fs: { searchPlaceholder: "Quelle âme se cache derrière la brume ?", enterLabel: "Traverser", deco: "◈" },
   dgb: { searchPlaceholder: "Quel guerrier cherches-tu ?", enterLabel: "Kaméhaméha !", deco: "★" },
+  frn: { searchPlaceholder: "Qui croises-tu sur la route du Nord ?", enterLabel: "Zoltraak", deco: "✿" },
+  hq: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Smash !", deco: "🏐" },
+  sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" },
+  gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" },
+  dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" },
+  sxf: { searchPlaceholder: "Qui se cache derrière cette couverture ?", enterLabel: "Waku waku !", deco: "🥜" },
+  hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" },
+  twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
+  hp: { searchPlaceholder: "Qui a débarqué sur Shinsenkyō ?", enterLabel: "Trancher", deco: "🪷" },
   sao: { searchPlaceholder: "Joueur, PNJ ou Fluctlight ?", enterLabel: "Link start !", deco: "◆" },
-  frn: { searchPlaceholder: "Qui croises-tu sur la route du Nord ?", enterLabel: "Zoltraak", deco: "✿" }, hq: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Smash !", deco: "🏐" }, sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" }, gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" }, dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" }, hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" }, twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
   pk: { searchPlaceholder: "Quel est ce Pokémon ?", enterLabel: "Go !", deco: " " },
   pkd: { searchPlaceholder: "Quel dresseur te défie ?", enterLabel: "Combattre !", deco: "★" },
+  tpn: { searchPlaceholder: "Orphelin, Maman ou démon ?", enterLabel: "Je promets", deco: "63194" },
   sw: { searchPlaceholder: "Jedi, Sith ou contrebandier ?", enterLabel: "Que la Force…", deco: "✦" },
   sy: { searchPlaceholder: "Qui se cache sous le symbiote ?", enterLabel: "Entrée" },
   xf: { searchPlaceholder: "Quel mutant cherches-tu ?", enterLabel: "Entrée" },
@@ -125,6 +145,12 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   as: { searchPlaceholder: "Qui croise la route de Spider-Man ?", enterLabel: "Entrée" },
   sv: { searchPlaceholder: "Qui vient de quelle Terre ?", enterLabel: "Go !" },
   mi: { searchPlaceholder: "Quel personnage cherches-tu ?", enterLabel: "Entrée" },
+  trv: { searchPlaceholder: "Quel voyou de Shibuya cherches-tu ?", enterLabel: "Bagarre !", deco: "🏍" },
+  drs: { searchPlaceholder: "Qui vas-tu dépétrifier ?", enterLabel: "Dépétrifier", deco: "⚗" },
+  onk: { searchPlaceholder: "Qui est ton oshi ?", enterLabel: "Mon oshi !", deco: "★" },
+  bex: { searchPlaceholder: "Exorciste ou démon ?", enterLabel: "Exorciser", deco: "✝" },
+  rz: { searchPlaceholder: "Qui croises-tu avant ton prochain retour ?", enterLabel: "Recommencer de zéro", deco: "↺" },
+  vs: { searchPlaceholder: "Qui croises-tu sur la route du Vinland ?", enterLabel: "Skål !", deco: "ᚠ" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
