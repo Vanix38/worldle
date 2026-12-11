@@ -8593,6 +8593,192 @@ body {
   box-shadow: inset 0 0 0 1px rgba(209,26,31,0.16);
 }
 
+/* ---------- Tokyo Revengers : tokkôfuku noir brodé d'or, coutures pointillées, brassard blanc, phares de moto sur l'asphalte de Shibuya ---------- */
+[data-skin="trv"] {
+  --acc: #f2c14e;
+  --acc-ink: #0d0c0a;
+  --acc-soft: rgba(242, 193, 78, 0.13);
+  --acc-link: #ffd36e;
+  --trv-gold: #f2c14e;
+  --trv-gold-dim: rgba(242, 193, 78, 0.55);
+  --trv-black: #0d0c0a;
+  --trv-cloth: #17150f;
+  --trv-band: #f1ede4;
+  /* tissu du tokkôfuku : sergé fin en diagonale */
+  --trv-twill: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.022) 0 2px, transparent 2px 6px);
+  /* couture brodée : pointillés dorés */
+  --trv-stitch: repeating-linear-gradient(90deg, var(--trv-gold-dim) 0 7px, transparent 7px 12px);
+}
+[data-skin="trv"] .wd-skin-bg {
+  background:
+    /* traînées de phares sur la route */
+    linear-gradient(180deg, transparent 0 72%, rgba(255, 176, 64, 0.16) 72.4%, transparent 73.4%),
+    linear-gradient(180deg, transparent 0 80%, rgba(255, 236, 196, 0.1) 80.3%, transparent 81%),
+    radial-gradient(520px 260px at 12% 8%, rgba(255, 170, 60, 0.18), transparent 70%),
+    radial-gradient(420px 240px at 92% 22%, rgba(242, 193, 78, 0.12), transparent 70%),
+    radial-gradient(900px 420px at 50% 120%, rgba(255, 140, 40, 0.14), transparent 70%),
+    var(--trv-twill),
+    linear-gradient(180deg, #14120d, #0a0907 55%, #050504);
+}
+[data-skin="trv"] .wd-title,
+[data-skin="trv"] .wd-modal-title {
+  font-family: var(--font-shojumaru), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+[data-skin="trv"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--trv-gold);
+  text-shadow: 0 1px 0 #fff3c4, 0 2px 0 #8a6414, 0 3px 0 #4a350a, 0 0 22px rgba(242, 193, 78, 0.35);
+}
+[data-skin="trv"] .wd-modal-title {
+  color: var(--trv-gold);
+  text-shadow: 0 2px 0 #4a350a;
+}
+/* Panneaux : dos de tokkôfuku, broderie dorée cousue en pointillés */
+[data-skin="trv"] .wd-panel {
+  position: relative;
+  border: 1px solid #2c2618;
+  border-radius: 4px;
+  background: var(--trv-twill), linear-gradient(180deg, rgba(27, 24, 17, 0.97), rgba(12, 11, 8, 0.97));
+  box-shadow:
+    inset 0 0 0 4px rgba(13, 12, 10, 0.9),
+    inset 0 0 0 5px var(--trv-gold-dim),
+    0 10px 26px rgba(0, 0, 0, 0.65);
+}
+/* Cases : écusson brodé, coin coupé */
+[data-skin="trv"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+}
+[data-skin="trv"] .wd-th {
+  font-family: var(--font-shojumaru), var(--font-display);
+  font-weight: 400;
+  font-size: 0.7rem;
+  letter-spacing: 0;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  color: var(--trv-gold);
+  text-shadow: 0 1px 0 #000;
+}
+/* Avatars : écusson rond cousu d'or */
+[data-skin="trv"] .wd-av {
+  border: 2px solid var(--trv-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--trv-black), 0 0 0 3px var(--trv-gold-dim), 0 0 14px rgba(242, 193, 78, 0.25);
+}
+[data-skin="trv"] .wd-hint,
+[data-skin="trv"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: var(--trv-gold-dim);
+  background-image: var(--trv-twill);
+}
+/* Recherche : brassard blanc noué sur la manche */
+[data-skin="trv"] .wd-srch {
+  border: 1px solid #2c2618;
+  border-radius: 3px;
+  background:
+    linear-gradient(180deg, transparent 0 calc(100% - 3px), var(--trv-gold) calc(100% - 3px)),
+    var(--trv-twill),
+    linear-gradient(180deg, #1b1811, #0e0d0a);
+}
+[data-skin="trv"] .wd-srch:focus-within {
+  border-color: var(--trv-gold);
+  box-shadow: 0 0 0 1px var(--trv-gold-dim), 0 8px 22px -8px rgba(255, 170, 60, 0.55);
+}
+[data-skin="trv"] .wd-srch input::placeholder {
+  color: #9b8f74;
+}
+[data-skin="trv"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background: var(--trv-band);
+  color: var(--trv-black);
+  font-size: 1.2rem;
+  line-height: 1;
+  transform: rotate(-4deg);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12), 0 0 0 1px var(--trv-gold-dim);
+}
+[data-skin="trv"] .wd-sug-box {
+  border: 1px solid var(--trv-gold-dim);
+  border-radius: 3px;
+  background: var(--trv-twill), #12100c;
+}
+[data-skin="trv"] .wd-opt[aria-selected="true"] {
+  background: rgba(242, 193, 78, 0.16);
+}
+[data-skin="trv"] .wd-modal {
+  border: 1px solid #2c2618;
+  border-radius: 4px;
+  background:
+    var(--trv-twill),
+    radial-gradient(300px 180px at 90% 0%, rgba(255, 170, 60, 0.16), transparent 70%),
+    linear-gradient(180deg, #1b1811, #0b0a08);
+  box-shadow: inset 0 0 0 5px #0d0c0a, inset 0 0 0 6px var(--trv-gold-dim), 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+[data-skin="trv"] .wd-modal-icon {
+  border: 1px solid var(--trv-gold);
+  border-radius: 50%;
+  background: #1b1811;
+  color: var(--trv-gold);
+}
+[data-skin="trv"] .wd-reveal {
+  border: 3px solid var(--trv-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--trv-black), 0 0 0 6px var(--trv-gold-dim), 0 0 32px rgba(242, 193, 78, 0.35);
+}
+[data-skin="trv"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-shojumaru), var(--font-display);
+  letter-spacing: 0.03em;
+}
+/* Boutons : brassard blanc (le principal) et broderie dorée (les autres) */
+[data-skin="trv"] .wd-btn {
+  border: 1px dashed var(--trv-gold-dim);
+  border-radius: 3px;
+  background: var(--trv-twill), var(--trv-cloth);
+  color: var(--trv-gold);
+  font-family: var(--font-shojumaru), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  box-shadow: 0 3px 0 #000;
+}
+[data-skin="trv"] .wd-btn:hover {
+  border-style: solid;
+  border-color: var(--trv-gold);
+  background: var(--trv-twill), #221e14;
+}
+[data-skin="trv"] .wd-btn-primary {
+  border: 1px solid #000;
+  background: linear-gradient(180deg, #ffffff, var(--trv-band));
+  color: var(--trv-black);
+  box-shadow: 0 3px 0 var(--trv-gold), 0 5px 0 #000;
+}
+[data-skin="trv"] .wd-btn-primary:hover {
+  background: #ffffff;
+  border-color: #000;
+}
+[data-skin="trv"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--trv-gold);
+  box-shadow: none;
+}
+[data-skin="trv"] .wd-kbd {
+  border: 1px solid #000;
+  border-radius: 2px;
+  background: var(--trv-band);
+  color: var(--trv-black);
+  font-family: var(--font-shojumaru), var(--font-display);
+}
+
 /* ---------- Dr. Stone : pierre de pétrification fissurée, vert des mèches de Senku, titre orange-lave du logo, carnet de sciences quadrillé ----------
    Fissures de pétrification en SVG inline (fines lignes ramifiées comme sur le visage de Senku), papier millimétré
    du labo du Royaume de la Science, titres Russo One façon lettres de pierre orange du logo. */
