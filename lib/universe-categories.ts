@@ -64,6 +64,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   sekiro: "jeux-video",
   "genshin-impact": "jeux-video",
   hades: "jeux-video",
+  "world-of-warcraft": "jeux-video",
   pokemon: "jeux-video",
   "pokemon-dresseurs": "jeux-video",
   "marvel-cineverse": "divers",

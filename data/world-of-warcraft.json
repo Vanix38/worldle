@@ -1,0 +1,5865 @@
+{
+  "id": "world-of-warcraft",
+  "name": "World of Warcraft",
+  "category": "jeux-video",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Aucun (Dieux très anciens, naaru, sha, créatures sans genre)."
+    },
+    "race": {
+      "header": "Race",
+      "fonction": "Classique",
+      "description": "Race d'origine (Humain, Orc, Elfe de la nuit, Dragon, Démon, Gardien titanesque…). Un mort-vivant garde sa race de naissance : c'est le Statut qui dit « Mort-vivant »."
+    },
+    "class": {
+      "header": "Classe",
+      "fonction": "Classique",
+      "description": "Classe jouable qui correspond au personnage (Guerrier, Mage, Chevalier de la mort, Évocateur…). « Aucune » pour les créatures et entités."
+    },
+    "faction": {
+      "header": "Faction",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Alliance, Horde, Neutre ou Ennemi (adversaire des deux factions). Sans spoiler : un changement de camp n'apparaît qu'une fois l'extension cochée."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Groupes et organisations (Kirin Tor, Fléau, Légion ardente, Chevaliers de la Lame d'ébène, vols draconiques…). Orange si au moins une entrée est commune."
+    },
+    "origin": {
+      "header": "Origine",
+      "fonction": "Classique",
+      "description": "Continent ou monde d'origine (Royaumes de l'Est, Kalimdor, Norfendre, Pandarie, Draenor, Argus, Ombreterre, Néant distordant…)."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort, Mort-vivant ou Inconnu, d'après l'histoire du jeu. Sans spoiler : la mort n'apparaît qu'une fois l'extension cochée."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "order": [
+        "World of Warcraft (Classic)",
+        "The Burning Crusade",
+        "Wrath of the Lich King",
+        "Cataclysm",
+        "Mists of Pandaria",
+        "Warlords of Draenor",
+        "Legion",
+        "Battle for Azeroth",
+        "Shadowlands",
+        "Dragonflight",
+        "The War Within",
+        "Midnight"
+      ],
+      "description": "Extension où le personnage apparaît pour la première fois dans World of Warcraft (même s'il existait dans Warcraft I à III). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms VO, titres et surnoms, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Titre",
+        "icon": "FaCrown"
+      },
+      "description": "Titre ou fonction du personnage."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaScroll"
+      },
+      "description": "Son rôle dans l'histoire de Warcraft."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "race": 1.0,
+    "class": 1.0,
+    "faction": 1.0,
+    "affiliation": 1.0,
+    "origin": 1.0,
+    "status": 1.0,
+    "firstAppearance": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.796,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "anduin-wrynn",
+      "name": "Anduin Wrynn",
+      "aliases": [
+        "Roi Anduin",
+        "Anduin Llane Wrynn"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Prêtre",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Royaume de Hurlevent"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Haut roi de l'Alliance",
+      "hint2": "Jeune prince devenu roi de Hurlevent, porteur de Shalamayne"
+    },
+    {
+      "id": "c-thun",
+      "name": "C'Thun",
+      "aliases": [
+        "L'Ancien Dieu"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Aucun",
+      "race": "Dieu très ancien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Dieu très ancien",
+      "hint2": "Entité emprisonnée sous Ahn'Qiraj, maître des qiraji"
+    },
+    {
+      "id": "cairne-sabot-de-sang",
+      "name": "Cairne Sabot-de-Sang",
+      "aliases": [
+        "Cairne Bloodhoof"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Tauren",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Tauren Sabot-de-Sang"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Cataclysm"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Grand chef des Tauren",
+      "hint2": "Patriarche des Pitons-du-Tonnerre, tué lors d'un mak'gora"
+    },
+    {
+      "id": "chromie",
+      "name": "Chromie",
+      "aliases": [
+        "Chronormu"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bronze",
+        "Gardiens du Temps"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Gardienne du temps",
+      "hint2": "Dragonne bronze sous forme de gnome qui protège les lignes temporelles"
+    },
+    {
+      "id": "edwin-vancleef",
+      "name": "Edwin VanCleef",
+      "aliases": [
+        "VanCleef"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Voleur",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Confrérie défias"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Chef de la Confrérie défias",
+      "hint2": "Maître tailleur de pierre trahi par la noblesse de Hurlevent"
+    },
+    {
+      "id": "jaina-portvaillant",
+      "name": "Jaina Portvaillant",
+      "aliases": [
+        "Dame Jaina",
+        "Jaina",
+        "Jaina Proudmoore"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Mage",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Kirin Tor",
+        "Kul Tiras"
+      ],
+      "origin": "Kul Tiras",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Grande dame de Theramore, puis amirale de Kul Tiras",
+      "hint2": "Archimage de légende, ancienne dirigeante du Kirin Tor"
+    },
+    {
+      "id": "kel-thuzad",
+      "name": "Kel'Thuzad",
+      "aliases": [
+        "Archiliche Kel'Thuzad"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Liche",
+      "class": "Mage",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau",
+        "Culte des Damnés"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Archiliche, seigneur de Naxxramas",
+      "hint2": "Ancien mage du Kirin Tor devenu le bras droit du Roi-liche"
+    },
+    {
+      "id": "lardeur",
+      "name": "Lardeur",
+      "aliases": [
+        "Hogger"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Gnoll",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Gnolls Crins-de-Rivière"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Chef des gnolls de la forêt d'Elwynn",
+      "hint2": "Gnoll légendaire qui a tué d'innombrables héros débutants"
+    },
+    {
+      "id": "magni-barbe-de-bronze",
+      "name": "Magni Barbe-de-Bronze",
+      "aliases": [
+        "Magni",
+        "Orateur Magni",
+        "Magni Bronzebeard"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Forgefer"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Ancien roi de Forgefer, Orateur d'Azeroth",
+      "hint2": "Roi nain changé en diamant, porte-parole de l'âme-monde"
+    },
+    {
+      "id": "malfurion-hurlorage",
+      "name": "Malfurion Hurlorage",
+      "aliases": [
+        "Malfurion",
+        "Archidruide Malfurion",
+        "Malfurion Stormrage"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Druide",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Cercle cénarien"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Archidruide",
+      "hint2": "Premier druide des elfes de la nuit, époux de Tyrande"
+    },
+    {
+      "id": "onyxia",
+      "name": "Onyxia",
+      "aliases": [
+        "Dame Katrana Prestor",
+        "Katrana Prestor"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Matriarche du vol draconique noir",
+      "hint2": "Fille d'Aile de mort infiltrée à la cour de Hurlevent"
+    },
+    {
+      "id": "ragnaros",
+      "name": "Ragnaros",
+      "aliases": [
+        "Seigneur du feu",
+        "Ragnaros le Seigneur du feu"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Seigneurs élémentaires"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Seigneur du feu",
+      "hint2": "Seigneur élémentaire invoqué dans le cœur du Magma"
+    },
+    {
+      "id": "sylvanas-coursevent",
+      "name": "Sylvanas Coursevent",
+      "aliases": [
+        "Dame Sylvanas",
+        "Dame noire",
+        "Reine banshee",
+        "Sylvanas Windrunner"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Haut-elfe",
+      "class": "Chasseur",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Horde"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "affiliation": [
+        "Réprouvés",
+        "Horde",
+        "Forces du Geôlier"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "difficulty": "Très facile",
+      "hint1": "Reine banshee des Réprouvés",
+      "hint2": "Ancienne générale des forestiers de Lune-d'argent devenue cheffe de guerre"
+    },
+    {
+      "id": "thrall",
+      "name": "Thrall",
+      "aliases": [
+        "Go'el",
+        "Chef de guerre Thrall"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Chaman",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Clan Loup-de-Givre",
+        "Anneau terrestre"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Chef de guerre de la Horde, puis chaman du Cercle terrestre",
+      "hint2": "Fondateur de la nouvelle Horde et d'Orgrimmar"
+    },
+    {
+      "id": "tirion-fordring",
+      "name": "Tirion Fordring",
+      "aliases": [
+        "Généralissime Tirion"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Neutre",
+      "affiliation": [
+        "Croisade d'argent",
+        "Main d'argent"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Legion"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Généralissime de la Croisade d'argent",
+      "hint2": "Paladin déchu puis réhabilité, porteur de la Porte-cendres"
+    },
+    {
+      "id": "tyrande-murmevent",
+      "name": "Tyrande Murmevent",
+      "aliases": [
+        "Tyrande",
+        "Grande prêtresse Tyrande",
+        "Tyrande Whisperwind"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Elfe de la nuit",
+      "class": "Prêtre",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Sentinelles",
+        "Sœurs d'Élune"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Grande prêtresse d'Élune",
+      "hint2": "Dirigeante des elfes de la nuit, devenue la Guerrière de la nuit"
+    },
+    {
+      "id": "uther-le-porteur-de-lumiere",
+      "name": "Uther le Porteur de Lumière",
+      "aliases": [
+        "Uther",
+        "Uther the Lightbringer"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Neutre",
+      "affiliation": [
+        "Main d'argent",
+        "Kyrians"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Porteur de Lumière",
+      "hint2": "Premier paladin, tué par Arthas, revenu en Ombreterre"
+    },
+    {
+      "id": "vol-jin",
+      "name": "Vol'jin",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Chasseur",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Tribu Sombrelance"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Legion"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Chef des trolls Sombrelance, puis chef de guerre",
+      "hint2": "Chasseur des ombres devenu chef de guerre de la Horde"
+    },
+    {
+      "id": "archeveque-benedictus",
+      "name": "Archevêque Benedictus",
+      "aliases": [
+        "Benedictus",
+        "Archevêque des ténèbres",
+        "Archbishop Benedictus"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Prêtre",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Alliance"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Cataclysm"
+        }
+      ],
+      "affiliation": [
+        "Marteau du crépuscule",
+        "Église de la Sainte-Lumière"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Cataclysm"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Archevêque de Hurlevent",
+      "hint2": "Chef de l'Église de Hurlevent secrètement au service du crépuscule"
+    },
+    {
+      "id": "baine-sabot-de-sang",
+      "name": "Baine Sabot-de-Sang",
+      "aliases": [
+        "Baine Bloodhoof"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Tauren",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Tauren Sabot-de-Sang"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Grand chef des Tauren",
+      "hint2": "Fils de Cairne, chef des Pitons-du-Tonnerre"
+    },
+    {
+      "id": "bolvar-fordragon",
+      "name": "Bolvar Fordragon",
+      "aliases": [
+        "Généralissime Bolvar Fordragon",
+        "Roi-liche Bolvar"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Neutre",
+      "factionTimeline": [
+        {
+          "value": "Alliance"
+        },
+        {
+          "value": "Neutre",
+          "from": "Wrath of the Lich King"
+        }
+      ],
+      "affiliation": [
+        "Alliance",
+        "Fléau",
+        "Chevaliers de la Lame d'ébène"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort-vivant",
+          "from": "Wrath of the Lich King"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Généralissime de Hurlevent, puis Roi-liche",
+      "hint2": "Paladin régent de Hurlevent, brûlé par le feu de dragon au Courroux de l'Angevent"
+    },
+    {
+      "id": "drek-thar",
+      "name": "Drek'Thar",
+      "aliases": [
+        "Long-voyant Drek'Thar"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Chaman",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Clan Loup-de-Givre"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Long-voyant du clan Loup-de-Givre",
+      "hint2": "Vieux chaman aveugle, mentor de Thrall, commandant de la vallée d'Alterac"
+    },
+    {
+      "id": "fandral-forteramure",
+      "name": "Fandral Forteramure",
+      "aliases": [
+        "Archidruide Fandral",
+        "Chambellan Forteramure",
+        "Majordomo Staghelm",
+        "Fandral Staghelm"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Druide",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Alliance"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Cataclysm"
+        }
+      ],
+      "affiliation": [
+        "Cercle cénarien",
+        "Druides de la Flamme"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Cataclysm"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Archidruide de Darnassus",
+      "hint2": "Druide déchu passé au service de Ragnaros"
+    },
+    {
+      "id": "gelbin-mekkanivelle",
+      "name": "Gelbin Mekkanivelle",
+      "aliases": [
+        "Grand Bricoleur Mekkanivelle",
+        "Mekkatorque",
+        "Gelbin Mekkatorque"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Gnome",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Gnomeregan"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Grand Bricoleur des gnomes",
+      "hint2": "Dirigeant des gnomes chassés de Gnomeregan"
+    },
+    {
+      "id": "hemet-nesingwary",
+      "name": "Hemet Nesingwary",
+      "aliases": [
+        "Nesingwary"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": "Chasseur",
+      "faction": "Neutre",
+      "affiliation": [
+        "Expédition Nesingwary"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Grand chasseur",
+      "hint2": "Chasseur de safari qui envoie tuer des centaines de bêtes"
+    },
+    {
+      "id": "le-recousu",
+      "name": "Le Recousu",
+      "aliases": [
+        "Patchwerk"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Abomination",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Avatar de la guerre",
+      "hint2": "Abomination géante de Naxxramas qui « veut jouer »"
+    },
+    {
+      "id": "mankrik",
+      "name": "Mankrik",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Grunt de la Croisée",
+      "hint2": "Orc qui cherche sa femme dans les Tarides (« Où est la femme de Mankrik ? »)"
+    },
+    {
+      "id": "mathias-shaw",
+      "name": "Mathias Shaw",
+      "aliases": [
+        "Maître Mathias Shaw"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Voleur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "SI:7"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chef du SI:7",
+      "hint2": "Maître-espion de Hurlevent"
+    },
+    {
+      "id": "moira-thaurissan",
+      "name": "Moira Thaurissan",
+      "aliases": [
+        "Moira Barbe-de-Bronze",
+        "Moira Bronzebeard"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Nain",
+      "class": "Prêtre",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Clan Sombrefer",
+        "Conseil des Trois Marteaux"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Reine-régente des Sombrefer",
+      "hint2": "Fille de Magni, épouse de l'empereur Thaurissan"
+    },
+    {
+      "id": "nathanos-le-fletrisseur",
+      "name": "Nathanos le Flétrisseur",
+      "aliases": [
+        "Nathanos Marris",
+        "Champion de la Reine banshee",
+        "Nathanos Blightcaller"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Chasseur",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Horde"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "affiliation": [
+        "Réprouvés",
+        "Horde"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Mort-vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Shadowlands"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Champion de la Reine banshee",
+      "hint2": "Seul humain fait forestier, ressuscité par Sylvanas"
+    },
+    {
+      "id": "nefarian",
+      "name": "Nefarian",
+      "aliases": [
+        "Seigneur Victor Nefarius",
+        "Victor Nefarius"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir",
+        "Clan Rochenoire"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur du repaire de l'Aile noire",
+      "hint2": "Fils d'Aile de mort, créateur du vol draconique chromatique"
+    },
+    {
+      "id": "rexxar",
+      "name": "Rexxar",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Demi-ogre",
+      "class": "Chasseur",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Mok'Nathal"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Champion de la Horde",
+      "hint2": "Maître des bêtes mok'nathal accompagné de Misha"
+    },
+    {
+      "id": "sally-blanchetete",
+      "name": "Sally Blanchetête",
+      "aliases": [
+        "Grande Inquisitrice Blanchetête",
+        "Whitemane",
+        "Sally Whitemane"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Prêtre",
+      "faction": "Neutre",
+      "factionTimeline": [
+        {
+          "value": "Ennemi"
+        },
+        {
+          "value": "Neutre",
+          "from": "Legion"
+        }
+      ],
+      "affiliation": [
+        "Croisade écarlate",
+        "Chevaliers de la Lame d'ébène"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort-vivant",
+          "from": "Legion"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Grande inquisitrice de la Croisade écarlate",
+      "hint2": "Prêtresse fanatique du monastère écarlate, ressuscitée en chevalier de la mort"
+    },
+    {
+      "id": "thaddius",
+      "name": "Thaddius",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Abomination",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Monstruosité",
+      "hint2": "Chimère de chair animée par l'électricité à Naxxramas"
+    },
+    {
+      "id": "varimathras",
+      "name": "Varimathras",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente",
+        "Nathrezim"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur de l'effroi",
+      "hint2": "Nathrezim conseiller de Sylvanas qui l'a trahie à Fossoyeuse"
+    },
+    {
+      "id": "hakkar-l-ecorcheur-d-ames",
+      "name": "Hakkar, l'écorcheur d'âmes",
+      "aliases": [
+        "Hakkar",
+        "Hakkar the Soulflayer"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Loa",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Tribu Gurubashi"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Écorcheur d'âmes",
+      "hint2": "Loa du sang invoqué par les Gurubashi à Zul'Gurub"
+    },
+    {
+      "id": "anub-rekhan",
+      "name": "Anub'Rekhan",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Nérubien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur des cryptes",
+      "hint2": "Seigneur nérubien qui ouvre le quartier arachnide de Naxxramas"
+    },
+    {
+      "id": "arugal",
+      "name": "Arugal",
+      "aliases": [
+        "Archimage Arugal"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Mage",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Kirin Tor"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Archimage du Kirin Tor",
+      "hint2": "Mage fou qui a créé les worgens du donjon d'Ombrecroc"
+    },
+    {
+      "id": "azuregos",
+      "name": "Azuregos",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bleu"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Gardien d'Azshara",
+      "hint2": "Dragon bleu farceur qui veille sur les secrets d'Azshara"
+    },
+    {
+      "id": "baron-vaillefendre",
+      "name": "Baron Vaillefendre",
+      "aliases": [
+        "Vaillefendre",
+        "Baron Rivendare"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Chevalier de la mort",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau",
+        "Culte des Damnés"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "difficulty": "Difficile",
+      "hint1": "Baron de Stratholme",
+      "hint2": "Noble humain devenu l'un des Quatre Cavaliers"
+    },
+    {
+      "id": "chambellan-executus",
+      "name": "Chambellan Executus",
+      "aliases": [
+        "Executus",
+        "Majordomo Executus"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Seigneurs élémentaires"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chambellan de Ragnaros",
+      "hint2": "Serviteur qui invoque le Seigneur du feu au cœur du Magma"
+    },
+    {
+      "id": "commandant-ecarlate-mograine",
+      "name": "Commandant écarlate Mograine",
+      "aliases": [
+        "Renault Mograine",
+        "Mograine",
+        "Scarlet Commander Mograine"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Croisade écarlate"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Commandant de la Croisade écarlate",
+      "hint2": "Fils aîné d'Alexandros, parricide, protecteur de Blanchetête"
+    },
+    {
+      "id": "eitrigg",
+      "name": "Eitrigg",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Croisade d'argent"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Conseiller du chef de guerre",
+      "hint2": "Vétéran orc ami de Tirion Fordring"
+    },
+    {
+      "id": "hamuul-totem-runique",
+      "name": "Hamuul Totem-Runique",
+      "aliases": [
+        "Archidruide Hamuul",
+        "Hamuul Runetotem"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Tauren",
+      "class": "Druide",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Cercle cénarien"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Archidruide des Tauren",
+      "hint2": "Premier druide tauren, élève de Malfurion"
+    },
+    {
+      "id": "horreb",
+      "name": "Horreb",
+      "aliases": [
+        "Loatheb"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Aucun",
+      "race": "Créature fongique",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Gardien du quartier de la peste",
+      "hint2": "Champignon géant et pestilentiel de Naxxramas"
+    },
+    {
+      "id": "rend-main-noire",
+      "name": "Rend Main-Noire",
+      "aliases": [
+        "Chef de guerre Rend Main-Noire",
+        "Rend Blackhand",
+        "Dal'rend Blackhand"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Horde noire",
+        "Clan Main-Noire"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chef de guerre de la Horde noire",
+      "hint2": "Fils de Main-Noire, maître du pic Rochenoire"
+    },
+    {
+      "id": "saphiron",
+      "name": "Saphiron",
+      "aliases": [
+        "Sapphiron"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort-vivant",
+      "difficulty": "Difficile",
+      "hint1": "Wyrm de givre",
+      "hint2": "Dragon bleu ressuscité en wyrm de givre, gardien de Kel'Thuzad"
+    },
+    {
+      "id": "seigneur-kazzak",
+      "name": "Seigneur Kazzak",
+      "aliases": [
+        "Seigneur suprême Kazzak",
+        "Seigneur funeste Kazzak",
+        "Kazzak"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur suprême de la Légion",
+      "hint2": "Démon eredar, boss mondial des Terres foudroyées"
+    },
+    {
+      "id": "seigneur-sanglant-mandokir",
+      "name": "Seigneur sanglant Mandokir",
+      "aliases": [
+        "Mandokir",
+        "Bloodlord Mandokir"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Tribu Gurubashi"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur sanglant",
+      "hint2": "Champion de Hakkar à Zul'Gurub, chevauchant un raptor"
+    },
+    {
+      "id": "shandris-pennelune",
+      "name": "Shandris Pennelune",
+      "aliases": [
+        "Shandris",
+        "Shandris Feathermoon"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Elfe de la nuit",
+      "class": "Chasseur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Sentinelles"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Générale des Sentinelles",
+      "hint2": "Fille adoptive de Tyrande, cheffe de l'armée elfe"
+    },
+    {
+      "id": "vaelastrasz",
+      "name": "Vaelastrasz",
+      "aliases": [
+        "Vaelastrasz le Corrompu"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique rouge"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Corrompu",
+      "hint2": "Dragon rouge asservi par Nefarian dans le repaire de l'Aile noire"
+    },
+    {
+      "id": "vanndar-foudrepique",
+      "name": "Vanndar Foudrepique",
+      "aliases": [
+        "Vanndar",
+        "Vanndar Stormpike"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Garde Foudrepique"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Général de la Garde Foudrepique",
+      "hint2": "Commandant nain de l'Alliance dans la vallée d'Alterac"
+    },
+    {
+      "id": "ysondre",
+      "name": "Ysondre",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique vert"
+      ],
+      "origin": "Rêve d'émeraude",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Dragon du Cauchemar",
+      "hint2": "Dragonne verte corrompue apparaissant aux portails du Rêve"
+    },
+    {
+      "id": "anachronos",
+      "name": "Anachronos",
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bronze",
+        "Gardiens du Temps"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Gardien du temps",
+      "hint2": "Dragon bronze qui a conté la guerre des Sables changeants"
+    },
+    {
+      "id": "grande-veuve-faerlina",
+      "name": "Grande veuve Faerlina",
+      "aliases": [
+        "Faerlina",
+        "Grand Widow Faerlina"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Prêtre",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau",
+        "Culte des Damnés"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Grande veuve",
+      "hint2": "Prêtresse du Culte des Damnés à Naxxramas"
+    },
+    {
+      "id": "general-drakkisath",
+      "name": "Général Drakkisath",
+      "aliases": [
+        "Drakkisath",
+        "General Drakkisath"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Général du vol noir",
+      "hint2": "Draconide gardant le sommet du pic Rochenoire"
+    },
+    {
+      "id": "ossirian-l-intouche",
+      "name": "Ossirian l'Intouché",
+      "aliases": [
+        "Ossirian",
+        "Ossirian the Unscarred"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Homme",
+      "race": "Qiraji",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire qiraji"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "L'Intouché",
+      "hint2": "Gardien colossal des ruines d'Ahn'Qiraj"
+    },
+    {
+      "id": "princesse-huhuran",
+      "name": "Princesse Huhuran",
+      "aliases": [
+        "Huhuran",
+        "Princess Huhuran"
+      ],
+      "firstAppearance": "World of Warcraft (Classic)",
+      "gender": "Femme",
+      "race": "Silithide",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire qiraji"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Princesse silithide",
+      "hint2": "Guêpe géante du temple d'Ahn'Qiraj"
+    },
+    {
+      "id": "archimonde",
+      "name": "Archimonde",
+      "aliases": [
+        "Le Profanateur"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Argus",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Profanateur",
+      "hint2": "Commandant eredar de la Légion, vaincu au mont Hyjal"
+    },
+    {
+      "id": "garrosh-hurlenfer",
+      "name": "Garrosh Hurlenfer",
+      "aliases": [
+        "Garrosh",
+        "Garrosh Hellscream"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Horde"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Mists of Pandaria"
+        }
+      ],
+      "affiliation": [
+        "Horde",
+        "Kor'kron",
+        "Horde de fer"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Warlords of Draenor"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Chef de guerre de la Horde",
+      "hint2": "Fils de Grommash, tyran vaincu au siège d'Orgrimmar"
+    },
+    {
+      "id": "illidan-hurlorage",
+      "name": "Illidan Hurlorage",
+      "aliases": [
+        "Illidan",
+        "Le Traître",
+        "Illidan Stormrage"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Chasseur de démons",
+      "faction": "Neutre",
+      "factionTimeline": [
+        {
+          "value": "Ennemi"
+        },
+        {
+          "value": "Neutre",
+          "from": "Legion"
+        }
+      ],
+      "affiliation": [
+        "Illidari"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Le Traître, seigneur d'Outreterre",
+      "hint2": "Frère jumeau de Malfurion, premier chasseur de démons"
+    },
+    {
+      "id": "kael-thas-haut-soleil",
+      "name": "Kael'thas Haut-Soleil",
+      "aliases": [
+        "Kael",
+        "Prince Kael'thas",
+        "Kael'thas Sunstrider"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Elfe de sang",
+      "class": "Mage",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Quel'Thalas",
+        "Légion ardente"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Prince de Quel'Thalas",
+      "hint2": "Héritier des Haut-Soleil devenu serviteur de Kil'jaeden"
+    },
+    {
+      "id": "khadgar",
+      "name": "Khadgar",
+      "aliases": [
+        "Archimage Khadgar"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Mage",
+      "faction": "Alliance",
+      "affiliation": [
+        "Kirin Tor",
+        "Alliance"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Archimage, ancien chef du Kirin Tor",
+      "hint2": "Apprenti de Medivh, gardien de Shattrath et de Dalaran"
+    },
+    {
+      "id": "kil-jaeden",
+      "name": "Kil'jaeden",
+      "aliases": [
+        "Le Trompeur"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Argus",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Trompeur",
+      "hint2": "Maître eredar de la Légion, corrupteur des orcs"
+    },
+    {
+      "id": "medivh",
+      "name": "Medivh",
+      "aliases": [
+        "Le Prophète",
+        "Dernier Gardien"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Gardiens de Tirisfal"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Dernier Gardien de Tirisfal",
+      "hint2": "Mage possédé par Sargeras qui a ouvert la Porte des Ténèbres"
+    },
+    {
+      "id": "velen",
+      "name": "Velen",
+      "aliases": [
+        "Prophète Velen"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Draeneï",
+      "class": "Prêtre",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Armée de la Lumière"
+      ],
+      "origin": "Argus",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Prophète des draeneï",
+      "hint2": "Chef des draeneï qui a fui la Légion depuis Argus"
+    },
+    {
+      "id": "akama",
+      "name": "Akama",
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Draeneï",
+      "class": "Chaman",
+      "faction": "Neutre",
+      "affiliation": [
+        "Ashtongue",
+        "Illidari"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chef des Ashtongue",
+      "hint2": "Draeneï brisé qui a trahi Illidan au Temple noir"
+    },
+    {
+      "id": "dame-liadrin",
+      "name": "Dame Liadrin",
+      "aliases": [
+        "Liadrin",
+        "Lady Liadrin"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Femme",
+      "race": "Elfe de sang",
+      "class": "Paladin",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Chevaliers de sang",
+        "Main d'argent"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Midnight"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Matriarche des Chevaliers de sang",
+      "hint2": "Première paladine elfe de sang"
+    },
+    {
+      "id": "dame-vashj",
+      "name": "Dame Vashj",
+      "aliases": [
+        "Vashj",
+        "Baronne Vashj"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Femme",
+      "race": "Naga",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Illidari",
+        "Nagas"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Dame des nagas",
+      "hint2": "Ancienne servante de la reine Azshara, alliée d'Illidan"
+    },
+    {
+      "id": "gruul-le-tue-dragon",
+      "name": "Gruul le Tue-Dragon",
+      "aliases": [
+        "Gruul",
+        "Gruul the Dragonkiller"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Gronn",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Gronn"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Tue-Dragon",
+      "hint2": "Seigneur gronn des Tranchantes"
+    },
+    {
+      "id": "kalecgos",
+      "name": "Kalecgos",
+      "aliases": [
+        "Kalec"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bleu",
+        "Aspects draconiques",
+        "Kirin Tor"
+      ],
+      "origin": "Norfendre",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aspect de la magie",
+      "hint2": "Dragon bleu devenu aspect, ami proche de Jaina"
+    },
+    {
+      "id": "kargath-lamepoing",
+      "name": "Kargath Lamepoing",
+      "aliases": [
+        "Kargath",
+        "Kargath Bladefist"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Horde de fer",
+        "Main brisée"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur de guerre de la Main brisée",
+      "hint2": "Orc qui s'est tranché la main pour la remplacer par une lame"
+    },
+    {
+      "id": "lor-themar-theron",
+      "name": "Lor'themar Theron",
+      "aliases": [
+        "Lor'themar"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Elfe de sang",
+      "class": "Chasseur",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Quel'Thalas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Régent-seigneur de Quel'Thalas",
+      "hint2": "Dirigeant des elfes de sang à Lune-d'argent"
+    },
+    {
+      "id": "magtheridon",
+      "name": "Magtheridon",
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur des fosses",
+      "hint2": "Seigneur des fosses enchaîné sous la citadelle des Flammes infernales"
+    },
+    {
+      "id": "maiev-chantelombre",
+      "name": "Maiev Chantelombre",
+      "aliases": [
+        "Maiev",
+        "Maiev Shadowsong"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Femme",
+      "race": "Elfe de la nuit",
+      "class": "Voleur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Guetteurs",
+        "Alliance"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Gardienne des Guetteurs",
+      "hint2": "Geôlière obsédée par la traque d'Illidan"
+    },
+    {
+      "id": "nozdormu",
+      "name": "Nozdormu",
+      "aliases": [
+        "L'Intemporel"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bronze",
+        "Aspects draconiques"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aspect du temps",
+      "hint2": "Aspect du vol bronze, qui connaît sa propre corruption future"
+    },
+    {
+      "id": "redresseur-de-torts-maraad",
+      "name": "Redresseur de torts Maraad",
+      "aliases": [
+        "Maraad",
+        "Vindicator Maraad"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Draeneï",
+      "class": "Paladin",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Armée de la Lumière"
+      ],
+      "origin": "Argus",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Warlords of Draenor"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Redresseur de torts",
+      "hint2": "Paladin draeneï mentor d'Yrel"
+    },
+    {
+      "id": "sabellian",
+      "name": "Sabellian",
+      "aliases": [
+        "Baron Sablemane"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique noir"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chef de la Couvée obsidienne",
+      "hint2": "Fils d'Aile de mort qui rejette l'héritage paternel"
+    },
+    {
+      "id": "teron-fielsang",
+      "name": "Teron Fielsang",
+      "aliases": [
+        "Gorefiend",
+        "Fielsang",
+        "Teron Gorefiend"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Chevalier de la mort",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Conseil des Ombres",
+        "Chevaliers de la mort orcs"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Premier chevalier de la mort",
+      "hint2": "Démoniste orc ressuscité dans un corps humain"
+    },
+    {
+      "id": "zul-jin",
+      "name": "Zul'jin",
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Chasseur",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Tribu Amani"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur de guerre des Amani",
+      "hint2": "Chef troll des forêts qui hait les elfes, invoqué de nouveau à Midnight"
+    },
+    {
+      "id": "a-dal",
+      "name": "A'dal",
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Aucun",
+      "race": "Naaru",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Sha'tar"
+      ],
+      "origin": "Néant distordant",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chef des Sha'tar",
+      "hint2": "Naaru qui flotte au centre de Shattrath"
+    },
+    {
+      "id": "altruis-le-souffrant",
+      "name": "Altruis le Souffrant",
+      "aliases": [
+        "Altruis",
+        "Altruis the Sufferer"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Chasseur de démons",
+      "faction": "Neutre",
+      "affiliation": [
+        "Illidari"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Souffrant",
+      "hint2": "Chasseur de démons rebelle, rival de Kayn"
+    },
+    {
+      "id": "dimensius",
+      "name": "Dimensius",
+      "aliases": [
+        "Dimensius le Dévoreur"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Aucun",
+      "race": "Seigneur du Vide",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Néant"
+      ],
+      "origin": "Néant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Dévoreur",
+      "hint2": "Seigneur du Vide qui a dévoré K'aresh"
+    },
+    {
+      "id": "grand-magistere-rommath",
+      "name": "Grand magistère Rommath",
+      "aliases": [
+        "Rommath",
+        "Grand Magister Rommath"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Elfe de sang",
+      "class": "Mage",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Quel'Thalas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Grand magistère",
+      "hint2": "Chef des magistères de Lune-d'argent"
+    },
+    {
+      "id": "long-voyant-nobundo",
+      "name": "Long-voyant Nobundo",
+      "aliases": [
+        "Nobundo",
+        "Farseer Nobundo"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Draeneï",
+      "class": "Chaman",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Anneau terrestre"
+      ],
+      "origin": "Argus",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Long-voyant",
+      "hint2": "Premier chaman draeneï, un Brisé"
+    },
+    {
+      "id": "m-uru",
+      "name": "M'uru",
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Aucun",
+      "race": "Naaru",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Sha'tar"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Naaru captif",
+      "hint2": "Naaru dont la lumière a nourri les Chevaliers de sang"
+    },
+    {
+      "id": "prince-malchezaar",
+      "name": "Prince Malchezaar",
+      "aliases": [
+        "Malchezaar"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Prince eredar",
+      "hint2": "Démon installé au sommet de Karazhan"
+    },
+    {
+      "id": "roi-nexus-salhadaar",
+      "name": "Roi-nexus Salhadaar",
+      "aliases": [
+        "Salhadaar",
+        "Nexus-King Salhadaar"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Éthérien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Éthériens",
+        "Néant"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Roi-nexus",
+      "hint2": "Souverain éthérien qui a vendu son peuple au Vide"
+    },
+    {
+      "id": "halduron-luisaile",
+      "name": "Halduron Luisaile",
+      "aliases": [
+        "Halduron",
+        "Halduron Brightwing"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Elfe de sang",
+      "class": "Chasseur",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Forestiers de Lune-d'argent"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Général-forestier de Lune-d'argent",
+      "hint2": "Chef des forestiers après Sylvanas"
+    },
+    {
+      "id": "marche-funeste",
+      "name": "Marche-funeste",
+      "aliases": [
+        "Doomwalker"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Aucun",
+      "race": "Gangrorobot",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Gangrorobot",
+      "hint2": "Boss mondial de la vallée d'Ombrelune"
+    },
+    {
+      "id": "messager-cieuriss",
+      "name": "Messager Cieuriss",
+      "aliases": [
+        "Skyriss",
+        "Harbinger Skyriss"
+      ],
+      "firstAppearance": "The Burning Crusade",
+      "gender": "Homme",
+      "race": "Qiraji",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire qiraji"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Messager",
+      "hint2": "Qiraji prisonnier de l'Arcatraz qui libère le chaos"
+    },
+    {
+      "id": "alexstrasza",
+      "name": "Alexstrasza",
+      "aliases": [
+        "La Lieuse de vie",
+        "Reine des dragons"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique rouge",
+        "Aspects draconiques"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Aspect de la vie",
+      "hint2": "Reine des dragons, longtemps captive des orcs de Grim Batol"
+    },
+    {
+      "id": "arthas-menethil",
+      "name": "Arthas Menethil",
+      "aliases": [
+        "Le Roi-liche",
+        "Roi-liche",
+        "Arthas"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Chevalier de la mort",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Roi-liche",
+      "hint2": "Prince de Lordaeron devenu le maître du Fléau"
+    },
+    {
+      "id": "varian-wrynn",
+      "name": "Varian Wrynn",
+      "aliases": [
+        "Roi Varian Wrynn",
+        "Lo'Gosh"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Royaume de Hurlevent"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Legion"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Roi de Hurlevent, haut roi de l'Alliance",
+      "hint2": "Gladiateur surnommé Lo'Gosh, père d'Anduin"
+    },
+    {
+      "id": "yogg-saron",
+      "name": "Yogg-Saron",
+      "aliases": [
+        "Dieu de la mort"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Aucun",
+      "race": "Dieu très ancien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le dieu de la mort",
+      "hint2": "Dieu très ancien emprisonné sous Ulduar"
+    },
+    {
+      "id": "ysera",
+      "name": "Ysera",
+      "aliases": [
+        "La Rêveuse"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Druide",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique vert",
+        "Aspects draconiques",
+        "Faë nocturnes"
+      ],
+      "origin": "Rêve d'émeraude",
+      "status": "Vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Legion"
+        },
+        {
+          "value": "Vivant",
+          "from": "Shadowlands"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Aspect du rêve",
+      "hint2": "Gardienne du Rêve d'émeraude, mère de Mérithra"
+    },
+    {
+      "id": "alexandros-mograine",
+      "name": "Alexandros Mograine",
+      "aliases": [
+        "Le Porte-cendres"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Chevalier de la mort",
+      "faction": "Neutre",
+      "affiliation": [
+        "Main d'argent",
+        "Nécro-seigneurs"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Porte-cendres",
+      "hint2": "Paladin légendaire, porteur originel de la Porte-cendres"
+    },
+    {
+      "id": "algalon-l-observateur",
+      "name": "Algalon l'Observateur",
+      "aliases": [
+        "Algalon",
+        "Algalon the Observer"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Constellaire",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Panthéon"
+      ],
+      "origin": "Cosmos",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "L'Observateur",
+      "hint2": "Envoyé des titans venu juger Azeroth"
+    },
+    {
+      "id": "anub-arak",
+      "name": "Anub'arak",
+      "aliases": [
+        "Le Roi traître"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Nérubien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Roi traître",
+      "hint2": "Ancien roi d'Azjol-Nérub devenu serviteur du Roi-liche"
+    },
+    {
+      "id": "brann-barbe-de-bronze",
+      "name": "Brann Barbe-de-Bronze",
+      "aliases": [
+        "Brann",
+        "Brann Bronzebeard"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": "Chasseur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Ligue des explorateurs"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Explorateur et archéologue",
+      "hint2": "Frère cadet de Magni et Muradin, compagnon des héros dans les gouffres"
+    },
+    {
+      "id": "dame-murmemort",
+      "name": "Dame Murmemort",
+      "aliases": [
+        "Murmemort",
+        "Lady Deathwhisper"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Liche",
+      "class": "Mage",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau",
+        "Culte des Damnés"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Dame du Culte des Damnés",
+      "hint2": "Chef du culte qui garde le rempart de la Citadelle"
+    },
+    {
+      "id": "darion-mograine",
+      "name": "Darion Mograine",
+      "aliases": [
+        "Généralissime Darion Mograine"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Chevalier de la mort",
+      "faction": "Neutre",
+      "affiliation": [
+        "Chevaliers de la Lame d'ébène"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "difficulty": "Facile",
+      "hint1": "Généralissime des Chevaliers de la Lame d'ébène",
+      "hint2": "Chevalier de la mort libéré du Fléau, fils d'Alexandros"
+    },
+    {
+      "id": "freya",
+      "name": "Freya",
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Gardien titanesque",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Gardiens titanesques"
+      ],
+      "origin": "Norfendre",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Gardienne de la vie",
+      "hint2": "Gardienne de la nature dans le jardin d'Ulduar"
+    },
+    {
+      "id": "garona-miorque",
+      "name": "Garona Miorque",
+      "aliases": [
+        "Garona",
+        "Garona Halforcen"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Demi-orc",
+      "class": "Voleur",
+      "faction": "Neutre",
+      "affiliation": [
+        "Horde",
+        "Clan Ombrelune"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Maîtresse-espionne",
+      "hint2": "Assassine mi-orque mi-draeneï qui a tué le roi Llane"
+    },
+    {
+      "id": "grand-apothicaire-putrescin",
+      "name": "Grand apothicaire Putrescin",
+      "aliases": [
+        "Putrescin",
+        "Grand Apothecary Putress"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Société royale des apothicaires"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Grand apothicaire",
+      "hint2": "Réprouvé qui a lancé la peste au Courroux de l'Angevent"
+    },
+    {
+      "id": "hodir",
+      "name": "Hodir",
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Gardien titanesque",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Gardiens titanesques"
+      ],
+      "origin": "Norfendre",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Seigneur de l'hiver",
+      "hint2": "Gardien du givre libéré à Ulduar"
+    },
+    {
+      "id": "mal-ganis",
+      "name": "Mal'Ganis",
+      "aliases": [
+        "Malganis"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente",
+        "Fléau",
+        "Nathrezim"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur de l'effroi",
+      "hint2": "Nathrezim poursuivi par Arthas jusqu'en Norfendre"
+    },
+    {
+      "id": "malygos",
+      "name": "Malygos",
+      "aliases": [
+        "Tisse-sort"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique bleu",
+        "Aspects draconiques"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Aspect de la magie",
+      "hint2": "Aspect bleu qui a déclaré la guerre de la Magie"
+    },
+    {
+      "id": "mimiron",
+      "name": "Mimiron",
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Gardien titanesque",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Gardiens titanesques"
+      ],
+      "origin": "Norfendre",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Gardien de l'invention",
+      "hint2": "Inventeur titanesque qui combat dans son robot géant"
+    },
+    {
+      "id": "muradin-barbe-de-bronze",
+      "name": "Muradin Barbe-de-Bronze",
+      "aliases": [
+        "Muradin",
+        "Muradin Bronzebeard"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Forgefer",
+        "Conseil des Trois Marteaux"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Seigneur du conseil des Trois Marteaux",
+      "hint2": "Frère de Magni, ancien mentor d'Arthas"
+    },
+    {
+      "id": "porte-mort-saurcroc",
+      "name": "Porte-mort Saurcroc",
+      "aliases": [
+        "Saurcroc le Jeune",
+        "Deathbringer Saurfang",
+        "Dranosh Saurfang"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Chevalier de la mort",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Horde",
+        "Fléau"
+      ],
+      "origin": "Draenor",
+      "status": "Mort-vivant",
+      "difficulty": "Facile",
+      "hint1": "Porte-mort",
+      "hint2": "Fils de Varok tué au Courroux de l'Angevent puis relevé par le Roi-liche"
+    },
+    {
+      "id": "professeur-putricide",
+      "name": "Professeur Putricide",
+      "aliases": [
+        "Putricide",
+        "Professor Putricide"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Professeur",
+      "hint2": "Ancien apothicaire royal, savant fou du Fléau"
+    },
+    {
+      "id": "reine-de-sang-lana-thel",
+      "name": "Reine de sang Lana'thel",
+      "aliases": [
+        "Lana'thel",
+        "Blood-Queen Lana'thel"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Elfe de sang",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau",
+        "San'layn"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Reine de sang",
+      "hint2": "Elfe vampire régnant sur les san'layn"
+    },
+    {
+      "id": "seigneur-gargamoelle",
+      "name": "Seigneur Gargamoelle",
+      "aliases": [
+        "Gargamoelle",
+        "Lord Marrowgar"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Mort-vivant",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur des os",
+      "hint2": "Colosse d'os gardant l'entrée de la Citadelle de la Couronne de glace"
+    },
+    {
+      "id": "seigneur-jaraxxus",
+      "name": "Seigneur Jaraxxus",
+      "aliases": [
+        "Jaraxxus",
+        "Lord Jaraxxus"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Argus",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur eredar",
+      "hint2": "Démon invoqué par erreur à l'épreuve du croisé"
+    },
+    {
+      "id": "sindragosa",
+      "name": "Sindragosa",
+      "aliases": [
+        "Reine du givre"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort-vivant",
+      "difficulty": "Facile",
+      "hint1": "Reine du Fléau de givre",
+      "hint2": "Ancienne consorte de Malygos ressuscitée en wyrm de givre"
+    },
+    {
+      "id": "thorim",
+      "name": "Thorim",
+      "aliases": [
+        "Seigneur des tempêtes"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Gardien titanesque",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Gardiens titanesques"
+      ],
+      "origin": "Norfendre",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Seigneur des tempêtes",
+      "hint2": "Gardien trahi par Loken, de nouveau allié à Ulduar"
+    },
+    {
+      "id": "valeera-sanguinar",
+      "name": "Valeera Sanguinar",
+      "aliases": [
+        "Valeera"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Elfe de sang",
+      "class": "Voleur",
+      "faction": "Neutre",
+      "affiliation": [
+        "SI:7",
+        "Quel'Thalas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Assassine",
+      "hint2": "Compagne de Varian du temps des arènes"
+    },
+    {
+      "id": "varok-saurcroc",
+      "name": "Varok Saurcroc",
+      "aliases": [
+        "Haut seigneur Saurcroc",
+        "Saurcroc",
+        "Varok Saurfang"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Haut seigneur de la Horde",
+      "hint2": "Vétéran orc qui défie Sylvanas en mak'gora"
+    },
+    {
+      "id": "general-vezax",
+      "name": "Général Vezax",
+      "aliases": [
+        "Vezax",
+        "General Vezax"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "C'Thrax",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Lieutenant de Yogg-Saron",
+      "hint2": "Général sans visage qui garde la prison du dieu"
+    },
+    {
+      "id": "koltira-tissemort",
+      "name": "Koltira Tissemort",
+      "aliases": [
+        "Koltira",
+        "Koltira Deathweaver"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Elfe de sang",
+      "class": "Chevalier de la mort",
+      "faction": "Horde",
+      "affiliation": [
+        "Chevaliers de la Lame d'ébène",
+        "Horde"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chevalier de la mort",
+      "hint2": "Elfe de sang ami de Thassarian, emprisonné par Sylvanas"
+    },
+    {
+      "id": "korialstrasz",
+      "name": "Korialstrasz",
+      "aliases": [
+        "Krasus"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique rouge",
+        "Kirin Tor"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Cataclysm"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Consort d'Alexstrasza",
+      "hint2": "Dragon rouge qui a vécu des siècles sous l'identité du mage Krasus"
+    },
+    {
+      "id": "loken",
+      "name": "Loken",
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Gardien titanesque",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Gardiens titanesques",
+        "Dieux très anciens"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Gardien corrompu",
+      "hint2": "Gardien qui a trahi son frère Thorim pour Yogg-Saron"
+    },
+    {
+      "id": "roi-ymiron",
+      "name": "Roi Ymiron",
+      "aliases": [
+        "Ymiron",
+        "King Ymiron"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Vrykul",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vrykuls"
+      ],
+      "origin": "Norfendre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Roi des vrykuls",
+      "hint2": "Souverain du pinacle d'Utgarde"
+    },
+    {
+      "id": "sartharion",
+      "name": "Sartharion",
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Gardien onyx",
+      "hint2": "Dragon noir qui garde le sanctum Obsidien"
+    },
+    {
+      "id": "thassarian",
+      "name": "Thassarian",
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Chevalier de la mort",
+      "faction": "Alliance",
+      "affiliation": [
+        "Chevaliers de la Lame d'ébène",
+        "Alliance"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chevalier de la mort",
+      "hint2": "Premier chevalier de la mort accepté par l'Alliance"
+    },
+    {
+      "id": "valithria-marchereve",
+      "name": "Valithria Marcherêve",
+      "aliases": [
+        "Valithria",
+        "Valithria Dreamwalker"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique vert"
+      ],
+      "origin": "Rêve d'émeraude",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Dragonne du Rêve",
+      "hint2": "Dragonne verte captive qu'il faut soigner dans la Citadelle"
+    },
+    {
+      "id": "crok-plaie-du-fleau",
+      "name": "Crok Plaie-du-Fléau",
+      "aliases": [
+        "Crok",
+        "Crok Scourgebane"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Chevalier de la mort",
+      "faction": "Neutre",
+      "affiliation": [
+        "Croisade d'argent"
+      ],
+      "origin": "Draenor",
+      "status": "Mort-vivant",
+      "difficulty": "Impossible",
+      "hint1": "Plaie-du-Fléau",
+      "hint2": "Chevalier de la mort qui combat aux côtés de la Croisade dans la Citadelle"
+    },
+    {
+      "id": "ingvar-le-pilleur",
+      "name": "Ingvar le Pilleur",
+      "aliases": [
+        "Ingvar",
+        "Ingvar the Plunderer"
+      ],
+      "firstAppearance": "Wrath of the Lich King",
+      "gender": "Homme",
+      "race": "Vrykul",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Fléau",
+        "Vrykuls"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Le Pilleur",
+      "hint2": "Chef vrykul relevé par le Fléau au donjon d'Utgarde"
+    },
+    {
+      "id": "aile-de-mort",
+      "name": "Aile de mort",
+      "aliases": [
+        "Neltharion",
+        "Le Destructeur",
+        "Deathwing"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir",
+        "Dieux très anciens"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Destructeur",
+      "hint2": "Ancien Aspect de la terre, responsable du Cataclysme"
+    },
+    {
+      "id": "irion",
+      "name": "Irion",
+      "aliases": [
+        "Wrathion",
+        "Prince noir"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Voleur",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique noir"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Le Prince noir",
+      "hint2": "Dernier dragon noir non corrompu, manipulateur"
+    },
+    {
+      "id": "cho-gall",
+      "name": "Cho'gall",
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Ogre",
+      "class": "Démoniste",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Marteau du crépuscule"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chef du Marteau du crépuscule",
+      "hint2": "Ogre-mage à deux têtes au service des Dieux très anciens"
+    },
+    {
+      "id": "genn-grisetete",
+      "name": "Genn Grisetête",
+      "aliases": [
+        "Roi Genn",
+        "Genn Greymane"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Worgen",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Gilnéas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Roi de Gilnéas",
+      "hint2": "Souverain worgen de Gilnéas, ennemi juré de Sylvanas"
+    },
+    {
+      "id": "jastor-gallywix",
+      "name": "Jastor Gallywix",
+      "aliases": [
+        "Prince marchand Gallywix",
+        "Gallywix",
+        "Roi chromé Gallywix"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Gobelin",
+      "class": "Voleur",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Horde"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "affiliation": [
+        "Horde",
+        "Cartel Baille-Fonds"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "The War Within"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Prince marchand du cartel Baille-Fonds",
+      "hint2": "Gobelin cupide devenu roi chromé de Terremine"
+    },
+    {
+      "id": "mannoroth",
+      "name": "Mannoroth",
+      "aliases": [
+        "Le Destructeur"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur des fosses",
+      "hint2": "Démon dont le sang a corrompu les orcs, tué par Grom"
+    },
+    {
+      "id": "reine-azshara",
+      "name": "Reine Azshara",
+      "aliases": [
+        "Azshara"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Naga",
+      "class": "Mage",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Nagas",
+        "Dieux très anciens"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Reine des nagas",
+      "hint2": "Ancienne reine des Bien-nés qui a provoqué la Fracture"
+    },
+    {
+      "id": "sinestra",
+      "name": "Sinestra",
+      "aliases": [
+        "Sintharia",
+        "Dame Sinestra"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir",
+        "Marteau du crépuscule"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Matriarche du crépuscule",
+      "hint2": "Épouse d'Aile de mort, mère du vol draconique du crépuscule"
+    },
+    {
+      "id": "vanessa-vancleef",
+      "name": "Vanessa VanCleef",
+      "aliases": [
+        "Vanessa"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Voleur",
+      "faction": "Neutre",
+      "factionTimeline": [
+        {
+          "value": "Ennemi"
+        },
+        {
+          "value": "Neutre",
+          "from": "Legion"
+        }
+      ],
+      "affiliation": [
+        "Confrérie défias"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Cheffe de la Confrérie défias",
+      "hint2": "Fille d'Edwin, revenue venger son père dans les Mortemines"
+    },
+    {
+      "id": "aggra",
+      "name": "Aggra",
+      "aliases": [
+        "Aggralan"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Orc",
+      "class": "Chaman",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Anneau terrestre",
+        "Mag'har"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chamane mag'har",
+      "hint2": "Compagne de Thrall et mère de ses enfants"
+    },
+    {
+      "id": "al-akir",
+      "name": "Al'Akir",
+      "aliases": [
+        "Seigneur des vents"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Seigneurs élémentaires"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur des vents",
+      "hint2": "Seigneur élémentaire de l'air, maître du trône des Quatre vents"
+    },
+    {
+      "id": "alysrazor",
+      "name": "Alysrazor",
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Druides de la Flamme"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Faucon de feu",
+      "hint2": "Druide de la flamme transformée en oiseau de feu géant"
+    },
+    {
+      "id": "chambellan-forteramure",
+      "name": "Chambellan Forteramure",
+      "aliases": [
+        "Fandral (Terres de Feu)",
+        "Majordomo Staghelm"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Druide",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Druides de la Flamme"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chambellan de Ragnaros",
+      "hint2": "Fandral Forteramure devenu gardien du seigneur du feu"
+    },
+    {
+      "id": "darius-crowley",
+      "name": "Darius Crowley",
+      "aliases": [
+        "Seigneur Darius Crowley"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Worgen",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Gilnéas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur de Gilnéas",
+      "hint2": "Rebelle gilnéen devenu allié de Genn"
+    },
+    {
+      "id": "jin-do-le-briseur-de-dieux",
+      "name": "Jin'do le Briseur de dieux",
+      "aliases": [
+        "Jin'do",
+        "Jin'do le Maléficieur",
+        "Jin'do the Godbreaker"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Chaman",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Tribu Gurubashi"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Briseur de dieux",
+      "hint2": "Prêtre troll qui a voulu asservir les dieux de Zul'Gurub"
+    },
+    {
+      "id": "maitre-de-guerre-corne-noire",
+      "name": "Maître de guerre Corne-Noire",
+      "aliases": [
+        "Corne-Noire",
+        "Warmaster Blackhorn"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Tauren",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Marteau du crépuscule"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Maître de guerre",
+      "hint2": "Tauren du crépuscule qui commande la canonnière Brise-ciel"
+    },
+    {
+      "id": "murozond",
+      "name": "Murozond",
+      "aliases": [
+        "Nozdormu infini"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique infini"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Voleur du temps",
+      "hint2": "Futur corrompu de Nozdormu, chef du vol infini"
+    },
+    {
+      "id": "neptulon",
+      "name": "Neptulon",
+      "aliases": [
+        "Le Chasse-marée"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Seigneurs élémentaires"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur des marées",
+      "hint2": "Seigneur élémentaire de l'eau, ennemi des nagas"
+    },
+    {
+      "id": "seigneur-godfrey",
+      "name": "Seigneur Godfrey",
+      "aliases": [
+        "Godfrey",
+        "Lord Godfrey"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Gilnéas",
+        "Réprouvés"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Seigneur de Gilnéas",
+      "hint2": "Noble gilnéen relevé par Sylvanas avant de la trahir"
+    },
+    {
+      "id": "tess-grisetete",
+      "name": "Tess Grisetête",
+      "aliases": [
+        "Princesse Tess",
+        "Tess Greymane"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Voleur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Gilnéas",
+        "SI:7"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Princesse de Gilnéas",
+      "hint2": "Fille de Genn devenue espionne et cheffe des rebelles"
+    },
+    {
+      "id": "therazane",
+      "name": "Therazane",
+      "aliases": [
+        "La Mère de pierre"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Seigneurs élémentaires"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Mère de pierre",
+      "hint2": "Seigneur élémentaire de la terre qui règne sur le Tréfonds"
+    },
+    {
+      "id": "ultraxion",
+      "name": "Ultraxion",
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique du crépuscule"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Dragon du crépuscule",
+      "hint2": "Le plus puissant des dragons du crépuscule à l'Âme des dragons"
+    },
+    {
+      "id": "erudax",
+      "name": "Erudax",
+      "firstAppearance": "Cataclysm",
+      "gender": "Homme",
+      "race": "C'Thrax",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Marteau du crépuscule"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Duc des profondeurs",
+      "hint2": "Sans-visage qui domine Grim Batol"
+    },
+    {
+      "id": "lorna-crowley",
+      "name": "Lorna Crowley",
+      "aliases": [
+        "Commandante Lorna Crowley"
+      ],
+      "firstAppearance": "Cataclysm",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Gilnéas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Commandante",
+      "hint2": "Fille de Darius Crowley"
+    },
+    {
+      "id": "chen-brune-d-orage",
+      "name": "Chen Brune d'Orage",
+      "aliases": [
+        "Chen",
+        "Chen Stormstout"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Neutre",
+      "affiliation": [
+        "Brasserie Brune d'Orage"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Maître brasseur",
+      "hint2": "Pandaren voyageur, ami de Thrall et de Rexxar"
+    },
+    {
+      "id": "chroniqueur-cho",
+      "name": "Chroniqueur Cho",
+      "aliases": [
+        "Cho",
+        "Lorewalker Cho"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Neutre",
+      "affiliation": [
+        "Chroniqueurs"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chroniqueur",
+      "hint2": "Conteur pandaren qui raconte les légendes de la Pandarie"
+    },
+    {
+      "id": "lei-shen",
+      "name": "Lei Shen",
+      "aliases": [
+        "Le Roi-tonnerre"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Mogu",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire mogu"
+      ],
+      "origin": "Pandarie",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Roi-tonnerre",
+      "hint2": "Premier empereur mogu, ressuscité par les Zandalari"
+    },
+    {
+      "id": "taran-zhu",
+      "name": "Taran Zhu",
+      "aliases": [
+        "Seigneur Taran Zhu"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Neutre",
+      "affiliation": [
+        "Pandashan"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Seigneur du Pandashan",
+      "hint2": "Chef des Pandashan, gardiens contre les sha"
+    },
+    {
+      "id": "xuen",
+      "name": "Xuen",
+      "aliases": [
+        "Le Tigre blanc"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Céleste",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Auguste Conclave"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Tigre blanc",
+      "hint2": "Auguste céleste de la force"
+    },
+    {
+      "id": "aysa-poete-des-nuages",
+      "name": "Aysa Poète des Nuages",
+      "aliases": [
+        "Aysa",
+        "Aysa Cloudsinger"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Femme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Tushui"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maîtresse Tushui",
+      "hint2": "Moine pandarène de l'île Vagabonde qui a rejoint l'Alliance"
+    },
+    {
+      "id": "chi-ji",
+      "name": "Chi-Ji",
+      "aliases": [
+        "La Grue rouge"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Céleste",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Auguste Conclave"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Grue rouge",
+      "hint2": "Auguste céleste de l'espoir"
+    },
+    {
+      "id": "empereur-shaohao",
+      "name": "Empereur Shaohao",
+      "aliases": [
+        "Shaohao",
+        "Emperor Shaohao"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Neutre",
+      "affiliation": [
+        "Empire pandaren"
+      ],
+      "origin": "Pandarie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Dernier empereur pandaren",
+      "hint2": "Empereur qui a voilé la Pandarie dans la brume"
+    },
+    {
+      "id": "grande-imperatrice-shek-zeer",
+      "name": "Grande impératrice Shek'zeer",
+      "aliases": [
+        "Shek'zeer",
+        "Grand Empress Shek'zeer"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Femme",
+      "race": "Mantide",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire mantide"
+      ],
+      "origin": "Pandarie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Grande impératrice",
+      "hint2": "Reine des mantides corrompue par le Sha de la peur"
+    },
+    {
+      "id": "horridon",
+      "name": "Horridon",
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Aucun",
+      "race": "Bête",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire zandalari"
+      ],
+      "origin": "Zandalar",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Bête de Zandalar",
+      "hint2": "Dinosaure monstrueux du trône du Tonnerre"
+    },
+    {
+      "id": "ji-patte-de-feu",
+      "name": "Ji Patte de Feu",
+      "aliases": [
+        "Ji",
+        "Ji Firepaw"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Huojin"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maître Huojin",
+      "hint2": "Moine pandaren de l'île Vagabonde qui a rejoint la Horde"
+    },
+    {
+      "id": "li-li-brune-d-orage",
+      "name": "Li Li Brune d'Orage",
+      "aliases": [
+        "Li Li",
+        "Li Li Stormstout"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Femme",
+      "race": "Pandaren",
+      "class": "Moine",
+      "faction": "Neutre",
+      "affiliation": [
+        "Brasserie Brune d'Orage"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Exploratrice",
+      "hint2": "Nièce aventureuse de Chen"
+    },
+    {
+      "id": "malkorok",
+      "name": "Malkorok",
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Kor'kron",
+        "Horde"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chef des Kor'kron",
+      "hint2": "Bras droit de Garrosh au siège d'Orgrimmar"
+    },
+    {
+      "id": "nazgrim",
+      "name": "Nazgrim",
+      "aliases": [
+        "Seigneur de la mort Nazgrim"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Chevaliers de la Lame d'ébène"
+      ],
+      "origin": "Draenor",
+      "status": "Mort-vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort-vivant",
+          "from": "Legion"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Général de la Horde",
+      "hint2": "Orc loyal relevé en chevalier de la mort"
+    },
+    {
+      "id": "niuzao",
+      "name": "Niuzao",
+      "aliases": [
+        "Le Buffle noir"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Céleste",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Auguste Conclave"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Buffle noir",
+      "hint2": "Auguste céleste de la ténacité"
+    },
+    {
+      "id": "ordos",
+      "name": "Ordos",
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Yaungol",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Sha"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Seigneur de feu",
+      "hint2": "Yaungol immortel trônant au sommet de l'île du Temps figé"
+    },
+    {
+      "id": "sha-de-l-orgueil",
+      "name": "Sha de l'orgueil",
+      "aliases": [
+        "Sha of Pride"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Aucun",
+      "race": "Sha",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Sha"
+      ],
+      "origin": "Pandarie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Sha de l'orgueil",
+      "hint2": "Sha réveillé sous la Vallée de l'Éternel printemps"
+    },
+    {
+      "id": "sha-de-la-peur",
+      "name": "Sha de la peur",
+      "aliases": [
+        "Sha of Fear"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Aucun",
+      "race": "Sha",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Sha"
+      ],
+      "origin": "Pandarie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Sha de la peur",
+      "hint2": "Incarnation de la peur qui a corrompu l'Empire mantide"
+    },
+    {
+      "id": "yu-lon",
+      "name": "Yu'lon",
+      "aliases": [
+        "Le Serpent de jade"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Femme",
+      "race": "Céleste",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Auguste Conclave"
+      ],
+      "origin": "Pandarie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Serpent de jade",
+      "hint2": "Auguste céleste de la sagesse"
+    },
+    {
+      "id": "zul-le-prophete",
+      "name": "Zul le Prophète",
+      "aliases": [
+        "Zul"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Prêtre",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire zandalari",
+        "Dieux très anciens"
+      ],
+      "origin": "Zandalar",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Le Prophète",
+      "hint2": "Prophète zandalari qui a servi G'huun"
+    },
+    {
+      "id": "qwon-de-fer",
+      "name": "Qwon de fer",
+      "aliases": [
+        "Qwon",
+        "Iron Qon"
+      ],
+      "firstAppearance": "Mists of Pandaria",
+      "gender": "Homme",
+      "race": "Mogu",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Empire mogu"
+      ],
+      "origin": "Pandarie",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Maître des quilens",
+      "hint2": "Fils de Lei Shen chevauchant des quilens"
+    },
+    {
+      "id": "grommash-hurlenfer",
+      "name": "Grommash Hurlenfer",
+      "aliases": [
+        "Grom",
+        "Grommash",
+        "Grommash Hellscream"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Clan Chanteguerre",
+        "Horde de fer"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Chef du clan Chanteguerre",
+      "hint2": "Héros orc qui a tué Mannoroth, chef de la Horde de fer"
+    },
+    {
+      "id": "gul-dan",
+      "name": "Gul'dan",
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Démoniste",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente",
+        "Conseil des Ombres"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Legion"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Démoniste de la Légion",
+      "hint2": "Démoniste orc qui a corrompu les orcs par le sang des démons"
+    },
+    {
+      "id": "leeroy-jenkins",
+      "name": "Leeroy Jenkins",
+      "aliases": [
+        "Leeroy"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Paladin légendaire",
+      "hint2": "Joueur devenu mème pour son cri de guerre"
+    },
+    {
+      "id": "draka",
+      "name": "Draka",
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Femme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Clan Loup-de-Givre"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Mère de Thrall",
+      "hint2": "Épouse de Durotan, revenue en Ombreterre"
+    },
+    {
+      "id": "durotan",
+      "name": "Durotan",
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Clan Loup-de-Givre"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chef du clan Loup-de-Givre",
+      "hint2": "Père de Thrall"
+    },
+    {
+      "id": "kilrogg-oeil-mort",
+      "name": "Kilrogg Oeil-Mort",
+      "aliases": [
+        "Kilrogg",
+        "Kilrogg Deadeye"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Horde de fer",
+        "Clan Main-Sanglante"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chef du clan Main-Sanglante",
+      "hint2": "Orc qui s'est arraché un œil pour voir sa mort"
+    },
+    {
+      "id": "main-noire",
+      "name": "Main-Noire",
+      "aliases": [
+        "Blackhand"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Horde de fer",
+        "Clan Rochenoire"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chef de guerre de la Horde de fer",
+      "hint2": "Chef du clan Rochenoire, maître de la fonderie"
+    },
+    {
+      "id": "ner-zhul",
+      "name": "Ner'zhul",
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Chaman",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Horde de fer",
+        "Clan Ombrelune"
+      ],
+      "origin": "Draenor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chef du clan Ombrelune",
+      "hint2": "Chaman orc qui deviendra le premier Roi-liche"
+    },
+    {
+      "id": "orgrim-marteau-du-destin",
+      "name": "Orgrim Marteau-du-Destin",
+      "aliases": [
+        "Orgrim",
+        "Orgrim Doomhammer"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Orc",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Clan Rochenoire"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Chef de guerre de la Horde",
+      "hint2": "Porteur du Marteau-du-Destin, mentor de Thrall"
+    },
+    {
+      "id": "yrel",
+      "name": "Yrel",
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Femme",
+      "race": "Draeneï",
+      "class": "Paladin",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Lumière sacrée"
+      ],
+      "origin": "Draenor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Exarque",
+      "hint2": "Draeneï de Draenor devenue reine de la Lumière"
+    },
+    {
+      "id": "arator-le-redempteur",
+      "name": "Arator le Rédempteur",
+      "aliases": [
+        "Arator",
+        "Arator Windrunner"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Homme",
+      "race": "Demi-elfe",
+      "class": "Paladin",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Armée de la Lumière"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Rédempteur",
+      "hint2": "Fils d'Alleria et Turalyon"
+    },
+    {
+      "id": "velhari-la-despote",
+      "name": "Velhari la Despote",
+      "aliases": [
+        "Velhari",
+        "Tyrant Velhari"
+      ],
+      "firstAppearance": "Warlords of Draenor",
+      "gender": "Femme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Argus",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "La Despote",
+      "hint2": "Eredar qui impose sa loi dans la citadelle des Flammes infernales"
+    },
+    {
+      "id": "sargeras",
+      "name": "Sargeras",
+      "aliases": [
+        "Le Titan noir"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Titan",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente",
+        "Panthéon"
+      ],
+      "origin": "Cosmos",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Le Titan noir",
+      "hint2": "Titan déchu, fondateur et maître de la Légion ardente"
+    },
+    {
+      "id": "alleria-coursevent",
+      "name": "Alleria Coursevent",
+      "aliases": [
+        "Alleria",
+        "Alleria Windrunner"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Haut-elfe",
+      "class": "Chasseur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Armée de la Lumière"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Inconnu",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Midnight"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Forestière du Vide",
+      "hint2": "Sœur aînée de Sylvanas qui manie le Vide"
+    },
+    {
+      "id": "argus-l-annihilateur",
+      "name": "Argus l'Annihilateur",
+      "aliases": [
+        "Argus",
+        "Aman'Thul",
+        "Argus the Unmaker"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Titan",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente"
+      ],
+      "origin": "Cosmos",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "L'Annihilateur",
+      "hint2": "Âme-monde titanesque corrompue par Sargeras"
+    },
+    {
+      "id": "calia-menethil",
+      "name": "Calia Menethil",
+      "aliases": [
+        "Calia"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Prêtre",
+      "faction": "Horde",
+      "factionTimeline": [
+        {
+          "value": "Neutre"
+        },
+        {
+          "value": "Horde",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "affiliation": [
+        "Réprouvés",
+        "Horde",
+        "Kyrians"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort-vivant",
+          "from": "Battle for Azeroth"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Princesse de Lordaeron",
+      "hint2": "Sœur d'Arthas devenue Réprouvée de la Lumière"
+    },
+    {
+      "id": "cenarius",
+      "name": "Cénarius",
+      "aliases": [
+        "Le Seigneur de la forêt",
+        "Cenarius"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Demi-dieu",
+      "class": "Druide",
+      "faction": "Neutre",
+      "affiliation": [
+        "Cercle cénarien"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Seigneur de la forêt",
+      "hint2": "Demi-dieu de la nature, maître de Malfurion"
+    },
+    {
+      "id": "ebyssian",
+      "name": "Ebyssian",
+      "aliases": [
+        "Corne-Ébène",
+        "Ebonhorn"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Chaman",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique noir",
+        "Aspects draconiques",
+        "Tribu de Haut-Roc"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aspect de la terre",
+      "hint2": "Fils d'Aile de mort caché sous l'apparence d'un tauren"
+    },
+    {
+      "id": "helya",
+      "name": "Helya",
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Val'kyr",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Helheim"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Maîtresse de Helheim",
+      "hint2": "Ancienne Eyja devenue reine des morts vrykuls"
+    },
+    {
+      "id": "odyn",
+      "name": "Odyn",
+      "aliases": [
+        "Le Père de tous"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Gardien titanesque",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Gardiens titanesques",
+        "Valarjar"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Père de tous",
+      "hint2": "Gardien des valarjar dans la salle de la Vaillance"
+    },
+    {
+      "id": "premiere-arcaniste-thalyssra",
+      "name": "Première arcaniste Thalyssra",
+      "aliases": [
+        "Thalyssra"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Sacrenuit",
+      "class": "Mage",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Sacrenuit"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Première arcaniste",
+      "hint2": "Cheffe des Souffrenuits révoltés contre Élisande"
+    },
+    {
+      "id": "tichondrius",
+      "name": "Tichondrius",
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente",
+        "Nathrezim"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur de l'effroi",
+      "hint2": "Nathrezim qui a donné le crâne de Gul'dan à Illidan"
+    },
+    {
+      "id": "turalyon",
+      "name": "Turalyon",
+      "aliases": [
+        "Grand-maître Turalyon"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Armée de la Lumière",
+        "Main d'argent"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Inconnu",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Inconnu",
+          "from": "Midnight"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Généralissime de l'Armée de la Lumière",
+      "hint2": "Héros de la deuxième guerre revenu d'Argus, époux d'Alleria"
+    },
+    {
+      "id": "xavius",
+      "name": "Xavius",
+      "aliases": [
+        "Seigneur du Cauchemar"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Satyre",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Cauchemar d'émeraude",
+        "Légion ardente"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Seigneur du Cauchemar",
+      "hint2": "Premier satyre, conseiller d'Azshara"
+    },
+    {
+      "id": "aggramar",
+      "name": "Aggramar",
+      "aliases": [
+        "Le Vengeur"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Titan",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Légion ardente",
+        "Panthéon"
+      ],
+      "origin": "Cosmos",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Vengeur",
+      "hint2": "Titan corrompu au service de Sargeras"
+    },
+    {
+      "id": "grande-magistrice-elisande",
+      "name": "Grande magistrice Élisande",
+      "aliases": [
+        "Élisande",
+        "Elisande"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Sacrenuit",
+      "class": "Mage",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Sacrenuit",
+        "Légion ardente"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Grande magistrice",
+      "hint2": "Reine de Suramar alliée à la Légion"
+    },
+    {
+      "id": "jace-sombretisse",
+      "name": "Jace Sombretisse",
+      "aliases": [
+        "Jace",
+        "Jace Darkweaver"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Chasseur de démons",
+      "faction": "Neutre",
+      "affiliation": [
+        "Illidari"
+      ],
+      "origin": "Kalimdor",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chasseur de démons",
+      "hint2": "Illidari qui a ramené les chasseurs de démons au Mardum"
+    },
+    {
+      "id": "kayn-solfurie",
+      "name": "Kayn Solfurie",
+      "aliases": [
+        "Kayn",
+        "Kayn Sunfury"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Elfe de sang",
+      "class": "Chasseur de démons",
+      "faction": "Neutre",
+      "affiliation": [
+        "Illidari"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chasseur de démons illidari",
+      "hint2": "Lieutenant fanatique d'Illidan"
+    },
+    {
+      "id": "lothraxion",
+      "name": "Lothraxion",
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Démon",
+      "class": "Paladin",
+      "faction": "Ennemi",
+      "factionTimeline": [
+        {
+          "value": "Neutre"
+        },
+        {
+          "value": "Ennemi",
+          "from": "Midnight"
+        }
+      ],
+      "affiliation": [
+        "Armée de la Lumière"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Midnight"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Seigneur de l'effroi de la Lumière",
+      "hint2": "Nathrezim converti à la Lumière, chef des forces de Xe'ra"
+    },
+    {
+      "id": "mayla-haut-roc",
+      "name": "Mayla Haut-Roc",
+      "aliases": [
+        "Mayla",
+        "Mayla Highmountain"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Tauren",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Tribu de Haut-Roc"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Grande cheffe de Haut-Roc",
+      "hint2": "Unificatrice des tribus de Haut-Roc"
+    },
+    {
+      "id": "skovald-le-dieu-roi",
+      "name": "Skovald le Dieu-Roi",
+      "aliases": [
+        "Skovald",
+        "God-King Skovald"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Vrykul",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vrykuls",
+        "Légion ardente"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Dieu-Roi",
+      "hint2": "Vrykul qui a revendiqué l'Égide d'Aggramar"
+    },
+    {
+      "id": "stellagosa",
+      "name": "Stellagosa",
+      "firstAppearance": "Legion",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bleu"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fille de Sénégos",
+      "hint2": "Jeune dragonne bleue d'Azsuna"
+    },
+    {
+      "id": "senegos",
+      "name": "Sénégos",
+      "aliases": [
+        "Senegos"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique bleu"
+      ],
+      "origin": "Îles Brisées",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chef de l'Azurailes",
+      "hint2": "Vieux dragon bleu d'Azsuna"
+    },
+    {
+      "id": "ursoc",
+      "name": "Ursoc",
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Demi-dieu",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Cauchemar d'émeraude"
+      ],
+      "origin": "Norfendre",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Demi-dieu ours",
+      "hint2": "Ancien des ours corrompu par le Cauchemar"
+    },
+    {
+      "id": "xe-ra",
+      "name": "Xe'ra",
+      "firstAppearance": "Legion",
+      "gender": "Aucun",
+      "race": "Naaru",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Armée de la Lumière"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Naaru",
+      "hint2": "Naaru qui a voulu faire d'Illidan un élu de la Lumière"
+    },
+    {
+      "id": "meryl-gangrorage",
+      "name": "Meryl Gangrorage",
+      "aliases": [
+        "Meryl",
+        "Meryl Felstorm"
+      ],
+      "firstAppearance": "Legion",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Mage",
+      "faction": "Neutre",
+      "affiliation": [
+        "Tirisgarde",
+        "Kirin Tor"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Mort-vivant",
+      "difficulty": "Impossible",
+      "hint1": "Archimage du Tirisgarde",
+      "hint2": "Ancien membre du Conseil de Tirisfal"
+    },
+    {
+      "id": "n-zoth",
+      "name": "N'Zoth",
+      "aliases": [
+        "Le Corrupteur"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Aucun",
+      "race": "Dieu très ancien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Azeroth",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Corrupteur",
+      "hint2": "Dieu très ancien libéré de sa prison à Ny'alotha"
+    },
+    {
+      "id": "bwonsamdi",
+      "name": "Bwonsamdi",
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Loa",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Loas"
+      ],
+      "origin": "Zandalar",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Loa de la mort",
+      "hint2": "Loa des morts qui pactise avec Talanji"
+    },
+    {
+      "id": "g-huun",
+      "name": "G'huun",
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Aucun",
+      "race": "Dieu très ancien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Zandalar",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Dieu du sang",
+      "hint2": "Dieu artificiel créé par les titans et enfermé dans Uldir"
+    },
+    {
+      "id": "katherine-portvaillant",
+      "name": "Katherine Portvaillant",
+      "aliases": [
+        "Dame Katherine",
+        "Katherine Proudmoore"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Aucune",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Kul Tiras"
+      ],
+      "origin": "Kul Tiras",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Grande amirale de Kul Tiras",
+      "hint2": "Mère de Jaina"
+    },
+    {
+      "id": "merithra",
+      "name": "Mérithra",
+      "aliases": [
+        "Merithra"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Druide",
+      "faction": "Neutre",
+      "affiliation": [
+        "Vol draconique vert",
+        "Aspects draconiques"
+      ],
+      "origin": "Rêve d'émeraude",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aspect du rêve",
+      "hint2": "Fille d'Ysera, nouvelle aspect du vol vert"
+    },
+    {
+      "id": "roi-rastakhan",
+      "name": "Roi Rastakhan",
+      "aliases": [
+        "Rastakhan"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Aucune",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Empire zandalari"
+      ],
+      "origin": "Zandalar",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Roi de Zandalar",
+      "hint2": "Dernier roi zandalari, tué à la bataille de Dazar'alor"
+    },
+    {
+      "id": "talanji",
+      "name": "Talanji",
+      "aliases": [
+        "Princesse Talanji",
+        "Reine Talanji"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Femme",
+      "race": "Troll",
+      "class": "Prêtre",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Empire zandalari"
+      ],
+      "origin": "Zandalar",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Reine de Zandalar",
+      "hint2": "Fille de Rastakhan qui a rallié la Horde"
+    },
+    {
+      "id": "xal-atath",
+      "name": "Xal'atath",
+      "aliases": [
+        "La Lame du Roi noir"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Femme",
+      "race": "Éthérien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Néant"
+      ],
+      "origin": "Néant",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Messagère du Vide",
+      "hint2": "Ancienne dague du Vide devenue l'héraut de l'apocalypse"
+    },
+    {
+      "id": "derek-portvaillant",
+      "name": "Derek Portvaillant",
+      "aliases": [
+        "Derek",
+        "Derek Proudmoore"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Guerrier",
+      "faction": "Horde",
+      "affiliation": [
+        "Réprouvés",
+        "Kul Tiras"
+      ],
+      "origin": "Kul Tiras",
+      "status": "Mort-vivant",
+      "difficulty": "Difficile",
+      "hint1": "Frère de Jaina",
+      "hint2": "Fils de Daelin ressuscité en Réprouvé"
+    },
+    {
+      "id": "flynn-bellebrise",
+      "name": "Flynn Bellebrise",
+      "aliases": [
+        "Flynn",
+        "Flynn Fairwind"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Humain",
+      "class": "Voleur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Kul Tiras"
+      ],
+      "origin": "Kul Tiras",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Pirate",
+      "hint2": "Bandit charmeur qui aide les héros à Boralus"
+    },
+    {
+      "id": "gonk",
+      "name": "Gonk",
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Loa",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Loas"
+      ],
+      "origin": "Zandalar",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Loa du raptor",
+      "hint2": "Loa des raptors, patron des chasseurs zandalari"
+    },
+    {
+      "id": "roi-mecagone",
+      "name": "Roi Mécagone",
+      "aliases": [
+        "Mécagone",
+        "King Mechagon"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Mécagnome",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Mécagone"
+      ],
+      "origin": "Kul Tiras",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Roi de Mécagone",
+      "hint2": "Souverain mécanique qui voulait remplacer toute chair"
+    },
+    {
+      "id": "taelia-fordragon",
+      "name": "Taelia Fordragon",
+      "aliases": [
+        "Taelia"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Alliance",
+        "Kul Tiras"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Écuyère de Boralus",
+      "hint2": "Fille de Bolvar élevée à Kul Tiras"
+    },
+    {
+      "id": "zekhan",
+      "name": "Zekhan",
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "Troll",
+      "class": "Chasseur",
+      "faction": "Horde",
+      "affiliation": [
+        "Horde",
+        "Tribu Sombrelance"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chasseur Sombrelance",
+      "hint2": "Protégé de Saurcroc et ami de Lor'themar"
+    },
+    {
+      "id": "mythrax",
+      "name": "Mythrax",
+      "aliases": [
+        "Mythrax le Disloqueur"
+      ],
+      "firstAppearance": "Battle for Azeroth",
+      "gender": "Homme",
+      "race": "C'Thrax",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Zandalar",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Le Disloqueur",
+      "hint2": "Serviteur sans visage de G'huun à Uldir"
+    },
+    {
+      "id": "sire-denathrius",
+      "name": "Sire Denathrius",
+      "aliases": [
+        "Denathrius"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Éternel",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Venthyrs"
+      ],
+      "origin": "Ombreterre",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Maître de Revendreth",
+      "hint2": "Éternel des venthyrs, allié secret du Geôlier"
+    },
+    {
+      "id": "zovaal",
+      "name": "Zovaal",
+      "aliases": [
+        "Le Geôlier"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Éternel",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Forces du Geôlier"
+      ],
+      "origin": "Ombreterre",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Geôlier",
+      "hint2": "Éternel qui voulait réécrire la réalité depuis l'Antre"
+    },
+    {
+      "id": "deva",
+      "name": "Déva",
+      "aliases": [
+        "Devos"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Kyrian",
+      "class": "Guerrier",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Kyrians",
+        "Forces du Geôlier"
+      ],
+      "origin": "Ombreterre",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Paragon déchue",
+      "hint2": "Kyriane passée au Geôlier"
+    },
+    {
+      "id": "general-draven",
+      "name": "Général Draven",
+      "aliases": [
+        "Draven",
+        "General Draven"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Venthyr",
+      "class": "Guerrier",
+      "faction": "Neutre",
+      "affiliation": [
+        "Venthyrs"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Général des venthyrs",
+      "hint2": "Commandant de Revendreth rallié au prince Renathal"
+    },
+    {
+      "id": "kleia",
+      "name": "Kléia",
+      "aliases": [
+        "Kleia"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Kyrian",
+      "class": "Guerrier",
+      "faction": "Neutre",
+      "affiliation": [
+        "Kyrians"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ascendée",
+      "hint2": "Kyriane qui accompagne les héros au Bastion"
+    },
+    {
+      "id": "kyrestia-l-ainee",
+      "name": "Kyrestia l'Aînée",
+      "aliases": [
+        "Archonte",
+        "Kyrestia",
+        "Kyrestia the Firstborne"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Éternel",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Kyrians"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "L'Archonte",
+      "hint2": "Dirigeante des kyrians au Bastion"
+    },
+    {
+      "id": "primus",
+      "name": "Primus",
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Éternel",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Nécro-seigneurs"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Primus",
+      "hint2": "Éternel fondateur de Maldraxxus"
+    },
+    {
+      "id": "prince-renathal",
+      "name": "Prince Rénathal",
+      "aliases": [
+        "Renathal",
+        "Prince Renathal"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Venthyr",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Venthyrs"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Prince de Revendreth",
+      "hint2": "Fils de Denathrius qui s'est rebellé contre lui"
+    },
+    {
+      "id": "reine-de-l-hiver",
+      "name": "Reine de l'hiver",
+      "aliases": [
+        "Winter Queen"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Éternel",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Faë nocturnes"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Reine de l'hiver",
+      "hint2": "Dirigeante des faë nocturnes d'Ardenweald"
+    },
+    {
+      "id": "rygelon",
+      "name": "Rygelon",
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Constellaire",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Forces du Geôlier"
+      ],
+      "origin": "Cosmos",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Constellaire",
+      "hint2": "Constellaire au service du Geôlier dans le Sépulcre"
+    },
+    {
+      "id": "ve-nari",
+      "name": "Ve'nari",
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Négociant",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Négociants"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Négociante",
+      "hint2": "Courtier qui troque dans l'Antre"
+    },
+    {
+      "id": "dame-baie-de-lune",
+      "name": "Dame Baie-de-Lune",
+      "aliases": [
+        "Baie-de-Lune",
+        "Lady Moonberry"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Faë",
+      "class": "Druide",
+      "faction": "Neutre",
+      "affiliation": [
+        "Faë nocturnes"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Dame des faë",
+      "hint2": "Faë espiègle de la cour d'Ardenweald"
+    },
+    {
+      "id": "dame-inerva-sombreveine",
+      "name": "Dame Inerva Sombreveine",
+      "aliases": [
+        "Inerva",
+        "Lady Inerva Darkvein"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Venthyr",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Venthyrs"
+      ],
+      "origin": "Ombreterre",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Dame de la Cour",
+      "hint2": "Venthyr du château Nathria qui collecte l'anima"
+    },
+    {
+      "id": "kin-tessa",
+      "name": "Kin'tessa",
+      "firstAppearance": "Shadowlands",
+      "gender": "Femme",
+      "race": "Démon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Nathrezim",
+        "Forces du Geôlier"
+      ],
+      "origin": "Néant distordant",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Seigneur de l'effroi",
+      "hint2": "Nathrezim des Seigneurs de l'effroi du Sépulcre"
+    },
+    {
+      "id": "pocopoc",
+      "name": "Pocopoc",
+      "firstAppearance": "Shadowlands",
+      "gender": "Aucun",
+      "race": "Automa",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Automa"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Automa",
+      "hint2": "Petit robot attachant de Zereth Mortis"
+    },
+    {
+      "id": "pelagos",
+      "name": "Pélagos",
+      "aliases": [
+        "Pelagos"
+      ],
+      "firstAppearance": "Shadowlands",
+      "gender": "Homme",
+      "race": "Kyrian",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Kyrians"
+      ],
+      "origin": "Ombreterre",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Arbitre",
+      "hint2": "Kyrian devenu le nouvel Arbitre d'Ombreterre"
+    },
+    {
+      "id": "fyrakka",
+      "name": "Fyrakka",
+      "aliases": [
+        "Fyrakk"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Primalistes",
+        "Incarnations primordiales"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "L'Embrasé",
+      "hint2": "Incarnation du feu qui attaque Amirdrassil"
+    },
+    {
+      "id": "raszageth",
+      "name": "Raszageth",
+      "aliases": [
+        "La Mangeuse de tempêtes"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Primalistes",
+        "Incarnations primordiales"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "La Mangeuse de tempêtes",
+      "hint2": "Incarnation de la tempête libérée au caveau des Incarnations"
+    },
+    {
+      "id": "iridikron",
+      "name": "Iridikron",
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Incarnations primordiales"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "L'Écailles-de-pierre",
+      "hint2": "Incarnation de la terre alliée à Xal'atath"
+    },
+    {
+      "id": "kurog-totem-sinistre",
+      "name": "Kurog Totem-Sinistre",
+      "aliases": [
+        "Kurog",
+        "Kurog Grimtotem"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Tauren",
+      "class": "Chaman",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Totem-Sinistre",
+        "Primalistes"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Chef des Totem-Sinistre",
+      "hint2": "Tauren qui a volé le pouvoir des élémentaires"
+    },
+    {
+      "id": "nymue",
+      "name": "Nymue",
+      "aliases": [
+        "Tisseuse du cycle"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Femme",
+      "race": "Dryade",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Rêve d'émeraude"
+      ],
+      "origin": "Rêve d'émeraude",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Tisseuse du cycle",
+      "hint2": "Esprit sylvestre corrompu dans Amirdrassil"
+    },
+    {
+      "id": "squammandant-sarkareth",
+      "name": "Squammandant Sarkareth",
+      "aliases": [
+        "Sarkareth",
+        "Scalecommander Sarkareth"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Dracthyr",
+      "class": "Évocateur",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Vol draconique noir"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Squammandant",
+      "hint2": "Dracthyr fanatique qui a ouvert les Zaralek"
+    },
+    {
+      "id": "tindral-vifsage",
+      "name": "Tindral Vifsage",
+      "aliases": [
+        "Tindral",
+        "Tindral Sageswift"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Elfe de la nuit",
+      "class": "Druide",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Druides de la Flamme"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Druide de la flamme",
+      "hint2": "Druide qui a attaqué Amirdrassil aux côtés de Fyrakka"
+    },
+    {
+      "id": "vyranoth",
+      "name": "Vyranoth",
+      "firstAppearance": "Dragonflight",
+      "gender": "Femme",
+      "race": "Dragon",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Incarnations primordiales",
+        "Aspects draconiques"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Incarnation de glace",
+      "hint2": "Proto-dragon qui a rejoint les Aspects"
+    },
+    {
+      "id": "dathea-claquetempete",
+      "name": "Dathéa Claquetempête",
+      "aliases": [
+        "Dathéa",
+        "Dathea Stormlash"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Femme",
+      "race": "Elfe de la nuit",
+      "class": "Chaman",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Primalistes"
+      ],
+      "origin": "Kalimdor",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Ascendante",
+      "hint2": "Élue primaliste de la tempête"
+    },
+    {
+      "id": "fumeron",
+      "name": "Fumeron",
+      "aliases": [
+        "Smolderon"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Élémentaire",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Primalistes"
+      ],
+      "origin": "Plans élémentaires",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Seigneur des flammes",
+      "hint2": "Seigneur élémentaire au service de Fyrakka"
+    },
+    {
+      "id": "squammandant-azurathel",
+      "name": "Squammandant Azurathel",
+      "aliases": [
+        "Azurathel",
+        "Scalecommander Azurathel"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Homme",
+      "race": "Dracthyr",
+      "class": "Évocateur",
+      "faction": "Alliance",
+      "affiliation": [
+        "Vol draconique noir",
+        "Alliance"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Squammandant",
+      "hint2": "Dracthyr qui a rejoint l'Alliance"
+    },
+    {
+      "id": "squammandante-ardenthal",
+      "name": "Squammandante Ardenthal",
+      "aliases": [
+        "Emberthal",
+        "Ardenthal",
+        "Scalecommander Emberthal"
+      ],
+      "firstAppearance": "Dragonflight",
+      "gender": "Femme",
+      "race": "Dracthyr",
+      "class": "Évocateur",
+      "faction": "Horde",
+      "affiliation": [
+        "Vol draconique noir",
+        "Horde"
+      ],
+      "origin": "Îles aux Dragons",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Squammandante",
+      "hint2": "Dracthyr qui a rejoint la Horde"
+    },
+    {
+      "id": "faerin-lothar",
+      "name": "Faerin Lothar",
+      "aliases": [
+        "Faerin"
+      ],
+      "firstAppearance": "The War Within",
+      "gender": "Femme",
+      "race": "Humain",
+      "class": "Paladin",
+      "faction": "Neutre",
+      "affiliation": [
+        "Arathis"
+      ],
+      "origin": "Khaz Algar",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Capitaine de Hallowfall",
+      "hint2": "Descendante des Lothar qui défend le Hallowfall arathi"
+    },
+    {
+      "id": "reine-ansurek",
+      "name": "Reine Ansurek",
+      "aliases": [
+        "Ansurek",
+        "Queen Ansurek"
+      ],
+      "firstAppearance": "The War Within",
+      "gender": "Femme",
+      "race": "Nérubien",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Nérub'ar"
+      ],
+      "origin": "Khaz Algar",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Reine de Nérub'ar",
+      "hint2": "Reine araignée qui a pactisé avec Xal'atath"
+    },
+    {
+      "id": "veuve-arak-nai",
+      "name": "Veuve Arak'nai",
+      "aliases": [
+        "Arak'nai",
+        "Widow Arak'nai"
+      ],
+      "firstAppearance": "The War Within",
+      "gender": "Femme",
+      "race": "Nérubien",
+      "class": "Voleur",
+      "faction": "Neutre",
+      "affiliation": [
+        "Fils tranchés"
+      ],
+      "origin": "Khaz Algar",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Tisserande",
+      "hint2": "Maîtresse-espionne nérubienne alliée des héros"
+    },
+    {
+      "id": "baelgrim",
+      "name": "Baelgrim",
+      "firstAppearance": "The War Within",
+      "gender": "Homme",
+      "race": "Terrestre",
+      "class": "Guerrier",
+      "faction": "Neutre",
+      "affiliation": [
+        "Terrestres de Dornogal"
+      ],
+      "origin": "Khaz Algar",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Gardien de Dornogal",
+      "hint2": "Terrestre loyal tombé en défendant Khaz Algar"
+    },
+    {
+      "id": "dagran-thaurissan-ii",
+      "name": "Dagran Thaurissan II",
+      "aliases": [
+        "Dagran"
+      ],
+      "firstAppearance": "The War Within",
+      "gender": "Homme",
+      "race": "Nain",
+      "class": "Guerrier",
+      "faction": "Alliance",
+      "affiliation": [
+        "Clan Sombrefer",
+        "Alliance"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Prince des Sombrefer",
+      "hint2": "Fils de Moira, héritier du trône Sombrefer"
+    },
+    {
+      "id": "orweyna",
+      "name": "Orweyna",
+      "firstAppearance": "The War Within",
+      "gender": "Femme",
+      "race": "Haranir",
+      "class": "Druide",
+      "faction": "Neutre",
+      "affiliation": [
+        "Haranir"
+      ],
+      "origin": "Khaz Algar",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Gardienne haranir",
+      "hint2": "Haranir qui protège les racines de Harandar"
+    },
+    {
+      "id": "zul-jarra",
+      "name": "Zul'jarra",
+      "firstAppearance": "Midnight",
+      "gender": "Femme",
+      "race": "Troll",
+      "class": "Chasseur",
+      "faction": "Neutre",
+      "affiliation": [
+        "Tribu Amani"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cheffe des Amani",
+      "hint2": "Petite-fille de Zul'jin qui s'allie aux elfes contre le Vide"
+    },
+    {
+      "id": "belo-ren",
+      "name": "Belo'ren",
+      "aliases": [
+        "Enfant d'Al'ar",
+        "Belo'ren, Child of Al'ar"
+      ],
+      "firstAppearance": "Midnight",
+      "gender": "Aucun",
+      "race": "Phénix",
+      "class": "Aucune",
+      "faction": "Neutre",
+      "affiliation": [
+        "Quel'Thalas"
+      ],
+      "origin": "Royaumes de l'Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Enfant d'Al'ar",
+      "hint2": "Phénix gardien du Puits de soleil blessé par l'Ost dévoreur"
+    },
+    {
+      "id": "chimaerus",
+      "name": "Chimaerus",
+      "aliases": [
+        "Le dieu inrêvé"
+      ],
+      "firstAppearance": "Midnight",
+      "gender": "Aucun",
+      "race": "Entité du Vide",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Armée du Néant"
+      ],
+      "origin": "Rêve d'émeraude",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le dieu inrêvé",
+      "hint2": "Entité cauchemardesque tapie dans la Faille du Rêve"
+    },
+    {
+      "id": "imperator-averzian",
+      "name": "Imperator Averzian",
+      "aliases": [
+        "Averzian"
+      ],
+      "firstAppearance": "Midnight",
+      "gender": "Homme",
+      "race": "Domanaar",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Armée du Néant"
+      ],
+      "origin": "Néant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Imperator de l'Ost dévoreur",
+      "hint2": "Seigneur domanaar qui garde la Flèche du Vide"
+    },
+    {
+      "id": "kith-ix",
+      "name": "Kith'ix",
+      "firstAppearance": "Midnight",
+      "gender": "Aucun",
+      "race": "C'Thrax",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Dieux très anciens"
+      ],
+      "origin": "Azeroth",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Général des Dieux très anciens",
+      "hint2": "C'Thraxxi millénaire réveillé sous Zul'Aman, responsable de la mort de Liadrin"
+    },
+    {
+      "id": "vorasius",
+      "name": "Vorasius",
+      "aliases": [
+        "Béhémoth du Vide"
+      ],
+      "firstAppearance": "Midnight",
+      "gender": "Homme",
+      "race": "Ultradon",
+      "class": "Aucune",
+      "faction": "Ennemi",
+      "affiliation": [
+        "Armée du Néant"
+      ],
+      "origin": "Néant",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Béhémoth du Vide",
+      "hint2": "Monstre géant lancé par Xal'atath contre Quel'Danas"
+    }
+  ]
+}
