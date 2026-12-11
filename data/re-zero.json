@@ -1,0 +1,2340 @@
+{
+  "id": "re-zero",
+  "name": "Re:Zero",
+  "category": "anime",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Inconnu (dragon)."
+    },
+    "race": {
+      "header": "Race",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Humain, Demi-elfe, Elfe, Oni, Homme-bête, Esprit, Géant, Nain, Dragon terrestre… « Inconnu » si l'anime ne le dit pas."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Camp d'une candidate au trône (Emilia, Felt, Crusch, Anastasia, Priscilla), Culte de la Sorcière, Sorcières du péché, Croc de fer, Maison Astrea, Priestella… Orange si au moins une affiliation est commune."
+    },
+    "magic": {
+      "header": "Magie",
+      "fonction": "Multivalue",
+      "description": "Éléments de magie : Feu, Eau (glace comprise), Vent, Terre, Yin, Yang. « Aucune » si le perso ne lance pas de sorts. Orange si un élément est commun."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "order": {
+        "Saison 1": [
+          "Épisode 1",
+          "Épisode 2",
+          "Épisode 3",
+          "Épisode 4",
+          "Épisode 5",
+          "Épisode 6",
+          "Épisode 7",
+          "Épisode 8",
+          "Épisode 9",
+          "Épisode 10",
+          "Épisode 11",
+          "Épisode 12",
+          "Épisode 13",
+          "Épisode 14",
+          "Épisode 15",
+          "Épisode 16",
+          "Épisode 17",
+          "Épisode 18",
+          "Épisode 19",
+          "Épisode 20",
+          "Épisode 21",
+          "Épisode 22",
+          "Épisode 23",
+          "Épisode 24",
+          "Épisode 25"
+        ],
+        "Saison 2": [
+          "Épisode 26",
+          "Épisode 27",
+          "Épisode 28",
+          "Épisode 29",
+          "Épisode 30",
+          "Épisode 31",
+          "Épisode 32",
+          "Épisode 33",
+          "Épisode 34",
+          "Épisode 35",
+          "Épisode 36",
+          "Épisode 37",
+          "Épisode 38",
+          "Épisode 39",
+          "Épisode 40",
+          "Épisode 41",
+          "Épisode 42",
+          "Épisode 43",
+          "Épisode 44",
+          "Épisode 45",
+          "Épisode 46",
+          "Épisode 47",
+          "Épisode 48",
+          "Épisode 49",
+          "Épisode 50"
+        ],
+        "Saison 3": [
+          "Épisode 51",
+          "Épisode 52",
+          "Épisode 53",
+          "Épisode 54",
+          "Épisode 55",
+          "Épisode 56",
+          "Épisode 57",
+          "Épisode 58",
+          "Épisode 59",
+          "Épisode 60",
+          "Épisode 61",
+          "Épisode 62",
+          "Épisode 63",
+          "Épisode 64",
+          "Épisode 65",
+          "Épisode 66"
+        ],
+        "Saison 4": [
+          "Épisode 67",
+          "Épisode 68",
+          "Épisode 69",
+          "Épisode 70",
+          "Épisode 71",
+          "Épisode 72",
+          "Épisode 73",
+          "Épisode 74",
+          "Épisode 75",
+          "Épisode 76",
+          "Épisode 77",
+          "Épisode 78",
+          "Épisode 79",
+          "Épisode 80",
+          "Épisode 81",
+          "Épisode 82",
+          "Épisode 83",
+          "Épisode 84",
+          "Épisode 85"
+        ]
+      },
+      "description": "Épisode de l'anime (numérotation continue 1 à 85) où le perso apparaît pour la 1ʳᵉ fois à l'écran, flashbacks compris. ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu à la fin de la saison 4. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Titres, surnoms et autres graphies, utilisés pour la recherche."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle",
+        "icon": "FaUserTag",
+        "order": 1
+      }
+    },
+    "power": {
+      "header": "Pouvoir",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Pouvoir ou protection divine",
+        "icon": "FaMagic",
+        "order": 2
+      }
+    },
+    "arc": {
+      "header": "Arc",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Arc de sa 1ʳᵉ apparition",
+        "icon": "FaBookOpen",
+        "order": 3
+      },
+      "order": [
+        "Arc 1 : Une journée tumultueuse à la capitale",
+        "Arc 2 : Une semaine mouvementée au manoir",
+        "Arc 3 : Vérité de Zéro",
+        "Arc 4 : Le pacte éternel",
+        "Arc 5 : Les étoiles qui forgent l'histoire",
+        "Arc 6 : Le couloir des souvenirs"
+      ]
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "race": 1.0,
+    "affiliation": 1.0,
+    "magic": 1.0,
+    "firstAppearance": 1.0,
+    "status": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.553,
+    "role": 1.0,
+    "power": 1.0,
+    "arc": 1.0
+  },
+  "characters": [
+    {
+      "id": "subaru",
+      "name": "Subaru Natsuki",
+      "aliases": [
+        "Natsuki Subaru",
+        "Natsumi Schwartz"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Maison Mathers"
+      ],
+      "magic": [
+        "Yin"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Lycéen japonais invoqué dans un autre monde, devenu chevalier d'une candidate au trône",
+      "power": "Retour par la mort : revient à un point de sauvegarde à chaque mort",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "emilia",
+      "name": "Emilia",
+      "aliases": [
+        "Émilia",
+        "Sorcière de glace",
+        "Satella"
+      ],
+      "gender": "Femme",
+      "race": "Demi-elfe",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Forêt d'Elior",
+        "Maison Mathers"
+      ],
+      "magic": [
+        "Eau"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Demi-elfe candidate au trône, crainte pour sa ressemblance avec la Sorcière",
+      "power": "Magie de glace et arts spirituels, contrat avec des esprits",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "puck",
+      "name": "Puck",
+      "aliases": [
+        "Pack",
+        "Bête de la fin"
+      ],
+      "gender": "Homme",
+      "race": "Esprit",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Forêt d'Elior",
+        "Quatre Grands Esprits"
+      ],
+      "magic": [
+        "Eau",
+        "Feu",
+        "Vent",
+        "Terre",
+        "Yin"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Petit chat-esprit qui veille sur une demi-elfe comme sa fille",
+      "power": "Grand Esprit de glace, devient la Bête de la fin",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "felt",
+      "name": "Felt",
+      "aliases": [
+        "Lion d'or"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Felt"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Voleuse des bas-quartiers découverte comme candidate au trône",
+      "power": "Vitesse hors norme, protection divine du vent",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "rom",
+      "name": "Rom",
+      "aliases": [
+        "Vieux Rom",
+        "Valga Cromwell"
+      ],
+      "gender": "Homme",
+      "race": "Géant",
+      "affiliation": [
+        "Camp de Felt"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Vieux géant receleur qui a élevé une petite voleuse",
+      "power": "Force colossale, massue cloutée",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "elsa",
+      "name": "Elsa Granhiert",
+      "aliases": [
+        "Chasseuse d'entrailles"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Enfants bien-aimés"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 48"
+        }
+      ],
+      "difficulty": "Très facile",
+      "role": "Assassin souriante qui aime éventrer ses victimes",
+      "power": "Kukris, régénération quasi immortelle",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "gaston",
+      "name": "Ton",
+      "aliases": [
+        "Gaston"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Felt"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Le plus grand des trois voyous qui agressent un garçon dans une ruelle",
+      "power": "Aucun",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "rachins",
+      "name": "Chin",
+      "aliases": [
+        "Rachins Hoffman"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Felt"
+      ],
+      "magic": [
+        "Feu"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Le voyou au couteau, noble en fuite, devenu partisan d'une candidate",
+      "power": "Deux couteaux",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "camberley",
+      "name": "Kan",
+      "aliases": [
+        "Camberley"
+      ],
+      "gender": "Homme",
+      "race": "Nain",
+      "affiliation": [
+        "Camp de Felt"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Le plus petit des trois voyous des bas-quartiers",
+      "power": "Protection divine des Ruses de chambre",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "kadomon",
+      "name": "Kadomon Risch",
+      "aliases": [
+        "Kadomon"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Capitale royale"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Marchand de fruits bourru de la capitale, premier visage du héros",
+      "power": "Aucun",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "chamov",
+      "name": "Chamov",
+      "gender": "Homme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Aucune"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 1",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Petit homme-chien qui croise le héros à son arrivée",
+      "power": "Aucun",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "reinhard",
+      "name": "Reinhard van Astrea",
+      "aliases": [
+        "Saint de l'Épée"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Felt",
+        "Garde royale",
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 2",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Saint de l'Épée, le plus fort du royaume, chevalier d'une ancienne voleuse",
+      "power": "Protection divine du Saint de l'Épée et des dizaines d'autres",
+      "arc": "Arc 1 : Une journée tumultueuse à la capitale"
+    },
+    {
+      "id": "beatrice",
+      "name": "Beatrice",
+      "aliases": [
+        "Béatrice",
+        "Betty"
+      ],
+      "gender": "Femme",
+      "race": "Esprit",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Maison Mathers"
+      ],
+      "magic": [
+        "Yin"
+      ],
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Gardienne de la bibliothèque interdite aux phrases ponctuées de « je suppose »",
+      "power": "Magie Yin, Shamak, téléportation par les portes",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "ram",
+      "name": "Ram",
+      "gender": "Femme",
+      "race": "Oni",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Maison Mathers",
+        "Village oni"
+      ],
+      "magic": [
+        "Vent"
+      ],
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Servante aux cheveux roses, sœur aînée hautaine d'une jumelle",
+      "power": "Magie du vent, clairvoyance, oni sans corne",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "rem",
+      "name": "Rem",
+      "gender": "Femme",
+      "race": "Oni",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Maison Mathers",
+        "Village oni"
+      ],
+      "magic": [
+        "Eau"
+      ],
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Servante aux cheveux bleus, dévouée à sa sœur puis au héros",
+      "power": "Fléau d'armes, magie de l'eau, forme oni",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "roswaal",
+      "name": "Roswaal L. Mathers",
+      "aliases": [
+        "Margrave Mathers",
+        "Clown"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Maison Mathers"
+      ],
+      "magic": [
+        "Feu",
+        "Eau",
+        "Vent",
+        "Terre",
+        "Yin",
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 4",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Margrave excentrique au maquillage de clown, mage de la cour",
+      "power": "Mage des six éléments, lévitation",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "petra",
+      "name": "Petra Leyte",
+      "aliases": [
+        "Pétra Leyte"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Village d'Arlam",
+        "Maison Mathers"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Fillette du village devenue servante au manoir",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "meili",
+      "name": "Meili Portroute",
+      "aliases": [
+        "Dresseuse de bêtes"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Enfants bien-aimés",
+        "Camp d'Emilia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Petite fille aux cheveux bleus qui commande aux bêtes de sorcière",
+      "power": "Protection divine du Contrôle des démons",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Village d'Arlam"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Garçon roux du village qui joue avec le héros",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "meina",
+      "name": "Meina",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Village d'Arlam"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Petite fille blonde aux couettes du village près du manoir",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "cain",
+      "name": "Cain",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Village d'Arlam"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Garçon aux cheveux violets du village près du manoir",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "dine",
+      "name": "Dine",
+      "aliases": [
+        "Dain"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Village d'Arlam"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Garçon brun du village près du manoir",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "mild",
+      "name": "Mild",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Village d'Arlam"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 5",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Garçon rondouillard du village près du manoir",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "milde",
+      "name": "Milde Arlam",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Village d'Arlam"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 9",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Vieille cheffe du village voisin du manoir",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "quark",
+      "name": "Quark",
+      "gender": "Homme",
+      "race": "Oni",
+      "affiliation": [
+        "Village oni"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 11",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Père de deux jumelles oni",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "temae",
+      "name": "Temae",
+      "gender": "Femme",
+      "race": "Oni",
+      "affiliation": [
+        "Village oni"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 11",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Mère de deux jumelles oni",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "setanta",
+      "name": "Setanta",
+      "gender": "Homme",
+      "race": "Oni",
+      "affiliation": [
+        "Village oni"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 11",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Dernier chef du village des oni",
+      "power": "Aucun",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "frederica",
+      "name": "Frederica Baumann",
+      "aliases": [
+        "Frédérica Baumann"
+      ],
+      "gender": "Femme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Maison Mathers"
+      ],
+      "magic": [
+        "Vent"
+      ],
+      "firstAppearance": "Épisode 11",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Grande servante en chef aux dents pointues, sœur aînée d'un gardien",
+      "power": "Transformation en panthère",
+      "arc": "Arc 2 : Une semaine mouvementée au manoir"
+    },
+    {
+      "id": "wilhelm",
+      "name": "Wilhelm van Astrea",
+      "aliases": [
+        "Démon de l'Épée",
+        "Wilhelm Trias"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Crusch",
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Vieux majordome, ancien Démon de l'Épée qui traque la Baleine blanche",
+      "power": "Escrime légendaire",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "patrasche",
+      "name": "Patrasche",
+      "gender": "Femme",
+      "race": "Dragon terrestre",
+      "affiliation": [
+        "Camp d'Emilia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Dragon terrestre fidèle offert au héros",
+      "power": "Protection divine qui repousse le vent",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "ferris",
+      "name": "Ferris",
+      "aliases": [
+        "Felix Argyle"
+      ],
+      "gender": "Homme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp de Crusch",
+        "Garde royale",
+        "Maison Karsten"
+      ],
+      "magic": [
+        "Eau"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Chevalier aux oreilles de chat, meilleur guérisseur du royaume",
+      "power": "Protection divine de l'Eau, soins",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "julius",
+      "name": "Julius Juukulius",
+      "aliases": [
+        "Chevalier des chevaliers",
+        "Julius Euclius"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Anastasia",
+        "Garde royale"
+      ],
+      "magic": [
+        "Feu",
+        "Eau",
+        "Vent",
+        "Terre",
+        "Yin",
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Chevalier élégant qui humilie le héros lors d'un duel",
+      "power": "Six quasi-esprits de chaque élément",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "priscilla",
+      "name": "Priscilla Barielle",
+      "aliases": [
+        "Princesse du soleil"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Priscilla"
+      ],
+      "magic": [
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Candidate arrogante convaincue que le monde lui est favorable",
+      "power": "Protection divine du Soleil, épée Yang",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "al",
+      "name": "Al",
+      "aliases": [
+        "Aldebaran"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Priscilla"
+      ],
+      "magic": [
+        "Terre"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Chevalier manchot au casque, lui aussi venu d'un autre monde",
+      "power": "Protection d'une autorité mystérieuse, sabre",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "schult",
+      "name": "Schult Barielle",
+      "aliases": [
+        "Schult"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Priscilla"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Petit majordome aux cheveux roses dévoué à sa maîtresse",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "marcos",
+      "name": "Marcos Gildark",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Garde royale"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Commandant de la garde royale lors de la sélection",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "crusch",
+      "name": "Crusch Karsten",
+      "aliases": [
+        "Valkyrie"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp de Crusch",
+        "Maison Karsten"
+      ],
+      "magic": [
+        "Vent"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Duchesse au tempérament de guerrière, candidate au trône",
+      "power": "Protection divine qui lit le vent, Hyakunin-giri",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "anastasia",
+      "name": "Anastasia Hoshin",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Anastasia",
+        "Croc de fer"
+      ],
+      "magic": [
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Candidate marchande de Kararagi qui veut tout posséder",
+      "power": "Talent commercial, écharpe-esprit",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "miklotov",
+      "name": "Miklotov McMahon",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Conseil des sages"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Vieux sage qui préside la sélection royale",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "bordeaux",
+      "name": "Bordeaux Zergev",
+      "aliases": [
+        "Chien enragé"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Conseil des sages"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Membre chauve et colérique du conseil des sages",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "flam",
+      "name": "Flam Remendis",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Servante jumelle aux cheveux roses au service des Astrea",
+      "power": "Protection divine de la Télépathie",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "grassis",
+      "name": "Grassis Remendis",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 12",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Jumelle de servante aux cheveux roses chez les Astrea",
+      "power": "Protection divine de la Télépathie",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "rickert",
+      "name": "Rickert Hoffman",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Conseil des sages"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 13",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Noble moustachu du conseil des sages",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "otto",
+      "name": "Otto Suwen",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Famille Suwen"
+      ],
+      "magic": [
+        "Terre"
+      ],
+      "firstAppearance": "Épisode 14",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Marchand malchanceux devenu l'ami et l'administrateur du héros",
+      "power": "Protection divine de l'Âme du langage : parle aux animaux",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "frufoo",
+      "name": "Frufoo",
+      "gender": "Femme",
+      "race": "Dragon terrestre",
+      "affiliation": [
+        "Camp d'Emilia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 14",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Dragon terrestre du marchand malchanceux",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "petelgeuse",
+      "name": "Petelgeuse Romanée-Conti",
+      "aliases": [
+        "Pételgeuse",
+        "Archevêque de la Paresse"
+      ],
+      "gender": "Homme",
+      "race": "Esprit",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Terre"
+      ],
+      "firstAppearance": "Épisode 15",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 25"
+        }
+      ],
+      "difficulty": "Très facile",
+      "role": "Archevêque fou qui se tord les doigts en criant « Je suis... paresseux ! »",
+      "power": "Autorité de la Paresse : mains invisibles",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "russell",
+      "name": "Russell Fellow",
+      "aliases": [
+        "Renard argenté"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Capitale royale"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Président de la guilde des marchands de la capitale",
+      "power": "Protection divine de l'Évaluation",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "mimi",
+      "name": "Mimi Pearlbaton",
+      "gender": "Femme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp d'Anastasia",
+        "Croc de fer"
+      ],
+      "magic": [
+        "Terre",
+        "Eau"
+      ],
+      "firstAppearance": "Épisode 16",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Petite mercenaire-chatte joyeuse, vice-capitaine",
+      "power": "Protection divine de la Trisection, cris de choc",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "ricardo",
+      "name": "Ricardo Welkin",
+      "gender": "Homme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp d'Anastasia",
+        "Croc de fer"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 19",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Grand homme-loup capitaine des mercenaires d'une candidate",
+      "power": "Grande hache",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "hetaro",
+      "name": "Hetaro Pearlbaton",
+      "aliases": [
+        "Hetarô Pearlbaton"
+      ],
+      "gender": "Homme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp d'Anastasia",
+        "Croc de fer"
+      ],
+      "magic": [
+        "Eau"
+      ],
+      "firstAppearance": "Épisode 19",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Petit frère mercenaire-chat timide, vice-capitaine",
+      "power": "Protection divine de la Trisection",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "conwood",
+      "name": "Conwood Melahau",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Capitale royale"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 19",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Vieil ami d'un épéiste, ancien de la garde royale",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "theresia",
+      "name": "Theresia van Astrea",
+      "aliases": [
+        "Thérésia van Astrea",
+        "Sainte de l'Épée"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 20",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Ancienne Sainte de l'Épée aux cheveux rouges qui aimait les fleurs",
+      "power": "Protection divine du Saint de l'Épée puis du Dieu de la mort",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "satella",
+      "name": "Satella",
+      "aliases": [
+        "Satela",
+        "Sorcière de l'Envie"
+      ],
+      "gender": "Femme",
+      "race": "Demi-elfe",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Yin"
+      ],
+      "firstAppearance": "Épisode 20",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Sorcière de l'Envie scellée, à l'ombre de la demi-elfe argentée",
+      "power": "Autorité de l'Envie, ombres",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "tivey",
+      "name": "Tivey Pearlbaton",
+      "gender": "Homme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp d'Anastasia",
+        "Croc de fer"
+      ],
+      "magic": [
+        "Feu"
+      ],
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Petit frère mercenaire-chat à monocle, trésorier",
+      "power": "Protection divine de la Trisection",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "shaknar",
+      "name": "Shaknar",
+      "gender": "Homme",
+      "race": "Dragon terrestre",
+      "affiliation": [
+        "Camp d'Anastasia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 21",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Dragon terrestre d'un chevalier élégant",
+      "power": "Aucun",
+      "arc": "Arc 3 : Vérité de Zéro"
+    },
+    {
+      "id": "regulus",
+      "name": "Regulus Corneas",
+      "aliases": [
+        "Archevêque de l'Avarice"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 26",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 62"
+        }
+      ],
+      "difficulty": "Facile",
+      "role": "Archevêque narcissique qui collectionne les épouses",
+      "power": "Autorité de l'Avarice : cœur figé, invulnérable",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "lye",
+      "name": "Lye Batenkaitos",
+      "aliases": [
+        "Ray Batenkaitos",
+        "Gourmet"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 26",
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Épisode 84"
+        }
+      ],
+      "difficulty": "Facile",
+      "role": "Archevêque de la Gourmandise qui dévore les noms et les souvenirs",
+      "power": "Autorité de la Gourmandise : manger les noms",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "ryuzu",
+      "name": "Ryuzu Meyer",
+      "aliases": [
+        "Ryuzu Bilma",
+        "Ryuzu Shima"
+      ],
+      "gender": "Femme",
+      "race": "Demi-elfe",
+      "affiliation": [
+        "Sanctuaire"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 27",
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "role": "Fillette aux cheveux roses qui dirige le Sanctuaire, une copie parmi d'autres",
+      "power": "Copies gardiennes du Sanctuaire",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "echidna",
+      "name": "Echidna",
+      "aliases": [
+        "Sorcière de l'Avarice"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Feu",
+        "Eau",
+        "Vent",
+        "Terre",
+        "Yin",
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 27",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "role": "Sorcière de l'Avarice qui sert du thé dans un château de rêve",
+      "power": "Soif de savoir, mage des six éléments",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "garfiel",
+      "name": "Garfiel Tinzel",
+      "aliases": [
+        "Garfiel Tinsel"
+      ],
+      "gender": "Homme",
+      "race": "Homme-bête",
+      "affiliation": [
+        "Camp d'Emilia",
+        "Sanctuaire"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 28",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "role": "Jeune gardien à dent pointue qui se dit le plus fort, protège le Sanctuaire",
+      "power": "Transformation en tigre, boucliers, protection divine de la Terre",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "kenichi",
+      "name": "Kenichi Natsuki",
+      "aliases": [
+        "Natsuki Kenichi"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Japon"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 28",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Père chaleureux du héros, resté au Japon",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "naoko",
+      "name": "Naoko Natsuki",
+      "aliases": [
+        "Natsuki Naoko"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Japon"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 29",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Mère du héros au regard endormi, restée au Japon",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "typhon",
+      "name": "Typhon",
+      "aliases": [
+        "Sorcière de l'Orgueil"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "role": "Petite sorcière à la peau mate qui demande si on est coupable",
+      "power": "Autorité de l'Orgueil : brise les coupables",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "minerva",
+      "name": "Minerva",
+      "aliases": [
+        "Sorcière de la Colère"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "role": "Sorcière blonde qui soigne en frappant",
+      "power": "Autorité de la Colère : coups qui guérissent",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "daphne",
+      "name": "Daphne",
+      "aliases": [
+        "Daphné",
+        "Sorcière de la Gourmandise"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 34",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Sorcière aux yeux bandés qui a créé les bêtes de sorcière",
+      "power": "Autorité de la Gourmandise : faim éternelle",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "carmilla",
+      "name": "Carmilla",
+      "aliases": [
+        "Sorcière de la Luxure"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 37",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Sorcière timide aux cheveux roses qui prend l'apparence de l'être aimé",
+      "power": "Autorité de la Luxure : visage idéal",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "sekhmet",
+      "name": "Sekhmet",
+      "aliases": [
+        "Sorcière de la Paresse"
+      ],
+      "gender": "Femme",
+      "race": "Géant",
+      "affiliation": [
+        "Sorcières du péché"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 37",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Sorcière allongée aux longs cheveux qui trouve tout fatigant",
+      "power": "Autorité de la Paresse : pression invisible",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "fortuna",
+      "name": "Fortuna",
+      "gender": "Femme",
+      "race": "Elfe",
+      "affiliation": [
+        "Forêt d'Elior"
+      ],
+      "magic": [
+        "Feu"
+      ],
+      "firstAppearance": "Épisode 39",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Tante d'une demi-elfe qui l'a élevée dans la forêt",
+      "power": "Magie du feu",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "oslo",
+      "name": "Oslo Suwen",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Famille Suwen"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Grand frère d'un marchand, à la tête de la compagnie familiale",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "framir",
+      "name": "Framir Suwen",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Famille Suwen"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Mère d'un marchand malchanceux",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "mazeran",
+      "name": "Mazeran Suwen",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Famille Suwen"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Père moustachu d'un marchand malchanceux",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "diadora",
+      "name": "Diadora Regundra",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Famille Suwen"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 40",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Jeune femme d'une puissante famille, cause de l'exil d'un marchand",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "reala",
+      "name": "Reala Thompson",
+      "aliases": [
+        "Reshia Tinzel"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 41",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Mère d'un demi-tigre qui a perdu la mémoire",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "archi",
+      "name": "Archi Elior",
+      "aliases": [
+        "Arch"
+      ],
+      "gender": "Homme",
+      "race": "Elfe",
+      "affiliation": [
+        "Forêt d'Elior"
+      ],
+      "magic": [
+        "Vent"
+      ],
+      "firstAppearance": "Épisode 42",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "role": "Elfe blond, gardien de la forêt dans le passé d'une demi-elfe",
+      "power": "Magie du vent",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "aliases": [
+        "Sorcière de la Vanité"
+      ],
+      "gender": "Femme",
+      "race": "Inconnu",
+      "affiliation": [
+        "Sorcières du péché",
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 43",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Fillette blonde qui a ravagé la forêt d'une demi-elfe",
+      "power": "Autorité de la Vanité : réécrit la réalité",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "hector",
+      "name": "Hector",
+      "aliases": [
+        "Sorcier de la Mélancolie"
+      ],
+      "gender": "Homme",
+      "race": "Inconnu",
+      "affiliation": [
+        "Aucune"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 45",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Homme mélancolique qui écrase un mage d'une simple pression",
+      "power": "Autorité de la Mélancolie : pression",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "annerose",
+      "name": "Annerose Miload",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Miload",
+        "Camp d'Emilia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 50",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Jeune héritière de la branche cadette d'un margrave",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "clind",
+      "name": "Clind",
+      "gender": "Homme",
+      "race": "Homme-dragon",
+      "affiliation": [
+        "Maison Miload",
+        "Camp d'Emilia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 50",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Majordome à lunettes d'une jeune héritière",
+      "power": "Aucun",
+      "arc": "Arc 4 : Le pacte éternel"
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua Juukulius",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Camp d'Anastasia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Petit frère adoptif à monocle d'un chevalier élégant",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "liliana",
+      "name": "Liliana Masquerade",
+      "aliases": [
+        "Chanteuse"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Barde exubérante de la ville d'eau",
+      "power": "Protection divine de la Télépathie, chant",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "dynas",
+      "name": "Dynas Trussardi",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Écailles du Dragon blanc"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Capitaine mercenaire en blanc qui défend la ville d'eau",
+      "power": "Deux katanas",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "kiritaka",
+      "name": "Kiritaka Muse",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Riche marchand de la ville d'eau fou de sa chanteuse",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "fred",
+      "name": "Fred Thompson",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Petit garçon de la ville d'eau, demi-frère d'un gardien",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "rafiel",
+      "name": "Rafiel Thompson",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Petite fille de la ville d'eau, demi-sœur d'un gardien",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "heinkel",
+      "name": "Heinkel Astrea",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Garde royale",
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Père ivrogne et amer du Saint de l'Épée",
+      "power": "Épée sacrée des Astrea",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "sirius",
+      "name": "Sirius Romanée-Conti",
+      "aliases": [
+        "Archevêque de la Colère"
+      ],
+      "gender": "Femme",
+      "race": "Inconnu",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Feu"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Archevêque bandée qui se dit l'épouse d'un archevêque mort",
+      "power": "Autorité de la Colère : partage les émotions et les blessures",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "lusbel",
+      "name": "Lusbel Kallard",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Garçon roux de la ville d'eau",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "ezzo",
+      "name": "Ezzo Cadner",
+      "gender": "Homme",
+      "race": "Nain",
+      "affiliation": [
+        "Camp de Felt"
+      ],
+      "magic": [
+        "Feu",
+        "Eau",
+        "Vent",
+        "Terre",
+        "Yin",
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 51",
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "role": "Mage nain, précepteur d'une candidate au trône",
+      "power": "Mage des six éléments",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "garek",
+      "name": "Garek Thompson",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Priestella"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 53",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Directeur de la ville d'eau, beau-père d'un gardien",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "kurgan",
+      "name": "Kurgan",
+      "aliases": [
+        "Huit Bras"
+      ],
+      "gender": "Homme",
+      "race": "Multi-bras",
+      "affiliation": [
+        "Saint Empire de Vollachia"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 54",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "role": "Héros de l'Empire aux huit bras ramené comme soldat cadavre",
+      "power": "Couperets démoniaques",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "capella",
+      "name": "Capella Emerada Lugunica",
+      "aliases": [
+        "Archevêque de la Luxure"
+      ],
+      "gender": "Femme",
+      "race": "Inconnu",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 54",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Archevêque vulgaire qui change de forme à volonté",
+      "power": "Autorité de la Luxure : métamorphoses, sang maudit",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "roy",
+      "name": "Roy Alphard",
+      "aliases": [
+        "Mangeur bizarre"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 54",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Frère sauvage de l'archevêque de la Gourmandise",
+      "power": "Autorité de la Gourmandise : dévore noms et souvenirs",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "sylphy",
+      "name": "Sylphy Elmart",
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Miload"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 55",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Épouse captive d'un archevêque, libérée de ses chaînes",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "eridna",
+      "name": "Eridna",
+      "aliases": [
+        "Echidna (esprit)"
+      ],
+      "gender": "Femme",
+      "race": "Esprit",
+      "affiliation": [
+        "Camp d'Anastasia"
+      ],
+      "magic": [
+        "Yang"
+      ],
+      "firstAppearance": "Épisode 60",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Esprit-renard qui sert d'écharpe à une candidate",
+      "power": "Possession de sa contractante",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "fribal",
+      "name": "Fribal van Astrea",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 64",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Ancien Saint de l'Épée, oncle d'une Sainte",
+      "power": "Protection divine du Saint de l'Épée",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "thames",
+      "name": "Thames Astrea",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 64",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Aîné des frères d'une Sainte de l'Épée",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "carlan",
+      "name": "Carlan Astrea",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 64",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Deuxième frère d'une Sainte de l'Épée",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "casilles",
+      "name": "Casilles Astrea",
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 64",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "role": "Plus jeune frère d'une Sainte de l'Épée",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "louanna",
+      "name": "Louanna Astrea",
+      "aliases": [
+        "Belle au bois dormant"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 64",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "role": "Mère endormie du Saint de l'Épée",
+      "power": "Aucun",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "rui",
+      "name": "Rui Arneb",
+      "aliases": [
+        "Satiété"
+      ],
+      "gender": "Femme",
+      "race": "Humain",
+      "affiliation": [
+        "Culte de la Sorcière"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 66",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Sœur blonde des archevêques de la Gourmandise",
+      "power": "Autorité de la Gourmandise : vole les vies des autres",
+      "arc": "Arc 5 : Les étoiles qui forgent l'histoire"
+    },
+    {
+      "id": "shaula",
+      "name": "Shaula",
+      "aliases": [
+        "Scorpion écarlate"
+      ],
+      "gender": "Femme",
+      "race": "Bête de sorcière",
+      "affiliation": [
+        "Tour de Pléiades"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 68",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "role": "Gardienne de la tour qui appelle le héros « Maître »",
+      "power": "Aiguille écarlate, rayons destructeurs",
+      "arc": "Arc 6 : Le couloir des souvenirs"
+    },
+    {
+      "id": "reid",
+      "name": "Reid Astrea",
+      "aliases": [
+        "Premier Saint de l'Épée"
+      ],
+      "gender": "Homme",
+      "race": "Humain",
+      "affiliation": [
+        "Maison Astrea",
+        "Héros de l'ère des Sorcières"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 71",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "role": "Premier Saint de l'Épée, gardien rustre de la tour",
+      "power": "Escrime suprême avec des baguettes",
+      "arc": "Arc 6 : Le couloir des souvenirs"
+    },
+    {
+      "id": "volcanica",
+      "name": "Volcanica",
+      "aliases": [
+        "Dragon divin"
+      ],
+      "gender": "Inconnu",
+      "race": "Dragon",
+      "affiliation": [
+        "Héros de l'ère des Sorcières"
+      ],
+      "magic": [
+        "Aucune"
+      ],
+      "firstAppearance": "Épisode 83",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "role": "Dragon divin protecteur du royaume, au sommet de la tour",
+      "power": "Souffle du dragon",
+      "arc": "Arc 6 : Le couloir des souvenirs"
+    }
+  ]
+}

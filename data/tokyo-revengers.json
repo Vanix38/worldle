@@ -1,0 +1,1435 @@
+{
+ "id": "tokyo-revengers",
+ "name": "Tokyo Revengers",
+ "hintInterval": 5,
+ "fieldMapping": {
+  "gender": {
+   "header": "Genre",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Homme ou Femme."
+  },
+  "gang": {
+   "header": "Gang",
+   "fonction": "Multivalue",
+   "description": "Tous les gangs du perso dans l'anime : Toman, Moebius, Valhalla, Black Dragon (toutes générations), Tenjiku, S-62, Brahman, Rokuhara Tandai, Kanto Manji, Bonten (futur), bande de Mizo, bande de Kiyomasa… « Police » pour les policiers, « Aucun » sinon. Orange si un gang est commun."
+  },
+  "size": {
+   "header": "Taille",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "small",
+   "description": "Taille en cm (Character Book officiel) ; « ? » si inconnue."
+  },
+  "birthYear": {
+   "header": "Naissance",
+   "fonction": "ComparaisonChiffre",
+   "columnWidth": "medium",
+   "description": "Année de naissance (Character Book officiel) ; « ? » si inconnue."
+  },
+  "bloodType": {
+   "header": "Sang",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Groupe sanguin (Character Book officiel) : A, B, O, AB ou Inconnu."
+  },
+  "firstAppearance": {
+   "header": "1ʳᵉ apparition",
+   "fonction": "Comparaison",
+   "columnWidth": "medium",
+   "description": "Premier épisode de l'anime où le perso apparaît, flash-backs compris (flèche avant/après).",
+   "order": {
+    "Saison 1": [
+     "Épisode 1",
+     "Épisode 2",
+     "Épisode 3",
+     "Épisode 4",
+     "Épisode 5",
+     "Épisode 6",
+     "Épisode 7",
+     "Épisode 8",
+     "Épisode 9",
+     "Épisode 10",
+     "Épisode 11",
+     "Épisode 12",
+     "Épisode 13",
+     "Épisode 14",
+     "Épisode 15",
+     "Épisode 16",
+     "Épisode 17",
+     "Épisode 18",
+     "Épisode 19",
+     "Épisode 20",
+     "Épisode 21",
+     "Épisode 22",
+     "Épisode 23",
+     "Épisode 24"
+    ],
+    "Saison 2 : Christmas Showdown": [
+     "Épisode 25",
+     "Épisode 26",
+     "Épisode 27",
+     "Épisode 28",
+     "Épisode 29",
+     "Épisode 30",
+     "Épisode 31",
+     "Épisode 32",
+     "Épisode 33",
+     "Épisode 34",
+     "Épisode 35",
+     "Épisode 36",
+     "Épisode 37"
+    ],
+    "Saison 3 : Tenjiku": [
+     "Épisode 38",
+     "Épisode 39",
+     "Épisode 40",
+     "Épisode 41",
+     "Épisode 42",
+     "Épisode 43",
+     "Épisode 44",
+     "Épisode 45",
+     "Épisode 46",
+     "Épisode 47",
+     "Épisode 48",
+     "Épisode 49",
+     "Épisode 50"
+    ],
+    "Saison 4 : La Guerre des Trois Titans": [
+     "Épisode 51",
+     "Épisode 52",
+     "Épisode 53",
+     "Épisode 54",
+     "Épisode 55",
+     "Épisode 56",
+     "Épisode 57",
+     "Épisode 58",
+     "Épisode 59",
+     "Épisode 60"
+    ]
+   }
+  },
+  "status": {
+   "header": "Statut",
+   "fonction": "Classique",
+   "columnWidth": "small",
+   "description": "Vivant ou Mort dans le passé (2005–2008) ; les morts d'un futur effacé par un saut dans le temps ne comptent pas. Sans spoiler : une mort n'apparaît qu'une fois l'épisode où elle arrive coché dans ta progression."
+  },
+  "role": {
+   "header": "Rôle",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Rôle",
+    "icon": "FaUserTag",
+    "order": 1
+   }
+  },
+  "link": {
+   "header": "Lien",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Lien avec l'histoire",
+    "icon": "FaLink",
+    "order": 2
+   }
+  },
+  "arc": {
+   "header": "Arc",
+   "fonction": "Indice",
+   "hint": {
+    "prompt": "Arc de sa 1ʳᵉ apparition",
+    "icon": "FaBookOpen",
+    "order": 3
+   },
+   "order": [
+    "Arc Toman",
+    "Arc Moebius",
+    "Arc Valhalla (Bloody Halloween)",
+    "Arc Black Dragon (Christmas Showdown)",
+    "Arc Tenjiku",
+    "Arc Bonten",
+    "Arc des Trois Titans"
+   ]
+  },
+  "difficulty": {
+   "header": "Difficulté",
+   "fonction": "Comparaison",
+   "columnWidth": "small",
+   "order": [
+    "Très facile",
+    "Facile",
+    "Moyen",
+    "Difficile",
+    "Impossible"
+   ]
+  },
+  "aliases": {
+   "header": "Alias",
+   "fonction": "Recherche"
+  }
+ },
+ "fieldPrevalence": {
+  "gender": 1,
+  "gang": 1,
+  "size": 0.746,
+  "birthYear": 0.762,
+  "bloodType": 0.603,
+  "firstAppearance": 1,
+  "status": 1,
+  "role": 1,
+  "link": 1,
+  "arc": 1,
+  "difficulty": 1,
+  "aliases": 0.492
+ },
+ "characters": [
+  {
+   "id": "akane-inui",
+   "name": "Akane Inui",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 45",
+   "status": "Mort",
+   "role": "Victime d'un incendie",
+   "link": "Grande sœur d'Inupi, premier amour de Koko",
+   "arc": "Arc Tenjiku",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "atsushi-sendo",
+   "name": "Atsushi Sendo",
+   "aliases": [
+    "Akkun"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Mizo"
+   ],
+   "size": 168,
+   "birthYear": 1991,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Chef de la bande de Mizo",
+   "link": "Meilleur ami de Takemichi",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "chifuyu-matsuno",
+   "name": "Chifuyu Matsuno",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": 168,
+   "birthYear": 1991,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Vice-capitaine de la 1re division",
+   "link": "Bras droit de Baji, partenaire de Takemichi",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "choji",
+   "name": "Choji",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Moebius",
+    "Valhalla"
+   ],
+   "size": 167,
+   "birthYear": 1992,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 3",
+   "status": "Vivant",
+   "role": "Capitaine de Valhalla",
+   "link": "Acolyte masqué de Kisaki",
+   "arc": "Arc Toman",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "chome",
+   "name": "Chome",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Valhalla"
+   ],
+   "size": 165,
+   "birthYear": 1991,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "role": "Capitaine de Valhalla",
+   "link": "Inséparable de Chonbo",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "chonbo",
+   "name": "Chonbo",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Valhalla"
+   ],
+   "size": 176,
+   "birthYear": 1991,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 15",
+   "status": "Vivant",
+   "role": "Capitaine de Valhalla",
+   "link": "Inséparable de Chome",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "dino",
+   "name": "Dino",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Dino South",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 59",
+   "status": "Mort",
+   "role": "Chef de gang brésilien",
+   "link": "Figure paternelle de South",
+   "arc": "Arc des Trois Titans",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "emma-sano",
+   "name": "Emma Sano",
+   "aliases": [
+    "Emma Kurokawa"
+   ],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": 150,
+   "birthYear": 1991,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 5",
+   "status": "Mort",
+   "role": "Collégienne",
+   "link": "Petite sœur de Mikey, amoureuse de Draken",
+   "arc": "Arc Toman",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 43"
+    }
+   ]
+  },
+  {
+   "id": "hajime-kokonoi",
+   "name": "Hajime Kokonoi",
+   "aliases": [
+    "Koko"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Black Dragon",
+    "Tenjiku",
+    "Kanto Manji",
+    "Bonten"
+   ],
+   "size": 174,
+   "birthYear": 1990,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 24",
+   "status": "Vivant",
+   "role": "Génie de l'argent",
+   "link": "Ami d'enfance d'Inupi",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "hakkai-shiba",
+   "name": "Hakkai Shiba",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Black Dragon"
+   ],
+   "size": 183,
+   "birthYear": 1991,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "role": "Vice-capitaine de la 2e division",
+   "link": "Petit frère de Taiju et Yuzuha",
+   "arc": "Arc Moebius",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "hansen",
+   "name": "Hansen",
+   "aliases": [
+    "Izumi Sakamoto"
+   ],
+   "gender": "Homme",
+   "gang": "ICBM",
+   "size": 174,
+   "birthYear": 1988,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "role": "Chef d'ICBM",
+   "link": "Arbitre du combat entre Toman et Valhalla",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "haruchiyo-sanzu",
+   "name": "Haruchiyo Sanzu",
+   "aliases": [
+    "Haruchiyo Akashi",
+    "Sanzu"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Tenjiku",
+    "Kanto Manji",
+    "Bonten"
+   ],
+   "size": 172,
+   "birthYear": 1990,
+   "bloodType": "AB",
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "role": "Vice-capitaine de la 5e division",
+   "link": "Frère de Takeomi et Senju, fidèle fanatique de Mikey",
+   "arc": "Arc Moebius",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "haruki-hayashida",
+   "name": "Haruki Hayashida",
+   "aliases": [
+    "Pah-chin",
+    "Pa-chin"
+   ],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": 164,
+   "birthYear": 1991,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Capitaine de la 3e division",
+   "link": "Ami d'enfance de Peh-yan",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "hasegawa",
+   "name": "Hasegawa",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Gérante d'un vidéoclub",
+   "link": "Patronne de Takemichi adulte",
+   "arc": "Arc Toman",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "hinata-tachibana",
+   "name": "Hinata Tachibana",
+   "aliases": [
+    "Hina"
+   ],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": 153,
+   "birthYear": 1991,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Collégienne, puis institutrice",
+   "link": "Petite amie de Takemichi",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "izana-kurokawa",
+   "name": "Izana Kurokawa",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Tenjiku",
+    "Black Dragon",
+    "S-62"
+   ],
+   "size": 165,
+   "birthYear": 1987,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 37",
+   "status": "Mort",
+   "role": "Chef de Tenjiku",
+   "link": "Frère adoptif de Shinichiro et Emma",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 50"
+    }
+   ]
+  },
+  {
+   "id": "kakucho",
+   "name": "Kakucho",
+   "aliases": [
+    "Kaku-chan"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Tenjiku",
+    "Rokuhara Tandai",
+    "Bonten"
+   ],
+   "size": 179,
+   "birthYear": "?",
+   "bloodType": "O",
+   "firstAppearance": "Épisode 37",
+   "status": "Vivant",
+   "role": "Roi céleste de Tenjiku",
+   "link": "Ami d'enfance de Takemichi, bras droit d'Izana",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kanji-mochizuki",
+   "name": "Kanji Mochizuki",
+   "aliases": [
+    "Mocchi"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Tenjiku",
+    "Rokuhara Tandai",
+    "Bonten",
+    "S-62"
+   ],
+   "size": 192,
+   "birthYear": 1988,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 37",
+   "status": "Vivant",
+   "role": "Roi céleste de Tenjiku",
+   "link": "Membre de la génération S-62",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "karen-kurokawa",
+   "name": "Karen Kurokawa",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 41",
+   "status": "Vivant",
+   "role": "Mère",
+   "link": "Mère d'Emma, mère adoptive d'Izana",
+   "arc": "Arc Tenjiku",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "kazushi-yamagishi",
+   "name": "Kazushi Yamagishi",
+   "aliases": [
+    "Encyclopédie des voyous"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Mizo"
+   ],
+   "size": 158,
+   "birthYear": 1992,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Membre de la bande de Mizo",
+   "link": "Connaît tous les gangs de Tokyo par cœur",
+   "arc": "Arc Toman",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "kazutora-hanemiya",
+   "name": "Kazutora Hanemiya",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Valhalla"
+   ],
+   "size": 174,
+   "birthYear": 1990,
+   "bloodType": "AB",
+   "firstAppearance": "Épisode 14",
+   "status": "Vivant",
+   "role": "Numéro 3 de Valhalla",
+   "link": "Membre fondateur de Toman qui hait Mikey",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "keisuke-baji",
+   "name": "Keisuke Baji",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Valhalla"
+   ],
+   "size": 175,
+   "birthYear": 1990,
+   "bloodType": "AB",
+   "firstAppearance": "Épisode 9",
+   "status": "Mort",
+   "role": "Capitaine de la 1re division",
+   "link": "Membre fondateur de Toman infiltré à Valhalla",
+   "arc": "Arc Moebius",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 22"
+    }
+   ]
+  },
+  {
+   "id": "keizo-arashi",
+   "name": "Keizo Arashi",
+   "aliases": [
+    "Benkei"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Black Dragon",
+    "Brahman"
+   ],
+   "size": 188,
+   "birthYear": 1981,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 56",
+   "status": "Vivant",
+   "role": "Cadre de Brahman",
+   "link": "Cofondateur de Black Dragon avec Shinichiro",
+   "arc": "Arc des Trois Titans",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ken-ryuguji",
+   "name": "Ken Ryuguji",
+   "aliases": [
+    "Draken",
+    "Ken-chin"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Brahman"
+   ],
+   "size": 185,
+   "birthYear": 1990,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 3",
+   "status": "Mort",
+   "role": "Vice-chef de Toman",
+   "link": "Meilleur ami et bras droit de Mikey",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 58"
+    }
+   ]
+  },
+  {
+   "id": "koji",
+   "name": "Koji",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 24",
+   "status": "Vivant",
+   "role": "Chauffeur de Toman",
+   "link": "Conduit Takemichi à une réunion des chefs",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "leanman",
+   "name": "Leanman",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Night Dust",
+   "size": 176,
+   "birthYear": 1988,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "role": "Chef de Night Dust",
+   "link": "Chef de gang d'Ueno",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "luna-mitsuya",
+   "name": "Luna Mitsuya",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 28",
+   "status": "Vivant",
+   "role": "Écolière",
+   "link": "Petite sœur de Mitsuya",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "makoto-suzuki",
+   "name": "Makoto Suzuki",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Mizo"
+   ],
+   "size": 172,
+   "birthYear": 1991,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Membre de la bande de Mizo",
+   "link": "Ami de Takemichi, le dragueur de la bande",
+   "arc": "Arc Toman",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "mana-mitsuya",
+   "name": "Mana Mitsuya",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 28",
+   "status": "Vivant",
+   "role": "Petite fille",
+   "link": "Benjamine de la famille Mitsuya",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "manjiro-sano",
+   "name": "Manjiro Sano",
+   "aliases": [
+    "Mikey",
+    "Invincible Mikey"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Kanto Manji",
+    "Bonten"
+   ],
+   "size": 162,
+   "birthYear": 1990,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 3",
+   "status": "Vivant",
+   "role": "Chef de Toman",
+   "link": "Petit frère de Shinichiro, grand frère d'Emma",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "mansaku-sano",
+   "name": "Mansaku Sano",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 40",
+   "status": "Vivant",
+   "role": "Maître de dojo",
+   "link": "Grand-père de Mikey",
+   "arc": "Arc Tenjiku",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "masaru",
+   "name": "Masaru",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Kiyomasa"
+   ],
+   "size": "?",
+   "birthYear": 1990,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Collégien, larbin de la bande de Kiyomasa",
+   "link": "Cousin de Takemichi",
+   "arc": "Arc Toman",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "masataka-kiyomizu",
+   "name": "Masataka Kiyomizu",
+   "aliases": [
+    "Kiyomasa"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Kiyomasa"
+   ],
+   "size": 182,
+   "birthYear": 1991,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Organisateur de combats clandestins",
+   "link": "Membre de Toman qui rackette Takemichi",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "masato-tachibana",
+   "name": "Masato Tachibana",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Police",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 13",
+   "status": "Vivant",
+   "role": "Policier",
+   "link": "Père de Hinata et Naoto",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "masawei",
+   "name": "Masawei",
+   "aliases": [
+    "Masaway"
+   ],
+   "gender": "Homme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 23",
+   "status": "Vivant",
+   "role": "Patron d'une maison close de Shibuya",
+   "link": "Tuteur de Draken",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "nahoya-kawata",
+   "name": "Nahoya Kawata",
+   "aliases": [
+    "Smiley"
+   ],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": 170,
+   "birthYear": 1989,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Capitaine de la 4e division",
+   "link": "Jumeau aîné d'Angry, toujours souriant",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "naoto-tachibana",
+   "name": "Naoto Tachibana",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Police",
+   "size": 175,
+   "birthYear": 1992,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Inspecteur de police (dans le futur)",
+   "link": "Petit frère de Hinata, déclencheur des sauts dans le temps",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "nobutaka-osanai",
+   "name": "Nobutaka Osanai",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Moebius",
+   "size": 182,
+   "birthYear": 1988,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 6",
+   "status": "Vivant",
+   "role": "Chef de la 8e génération de Moebius",
+   "link": "Ennemi juré de Pah-chin",
+   "arc": "Arc Moebius",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ran-haitani",
+   "name": "Ran Haitani",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Tenjiku",
+    "Rokuhara Tandai",
+    "Bonten",
+    "S-62"
+   ],
+   "size": 183,
+   "birthYear": 1987,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "role": "Roi céleste de Tenjiku",
+   "link": "Grand frère de Rindo, roi de Roppongi",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "red",
+   "name": "Red",
+   "aliases": [
+    "Jin Akaishi"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Kiyomasa",
+    "Rokuhara Tandai"
+   ],
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Second de la bande de Kiyomasa",
+   "link": "Ancien de Toman qui réapparaît en 2008",
+   "arc": "Arc Toman",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "remi",
+   "name": "Remi",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 23",
+   "status": "Vivant",
+   "role": "Employée d'une maison close",
+   "link": "Proche de Draken, qui a grandi là-bas",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "rindo-haitani",
+   "name": "Rindo Haitani",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Tenjiku",
+    "Rokuhara Tandai",
+    "Bonten",
+    "S-62"
+   ],
+   "size": 172,
+   "birthYear": 1988,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 18",
+   "status": "Vivant",
+   "role": "Cadre de Tenjiku",
+   "link": "Petit frère de Ran, roi de Roppongi",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "ryohei-hayashi",
+   "name": "Ryohei Hayashi",
+   "aliases": [
+    "Peh-yan",
+    "Pe-yan"
+   ],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": 176,
+   "birthYear": 1990,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Vice-capitaine de la 3e division",
+   "link": "Ami d'enfance de Pah-chin",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "ryoko-tachibana",
+   "name": "Ryoko Tachibana",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 4",
+   "status": "Vivant",
+   "role": "Mère au foyer",
+   "link": "Mère de Hinata et Naoto",
+   "arc": "Arc Toman",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "seishu-inui",
+   "name": "Seishu Inui",
+   "aliases": [
+    "Inupi"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Black Dragon"
+   ],
+   "size": 177,
+   "birthYear": 1989,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 24",
+   "status": "Vivant",
+   "role": "Capitaine du commando de Black Dragon",
+   "link": "Ami d'enfance de Koko",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "senju-kawaragi",
+   "name": "Senju Kawaragi",
+   "aliases": [
+    "Senju Akashi",
+    "Senju l'Invincible"
+   ],
+   "gender": "Femme",
+   "gang": "Brahman",
+   "size": 154,
+   "birthYear": 1991,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 56",
+   "status": "Vivant",
+   "role": "Chef de Brahman",
+   "link": "L'une des Trois Titans, sœur de Takeomi et Sanzu",
+   "arc": "Arc des Trois Titans",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "shinichiro-sano",
+   "name": "Shinichiro Sano",
+   "aliases": [
+    "Shin"
+   ],
+   "gender": "Homme",
+   "gang": "Black Dragon",
+   "size": 182,
+   "birthYear": 1980,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 16",
+   "status": "Mort",
+   "role": "Fondateur de Black Dragon",
+   "link": "Grand frère de Mikey et Emma",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "shion-madarame",
+   "name": "Shion Madarame",
+   "aliases": [
+    "Chien fou"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Black Dragon",
+    "Tenjiku",
+    "Rokuhara Tandai",
+    "S-62"
+   ],
+   "size": 180,
+   "birthYear": 1988,
+   "bloodType": "AB",
+   "firstAppearance": "Épisode 37",
+   "status": "Vivant",
+   "role": "Roi céleste de Tenjiku",
+   "link": "Ancien chef de la 9e génération de Black Dragon",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "shuji-hanma",
+   "name": "Shuji Hanma",
+   "aliases": [
+    "Dieu de la mort"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Moebius",
+    "Valhalla",
+    "Tenjiku"
+   ],
+   "size": 192,
+   "birthYear": 1989,
+   "bloodType": "AB",
+   "firstAppearance": "Épisode 9",
+   "status": "Vivant",
+   "role": "Chef par intérim de Valhalla",
+   "link": "Complice de Kisaki",
+   "arc": "Arc Moebius",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "south-terano",
+   "name": "South Terano",
+   "aliases": [
+    "Minami Terano",
+    "L'Invaincu"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Rokuhara Tandai",
+    "Dino South"
+   ],
+   "size": 210,
+   "birthYear": 1988,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 55",
+   "status": "Vivant",
+   "role": "Chef de Rokuhara Tandai",
+   "link": "L'un des Trois Titans",
+   "arc": "Arc des Trois Titans",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "souya-kawata",
+   "name": "Souya Kawata",
+   "aliases": [
+    "Angry"
+   ],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": 170,
+   "birthYear": 1989,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Vice-capitaine de la 4e division",
+   "link": "Jumeau cadet de Smiley, toujours l'air fâché",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "tadaomi-hamada",
+   "name": "Tadaomi Hamada",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Moebius",
+    "Valhalla"
+   ],
+   "size": 180,
+   "birthYear": 1991,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 3",
+   "status": "Vivant",
+   "role": "Vice-capitaine de la 3e division",
+   "link": "Acolyte de Kisaki avec Choji",
+   "arc": "Arc Toman",
+   "difficulty": "Difficile"
+  },
+  {
+   "id": "taiju-shiba",
+   "name": "Taiju Shiba",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": "Black Dragon",
+   "size": 195,
+   "birthYear": 1989,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 26",
+   "status": "Vivant",
+   "role": "Chef de la 10e génération de Black Dragon",
+   "link": "Grand frère tyrannique de Hakkai et Yuzuha",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "takashi-mitsuya",
+   "name": "Takashi Mitsuya",
+   "aliases": [
+    "Taka-chan"
+   ],
+   "gender": "Homme",
+   "gang": "Toman",
+   "size": 170,
+   "birthYear": 1990,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Capitaine de la 2e division",
+   "link": "Grand frère de Luna et Mana, doué en couture",
+   "arc": "Arc Toman",
+   "difficulty": "Facile"
+  },
+  {
+   "id": "takemichi-hanagaki",
+   "name": "Takemichi Hanagaki",
+   "aliases": [
+    "Takemitchy",
+    "Hanagaki"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Mizo",
+    "Brahman"
+   ],
+   "size": 165,
+   "birthYear": 1991,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Voyageur dans le temps, membre de Toman",
+   "link": "Petit ami de Hinata",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile"
+  },
+  {
+   "id": "takeomi-akashi",
+   "name": "Takeomi Akashi",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Black Dragon",
+    "Brahman",
+    "Bonten"
+   ],
+   "size": 183,
+   "birthYear": 1981,
+   "bloodType": "B",
+   "firstAppearance": "Épisode 34",
+   "status": "Vivant",
+   "role": "Vice-président de Brahman",
+   "link": "Grand frère de Sanzu et Senju",
+   "arc": "Arc Black Dragon (Christmas Showdown)",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "takuya-yamamoto",
+   "name": "Takuya Yamamoto",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Bande de Mizo"
+   ],
+   "size": 166,
+   "birthYear": 1991,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 1",
+   "status": "Vivant",
+   "role": "Membre de la bande de Mizo",
+   "link": "Ami de Takemichi, de santé fragile",
+   "arc": "Arc Toman",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "tetta-kisaki",
+   "name": "Tetta Kisaki",
+   "aliases": [],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Moebius",
+    "Valhalla",
+    "Tenjiku"
+   ],
+   "size": 164,
+   "birthYear": 1992,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 3",
+   "status": "Mort",
+   "role": "Stratège manipulateur",
+   "link": "Veut conquérir Toman et Hinata",
+   "arc": "Arc Toman",
+   "difficulty": "Très facile",
+   "statusTimeline": [
+    {
+     "value": "Vivant"
+    },
+    {
+     "value": "Mort",
+     "from": "Épisode 50"
+    }
+   ]
+  },
+  {
+   "id": "wakasa-imaushi",
+   "name": "Wakasa Imaushi",
+   "aliases": [
+    "Waka",
+    "Léopard blanc"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Black Dragon",
+    "Brahman"
+   ],
+   "size": 160,
+   "birthYear": 1980,
+   "bloodType": "A",
+   "firstAppearance": "Épisode 56",
+   "status": "Vivant",
+   "role": "Cadre de Brahman",
+   "link": "Cofondateur de Black Dragon avec Shinichiro",
+   "arc": "Arc des Trois Titans",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "yasuda",
+   "name": "Yasuda",
+   "aliases": [
+    "Tomo"
+   ],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": 1990,
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 23",
+   "status": "Vivant",
+   "role": "Vice-présidente du club d'économie domestique",
+   "link": "Camarade de club de Mitsuya",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yasuhiro-muto",
+   "name": "Yasuhiro Muto",
+   "aliases": [
+    "Mucho"
+   ],
+   "gender": "Homme",
+   "gang": [
+    "Toman",
+    "Tenjiku",
+    "S-62"
+   ],
+   "size": 187,
+   "birthYear": 1987,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 5",
+   "status": "Vivant",
+   "role": "Capitaine de la 5e division",
+   "link": "Passé chez Tenjiku avec son vice-capitaine",
+   "arc": "Arc Toman",
+   "difficulty": "Moyen"
+  },
+  {
+   "id": "yumi-morita",
+   "name": "Yumi Morita",
+   "aliases": [
+    "Yumi Mori"
+   ],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": "?",
+   "birthYear": "?",
+   "bloodType": "Inconnu",
+   "firstAppearance": "Épisode 52",
+   "status": "Vivant",
+   "role": "Amie d'enfance d'un capitaine",
+   "link": "Future femme de Pah-chin",
+   "arc": "Arc Bonten",
+   "difficulty": "Impossible"
+  },
+  {
+   "id": "yuzuha-shiba",
+   "name": "Yuzuha Shiba",
+   "aliases": [],
+   "gender": "Femme",
+   "gang": "Aucun",
+   "size": 165,
+   "birthYear": 1990,
+   "bloodType": "O",
+   "firstAppearance": "Épisode 25",
+   "status": "Vivant",
+   "role": "Lycéenne",
+   "link": "Grande sœur de Hakkai, petite sœur de Taiju",
+   "arc": "Arc Valhalla (Bloody Halloween)",
+   "difficulty": "Moyen"
+  }
+ ]
+}
