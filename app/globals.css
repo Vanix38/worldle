@@ -10252,3 +10252,181 @@ body {
   color: var(--vs-linen);
   box-shadow: none;
 }
+
+/* ---------- Hell's Paradise : Shinsenkyō, île-paradis où les corps fleurissent ----------
+   Nuit d'encre vert-de-gris, lotus rose vif et feuille d'or des temples de Hōrai, filet jade du Tao.
+   Pétales de lotus en coin, cases en ofuda (talisman de papier à sceau rouge), titres au pinceau (Yuji Syuku). */
+[data-skin="hp"] {
+  --acc: #ff74b1;
+  --acc-ink: #1a0610;
+  --acc-soft: rgba(255, 116, 177, 0.15);
+  --acc-link: #f2cf74;
+  --hp-ink: #0a1412;
+  --hp-pink: #ff74b1;
+  --hp-gold: #e9c46a;
+  --hp-jade: #4fd1a5;
+  --hp-blood: #b3122e;
+  --hp-paper: #f6eddc;
+  /* pétale de lotus dessiné en dégradés (coin des panneaux) */
+  --hp-petal:
+    radial-gradient(ellipse 22px 40px at 18px 34px, rgba(255, 116, 177, 0.38), transparent 70%),
+    radial-gradient(ellipse 40px 22px at 34px 18px, rgba(255, 116, 177, 0.3), transparent 70%),
+    radial-gradient(circle 9px at 20px 20px, rgba(233, 196, 106, 0.55), transparent 70%);
+}
+[data-skin="hp"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 320px at 84% 12%, rgba(255, 116, 177, 0.2), transparent 70%),
+    radial-gradient(420px 300px at 8% 88%, rgba(79, 209, 165, 0.14), transparent 70%),
+    radial-gradient(900px 420px at 50% -12%, rgba(233, 196, 106, 0.1), transparent 70%),
+    radial-gradient(3px 3px at 20% 30%, rgba(255, 170, 210, 0.7), transparent 60%),
+    radial-gradient(2px 2px at 70% 60%, rgba(255, 170, 210, 0.6), transparent 60%),
+    radial-gradient(2px 2px at 40% 80%, rgba(233, 196, 106, 0.6), transparent 60%),
+    linear-gradient(180deg, #0f1c19, #0a1412 55%, #060b0a);
+}
+[data-skin="hp"] .wd-title,
+[data-skin="hp"] .wd-modal-title {
+  font-family: var(--font-yuji), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+[data-skin="hp"] .wd-title {
+  font-size: clamp(2.3rem, 5.2vw, 3.6rem);
+  color: var(--hp-paper);
+  text-shadow: 0 2px 0 #000, 0 0 22px rgba(255, 116, 177, 0.45), 2px 2px 0 rgba(179, 18, 46, 0.7);
+}
+[data-skin="hp"] .wd-modal-title {
+  color: var(--hp-pink);
+  text-shadow: 0 0 14px rgba(255, 116, 177, 0.4);
+}
+/* Panneaux : laque sombre cerclée d'or, lotus en coin */
+[data-skin="hp"] .wd-panel {
+  border: 1px solid rgba(233, 196, 106, 0.55);
+  border-radius: 14px 4px 14px 4px;
+  background:
+    var(--hp-petal),
+    radial-gradient(300px 160px at 100% 100%, rgba(79, 209, 165, 0.1), transparent 70%),
+    linear-gradient(160deg, rgba(20, 36, 32, 0.96), rgba(9, 18, 16, 0.97));
+  box-shadow: inset 0 0 0 3px rgba(10, 20, 18, 0.9), inset 0 0 0 4px rgba(233, 196, 106, 0.25), 0 10px 26px rgba(0, 0, 0, 0.6);
+}
+/* Cases : ofuda (talisman de papier), bord haut coupé en pointe */
+[data-skin="hp"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(0 6px, 50% 0, 100% 6px, 100% 100%, 0 100%);
+}
+[data-skin="hp"] .wd-th {
+  font-family: var(--font-kaisei), var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  color: var(--hp-gold);
+  text-transform: none;
+}
+/* Avatars : médaillon doré, comme les fleurs qui poussent sur les corps */
+[data-skin="hp"] .wd-av {
+  border: 2px solid var(--hp-gold);
+  border-radius: 50% 50% 50% 8px;
+  box-shadow: 0 0 0 2px var(--hp-ink), 0 0 12px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-hint,
+[data-skin="hp"] .wd-hint-reveal {
+  border-radius: 12px 3px 12px 3px;
+  border-color: rgba(233, 196, 106, 0.45);
+  background-image: radial-gradient(120px 80px at 0% 0%, rgba(255, 116, 177, 0.16), transparent 70%);
+}
+/* Recherche : bandeau de papier ofuda avec sceau rouge */
+[data-skin="hp"] .wd-srch {
+  border: 1px solid rgba(233, 196, 106, 0.6);
+  border-radius: 3px;
+  background:
+    linear-gradient(90deg, rgba(179, 18, 46, 0.35) 0 4px, transparent 4px),
+    linear-gradient(180deg, #13241f, #0b1714);
+  padding-left: 0.6rem;
+}
+[data-skin="hp"] .wd-srch input {
+  font-family: var(--font-kaisei), var(--font-display);
+}
+[data-skin="hp"] .wd-srch:focus-within {
+  border-color: var(--hp-pink);
+  box-shadow: 0 0 0 1px rgba(255, 116, 177, 0.5), 0 0 22px rgba(255, 116, 177, 0.3);
+}
+[data-skin="hp"] .wd-srch input::placeholder {
+  color: #8fa69d;
+  font-style: italic;
+}
+[data-skin="hp"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 50% 6px;
+  background: radial-gradient(circle at 40% 35%, #5a1631, #1d0710 75%);
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px var(--hp-gold), 0 0 14px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-sug-box {
+  border: 1px solid rgba(233, 196, 106, 0.5);
+  border-radius: 10px 3px 10px 3px;
+  background: var(--hp-petal), #0c1815;
+}
+[data-skin="hp"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 116, 177, 0.18);
+}
+[data-skin="hp"] .wd-modal {
+  border: 1px solid rgba(233, 196, 106, 0.6);
+  border-radius: 18px 5px 18px 5px;
+  background:
+    var(--hp-petal),
+    radial-gradient(300px 180px at 100% 0%, rgba(255, 116, 177, 0.18), transparent 70%),
+    radial-gradient(260px 160px at 0% 100%, rgba(79, 209, 165, 0.12), transparent 70%),
+    linear-gradient(170deg, #14241f, #08110f);
+  box-shadow: inset 0 0 0 4px rgba(10, 20, 18, 0.9), inset 0 0 0 5px rgba(233, 196, 106, 0.3);
+}
+[data-skin="hp"] .wd-modal-icon {
+  border: 1px solid var(--hp-gold);
+  border-radius: 50% 50% 50% 6px;
+  background: #1d0710;
+  color: var(--hp-pink);
+}
+[data-skin="hp"] .wd-reveal {
+  border: 3px solid var(--hp-gold);
+  border-radius: 50% 50% 50% 14px;
+  box-shadow: 0 0 0 4px var(--hp-ink), 0 0 0 6px rgba(255, 116, 177, 0.7), 0 0 34px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-kaisei), var(--font-display);
+  font-weight: 700;
+}
+[data-skin="hp"] .wd-btn {
+  border: 1px solid var(--hp-gold);
+  border-radius: 12px 3px 12px 3px;
+  background: linear-gradient(180deg, #1b2f29, #0d1a17);
+  color: var(--hp-paper);
+  font-family: var(--font-kaisei), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  box-shadow: 0 0 0 2px var(--hp-ink), 0 0 12px rgba(233, 196, 106, 0.25);
+}
+[data-skin="hp"] .wd-btn:hover {
+  border-color: var(--hp-pink);
+  box-shadow: 0 0 0 2px var(--hp-ink), 0 0 16px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-btn-primary {
+  background: linear-gradient(180deg, #ff8cc0, #e2508f);
+  color: var(--acc-ink);
+  border-color: var(--hp-gold);
+}
+[data-skin="hp"] .wd-btn-primary:hover {
+  background: linear-gradient(180deg, #ffa3cd, #ec5f9c);
+}
+[data-skin="hp"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--hp-paper);
+  box-shadow: none;
+}
