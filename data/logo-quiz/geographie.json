@@ -5,8 +5,8 @@
   "kind": "brands",
   "decoyLetterCount": 8,
   "tabs": [
-    {"id": "drapeaux", "name": "Drapeaux", "sections": ["europe", "afrique", "asie", "ameriques", "oceanie", "pays-disparus", "anciens-drapeaux"]},
-    {"id": "silhouettes", "name": "Silhouettes", "sections": ["silhouettes-europe", "silhouettes-afrique", "silhouettes-asie", "silhouettes-ameriques", "silhouettes-oceanie"]},
+    {"id": "drapeaux", "name": "Drapeaux", "sections": ["europe", "afrique", "asie", "ameriques", "oceanie", "territoires", "pays-disparus", "anciens-drapeaux"]},
+    {"id": "silhouettes", "name": "Silhouettes", "sections": ["silhouettes-europe", "silhouettes-afrique", "silhouettes-asie", "silhouettes-ameriques", "silhouettes-oceanie", "silhouettes-territoires"]},
     {"id": "monuments", "name": "Monuments", "sections": ["monuments-europe", "monuments-afrique", "monuments-asie", "monuments-ameriques", "monuments-oceanie"]}
   ],
   "sections": [
@@ -34,7 +34,6 @@
         {"id": "ie", "name": "Irlande", "difficulty": "Très facile"},
         {"id": "is", "name": "Islande", "difficulty": "Facile"},
         {"id": "it", "name": "Italie", "difficulty": "Très facile"},
-        {"id": "xk", "name": "Kosovo", "difficulty": "Moyen"},
         {"id": "lv", "name": "Lettonie", "difficulty": "Moyen"},
         {"id": "li", "name": "Liechtenstein", "difficulty": "Moyen"},
         {"id": "lt", "name": "Lituanie", "difficulty": "Moyen"},
@@ -160,14 +159,12 @@
         {"id": "om", "name": "Oman", "difficulty": "Difficile"},
         {"id": "uz", "name": "Ouzbékistan", "difficulty": "Moyen"},
         {"id": "pk", "name": "Pakistan", "difficulty": "Facile"},
-        {"id": "ps", "name": "Palestine", "difficulty": "Facile"},
         {"id": "ph", "name": "Philippines", "difficulty": "Moyen"},
         {"id": "qa", "name": "Qatar", "difficulty": "Moyen"},
         {"id": "sg", "name": "Singapour", "difficulty": "Moyen"},
         {"id": "lk", "name": "Sri Lanka", "difficulty": "Moyen"},
         {"id": "sy", "name": "Syrie", "difficulty": "Moyen"},
         {"id": "tj", "name": "Tadjikistan", "difficulty": "Difficile"},
-        {"id": "tw", "name": "Taïwan", "difficulty": "Moyen"},
         {"id": "th", "name": "Thaïlande", "difficulty": "Facile"},
         {"id": "tl", "name": "Timor oriental", "aliases": ["Timor-Leste"], "difficulty": "Difficile"},
         {"id": "tm", "name": "Turkménistan", "difficulty": "Difficile"},
@@ -235,6 +232,16 @@
         {"id": "to", "name": "Tonga", "difficulty": "Difficile"},
         {"id": "tv", "name": "Tuvalu", "difficulty": "Impossible"},
         {"id": "vu", "name": "Vanuatu", "difficulty": "Difficile"}
+      ]
+    },
+    {
+      "id": "territoires",
+      "name": "Territoires et États partiellement reconnus",
+      "logos": [
+        {"id": "xk", "name": "Kosovo", "difficulty": "Moyen"},
+        {"id": "ps", "name": "Palestine", "difficulty": "Facile"},
+        {"id": "tw", "name": "Taïwan", "difficulty": "Moyen"},
+        {"id": "eh", "name": "Sahara occidental", "aliases": ["République arabe sahraouie démocratique", "RASD"], "difficulty": "Difficile"}
       ]
     },
     {
@@ -325,7 +332,6 @@
         {"id": "silhouette-ie", "name": "Irlande", "difficulty": "Facile"},
         {"id": "silhouette-is", "name": "Islande", "difficulty": "Facile"},
         {"id": "silhouette-it", "name": "Italie", "difficulty": "Très facile"},
-        {"id": "silhouette-xk", "name": "Kosovo", "difficulty": "Difficile"},
         {"id": "silhouette-lv", "name": "Lettonie", "difficulty": "Difficile"},
         {"id": "silhouette-li", "name": "Liechtenstein", "difficulty": "Difficile"},
         {"id": "silhouette-lt", "name": "Lituanie", "difficulty": "Difficile"},
@@ -446,14 +452,12 @@
         {"id": "silhouette-om", "name": "Oman", "difficulty": "Impossible"},
         {"id": "silhouette-uz", "name": "Ouzbékistan", "difficulty": "Difficile"},
         {"id": "silhouette-pk", "name": "Pakistan", "difficulty": "Moyen"},
-        {"id": "silhouette-ps", "name": "Palestine", "difficulty": "Moyen"},
         {"id": "silhouette-ph", "name": "Philippines", "difficulty": "Facile"},
         {"id": "silhouette-qa", "name": "Qatar", "difficulty": "Difficile"},
         {"id": "silhouette-sg", "name": "Singapour", "difficulty": "Difficile"},
         {"id": "silhouette-lk", "name": "Sri Lanka", "difficulty": "Difficile"},
         {"id": "silhouette-sy", "name": "Syrie", "difficulty": "Difficile"},
         {"id": "silhouette-tj", "name": "Tadjikistan", "difficulty": "Impossible"},
-        {"id": "silhouette-tw", "name": "Taïwan", "difficulty": "Difficile"},
         {"id": "silhouette-th", "name": "Thaïlande", "difficulty": "Facile"},
         {"id": "silhouette-tl", "name": "Timor oriental", "aliases": ["Timor-Leste"], "difficulty": "Impossible"},
         {"id": "silhouette-tm", "name": "Turkménistan", "difficulty": "Impossible"},
@@ -514,6 +518,16 @@
         {"id": "silhouette-sb", "name": "Salomon", "aliases": ["Îles Salomon"], "difficulty": "Impossible"},
         {"id": "silhouette-ws", "name": "Samoa", "difficulty": "Impossible"},
         {"id": "silhouette-vu", "name": "Vanuatu", "difficulty": "Impossible"}
+      ]
+    },
+    {
+      "id": "silhouettes-territoires",
+      "name": "Territoires et États partiellement reconnus",
+      "logos": [
+        {"id": "silhouette-xk", "name": "Kosovo", "difficulty": "Difficile"},
+        {"id": "silhouette-ps", "name": "Palestine", "difficulty": "Moyen"},
+        {"id": "silhouette-tw", "name": "Taïwan", "difficulty": "Difficile"},
+        {"id": "silhouette-eh", "name": "Sahara occidental", "aliases": ["République arabe sahraouie démocratique", "RASD"], "difficulty": "Impossible"}
       ]
     },
     {

@@ -3,6 +3,12 @@
 
 Usage : python3 -I scripts/geographie/build-geographie-pack.py <world-countries/package> <dossier drapeaux anciens>
 (lancer d'abord build-silhouettes.py : les silhouettes présentes sont ajoutées à l'onglet « Silhouettes »)
+Option : --territoires <dossier> = drapeaux des États partiellement reconnus absents du
+paquet npm (<id>.svg, zip de project-files/geographie-territoires/telecharger-drapeaux-territoires.html,
+liste territories.tsv). Sans l'option, les fichiers territoire-*.svg déjà présents sont gardés.
+Les lignes de countries.tsv dont la 5e colonne vaut « territoires » (Palestine, Kosovo, Taïwan,
+Sahara occidental) vont dans la section « Territoires et États partiellement reconnus »
+(drapeaux et silhouettes) au lieu de leur continent.
 Option : --monuments <dossier> = photos des monuments (NN.jpg, depuis
 project-files/geographie-monuments/telecharger-monuments.html) pour l'onglet « Monuments » :
 une photo d'un monument célèbre, il faut deviner le PAYS (monuments.tsv).
@@ -31,6 +37,7 @@ CONTINENTS = [
     ("ameriques", "Amériques", "Americas"),
     ("oceanie", "Océanie", "Oceania"),
 ]
+TERRITORIES = ("territoires", "Territoires et États partiellement reconnus")
 OLD_SECTIONS = [
     ("pays-disparus", "Drapeaux anciens – Pays disparus", "disparus"),
     ("anciens-drapeaux", "Drapeaux anciens – Pays actuels", "actuels"),
@@ -104,7 +111,11 @@ def entry(logo_id, name, aliases, difficulty):
 
 def main():
     args = sys.argv[1:]
-    monuments_dir = None
+    monuments_dir = territories_dir = None
+    if "--territoires" in args:
+        i = args.index("--territoires")
+        territories_dir = Path(args[i + 1])
+        del args[i : i + 2]
     if "--monuments" in args:
         i = args.index("--monuments")
         monuments_dir = Path(args[i + 1])
@@ -113,27 +124,43 @@ def main():
     countries = {c["cca3"]: c for c in json.loads((wc_dir / "countries.json").read_text(encoding="utf-8"))}
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for old in OUT_DIR.iterdir():
-        if not old.name.startswith("silhouette-") and not (monuments_dir is None and old.name.startswith("monument-")):
+        keep = old.name.startswith("silhouette-")
+        keep |= monuments_dir is None and old.name.startswith("monument-")
+        keep |= territories_dir is None and old.name.startswith("territoire-")
+        if not keep:
             old.unlink()
 
     by_continent = {cid: [] for cid, _, _ in CONTINENTS}
+    by_continent[TERRITORIES[0]] = []
     sil_by_continent = {cid: [] for cid, _, _ in CONTINENTS}
+    sil_by_continent[TERRITORIES[0]] = []
     easy = {c: lvl for lvl, codes in SILHOUETTE_EASY.items() for c in codes.split()}
     region_to_id = {region: cid for cid, _, region in CONTINENTS}
-    for cca3, name, aliases, difficulty, *_ in read_tsv(HERE / "countries.tsv"):
+    for cca3, name, aliases, difficulty, *rest in read_tsv(HERE / "countries.tsv"):
         c = countries[cca3]
+        group = rest[0] if rest and rest[0] else region_to_id[c["region"]]
         logo_id = c["cca2"].lower()
         if cca3 in CURRENT_OVERRIDES:
             copy_flag(find_source(old_dir, CURRENT_OVERRIDES[cca3]), logo_id)
         else:
             copy_flag(wc_dir / "data" / f"{cca3.lower()}.svg", logo_id)
         alias_list = [a for a in aliases.split("|") if a]
-        by_continent[region_to_id[c["region"]]].append(entry(logo_id, name, alias_list, difficulty))
+        by_continent[group].append(entry(logo_id, name, alias_list, difficulty))
         # Silhouette (générée par build-silhouettes.py ; absente pour les micro-États).
         sil_id = f"silhouette-{logo_id}"
         if (OUT_SIL_DIR / f"{sil_id}.svg").exists():
             sil_diff = easy.get(cca3) or DIFFICULTIES[min(DIFFICULTIES.index(difficulty) + 1, 4)]
-            sil_by_continent[region_to_id[c["region"]]].append(entry(sil_id, name, alias_list, sil_diff))
+            sil_by_continent[group].append(entry(sil_id, name, alias_list, sil_diff))
+
+    # États partiellement reconnus absents du paquet npm (drapeaux Commons).
+    for tid, name, aliases, difficulty, _commons in read_tsv(HERE / "territories.tsv"):
+        logo_id = f"territoire-{tid}"
+        if territories_dir is not None:
+            copy_flag(find_source(territories_dir, tid), logo_id)
+        elif not (OUT_DIR / f"{logo_id}.svg").exists():
+            print("Drapeau manquant :", tid)
+            continue
+        by_continent[TERRITORIES[0]].append(entry(logo_id, name, [a for a in aliases.split("|") if a], difficulty))
 
     by_old = {key: [] for _, _, key in OLD_SECTIONS}
     for n, (stem, section, name, aliases, difficulty, _commons) in enumerate(read_tsv(HERE / "old-flags.tsv"), 1):
@@ -163,15 +190,17 @@ def main():
 
     sections = (
         [{"id": cid, "name": label, "logos": by_continent[cid]} for cid, label, _ in CONTINENTS]
+        + [{"id": TERRITORIES[0], "name": TERRITORIES[1], "logos": by_continent[TERRITORIES[0]]}]
         + [{"id": sid, "name": label, "logos": by_old[key]} for sid, label, key in OLD_SECTIONS]
         + [{"id": f"silhouettes-{cid}", "name": label, "logos": sil_by_continent[cid]} for cid, label, _ in CONTINENTS]
+        + [{"id": f"silhouettes-{TERRITORIES[0]}", "name": TERRITORIES[1], "logos": sil_by_continent[TERRITORIES[0]]}]
         + [{"id": f"monuments-{cid}", "name": label, "logos": mon_by_continent[cid]} for cid, label, _ in CONTINENTS]
     )
     sections = [sec for sec in sections if sec["logos"]]
     present = {sec["id"] for sec in sections}
     tabs = [
-        {"id": "drapeaux", "name": "Drapeaux", "sections": [cid for cid, _, _ in CONTINENTS] + [sid for sid, _, _ in OLD_SECTIONS]},
-        {"id": "silhouettes", "name": "Silhouettes", "sections": [f"silhouettes-{cid}" for cid, _, _ in CONTINENTS]},
+        {"id": "drapeaux", "name": "Drapeaux", "sections": [cid for cid, _, _ in CONTINENTS] + [TERRITORIES[0]] + [sid for sid, _, _ in OLD_SECTIONS]},
+        {"id": "silhouettes", "name": "Silhouettes", "sections": [f"silhouettes-{cid}" for cid, _, _ in CONTINENTS] + [f"silhouettes-{TERRITORIES[0]}"]},
         {"id": "monuments", "name": "Monuments", "sections": [f"monuments-{cid}" for cid, _, _ in CONTINENTS]},
     ]
     for tab in tabs:
