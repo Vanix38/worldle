@@ -189,6 +189,11 @@ def main():
         "kind": "universe",
         "relatedUniverseId": "dead-by-daylight",
         "decoyLetterCount": 8,
+        # Onglets de la page du pack (les sections restent à plat).
+        "tabs": [
+            {"id": "talents", "name": "Talents", "sections": [x["id"] for x in sections if x["id"].startswith("talents-")]},
+            {"id": "offrandes", "name": "Offrandes", "sections": [x["id"] for x in sections if x["id"].startswith("offrandes-")]},
+        ],
         "sections": sections,
     }
     path = os.path.join(ROOT, "data", "logo-quiz", PACK + ".json")
