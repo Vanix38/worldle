@@ -38,6 +38,13 @@ CONTINENTS = [
     ("oceanie", "Océanie", "Oceania"),
 ]
 TERRITORIES = ("territoires", "Territoires et États partiellement reconnus")
+# Silhouettes anciennes (old-silhouettes.tsv, build-old-silhouettes.py) : une section par époque.
+OLD_SIL_PERIODS = [
+    ("silhouettes-antiquite", "Silhouettes anciennes – Antiquité", -10**6, 500),
+    ("silhouettes-moyen-age", "Silhouettes anciennes – Moyen Âge", 500, 1492),
+    ("silhouettes-epoque-moderne", "Silhouettes anciennes – Époque moderne", 1492, 1815),
+    ("silhouettes-xixe-xxe", "Silhouettes anciennes – XIXᵉ et XXᵉ siècles", 1815, 10**6),
+]
 OLD_SECTIONS = [
     ("pays-disparus", "Drapeaux anciens – Pays disparus", "disparus"),
     ("anciens-drapeaux", "Drapeaux anciens – Pays actuels", "actuels"),
@@ -193,19 +200,31 @@ def main():
         alias_list = [a for a in aliases.split("|") if a]
         mon_by_continent[region_to_id[countries[cca3]["region"]]].append(entry(mon_id, name, alias_list, difficulty))
 
+    # Silhouettes de pays / empires disparus, de la plus ancienne à la plus récente.
+    old_sil = {sid: [] for sid, *_ in OLD_SIL_PERIODS}
+    rows = sorted(read_tsv(HERE / "old-silhouettes.tsv"), key=lambda r: int(r[1]))
+    for sid, year, _names, name, aliases, difficulty in rows:
+        logo_id = f"silhouette-ancienne-{sid}"
+        if not (OUT_SIL_DIR / f"{logo_id}.svg").exists():
+            print("Silhouette ancienne manquante :", sid)
+            continue
+        period = next(p for p, _, lo, hi in OLD_SIL_PERIODS if lo <= int(year) < hi)
+        old_sil[period].append(entry(logo_id, name, [a for a in aliases.split("|") if a], difficulty))
+
     sections = (
         [{"id": cid, "name": label, "logos": by_continent[cid]} for cid, label, _ in CONTINENTS]
         + [{"id": TERRITORIES[0], "name": TERRITORIES[1], "logos": by_continent[TERRITORIES[0]]}]
         + [{"id": sid, "name": label, "logos": by_old[key]} for sid, label, key in OLD_SECTIONS]
         + [{"id": f"silhouettes-{cid}", "name": label, "logos": sil_by_continent[cid]} for cid, label, _ in CONTINENTS]
         + [{"id": f"silhouettes-{TERRITORIES[0]}", "name": TERRITORIES[1], "logos": sil_by_continent[TERRITORIES[0]]}]
+        + [{"id": sid, "name": label, "logos": old_sil[sid]} for sid, label, _, _ in OLD_SIL_PERIODS]
         + [{"id": f"monuments-{cid}", "name": label, "logos": mon_by_continent[cid]} for cid, label, _ in CONTINENTS]
     )
     sections = [sec for sec in sections if sec["logos"]]
     present = {sec["id"] for sec in sections}
     tabs = [
         {"id": "drapeaux", "name": "Drapeaux", "sections": [cid for cid, _, _ in CONTINENTS] + [TERRITORIES[0]] + [sid for sid, _, _ in OLD_SECTIONS]},
-        {"id": "silhouettes", "name": "Silhouettes", "sections": [f"silhouettes-{cid}" for cid, _, _ in CONTINENTS] + [f"silhouettes-{TERRITORIES[0]}"]},
+        {"id": "silhouettes", "name": "Silhouettes", "sections": [f"silhouettes-{cid}" for cid, _, _ in CONTINENTS] + [f"silhouettes-{TERRITORIES[0]}"] + [sid for sid, *_ in OLD_SIL_PERIODS]},
         {"id": "monuments", "name": "Monuments", "sections": [f"monuments-{cid}" for cid, _, _ in CONTINENTS]},
     ]
     for tab in tabs:
@@ -247,6 +266,7 @@ def main():
     print("Pays :", total, {k: len(v) for k, v in by_continent.items()})
     print("Anciens :", {k: len(v) for k, v in by_old.items()})
     print("Silhouettes :", {k: len(v) for k, v in sil_by_continent.items()})
+    print("Silhouettes anciennes :", {k: len(v) for k, v in old_sil.items()})
     print("Monuments :", {k: len(v) for k, v in mon_by_continent.items()})
 
 
