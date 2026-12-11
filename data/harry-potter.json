@@ -1,0 +1,3926 @@
+{
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "category": "films-series",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme (mâle ou femelle pour les créatures)."
+    },
+    "species": {
+      "header": "Espèce",
+      "fonction": "Multivalue",
+      "description": "Humain, Géant, Gobelin, Vélane, Loup-garou, Elfe de maison, Centaure, Fantôme, Créature… Orange si au moins une entrée est commune."
+    },
+    "blood": {
+      "header": "Sang",
+      "fonction": "Classique",
+      "description": "Statut du sang : Sang-pur, Sang-mêlé, Né-Moldu, Moldu (ou Non-Maj), Cracmol, Hybride (demi-géant, quart de Vélane…), Non-humain. « Inconnu » si le wiki ne tranche pas."
+    },
+    "house": {
+      "header": "Maison",
+      "fonction": "Classique",
+      "description": "Maison de Poudlard, ou école de magie (Beauxbâtons, Durmstrang, Ilvermorny). « Aucune » pour les Moldus et créatures, « Inconnue » si jamais révélée."
+    },
+    "affiliation": {
+      "header": "Affiliation",
+      "fonction": "Multivalue",
+      "description": "Ordre du Phénix, Armée de Dumbledore, Mangemorts, Ministère de la Magie, Personnel de Poudlard, MACUSA, Partisans de Grindelwald… « Aucune » sinon. Orange si au moins une entrée est commune."
+    },
+    "films": {
+      "header": "Films",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de films (sur 11) où le personnage apparaît à l'écran, flashbacks compris. La flèche indique s'il en faut plus ou moins."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu à la fin des films. Sans spoiler : un perso mort après sa 1ʳᵉ apparition reste Vivant tant que le film de sa mort n'est pas coché."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "Harry Potter": [
+          "Harry Potter à l'école des sorciers",
+          "Harry Potter et la Chambre des secrets",
+          "Harry Potter et le Prisonnier d'Azkaban",
+          "Harry Potter et la Coupe de feu",
+          "Harry Potter et l'Ordre du phénix",
+          "Harry Potter et le Prince de sang-mêlé",
+          "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+          "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        ],
+        "Les Animaux fantastiques": [
+          "Les Animaux fantastiques",
+          "Les Crimes de Grindelwald",
+          "Les Secrets de Dumbledore"
+        ]
+      },
+      "description": "Film de la 1ʳᵉ apparition à l'écran, dans l'ordre de sortie. ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Noms VO, surnoms et autres noms, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Occupation",
+        "icon": "FaBriefcase"
+      },
+      "description": "Occupation(s) du personnage dans les films."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Lien",
+        "icon": "FaLink"
+      },
+      "description": "Lien avec un autre personnage."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "species": 1.0,
+    "blood": 1.0,
+    "house": 1.0,
+    "affiliation": 1.0,
+    "films": 1.0,
+    "status": 1.0,
+    "firstAppearance": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.512,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "harry",
+      "name": "Harry Potter",
+      "aliases": [
+        "Le Survivant",
+        "L'Élu",
+        "Indésirable n°1"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore",
+        "Ordre du Phénix"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Attrapeur",
+      "hint2": "Fils de deux sorciers tués par le mage noir, élevé par sa tante"
+    },
+    {
+      "id": "ron",
+      "name": "Ron Weasley",
+      "aliases": [
+        "Ronald Weasley",
+        "Ronald"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore",
+        "Ordre du Phénix"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Gardien de Quidditch, Préfet",
+      "hint2": "Sixième fils d'une famille nombreuse de rouquins"
+    },
+    {
+      "id": "hermione",
+      "name": "Hermione Granger",
+      "aliases": [
+        "Mione"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Né-Moldu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore",
+        "Ordre du Phénix"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Préfète",
+      "hint2": "Fille de deux dentistes moldus, meilleure amie du héros"
+    },
+    {
+      "id": "dumbledore",
+      "name": "Albus Dumbledore",
+      "aliases": [
+        "Dumbledore",
+        "Albus Perceval Wulfric Brian Dumbledore"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Personnel de Poudlard"
+      ],
+      "films": 10,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et le Prince de sang-mêlé"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Directeur de Poudlard, Professeur de métamorphose",
+      "hint2": "Directeur qui a confié le héros bébé à sa tante"
+    },
+    {
+      "id": "snape",
+      "name": "Severus Rogue",
+      "aliases": [
+        "Rogue",
+        "Snape"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serpentard",
+      "affiliation": [
+        "Personnel de Poudlard",
+        "Mangemorts",
+        "Ordre du Phénix"
+      ],
+      "films": 8,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Professeur de potions, Professeur de défense contre les forces du Mal, Directeur de Poudlard",
+      "hint2": "Ennemi d'école du père du héros, directeur de la maison rivale"
+    },
+    {
+      "id": "hagrid",
+      "name": "Rubeus Hagrid",
+      "aliases": [
+        "Hagrid"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Géant"
+      ],
+      "blood": "Hybride",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Personnel de Poudlard"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Garde-chasse de Poudlard, Professeur de soins aux créatures magiques",
+      "hint2": "A annoncé au héros qu'il était un sorcier"
+    },
+    {
+      "id": "mcgonagall",
+      "name": "Minerva McGonagall",
+      "aliases": [
+        "McGonagall"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Personnel de Poudlard"
+      ],
+      "films": 9,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Professeure de métamorphose, Directrice adjointe de Poudlard",
+      "hint2": "Directrice de la maison du héros, animagus chat"
+    },
+    {
+      "id": "voldemort",
+      "name": "Lord Voldemort",
+      "aliases": [
+        "Tom Jedusor",
+        "Tom Elvis Jedusor",
+        "Vous-Savez-Qui",
+        "Celui-Dont-On-Ne-Doit-Pas-Prononcer-Le-Nom",
+        "Le Seigneur des Ténèbres",
+        "Voldemort"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 7,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Mage noir, Chef des Mangemorts",
+      "hint2": "Mage noir qui a tué les parents du héros"
+    },
+    {
+      "id": "draco",
+      "name": "Drago Malefoy",
+      "aliases": [
+        "Draco Malfoy",
+        "Malefoy"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts",
+        "Brigade inquisitoriale"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Aucune"
+          ]
+        },
+        {
+          "value": [
+            "Brigade inquisitoriale"
+          ],
+          "from": "Harry Potter et l'Ordre du phénix"
+        },
+        {
+          "value": [
+            "Mangemorts",
+            "Brigade inquisitoriale"
+          ],
+          "from": "Harry Potter et le Prince de sang-mêlé"
+        }
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Attrapeur, Préfet",
+      "hint2": "Rival du héros, fils unique d'une riche famille de sang-pur"
+    },
+    {
+      "id": "lucius",
+      "name": "Lucius Malefoy",
+      "aliases": [
+        "Lucius Malfoy"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Aucune"
+          ]
+        },
+        {
+          "value": [
+            "Mangemorts"
+          ],
+          "from": "Harry Potter et la Coupe de feu"
+        }
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Membre du conseil d'administration de Poudlard",
+      "hint2": "Ancien maître d'un elfe de maison libéré par une chaussette"
+    },
+    {
+      "id": "narcissa",
+      "name": "Narcissa Malefoy",
+      "aliases": [
+        "Narcissa Black"
+      ],
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Femme au foyer",
+      "hint2": "Sœur d'une Mangemort fanatique, a menti au mage noir pour sauver son fils"
+    },
+    {
+      "id": "neville",
+      "name": "Neville Londubat",
+      "aliases": [
+        "Neville Longbottom"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Professeur de botanique",
+      "hint2": "Élève maladroit élevé par sa grand-mère, doué en botanique"
+    },
+    {
+      "id": "luna",
+      "name": "Luna Lovegood",
+      "aliases": [
+        "Loufoca"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Fille du rédacteur en chef d'un magazine farfelu"
+    },
+    {
+      "id": "ginny",
+      "name": "Ginny Weasley",
+      "aliases": [
+        "Ginevra Weasley",
+        "Ginny Potter"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Poursuiveuse",
+      "hint2": "Seule fille d'une famille de sept enfants"
+    },
+    {
+      "id": "fred",
+      "name": "Fred Weasley",
+      "aliases": [
+        "Gred"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore",
+        "Ordre du Phénix"
+      ],
+      "films": 8,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Élève de Poudlard, Batteur, Commerçant de farces et attrapes",
+      "hint2": "Jumeau farceur"
+    },
+    {
+      "id": "george",
+      "name": "George Weasley",
+      "aliases": [
+        "Forge"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore",
+        "Ordre du Phénix"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Élève de Poudlard, Batteur, Commerçant de farces et attrapes",
+      "hint2": "Jumeau farceur"
+    },
+    {
+      "id": "percy",
+      "name": "Percy Weasley",
+      "aliases": [
+        "Perceval Weasley"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 6,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Préfet, Employé du ministère",
+      "hint2": "Frère ambitieux qui a renié sa famille pour le ministère"
+    },
+    {
+      "id": "arthur",
+      "name": "Arthur Weasley",
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Ministère de la Magie"
+      ],
+      "films": 7,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Employé du ministère (Détournement de l'artisanat moldu)",
+      "hint2": "Fasciné par les prises électriques, père de sept enfants"
+    },
+    {
+      "id": "molly",
+      "name": "Molly Weasley",
+      "aliases": [
+        "Molly Prewett"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 7,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mère au foyer",
+      "hint2": "A tué une Mangemort lors de la bataille finale"
+    },
+    {
+      "id": "bill",
+      "name": "Bill Weasley",
+      "aliases": [
+        "William Weasley"
+      ],
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Gringotts"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Briseur de sorts chez Gringotts",
+      "hint2": "Aîné d'une fratrie, marié à une championne française"
+    },
+    {
+      "id": "fleur",
+      "name": "Fleur Delacour",
+      "aliases": [
+        "Fleur Weasley"
+      ],
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Vélane"
+      ],
+      "blood": "Hybride",
+      "house": "Beauxbâtons",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Championne du Tournoi des Trois Sorciers",
+      "hint2": "Petite-fille d'une Vélane, sœur aînée d'une fillette retenue sous le lac"
+    },
+    {
+      "id": "krum",
+      "name": "Viktor Krum",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Durmstrang",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Attrapeur de l'équipe de Bulgarie, Champion du Tournoi des Trois Sorciers",
+      "hint2": "Cavalier de l'amie du héros au bal de Noël"
+    },
+    {
+      "id": "cedric",
+      "name": "Cedric Diggory",
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et la Coupe de feu"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Élève de Poudlard, Champion du Tournoi des Trois Sorciers, Attrapeur",
+      "hint2": "Champion de Poudlard au Tournoi des Trois Sorciers"
+    },
+    {
+      "id": "amos",
+      "name": "Amos Diggory",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Employé du ministère",
+      "hint2": "Père d'un champion du tournoi"
+    },
+    {
+      "id": "cho",
+      "name": "Cho Chang",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Élève de Poudlard, Attrapeuse",
+      "hint2": "Premier baiser du héros, ex d'un champion"
+    },
+    {
+      "id": "seamus",
+      "name": "Seamus Finnigan",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Fait exploser tout ce qu'il touche"
+    },
+    {
+      "id": "dean",
+      "name": "Dean Thomas",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 7,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Petit ami de la sœur du meilleur ami du héros"
+    },
+    {
+      "id": "lavender",
+      "name": "Lavande Brown",
+      "aliases": [
+        "Lav-Lav"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 5,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Appelle son petit ami « Ron-Ron »"
+    },
+    {
+      "id": "parvati",
+      "name": "Parvati Patil",
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Cavalière du héros au bal de Noël, a une sœur jumelle"
+    },
+    {
+      "id": "padma",
+      "name": "Padma Patil",
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 6,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Cavalière du meilleur ami du héros au bal, jumelle d'une autre maison"
+    },
+    {
+      "id": "oliver",
+      "name": "Olivier Dubois",
+      "aliases": [
+        "Oliver Wood"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Capitaine et gardien de Quidditch",
+      "hint2": "Premier capitaine du héros au Quidditch"
+    },
+    {
+      "id": "colin",
+      "name": "Colin Crivey",
+      "aliases": [
+        "Colin Creevey"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Né-Moldu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard, Photographe amateur",
+      "hint2": "Pétrifié avec son appareil photo"
+    },
+    {
+      "id": "goyle",
+      "name": "Gregory Goyle",
+      "aliases": [
+        "Goyle"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 8,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Acolyte massif du rival du héros"
+    },
+    {
+      "id": "crabbe",
+      "name": "Vincent Crabbe",
+      "aliases": [
+        "Crabbe"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 6,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Acolyte massif du rival du héros"
+    },
+    {
+      "id": "blaise",
+      "name": "Blaise Zabini",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Camarade de maison du rival du héros"
+    },
+    {
+      "id": "pansy",
+      "name": "Pansy Parkinson",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Brigade inquisitoriale"
+      ],
+      "films": 8,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "A voulu livrer le héros au mage noir"
+    },
+    {
+      "id": "flint",
+      "name": "Marcus Flint",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Capitaine de Quidditch",
+      "hint2": "Capitaine de l'équipe rivale aux dents de travers"
+    },
+    {
+      "id": "cormac",
+      "name": "Cormac McLaggen",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Candidat gardien battu par le meilleur ami du héros"
+    },
+    {
+      "id": "katie",
+      "name": "Katie Bell",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard, Poursuiveuse",
+      "hint2": "Maudite par un collier d'opales"
+    },
+    {
+      "id": "ernie",
+      "name": "Ernie Macmillan",
+      "aliases": [
+        "Ernest Macmillan"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Préfet qui soupçonnait le héros d'être l'héritier"
+    },
+    {
+      "id": "justin",
+      "name": "Justin Finch-Fletchley",
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Né-Moldu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Pétrifié après une conversation en Fourchelang"
+    },
+    {
+      "id": "romilda",
+      "name": "Romilda Vane",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard",
+      "hint2": "A glissé un philtre d'amour dans des chocolats"
+    },
+    {
+      "id": "lee",
+      "name": "Lee Jordan",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de Poudlard, Commentateur de Quidditch",
+      "hint2": "Meilleur ami des jumeaux farceurs"
+    },
+    {
+      "id": "angelina",
+      "name": "Angelina Johnson",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard, Poursuiveuse",
+      "hint2": "A participé au tournoi des Trois Sorciers en tant que candidate"
+    },
+    {
+      "id": "nigel",
+      "name": "Nigel Wolpert",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Jeune admirateur du héros, sa mère lui écrit souvent"
+    },
+    {
+      "id": "cormer",
+      "name": "Michael Corner",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Ex petit ami de la sœur du meilleur ami du héros"
+    },
+    {
+      "id": "zacharias",
+      "name": "Zacharias Smith",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Membre sceptique de l'armée secrète"
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah Abbott",
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Armée de Dumbledore"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Camarade de maison d'un champion assassiné"
+    },
+    {
+      "id": "leanne",
+      "name": "Leanne",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de Poudlard",
+      "hint2": "Amie d'une poursuiveuse maudite par un collier"
+    },
+    {
+      "id": "quirrell",
+      "name": "Quirinus Quirrell",
+      "aliases": [
+        "Quirrell"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter à l'école des sorciers"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Professeur de défense contre les forces du Mal",
+      "hint2": "Professeur bègue toujours coiffé d'un turban"
+    },
+    {
+      "id": "lockhart",
+      "name": "Gilderoy Lockhart",
+      "aliases": [
+        "Lockhart"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Professeur de défense contre les forces du Mal, Écrivain",
+      "hint2": "Célébrité imbue d'elle-même, auteur de best-sellers"
+    },
+    {
+      "id": "lupin",
+      "name": "Remus Lupin",
+      "aliases": [
+        "Lunard",
+        "Moony"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Loup-garou"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Personnel de Poudlard"
+      ],
+      "films": 5,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Professeur de défense contre les forces du Mal",
+      "hint2": "Professeur ami du père du héros, souvent malade à la pleine lune"
+    },
+    {
+      "id": "moody",
+      "name": "Alastor Maugrey",
+      "aliases": [
+        "Fol Œil",
+        "Maugrey Fol Œil",
+        "Mad-Eye Moody"
+      ],
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Ministère de la Magie"
+      ],
+      "films": 3,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Auror, Professeur de défense contre les forces du Mal",
+      "hint2": "Auror légendaire à l'œil magique"
+    },
+    {
+      "id": "umbridge",
+      "name": "Dolores Ombrage",
+      "aliases": [
+        "Ombrage",
+        "Umbridge"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serpentard",
+      "affiliation": [
+        "Ministère de la Magie",
+        "Personnel de Poudlard"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Sous-secrétaire d'État, Grande Inquisitrice de Poudlard, Directrice de Poudlard",
+      "hint2": "Collectionne les assiettes de chats et les punitions à la plume"
+    },
+    {
+      "id": "slughorn",
+      "name": "Horace Slughorn",
+      "aliases": [
+        "Slug"
+      ],
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Professeur de potions",
+      "hint2": "Gardait un souvenir trafiqué de son ancien élève préféré"
+    },
+    {
+      "id": "flitwick",
+      "name": "Filius Flitwick",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Gobelin"
+      ],
+      "blood": "Hybride",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 7,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Professeur d'enchantements, Chef de chœur",
+      "hint2": "Petit directeur de maison, apprend à faire léviter une plume"
+    },
+    {
+      "id": "sprout",
+      "name": "Pomona Chourave",
+      "aliases": [
+        "Professeur Chourave"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Professeure de botanique",
+      "hint2": "Fait rempoter des mandragores avec cache-oreilles"
+    },
+    {
+      "id": "trelawney",
+      "name": "Sibylle Trelawney",
+      "aliases": [
+        "Trelawney"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Professeure de divination",
+      "hint2": "Auteure d'une prophétie sur l'Élu"
+    },
+    {
+      "id": "hooch",
+      "name": "Madame Bibine",
+      "aliases": [
+        "Rolanda Bibine",
+        "Rolanda Hooch"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Professeure de vol, Arbitre de Quidditch",
+      "hint2": "Donne le premier cours de balai"
+    },
+    {
+      "id": "pomfrey",
+      "name": "Madame Pomfresh",
+      "aliases": [
+        "Pompom Pomfresh"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Infirmière de Poudlard",
+      "hint2": "A fait repousser les os du bras du héros"
+    },
+    {
+      "id": "filch",
+      "name": "Argus Rusard",
+      "aliases": [
+        "Rusard",
+        "Filch"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Cracmol",
+      "house": "Aucune",
+      "affiliation": [
+        "Personnel de Poudlard",
+        "Brigade inquisitoriale"
+      ],
+      "films": 7,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Concierge de Poudlard",
+      "hint2": "Cracmol accompagné de sa chatte Miss Teigne"
+    },
+    {
+      "id": "grubblyplank",
+      "name": "Wilhelmina Gobe-Planche",
+      "aliases": [
+        "Gobe-Planche"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Professeure de soins aux créatures magiques",
+      "hint2": "Remplaçante du garde-chasse"
+    },
+    {
+      "id": "firenze",
+      "name": "Firenze",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Centaure"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Centaure de la Forêt interdite",
+      "hint2": "A porté le héros sur son dos pour le sauver"
+    },
+    {
+      "id": "burbage",
+      "name": "Charity Burbage",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Personnel de Poudlard"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Professeure d'étude des Moldus",
+      "hint2": "Suspendue au-dessus de la table du mage noir"
+    },
+    {
+      "id": "sirius",
+      "name": "Sirius Black",
+      "aliases": [
+        "Patmol",
+        "Sniffle",
+        "Padfoot"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 4,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et l'Ordre du phénix"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Fugitif d'Azkaban",
+      "hint2": "Parrain du héros, animagus chien"
+    },
+    {
+      "id": "tonks",
+      "name": "Nymphadora Tonks",
+      "aliases": [
+        "Tonks",
+        "Dora"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Ministère de la Magie"
+      ],
+      "films": 4,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Auror, Métamorphomage",
+      "hint2": "Métamorphomage maladroite, nièce d'une Mangemort"
+    },
+    {
+      "id": "kingsley",
+      "name": "Kingsley Shacklebolt",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ordre du Phénix",
+        "Ministère de la Magie"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Auror, Ministre de la Magie",
+      "hint2": "Auror à la voix grave, futur ministre"
+    },
+    {
+      "id": "pettigrew",
+      "name": "Peter Pettigrow",
+      "aliases": [
+        "Queudver",
+        "Wormtail"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 6,
+      "status": "Inconnu",
+      "difficulty": "Facile",
+      "hint1": "Serviteur du mage noir",
+      "hint2": "Ancien camarade d'école du père du héros"
+    },
+    {
+      "id": "mundungus",
+      "name": "Mondingus Fletcher",
+      "aliases": [
+        "Ding"
+      ],
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Escroc",
+      "hint2": "Escroc qui a revendu des objets d'une vieille maison"
+    },
+    {
+      "id": "doge",
+      "name": "Elphias Doge",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Membre de l'Ordre",
+      "hint2": "Vieil ami d'école d'un grand directeur"
+    },
+    {
+      "id": "aberforth",
+      "name": "Abelforth Dumbledore",
+      "aliases": [
+        "Aberforth"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Tenancier de La Tête de Sanglier",
+      "hint2": "Frère cadet aigri d'un grand sorcier, aime les chèvres"
+    },
+    {
+      "id": "ariana",
+      "name": "Ariana Dumbledore",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (2ᵉ partie)",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Aucune",
+      "hint2": "Sœur fragile morte lors d'un duel entre ses frères et un ami"
+    },
+    {
+      "id": "lily",
+      "name": "Lily Potter",
+      "aliases": [
+        "Lily Evans"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Né-Moldu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 4,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Aucune",
+      "hint2": "Mère du héros, s'est sacrifiée pour lui"
+    },
+    {
+      "id": "james",
+      "name": "James Potter",
+      "aliases": [
+        "Cornedrue",
+        "Prongs"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 6,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Aucune",
+      "hint2": "Père du héros, animagus cerf"
+    },
+    {
+      "id": "vernon",
+      "name": "Vernon Dursley",
+      "aliases": [
+        "Oncle Vernon"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Directeur d'une entreprise de perceuses",
+      "hint2": "Oncle moldu du héros"
+    },
+    {
+      "id": "petunia",
+      "name": "Pétunia Dursley",
+      "aliases": [
+        "Tante Pétunia"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 6,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mère au foyer",
+      "hint2": "Sœur jalouse de la mère du héros"
+    },
+    {
+      "id": "dudley",
+      "name": "Dudley Dursley",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Élève",
+      "hint2": "Cousin gâté, une queue de cochon lui a poussé"
+    },
+    {
+      "id": "marge",
+      "name": "Marge Dursley",
+      "aliases": [
+        "Tante Marge",
+        "Marjorie Dursley"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Éleveuse de bouledogues",
+      "hint2": "Tante gonflée comme un ballon"
+    },
+    {
+      "id": "piers",
+      "name": "Piers Polkiss",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève",
+      "hint2": "Ami du cousin du héros au zoo"
+    },
+    {
+      "id": "fudge",
+      "name": "Cornelius Fudge",
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ministre de la Magie",
+      "hint2": "Ministre dans le déni du retour du mage noir"
+    },
+    {
+      "id": "scrimgeour",
+      "name": "Rufus Scrimgeour",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Ministre de la Magie",
+      "hint2": "Ministre qui a lu un testament au trio"
+    },
+    {
+      "id": "thicknesse",
+      "name": "Pius Thicknesse",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Ministre de la Magie",
+      "hint2": "Ministre fantoche sous Imperium"
+    },
+    {
+      "id": "crouchsr",
+      "name": "Barty Croupton",
+      "aliases": [
+        "Bartemius Croupton"
+      ],
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et la Coupe de feu"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Directeur de la coopération magique internationale",
+      "hint2": "Juge qui a envoyé son propre fils à Azkaban"
+    },
+    {
+      "id": "crouchjr",
+      "name": "Barty Croupton Jr",
+      "aliases": [
+        "Bartemius Croupton Junior"
+      ],
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mangemort",
+      "hint2": "Mangemort évadé d'Azkaban, fils d'un haut fonctionnaire"
+    },
+    {
+      "id": "karkaroff",
+      "name": "Igor Karkaroff",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Durmstrang",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Directeur de Durmstrang",
+      "hint2": "Ancien Mangemort devenu directeur d'école"
+    },
+    {
+      "id": "maxime",
+      "name": "Olympe Maxime",
+      "aliases": [
+        "Madame Maxime"
+      ],
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Géant"
+      ],
+      "blood": "Hybride",
+      "house": "Beauxbâtons",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Directrice de Beauxbâtons",
+      "hint2": "Demi-géante courtisée par le garde-chasse"
+    },
+    {
+      "id": "skeeter",
+      "name": "Rita Skeeter",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Journaliste à la Gazette du sorcier",
+      "hint2": "Journaliste à la plume à papote, animagus scarabée"
+    },
+    {
+      "id": "xenophilius",
+      "name": "Xenophilius Lovegood",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Rédacteur en chef du Chicaneur",
+      "hint2": "Père excentrique, porte le symbole des Reliques"
+    },
+    {
+      "id": "bellatrix",
+      "name": "Bellatrix Lestrange",
+      "aliases": [
+        "Bellatrix Black"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 4,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Mangemort",
+      "hint2": "A torturé les parents d'un camarade jusqu'à la folie"
+    },
+    {
+      "id": "greyback",
+      "name": "Fenrir Greyback",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Homme",
+      "species": [
+        "Humain",
+        "Loup-garou"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts",
+        "Rafleurs"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rafleur",
+      "hint2": "Loup-garou sanguinaire qui a mordu un professeur enfant"
+    },
+    {
+      "id": "dolohov",
+      "name": "Antonin Dolohov",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mangemort",
+      "hint2": "A attaqué le trio dans un café moldu"
+    },
+    {
+      "id": "yaxley",
+      "name": "Yaxley",
+      "aliases": [
+        "Corban Yaxley"
+      ],
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts",
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mangemort, Chef du département de la justice magique",
+      "hint2": "Mangemort infiltré au ministère"
+    },
+    {
+      "id": "macnair",
+      "name": "Walden Macnair",
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts",
+        "Ministère de la Magie"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Bourreau du ministère",
+      "hint2": "Bourreau chargé d'exécuter un hippogriffe"
+    },
+    {
+      "id": "alecto",
+      "name": "Alecto Carrow",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mangemort, Professeure d'étude des Moldus",
+      "hint2": "Mangemort et sœur d'un Mangemort"
+    },
+    {
+      "id": "amycus",
+      "name": "Amycus Carrow",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mangemort, Professeur de défense contre les forces du Mal",
+      "hint2": "Mangemort et frère d'une Mangemort"
+    },
+    {
+      "id": "rowle",
+      "name": "Thorfinn Rowle",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mangemort",
+      "hint2": "Mangemort blond massif du café moldu"
+    },
+    {
+      "id": "rookwood",
+      "name": "Augustus Rookwood",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mangemort",
+      "hint2": "Évadé d'Azkaban, ancien Langue-de-plomb"
+    },
+    {
+      "id": "travers",
+      "name": "Travers",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Mangemort",
+      "hint2": "Croise une fausse Bellatrix à Gringotts"
+    },
+    {
+      "id": "scabior",
+      "name": "Rafle",
+      "aliases": [
+        "Scabior"
+      ],
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Rafleurs"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Rafleur",
+      "hint2": "Chef des Rafleurs qui a capturé le trio"
+    },
+    {
+      "id": "hopkirk",
+      "name": "Mafalda Hopkrik",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Employée du ministère",
+      "hint2": "Identité volée par l'amie du héros"
+    },
+    {
+      "id": "runcorn",
+      "name": "Albert Runcorn",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Employé du ministère",
+      "hint2": "Identité volée par le héros au ministère"
+    },
+    {
+      "id": "reginald",
+      "name": "Reginald Cattermole",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Employé du ministère",
+      "hint2": "Identité volée par le meilleur ami du héros"
+    },
+    {
+      "id": "mary",
+      "name": "Mary Cattermole",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Né-Moldu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Née-Moldue jugée par la commission d'enregistrement"
+    },
+    {
+      "id": "ollivander",
+      "name": "Garrick Ollivander",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Fabricant de baguettes",
+      "hint2": "A vendu au héros la baguette sœur de celle du mage noir"
+    },
+    {
+      "id": "griphook",
+      "name": "Gripsec",
+      "aliases": [
+        "Griphook"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Gobelin"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Gringotts"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Employé de Gringotts",
+      "hint2": "Gobelin qui veut récupérer l'épée de Gryffondor"
+    },
+    {
+      "id": "tom",
+      "name": "Tom",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Barman du Chaudron Baveur",
+      "hint2": "Tenancier bossu du pub de Londres"
+    },
+    {
+      "id": "stan",
+      "name": "Stan Rocade",
+      "aliases": [
+        "Stanley Rocade",
+        "Stan Shunpike"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Contrôleur du Magicobus",
+      "hint2": "Contrôleur du bus de nuit"
+    },
+    {
+      "id": "ernieprang",
+      "name": "Ernie Danlmur",
+      "aliases": [
+        "Ernie Prang"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chauffeur du Magicobus",
+      "hint2": "Chauffeur aux lunettes épaisses du bus violet"
+    },
+    {
+      "id": "figg",
+      "name": "Arabella Figg",
+      "aliases": [
+        "Mrs Figg"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Cracmol",
+      "house": "Aucune",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Voisine aux chats",
+      "hint2": "Cracmol qui surveillait le héros à Privet Drive"
+    },
+    {
+      "id": "rosmerta",
+      "name": "Madame Rosmerta",
+      "aliases": [
+        "Rosmerta"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Tenancière des Trois Balais",
+      "hint2": "Ensorcelée pour livrer un collier maudit"
+    },
+    {
+      "id": "dedalus",
+      "name": "Dedalus Diggle",
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ordre du Phénix"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Membre de l'Ordre",
+      "hint2": "Sorcier au haut-de-forme violet du Chaudron Baveur"
+    },
+    {
+      "id": "cole",
+      "name": "Mrs Cole",
+      "firstAppearance": "Harry Potter et le Prince de sang-mêlé",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Directrice d'orphelinat",
+      "hint2": "A recueilli un enfant inquiétant dans son orphelinat"
+    },
+    {
+      "id": "gregorovitch",
+      "name": "Gregorovitch",
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Fabricant de baguettes",
+      "hint2": "Ancien possesseur de la Baguette de Sureau"
+    },
+    {
+      "id": "grindelwald",
+      "name": "Gellert Grindelwald",
+      "aliases": [
+        "Grindelwald"
+      ],
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Durmstrang",
+      "affiliation": [
+        "Partisans de Grindelwald"
+      ],
+      "films": 4,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Mage noir",
+      "hint2": "Ancien ami de jeunesse du plus grand directeur de Poudlard"
+    },
+    {
+      "id": "frankbryce",
+      "name": "Frank Bryce",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et la Coupe de feu"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Jardinier",
+      "hint2": "Vieux jardinier tué dans le manoir Jedusor"
+    },
+    {
+      "id": "bane",
+      "name": "Bane",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Centaure"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Centaure de la Forêt interdite",
+      "hint2": "Centaure hostile qui a emporté une Grande Inquisitrice"
+    },
+    {
+      "id": "magorian",
+      "name": "Magorian",
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Centaure"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chef des centaures",
+      "hint2": "Chef de la harde de la Forêt interdite"
+    },
+    {
+      "id": "albusseverus",
+      "name": "Albus Severus Potter",
+      "aliases": [
+        "Albus Potter"
+      ],
+      "firstAppearance": "Harry Potter et les Reliques de la Mort (2ᵉ partie)",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Futur élève de Poudlard",
+      "hint2": "Porte le nom de deux directeurs, inquiet d'être à Serpentard"
+    },
+    {
+      "id": "gabrielle",
+      "name": "Gabrielle Delacour",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Vélane"
+      ],
+      "blood": "Hybride",
+      "house": "Beauxbâtons",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Petite sœur sauvée du lac lors de la deuxième tâche"
+    },
+    {
+      "id": "dobby",
+      "name": "Dobby",
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Elfe de maison"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Elfe de maison libre",
+      "hint2": "Elfe libéré grâce à une chaussette"
+    },
+    {
+      "id": "kreacher",
+      "name": "Kreattur",
+      "aliases": [
+        "Kreacher"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Elfe de maison"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Elfe de maison",
+      "hint2": "Elfe grincheux d'une vieille famille de sang-pur"
+    },
+    {
+      "id": "hedwig",
+      "name": "Hedwige",
+      "aliases": [
+        "Hedwig"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 7,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Chouette postale",
+      "hint2": "Chouette blanche offerte pour un onzième anniversaire"
+    },
+    {
+      "id": "fawkes",
+      "name": "Fumseck",
+      "aliases": [
+        "Fawkes"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Phénix",
+      "hint2": "Phénix d'un directeur, a apporté le Choixpeau dans la Chambre"
+    },
+    {
+      "id": "buckbeak",
+      "name": "Buck",
+      "aliases": [
+        "Buckbeak",
+        "Ventdebout"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Hippogriffe",
+      "hint2": "Hippogriffe condamné à mort pour avoir blessé un élève"
+    },
+    {
+      "id": "fang",
+      "name": "Crockdur",
+      "aliases": [
+        "Fang"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chien du garde-chasse",
+      "hint2": "Molosse peureux du garde-chasse"
+    },
+    {
+      "id": "fluffy",
+      "name": "Touffu",
+      "aliases": [
+        "Fluffy"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chien à trois têtes",
+      "hint2": "Gardien d'une trappe, s'endort en musique"
+    },
+    {
+      "id": "aragog",
+      "name": "Aragog",
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et le Prince de sang-mêlé"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Acromantule",
+      "hint2": "Araignée géante élevée en secret par le garde-chasse"
+    },
+    {
+      "id": "graup",
+      "name": "Graup",
+      "aliases": [
+        "Grawp"
+      ],
+      "firstAppearance": "Harry Potter et l'Ordre du phénix",
+      "gender": "Homme",
+      "species": [
+        "Géant"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Aucune",
+      "hint2": "Demi-frère géant caché dans la forêt"
+    },
+    {
+      "id": "nagini",
+      "name": "Nagini",
+      "firstAppearance": "Harry Potter et la Coupe de feu",
+      "gender": "Femme",
+      "species": [
+        "Humain",
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Mangemorts"
+      ],
+      "films": 6,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Harry Potter et les Reliques de la Mort (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Serpent du mage noir, Artiste de cirque",
+      "hint2": "Serpent géant fidèle au mage noir"
+    },
+    {
+      "id": "crookshanks",
+      "name": "Pattenrond",
+      "aliases": [
+        "Crookshanks"
+      ],
+      "firstAppearance": "Harry Potter et le Prisonnier d'Azkaban",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chat",
+      "hint2": "Chat roux qui pourchassait un rat"
+    },
+    {
+      "id": "mrsnorris",
+      "name": "Miss Teigne",
+      "aliases": [
+        "Mrs Norris"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 7,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Chatte du concierge",
+      "hint2": "Chatte pétrifiée près d'une inscription sanglante"
+    },
+    {
+      "id": "myrtle",
+      "name": "Mimi Geignarde",
+      "aliases": [
+        "Mimi",
+        "Moaning Myrtle",
+        "Myrtle Warren"
+      ],
+      "firstAppearance": "Harry Potter et la Chambre des secrets",
+      "gender": "Femme",
+      "species": [
+        "Fantôme"
+      ],
+      "blood": "Né-Moldu",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Fantôme des toilettes des filles",
+      "hint2": "Tuée par le basilic, hante les toilettes"
+    },
+    {
+      "id": "nick",
+      "name": "Nick Quasi-Sans-Tête",
+      "aliases": [
+        "Sir Nicholas"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Fantôme"
+      ],
+      "blood": "Inconnu",
+      "house": "Gryffondor",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Fantôme de Gryffondor",
+      "hint2": "Fantôme presque décapité de 45 coups de hache émoussée"
+    },
+    {
+      "id": "friar",
+      "name": "Le Moine Gras",
+      "aliases": [
+        "Fat Friar"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Fantôme"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Fantôme de Poufsouffle",
+      "hint2": "Fantôme jovial d'une maison loyale"
+    },
+    {
+      "id": "baron",
+      "name": "Le Baron Sanglant",
+      "aliases": [
+        "Bloody Baron"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Homme",
+      "species": [
+        "Fantôme"
+      ],
+      "blood": "Inconnu",
+      "house": "Serpentard",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Fantôme de Serpentard",
+      "hint2": "Fantôme couvert de sang d'argent"
+    },
+    {
+      "id": "greylady",
+      "name": "La Dame grise",
+      "aliases": [
+        "Helena Serdaigle"
+      ],
+      "firstAppearance": "Harry Potter à l'école des sorciers",
+      "gender": "Femme",
+      "species": [
+        "Fantôme"
+      ],
+      "blood": "Inconnu",
+      "house": "Serdaigle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Fantôme de Serdaigle",
+      "hint2": "Fille d'une fondatrice, a volé son diadème"
+    },
+    {
+      "id": "newt",
+      "name": "Norbert Dragonneau",
+      "aliases": [
+        "Newt Scamander",
+        "Newt"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Magizoologiste, Écrivain",
+      "hint2": "Auteur d'un manuel de créatures, transporte une valise"
+    },
+    {
+      "id": "tina",
+      "name": "Tina Goldstein",
+      "aliases": [
+        "Porpentina Goldstein"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Ilvermorny",
+      "affiliation": [
+        "MACUSA"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Auror du MACUSA",
+      "hint2": "Aurore new-yorkaise, épouse un magizoologiste"
+    },
+    {
+      "id": "queenie",
+      "name": "Queenie Goldstein",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Ilvermorny",
+      "affiliation": [
+        "MACUSA",
+        "Partisans de Grindelwald"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "MACUSA"
+          ]
+        },
+        {
+          "value": [
+            "MACUSA",
+            "Partisans de Grindelwald"
+          ],
+          "from": "Les Crimes de Grindelwald"
+        }
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Employée du MACUSA",
+      "hint2": "Legilimens, amoureuse d'un boulanger non-maj"
+    },
+    {
+      "id": "jacob",
+      "name": "Jacob Kowalski",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Boulanger",
+      "hint2": "Non-maj embarqué dans des aventures magiques"
+    },
+    {
+      "id": "credence",
+      "name": "Croyance Bellebosse",
+      "aliases": [
+        "Credence Barebone"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-mêlé",
+      "house": "Inconnue",
+      "affiliation": [
+        "Second Salem",
+        "Partisans de Grindelwald"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "Second Salem"
+          ]
+        },
+        {
+          "value": [
+            "Second Salem",
+            "Partisans de Grindelwald"
+          ],
+          "from": "Les Crimes de Grindelwald"
+        }
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aucune",
+      "hint2": "Jeune homme maltraité par sa mère adoptive"
+    },
+    {
+      "id": "picquery",
+      "name": "Seraphina Picquery",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Ilvermorny",
+      "affiliation": [
+        "MACUSA"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Présidente du MACUSA",
+      "hint2": "Présidente du congrès magique américain"
+    },
+    {
+      "id": "marylou",
+      "name": "Mary Lou Bellebosse",
+      "aliases": [
+        "Mary Lou Barebone"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Second Salem"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Les Animaux fantastiques"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Chef du Second Salem",
+      "hint2": "Mère adoptive cruelle d'un Obscurial"
+    },
+    {
+      "id": "modesty",
+      "name": "Modesty Bellebosse",
+      "aliases": [
+        "Modesty Barebone"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Second Salem"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Fillette chantant une comptine anti-sorcières"
+    },
+    {
+      "id": "chastity",
+      "name": "Chastity Bellebosse",
+      "aliases": [
+        "Chastity Barebone"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Second Salem"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Les Animaux fantastiques"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Fille aînée adoptive d'une fanatique"
+    },
+    {
+      "id": "shawsr",
+      "name": "Henry Shaw Sr",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Magnat de la presse",
+      "hint2": "Patron de presse new-yorkais"
+    },
+    {
+      "id": "shawjr",
+      "name": "Henry Shaw Jr",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Les Animaux fantastiques"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Sénateur",
+      "hint2": "Sénateur tué par un Obscurus"
+    },
+    {
+      "id": "langdon",
+      "name": "Langdon Shaw",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Moldu",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Fils cadet d'un magnat qui croit aux sorciers"
+    },
+    {
+      "id": "gnarlak",
+      "name": "Gnarlak",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Gobelin"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Gangster, Patron de bar clandestin",
+      "hint2": "Gobelin tenant un bar clandestin à New York"
+    },
+    {
+      "id": "abernathy",
+      "name": "Abernathy",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "MACUSA",
+        "Partisans de Grindelwald"
+      ],
+      "affiliationTimeline": [
+        {
+          "value": [
+            "MACUSA"
+          ]
+        },
+        {
+          "value": [
+            "MACUSA",
+            "Partisans de Grindelwald"
+          ],
+          "from": "Les Crimes de Grindelwald"
+        }
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Employé du MACUSA",
+      "hint2": "Supérieur des sœurs Goldstein devenu traître"
+    },
+    {
+      "id": "leta",
+      "name": "Leta Lestrange",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Serpentard",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Les Crimes de Grindelwald"
+        }
+      ],
+      "difficulty": "Moyen",
+      "hint1": "Employée du ministère",
+      "hint2": "Ancienne amie d'école d'un magizoologiste, fiancée à son frère"
+    },
+    {
+      "id": "theseus",
+      "name": "Thésée Dragonneau",
+      "aliases": [
+        "Theseus Scamander"
+      ],
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chef du bureau des Aurors",
+      "hint2": "Frère aîné héros de guerre d'un magizoologiste"
+    },
+    {
+      "id": "flamel",
+      "name": "Nicolas Flamel",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Alchimiste",
+      "hint2": "Créateur de la pierre philosophale"
+    },
+    {
+      "id": "yusuf",
+      "name": "Yusuf Kama",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Sang-pur",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Aucune",
+      "hint2": "Cherche à tuer un frère qu'il croit être un Obscurial"
+    },
+    {
+      "id": "vinda",
+      "name": "Vinda Rosier",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Partisans de Grindelwald"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Acolyte de Grindelwald",
+      "hint2": "Bras droit élégante d'un mage noir"
+    },
+    {
+      "id": "krall",
+      "name": "Krall",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Partisans de Grindelwald"
+      ],
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "Les Crimes de Grindelwald"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Acolyte de Grindelwald",
+      "hint2": "Acolyte brûlé par les flammes bleues"
+    },
+    {
+      "id": "torquil",
+      "name": "Torquil Travers",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Ministère de la Magie"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chef de la police magique",
+      "hint2": "Responsable intransigeant du ministère britannique"
+    },
+    {
+      "id": "grimmson",
+      "name": "Grimmson",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Partisans de Grindelwald"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chasseur de primes",
+      "hint2": "Chasseur de créatures engagé pour tuer"
+    },
+    {
+      "id": "bunty",
+      "name": "Bunty",
+      "firstAppearance": "Les Crimes de Grindelwald",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Poufsouffle",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Assistante d'un magizoologiste",
+      "hint2": "Soigne les créatures d'une valise"
+    },
+    {
+      "id": "lally",
+      "name": "Lally Hicks",
+      "aliases": [
+        "Eulalie Hicks"
+      ],
+      "firstAppearance": "Les Secrets de Dumbledore",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Ilvermorny",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Professeure d'enchantements à Ilvermorny",
+      "hint2": "Professeure américaine armée d'un livre de sorts"
+    },
+    {
+      "id": "vogel",
+      "name": "Anton Vogel",
+      "firstAppearance": "Les Secrets de Dumbledore",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Chef de la Confédération internationale des sorciers",
+      "hint2": "Libère un mage noir faute de preuves"
+    },
+    {
+      "id": "liu",
+      "name": "Liu Tao",
+      "firstAppearance": "Les Secrets de Dumbledore",
+      "gender": "Homme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Ministre chinois de la Magie",
+      "hint2": "Candidat à la Confédération internationale"
+    },
+    {
+      "id": "santos",
+      "name": "Vicência Santos",
+      "firstAppearance": "Les Secrets de Dumbledore",
+      "gender": "Femme",
+      "species": [
+        "Humain"
+      ],
+      "blood": "Inconnu",
+      "house": "Inconnue",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Ministre brésilienne de la Magie",
+      "hint2": "Candidate à la tête de la Confédération"
+    },
+    {
+      "id": "niffler",
+      "name": "Le Niffleur",
+      "aliases": [
+        "Niffler"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Créature magique",
+      "hint2": "Attire tout ce qui brille"
+    },
+    {
+      "id": "pickett",
+      "name": "Picket",
+      "aliases": [
+        "Pickett"
+      ],
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Botruc",
+      "hint2": "Petite créature brindille vivant dans une poche"
+    },
+    {
+      "id": "frank",
+      "name": "Frank",
+      "firstAppearance": "Les Animaux fantastiques",
+      "gender": "Homme",
+      "species": [
+        "Créature"
+      ],
+      "blood": "Non-humain",
+      "house": "Aucune",
+      "affiliation": [
+        "Aucune"
+      ],
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Oiseau-tonnerre",
+      "hint2": "Oiseau-tonnerre relâché en Arizona"
+    }
+  ]
+}
