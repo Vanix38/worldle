@@ -1,16 +1,17 @@
 /**
  * Types d'univers affichés en sections sur la page d'accueil.
  * Pour classer un nouvel univers : l'ajouter dans UNIVERSE_CATEGORY_BY_ID,
- * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "divers"` dans son JSON (prioritaire).
+ * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "melanges"` dans son JSON (prioritaire).
+ * Les packs d'Icônes sans univers lié (ex. Voitures) sont affichés dans la section « Divers » de l'accueil.
  * Un univers non classé tombe dans « Autres ».
  */
-export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "divers" | "autres";
+export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "melanges" | "autres";
 
 export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
   { id: "anime", label: "Anime / Manga" },
   { id: "jeux-video", label: "Jeux vidéo" },
   { id: "films-series", label: "Films & séries" },
-  { id: "divers", label: "Divers" },
+  { id: "melanges", label: "Mélanges" },
   { id: "autres", label: "Autres" },
 ];
 
@@ -45,7 +46,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "solo-leveling": "anime",
   tensura: "anime",
   "cyberpunk-edgerunners": "anime",
-  cyberpunk: "divers",
+  cyberpunk: "melanges",
   "cyberpunk-2077": "jeux-video",
   "league-of-legends": "jeux-video",
   "dead-by-daylight": "jeux-video",
@@ -67,7 +68,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "world-of-warcraft": "jeux-video",
   pokemon: "jeux-video",
   "pokemon-dresseurs": "jeux-video",
-  "marvel-cineverse": "divers",
+  "marvel-cineverse": "melanges",
   "mcu": "films-series",
   "ssu": "films-series",
   "x-men-fox": "films-series",
