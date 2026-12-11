@@ -8,6 +8,16 @@ export function isLogoSeparator(char: string): boolean {
   return char === " " || char === "-" || char === "–" || char === "—";
 }
 
+/**
+ * Display char for punctuation kept visible in the answer row (apostrophe,
+ * point, deux-points, &…). Returns null for chars that are simply dropped.
+ */
+function displayPunctuation(char: string): string | null {
+  if (char === "'" || char === "’" || char === "‘") return "’";
+  if (/[.,:;!?&+/]/.test(char)) return char;
+  return null;
+}
+
 export type AnswerSlotKind = "letter" | "separator";
 
 export interface AnswerSlotDef {
@@ -20,7 +30,8 @@ export interface AnswerSlotDef {
 
 /**
  * Builds the answer row pattern from the logo name.
- * Letter positions become empty playable slots; spaces/hyphens stay fixed.
+ * Letter positions become empty playable slots; spaces, hyphens and
+ * punctuation (apostrophe, point…) stay fixed and are never typed.
  */
 export function buildAnswerPattern(name: string): AnswerSlotDef[] {
   const pattern: AnswerSlotDef[] = [];
@@ -30,7 +41,11 @@ export function buildAnswerPattern(name: string): AnswerSlotDef[] {
       pattern.push({ kind: "separator", char: raw === " " ? " " : "-", playableIndex: null });
       continue;
     }
-    if (!/\p{L}|\p{N}/u.test(raw)) continue;
+    if (!/\p{L}|\p{N}/u.test(raw)) {
+      const punct = displayPunctuation(raw);
+      if (punct) pattern.push({ kind: "separator", char: punct, playableIndex: null });
+      continue;
+    }
     pattern.push({ kind: "letter", char: "", playableIndex });
     playableIndex += 1;
   }

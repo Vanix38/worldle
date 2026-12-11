@@ -2,6 +2,11 @@
 
 import { stripAccents } from "@/lib/utils";
 
+/** Width (CSS) of a fixed separator in the answer row; keep in sync with the board's size calc. */
+export function logoSeparatorWidth(char: string): string {
+  return char === "-" || char === "&" || char === "+" || char === "/" ? "0.875rem" : "0.5rem";
+}
+
 interface LogoLetterSlotProps {
   letter: string | null;
   separator?: string;
@@ -23,7 +28,8 @@ export function LogoLetterSlot({
   if (separator !== undefined) {
     return (
       <span
-        className="flex w-[0.5rem] shrink-0 items-center justify-center self-stretch text-base font-semibold text-gray-500 sm:text-lg"
+        className="flex shrink-0 items-center justify-center self-stretch font-display text-[length:clamp(0.875rem,3.5vw,1.25rem)] font-bold leading-none text-gray-300"
+        style={{ width: logoSeparatorWidth(separator) }}
         aria-hidden={separator === " "}
       >
         {separator === " " ? "" : separator}

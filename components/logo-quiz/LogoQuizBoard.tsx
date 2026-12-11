@@ -11,6 +11,7 @@ import {
   buildAnswerPattern,
   groupAnswerPatternByWord,
   resolveSlotLetters,
+  type AnswerSlotDef,
 } from "@/lib/logo-quiz-letters";
 import { useLogoQuizProgress } from "@/hooks/useLogoQuizProgress";
 import {
@@ -30,7 +31,42 @@ import {
   getPendingLogoFoundToast,
   type LogoFoundToastData,
 } from "./LogoFoundToast";
-import { LogoLetterSlot } from "./LogoLetterSlot";
+import { LogoLetterSlot, logoSeparatorWidth } from "./LogoLetterSlot";
+
+/** Gap between two cells of the same word (much smaller than the gap between words). */
+const LOGO_SLOT_GAP = "0.25rem";
+/** Inner padding + border of a word frame, per side (rounded up so it covers the sm padding too). */
+const LOGO_WORD_FRAME = "0.5rem";
+/** Gap between a lone separator (« - », « & ») and the word it sticks to (rounded up to cover sm). */
+const LOGO_UNIT_GAP = "0.5rem";
+
+/**
+ * One cell size for the whole answer (all words get the same squares):
+ * the longest word must fit on one line of the answer row (100cqw).
+ * Words then wrap whole, never in the middle.
+ */
+function computeLogoSlotSize(wordGroups: AnswerSlotDef[][], answerUnits: number[][]): string {
+  const limits = answerUnits
+    .map((unit) => {
+      const slots = unit.flatMap((index) => wordGroups[index]);
+      const letters = slots.filter((slot) => slot.kind === "letter").length;
+      if (!letters) return null;
+      const lastGroup = wordGroups[unit[unit.length - 1]];
+      const seps = slots
+        .filter((slot) => slot.kind === "separator")
+        .map((slot) => logoSeparatorWidth(slot.char));
+      const fixed = [
+        `2 * ${LOGO_WORD_FRAME}`,
+        `${lastGroup.length - 1} * ${LOGO_SLOT_GAP}`,
+        // gap between a lone « - » and the word it sticks to
+        `${unit.length - 1} * ${LOGO_UNIT_GAP}`,
+        ...seps,
+      ].join(" - ");
+      return `calc((100cqw - ${fixed}) / ${letters})`;
+    })
+    .filter((v): v is string => v !== null);
+  return `min(2.75rem, ${limits.join(", ") || "2.75rem"})`;
+}
 import { LogoLetterTileButton } from "./LogoLetterTile";
 
 interface LogoQuizBoardProps {
@@ -169,6 +205,70 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
 
   const pattern = buildAnswerPattern(target.name);
   const wordGroups = groupAnswerPatternByWord(pattern);
+  // A word group with no letter (« - » in « Étiquette à Bétail - 28 », « & »…)
+  // sticks to the next word so it never ends a line on its own.
+  const answerUnits: number[][] = [];
+  let pendingSeparators: number[] = [];
+  wordGroups.forEach((group, index) => {
+    if (!group.some((slot) => slot.kind === "letter")) {
+      pendingSeparators.push(index);
+      return;
+    }
+    answerUnits.push([...pendingSeparators, index]);
+    pendingSeparators = [];
+  });
+  if (pendingSeparators.length) answerUnits.push(pendingSeparators);
+  const slotSizeCss = computeLogoSlotSize(wordGroups, answerUnits);
+  const wordNumber = new Map<number, number>();
+  answerUnits.forEach((unit) => {
+    const last = unit[unit.length - 1];
+    if (wordGroups[last].some((slot) => slot.kind === "letter")) {
+      wordNumber.set(last, wordNumber.size + 1);
+    }
+  });
+  const renderWordGroup = (groupIndex: number) => {
+    const group = wordGroups[groupIndex];
+    const isWord = group.some((slot) => slot.kind === "letter");
+    return (
+      <div
+        key={`word-${groupIndex}`}
+        className={`flex shrink-0 flex-nowrap items-center justify-center ${
+          isWord ? "rounded-2xl border border-white/20 bg-white/[0.06] p-1 sm:p-1.5" : ""
+        }`}
+        style={{ gap: LOGO_SLOT_GAP }}
+        {...(isWord
+          ? {
+              role: "group",
+              "aria-label": stripAccents(`Mot ${wordNumber.get(groupIndex)}`),
+            }
+          : {})}
+      >
+        {group.map((slot, index) => {
+          if (slot.kind === "separator") {
+            return (
+              <LogoLetterSlot
+                key={`sep-${groupIndex}-${index}`}
+                letter={null}
+                separator={slot.char}
+              />
+            );
+          }
+          const playableIndex = slot.playableIndex ?? 0;
+          const isLocked = state.lockedSlots[playableIndex] ?? false;
+          return (
+            <LogoLetterSlot
+              key={`slot-${playableIndex}`}
+              letter={slotLetters[playableIndex] || null}
+              onClear={() => removeFromSlot(playableIndex)}
+              disabled={won}
+              locked={isLocked}
+              sizeCss={slotSizeCss}
+            />
+          );
+        })}
+      </div>
+    );
+  };
   const slotLetters = resolveSlotLetters(state.slots, state.bank);
   const victoryOpen = won && sectionDone && !victoryDismissed;
   const otherSection = victoryOpen
@@ -244,52 +344,21 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
       </div>
 
       <div
-        className={`flex w-full max-w-full flex-wrap items-center justify-center gap-x-2 gap-y-2 ${
+        className={`flex w-full max-w-full flex-wrap items-center justify-center gap-x-4 gap-y-2.5 sm:gap-x-6 ${
           wrongFlash ? "animate-logo-shake" : ""
         }`}
+        style={{ containerType: "inline-size" }}
         role="group"
         aria-label={stripAccents("Réponse")}
       >
-        {wordGroups.map((group, groupIndex) => {
-          const letterCount = group.filter((slot) => slot.kind === "letter").length;
-          const separatorCount = group.filter((slot) => slot.kind === "separator").length;
-          const gapCount = Math.max(0, group.length - 1);
-          const slotSizeCss = `min(2.75rem, calc((100% - ${separatorCount} * 0.5rem - ${gapCount} * 0.375rem) / ${Math.max(letterCount, 1)}))`;
-          const groupWidth = `min(100%, calc(${letterCount} * 2.75rem + ${separatorCount} * 0.5rem + ${gapCount} * 0.375rem))`;
-
-          return (
-            <div
-              key={`word-${groupIndex}`}
-              className="flex shrink-0 flex-nowrap items-center justify-center gap-1 sm:gap-1.5"
-              style={{ width: groupWidth, maxWidth: "100%" }}
-            >
-              {group.map((slot, index) => {
-                if (slot.kind === "separator") {
-                  return (
-                    <LogoLetterSlot
-                      key={`sep-${groupIndex}-${index}`}
-                      letter={null}
-                      separator={slot.char}
-                      sizeCss={slotSizeCss}
-                    />
-                  );
-                }
-                const playableIndex = slot.playableIndex ?? 0;
-                const isLocked = state.lockedSlots[playableIndex] ?? false;
-                return (
-                  <LogoLetterSlot
-                    key={`slot-${playableIndex}`}
-                    letter={slotLetters[playableIndex] || null}
-                    onClear={() => removeFromSlot(playableIndex)}
-                    disabled={won}
-                    locked={isLocked}
-                    sizeCss={slotSizeCss}
-                  />
-                );
-              })}
-            </div>
-          );
-        })}
+        {answerUnits.map((unit, unitIndex) => (
+          <div
+            key={`unit-${unitIndex}`}
+            className="flex shrink-0 flex-nowrap items-center gap-x-1.5"
+          >
+            {unit.map((groupIndex) => renderWordGroup(groupIndex))}
+          </div>
+        ))}
       </div>
 
       <div
@@ -311,9 +380,7 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
               hint={tile.hint}
               onSelect={() => selectFromBank(tile.id)}
               disabled={
-                won ||
-                tile.hint === "absent" ||
-                !availableBank.some((t) => t.id === tile.id)
+                won || tile.hint === "absent" || !availableBank.some((t) => t.id === tile.id)
               }
             />
           )
