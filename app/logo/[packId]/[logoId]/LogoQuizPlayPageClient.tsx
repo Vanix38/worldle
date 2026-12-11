@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
-import type { LogoQuizPack } from "@/types/logo-quiz";
+import type { LogoQuizPack, LogoQuizSection } from "@/types/logo-quiz";
 import type { GameModes } from "@/types/game-modes";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
 import { LogoQuizBoard } from "@/components/logo-quiz/LogoQuizBoard";
@@ -12,6 +12,13 @@ interface LogoQuizPlayPageClientProps {
   pack: LogoQuizPack;
   logoId: string;
   modes?: GameModes | null;
+}
+
+/** Nom de section, précédé de son onglet quand il ne le dit pas déjà (« Silhouettes · Europe »). */
+function sectionTitle(section: LogoQuizSection): string {
+  const tab = section.group?.name;
+  if (!tab || section.name.toLowerCase().startsWith(tab.toLowerCase())) return section.name;
+  return `${tab} · ${section.name}`;
 }
 
 export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPageClientProps) {
@@ -24,7 +31,7 @@ export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPage
   const logoIndex = sectionLogos.findIndex((l) => l.id === logoId);
   const title =
     logoIndex >= 0
-      ? `${section ? section.name : pack.name} · ${logoIndex + 1}/${sectionLogos.length}`
+      ? `${section ? sectionTitle(section) : pack.name} · ${logoIndex + 1}/${sectionLogos.length}`
       : pack.name;
 
   return (

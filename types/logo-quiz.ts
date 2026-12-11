@@ -31,15 +31,14 @@ export interface LogoQuizSection {
   name: string;
   logos: LogoEntry[];
   /**
-   * Parent group when the section is a sub-section (JSON: a section holding
-   * `sections` instead of `logos`, e.g. « Drapeaux anciens » > « Pays disparus »).
-   * Sub-sections are flattened into `pack.sections`; the group is only a heading
-   * with its own progress on the pack page.
+   * Tab of the pack page holding this section (JSON: top-level `tabs`,
+   * e.g. { "id": "objets", "name": "Objets", "sections": ["objets", "anciens-objets"] }).
+   * Without tabs, the pack page shows every section in one list.
    */
   group?: LogoQuizSectionGroup;
 }
 
-/** Heading that groups consecutive sub-sections of a pack. */
+/** Tab of a pack page (groups consecutive sections). */
 export interface LogoQuizSectionGroup {
   id: string;
   name: string;
