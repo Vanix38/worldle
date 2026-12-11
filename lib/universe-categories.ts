@@ -1,7 +1,7 @@
 /**
  * Types d'univers affichés en sections sur la page d'accueil.
  * Pour classer un nouvel univers : l'ajouter dans UNIVERSE_CATEGORY_BY_ID,
- * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "divers"` dans son JSON (prioritaire).
+ * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "divers"` dans son JSON (prioritaire). L'id « divers » s'affiche « Mélanges » (univers combinés).
  * Un univers non classé tombe dans « Autres ».
  */
 export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "divers" | "autres";
@@ -10,7 +10,7 @@ export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
   { id: "anime", label: "Anime / Manga" },
   { id: "jeux-video", label: "Jeux vidéo" },
   { id: "films-series", label: "Films & séries" },
-  { id: "divers", label: "Divers" },
+  { id: "divers", label: "Mélanges" },
   { id: "autres", label: "Autres" },
 ];
 
