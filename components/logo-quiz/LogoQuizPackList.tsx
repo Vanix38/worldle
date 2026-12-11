@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
 import { useLogoQuizProgress } from "@/hooks/useLogoQuizProgress";
@@ -223,6 +223,29 @@ function SectionBlock({
   );
 }
 
+/** Onglet de la page d'un pack : un groupe de sous-sections, ou une section seule. */
+interface SectionTab {
+  id: string;
+  name: string;
+  sections: LogoQuizSection[];
+}
+
+/** Onglets quand le pack a des sous-sections (sinon null : affichage simple). */
+function buildSectionTabs(sections: LogoQuizSection[] | undefined): SectionTab[] | null {
+  if (!sections || !sections.some((s) => s.group)) return null;
+  const tabs: SectionTab[] = [];
+  for (const section of sections) {
+    const id = section.group?.id ?? section.id;
+    let tab = tabs.find((t) => t.id === id);
+    if (!tab) {
+      tab = { id, name: section.group?.name ?? section.name, sections: [] };
+      tabs.push(tab);
+    }
+    tab.sections.push(section);
+  }
+  return tabs;
+}
+
 export function LogoQuizPackList({ pack }: LogoQuizPackListProps) {
   const { completedIds, completedCount, hydrated, isCompleted } = useLogoQuizProgress(
     pack.id
@@ -230,6 +253,22 @@ export function LogoQuizPackList({ pack }: LogoQuizPackListProps) {
   const [activeDifficulties, setActiveDifficulties] = useState<
     Set<LogoQuizDifficulty>
   >(() => new Set());
+
+  // Onglet de sous-sections ouvert (repris de l'ancre #<groupe> au retour d'une partie).
+  const [activeTabId, setActiveTabId] = useState<string | null>(null);
+  useEffect(() => {
+    const readHash = () => {
+      const fromHash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+      if (fromHash) setActiveTabId(fromHash);
+    };
+    readHash();
+    window.addEventListener("hashchange", readHash);
+    return () => window.removeEventListener("hashchange", readHash);
+  }, []);
+  const handleSelectTab = (id: string) => {
+    setActiveTabId(id);
+    window.history.replaceState(null, "", `#${encodeURIComponent(id)}`);
+  };
 
   const indexById = useMemo(() => {
     const map = new Map<string, number>();
@@ -268,6 +307,9 @@ export function LogoQuizPackList({ pack }: LogoQuizPackListProps) {
 
   const sections = pack.sections;
   const hasSections = Boolean(sections && sections.length > 0);
+  const tabs = buildSectionTabs(sections);
+  const activeTab = tabs?.find((t) => t.id === activeTabId) ?? tabs?.[0];
+  const visibleSections = activeTab ? activeTab.sections : sections;
 
   return (
     <div className="mx-auto w-full">
@@ -326,8 +368,45 @@ export function LogoQuizPackList({ pack }: LogoQuizPackListProps) {
         </div>
       ) : null}
 
+      {tabs ? (
+        <div
+          role="tablist"
+          aria-label={stripAccents("Sous-sections du pack")}
+          className="mb-6 flex flex-wrap gap-2"
+        >
+          {tabs.map((tab) => {
+            const selected = tab.id === activeTab?.id;
+            const logos = tab.sections.flatMap((s) => s.logos);
+            const done = hydrated ? logos.filter((l) => isCompleted(l.id)).length : 0;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={selected}
+                onClick={() => handleSelectTab(tab.id)}
+                className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 ${
+                  selected
+                    ? "border-ocean-400 bg-ocean-600 text-white shadow-lg shadow-ocean-500/20"
+                    : "border-gray-700 bg-gray-900/70 text-gray-300 hover:border-gray-500 hover:text-white"
+                }`}
+              >
+                <span>{stripAccents(tab.name)}</span>
+                <span
+                  className={`rounded-full px-2 py-0.5 text-xs tabular-nums ${
+                    selected ? "bg-white/20 text-white" : "bg-gray-800 text-gray-400"
+                  }`}
+                >
+                  {hydrated ? `${done}/${logos.length}` : logos.length}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      ) : null}
+
       {hasSections ? (
-        sections!.map((section) => (
+        visibleSections!.map((section) => (
           <SectionBlock
             key={section.id}
             packId={pack.id}

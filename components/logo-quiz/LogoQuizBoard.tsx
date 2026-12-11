@@ -63,8 +63,9 @@ export function LogoQuizBoard({ pack, logoId, modes }: LogoQuizBoardProps) {
   const [toast, setToast] = useState<LogoFoundToastData | null>(null);
   const won = state?.won ?? false;
   const nextLogoId = getNextLogoId(pack, logoId);
-  const listHref = `/logo/${pack.id}`;
   const section = pack.sections?.find((s) => s.logos.some((l) => l.id === logoId));
+  // Retour sur l'onglet de la sous-section en cours (packs à sous-sections).
+  const listHref = `/logo/${pack.id}${section?.group ? `#${section.group.id}` : ""}`;
   const wonAtLoad = useRef<boolean | null>(null);
 
   // Popup de l'icône trouvée juste avant d'arriver ici.

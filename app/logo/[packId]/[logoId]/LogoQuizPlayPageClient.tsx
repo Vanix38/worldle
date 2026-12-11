@@ -63,7 +63,7 @@ export function LogoQuizPlayPageClient({ pack, logoId, modes }: LogoQuizPlayPage
         <header className={`mb-6 flex items-center gap-2 ${themed ? "flex-wrap sm:flex-nowrap" : ""}`}>
           <div className={`flex min-w-0 justify-start ${themed ? "flex-1 sm:w-28 sm:flex-none" : "flex-1"}`}>
             <Link
-              href={`/logo/${pack.id}`}
+              href={`/logo/${pack.id}${section?.group ? `#${section.group.id}` : ""}`}
               className={`min-h-[2.75rem] min-w-[2.75rem] text-sm transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 ${themed ? "inline-flex items-center font-semibold text-[var(--acc-link)]" : "font-medium text-gray-400"}`}
             >
               {stripAccents("← Liste")}

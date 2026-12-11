@@ -4,6 +4,7 @@ import type {
   LogoQuizPack,
   LogoQuizPackListItem,
   LogoQuizSection,
+  LogoQuizSectionGroup,
 } from "@/types/logo-quiz";
 import {
   difficultyRank,
@@ -215,20 +216,35 @@ function parsePack(raw: unknown, enrichImages: boolean): LogoQuizPack | null {
 
   if (Array.isArray(raw.sections) && raw.sections.length > 0) {
     sections = [];
-    for (const sectionRaw of raw.sections) {
-      if (!sectionRaw || typeof sectionRaw !== "object") continue;
-      const s = sectionRaw as Record<string, unknown>;
-      if (typeof s.id !== "string" || !s.id.trim()) continue;
-      if (typeof s.name !== "string" || !s.name.trim()) continue;
-      if (!Array.isArray(s.logos)) continue;
+    const pushSection = (s: Record<string, unknown>, group?: LogoQuizSectionGroup) => {
+      if (typeof s.id !== "string" || !s.id.trim()) return;
+      if (typeof s.name !== "string" || !s.name.trim()) return;
+      if (!Array.isArray(s.logos)) return;
       const sectionLogos = parseLogoList(s.logos, packId, enrichImages, seenIds);
-      if (sectionLogos.length === 0) continue;
-      sections.push({
+      if (sectionLogos.length === 0) return;
+      sections!.push({
         id: s.id.trim(),
         name: s.name.trim(),
         logos: sectionLogos,
+        ...(group ? { group } : {}),
       });
       logos.push(...sectionLogos);
+    };
+    for (const sectionRaw of raw.sections) {
+      if (!sectionRaw || typeof sectionRaw !== "object") continue;
+      const s = sectionRaw as Record<string, unknown>;
+      // Groupe de sous-sections : { id, name, sections: [{ id, name, logos }] }.
+      if (Array.isArray(s.sections)) {
+        if (typeof s.id !== "string" || !s.id.trim()) continue;
+        if (typeof s.name !== "string" || !s.name.trim()) continue;
+        const group: LogoQuizSectionGroup = { id: s.id.trim(), name: s.name.trim() };
+        for (const childRaw of s.sections) {
+          if (!childRaw || typeof childRaw !== "object") continue;
+          pushSection(childRaw as Record<string, unknown>, group);
+        }
+        continue;
+      }
+      pushSection(s);
     }
     if (sections.length === 0) sections = undefined;
   } else if (Array.isArray(raw.logos)) {
