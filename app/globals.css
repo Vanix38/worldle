@@ -8593,6 +8593,2015 @@ body {
   box-shadow: inset 0 0 0 1px rgba(209,26,31,0.16);
 }
 
+/* ---------- Tokyo Revengers : tokkôfuku noir brodé d'or, coutures pointillées, brassard blanc, phares de moto sur l'asphalte de Shibuya ---------- */
+[data-skin="trv"] {
+  --acc: #f2c14e;
+  --acc-ink: #0d0c0a;
+  --acc-soft: rgba(242, 193, 78, 0.13);
+  --acc-link: #ffd36e;
+  --trv-gold: #f2c14e;
+  --trv-gold-dim: rgba(242, 193, 78, 0.55);
+  --trv-black: #0d0c0a;
+  --trv-cloth: #17150f;
+  --trv-band: #f1ede4;
+  /* tissu du tokkôfuku : sergé fin en diagonale */
+  --trv-twill: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.022) 0 2px, transparent 2px 6px);
+  /* couture brodée : pointillés dorés */
+  --trv-stitch: repeating-linear-gradient(90deg, var(--trv-gold-dim) 0 7px, transparent 7px 12px);
+}
+[data-skin="trv"] .wd-skin-bg {
+  background:
+    /* traînées de phares sur la route */
+    linear-gradient(180deg, transparent 0 72%, rgba(255, 176, 64, 0.16) 72.4%, transparent 73.4%),
+    linear-gradient(180deg, transparent 0 80%, rgba(255, 236, 196, 0.1) 80.3%, transparent 81%),
+    radial-gradient(520px 260px at 12% 8%, rgba(255, 170, 60, 0.18), transparent 70%),
+    radial-gradient(420px 240px at 92% 22%, rgba(242, 193, 78, 0.12), transparent 70%),
+    radial-gradient(900px 420px at 50% 120%, rgba(255, 140, 40, 0.14), transparent 70%),
+    var(--trv-twill),
+    linear-gradient(180deg, #14120d, #0a0907 55%, #050504);
+}
+[data-skin="trv"] .wd-title,
+[data-skin="trv"] .wd-modal-title {
+  font-family: var(--font-shojumaru), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+[data-skin="trv"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--trv-gold);
+  text-shadow: 0 1px 0 #fff3c4, 0 2px 0 #8a6414, 0 3px 0 #4a350a, 0 0 22px rgba(242, 193, 78, 0.35);
+}
+[data-skin="trv"] .wd-modal-title {
+  color: var(--trv-gold);
+  text-shadow: 0 2px 0 #4a350a;
+}
+/* Panneaux : dos de tokkôfuku, broderie dorée cousue en pointillés */
+[data-skin="trv"] .wd-panel {
+  position: relative;
+  border: 1px solid #2c2618;
+  border-radius: 4px;
+  background: var(--trv-twill), linear-gradient(180deg, rgba(27, 24, 17, 0.97), rgba(12, 11, 8, 0.97));
+  box-shadow:
+    inset 0 0 0 4px rgba(13, 12, 10, 0.9),
+    inset 0 0 0 5px var(--trv-gold-dim),
+    0 10px 26px rgba(0, 0, 0, 0.65);
+}
+/* Cases : écusson brodé, coin coupé */
+[data-skin="trv"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+}
+[data-skin="trv"] .wd-th {
+  font-family: var(--font-shojumaru), var(--font-display);
+  font-weight: 400;
+  font-size: 0.7rem;
+  letter-spacing: 0;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  color: var(--trv-gold);
+  text-shadow: 0 1px 0 #000;
+}
+/* Avatars : écusson rond cousu d'or */
+[data-skin="trv"] .wd-av {
+  border: 2px solid var(--trv-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--trv-black), 0 0 0 3px var(--trv-gold-dim), 0 0 14px rgba(242, 193, 78, 0.25);
+}
+[data-skin="trv"] .wd-hint,
+[data-skin="trv"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: var(--trv-gold-dim);
+  background-image: var(--trv-twill);
+}
+/* Recherche : brassard blanc noué sur la manche */
+[data-skin="trv"] .wd-srch {
+  border: 1px solid #2c2618;
+  border-radius: 3px;
+  background:
+    linear-gradient(180deg, transparent 0 calc(100% - 3px), var(--trv-gold) calc(100% - 3px)),
+    var(--trv-twill),
+    linear-gradient(180deg, #1b1811, #0e0d0a);
+}
+[data-skin="trv"] .wd-srch:focus-within {
+  border-color: var(--trv-gold);
+  box-shadow: 0 0 0 1px var(--trv-gold-dim), 0 8px 22px -8px rgba(255, 170, 60, 0.55);
+}
+[data-skin="trv"] .wd-srch input::placeholder {
+  color: #9b8f74;
+}
+[data-skin="trv"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background: var(--trv-band);
+  color: var(--trv-black);
+  font-size: 1.2rem;
+  line-height: 1;
+  transform: rotate(-4deg);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12), 0 0 0 1px var(--trv-gold-dim);
+}
+[data-skin="trv"] .wd-sug-box {
+  border: 1px solid var(--trv-gold-dim);
+  border-radius: 3px;
+  background: var(--trv-twill), #12100c;
+}
+[data-skin="trv"] .wd-opt[aria-selected="true"] {
+  background: rgba(242, 193, 78, 0.16);
+}
+[data-skin="trv"] .wd-modal {
+  border: 1px solid #2c2618;
+  border-radius: 4px;
+  background:
+    var(--trv-twill),
+    radial-gradient(300px 180px at 90% 0%, rgba(255, 170, 60, 0.16), transparent 70%),
+    linear-gradient(180deg, #1b1811, #0b0a08);
+  box-shadow: inset 0 0 0 5px #0d0c0a, inset 0 0 0 6px var(--trv-gold-dim), 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+[data-skin="trv"] .wd-modal-icon {
+  border: 1px solid var(--trv-gold);
+  border-radius: 50%;
+  background: #1b1811;
+  color: var(--trv-gold);
+}
+[data-skin="trv"] .wd-reveal {
+  border: 3px solid var(--trv-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--trv-black), 0 0 0 6px var(--trv-gold-dim), 0 0 32px rgba(242, 193, 78, 0.35);
+}
+[data-skin="trv"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-shojumaru), var(--font-display);
+  letter-spacing: 0.03em;
+}
+/* Boutons : brassard blanc (le principal) et broderie dorée (les autres) */
+[data-skin="trv"] .wd-btn {
+  border: 1px dashed var(--trv-gold-dim);
+  border-radius: 3px;
+  background: var(--trv-twill), var(--trv-cloth);
+  color: var(--trv-gold);
+  font-family: var(--font-shojumaru), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  box-shadow: 0 3px 0 #000;
+}
+[data-skin="trv"] .wd-btn:hover {
+  border-style: solid;
+  border-color: var(--trv-gold);
+  background: var(--trv-twill), #221e14;
+}
+[data-skin="trv"] .wd-btn-primary {
+  border: 1px solid #000;
+  background: linear-gradient(180deg, #ffffff, var(--trv-band));
+  color: var(--trv-black);
+  box-shadow: 0 3px 0 var(--trv-gold), 0 5px 0 #000;
+}
+[data-skin="trv"] .wd-btn-primary:hover {
+  background: #ffffff;
+  border-color: #000;
+}
+[data-skin="trv"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--trv-gold);
+  box-shadow: none;
+}
+[data-skin="trv"] .wd-kbd {
+  border: 1px solid #000;
+  border-radius: 2px;
+  background: var(--trv-band);
+  color: var(--trv-black);
+  font-family: var(--font-shojumaru), var(--font-display);
+}
+
+/* ---------- Dr. Stone : pierre de pétrification fissurée, vert des mèches de Senku, titre orange-lave du logo, carnet de sciences quadrillé ----------
+   Fissures de pétrification en SVG inline (fines lignes ramifiées comme sur le visage de Senku), papier millimétré
+   du labo du Royaume de la Science, titres Russo One façon lettres de pierre orange du logo. */
+[data-skin="drs"] {
+  --acc: #a8e63a;
+  --acc-ink: #10160a;
+  --acc-soft: rgba(168, 230, 58, 0.13);
+  --acc-link: #c6f56b;
+  --drs-lime: #a8e63a;
+  --drs-stone: #9aa093;
+  --drs-stone-dk: #4b5047;
+  --drs-slate: #171a15;
+  /* quadrillage du carnet de sciences */
+  --drs-grid:
+    repeating-linear-gradient(0deg, rgba(168, 230, 58, 0.06) 0 1px, transparent 1px 16px),
+    repeating-linear-gradient(90deg, rgba(168, 230, 58, 0.06) 0 1px, transparent 1px 16px);
+  /* fissures de pétrification */
+  --drs-cracks: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='160' viewBox='0 0 220 160'><g fill='none' stroke='%23c9cfbf' stroke-opacity='0.16' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'><path d='M0 38 L26 44 L40 30 L62 41 L78 36 L96 52 L120 47'/><path d='M40 30 L44 14 L58 6'/><path d='M96 52 L102 74 L95 92 L108 112 L104 134 L116 160'/><path d='M102 74 L124 80 L140 72'/><path d='M150 0 L156 20 L176 28 L184 52 L210 58 L220 54'/><path d='M176 28 L198 18'/><path d='M0 120 L18 116 L30 128 L52 124 L60 140'/><path d='M30 128 L34 146'/><path d='M150 110 L170 118 L184 108 L206 120 L220 116'/></g></svg>");
+}
+[data-skin="drs"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 300px at 80% 8%, rgba(168, 230, 58, 0.14), transparent 70%),
+    radial-gradient(700px 380px at 12% 100%, rgba(120, 132, 110, 0.22), transparent 70%),
+    var(--drs-cracks),
+    var(--drs-grid),
+    linear-gradient(180deg, #232821, #141713 60%, #0c0e0b);
+}
+[data-skin="drs"] .wd-title,
+[data-skin="drs"] .wd-modal-title {
+  font-family: var(--font-russo), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+/* Titre : lettres de pierre orange-lave cerclées de gris, comme le logo */
+[data-skin="drs"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: transparent;
+  background: linear-gradient(180deg, #ffe066 0%, #ffab2e 40%, #f26a1b 70%, #c8361a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-stroke: 1px #3a3a36;
+  filter: drop-shadow(0 0 0 #6d6f68) drop-shadow(2px 3px 0 #2a2c27) drop-shadow(0 0 14px rgba(242, 106, 27, 0.3));
+}
+[data-skin="drs"] .wd-modal-title {
+  color: #eef3e2;
+  text-shadow: 0 2px 0 #1b2016, 0 0 10px rgba(168, 230, 58, 0.4);
+}
+/* Panneaux : bloc de pierre fissuré, liseré vert sur le dessus */
+[data-skin="drs"] .wd-panel {
+  border: 1px solid #3b4136;
+  border-top: 3px solid var(--drs-lime);
+  border-radius: 4px;
+  background: var(--drs-cracks), var(--drs-grid), linear-gradient(180deg, rgba(40, 45, 37, 0.96), rgba(22, 25, 20, 0.97));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), inset 0 -10px 24px rgba(0, 0, 0, 0.35), 0 10px 24px rgba(0, 0, 0, 0.55);
+}
+/* Cases : éclats de pierre (pans coupés irréguliers) */
+[data-skin="drs"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(0 4px, 5px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 4px) 100%, 0 100%);
+}
+[data-skin="drs"] .wd-th {
+  font-family: var(--font-russo), var(--font-display);
+  font-weight: 400;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--drs-lime);
+}
+/* Avatars : statue en cours de dépétrification (bord de pierre, lueur verte) */
+[data-skin="drs"] .wd-av {
+  border: 2px solid var(--drs-stone);
+  border-radius: 3px;
+  box-shadow: 0 0 0 2px #20251d, 0 0 10px rgba(168, 230, 58, 0.35);
+}
+[data-skin="drs"] .wd-hint,
+[data-skin="drs"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(168, 230, 58, 0.35);
+  background-image: var(--drs-grid);
+}
+/* Recherche : éprouvette / paillasse du labo */
+[data-skin="drs"] .wd-srch {
+  border: 1px solid #454b40;
+  border-bottom: 2px solid var(--drs-lime);
+  border-radius: 4px;
+  background: var(--drs-grid), linear-gradient(180deg, #20241d, #151813);
+}
+[data-skin="drs"] .wd-srch:focus-within {
+  border-color: var(--drs-lime);
+  box-shadow: 0 0 0 3px rgba(168, 230, 58, 0.18), 0 8px 20px -10px rgba(168, 230, 58, 0.6);
+}
+[data-skin="drs"] .wd-srch input::placeholder {
+  color: #8f9686;
+}
+[data-skin="drs"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 46% 46%;
+  background: radial-gradient(circle at 50% 70%, rgba(168, 230, 58, 0.55), #1e2a10 70%);
+  color: #f1fbe0;
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(168, 230, 58, 0.8), 0 0 12px rgba(168, 230, 58, 0.4);
+}
+[data-skin="drs"] .wd-sug-box {
+  border: 1px solid #454b40;
+  border-radius: 4px;
+  background: var(--drs-grid), #171a15;
+}
+[data-skin="drs"] .wd-opt[aria-selected="true"] {
+  background: rgba(168, 230, 58, 0.16);
+}
+[data-skin="drs"] .wd-modal {
+  border: 1px solid #3b4136;
+  border-top: 4px solid var(--drs-lime);
+  border-radius: 6px;
+  background:
+    var(--drs-cracks),
+    var(--drs-grid),
+    radial-gradient(300px 180px at 90% 0%, rgba(168, 230, 58, 0.18), transparent 70%),
+    linear-gradient(180deg, #252a22, #121411);
+}
+[data-skin="drs"] .wd-modal-icon {
+  border: 1px solid var(--drs-lime);
+  border-radius: 50%;
+  background: #1e2a10;
+  color: var(--drs-lime);
+}
+/* Révélation : la statue se fissure et libère le perso */
+[data-skin="drs"] .wd-reveal {
+  border: 3px solid var(--drs-stone);
+  border-radius: 6px;
+  box-shadow: 0 0 0 3px #1b2016, 0 0 0 5px var(--drs-lime), 0 0 30px rgba(168, 230, 58, 0.45);
+}
+[data-skin="drs"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-russo), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="drs"] .wd-btn {
+  border: 1px solid #5b6254;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #3a4035, #262a22);
+  color: #e9eedd;
+  font-family: var(--font-russo), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 3px 0 #10130e;
+}
+[data-skin="drs"] .wd-btn:hover {
+  border-color: var(--drs-lime);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 3px 0 #10130e, 0 0 12px rgba(168, 230, 58, 0.35);
+}
+[data-skin="drs"] .wd-btn-primary {
+  border-color: #c6f56b;
+  background: linear-gradient(180deg, #c6f56b, #8fcf26);
+  color: #10160a;
+}
+[data-skin="drs"] .wd-btn-primary:hover {
+  background: linear-gradient(180deg, #d6fb88, #9ddc33);
+}
+[data-skin="drs"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--drs-lime);
+  box-shadow: none;
+}
+
+/* ---------- Oshi no Ko : scène d'idoles la nuit, projecteurs magenta/violet, étoiles des yeux d'Ai,
+   badges d'oshi ronds, penlights, police Mochiy Pop One. ---------- */
+[data-skin="onk"] {
+  --acc: #ff3d9a;
+  --acc-ink: #fff5fb;
+  --acc-soft: rgba(255, 61, 154, 0.16);
+  --acc-link: #ffd36b;
+  --onk-pink: #ff3d9a;
+  --onk-violet: #8b5cf6;
+  --onk-star: #ffd36b;
+  --onk-night: #0d0a1f;
+  /* le dégradé de l'œil étoilé d'Ai : rose → violet */
+  --onk-eye: linear-gradient(135deg, #ff7ac3 0%, #ff3d9a 38%, #a855f7 75%, #6d4bff 100%);
+  /* paillettes d'étoiles semées sur la scène */
+  --onk-sparkles:
+    radial-gradient(1.5px 1.5px at 12% 22%, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1.2px 1.2px at 37% 68%, rgba(255, 211, 107, 0.75), transparent 60%),
+    radial-gradient(1.6px 1.6px at 64% 14%, rgba(255, 122, 195, 0.8), transparent 60%),
+    radial-gradient(1.2px 1.2px at 82% 56%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1.4px 1.4px at 92% 86%, rgba(168, 85, 247, 0.85), transparent 60%);
+}
+[data-skin="onk"] .wd-skin-bg {
+  background:
+    var(--onk-sparkles),
+    conic-gradient(from 200deg at 20% -10%, transparent 0 8deg, rgba(255, 61, 154, 0.16) 12deg 20deg, transparent 26deg),
+    conic-gradient(from 140deg at 80% -10%, transparent 0 8deg, rgba(139, 92, 246, 0.18) 12deg 20deg, transparent 26deg),
+    radial-gradient(900px 380px at 50% 110%, rgba(255, 61, 154, 0.22), transparent 70%),
+    linear-gradient(180deg, #14103a, var(--onk-night) 55%, #07051a);
+}
+[data-skin="onk"] .wd-title,
+[data-skin="onk"] .wd-modal-title {
+  font-family: var(--font-mochiy), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+[data-skin="onk"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.25;
+  padding: 0 0.1em 0.12em;
+  background: var(--onk-eye);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #2a0f3d) drop-shadow(0 0 14px rgba(255, 61, 154, 0.45));
+}
+[data-skin="onk"] .wd-modal-title {
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255, 61, 154, 0.7), 2px 2px 0 #5b21b6;
+}
+/* Panneaux : écran de scène, liseré penlight rose → violet */
+[data-skin="onk"] .wd-panel {
+  border: 1.5px solid transparent;
+  border-radius: 18px;
+  background:
+    var(--onk-sparkles) padding-box,
+    linear-gradient(180deg, rgba(28, 20, 66, 0.96), rgba(13, 10, 31, 0.97)) padding-box,
+    var(--onk-eye) border-box;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.04), 0 10px 30px rgba(10, 4, 30, 0.7), 0 0 26px -6px rgba(255, 61, 154, 0.45);
+}
+/* Cases : coins arrondis façon carte d'idole, petit reflet en haut */
+[data-skin="onk"] .wd-cell {
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+[data-skin="onk"] .wd-th {
+  font-family: var(--font-mochiy), var(--font-display);
+  font-weight: 400;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: #ffd1ea;
+  text-shadow: 0 0 8px rgba(255, 61, 154, 0.55);
+}
+/* Avatars : badge d'oshi rond, anneau dégradé + étoile dorée */
+[data-skin="onk"] .wd-av {
+  position: relative;
+  border: 3px solid transparent;
+  border-radius: 50%;
+  background: var(--onk-eye) border-box;
+  box-shadow: 0 0 12px rgba(255, 61, 154, 0.45);
+}
+[data-skin="onk"] .wd-hint,
+[data-skin="onk"] .wd-hint-reveal {
+  border-radius: 16px;
+  border-color: rgba(255, 122, 195, 0.45);
+  background-image: var(--onk-sparkles), linear-gradient(180deg, rgba(139, 92, 246, 0.12), rgba(255, 61, 154, 0.06));
+}
+/* Recherche : penlight allumé */
+[data-skin="onk"] .wd-srch {
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #1c1545, #120d30) padding-box, var(--onk-eye) border-box;
+  padding-left: 0.5rem;
+}
+[data-skin="onk"] .wd-srch input {
+  font-family: var(--font-mochiy), var(--font-display);
+  font-size: 0.95rem;
+}
+[data-skin="onk"] .wd-srch:focus-within {
+  box-shadow: 0 0 0 3px rgba(255, 61, 154, 0.25), 0 0 26px rgba(255, 61, 154, 0.55);
+}
+[data-skin="onk"] .wd-srch input::placeholder {
+  color: #b9a6dd;
+}
+[data-skin="onk"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  background: var(--onk-eye);
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  color: var(--onk-star);
+  font-size: 0.8rem;
+  line-height: 1;
+  filter: drop-shadow(0 0 8px rgba(255, 61, 154, 0.8));
+}
+[data-skin="onk"] .wd-sug-box {
+  border: 1px solid rgba(255, 122, 195, 0.4);
+  border-radius: 16px;
+  background: var(--onk-sparkles), #150f36;
+}
+[data-skin="onk"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(255, 61, 154, 0.28), rgba(139, 92, 246, 0.18));
+}
+[data-skin="onk"] .wd-modal {
+  border: 2px solid transparent;
+  border-radius: 22px;
+  background:
+    var(--onk-sparkles) padding-box,
+    radial-gradient(300px 170px at 50% 0%, rgba(255, 61, 154, 0.28), transparent 70%) padding-box,
+    linear-gradient(180deg, #1d1648, #0d0a1f) padding-box,
+    var(--onk-eye) border-box;
+  box-shadow: 0 0 40px -6px rgba(255, 61, 154, 0.55);
+}
+[data-skin="onk"] .wd-modal-icon {
+  border: none;
+  border-radius: 50%;
+  background: var(--onk-eye);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(255, 61, 154, 0.6);
+}
+/* Révélation : badge d'oshi géant sous les projecteurs */
+[data-skin="onk"] .wd-reveal {
+  border: 5px solid transparent;
+  border-radius: 50%;
+  background: var(--onk-eye) border-box;
+  box-shadow: 0 0 0 3px rgba(255, 211, 107, 0.65), 0 0 40px rgba(255, 61, 154, 0.6);
+}
+[data-skin="onk"] .wd-name-tag {
+  border-radius: 999px;
+  background: var(--onk-eye);
+  color: #fff;
+  font-family: var(--font-mochiy), var(--font-display);
+  letter-spacing: 0.01em;
+}
+[data-skin="onk"] .wd-btn {
+  border: 1.5px solid rgba(255, 122, 195, 0.6);
+  border-radius: 999px;
+  background: rgba(28, 20, 66, 0.9);
+  color: #ffe6f4;
+  font-family: var(--font-mochiy), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  box-shadow: 0 0 14px -4px rgba(255, 61, 154, 0.6);
+}
+[data-skin="onk"] .wd-btn:hover {
+  background: rgba(46, 30, 100, 0.95);
+  box-shadow: 0 0 20px -2px rgba(255, 61, 154, 0.75);
+}
+[data-skin="onk"] .wd-btn-primary {
+  border-color: transparent;
+  background: var(--onk-eye);
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(80, 10, 60, 0.5);
+}
+[data-skin="onk"] .wd-btn-primary:hover {
+  filter: brightness(1.1);
+  background: var(--onk-eye);
+}
+[data-skin="onk"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: #ffd1ea;
+  box-shadow: none;
+}
+
+/* ---------- Spy × Family : dossier d'espion rétro années 60, trame pop, rose Anya + vert Eden, tampon « TOP SECRET » ---------- */
+[data-skin="sxf"] {
+  --acc: #ff8fb8;
+  --acc-ink: #1a1220;
+  --acc-soft: rgba(255, 143, 184, 0.14);
+  --acc-link: #ffb3cf;
+  --sxf-pink: #ff8fb8;
+  --sxf-mint: #7fd8c4;
+  --sxf-eden: #1f4a40;
+  --sxf-cream: #f6ecd9;
+  --sxf-ink: #14202a;
+  --sxf-red: #d8453c;
+  /* trame de points façon affiche pop */
+  --sxf-dots: radial-gradient(circle, rgba(246, 236, 217, 0.07) 1.2px, transparent 1.6px) 0 0 / 9px 9px;
+  /* liseré de dossier : bande verte Eden + filet rose */
+  --sxf-stripe: linear-gradient(90deg, var(--sxf-eden) 0 5px, var(--sxf-pink) 5px 7px, transparent 7px);
+}
+[data-skin="sxf"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 340px at 85% 12%, rgba(255, 143, 184, 0.2), transparent 70%),
+    radial-gradient(620px 380px at 8% 90%, rgba(127, 216, 196, 0.16), transparent 70%),
+    var(--sxf-dots),
+    linear-gradient(160deg, #18323a, #10222b 55%, #0b171e);
+}
+[data-skin="sxf"] .wd-title,
+[data-skin="sxf"] .wd-modal-title {
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+[data-skin="sxf"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: var(--sxf-cream);
+  text-shadow: 3px 3px 0 var(--sxf-pink), 6px 6px 0 rgba(31, 74, 64, 0.9);
+}
+[data-skin="sxf"] .wd-modal-title {
+  color: var(--sxf-cream);
+  text-shadow: 2px 2px 0 var(--sxf-pink);
+}
+/* Panneaux : chemise cartonnée de dossier avec onglet en haut à gauche */
+[data-skin="sxf"] .wd-panel {
+  border: 1px solid rgba(246, 236, 217, 0.18);
+  border-radius: 4px 14px 14px 14px;
+  background: var(--sxf-stripe), var(--sxf-dots), linear-gradient(180deg, rgba(27, 52, 60, 0.96), rgba(16, 32, 40, 0.97));
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35), 5px 5px 0 rgba(255, 143, 184, 0.25), 0 12px 26px rgba(0, 0, 0, 0.5);
+}
+/* Cases : fiche bristol aux coins arrondis, coin supérieur droit coupé comme un trombone */
+[data-skin="sxf"] .wd-cell {
+  border-radius: 8px;
+  clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
+}
+[data-skin="sxf"] .wd-th {
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sxf-mint);
+}
+/* Avatars : photo d'identité de dossier, cadre crème, ombre rose */
+[data-skin="sxf"] .wd-av {
+  border: 3px solid var(--sxf-cream);
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 var(--sxf-pink);
+}
+[data-skin="sxf"] .wd-hint,
+[data-skin="sxf"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: rgba(127, 216, 196, 0.45);
+  background-image: var(--sxf-dots);
+}
+/* Recherche : étiquette de dossier « CLASSIFIÉ » */
+[data-skin="sxf"] .wd-srch {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 999px;
+  background: var(--sxf-dots), linear-gradient(180deg, #1b343c, #12252e);
+  box-shadow: 4px 4px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-srch input {
+  font-family: var(--font-fredoka), var(--font-display);
+  font-weight: 600;
+}
+[data-skin="sxf"] .wd-srch:focus-within {
+  border-color: var(--sxf-pink);
+  box-shadow: 4px 4px 0 var(--sxf-pink), 0 0 22px rgba(255, 143, 184, 0.35);
+}
+[data-skin="sxf"] .wd-srch input::placeholder {
+  color: #9fb4b4;
+  font-style: italic;
+}
+[data-skin="sxf"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffd2e2, var(--sxf-pink) 70%);
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px var(--sxf-cream), 2px 2px 0 3px var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-sug-box {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 12px;
+  background: var(--sxf-dots), #12252e;
+  box-shadow: 4px 4px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 143, 184, 0.2);
+}
+/* Modales : dossier ouvert avec tampon rouge « TOP SECRET » en filigrane */
+[data-skin="sxf"] .wd-modal {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 4px 16px 16px 16px;
+  background:
+    var(--sxf-stripe),
+    radial-gradient(150px 70px at 88% 10%, rgba(216, 69, 60, 0.28), transparent 70%),
+    var(--sxf-dots),
+    linear-gradient(180deg, #1c3740, #10212a);
+  box-shadow: 6px 6px 0 var(--sxf-pink), 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+[data-skin="sxf"] .wd-modal-icon {
+  border: 2px solid var(--sxf-red);
+  border-radius: 50%;
+  background: var(--sxf-cream);
+  color: var(--sxf-red);
+  transform: rotate(-8deg);
+}
+[data-skin="sxf"] .wd-reveal {
+  border: 4px solid var(--sxf-cream);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 var(--sxf-pink), 12px 12px 0 var(--sxf-eden), 0 0 30px rgba(255, 143, 184, 0.35);
+}
+[data-skin="sxf"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-righteous), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="sxf"] .wd-btn {
+  border: 2px solid var(--sxf-cream);
+  border-radius: 999px;
+  background: var(--sxf-eden);
+  color: var(--sxf-cream);
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--sxf-pink);
+}
+[data-skin="sxf"] .wd-btn:hover {
+  background: #275b4f;
+  box-shadow: 4px 4px 0 #ffa6c7;
+  transform: translate(-1px, -1px);
+}
+[data-skin="sxf"] .wd-btn-primary {
+  background: var(--sxf-pink);
+  color: var(--sxf-ink);
+  box-shadow: 3px 3px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-btn-primary:hover {
+  background: #ffa6c7;
+  box-shadow: 4px 4px 0 var(--sxf-eden);
+}
+[data-skin="sxf"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--sxf-cream);
+  box-shadow: none;
+}
+
+/* ---------- Blue Exorcist : flammes bleues de Satan, nuit bleu roi, argent de la Croix-Vraie, fente rouge des yeux de Satan ---------- */
+[data-skin="bex"] {
+  --acc: #5fb4ff;
+  --acc-ink: #040817;
+  --acc-soft: rgba(95, 180, 255, 0.14);
+  --acc-link: #8fe9ff;
+  --bex-night: #050a1f;
+  --bex-royal: #13207a;
+  --bex-flame: #2f6bff;
+  --bex-core: #8fe9ff;
+  --bex-silver: #d4dcec;
+  --bex-red: #e0304a;
+  /* croix de l'Ordre en filigrane */
+  --bex-cross: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cpath d='M34 14h4v10h8v4h-8v20h-4V28h-8v-4h8z' fill='%23d4dcec' fill-opacity='0.04'/%3E%3C/svg%3E") 0 0 / 72px 72px;
+  /* flamme bleue qui monte d'en bas */
+  --bex-fire: radial-gradient(120% 70% at 50% 120%, rgba(47, 107, 255, 0.35), transparent 60%);
+}
+[data-skin="bex"] .wd-skin-bg {
+  background:
+    radial-gradient(160px 90px at 30% 22%, rgba(143, 233, 255, 0.16), transparent 70%),
+    radial-gradient(160px 90px at 70% 22%, rgba(143, 233, 255, 0.16), transparent 70%),
+    radial-gradient(18px 70px at 30% 22%, rgba(224, 48, 74, 0.35), transparent 70%),
+    radial-gradient(18px 70px at 70% 22%, rgba(224, 48, 74, 0.35), transparent 70%),
+    radial-gradient(700px 380px at 50% 112%, rgba(47, 107, 255, 0.55), transparent 70%),
+    radial-gradient(300px 260px at 50% 104%, rgba(143, 233, 255, 0.35), transparent 70%),
+    var(--bex-cross),
+    linear-gradient(180deg, #070d2e, #050a1f 55%, #02040d);
+}
+[data-skin="bex"] .wd-title,
+[data-skin="bex"] .wd-modal-title {
+  font-family: var(--font-cormorant), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="bex"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: #eef4ff;
+  -webkit-text-stroke: 1px rgba(19, 32, 122, 0.8);
+  text-shadow:
+    0 0 6px rgba(143, 233, 255, 0.9),
+    0 0 18px rgba(47, 107, 255, 0.85),
+    0 0 42px rgba(47, 107, 255, 0.55),
+    0 -6px 30px rgba(143, 233, 255, 0.35);
+}
+[data-skin="bex"] .wd-modal-title {
+  color: #eef4ff;
+  text-shadow: 0 0 10px rgba(47, 107, 255, 0.8), 0 0 24px rgba(47, 107, 255, 0.45);
+}
+/* Panneaux : vitrail de nuit bordé d'argent, lisière de flamme bleue en haut */
+[data-skin="bex"] .wd-panel {
+  border: 1px solid rgba(212, 220, 236, 0.35);
+  border-radius: 4px;
+  background:
+    linear-gradient(90deg, transparent, rgba(143, 233, 255, 0.85), transparent) top / 100% 2px no-repeat,
+    var(--bex-fire),
+    var(--bex-cross),
+    linear-gradient(180deg, rgba(10, 18, 60, 0.96), rgba(5, 10, 31, 0.97));
+  box-shadow:
+    inset 0 0 0 3px rgba(5, 10, 31, 0.9),
+    inset 0 0 0 4px rgba(212, 220, 236, 0.14),
+    0 0 22px rgba(47, 107, 255, 0.25),
+    0 10px 26px rgba(0, 0, 0, 0.6);
+}
+/* Cases : coins taillés comme les branches d'une croix */
+[data-skin="bex"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px);
+  box-shadow: inset 0 -3px 8px -4px rgba(143, 233, 255, 0.45);
+}
+[data-skin="bex"] .wd-th {
+  font-family: var(--font-cormorant), var(--font-display);
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bex-silver);
+  text-shadow: 0 0 8px rgba(47, 107, 255, 0.6);
+}
+/* Avatars : médaillon d'argent auréolé de flammes bleues */
+[data-skin="bex"] .wd-av {
+  border: 2px solid var(--bex-silver);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--bex-night), 0 0 10px 2px rgba(47, 107, 255, 0.75), 0 -4px 12px rgba(143, 233, 255, 0.45);
+}
+[data-skin="bex"] .wd-hint,
+[data-skin="bex"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(95, 180, 255, 0.45);
+  background-image: var(--bex-fire), linear-gradient(180deg, rgba(19, 32, 122, 0.35), rgba(5, 10, 31, 0.6));
+}
+/* Recherche : un verset gravé sur une plaque d'argent */
+[data-skin="bex"] .wd-srch {
+  border: 1px solid rgba(212, 220, 236, 0.45);
+  border-radius: 4px;
+  background: var(--bex-cross), linear-gradient(180deg, #0b1440, #060b22);
+  box-shadow: inset 0 0 0 3px rgba(5, 10, 31, 0.8), inset 0 0 0 4px rgba(212, 220, 236, 0.12);
+}
+[data-skin="bex"] .wd-srch input {
+  font-family: var(--font-cormorant), var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+[data-skin="bex"] .wd-srch:focus-within {
+  border-color: var(--bex-core);
+  box-shadow: inset 0 0 0 3px rgba(5, 10, 31, 0.8), 0 0 0 1px rgba(47, 107, 255, 0.6), 0 0 22px rgba(47, 107, 255, 0.6), 0 -8px 26px -10px rgba(143, 233, 255, 0.8);
+}
+[data-skin="bex"] .wd-srch input::placeholder {
+  color: #8ea3cf;
+  font-style: italic;
+}
+[data-skin="bex"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 70%, #2f6bff, #13207a 55%, #050a1f);
+  color: #eef4ff;
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px var(--bex-silver), 0 0 14px rgba(47, 107, 255, 0.8);
+}
+[data-skin="bex"] .wd-sug-box {
+  border: 1px solid rgba(212, 220, 236, 0.35);
+  border-radius: 4px;
+  background: var(--bex-cross), #070d2a;
+}
+[data-skin="bex"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(47, 107, 255, 0.35), rgba(143, 233, 255, 0.08));
+}
+[data-skin="bex"] .wd-modal {
+  border: 1px solid rgba(212, 220, 236, 0.4);
+  border-radius: 6px;
+  background:
+    linear-gradient(90deg, transparent, rgba(143, 233, 255, 0.85), transparent) top / 100% 2px no-repeat,
+    radial-gradient(280px 160px at 50% 110%, rgba(47, 107, 255, 0.45), transparent 70%),
+    var(--bex-cross),
+    linear-gradient(180deg, #0b1440, #050a1f);
+  box-shadow: inset 0 0 0 4px rgba(5, 10, 31, 0.9), inset 0 0 0 5px rgba(212, 220, 236, 0.14), 0 0 36px rgba(47, 107, 255, 0.35);
+}
+[data-skin="bex"] .wd-modal-icon {
+  border: 1px solid var(--bex-silver);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 70%, #2f6bff, #050a1f 70%);
+  color: #eef4ff;
+}
+/* Révélation : portrait entouré de flammes bleues, fente rouge en dessous */
+[data-skin="bex"] .wd-reveal {
+  border: 3px solid var(--bex-silver);
+  border-radius: 6px;
+  box-shadow:
+    0 0 0 3px var(--bex-night),
+    0 0 18px 4px rgba(47, 107, 255, 0.85),
+    0 -14px 34px rgba(143, 233, 255, 0.55),
+    0 10px 0 -6px var(--bex-red);
+}
+[data-skin="bex"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-cormorant), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="bex"] .wd-btn {
+  border: 1px solid var(--bex-silver);
+  border-radius: 3px;
+  background: linear-gradient(180deg, #13207a, #070d2e);
+  color: #eef4ff;
+  font-family: var(--font-cormorant), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(47, 107, 255, 0.45);
+}
+[data-skin="bex"] .wd-btn:hover {
+  background: linear-gradient(180deg, #1b2fa8, #0a1440);
+  box-shadow: 0 0 18px rgba(47, 107, 255, 0.75), 0 -4px 14px rgba(143, 233, 255, 0.45);
+}
+[data-skin="bex"] .wd-btn-primary {
+  border-color: var(--bex-core);
+  background: linear-gradient(180deg, #8fe9ff, #2f6bff 70%, #13207a);
+  color: #040817;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+[data-skin="bex"] .wd-btn-primary:hover {
+  background: linear-gradient(180deg, #c4f4ff, #4a82ff 70%, #1b2fa8);
+}
+[data-skin="bex"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--bex-silver);
+  box-shadow: none;
+}
+
+/* ---------- Re:Zero : Retour par la mort — nuit de la Sorcière, cadran d'horloge qui rembobine, jumelles bleu/rose, dentelle de servante ---------- */
+[data-skin="rz"] {
+  --acc: #7fb4ff;
+  --acc-ink: #070a1c;
+  --acc-soft: rgba(127, 180, 255, 0.15);
+  --acc-link: #a9cbff;
+  --rz-rem: #7fb4ff;
+  --rz-ram: #ff9cc6;
+  --rz-silver: #eef1fb;
+  --rz-witch: #6a2a8c;
+  --rz-ink: #090b1d;
+  /* cadran : 12 graduations fortes + graduations fines */
+  /* une seule couche : la position/taille écrites après var() ne s'appliquent qu'à la dernière couche */
+  --rz-dial: repeating-conic-gradient(from -1deg, rgba(238, 241, 251, 0.42) 0 2deg, transparent 2deg 6deg, rgba(238, 241, 251, 0.14) 6deg 6.6deg, transparent 6.6deg 12deg, rgba(238, 241, 251, 0.14) 12deg 12.6deg, transparent 12.6deg 18deg, rgba(238, 241, 251, 0.14) 18deg 18.6deg, transparent 18.6deg 24deg, rgba(238, 241, 251, 0.14) 24deg 24.6deg, transparent 24.6deg 30deg);
+  --rz-ring: radial-gradient(circle, transparent 60%, rgba(127, 180, 255, 0.35) 61%, transparent 63%, transparent 70%, rgba(255, 156, 198, 0.25) 71%, transparent 73%);
+  /* dentelle de tablier (festons) */
+  --rz-lace: radial-gradient(circle at 50% 0, rgba(238, 241, 251, 0.5) 0 4px, transparent 4.5px);
+}
+[data-skin="rz"] .wd-skin-bg {
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255, 255, 255, 0.7), transparent 70%),
+    radial-gradient(1.5px 1.5px at 33% 9%, rgba(255, 255, 255, 0.55), transparent 70%),
+    radial-gradient(2px 2px at 71% 14%, rgba(255, 255, 255, 0.7), transparent 70%),
+    radial-gradient(1.5px 1.5px at 88% 31%, rgba(255, 255, 255, 0.5), transparent 70%),
+    /* ombres de la Sorcière qui montent du bas */
+    radial-gradient(120px 260px at 8% 104%, rgba(16, 4, 26, 0.95), transparent 70%),
+    radial-gradient(90px 220px at 22% 106%, rgba(30, 8, 44, 0.9), transparent 70%),
+    radial-gradient(110px 300px at 78% 106%, rgba(20, 5, 32, 0.95), transparent 70%),
+    radial-gradient(80px 200px at 93% 104%, rgba(36, 10, 52, 0.85), transparent 70%),
+    radial-gradient(900px 340px at 50% 110%, rgba(106, 42, 140, 0.45), transparent 70%),
+    radial-gradient(420px 420px at 82% 8%, rgba(127, 180, 255, 0.14), transparent 70%),
+    radial-gradient(380px 380px at 14% 4%, rgba(255, 156, 198, 0.1), transparent 70%),
+    linear-gradient(180deg, #121633, #0b0d22 55%, #07060f);
+}
+[data-skin="rz"] .wd-title,
+[data-skin="rz"] .wd-modal-title {
+  font-family: var(--font-baskerville), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+[data-skin="rz"] .wd-title {
+  font-size: clamp(2.1rem, 4.8vw, 3.2rem);
+  color: var(--rz-silver);
+  /* décalage bleu / rose : les deux jumelles */
+  text-shadow: -2px 0 0 rgba(127, 180, 255, 0.85), 2px 0 0 rgba(255, 156, 198, 0.85), 0 0 22px rgba(106, 42, 140, 0.8);
+}
+[data-skin="rz"] .wd-modal-title {
+  color: var(--rz-silver);
+  text-shadow: -1px 0 0 rgba(127, 180, 255, 0.8), 1px 0 0 rgba(255, 156, 198, 0.8);
+}
+/* Panneaux : verre sombre, cadran d'horloge dans le coin, bord bleu à gauche et rose à droite */
+[data-skin="rz"] .wd-panel {
+  border: 0;
+  border-radius: 6px;
+  background:
+    var(--rz-ring) right -80px top -80px / 220px 220px no-repeat,
+    var(--rz-dial) right -80px top -80px / 220px 220px no-repeat,
+    linear-gradient(180deg, rgba(24, 27, 58, 0.94), rgba(11, 12, 30, 0.96));
+  background-clip: padding-box;
+  box-shadow:
+    inset 3px 0 0 var(--rz-rem),
+    inset -3px 0 0 var(--rz-ram),
+    inset 0 0 0 1px rgba(238, 241, 251, 0.14),
+    0 12px 30px rgba(3, 2, 12, 0.6),
+    0 0 0 1px rgba(106, 42, 140, 0.35);
+}
+/* Cases : éclat de verre brisé dans un coin (la mort, puis le retour) */
+[data-skin="rz"] .wd-cell {
+  border-radius: 4px;
+  clip-path: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2), inset 0 -12px 18px rgba(0, 0, 0, 0.16);
+}
+[data-skin="rz"] .wd-th {
+  font-family: var(--font-baskerville), var(--font-display);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: var(--rz-silver);
+  text-shadow: -1px 0 0 rgba(127, 180, 255, 0.6), 1px 0 0 rgba(255, 156, 198, 0.6);
+}
+[data-skin="rz"] .wd-av {
+  border: 2px solid var(--rz-silver);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--rz-ink), 0 0 0 4px rgba(127, 180, 255, 0.6), 0 0 0 6px rgba(255, 156, 198, 0.35), 0 0 16px rgba(106, 42, 140, 0.6);
+}
+/* Indices : carte de servante, dentelle en bas */
+[data-skin="rz"] .wd-hint,
+[data-skin="rz"] .wd-hint-reveal {
+  border-radius: 8px;
+  border-color: rgba(238, 241, 251, 0.35);
+  background:
+    var(--rz-lace) left bottom -4px / 14px 10px repeat-x,
+    var(--rz-ring) right -34px top -34px / 90px 90px no-repeat,
+    var(--rz-dial) right -34px top -34px / 90px 90px no-repeat,
+    linear-gradient(180deg, rgba(30, 33, 70, 0.96), rgba(14, 14, 34, 0.96));
+}
+[data-skin="rz"] .wd-srch {
+  border: 1px solid rgba(238, 241, 251, 0.35);
+  border-radius: 6px;
+  background: linear-gradient(180deg, #1a1d42, #0e0f27);
+  padding-left: 0.5rem;
+  box-shadow: inset 3px 0 0 var(--rz-rem), inset -3px 0 0 var(--rz-ram);
+}
+[data-skin="rz"] .wd-srch:focus-within {
+  border-color: var(--rz-silver);
+  box-shadow: inset 3px 0 0 var(--rz-rem), inset -3px 0 0 var(--rz-ram), 0 0 0 1px rgba(127, 180, 255, 0.5), 0 0 24px rgba(106, 42, 140, 0.7);
+}
+[data-skin="rz"] .wd-srch input::placeholder {
+  color: #9a9dc0;
+  font-style: italic;
+}
+/* Pastille : cadran d'horloge qui rembobine */
+[data-skin="rz"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--rz-dial), radial-gradient(circle, #20244f 0 55%, #0d0e25 72%);
+  color: var(--rz-silver);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: -1px 0 0 var(--rz-rem), 1px 0 0 var(--rz-ram);
+  box-shadow: inset 0 0 0 1px rgba(238, 241, 251, 0.6), 0 0 14px rgba(106, 42, 140, 0.7);
+  animation: rz-rewind 6s linear infinite;
+}
+@keyframes rz-rewind {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-skin="rz"] .wd-deco { animation: none; }
+}
+[data-skin="rz"] .wd-sug-box {
+  border: 1px solid rgba(238, 241, 251, 0.3);
+  border-radius: 6px;
+  background: #11132e;
+  box-shadow: 0 14px 30px rgba(3, 2, 12, 0.6), 0 0 0 1px rgba(106, 42, 140, 0.4);
+}
+[data-skin="rz"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(127, 180, 255, 0.2), rgba(255, 156, 198, 0.16));
+}
+[data-skin="rz"] .wd-modal {
+  border: 0;
+  border-radius: 10px;
+  background:
+    var(--rz-lace) left bottom -4px / 16px 11px repeat-x,
+    var(--rz-ring) left -110px bottom -110px / 300px 300px no-repeat,
+    var(--rz-dial) left -110px bottom -110px / 300px 300px no-repeat,
+    radial-gradient(360px 200px at 85% 0%, rgba(127, 180, 255, 0.14), transparent 70%),
+    linear-gradient(180deg, #1d2048, #0c0d24);
+  box-shadow: inset 3px 0 0 var(--rz-rem), inset -3px 0 0 var(--rz-ram), inset 0 0 0 1px rgba(238, 241, 251, 0.16), 0 20px 44px rgba(3, 2, 12, 0.7);
+}
+[data-skin="rz"] .wd-modal-icon {
+  border: 1px solid var(--rz-silver);
+  border-radius: 50%;
+  background: var(--rz-dial), radial-gradient(circle, #2a2e63, #121433);
+  color: var(--rz-rem);
+}
+[data-skin="rz"] .wd-reveal {
+  border: 2px solid var(--rz-silver);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px var(--rz-ink), 0 0 0 6px rgba(127, 180, 255, 0.7), 0 0 0 9px rgba(255, 156, 198, 0.45), 0 0 34px rgba(106, 42, 140, 0.75);
+}
+[data-skin="rz"] .wd-name-tag {
+  border-radius: 4px;
+  font-family: var(--font-baskerville), var(--font-display);
+  letter-spacing: 0.04em;
+}
+[data-skin="rz"] .wd-btn {
+  border: 0;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #a9cbff, #eef1fb 50%, #ffc2dc);
+  color: #0b0c22;
+  font-family: var(--font-baskerville), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.7), 0 0 18px rgba(106, 42, 140, 0.55);
+}
+[data-skin="rz"] .wd-btn:hover {
+  background: linear-gradient(90deg, #c4dbff, #ffffff 50%, #ffd6e7);
+  box-shadow: inset 0 0 0 1px #ffffff, 0 0 26px rgba(127, 180, 255, 0.5);
+}
+[data-skin="rz"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--rz-silver);
+  box-shadow: inset 2px 0 0 var(--rz-rem), inset -2px 0 0 var(--rz-ram), inset 0 0 0 1px rgba(238, 241, 251, 0.35);
+}
+
+/* ---------- The Promised Neverland (manga) : Grace Field la nuit — forêt, mur d'enceinte et grille, uniformes blancs, matricules tatoués, fleur Vida ---------- */
+[data-skin="tpn"] {
+  --acc: #bfe6c9;
+  --acc-ink: #07130f;
+  --acc-soft: rgba(191, 230, 201, 0.12);
+  --acc-link: #e8546a;
+  --tpn-night: #07130f;
+  --tpn-forest: #0f241b;
+  --tpn-uniform: #f3f0e6;
+  --tpn-vida: #c8102e;
+  /* grille du portail de Grace Field : barreaux fins verticaux */
+  --tpn-bars: repeating-linear-gradient(90deg, transparent 0 26px, rgba(243, 240, 230, 0.05) 26px 28px);
+  /* mur d'enceinte : rangées de pierres */
+  --tpn-wall: repeating-linear-gradient(180deg, transparent 0 13px, rgba(0, 0, 0, 0.28) 13px 14px);
+}
+[data-skin="tpn"] .wd-skin-bg {
+  background:
+    radial-gradient(160px 160px at 84% 12%, rgba(243, 240, 230, 0.35), rgba(243, 240, 230, 0.06) 45%, transparent 70%),
+    radial-gradient(900px 380px at 50% 110%, rgba(15, 60, 38, 0.65), transparent 70%),
+    radial-gradient(420px 260px at 8% 92%, rgba(200, 16, 46, 0.12), transparent 70%),
+    var(--tpn-bars),
+    linear-gradient(180deg, #0c1d17, #07130f 55%, #040a08);
+}
+[data-skin="tpn"] .wd-title,
+[data-skin="tpn"] .wd-modal-title {
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+[data-skin="tpn"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--tpn-uniform);
+  text-shadow: 0 2px 0 #000, 0 0 22px rgba(191, 230, 201, 0.25);
+}
+[data-skin="tpn"] .wd-modal-title {
+  color: var(--tpn-uniform);
+  text-shadow: 0 0 14px rgba(191, 230, 201, 0.3);
+}
+/* Panneaux : uniforme blanc bordé de vert forêt, liseré façon col de chemise */
+[data-skin="tpn"] .wd-panel {
+  border: 1px solid rgba(191, 230, 201, 0.22);
+  border-top: 3px double rgba(243, 240, 230, 0.55);
+  border-radius: 4px;
+  background: var(--tpn-bars), linear-gradient(180deg, rgba(16, 38, 29, 0.96), rgba(7, 19, 15, 0.97));
+  box-shadow: inset 0 1px 0 rgba(243, 240, 230, 0.08), 0 10px 26px rgba(0, 0, 0, 0.6);
+}
+/* Cases : pierre du mur d'enceinte, angles légèrement biseautés */
+[data-skin="tpn"] .wd-cell {
+  border-radius: 3px;
+  clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
+}
+/* En-têtes : matricule tatoué dans le cou */
+[data-skin="tpn"] .wd-th {
+  font-family: var(--font-mono), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tpn-uniform);
+}
+/* Avatars : photo d'orphelin, cadre blanc et liseré vert */
+[data-skin="tpn"] .wd-av {
+  border: 2px solid var(--tpn-uniform);
+  border-radius: 6px;
+  box-shadow: 0 0 0 2px var(--tpn-forest), 0 0 0 3px rgba(191, 230, 201, 0.5);
+}
+[data-skin="tpn"] .wd-hint,
+[data-skin="tpn"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(191, 230, 201, 0.32);
+  background-image: var(--tpn-wall);
+}
+/* Recherche : le mur à franchir, avec la fleur Vida qui rougit au focus */
+[data-skin="tpn"] .wd-srch {
+  border: 1px solid rgba(191, 230, 201, 0.3);
+  border-radius: 4px;
+  background: var(--tpn-wall), linear-gradient(180deg, #13281f, #0a1813);
+}
+[data-skin="tpn"] .wd-srch input {
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+}
+[data-skin="tpn"] .wd-srch:focus-within {
+  border-color: rgba(232, 84, 106, 0.7);
+  box-shadow: 0 0 0 1px rgba(200, 16, 46, 0.4), 0 8px 22px -10px rgba(200, 16, 46, 0.7);
+}
+[data-skin="tpn"] .wd-srch input::placeholder {
+  color: #8fa89a;
+}
+/* Pastille : matricule 63194 d'Emma, tatoué à l'encre */
+[data-skin="tpn"] .wd-deco {
+  display: flex;
+  flex: none;
+  height: 2rem;
+  padding: 0 0.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  background: var(--tpn-uniform);
+  color: #1a1a1a;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25), 0 0 10px rgba(191, 230, 201, 0.25);
+}
+[data-skin="tpn"] .wd-sug-box {
+  border: 1px solid rgba(191, 230, 201, 0.25);
+  border-radius: 4px;
+  background: var(--tpn-bars), #0b1a14;
+}
+[data-skin="tpn"] .wd-opt[aria-selected="true"] {
+  background: rgba(191, 230, 201, 0.14);
+}
+[data-skin="tpn"] .wd-modal {
+  border: 1px solid rgba(191, 230, 201, 0.25);
+  border-top: 3px double rgba(243, 240, 230, 0.55);
+  border-radius: 6px;
+  background:
+    radial-gradient(240px 160px at 92% 0%, rgba(243, 240, 230, 0.12), transparent 70%),
+    var(--tpn-bars),
+    linear-gradient(180deg, #132a20, #07130f);
+}
+[data-skin="tpn"] .wd-modal-icon {
+  border: 1px solid var(--acc);
+  border-radius: 50%;
+  background: var(--tpn-forest);
+  color: var(--tpn-uniform);
+}
+[data-skin="tpn"] .wd-reveal {
+  border: 3px solid var(--tpn-uniform);
+  border-radius: 8px;
+  box-shadow: 0 0 0 4px var(--tpn-forest), 0 0 0 6px var(--acc), 0 0 30px rgba(191, 230, 201, 0.3);
+}
+[data-skin="tpn"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+}
+[data-skin="tpn"] .wd-btn {
+  border: 1px solid rgba(191, 230, 201, 0.5);
+  border-radius: 4px;
+  background: var(--tpn-forest);
+  color: var(--tpn-uniform);
+  font-family: var(--font-playfair), var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 3px 0 #040a08;
+}
+[data-skin="tpn"] .wd-btn:hover {
+  background: #173528;
+  border-color: var(--acc);
+}
+[data-skin="tpn"] .wd-btn-primary {
+  background: var(--tpn-uniform);
+  color: var(--tpn-night);
+  border-color: var(--tpn-uniform);
+}
+[data-skin="tpn"] .wd-btn-primary:hover {
+  background: #ffffff;
+}
+[data-skin="tpn"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--tpn-uniform);
+  box-shadow: none;
+}
+
+/* ---------- Harry Potter : plafond enchanté de la Grande Salle (bougies flottantes), carte du Maraudeur, baguette et sceau de cire ---------- */
+[data-skin="hpt"] {
+  --acc: #e9b949;
+  --acc-ink: #170d04;
+  --acc-soft: rgba(233, 185, 73, 0.14);
+  --acc-link: #f3d27e;
+  --hpt-gold: #e9b949;
+  --hpt-glow: rgba(255, 196, 92, 0.55);
+  --hpt-scarlet: #7f0909;
+  --hpt-ink: #3b2412;
+  --hpt-parch: #e8d8b0;
+  --hpt-night: #0c1230;
+}
+/* Fond : ciel étoilé enchanté + bougies flottantes (flamme + halo) */
+[data-skin="hpt"] .wd-skin-bg {
+  background:
+    radial-gradient(3px 7px at 14% 22%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 14% 23%, rgba(255, 190, 90, 0.18), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 14% 25.4% / 6px 34px no-repeat,
+    radial-gradient(3px 7px at 38% 12%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 38% 13%, rgba(255, 190, 90, 0.16), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 38.2% 14.6% / 6px 30px no-repeat,
+    radial-gradient(3px 7px at 66% 18%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 66% 19%, rgba(255, 190, 90, 0.16), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 66.2% 21% / 6px 36px no-repeat,
+    radial-gradient(3px 7px at 86% 30%, #fff2c4, rgba(255, 190, 90, 0.9) 40%, transparent 70%),
+    radial-gradient(40px 40px at 86% 31%, rgba(255, 190, 90, 0.16), transparent 70%),
+    linear-gradient(#efe6cf, #cdbf9c) 86.3% 33.5% / 6px 28px no-repeat,
+    radial-gradient(1.5px 1.5px at 22% 8%, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 52% 30%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 74% 6%, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 92% 14%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 6% 40%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1200px 520px at 50% -10%, rgba(60, 80, 160, 0.45), transparent 70%),
+    radial-gradient(900px 400px at 50% 110%, rgba(127, 9, 9, 0.35), transparent 70%),
+    linear-gradient(180deg, #0a0f2a, #0c1230 50%, #150b10);
+}
+/* Titre : lettres dorées à la feuille, éclair sous le titre */
+[data-skin="hpt"] .wd-title,
+[data-skin="hpt"] .wd-modal-title {
+  font-family: var(--font-almendra), var(--font-fell-en), Georgia, serif;
+  font-weight: 700;
+}
+[data-skin="hpt"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, #fff3c9 0%, #f2cd6b 38%, #b67d1c 62%, #f7dc8a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #2a1604) drop-shadow(0 0 14px var(--hpt-glow));
+}
+[data-skin="hpt"] .wd-modal-title {
+  color: #f6e2a6;
+  text-shadow: 0 0 12px var(--hpt-glow), 0 2px 0 #2a1604;
+}
+/* Panneaux : bois sombre de la Grande Salle, liseré parchemin et coins de reliure dorés */
+[data-skin="hpt"] .wd-panel {
+  border: 0;
+  border-radius: 6px;
+  background:
+    linear-gradient(135deg, var(--hpt-gold) 0 10px, transparent 10px) top left / 22px 22px no-repeat,
+    linear-gradient(225deg, var(--hpt-gold) 0 10px, transparent 10px) top right / 22px 22px no-repeat,
+    linear-gradient(45deg, var(--hpt-gold) 0 10px, transparent 10px) bottom left / 22px 22px no-repeat,
+    linear-gradient(315deg, var(--hpt-gold) 0 10px, transparent 10px) bottom right / 22px 22px no-repeat,
+    repeating-linear-gradient(92deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, rgba(34, 22, 16, 0.97), rgba(18, 13, 20, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(232, 216, 176, 0.35), inset 0 0 0 4px rgba(18, 13, 20, 0.9), inset 0 0 0 5px rgba(233, 185, 73, 0.35), 0 0 26px rgba(255, 190, 90, 0.1);
+}
+/* Cases : vitrail de Poudlard (coin supérieur en arc brisé) */
+[data-skin="hpt"] .wd-cell {
+  border-radius: 46% 46% 6px 6px / 22% 22% 6px 6px;
+  box-shadow: inset 0 0 0 1px rgba(255, 233, 180, 0.12), inset 0 -10px 16px rgba(0, 0, 0, 0.28);
+}
+[data-skin="hpt"] .wd-th {
+  font-family: var(--font-almendra), var(--font-fell-en), Georgia, serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--hpt-parch);
+  text-shadow: 0 0 6px rgba(255, 190, 90, 0.35);
+}
+/* Avatars : portrait animé dans un cadre ovale doré */
+[data-skin="hpt"] .wd-av {
+  border: 3px solid #c9973a;
+  border-radius: 50% / 46%;
+  box-shadow: 0 0 0 2px #3b2412, 0 0 0 3px #e9b949, 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+/* Indices : parchemin de la carte du Maraudeur (encre brune, pas en pointillés) */
+[data-skin="hpt"] .wd-hint,
+[data-skin="hpt"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(232, 216, 176, 0.5);
+  font-family: var(--font-fell-en), Georgia, serif;
+  background-image: repeating-linear-gradient(90deg, rgba(232, 216, 176, 0.18) 0 6px, transparent 6px 12px);
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  background-position: bottom;
+}
+/* Barre de recherche : baguette en bois (pointe qui s'allume au focus : Lumos) */
+[data-skin="hpt"] .wd-srch {
+  border: 1px solid #5a3a1e;
+  border-radius: 999px 12px 12px 999px;
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 7px),
+    linear-gradient(180deg, #4a2e17, #2a170a 60%, #1c0f06);
+  box-shadow: inset 0 1px 0 rgba(255, 220, 160, 0.18), 0 3px 0 #0d0703;
+  padding-left: 0.5rem;
+}
+[data-skin="hpt"] .wd-srch:focus-within {
+  border-color: var(--hpt-gold);
+  box-shadow: 0 0 18px var(--hpt-glow), inset 0 1px 0 rgba(255, 220, 160, 0.25);
+}
+[data-skin="hpt"] .wd-srch input::placeholder {
+  color: #c9b28a;
+  font-family: var(--font-fell-en), Georgia, serif;
+  font-style: italic;
+}
+/* Sceau de cire écarlate avec l'éclair */
+[data-skin="hpt"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 46% 54% 50% 50% / 52% 46% 54% 48%;
+  background: radial-gradient(circle at 38% 32%, #c8322a, var(--hpt-scarlet) 55%, #3e0303);
+  color: #f6d27a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.22), inset 0 0 0 5px rgba(255, 120, 100, 0.18), 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+[data-skin="hpt"] .wd-sug-box {
+  border: 1px solid rgba(233, 185, 73, 0.4);
+  border-radius: 6px;
+  background: #140d12;
+}
+[data-skin="hpt"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(233, 185, 73, 0.24), rgba(127, 9, 9, 0.18));
+}
+/* Modales : la nuit sur Poudlard (ciel bleu nuit, bordure dorée) */
+[data-skin="hpt"] .wd-modal {
+  border: 0;
+  border-radius: 8px;
+  background:
+    radial-gradient(1.5px 1.5px at 18% 20%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 72% 14%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 86% 52%, rgba(255, 255, 255, 0.6), transparent 60%),
+    radial-gradient(420px 200px at 50% 0, rgba(255, 190, 90, 0.18), transparent 70%),
+    linear-gradient(180deg, #121a3e, #0b0f24);
+  box-shadow: inset 0 0 0 1px rgba(233, 185, 73, 0.55), inset 0 0 0 5px #0b0f24, inset 0 0 0 6px rgba(233, 185, 73, 0.25), 0 0 40px rgba(255, 190, 90, 0.15);
+}
+[data-skin="hpt"] .wd-modal-icon {
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #c8322a, var(--hpt-scarlet) 60%, #3e0303);
+  color: #f6d27a;
+  box-shadow: 0 0 14px rgba(200, 50, 42, 0.5);
+}
+[data-skin="hpt"] .wd-reveal {
+  border: 6px solid #c9973a;
+  border-radius: 50% / 46%;
+  box-shadow: 0 0 0 3px #3b2412, 0 0 0 5px #e9b949, 0 0 30px var(--hpt-glow);
+}
+[data-skin="hpt"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-almendra), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+[data-skin="hpt"] .wd-btn {
+  border: 1px solid #f3d27e;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #a3121a, #6a0608);
+  color: #fbe6a8;
+  font-family: var(--font-almendra), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 0 #2a0203;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.25), 0 0 12px rgba(233, 185, 73, 0.25);
+}
+[data-skin="hpt"] .wd-btn:hover {
+  background: linear-gradient(180deg, #bf1a22, #7f0909);
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.25), 0 0 20px var(--hpt-glow);
+}
+[data-skin="hpt"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--hpt-gold);
+  border-color: rgba(233, 185, 73, 0.5);
+  box-shadow: none;
+}
+
+/* ---------- Vinland Saga : mer du Nord, voile rayée rouge et lin du drakkar, bouclier rond, entrelacs runiques ---------- */
+[data-skin="vs"] {
+  --acc: #e6d7b8;
+  --acc-ink: #13202a;
+  --acc-soft: rgba(230, 215, 184, 0.12);
+  --acc-link: #e0705c;
+  --vs-sea: #13202a;
+  --vs-linen: #e6d7b8;
+  --vs-sail: #a8322a;
+  --vs-wood: #5a3d26;
+  /* voile du drakkar : bandes rouges et lin */
+  --vs-stripes: repeating-linear-gradient(90deg, var(--vs-sail) 0 14px, var(--vs-linen) 14px 28px);
+  /* entrelacs : chevrons croisés comme une bordure tissée */
+  --vs-knot: repeating-linear-gradient(45deg, rgba(230, 215, 184, 0.09) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(-45deg, rgba(230, 215, 184, 0.09) 0 2px, transparent 2px 9px);
+  /* houle */
+  --vs-waves: repeating-radial-gradient(circle at 50% 120%, transparent 0 16px, rgba(160, 196, 206, 0.06) 16px 18px);
+}
+[data-skin="vs"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 300px at 50% -8%, rgba(230, 215, 184, 0.1), transparent 70%),
+    radial-gradient(420px 260px at 88% 12%, rgba(168, 50, 42, 0.18), transparent 70%),
+    radial-gradient(600px 320px at 8% 105%, rgba(90, 140, 150, 0.16), transparent 70%),
+    var(--vs-waves),
+    linear-gradient(180deg, #1d2f3b, #12202a 55%, #0a141b);
+}
+[data-skin="vs"] .wd-title,
+[data-skin="vs"] .wd-modal-title {
+  font-family: var(--font-uncial), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+[data-skin="vs"] .wd-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--vs-linen);
+  text-shadow: 0 2px 0 #0a141b, 3px 3px 0 var(--vs-sail), 0 0 22px rgba(230, 215, 184, 0.18);
+}
+[data-skin="vs"] .wd-modal-title {
+  color: var(--vs-linen);
+  text-shadow: 2px 2px 0 var(--vs-sail);
+}
+/* Panneaux : coque de drakkar (bordé de bois) avec liseré de voile rayée en haut */
+[data-skin="vs"] .wd-panel {
+  position: relative;
+  border: 1px solid rgba(230, 215, 184, 0.22);
+  border-top: 0;
+  border-radius: 4px 4px 14px 14px;
+  background:
+    linear-gradient(180deg, transparent 0 4px, transparent 4px),
+    var(--vs-knot),
+    linear-gradient(180deg, rgba(29, 45, 56, 0.96), rgba(14, 24, 31, 0.97));
+  box-shadow: inset 0 4px 0 0 var(--vs-sail), inset 0 -3px 0 rgba(90, 61, 38, 0.8), 0 10px 24px rgba(0, 0, 0, 0.55);
+}
+[data-skin="vs"] .wd-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  border-radius: 4px 4px 0 0;
+  background: var(--vs-stripes);
+  pointer-events: none;
+}
+/* Cases : planches taillées à la hache (coins biseautés) */
+[data-skin="vs"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px);
+}
+[data-skin="vs"] .wd-th {
+  font-family: var(--font-uncial), var(--font-display);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  color: var(--vs-linen);
+}
+/* Avatars : bouclier rond viking (bord métal, bois) */
+[data-skin="vs"] .wd-av {
+  border: 3px solid #8b97a0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--vs-wood), 0 0 0 4px rgba(168, 50, 42, 0.8), 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+[data-skin="vs"] .wd-hint,
+[data-skin="vs"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(230, 215, 184, 0.3);
+  background-image: var(--vs-knot);
+}
+/* Recherche : planche de bord avec voile rayée à gauche */
+[data-skin="vs"] .wd-srch {
+  border: 1px solid rgba(230, 215, 184, 0.3);
+  border-radius: 3px 3px 12px 12px;
+  background:
+    linear-gradient(90deg, transparent 0 5px, transparent 5px),
+    linear-gradient(180deg, #1f3240, #13202a);
+  box-shadow: inset 5px 0 0 var(--vs-sail), inset 0 -2px 0 var(--vs-wood);
+}
+[data-skin="vs"] .wd-srch input {
+  font-family: var(--font-baskerville), var(--font-display);
+}
+[data-skin="vs"] .wd-srch:focus-within {
+  border-color: var(--vs-linen);
+  box-shadow: inset 5px 0 0 var(--vs-sail), 0 6px 20px -8px rgba(168, 50, 42, 0.7);
+}
+[data-skin="vs"] .wd-srch input::placeholder {
+  color: #9aa7ad;
+  font-style: italic;
+}
+/* Déco : rune ᚠ sur bouclier rond rouge et lin */
+[data-skin="vs"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: conic-gradient(var(--vs-sail) 0 25%, var(--vs-linen) 0 50%, var(--vs-sail) 0 75%, var(--vs-linen) 0);
+  color: var(--vs-sea);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: 0 0 3px var(--vs-linen), 0 0 6px var(--vs-linen);
+  box-shadow: inset 0 0 0 3px #8b97a0, 0 0 0 2px var(--vs-wood);
+}
+[data-skin="vs"] .wd-sug-box {
+  border: 1px solid rgba(230, 215, 184, 0.28);
+  border-radius: 3px 3px 10px 10px;
+  background: var(--vs-knot), #13202a;
+}
+[data-skin="vs"] .wd-opt[aria-selected="true"] {
+  background: rgba(168, 50, 42, 0.28);
+}
+[data-skin="vs"] .wd-modal {
+  border: 1px solid rgba(230, 215, 184, 0.28);
+  border-radius: 4px 4px 16px 16px;
+  background:
+    var(--vs-knot),
+    radial-gradient(300px 160px at 92% 0%, rgba(168, 50, 42, 0.25), transparent 70%),
+    linear-gradient(180deg, #1d2f3b, #0e1820);
+  box-shadow: inset 0 5px 0 var(--vs-sail), 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+[data-skin="vs"] .wd-modal-icon {
+  border: 2px solid #8b97a0;
+  border-radius: 50%;
+  background: var(--vs-sail);
+  color: var(--vs-linen);
+}
+[data-skin="vs"] .wd-reveal {
+  border: 4px solid #8b97a0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--vs-wood), 0 0 0 8px var(--vs-sail), 0 0 30px rgba(230, 215, 184, 0.25);
+}
+[data-skin="vs"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-uncial), var(--font-display);
+}
+[data-skin="vs"] .wd-btn {
+  border: 1px solid var(--vs-linen);
+  border-radius: 3px 3px 10px 10px;
+  background: linear-gradient(180deg, #24394a, #172631);
+  color: var(--vs-linen);
+  font-family: var(--font-uncial), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  box-shadow: inset 0 3px 0 var(--vs-sail), 0 3px 0 var(--vs-wood);
+}
+[data-skin="vs"] .wd-btn:hover {
+  background: linear-gradient(180deg, #2c4557, #1b2c38);
+}
+[data-skin="vs"] .wd-btn-primary {
+  background: var(--vs-linen);
+  color: var(--vs-sea);
+  box-shadow: inset 0 3px 0 var(--vs-sail), 0 3px 0 var(--vs-wood);
+}
+[data-skin="vs"] .wd-btn-primary:hover {
+  background: #f3e7cc;
+}
+[data-skin="vs"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--vs-linen);
+  box-shadow: none;
+}
+
+/* ---------- Hell's Paradise : Shinsenkyō, île-paradis où les corps fleurissent ----------
+   Nuit d'encre vert-de-gris, lotus rose vif et feuille d'or des temples de Hōrai, filet jade du Tao.
+   Pétales de lotus en coin, cases en ofuda (talisman de papier à sceau rouge), titres au pinceau (Yuji Syuku). */
+[data-skin="hp"] {
+  --acc: #ff74b1;
+  --acc-ink: #1a0610;
+  --acc-soft: rgba(255, 116, 177, 0.15);
+  --acc-link: #f2cf74;
+  --hp-ink: #0a1412;
+  --hp-pink: #ff74b1;
+  --hp-gold: #e9c46a;
+  --hp-jade: #4fd1a5;
+  --hp-blood: #b3122e;
+  --hp-paper: #f6eddc;
+  /* pétale de lotus dessiné en dégradés (coin des panneaux) */
+  --hp-petal:
+    radial-gradient(ellipse 22px 40px at 18px 34px, rgba(255, 116, 177, 0.38), transparent 70%),
+    radial-gradient(ellipse 40px 22px at 34px 18px, rgba(255, 116, 177, 0.3), transparent 70%),
+    radial-gradient(circle 9px at 20px 20px, rgba(233, 196, 106, 0.55), transparent 70%);
+}
+[data-skin="hp"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 320px at 84% 12%, rgba(255, 116, 177, 0.2), transparent 70%),
+    radial-gradient(420px 300px at 8% 88%, rgba(79, 209, 165, 0.14), transparent 70%),
+    radial-gradient(900px 420px at 50% -12%, rgba(233, 196, 106, 0.1), transparent 70%),
+    radial-gradient(3px 3px at 20% 30%, rgba(255, 170, 210, 0.7), transparent 60%),
+    radial-gradient(2px 2px at 70% 60%, rgba(255, 170, 210, 0.6), transparent 60%),
+    radial-gradient(2px 2px at 40% 80%, rgba(233, 196, 106, 0.6), transparent 60%),
+    linear-gradient(180deg, #0f1c19, #0a1412 55%, #060b0a);
+}
+[data-skin="hp"] .wd-title,
+[data-skin="hp"] .wd-modal-title {
+  font-family: var(--font-yuji), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+[data-skin="hp"] .wd-title {
+  font-size: clamp(2.3rem, 5.2vw, 3.6rem);
+  color: var(--hp-paper);
+  text-shadow: 0 2px 0 #000, 0 0 22px rgba(255, 116, 177, 0.45), 2px 2px 0 rgba(179, 18, 46, 0.7);
+}
+[data-skin="hp"] .wd-modal-title {
+  color: var(--hp-pink);
+  text-shadow: 0 0 14px rgba(255, 116, 177, 0.4);
+}
+/* Panneaux : laque sombre cerclée d'or, lotus en coin */
+[data-skin="hp"] .wd-panel {
+  border: 1px solid rgba(233, 196, 106, 0.55);
+  border-radius: 14px 4px 14px 4px;
+  background:
+    var(--hp-petal),
+    radial-gradient(300px 160px at 100% 100%, rgba(79, 209, 165, 0.1), transparent 70%),
+    linear-gradient(160deg, rgba(20, 36, 32, 0.96), rgba(9, 18, 16, 0.97));
+  box-shadow: inset 0 0 0 3px rgba(10, 20, 18, 0.9), inset 0 0 0 4px rgba(233, 196, 106, 0.25), 0 10px 26px rgba(0, 0, 0, 0.6);
+}
+/* Cases : ofuda (talisman de papier), bord haut coupé en pointe */
+[data-skin="hp"] .wd-cell {
+  border-radius: 2px;
+  clip-path: polygon(0 6px, 50% 0, 100% 6px, 100% 100%, 0 100%);
+}
+[data-skin="hp"] .wd-th {
+  font-family: var(--font-kaisei), var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  color: var(--hp-gold);
+  text-transform: none;
+}
+/* Avatars : médaillon doré, comme les fleurs qui poussent sur les corps */
+[data-skin="hp"] .wd-av {
+  border: 2px solid var(--hp-gold);
+  border-radius: 50% 50% 50% 8px;
+  box-shadow: 0 0 0 2px var(--hp-ink), 0 0 12px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-hint,
+[data-skin="hp"] .wd-hint-reveal {
+  border-radius: 12px 3px 12px 3px;
+  border-color: rgba(233, 196, 106, 0.45);
+  background-image: radial-gradient(120px 80px at 0% 0%, rgba(255, 116, 177, 0.16), transparent 70%);
+}
+/* Recherche : bandeau de papier ofuda avec sceau rouge */
+[data-skin="hp"] .wd-srch {
+  border: 1px solid rgba(233, 196, 106, 0.6);
+  border-radius: 3px;
+  background:
+    linear-gradient(90deg, rgba(179, 18, 46, 0.35) 0 4px, transparent 4px),
+    linear-gradient(180deg, #13241f, #0b1714);
+  padding-left: 0.6rem;
+}
+[data-skin="hp"] .wd-srch input {
+  font-family: var(--font-kaisei), var(--font-display);
+}
+[data-skin="hp"] .wd-srch:focus-within {
+  border-color: var(--hp-pink);
+  box-shadow: 0 0 0 1px rgba(255, 116, 177, 0.5), 0 0 22px rgba(255, 116, 177, 0.3);
+}
+[data-skin="hp"] .wd-srch input::placeholder {
+  color: #8fa69d;
+  font-style: italic;
+}
+[data-skin="hp"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 50% 6px;
+  background: radial-gradient(circle at 40% 35%, #5a1631, #1d0710 75%);
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px var(--hp-gold), 0 0 14px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-sug-box {
+  border: 1px solid rgba(233, 196, 106, 0.5);
+  border-radius: 10px 3px 10px 3px;
+  background: var(--hp-petal), #0c1815;
+}
+[data-skin="hp"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 116, 177, 0.18);
+}
+[data-skin="hp"] .wd-modal {
+  border: 1px solid rgba(233, 196, 106, 0.6);
+  border-radius: 18px 5px 18px 5px;
+  background:
+    var(--hp-petal),
+    radial-gradient(300px 180px at 100% 0%, rgba(255, 116, 177, 0.18), transparent 70%),
+    radial-gradient(260px 160px at 0% 100%, rgba(79, 209, 165, 0.12), transparent 70%),
+    linear-gradient(170deg, #14241f, #08110f);
+  box-shadow: inset 0 0 0 4px rgba(10, 20, 18, 0.9), inset 0 0 0 5px rgba(233, 196, 106, 0.3);
+}
+[data-skin="hp"] .wd-modal-icon {
+  border: 1px solid var(--hp-gold);
+  border-radius: 50% 50% 50% 6px;
+  background: #1d0710;
+  color: var(--hp-pink);
+}
+[data-skin="hp"] .wd-reveal {
+  border: 3px solid var(--hp-gold);
+  border-radius: 50% 50% 50% 14px;
+  box-shadow: 0 0 0 4px var(--hp-ink), 0 0 0 6px rgba(255, 116, 177, 0.7), 0 0 34px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-kaisei), var(--font-display);
+  font-weight: 700;
+}
+[data-skin="hp"] .wd-btn {
+  border: 1px solid var(--hp-gold);
+  border-radius: 12px 3px 12px 3px;
+  background: linear-gradient(180deg, #1b2f29, #0d1a17);
+  color: var(--hp-paper);
+  font-family: var(--font-kaisei), var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  box-shadow: 0 0 0 2px var(--hp-ink), 0 0 12px rgba(233, 196, 106, 0.25);
+}
+[data-skin="hp"] .wd-btn:hover {
+  border-color: var(--hp-pink);
+  box-shadow: 0 0 0 2px var(--hp-ink), 0 0 16px rgba(255, 116, 177, 0.45);
+}
+[data-skin="hp"] .wd-btn-primary {
+  background: linear-gradient(180deg, #ff8cc0, #e2508f);
+  color: var(--acc-ink);
+  border-color: var(--hp-gold);
+}
+[data-skin="hp"] .wd-btn-primary:hover {
+  background: linear-gradient(180deg, #ffa3cd, #ec5f9c);
+}
+[data-skin="hp"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--hp-paper);
+  box-shadow: none;
+}
+
+/* ===== Sword Art Online (sao) : ciel d'Aincrad au crépuscule, fenêtres de menu argentées, accent orange du système, barre de vie ===== */
+[data-skin="sao"] {
+  --acc: #f7a13a;
+  --acc-ink: #1a1208;
+  --acc-soft: rgba(247, 161, 58, 0.15);
+  --acc-link: #ffc77a;
+  --sao-orange: #f7a13a;
+  --sao-silver: #dfe6ee;
+  --sao-steel: #8fa3b8;
+  --sao-slate: #18212e;
+  --sao-line: rgba(223, 230, 238, 0.38);
+  /* barre de vie : vert → jaune → rouge */
+  --sao-hp: linear-gradient(90deg, #6fe04a 0 62%, #e8d43a 62% 84%, #e3483c 84%);
+}
+[data-skin="sao"] .wd-skin-bg {
+  background:
+    radial-gradient(260px 150px at 50% 10%, rgba(255, 214, 150, 0.18), transparent 70%),
+    conic-gradient(from 180deg at 50% 30%, transparent 0 172deg, rgba(223, 230, 238, 0.06) 175deg 185deg, transparent 188deg),
+    repeating-linear-gradient(180deg, rgba(143, 163, 184, 0.05) 0 2px, transparent 2px 26px),
+    radial-gradient(900px 420px at 50% 115%, rgba(247, 161, 58, 0.22), transparent 70%),
+    linear-gradient(180deg, #0c1422 0%, #172338 45%, #2b2a3d 78%, #3a2b2a 100%);
+}
+[data-skin="sao"] .wd-title,
+[data-skin="sao"] .wd-modal-title {
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sao-silver);
+}
+[data-skin="sao"] .wd-title {
+  font-size: clamp(1.9rem, 4.6vw, 3.1rem);
+  background: linear-gradient(180deg, #ffffff 0%, #dfe6ee 45%, #8fa3b8 52%, #e9eef4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 0 rgba(10, 16, 26, 0.9)) drop-shadow(0 0 14px rgba(247, 161, 58, 0.35));
+}
+[data-skin="sao"] .wd-modal-title {
+  text-shadow: 0 2px 0 rgba(10, 16, 26, 0.9);
+}
+/* Panneaux : fenêtre de menu du jeu (bandeau argenté + liseré orange) */
+[data-skin="sao"] .wd-panel {
+  border: 1px solid var(--sao-line);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(223, 230, 238, 0.16), rgba(223, 230, 238, 0.04) 34px, transparent 35px),
+    linear-gradient(180deg, rgba(24, 33, 46, 0.95), rgba(14, 20, 30, 0.95));
+  box-shadow: inset 0 3px 0 -1px var(--sao-orange), 0 10px 30px rgba(3, 6, 12, 0.55), 0 0 0 1px rgba(3, 6, 12, 0.7);
+}
+[data-skin="sao"] .wd-cell {
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(223, 230, 238, 0.14), inset 0 -3px 0 rgba(247, 161, 58, 0.4);
+}
+[data-skin="sao"] .wd-th {
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sao-silver);
+  border-bottom: 2px solid transparent;
+  border-image: var(--sao-hp) 1;
+}
+[data-skin="sao"] .wd-av {
+  border: 2px solid var(--sao-silver);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--sao-slate), 0 0 0 3px var(--sao-orange);
+}
+[data-skin="sao"] .wd-hint,
+[data-skin="sao"] .wd-hint-reveal {
+  border: 1px solid var(--sao-line);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(223, 230, 238, 0.14), transparent 26px),
+    linear-gradient(180deg, #1c2636, #111822);
+  box-shadow: inset 0 2px 0 -1px var(--sao-orange), 0 6px 16px rgba(3, 6, 12, 0.45);
+}
+[data-skin="sao"] .wd-srch {
+  border: 1px solid var(--sao-line);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #202b3c, #121a26);
+  padding-left: 0.65rem;
+}
+[data-skin="sao"] .wd-srch:focus-within {
+  border-color: var(--sao-orange);
+  box-shadow: 0 0 0 1px var(--sao-orange), 0 0 18px rgba(247, 161, 58, 0.35);
+}
+[data-skin="sao"] .wd-srch input::placeholder {
+  color: #8796a8;
+}
+/* Pastille ronde du menu principal (bouton de menu du jeu) */
+[data-skin="sao"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #c9d3de 60%, #8fa3b8);
+  color: #2a3442;
+  font-size: 1rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px var(--sao-slate), 0 0 0 3px var(--sao-orange), 0 4px 10px rgba(3, 6, 12, 0.6);
+}
+[data-skin="sao"] .wd-sug-box {
+  border: 1px solid var(--sao-line);
+  border-radius: 10px;
+  background: #121a26;
+  box-shadow: inset 0 2px 0 -1px var(--sao-orange), 0 10px 24px rgba(3, 6, 12, 0.6);
+}
+[data-skin="sao"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(247, 161, 58, 0.28), rgba(247, 161, 58, 0.06));
+}
+[data-skin="sao"] .wd-modal {
+  border: 1px solid var(--sao-line);
+  border-radius: 12px;
+  background:
+    linear-gradient(180deg, rgba(223, 230, 238, 0.18), rgba(223, 230, 238, 0.05) 48px, transparent 49px),
+    radial-gradient(320px 180px at 50% 110%, rgba(247, 161, 58, 0.18), transparent 70%),
+    linear-gradient(180deg, #1c2636, #0f151f);
+  box-shadow: inset 0 3px 0 -1px var(--sao-orange), 0 20px 50px rgba(3, 6, 12, 0.7);
+}
+[data-skin="sao"] .wd-modal-icon {
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #c9d3de 60%, #8fa3b8);
+  color: #2a3442;
+  box-shadow: 0 0 0 3px var(--sao-orange);
+}
+[data-skin="sao"] .wd-reveal {
+  border: 2px solid var(--sao-silver);
+  border-radius: 12px;
+  box-shadow: 0 0 0 3px var(--sao-slate), 0 0 0 5px var(--sao-orange), 0 0 40px rgba(247, 161, 58, 0.35);
+}
+[data-skin="sao"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.05em;
+}
+[data-skin="sao"] .wd-btn {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f2f5f8, #c4cfdb);
+  color: #1d2633;
+  font-family: var(--font-exo), var(--font-display);
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 0 0 2px rgba(3, 6, 12, 0.6), 0 4px 12px rgba(3, 6, 12, 0.5);
+}
+[data-skin="sao"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffd59a, #f7a13a);
+  color: #1a1208;
+  box-shadow: 0 0 0 2px rgba(3, 6, 12, 0.6), 0 0 18px rgba(247, 161, 58, 0.55);
+}
+[data-skin="sao"] .wd-btn-primary {
+  background: linear-gradient(180deg, #ffc777, #f7a13a 55%, #d9781c);
+  color: #1a1208;
+}
+[data-skin="sao"] .wd-btn-ghost {
+  background: transparent;
+  box-shadow: none;
+  color: var(--sao-silver);
+}
+
 /* ---------- Assassination Classroom : tableau noir vert de la classe 3-E, craie blanche, lune en croissant,
    Koro-sensei jaune en touches, couteaux anti-prof vert caoutchouc, cases-cibles ---------- */
 [data-skin="acl"] {
