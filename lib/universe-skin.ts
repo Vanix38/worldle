@@ -3,9 +3,10 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "sxf";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "sxf" | "onk" | "drs" | "trv";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
+  "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
   cyberpunk: "cp",
@@ -55,12 +56,14 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "solo-leveling": "sl",
   "genshin-impact": "gi",
   "death-note": "dn",
+  "dr-stone": "drs",
   "spy-family": "sxf",
   hades: "hd",
   "the-walking-dead": "twd",
   pokemon: "pk",
   "pokemon-dresseurs": "pkd",
   "star-wars": "sw",
+  "tokyo-revengers": "trv",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -124,6 +127,9 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   as: { searchPlaceholder: "Qui croise la route de Spider-Man ?", enterLabel: "Entrée" },
   sv: { searchPlaceholder: "Qui vient de quelle Terre ?", enterLabel: "Go !" },
   mi: { searchPlaceholder: "Quel personnage cherches-tu ?", enterLabel: "Entrée" },
+  trv: { searchPlaceholder: "Quel voyou de Shibuya cherches-tu ?", enterLabel: "Bagarre !", deco: "🏍" },
+  drs: { searchPlaceholder: "Qui vas-tu dépétrifier ?", enterLabel: "Dépétrifier", deco: "⚗" },
+  onk: { searchPlaceholder: "Qui est ton oshi ?", enterLabel: "Mon oshi !", deco: "★" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
