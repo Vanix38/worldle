@@ -106,7 +106,8 @@ def main():
     disputed = json.loads(Path(sys.argv[3]).read_text())["features"]
     countries = {c["cca3"]: c for c in json.loads((wc / "countries.json").read_text(encoding="utf-8"))}
     for old in OUT.glob("silhouette-*"):
-        old.unlink()
+        if not old.name.startswith("silhouette-ancienne-"):  # build-old-silhouettes.py
+            old.unlink()
     n = 0
     for line in (HERE / "countries.tsv").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
