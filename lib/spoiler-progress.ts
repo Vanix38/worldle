@@ -49,7 +49,7 @@ export interface DifficultyConfig {
   label: string;
   /** Easiest → hardest. */
   order: string[];
-  /** Défi du jour : difficulté max (absent = « Difficile »). */
+  /** Défi du jour : difficulté max (absent = « Moyen »). */
   daily?: string;
 }
 
