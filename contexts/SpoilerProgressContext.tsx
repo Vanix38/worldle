@@ -44,7 +44,7 @@ export interface SpoilerProgressContextValue {
    * valeurs à chronologie à leur valeur de départ (voir lib/daily-pool.ts).
    */
   dailyCharacters: Character[];
-  /** Persos qui peuvent être le défi du jour (Très facile → Difficile, sans spoiler). */
+  /** Persos qui peuvent être le défi du jour (Très facile → Moyen, sans spoiler). */
   dailyPoolCharacters: Character[];
   /** Même filtre pour d'autres listes (affiches, Nevrons…). */
   filterDailyPool: <T extends object>(items: T[]) => T[];

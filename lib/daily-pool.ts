@@ -7,9 +7,9 @@ import type { DifficultyConfig, ProgressFieldConfig } from "@/lib/spoiler-progre
  * Pool du défi du jour : le même pour tout le monde, quels que soient les réglages du joueur
  * (« Qu'as-tu déjà vu ? », difficulté max). Seul le mode infini suit les réglages.
  *
- * Règle (Vanix, 12-10) : persos de « Très facile » à « Difficile », sans spoiler.
- * - Difficulté : tout sauf le dernier niveau (« Impossible »). Réglable par univers avec
- *   `fieldMapping.difficulty.daily` (difficulté max incluse).
+ * Règle (Vanix, 12-17, tous les modes daily) : persos de « Très facile » à « Moyen », sans spoiler.
+ * - Difficulté : jusqu'à « Moyen » inclus (« Difficile » et « Impossible » exclus). Réglable par
+ *   univers avec `fieldMapping.difficulty.daily` (difficulté max incluse).
  * - Sans spoiler (champ de progression de l'histoire : firstAppearance ou arc) : les persos
  *   apparus dans la DERNIÈRE partie chronologique de l'œuvre sont exclus (ex. One Piece : Saga
  *   Finale ; Bleach : Thousand-Year Blood War ; X-Men : X-Men '97). « Partie » = groupe de premier
@@ -70,9 +70,9 @@ export function dailyProgressLimitLabel(config: ProgressFieldConfig | null): str
 export function dailyMaxDifficulty(config: DifficultyConfig | null): string | null {
   if (!config || config.order.length === 0) return null;
   if (config.daily && rankInOrderedList(config.daily, config.order) !== -1) return config.daily;
-  const difficile = config.order.find((l) => l.trim().toLowerCase() === "difficile");
-  if (difficile) return difficile;
-  return config.order[Math.max(0, config.order.length - 2)];
+  const moyen = config.order.find((l) => l.trim().toLowerCase() === "moyen");
+  if (moyen) return moyen;
+  return config.order[Math.max(0, Math.min(2, config.order.length - 1))];
 }
 
 /** Items (persos, affiches, Nevrons…) qui peuvent être le défi du jour. */
