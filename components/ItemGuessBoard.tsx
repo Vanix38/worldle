@@ -17,7 +17,7 @@ import { useDailyGame, type DailyInfo } from "@/hooks/useDailyGame";
  * Flou (px, sur l'icône affichée) selon le nombre de mauvaises réponses ;
  * au-delà de la liste, icône nette.
  */
-export const ITEM_BLUR_STEPS = [26, 21, 17, 14, 11, 8.5, 6.5, 5, 3.5, 2.5, 1.5];
+export const ITEM_BLUR_STEPS = [10, 8.5, 7, 6, 5, 4, 3.2, 2.5, 1.8, 1.2, 0.6];
 
 /** Variantes du mode : « Objets » (LoL) et « Armes » (Elden Ring, Clair Obscur). */
 export type ItemModeVariant = "objet" | "arme";

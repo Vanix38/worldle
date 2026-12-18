@@ -21,7 +21,7 @@ import { BlurredVideo } from "@/components/BlurredVideo";
  * Flou (px pour 500 px de large) selon le nombre de mauvaises réponses ;
  * au-delà de la liste, vidéo nette.
  */
-const BLUR_STEPS = [30, 24, 19, 15, 12, 9, 7, 5, 3.5, 2];
+const BLUR_STEPS = [11, 9.5, 8, 6.5, 5.5, 4.5, 3.5, 2.5, 1.8, 1];
 
 /** Le nom de la technique est donné en indice après ce nombre de mauvaises réponses. */
 const HINT_AFTER = 5;
