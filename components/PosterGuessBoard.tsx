@@ -26,7 +26,7 @@ const POSTER_ASPECT = 2 / 3;
  * Gros pixels sur la largeur de l'affiche selon le nombre de mauvaises réponses
  * (au-delà : dernière étape, encore un peu pixelisée ; nette à la fin de la partie).
  */
-const PIXEL_STEPS = [4, 5, 6, 8, 10, 13, 16, 20, 25, 32, 40, 52];
+const PIXEL_STEPS = [9, 11, 13, 15, 18, 21, 25, 30, 36, 44, 55, 70];
 
 /** Indices débloqués après N mauvaises réponses (icône grisée tant qu'il est verrouillé, pas de cadenas). */
 const CLUES: { after: number; label: string; icon: IconType; value: (p: Character) => string }[] = [

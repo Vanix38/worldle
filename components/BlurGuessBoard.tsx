@@ -22,7 +22,7 @@ import { arenaImageSrc, type BossArena } from "@/types/arenas";
  * Nombre de « gros pixels » sur la largeur de l'image selon le nombre de mauvaises réponses ;
  * au-delà de la liste, image nette.
  */
-export const PIXEL_STEPS = [5, 6, 8, 10, 12, 15, 19, 24, 32, 44, 64];
+export const PIXEL_STEPS = [10, 12, 14, 17, 20, 24, 29, 35, 43, 54, 72];
 
 const STORAGE_KEY = "worlddle-flou";
 const ARENA_STORAGE_KEY = "worlddle-arene";

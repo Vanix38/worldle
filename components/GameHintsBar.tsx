@@ -166,7 +166,7 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
                     alt=""
                     draggable={false}
                     className="pointer-events-none h-full w-full select-none object-cover object-top"
-                    style={{ filter: "blur(5px)", transform: "scale(1.15)" }}
+                    style={{ filter: "blur(3px)", transform: "scale(1.1)" }}
                   />
                 </span>
               }
