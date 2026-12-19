@@ -11302,3 +11302,182 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ---------- Streamers français : interface de live Twitch (violet Twitch, chat sombre, pastille LIVE rouge, messages du chat, badges d'abonné) ---------- */
+[data-skin="stf"] {
+  --acc: #9146ff;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(145, 70, 255, 0.18);
+  --acc-link: #bf94ff;
+  --stf-purple: #9146ff;
+  --stf-purple-hi: #a970ff;
+  --stf-purple-deep: #5c16c5;
+  --stf-live: #eb0400;
+  --stf-chat: #18181b;
+  --stf-chat-2: #1f1f23;
+  --stf-line: #2f2f35;
+  --stf-text: #efeff1;
+  --stf-muted: #adadb8;
+}
+[data-skin="stf"] .wd-skin-bg {
+  background:
+    radial-gradient(900px 420px at 50% -10%, rgba(145, 70, 255, 0.32), transparent 70%),
+    radial-gradient(520px 260px at 8% 105%, rgba(235, 4, 0, 0.14), transparent 70%),
+    radial-gradient(600px 300px at 92% 105%, rgba(0, 219, 132, 0.1), transparent 70%),
+    linear-gradient(180deg, #0e0e10, #0a0a0c 60%, #070708);
+}
+[data-skin="stf"] .wd-title,
+[data-skin="stf"] .wd-modal-title {
+  font-family: var(--font-kanit), var(--font-inter), sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.01em;
+  color: var(--stf-text);
+}
+[data-skin="stf"] .wd-title {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 var(--stf-purple-deep), 0 0 22px rgba(145, 70, 255, 0.55);
+}
+/* Panneaux : colonne de chat Twitch, liseré violet à gauche comme la chaîne en live. */
+[data-skin="stf"] .wd-panel {
+  border-radius: 10px;
+  border: 1px solid var(--stf-line);
+  border-left: 4px solid var(--stf-purple);
+  background: linear-gradient(180deg, rgba(24, 24, 27, 0.96), rgba(14, 14, 16, 0.98));
+  box-shadow: 0 0 0 1px #000, 0 18px 40px -20px rgba(145, 70, 255, 0.45);
+}
+/* Cases : messages du chat, coins arrondis, petite barre de badge en haut. */
+[data-skin="stf"] .wd-cell {
+  border-radius: 8px;
+  border-width: 1.5px;
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 600;
+  font-size: 0.88rem;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.08), inset 0 -12px 16px -12px rgba(0, 0, 0, 0.55);
+}
+[data-skin="stf"] .wd-ok {
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.18), 0 0 12px rgba(0, 219, 132, 0.35);
+}
+[data-skin="stf"] .wd-th {
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 800;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--stf-muted);
+}
+/* Avatars : photo de profil ronde avec l'anneau violet du « en direct ». */
+[data-skin="stf"] .wd-av {
+  border-radius: 9999px;
+  border: 2.5px solid var(--stf-purple);
+  background: var(--stf-chat-2);
+  box-shadow: 0 0 0 2px #0e0e10, 0 0 10px rgba(145, 70, 255, 0.5);
+}
+/* Indices : badges d'abonné, violet quand l'indice est prêt. */
+[data-skin="stf"] .wd-hint,
+[data-skin="stf"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: var(--stf-line);
+  background: var(--stf-chat);
+  font-family: var(--font-inter), sans-serif;
+}
+[data-skin="stf"] .wd-hint[data-state="available"],
+[data-skin="stf"] .wd-hint[data-state="open"] {
+  border-color: var(--stf-purple);
+  background: linear-gradient(180deg, rgba(145, 70, 255, 0.28), rgba(24, 24, 27, 0.95));
+  box-shadow: 0 0 14px rgba(145, 70, 255, 0.45);
+  color: #fff;
+}
+/* Recherche : la barre « Envoyer un message » du chat. */
+[data-skin="stf"] .wd-srch {
+  border: 2px solid var(--stf-line);
+  border-radius: 8px;
+  background: var(--stf-chat-2);
+}
+[data-skin="stf"] .wd-srch:focus-within {
+  border-color: var(--stf-purple);
+  background: #000;
+  box-shadow: 0 0 0 1px var(--stf-purple), 0 0 18px rgba(145, 70, 255, 0.4);
+}
+[data-skin="stf"] .wd-srch input {
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 500;
+  font-size: 1.02rem;
+}
+[data-skin="stf"] .wd-srch input::placeholder {
+  color: var(--stf-muted);
+}
+/* Pastille LIVE rouge à gauche de la recherche. */
+[data-skin="stf"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  background: var(--stf-live);
+  color: #fff;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+[data-skin="stf"] .wd-sug-box {
+  border: 1px solid var(--stf-line);
+  border-radius: 8px;
+  background: rgba(24, 24, 27, 0.98);
+  box-shadow: 0 12px 30px -10px #000;
+}
+[data-skin="stf"] .wd-opt[aria-selected="true"] {
+  background: rgba(145, 70, 255, 0.2);
+  box-shadow: inset 3px 0 0 var(--stf-purple);
+}
+[data-skin="stf"] .wd-modal {
+  border: 1px solid var(--stf-line);
+  border-top: 4px solid var(--stf-purple);
+  border-radius: 10px;
+  background:
+    radial-gradient(520px 220px at 50% 0%, rgba(145, 70, 255, 0.22), transparent 70%),
+    linear-gradient(180deg, #1f1f23, #0e0e10);
+}
+[data-skin="stf"] .wd-modal-icon {
+  border-radius: 9999px;
+  border: 2px solid var(--stf-purple);
+  background: radial-gradient(circle at 50% 35%, #3a1d70, #0e0e10);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(145, 70, 255, 0.55);
+}
+/* Révélation : la vignette du live, cadre violet et pastille rouge. */
+[data-skin="stf"] .wd-reveal {
+  border: 2px solid var(--stf-purple);
+  border-radius: 12px;
+  box-shadow: 0 0 0 3px #0e0e10, 0 0 26px rgba(145, 70, 255, 0.55);
+}
+[data-skin="stf"] .wd-name-tag {
+  border-radius: 4px;
+  font-family: var(--font-kanit), var(--font-inter), sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  color: var(--stf-purple-hi);
+}
+/* Boutons : bouton « Suivre » violet de Twitch. */
+[data-skin="stf"] .wd-btn {
+  border: none;
+  border-radius: 6px;
+  background: var(--stf-purple);
+  color: #fff;
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 700;
+  box-shadow: 0 4px 0 var(--stf-purple-deep);
+}
+[data-skin="stf"] .wd-btn:hover {
+  background: var(--stf-purple-hi);
+  transform: translateY(1px);
+  box-shadow: 0 3px 0 var(--stf-purple-deep);
+}
+[data-skin="stf"] .wd-btn-ghost {
+  background: transparent;
+  box-shadow: none;
+  color: var(--stf-purple-hi);
+}
