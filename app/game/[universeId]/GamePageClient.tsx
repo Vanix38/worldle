@@ -41,24 +41,27 @@ export function GamePageClient({ universeId, universeData, modes }: GamePageClie
         )}
 
         <div className="mx-auto min-w-0 max-w-[1400px] px-2 py-4 sm:px-4 sm:py-6 md:px-6">
-          <header className="mb-5 flex flex-wrap items-center gap-x-2 sm:flex-nowrap">
-            <div className="flex min-w-0 flex-1 justify-start">
+          <header className="mb-3 flex flex-wrap items-center gap-x-2 sm:mb-5 sm:flex-nowrap">
+            <div className="flex flex-none justify-start sm:min-w-0 sm:flex-1">
               <Link
                 href="/"
+                aria-label={stripAccents("Accueil")}
                 className="inline-flex min-h-[2.75rem] min-w-[2.75rem] items-center text-sm font-semibold text-[var(--acc-link)] transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900"
               >
-                {stripAccents("← Accueil")}
+                <span aria-hidden className="text-lg sm:text-sm">←</span>
+                <span className="hidden sm:inline">&nbsp;{stripAccents("Accueil")}</span>
               </Link>
             </div>
-            <h1 className="wd-title order-first min-w-0 basis-full truncate py-1 text-center text-xl sm:order-none sm:basis-auto sm:flex-[2] sm:text-3xl">
+            {/* Mobile : flèche et titre sur la même ligne (le pr-11 recentre le titre). */}
+            <h1 className="wd-title min-w-0 flex-1 truncate py-1 pr-11 text-center text-xl sm:flex-[2] sm:pr-0 sm:text-3xl">
               {stripAccents(universeData.name)}
             </h1>
-            <div className="flex min-w-0 flex-1 justify-end">
+            <div className="flex min-w-0 basis-full justify-center max-sm:empty:hidden sm:flex-1 sm:basis-auto sm:justify-end">
               <ProgressSettingsLink universeId={universeId} />
             </div>
           </header>
 
-          <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
+          <GameModeSwitch modes={modes} className="mb-3 sm:-mt-2 sm:mb-5" />
 
           <SpoilerProgressGate universeId={universeId}>
             <GameBoard universeId={universeId} modes={modes} />

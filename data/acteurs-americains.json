@@ -1,0 +1,5669 @@
+{
+  "id": "acteurs-americains",
+  "name": "Acteurs américains",
+  "category": "personnalites",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance. La flèche indique si la personne est née plus tôt ou plus tard."
+    },
+    "birthPlace": {
+      "header": "Lieu de naissance",
+      "fonction": "Classique",
+      "description": "État américain de naissance (Californie, New York, Texas…), ou pays pour les acteurs nés hors des États-Unis (Canada, Royaume-Uni, Autriche…)."
+    },
+    "genres": {
+      "header": "Genres",
+      "fonction": "Multivalue",
+      "description": "Genres de films qui ont fait sa carrière (Action, Comédie, Drame, Science-fiction…). Orange si au moins un genre est commun."
+    },
+    "franchises": {
+      "header": "Franchises",
+      "fonction": "Multivalue",
+      "description": "Sagas de films où il ou elle a joué (Marvel (MCU), Star Wars, Fast & Furious, Le Parrain…). « Aucune » sinon. Orange si au moins une franchise est commune."
+    },
+    "awards": {
+      "header": "Oscars",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre d'Oscars reçus, toutes catégories (y compris réalisation, production et Oscars d'honneur). La flèche indique s'il en faut plus ou moins."
+    },
+    "otherJobs": {
+      "header": "Autres activités",
+      "fonction": "Multivalue",
+      "description": "Activités connues en dehors du jeu d'acteur : Réalisation, Chant, Humour, Écriture, Danse, Mannequinat, Catch, Arts martiaux, Politique, Animation TV. « Aucune » sinon."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Décédé."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Notoriété auprès du public français. Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Surnoms et noms de naissance, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle culte",
+        "icon": "FaTheaterMasks"
+      },
+      "description": "Personnage le plus célèbre qu'il ou elle a joué."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Film culte",
+        "icon": "FaFilm"
+      },
+      "description": "Film (ou série) le plus connu de sa carrière, titre français."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "birthYear": 1,
+    "birthPlace": 1,
+    "genres": 1,
+    "franchises": 1,
+    "awards": 1,
+    "otherJobs": 1,
+    "status": 1,
+    "difficulty": 1,
+    "aliases": 0.129,
+    "hint1": 1,
+    "hint2": 1
+  },
+  "characters": [
+    {
+      "id": "aaron-paul",
+      "name": "Aaron Paul",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1979,
+      "birthPlace": "Idaho",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Jesse Pinkman",
+      "hint2": "Breaking Bad (série)"
+    },
+    {
+      "id": "adam-driver",
+      "name": "Adam Driver",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1983,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Star Wars"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Kylo Ren",
+      "hint2": "Star Wars : Le Réveil de la Force"
+    },
+    {
+      "id": "adam-sandler",
+      "name": "Adam Sandler",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Copains pour toujours",
+        "Hôtel Transylvanie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Happy Gilmore",
+      "hint2": "Click"
+    },
+    {
+      "id": "al-pacino",
+      "name": "Al Pacino",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1940,
+      "birthPlace": "New York",
+      "genres": [
+        "Policier",
+        "Drame"
+      ],
+      "franchises": [
+        "Le Parrain"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Tony Montana",
+      "hint2": "Scarface"
+    },
+    {
+      "id": "amy-adams",
+      "name": "Amy Adams",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1974,
+      "birthPlace": "Italie",
+      "genres": [
+        "Drame",
+        "Romance",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Giselle",
+      "hint2": "Il était une fois"
+    },
+    {
+      "id": "andrew-garfield",
+      "name": "Andrew Garfield",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1983,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "franchises": [
+        "Spider-Man"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Peter Parker / Spider-Man",
+      "hint2": "The Amazing Spider-Man"
+    },
+    {
+      "id": "angelina-jolie",
+      "name": "Angelina Jolie",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Fantastique",
+        "Drame"
+      ],
+      "franchises": [
+        "Tomb Raider",
+        "Maléfique",
+        "Kung Fu Panda"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Lara Croft",
+      "hint2": "Mr. et Mrs. Smith"
+    },
+    {
+      "id": "anna-kendrick",
+      "name": "Anna Kendrick",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1985,
+      "birthPlace": "Maine",
+      "genres": [
+        "Comédie musicale",
+        "Comédie"
+      ],
+      "franchises": [
+        "Pitch Perfect",
+        "Twilight",
+        "Les Trolls"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Beca Mitchell",
+      "hint2": "Pitch Perfect"
+    },
+    {
+      "id": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1982,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Romance"
+      ],
+      "franchises": [
+        "Princesse malgré elle",
+        "DC"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Andy Sachs",
+      "hint2": "Le diable s'habille en Prada"
+    },
+    {
+      "id": "anya-taylor-joy",
+      "name": "Anya Taylor-Joy",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1996,
+      "birthPlace": "Floride",
+      "genres": [
+        "Drame",
+        "Horreur",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Mad Max",
+        "X-Men",
+        "Super Mario"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Beth Harmon",
+      "hint2": "Le Jeu de la dame (série)"
+    },
+    {
+      "id": "arnold-schwarzenegger",
+      "name": "Arnold Schwarzenegger",
+      "aliases": [
+        "Schwarzy"
+      ],
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Autriche",
+      "genres": [
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Terminator",
+        "Expendables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Politique"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Le Terminator",
+      "hint2": "Terminator 2 : Le Jugement dernier"
+    },
+    {
+      "id": "austin-butler",
+      "name": "Austin Butler",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1991,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Dune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Elvis Presley",
+      "hint2": "Elvis"
+    },
+    {
+      "id": "barbra-streisand",
+      "name": "Barbra Streisand",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1942,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie musicale",
+        "Comédie"
+      ],
+      "franchises": [
+        "Mon beau-père et moi"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Chant",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Fanny Brice",
+      "hint2": "Funny Girl"
+    },
+    {
+      "id": "ben-affleck",
+      "name": "Ben Affleck",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Action"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation",
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Batman",
+      "hint2": "Gone Girl"
+    },
+    {
+      "id": "ben-stiller",
+      "name": "Ben Stiller",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Mon beau-père et moi",
+        "La Nuit au musée",
+        "Zoolander",
+        "Madagascar"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Larry Daley",
+      "hint2": "La Nuit au musée"
+    },
+    {
+      "id": "bette-davis",
+      "name": "Bette Davis",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1908,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Margo Channing",
+      "hint2": "Ève"
+    },
+    {
+      "id": "betty-white",
+      "name": "Betty White",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1922,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Animation TV"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Rose Nylund",
+      "hint2": "Les Craquantes (série)"
+    },
+    {
+      "id": "bill-murray",
+      "name": "Bill Murray",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1950,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "S.O.S. Fantômes"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Peter Venkman",
+      "hint2": "Un jour sans fin"
+    },
+    {
+      "id": "blake-lively",
+      "name": "Blake Lively",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1987,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Romance",
+        "Thriller"
+      ],
+      "franchises": [
+        "Quatre filles et un jean"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Serena van der Woodsen",
+      "hint2": "Gossip Girl (série)"
+    },
+    {
+      "id": "brad-pitt",
+      "name": "Brad Pitt",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Oklahoma",
+      "genres": [
+        "Action",
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Ocean's"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Tyler Durden",
+      "hint2": "Fight Club"
+    },
+    {
+      "id": "bradley-cooper",
+      "name": "Bradley Cooper",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "franchises": [
+        "Very Bad Trip",
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Phil Wenneck",
+      "hint2": "Very Bad Trip"
+    },
+    {
+      "id": "brendan-fraser",
+      "name": "Brendan Fraser",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Indiana",
+      "genres": [
+        "Aventure",
+        "Comédie",
+        "Fantastique"
+      ],
+      "franchises": [
+        "La Momie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rick O'Connell",
+      "hint2": "La Momie"
+    },
+    {
+      "id": "brie-larson",
+      "name": "Brie Larson",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1989,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Fast & Furious"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Carol Danvers / Captain Marvel",
+      "hint2": "Room"
+    },
+    {
+      "id": "bruce-lee",
+      "name": "Bruce Lee",
+      "aliases": [
+        "Lee Jun-fan"
+      ],
+      "gender": "Homme",
+      "birthYear": 1940,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Arts martiaux",
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Lee",
+      "hint2": "Opération Dragon"
+    },
+    {
+      "id": "bruce-willis",
+      "name": "Bruce Willis",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1955,
+      "birthPlace": "Allemagne",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Thriller"
+      ],
+      "franchises": [
+        "Die Hard",
+        "Expendables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "John McClane",
+      "hint2": "Piège de cristal"
+    },
+    {
+      "id": "bryan-cranston",
+      "name": "Bryan Cranston",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1956,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Godzilla"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Walter White",
+      "hint2": "Breaking Bad (série)"
+    },
+    {
+      "id": "burt-lancaster",
+      "name": "Burt Lancaster",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1913,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Aventure"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Le prince Salina",
+      "hint2": "Le Guépard"
+    },
+    {
+      "id": "buster-keaton",
+      "name": "Buster Keaton",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1895,
+      "birthPlace": "Kansas",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Johnnie Gray",
+      "hint2": "Le Mécano de la « General »"
+    },
+    {
+      "id": "cameron-diaz",
+      "name": "Cameron Diaz",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "Shrek",
+        "Charlie et ses drôles de dames"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Fiona",
+      "hint2": "The Mask"
+    },
+    {
+      "id": "carrie-fisher",
+      "name": "Carrie Fisher",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1956,
+      "birthPlace": "Californie",
+      "genres": [
+        "Science-fiction",
+        "Aventure"
+      ],
+      "franchises": [
+        "Star Wars"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Princesse Leia",
+      "hint2": "La Guerre des étoiles"
+    },
+    {
+      "id": "cary-grant",
+      "name": "Cary Grant",
+      "aliases": [
+        "Archibald Leach"
+      ],
+      "gender": "Homme",
+      "birthYear": 1904,
+      "birthPlace": "Royaume-Uni",
+      "genres": [
+        "Comédie",
+        "Thriller",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Roger Thornhill",
+      "hint2": "La Mort aux trousses"
+    },
+    {
+      "id": "chadwick-boseman",
+      "name": "Chadwick Boseman",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1976,
+      "birthPlace": "Caroline du Sud",
+      "genres": [
+        "Action",
+        "Drame"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Moyen",
+      "hint1": "T'Challa / Black Panther",
+      "hint2": "Black Panther"
+    },
+    {
+      "id": "charlie-sheen",
+      "name": "Charlie Sheen",
+      "aliases": [
+        "Carlos Estévez"
+      ],
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie",
+        "Guerre"
+      ],
+      "franchises": [
+        "Hot Shots!"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Charlie Harper",
+      "hint2": "Mon oncle Charlie (série)"
+    },
+    {
+      "id": "charlize-theron",
+      "name": "Charlize Theron",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Afrique du Sud",
+      "genres": [
+        "Action",
+        "Drame"
+      ],
+      "franchises": [
+        "Fast & Furious",
+        "Mad Max"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Furiosa",
+      "hint2": "Mad Max : Fury Road"
+    },
+    {
+      "id": "charlton-heston",
+      "name": "Charlton Heston",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1923,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Aventure",
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "La Planète des singes"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Politique"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Moïse",
+      "hint2": "Les Dix Commandements"
+    },
+    {
+      "id": "chris-evans",
+      "name": "Chris Evans",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Les 4 Fantastiques"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Captain America",
+      "hint2": "Avengers"
+    },
+    {
+      "id": "chris-pine",
+      "name": "Chris Pine",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "Californie",
+      "genres": [
+        "Science-fiction",
+        "Action"
+      ],
+      "franchises": [
+        "Star Trek",
+        "DC"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "James T. Kirk",
+      "hint2": "Star Trek"
+    },
+    {
+      "id": "chris-pratt",
+      "name": "Chris Pratt",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1979,
+      "birthPlace": "Minnesota",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Comédie"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Jurassic World",
+        "Super Mario"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Star-Lord",
+      "hint2": "Les Gardiens de la Galaxie"
+    },
+    {
+      "id": "christina-ricci",
+      "name": "Christina Ricci",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Californie",
+      "genres": [
+        "Fantastique",
+        "Comédie"
+      ],
+      "franchises": [
+        "La Famille Addams"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mercredi Addams",
+      "hint2": "La Famille Addams"
+    },
+    {
+      "id": "christopher-lloyd",
+      "name": "Christopher Lloyd",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1938,
+      "birthPlace": "Connecticut",
+      "genres": [
+        "Comédie",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Retour vers le futur",
+        "La Famille Addams"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Doc Brown",
+      "hint2": "Retour vers le futur"
+    },
+    {
+      "id": "christopher-walken",
+      "name": "Christopher Walken",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1943,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Danse"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Nick",
+      "hint2": "Voyage au bout de l'enfer"
+    },
+    {
+      "id": "chuck-norris",
+      "name": "Chuck Norris",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1940,
+      "birthPlace": "Oklahoma",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Expendables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Arts martiaux"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Cordell Walker",
+      "hint2": "Walker, Texas Ranger (série)"
+    },
+    {
+      "id": "clark-gable",
+      "name": "Clark Gable",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1901,
+      "birthPlace": "Ohio",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Rhett Butler",
+      "hint2": "Autant en emporte le vent"
+    },
+    {
+      "id": "clint-eastwood",
+      "name": "Clint Eastwood",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1930,
+      "birthPlace": "Californie",
+      "genres": [
+        "Western",
+        "Policier",
+        "Drame"
+      ],
+      "franchises": [
+        "L'Inspecteur Harry"
+      ],
+      "awards": 4,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "L'Homme sans nom",
+      "hint2": "Le Bon, la Brute et le Truand"
+    },
+    {
+      "id": "courteney-cox",
+      "name": "Courteney Cox",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Alabama",
+      "genres": [
+        "Comédie",
+        "Horreur"
+      ],
+      "franchises": [
+        "Scream"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Monica Geller",
+      "hint2": "Friends (série)"
+    },
+    {
+      "id": "dakota-fanning",
+      "name": "Dakota Fanning",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1994,
+      "birthPlace": "Géorgie",
+      "genres": [
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "Twilight"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Rachel Ferrier",
+      "hint2": "La Guerre des mondes"
+    },
+    {
+      "id": "dakota-johnson",
+      "name": "Dakota Johnson",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1989,
+      "birthPlace": "Texas",
+      "genres": [
+        "Romance",
+        "Drame"
+      ],
+      "franchises": [
+        "Cinquante nuances"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Anastasia Steele",
+      "hint2": "Cinquante nuances de Grey"
+    },
+    {
+      "id": "danny-devito",
+      "name": "Danny DeVito",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1944,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Pingouin",
+      "hint2": "Batman : Le Défi"
+    },
+    {
+      "id": "danny-trejo",
+      "name": "Danny Trejo",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1944,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Machete",
+        "Spy Kids"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Machete",
+      "hint2": "Machete"
+    },
+    {
+      "id": "david-harbour",
+      "name": "David Harbour",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Jim Hopper",
+      "hint2": "Stranger Things (série)"
+    },
+    {
+      "id": "demi-moore",
+      "name": "Demi Moore",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1962,
+      "birthPlace": "Nouveau-Mexique",
+      "genres": [
+        "Romance",
+        "Drame",
+        "Horreur"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Molly Jensen",
+      "hint2": "Ghost"
+    },
+    {
+      "id": "denzel-washington",
+      "name": "Denzel Washington",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1954,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Action"
+      ],
+      "franchises": [
+        "Equalizer"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Robert McCall",
+      "hint2": "Training Day"
+    },
+    {
+      "id": "diane-keaton",
+      "name": "Diane Keaton",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1946,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Romance",
+        "Policier"
+      ],
+      "franchises": [
+        "Le Parrain"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Annie Hall",
+      "hint2": "Annie Hall"
+    },
+    {
+      "id": "drew-barrymore",
+      "name": "Drew Barrymore",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "Charlie et ses drôles de dames",
+        "Scream"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Animation TV"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Gertie",
+      "hint2": "E.T. l'extra-terrestre"
+    },
+    {
+      "id": "dustin-hoffman",
+      "name": "Dustin Hoffman",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1937,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "franchises": [
+        "Mon beau-père et moi",
+        "Kung Fu Panda"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Raymond Babbitt",
+      "hint2": "Rain Man"
+    },
+    {
+      "id": "dwayne-johnson",
+      "name": "Dwayne Johnson",
+      "aliases": [
+        "The Rock"
+      ],
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Comédie",
+        "Aventure"
+      ],
+      "franchises": [
+        "Fast & Furious",
+        "Jumanji"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Catch"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Luke Hobbs",
+      "hint2": "Jumanji : Bienvenue dans la jungle"
+    },
+    {
+      "id": "eddie-murphy",
+      "name": "Eddie Murphy",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie",
+        "Action"
+      ],
+      "franchises": [
+        "Shrek",
+        "Le Flic de Beverly Hills"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Axel Foley",
+      "hint2": "Le Flic de Beverly Hills"
+    },
+    {
+      "id": "edward-norton",
+      "name": "Edward Norton",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le narrateur",
+      "hint2": "Fight Club"
+    },
+    {
+      "id": "elijah-wood",
+      "name": "Elijah Wood",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Iowa",
+      "genres": [
+        "Fantastique",
+        "Aventure"
+      ],
+      "franchises": [
+        "Le Seigneur des anneaux"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Frodon Sacquet",
+      "hint2": "Le Seigneur des anneaux"
+    },
+    {
+      "id": "elizabeth-olsen",
+      "name": "Elizabeth Olsen",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1989,
+      "birthPlace": "Californie",
+      "genres": [
+        "Fantastique",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Wanda Maximoff",
+      "hint2": "WandaVision (série)"
+    },
+    {
+      "id": "elizabeth-taylor",
+      "name": "Elizabeth Taylor",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1932,
+      "birthPlace": "Royaume-Uni",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Moyen",
+      "hint1": "Cléopâtre",
+      "hint2": "Cléopâtre"
+    },
+    {
+      "id": "elle-fanning",
+      "name": "Elle Fanning",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1998,
+      "birthPlace": "Géorgie",
+      "genres": [
+        "Fantastique",
+        "Drame"
+      ],
+      "franchises": [
+        "Maléfique",
+        "Predator"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Aurore",
+      "hint2": "Maléfique"
+    },
+    {
+      "id": "emma-stone",
+      "name": "Emma Stone",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1988,
+      "birthPlace": "Arizona",
+      "genres": [
+        "Comédie",
+        "Romance",
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Spider-Man",
+        "Bienvenue à Zombieland"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mia",
+      "hint2": "La La Land"
+    },
+    {
+      "id": "ethan-hawke",
+      "name": "Ethan Hawke",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1970,
+      "birthPlace": "Texas",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Horreur"
+      ],
+      "franchises": [
+        "Before Sunrise"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Jesse",
+      "hint2": "Le Cercle des poètes disparus"
+    },
+    {
+      "id": "eva-longoria",
+      "name": "Eva Longoria",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Texas",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Gabrielle Solis",
+      "hint2": "Desperate Housewives (série)"
+    },
+    {
+      "id": "faye-dunaway",
+      "name": "Faye Dunaway",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1941,
+      "birthPlace": "Floride",
+      "genres": [
+        "Policier",
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Bonnie Parker",
+      "hint2": "Bonnie et Clyde"
+    },
+    {
+      "id": "frances-mcdormand",
+      "name": "Frances McDormand",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1957,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Transformers"
+      ],
+      "awards": 4,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Marge Gunderson",
+      "hint2": "Fargo"
+    },
+    {
+      "id": "fred-astaire",
+      "name": "Fred Astaire",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1899,
+      "birthPlace": "Nebraska",
+      "genres": [
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Danse",
+        "Chant"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Jerry Travers",
+      "hint2": "Le Danseur du dessus"
+    },
+    {
+      "id": "geena-davis",
+      "name": "Geena Davis",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1956,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Stuart Little",
+        "Beetlejuice"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Thelma",
+      "hint2": "Thelma et Louise"
+    },
+    {
+      "id": "gene-hackman",
+      "name": "Gene Hackman",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1930,
+      "birthPlace": "Californie",
+      "genres": [
+        "Policier",
+        "Thriller",
+        "Drame"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Popeye Doyle",
+      "hint2": "French Connection"
+    },
+    {
+      "id": "gene-kelly",
+      "name": "Gene Kelly",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1912,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Danse",
+        "Chant",
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Don Lockwood",
+      "hint2": "Chantons sous la pluie"
+    },
+    {
+      "id": "gene-wilder",
+      "name": "Gene Wilder",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1933,
+      "birthPlace": "Wisconsin",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Écriture"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Willy Wonka",
+      "hint2": "Charlie et la Chocolaterie (1971)"
+    },
+    {
+      "id": "george-clooney",
+      "name": "George Clooney",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Kentucky",
+      "genres": [
+        "Drame",
+        "Comédie",
+        "Policier"
+      ],
+      "franchises": [
+        "Ocean's"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Danny Ocean",
+      "hint2": "Ocean's Eleven"
+    },
+    {
+      "id": "gillian-anderson",
+      "name": "Gillian Anderson",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1968,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "X-Files"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Dana Scully",
+      "hint2": "X-Files (série)"
+    },
+    {
+      "id": "glen-powell",
+      "name": "Glen Powell",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1988,
+      "birthPlace": "Texas",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "franchises": [
+        "Top Gun"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Hangman",
+      "hint2": "Top Gun : Maverick"
+    },
+    {
+      "id": "glenn-close",
+      "name": "Glenn Close",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1947,
+      "birthPlace": "Connecticut",
+      "genres": [
+        "Thriller",
+        "Drame"
+      ],
+      "franchises": [
+        "Les 101 Dalmatiens"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cruella d'Enfer",
+      "hint2": "Liaison fatale"
+    },
+    {
+      "id": "goldie-hawn",
+      "name": "Goldie Hawn",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1945,
+      "birthPlace": "Washington D.C.",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Elise Elliot",
+      "hint2": "Le Club des ex"
+    },
+    {
+      "id": "grace-kelly",
+      "name": "Grace Kelly",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1929,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Thriller",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Politique"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Lisa Fremont",
+      "hint2": "Fenêtre sur cour"
+    },
+    {
+      "id": "gregory-peck",
+      "name": "Gregory Peck",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1916,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Western",
+        "Aventure"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Atticus Finch",
+      "hint2": "Du silence et des ombres"
+    },
+    {
+      "id": "gwyneth-paltrow",
+      "name": "Gwyneth Paltrow",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Pepper Potts",
+      "hint2": "Shakespeare in Love"
+    },
+    {
+      "id": "halle-berry",
+      "name": "Halle Berry",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1966,
+      "birthPlace": "Ohio",
+      "genres": [
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "X-Men",
+        "James Bond"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Tornade",
+      "hint2": "X-Men"
+    },
+    {
+      "id": "harrison-ford",
+      "name": "Harrison Ford",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1942,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Aventure",
+        "Science-fiction",
+        "Action"
+      ],
+      "franchises": [
+        "Star Wars",
+        "Indiana Jones",
+        "Blade Runner"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Indiana Jones",
+      "hint2": "Les Aventuriers de l'arche perdue"
+    },
+    {
+      "id": "henry-fonda",
+      "name": "Henry Fonda",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1905,
+      "birthPlace": "Nebraska",
+      "genres": [
+        "Drame",
+        "Western"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Juré n°8",
+      "hint2": "Douze Hommes en colère"
+    },
+    {
+      "id": "hilary-swank",
+      "name": "Hilary Swank",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1974,
+      "birthPlace": "Nebraska",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maggie Fitzgerald",
+      "hint2": "Million Dollar Baby"
+    },
+    {
+      "id": "humphrey-bogart",
+      "name": "Humphrey Bogart",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1899,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Policier",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Moyen",
+      "hint1": "Rick Blaine",
+      "hint2": "Casablanca"
+    },
+    {
+      "id": "jack-black",
+      "name": "Jack Black",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Aventure"
+      ],
+      "franchises": [
+        "Kung Fu Panda",
+        "Jumanji"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Po",
+      "hint2": "Rock Academy"
+    },
+    {
+      "id": "jack-lemmon",
+      "name": "Jack Lemmon",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1925,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Jerry / Daphné",
+      "hint2": "Certains l'aiment chaud"
+    },
+    {
+      "id": "jack-nicholson",
+      "name": "Jack Nicholson",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1937,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Comédie"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jack Torrance",
+      "hint2": "Shining"
+    },
+    {
+      "id": "jake-gyllenhaal",
+      "name": "Jake Gyllenhaal",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "Californie",
+      "genres": [
+        "Thriller",
+        "Drame"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Donnie Darko",
+      "hint2": "Donnie Darko"
+    },
+    {
+      "id": "james-dean",
+      "name": "James Dean",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1931,
+      "birthPlace": "Indiana",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Jim Stark",
+      "hint2": "La Fureur de vivre"
+    },
+    {
+      "id": "james-stewart",
+      "name": "James Stewart",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1908,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Western"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "George Bailey",
+      "hint2": "La vie est belle"
+    },
+    {
+      "id": "jamie-foxx",
+      "name": "Jamie Foxx",
+      "aliases": [
+        "Eric Bishop"
+      ],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Texas",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "franchises": [
+        "Spider-Man"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant",
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Django",
+      "hint2": "Django Unchained"
+    },
+    {
+      "id": "jamie-lee-curtis",
+      "name": "Jamie Lee Curtis",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1958,
+      "birthPlace": "Californie",
+      "genres": [
+        "Horreur",
+        "Comédie"
+      ],
+      "franchises": [
+        "Halloween"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Laurie Strode",
+      "hint2": "Halloween"
+    },
+    {
+      "id": "jane-fonda",
+      "name": "Jane Fonda",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1937,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Politique"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Barbarella",
+      "hint2": "Barbarella"
+    },
+    {
+      "id": "jared-leto",
+      "name": "Jared Leto",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1971,
+      "birthPlace": "Louisiane",
+      "genres": [
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rayon",
+      "hint2": "Dallas Buyers Club"
+    },
+    {
+      "id": "jason-momoa",
+      "name": "Jason Momoa",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1979,
+      "birthPlace": "Hawaï",
+      "genres": [
+        "Action",
+        "Fantastique"
+      ],
+      "franchises": [
+        "DC",
+        "Fast & Furious",
+        "Dune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aquaman",
+      "hint2": "Aquaman"
+    },
+    {
+      "id": "jeff-bridges",
+      "name": "Jeff Bridges",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1949,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Tron"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Duc",
+      "hint2": "The Big Lebowski"
+    },
+    {
+      "id": "jeff-goldblum",
+      "name": "Jeff Goldblum",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Jurassic Park",
+        "Independence Day"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ian Malcolm",
+      "hint2": "Jurassic Park"
+    },
+    {
+      "id": "jenna-ortega",
+      "name": "Jenna Ortega",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 2002,
+      "birthPlace": "Californie",
+      "genres": [
+        "Horreur",
+        "Comédie"
+      ],
+      "franchises": [
+        "Scream",
+        "Beetlejuice"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mercredi Addams",
+      "hint2": "Mercredi (série)"
+    },
+    {
+      "id": "jennifer-aniston",
+      "name": "Jennifer Aniston",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1969,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "Comment tuer son boss ?"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Rachel Green",
+      "hint2": "Friends (série)"
+    },
+    {
+      "id": "jennifer-connelly",
+      "name": "Jennifer Connelly",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Top Gun"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Alicia Nash",
+      "hint2": "Un homme d'exception"
+    },
+    {
+      "id": "jennifer-garner",
+      "name": "Jennifer Garner",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Texas",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "franchises": [
+        "Daredevil"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Sydney Bristow",
+      "hint2": "30 ans sinon rien"
+    },
+    {
+      "id": "jennifer-lawrence",
+      "name": "Jennifer Lawrence",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1990,
+      "birthPlace": "Kentucky",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "Hunger Games",
+        "X-Men"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Katniss Everdeen",
+      "hint2": "Hunger Games"
+    },
+    {
+      "id": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "aliases": [
+        "J.Lo",
+        "JLo"
+      ],
+      "gender": "Femme",
+      "birthYear": 1969,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie",
+        "Romance",
+        "Thriller"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant",
+        "Danse"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Selena Quintanilla",
+      "hint2": "Coup de foudre à Manhattan"
+    },
+    {
+      "id": "jeremy-renner",
+      "name": "Jeremy Renner",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1971,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Mission impossible"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Œil-de-Faucon",
+      "hint2": "Démineurs"
+    },
+    {
+      "id": "jerry-lewis",
+      "name": "Jerry Lewis",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1926,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Humour",
+        "Chant"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Julius Kelp",
+      "hint2": "Docteur Jerry et Mister Love"
+    },
+    {
+      "id": "jessica-alba",
+      "name": "Jessica Alba",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1981,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Les 4 Fantastiques",
+        "Sin City",
+        "Spy Kids"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Femme invisible",
+      "hint2": "Les 4 Fantastiques"
+    },
+    {
+      "id": "jessica-chastain",
+      "name": "Jessica Chastain",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1977,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "X-Men",
+        "Ça"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maya",
+      "hint2": "Zero Dark Thirty"
+    },
+    {
+      "id": "jessica-lange",
+      "name": "Jessica Lange",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1949,
+      "birthPlace": "Minnesota",
+      "genres": [
+        "Drame",
+        "Horreur"
+      ],
+      "franchises": [
+        "King Kong"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Constance Langdon",
+      "hint2": "American Horror Story (série)"
+    },
+    {
+      "id": "jim-carrey",
+      "name": "Jim Carrey",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Canada",
+      "genres": [
+        "Comédie",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Ace Ventura",
+        "Sonic"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Ace Ventura",
+      "hint2": "The Mask"
+    },
+    {
+      "id": "joaquin-phoenix",
+      "name": "Joaquin Phoenix",
+      "aliases": [
+        "Joaquín Phoenix"
+      ],
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Porto Rico",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Arthur Fleck / Joker",
+      "hint2": "Joker"
+    },
+    {
+      "id": "jodie-foster",
+      "name": "Jodie Foster",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1962,
+      "birthPlace": "Californie",
+      "genres": [
+        "Thriller",
+        "Drame"
+      ],
+      "franchises": [
+        "Hannibal Lecter"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Clarice Starling",
+      "hint2": "Le Silence des agneaux"
+    },
+    {
+      "id": "joe-pesci",
+      "name": "Joe Pesci",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1943,
+      "birthPlace": "New York",
+      "genres": [
+        "Policier",
+        "Comédie"
+      ],
+      "franchises": [
+        "Maman j'ai raté l'avion",
+        "L'Arme fatale"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Harry",
+      "hint2": "Maman, j'ai raté l'avion !"
+    },
+    {
+      "id": "john-cena",
+      "name": "John Cena",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "franchises": [
+        "DC",
+        "Fast & Furious"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Catch"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Peacemaker",
+      "hint2": "The Suicide Squad"
+    },
+    {
+      "id": "john-travolta",
+      "name": "John Travolta",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1954,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Comédie musicale",
+        "Policier",
+        "Action"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant",
+        "Danse"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Danny Zuko",
+      "hint2": "Grease"
+    },
+    {
+      "id": "john-wayne",
+      "name": "John Wayne",
+      "aliases": [
+        "Marion Morrison",
+        "The Duke"
+      ],
+      "gender": "Homme",
+      "birthYear": 1907,
+      "birthPlace": "Iowa",
+      "genres": [
+        "Western",
+        "Guerre"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Ethan Edwards",
+      "hint2": "La Prisonnière du désert"
+    },
+    {
+      "id": "johnny-depp",
+      "name": "Johnny Depp",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Kentucky",
+      "genres": [
+        "Aventure",
+        "Fantastique",
+        "Comédie"
+      ],
+      "franchises": [
+        "Pirates des Caraïbes",
+        "Les Animaux fantastiques"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Jack Sparrow",
+      "hint2": "Pirates des Caraïbes"
+    },
+    {
+      "id": "jonah-hill",
+      "name": "Jonah Hill",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1983,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "21 Jump Street"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Schmidt",
+      "hint2": "SuperGrave"
+    },
+    {
+      "id": "joseph-gordon-levitt",
+      "name": "Joseph Gordon-Levitt",
+      "aliases": [
+        "JGL"
+      ],
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Californie",
+      "genres": [
+        "Thriller",
+        "Science-fiction",
+        "Romance"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Arthur",
+      "hint2": "Inception"
+    },
+    {
+      "id": "josh-brolin",
+      "name": "Josh Brolin",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Policier",
+        "Western"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Men in Black",
+        "Dune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Thanos",
+      "hint2": "Avengers : Infinity War"
+    },
+    {
+      "id": "judy-garland",
+      "name": "Judy Garland",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1922,
+      "birthPlace": "Minnesota",
+      "genres": [
+        "Comédie musicale",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Dorothy Gale",
+      "hint2": "Le Magicien d'Oz"
+    },
+    {
+      "id": "julia-roberts",
+      "name": "Julia Roberts",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1967,
+      "birthPlace": "Géorgie",
+      "genres": [
+        "Romance",
+        "Comédie",
+        "Drame"
+      ],
+      "franchises": [
+        "Ocean's"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Vivian Ward",
+      "hint2": "Pretty Woman"
+    },
+    {
+      "id": "julianne-moore",
+      "name": "Julianne Moore",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1960,
+      "birthPlace": "Caroline du Nord",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Hunger Games",
+        "Hannibal Lecter"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Alice Howland",
+      "hint2": "Still Alice"
+    },
+    {
+      "id": "kaley-cuoco",
+      "name": "Kaley Cuoco",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1985,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Penny",
+      "hint2": "The Big Bang Theory (série)"
+    },
+    {
+      "id": "kate-hudson",
+      "name": "Kate Hudson",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1979,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "À couteaux tirés"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Penny Lane",
+      "hint2": "Comment se faire larguer en 10 leçons"
+    },
+    {
+      "id": "katharine-hepburn",
+      "name": "Katharine Hepburn",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1907,
+      "birthPlace": "Connecticut",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 4,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Tracy Lord",
+      "hint2": "Indiscrétions"
+    },
+    {
+      "id": "kevin-costner",
+      "name": "Kevin Costner",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1955,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Western",
+        "Aventure"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation",
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "John Dunbar",
+      "hint2": "Danse avec les loups"
+    },
+    {
+      "id": "kevin-hart",
+      "name": "Kevin Hart",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1979,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Comédie",
+        "Action"
+      ],
+      "franchises": [
+        "Jumanji"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mouse Finbar",
+      "hint2": "Jumanji : Bienvenue dans la jungle"
+    },
+    {
+      "id": "kim-basinger",
+      "name": "Kim Basinger",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1953,
+      "birthPlace": "Géorgie",
+      "genres": [
+        "Romance",
+        "Policier",
+        "Fantastique"
+      ],
+      "franchises": [
+        "DC",
+        "James Bond"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Vicki Vale",
+      "hint2": "9 semaines ½"
+    },
+    {
+      "id": "kirk-douglas",
+      "name": "Kirk Douglas",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1916,
+      "birthPlace": "New York",
+      "genres": [
+        "Aventure",
+        "Drame",
+        "Western"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Spartacus",
+      "hint2": "Spartacus"
+    },
+    {
+      "id": "kirsten-dunst",
+      "name": "Kirsten Dunst",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1982,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Drame",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Spider-Man"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mary Jane Watson",
+      "hint2": "Spider-Man"
+    },
+    {
+      "id": "kristen-bell",
+      "name": "Kristen Bell",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Michigan",
+      "genres": [
+        "Comédie",
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "La Reine des neiges"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Anna",
+      "hint2": "La Reine des neiges"
+    },
+    {
+      "id": "kristen-stewart",
+      "name": "Kristen Stewart",
+      "aliases": [
+        "KStew"
+      ],
+      "gender": "Femme",
+      "birthYear": 1990,
+      "birthPlace": "Californie",
+      "genres": [
+        "Romance",
+        "Fantastique",
+        "Drame"
+      ],
+      "franchises": [
+        "Twilight"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Bella Swan",
+      "hint2": "Twilight"
+    },
+    {
+      "id": "kurt-russell",
+      "name": "Kurt Russell",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Western"
+      ],
+      "franchises": [
+        "Fast & Furious",
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Snake Plissken",
+      "hint2": "New York 1997"
+    },
+    {
+      "id": "lauren-bacall",
+      "name": "Lauren Bacall",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1924,
+      "birthPlace": "New York",
+      "genres": [
+        "Policier",
+        "Romance"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Vivian Rutledge",
+      "hint2": "Le Grand Sommeil"
+    },
+    {
+      "id": "laurence-fishburne",
+      "name": "Laurence Fishburne",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Géorgie",
+      "genres": [
+        "Science-fiction",
+        "Action"
+      ],
+      "franchises": [
+        "Matrix",
+        "John Wick"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Morpheus",
+      "hint2": "Matrix"
+    },
+    {
+      "id": "leonardo-dicaprio",
+      "name": "Leonardo DiCaprio",
+      "aliases": [
+        "Leo DiCaprio"
+      ],
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Policier",
+        "Thriller"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Jack Dawson",
+      "hint2": "Titanic"
+    },
+    {
+      "id": "leslie-nielsen",
+      "name": "Leslie Nielsen",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1926,
+      "birthPlace": "Canada",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Y a-t-il un flic…"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Décédé",
+      "difficulty": "Moyen",
+      "hint1": "Frank Drebin",
+      "hint2": "Y a-t-il un flic pour sauver la reine ?"
+    },
+    {
+      "id": "lindsay-lohan",
+      "name": "Lindsay Lohan",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1986,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cady Heron",
+      "hint2": "Lolita malgré moi"
+    },
+    {
+      "id": "lisa-kudrow",
+      "name": "Lisa Kudrow",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1963,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Phoebe Buffay",
+      "hint2": "Friends (série)"
+    },
+    {
+      "id": "liv-tyler",
+      "name": "Liv Tyler",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1977,
+      "birthPlace": "New York",
+      "genres": [
+        "Fantastique",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Le Seigneur des anneaux"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Arwen",
+      "hint2": "Armageddon"
+    },
+    {
+      "id": "lucille-ball",
+      "name": "Lucille Ball",
+      "aliases": [
+        "Lucy"
+      ],
+      "gender": "Femme",
+      "birthYear": 1911,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Animation TV"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Lucy Ricardo",
+      "hint2": "I Love Lucy (série)"
+    },
+    {
+      "id": "lucy-liu",
+      "name": "Lucy Liu",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1968,
+      "birthPlace": "New York",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "franchises": [
+        "Charlie et ses drôles de dames",
+        "Kill Bill",
+        "Kung Fu Panda"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "O-Ren Ishii",
+      "hint2": "Kill Bill"
+    },
+    {
+      "id": "macaulay-culkin",
+      "name": "Macaulay Culkin",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Maman j'ai raté l'avion"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Kevin McCallister",
+      "hint2": "Maman, j'ai raté l'avion !"
+    },
+    {
+      "id": "mahershala-ali",
+      "name": "Mahershala Ali",
+      "aliases": [
+        "Mahershalalhashbaz Ali"
+      ],
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Hunger Games"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Juan",
+      "hint2": "Moonlight"
+    },
+    {
+      "id": "marilyn-monroe",
+      "name": "Marilyn Monroe",
+      "aliases": [
+        "Norma Jeane Baker"
+      ],
+      "gender": "Femme",
+      "birthYear": 1926,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie",
+        "Romance",
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant",
+        "Mannequinat"
+      ],
+      "status": "Décédé",
+      "difficulty": "Très facile",
+      "hint1": "Sugar Kane",
+      "hint2": "Certains l'aiment chaud"
+    },
+    {
+      "id": "mark-ruffalo",
+      "name": "Mark Ruffalo",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Wisconsin",
+      "genres": [
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Insaisissables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Hulk / Bruce Banner",
+      "hint2": "Avengers"
+    },
+    {
+      "id": "mark-wahlberg",
+      "name": "Mark Wahlberg",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1971,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Action",
+        "Comédie",
+        "Drame"
+      ],
+      "franchises": [
+        "Transformers",
+        "Ted"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Dirk Diggler",
+      "hint2": "Les Infiltrés"
+    },
+    {
+      "id": "marlon-brando",
+      "name": "Marlon Brando",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1924,
+      "birthPlace": "Nebraska",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Le Parrain",
+        "DC"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Vito Corleone",
+      "hint2": "Le Parrain"
+    },
+    {
+      "id": "matt-damon",
+      "name": "Matt Damon",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1970,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Action",
+        "Drame",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Jason Bourne",
+        "Ocean's"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jason Bourne",
+      "hint2": "La Mémoire dans la peau"
+    },
+    {
+      "id": "matthew-mcconaughey",
+      "name": "Matthew McConaughey",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Texas",
+      "genres": [
+        "Drame",
+        "Science-fiction",
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Cooper",
+      "hint2": "Interstellar"
+    },
+    {
+      "id": "matthew-perry",
+      "name": "Matthew Perry",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Chandler Bing",
+      "hint2": "Friends (série)"
+    },
+    {
+      "id": "meg-ryan",
+      "name": "Meg Ryan",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1961,
+      "birthPlace": "Connecticut",
+      "genres": [
+        "Romance",
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sally Albright",
+      "hint2": "Quand Harry rencontre Sally"
+    },
+    {
+      "id": "megan-fox",
+      "name": "Megan Fox",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1986,
+      "birthPlace": "Tennessee",
+      "genres": [
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Transformers",
+        "Tortues Ninja",
+        "Expendables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mikaela Banes",
+      "hint2": "Transformers"
+    },
+    {
+      "id": "mel-gibson",
+      "name": "Mel Gibson",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1956,
+      "birthPlace": "New York",
+      "genres": [
+        "Action",
+        "Drame"
+      ],
+      "franchises": [
+        "L'Arme fatale",
+        "Mad Max"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Martin Riggs",
+      "hint2": "Braveheart"
+    },
+    {
+      "id": "meryl-streep",
+      "name": "Meryl Streep",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1949,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Drame",
+        "Comédie",
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Mamma Mia!"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Miranda Priestly",
+      "hint2": "Le diable s'habille en Prada"
+    },
+    {
+      "id": "michael-b-jordan",
+      "name": "Michael B. Jordan",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "franchises": [
+        "Creed",
+        "Marvel (MCU)"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Adonis Creed",
+      "hint2": "Creed"
+    },
+    {
+      "id": "michael-j-fox",
+      "name": "Michael J. Fox",
+      "aliases": [
+        "Michael Fox"
+      ],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Canada",
+      "genres": [
+        "Comédie",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Retour vers le futur",
+        "Stuart Little"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Marty McFly",
+      "hint2": "Retour vers le futur"
+    },
+    {
+      "id": "michael-keaton",
+      "name": "Michael Keaton",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Fantastique",
+        "Comédie"
+      ],
+      "franchises": [
+        "DC",
+        "Beetlejuice"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Batman",
+      "hint2": "Batman (1989)"
+    },
+    {
+      "id": "michelle-pfeiffer",
+      "name": "Michelle Pfeiffer",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1958,
+      "birthPlace": "Californie",
+      "genres": [
+        "Fantastique",
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "DC",
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Catwoman",
+      "hint2": "Batman : Le Défi"
+    },
+    {
+      "id": "michelle-rodriguez",
+      "name": "Michelle Rodriguez",
+      "aliases": [
+        "Michelle Rodríguez"
+      ],
+      "gender": "Femme",
+      "birthYear": 1978,
+      "birthPlace": "Texas",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Fast & Furious",
+        "Avatar",
+        "Resident Evil"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Letty Ortiz",
+      "hint2": "Fast & Furious"
+    },
+    {
+      "id": "mila-kunis",
+      "name": "Mila Kunis",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1983,
+      "birthPlace": "Ukraine",
+      "genres": [
+        "Comédie",
+        "Thriller"
+      ],
+      "franchises": [
+        "Bad Moms"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Jackie Burkhart",
+      "hint2": "That '70s Show (série)"
+    },
+    {
+      "id": "miles-teller",
+      "name": "Miles Teller",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "franchises": [
+        "Top Gun",
+        "Divergente"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Andrew Neiman",
+      "hint2": "Whiplash"
+    },
+    {
+      "id": "morgan-freeman",
+      "name": "Morgan Freeman",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1937,
+      "birthPlace": "Tennessee",
+      "genres": [
+        "Drame",
+        "Policier",
+        "Thriller"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Red",
+      "hint2": "Les Évadés"
+    },
+    {
+      "id": "natalie-portman",
+      "name": "Natalie Portman",
+      "aliases": [
+        "Natalie Hershlag"
+      ],
+      "gender": "Femme",
+      "birthYear": 1981,
+      "birthPlace": "Israël",
+      "genres": [
+        "Science-fiction",
+        "Drame",
+        "Thriller"
+      ],
+      "franchises": [
+        "Star Wars",
+        "Marvel (MCU)"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Padmé Amidala",
+      "hint2": "Black Swan"
+    },
+    {
+      "id": "natalie-wood",
+      "name": "Natalie Wood",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1938,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie musicale",
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Maria",
+      "hint2": "West Side Story"
+    },
+    {
+      "id": "neil-patrick-harris",
+      "name": "Neil Patrick Harris",
+      "aliases": [
+        "NPH"
+      ],
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Nouveau-Mexique",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Les Schtroumpfs"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant",
+        "Animation TV"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Barney Stinson",
+      "hint2": "How I Met Your Mother (série)"
+    },
+    {
+      "id": "nicolas-cage",
+      "name": "Nicolas Cage",
+      "aliases": [
+        "Nicolas Coppola"
+      ],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Drame"
+      ],
+      "franchises": [
+        "Benjamin Gates",
+        "Ghost Rider"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Benjamin Gates",
+      "hint2": "Volte-face"
+    },
+    {
+      "id": "nicole-kidman",
+      "name": "Nicole Kidman",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1967,
+      "birthPlace": "Hawaï",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "DC"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Satine",
+      "hint2": "Moulin Rouge"
+    },
+    {
+      "id": "octavia-spencer",
+      "name": "Octavia Spencer",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "Alabama",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Minny Jackson",
+      "hint2": "La Couleur des sentiments"
+    },
+    {
+      "id": "orson-welles",
+      "name": "Orson Welles",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1915,
+      "birthPlace": "Wisconsin",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation",
+        "Écriture"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Charles Foster Kane",
+      "hint2": "Citizen Kane"
+    },
+    {
+      "id": "oscar-isaac",
+      "name": "Oscar Isaac",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1979,
+      "birthPlace": "Guatemala",
+      "genres": [
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "Star Wars",
+        "Dune",
+        "X-Men"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Poe Dameron",
+      "hint2": "Ex Machina"
+    },
+    {
+      "id": "owen-wilson",
+      "name": "Owen Wilson",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Texas",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Cars",
+        "La Nuit au musée",
+        "Zoolander"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Flash McQueen",
+      "hint2": "Serial noceurs"
+    },
+    {
+      "id": "patrick-swayze",
+      "name": "Patrick Swayze",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Texas",
+      "genres": [
+        "Romance",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Danse",
+        "Chant"
+      ],
+      "status": "Décédé",
+      "difficulty": "Moyen",
+      "hint1": "Johnny Castle",
+      "hint2": "Dirty Dancing"
+    },
+    {
+      "id": "paul-newman",
+      "name": "Paul Newman",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1925,
+      "birthPlace": "Ohio",
+      "genres": [
+        "Drame",
+        "Policier",
+        "Western"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Butch Cassidy",
+      "hint2": "Butch Cassidy et le Kid"
+    },
+    {
+      "id": "paul-rudd",
+      "name": "Paul Rudd",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Comédie",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "S.O.S. Fantômes"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ant-Man",
+      "hint2": "Ant-Man"
+    },
+    {
+      "id": "paul-walker",
+      "name": "Paul Walker",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Fast & Furious"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Facile",
+      "hint1": "Brian O'Conner",
+      "hint2": "Fast & Furious"
+    },
+    {
+      "id": "pedro-pascal",
+      "name": "Pedro Pascal",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Chili",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "Star Wars",
+        "Les 4 Fantastiques"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Mandalorien",
+      "hint2": "The Last of Us (série)"
+    },
+    {
+      "id": "philip-seymour-hoffman",
+      "name": "Philip Seymour Hoffman",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Hunger Games"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Truman Capote",
+      "hint2": "Truman Capote"
+    },
+    {
+      "id": "rami-malek",
+      "name": "Rami Malek",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "franchises": [
+        "La Nuit au musée",
+        "James Bond"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Freddie Mercury",
+      "hint2": "Bohemian Rhapsody"
+    },
+    {
+      "id": "reese-witherspoon",
+      "name": "Reese Witherspoon",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Louisiane",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "La Revanche d'une blonde"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Elle Woods",
+      "hint2": "La Revanche d'une blonde"
+    },
+    {
+      "id": "renee-zellweger",
+      "name": "Renée Zellweger",
+      "aliases": [
+        "Renee Zellweger"
+      ],
+      "gender": "Femme",
+      "birthYear": 1969,
+      "birthPlace": "Texas",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "Bridget Jones"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Bridget Jones",
+      "hint2": "Le Journal de Bridget Jones"
+    },
+    {
+      "id": "rita-hayworth",
+      "name": "Rita Hayworth",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1918,
+      "birthPlace": "New York",
+      "genres": [
+        "Policier",
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Danse"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Gilda",
+      "hint2": "Gilda"
+    },
+    {
+      "id": "robert-de-niro",
+      "name": "Robert De Niro",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1943,
+      "birthPlace": "New York",
+      "genres": [
+        "Policier",
+        "Drame",
+        "Comédie"
+      ],
+      "franchises": [
+        "Le Parrain",
+        "Mon beau-père et moi"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Travis Bickle",
+      "hint2": "Taxi Driver"
+    },
+    {
+      "id": "robert-downey-jr",
+      "name": "Robert Downey Jr.",
+      "aliases": [
+        "RDJ",
+        "Robert Downey Junior"
+      ],
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "New York",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Comédie"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Sherlock Holmes"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Tony Stark / Iron Man",
+      "hint2": "Iron Man"
+    },
+    {
+      "id": "robert-redford",
+      "name": "Robert Redford",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1936,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Western"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Sundance Kid",
+      "hint2": "Butch Cassidy et le Kid"
+    },
+    {
+      "id": "robin-williams",
+      "name": "Robin Williams",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Illinois",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Fantastique"
+      ],
+      "franchises": [
+        "La Nuit au musée"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Décédé",
+      "difficulty": "Très facile",
+      "hint1": "Madame Doubtfire",
+      "hint2": "Madame Doubtfire"
+    },
+    {
+      "id": "ryan-reynolds",
+      "name": "Ryan Reynolds",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1976,
+      "birthPlace": "Canada",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "X-Men"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Deadpool",
+      "hint2": "Deadpool"
+    },
+    {
+      "id": "sally-field",
+      "name": "Sally Field",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1946,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "franchises": [
+        "Spider-Man"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mrs. Gump",
+      "hint2": "Forrest Gump"
+    },
+    {
+      "id": "samuel-l-jackson",
+      "name": "Samuel L. Jackson",
+      "aliases": [
+        "Samuel Jackson"
+      ],
+      "gender": "Homme",
+      "birthYear": 1948,
+      "birthPlace": "Washington D.C.",
+      "genres": [
+        "Action",
+        "Policier",
+        "Thriller"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Star Wars",
+        "Die Hard"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Jules Winnfield",
+      "hint2": "Pulp Fiction"
+    },
+    {
+      "id": "sandra-bullock",
+      "name": "Sandra Bullock",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Virginie",
+      "genres": [
+        "Action",
+        "Comédie",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Speed",
+        "Miss Détective"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ryan Stone",
+      "hint2": "Gravity"
+    },
+    {
+      "id": "sarah-jessica-parker",
+      "name": "Sarah Jessica Parker",
+      "aliases": [
+        "SJP"
+      ],
+      "gender": "Femme",
+      "birthYear": 1965,
+      "birthPlace": "Ohio",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "franchises": [
+        "Sex and the City",
+        "Hocus Pocus"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Carrie Bradshaw",
+      "hint2": "Sex and the City (série)"
+    },
+    {
+      "id": "sarah-michelle-gellar",
+      "name": "Sarah Michelle Gellar",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1977,
+      "birthPlace": "New York",
+      "genres": [
+        "Fantastique",
+        "Horreur"
+      ],
+      "franchises": [
+        "Scooby-Doo",
+        "Souviens-toi… l'été dernier"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Buffy Summers",
+      "hint2": "Buffy contre les vampires (série)"
+    },
+    {
+      "id": "scarlett-johansson",
+      "name": "Scarlett Johansson",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1984,
+      "birthPlace": "New York",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Drame"
+      ],
+      "franchises": [
+        "Marvel (MCU)",
+        "Jurassic World"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Natasha Romanoff / Black Widow",
+      "hint2": "Lucy"
+    },
+    {
+      "id": "sean-penn",
+      "name": "Sean Penn",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1960,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Réalisation",
+        "Politique"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Harvey Milk",
+      "hint2": "Harvey Milk"
+    },
+    {
+      "id": "sebastian-stan",
+      "name": "Sebastian Stan",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1982,
+      "birthPlace": "Roumanie",
+      "genres": [
+        "Action",
+        "Drame"
+      ],
+      "franchises": [
+        "Marvel (MCU)"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Bucky Barnes / Le Soldat de l'Hiver",
+      "hint2": "Captain America : Le Soldat de l'Hiver"
+    },
+    {
+      "id": "seth-rogen",
+      "name": "Seth Rogen",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1982,
+      "birthPlace": "Canada",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Kung Fu Panda"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ben Stone",
+      "hint2": "En cloque, mode d'emploi"
+    },
+    {
+      "id": "sharon-stone",
+      "name": "Sharon Stone",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1958,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Thriller"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Catherine Tramell",
+      "hint2": "Basic Instinct"
+    },
+    {
+      "id": "shia-labeouf",
+      "name": "Shia LaBeouf",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1986,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Transformers",
+        "Indiana Jones"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sam Witwicky",
+      "hint2": "Transformers"
+    },
+    {
+      "id": "shirley-temple",
+      "name": "Shirley Temple",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1928,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie musicale"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant",
+        "Danse",
+        "Politique"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Heidi",
+      "hint2": "Heidi"
+    },
+    {
+      "id": "sidney-poitier",
+      "name": "Sidney Poitier",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1927,
+      "birthPlace": "Floride",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "John Prentice",
+      "hint2": "Devine qui vient dîner…"
+    },
+    {
+      "id": "sigourney-weaver",
+      "name": "Sigourney Weaver",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1949,
+      "birthPlace": "New York",
+      "genres": [
+        "Science-fiction",
+        "Action"
+      ],
+      "franchises": [
+        "Alien",
+        "Avatar",
+        "S.O.S. Fantômes"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ellen Ripley",
+      "hint2": "Alien, le huitième passager"
+    },
+    {
+      "id": "sofia-vergara",
+      "name": "Sofía Vergara",
+      "aliases": [
+        "Sofia Vergara"
+      ],
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Colombie",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Gloria Pritchett",
+      "hint2": "Modern Family (série)"
+    },
+    {
+      "id": "steve-buscemi",
+      "name": "Steve Buscemi",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1957,
+      "birthPlace": "New York",
+      "genres": [
+        "Policier",
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mr. Pink",
+      "hint2": "Reservoir Dogs"
+    },
+    {
+      "id": "steve-carell",
+      "name": "Steve Carell",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Moi",
+        "moche et méchant"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Michael Scott",
+      "hint2": "40 ans, toujours puceau"
+    },
+    {
+      "id": "steve-martin",
+      "name": "Steve Martin",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1945,
+      "birthPlace": "Texas",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "La Panthère rose"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Humour",
+        "Écriture",
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Inspecteur Clouseau",
+      "hint2": "Le Père de la mariée"
+    },
+    {
+      "id": "steve-mcqueen",
+      "name": "Steve McQueen",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1930,
+      "birthPlace": "Indiana",
+      "genres": [
+        "Action",
+        "Policier",
+        "Guerre"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Décédé",
+      "difficulty": "Difficile",
+      "hint1": "Frank Bullitt",
+      "hint2": "La Grande Évasion"
+    },
+    {
+      "id": "steven-seagal",
+      "name": "Steven Seagal",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Michigan",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Piège en haute mer"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Arts martiaux"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Casey Ryback",
+      "hint2": "Piège en haute mer"
+    },
+    {
+      "id": "susan-sarandon",
+      "name": "Susan Sarandon",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1946,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Politique"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Louise",
+      "hint2": "Thelma et Louise"
+    },
+    {
+      "id": "sydney-sweeney",
+      "name": "Sydney Sweeney",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1997,
+      "birthPlace": "Washington",
+      "genres": [
+        "Drame",
+        "Thriller",
+        "Horreur"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cassie Howard",
+      "hint2": "Euphoria (série)"
+    },
+    {
+      "id": "sylvester-stallone",
+      "name": "Sylvester Stallone",
+      "aliases": [
+        "Sly"
+      ],
+      "gender": "Homme",
+      "birthYear": 1946,
+      "birthPlace": "New York",
+      "genres": [
+        "Action",
+        "Drame"
+      ],
+      "franchises": [
+        "Rocky",
+        "Rambo",
+        "Expendables",
+        "Creed"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Rocky Balboa",
+      "hint2": "Rocky"
+    },
+    {
+      "id": "timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "aliases": [
+        "Timothee Chalamet"
+      ],
+      "gender": "Homme",
+      "birthYear": 1995,
+      "birthPlace": "New York",
+      "genres": [
+        "Drame",
+        "Science-fiction",
+        "Romance"
+      ],
+      "franchises": [
+        "Dune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Paul Atréides",
+      "hint2": "Dune"
+    },
+    {
+      "id": "tina-fey",
+      "name": "Tina Fey",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Liz Lemon",
+      "hint2": "30 Rock (série)"
+    },
+    {
+      "id": "tobey-maguire",
+      "name": "Tobey Maguire",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Californie",
+      "genres": [
+        "Action",
+        "Fantastique"
+      ],
+      "franchises": [
+        "Spider-Man"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Peter Parker / Spider-Man",
+      "hint2": "Spider-Man"
+    },
+    {
+      "id": "tom-cruise",
+      "name": "Tom Cruise",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "New York",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Thriller"
+      ],
+      "franchises": [
+        "Mission impossible",
+        "Top Gun"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Ethan Hunt",
+      "hint2": "Top Gun"
+    },
+    {
+      "id": "tom-hanks",
+      "name": "Tom Hanks",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1956,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Comédie",
+        "Aventure"
+      ],
+      "franchises": [
+        "Toy Story",
+        "Da Vinci Code"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Forrest Gump",
+      "hint2": "Forrest Gump"
+    },
+    {
+      "id": "tommy-lee-jones",
+      "name": "Tommy Lee Jones",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1946,
+      "birthPlace": "Texas",
+      "genres": [
+        "Policier",
+        "Action",
+        "Science-fiction"
+      ],
+      "franchises": [
+        "Men in Black"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Agent K",
+      "hint2": "Men in Black"
+    },
+    {
+      "id": "uma-thurman",
+      "name": "Uma Thurman",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "Massachusetts",
+      "genres": [
+        "Action",
+        "Policier"
+      ],
+      "franchises": [
+        "Kill Bill"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Mia Wallace",
+      "hint2": "Kill Bill"
+    },
+    {
+      "id": "viggo-mortensen",
+      "name": "Viggo Mortensen",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "New York",
+      "genres": [
+        "Fantastique",
+        "Drame"
+      ],
+      "franchises": [
+        "Le Seigneur des anneaux"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Aragorn",
+      "hint2": "Le Seigneur des anneaux"
+    },
+    {
+      "id": "vin-diesel",
+      "name": "Vin Diesel",
+      "aliases": [
+        "Mark Sinclair"
+      ],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Venezuela",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Fast & Furious",
+        "Marvel (MCU)",
+        "xXx"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Dominic Toretto",
+      "hint2": "Fast & Furious"
+    },
+    {
+      "id": "viola-davis",
+      "name": "Viola Davis",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1965,
+      "birthPlace": "Caroline du Sud",
+      "genres": [
+        "Drame"
+      ],
+      "franchises": [
+        "DC",
+        "Hunger Games"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Amanda Waller",
+      "hint2": "Fences"
+    },
+    {
+      "id": "warren-beatty",
+      "name": "Warren Beatty",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1937,
+      "birthPlace": "Virginie",
+      "genres": [
+        "Policier",
+        "Drame"
+      ],
+      "franchises": [
+        "Aucune"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation",
+        "Politique"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Clyde Barrow",
+      "hint2": "Bonnie et Clyde"
+    },
+    {
+      "id": "wesley-snipes",
+      "name": "Wesley Snipes",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Floride",
+      "genres": [
+        "Action"
+      ],
+      "franchises": [
+        "Blade",
+        "Expendables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Arts martiaux"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Blade",
+      "hint2": "Blade"
+    },
+    {
+      "id": "whoopi-goldberg",
+      "name": "Whoopi Goldberg",
+      "aliases": [
+        "Caryn Johnson"
+      ],
+      "gender": "Femme",
+      "birthYear": 1955,
+      "birthPlace": "New York",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "franchises": [
+        "Sister Act"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Humour",
+        "Animation TV"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Sœur Marie-Clarence",
+      "hint2": "Sister Act"
+    },
+    {
+      "id": "will-ferrell",
+      "name": "Will Ferrell",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie"
+      ],
+      "franchises": [
+        "Présentateur vedette"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Buddy",
+      "hint2": "Elfe"
+    },
+    {
+      "id": "will-smith",
+      "name": "Will Smith",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Pennsylvanie",
+      "genres": [
+        "Action",
+        "Science-fiction",
+        "Comédie"
+      ],
+      "franchises": [
+        "Men in Black",
+        "Bad Boys"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Agent J",
+      "hint2": "Men in Black"
+    },
+    {
+      "id": "willem-dafoe",
+      "name": "Willem Dafoe",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1955,
+      "birthPlace": "Wisconsin",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "franchises": [
+        "Spider-Man"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Bouffon vert",
+      "hint2": "Spider-Man"
+    },
+    {
+      "id": "winona-ryder",
+      "name": "Winona Ryder",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1971,
+      "birthPlace": "Minnesota",
+      "genres": [
+        "Fantastique",
+        "Drame"
+      ],
+      "franchises": [
+        "Beetlejuice"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Joyce Byers",
+      "hint2": "Stranger Things (série)"
+    },
+    {
+      "id": "woody-harrelson",
+      "name": "Woody Harrelson",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Texas",
+      "genres": [
+        "Action",
+        "Comédie",
+        "Policier"
+      ],
+      "franchises": [
+        "Hunger Games",
+        "Bienvenue à Zombieland",
+        "Insaisissables"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Haymitch Abernathy",
+      "hint2": "Tueurs nés"
+    },
+    {
+      "id": "zac-efron",
+      "name": "Zac Efron",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "birthPlace": "Californie",
+      "genres": [
+        "Comédie musicale",
+        "Comédie"
+      ],
+      "franchises": [
+        "High School Musical"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Troy Bolton",
+      "hint2": "High School Musical"
+    },
+    {
+      "id": "zendaya",
+      "name": "Zendaya",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1996,
+      "birthPlace": "Californie",
+      "genres": [
+        "Drame",
+        "Science-fiction",
+        "Action"
+      ],
+      "franchises": [
+        "Spider-Man",
+        "Dune"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chant"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "MJ",
+      "hint2": "Spider-Man : Homecoming"
+    },
+    {
+      "id": "zoe-saldana",
+      "name": "Zoe Saldaña",
+      "aliases": [
+        "Zoe Saldana",
+        "Zoë Saldaña"
+      ],
+      "gender": "Femme",
+      "birthYear": 1978,
+      "birthPlace": "New Jersey",
+      "genres": [
+        "Science-fiction",
+        "Action"
+      ],
+      "franchises": [
+        "Avatar",
+        "Marvel (MCU)",
+        "Star Trek"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Gamora",
+      "hint2": "Avatar"
+    }
+  ]
+}
