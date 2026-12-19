@@ -11302,3 +11302,171 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ── Skin « ytb » : YouTubeurs français — interface YouTube sombre, rouge « lecture »,
+   miniatures avec barre de progression, boutons-pilules « S'abonner ». ── */
+[data-skin="ytb"] {
+  --acc: #ff0033;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(255, 0, 51, 0.16);
+  --acc-link: #3ea6ff;
+  --ytb-bg: #0f0f0f;
+  --ytb-raised: #212121;
+  --ytb-chip: #272727;
+  --ytb-line: #3f3f3f;
+  --ytb-red: #ff0033;
+  --ytb-text2: #aaaaaa;
+}
+[data-skin="ytb"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 320px at 50% -10%, rgba(255, 0, 51, 0.16), transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 239px, rgba(255, 255, 255, 0.025) 239px 240px),
+    linear-gradient(180deg, #151515, var(--ytb-bg) 40%, #0a0a0a);
+}
+[data-skin="ytb"] .wd-title,
+[data-skin="ytb"] .wd-modal-title {
+  font-family: "Roboto", "Arial", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #f1f1f1;
+}
+[data-skin="ytb"] .wd-title {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  text-shadow: 0 2px 0 #000, 0 0 22px rgba(255, 0, 51, 0.35);
+}
+/* Panneaux : carte arrondie « page de chaîne », fine barre de progression rouge en bas. */
+[data-skin="ytb"] .wd-panel {
+  position: relative;
+  border-radius: 14px;
+  border: 1px solid var(--ytb-line);
+  background:
+    linear-gradient(90deg, var(--ytb-red) 0 38%, rgba(255, 255, 255, 0.18) 38% 100%) bottom / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(33, 33, 33, 0.96), rgba(15, 15, 15, 0.98));
+  box-shadow: 0 16px 36px -18px rgba(0, 0, 0, 0.95);
+}
+/* Cases : miniatures arrondies, durée en bas à droite façon vidéo. */
+[data-skin="ytb"] .wd-cell {
+  border-radius: 10px;
+  border-width: 1px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 0.88rem;
+  box-shadow: inset 0 -3px 0 rgba(255, 255, 255, 0.08);
+}
+[data-skin="ytb"] .wd-ok {
+  box-shadow: inset 0 -3px 0 var(--ytb-red), 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+[data-skin="ytb"] .wd-th {
+  font-family: "Roboto", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ytb-text2);
+}
+/* Avatars : rond, comme une photo de chaîne. */
+[data-skin="ytb"] .wd-av {
+  border-radius: 999px;
+  border: 2px solid var(--ytb-line);
+  background: var(--ytb-chip);
+}
+/* Indices : « chips » de filtres YouTube ; prêt = chip blanc. */
+[data-skin="ytb"] .wd-hint,
+[data-skin="ytb"] .wd-hint-reveal {
+  border-radius: 12px;
+  border-color: var(--ytb-line);
+  background: var(--ytb-chip);
+  font-family: "Roboto", "Arial", sans-serif;
+}
+[data-skin="ytb"] .wd-hint[data-state="available"],
+[data-skin="ytb"] .wd-hint[data-state="open"] {
+  border-color: #f1f1f1;
+  background: #f1f1f1;
+  color: #0f0f0f;
+}
+/* Recherche : barre-pilule avec bouton loupe gris à droite. */
+[data-skin="ytb"] .wd-srch {
+  border: 1px solid var(--ytb-line);
+  border-radius: 999px;
+  background: #121212;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+[data-skin="ytb"] .wd-srch:focus-within {
+  border-color: #1c62b9;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6), 0 0 0 1px #1c62b9;
+}
+[data-skin="ytb"] .wd-srch input {
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 1.05rem;
+}
+[data-skin="ytb"] .wd-srch input::placeholder {
+  color: #888888;
+}
+/* Déco : le bouton lecture rouge. */
+[data-skin="ytb"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 1.5rem;
+  border-radius: 7px;
+  background: var(--ytb-red);
+  color: #fff;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+[data-skin="ytb"] .wd-sug-box {
+  border: 1px solid var(--ytb-line);
+  border-radius: 12px;
+  background: rgba(33, 33, 33, 0.98);
+}
+[data-skin="ytb"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 255, 255, 0.1);
+}
+[data-skin="ytb"] .wd-modal {
+  border: 1px solid var(--ytb-line);
+  border-radius: 16px;
+  background:
+    linear-gradient(90deg, var(--ytb-red) 0 100%) bottom / 100% 4px no-repeat,
+    linear-gradient(180deg, #282828, #181818);
+}
+[data-skin="ytb"] .wd-modal-icon {
+  border-radius: 999px;
+  background: var(--ytb-red);
+  color: #fff;
+  box-shadow: 0 0 18px rgba(255, 0, 51, 0.45);
+}
+[data-skin="ytb"] .wd-reveal {
+  border: 2px solid var(--ytb-red);
+  border-radius: 14px;
+  box-shadow: 0 0 22px rgba(255, 0, 51, 0.35);
+}
+[data-skin="ytb"] .wd-name-tag {
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-weight: 700;
+}
+/* Boutons : pilule « S'abonner ». */
+[data-skin="ytb"] .wd-btn {
+  border: none;
+  border-radius: 999px;
+  background: #f1f1f1;
+  color: #0f0f0f;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-weight: 700;
+}
+[data-skin="ytb"] .wd-btn:hover {
+  background: var(--ytb-red);
+  color: #fff;
+}
+[data-skin="ytb"] .wd-btn-ghost {
+  background: transparent;
+  color: #f1f1f1;
+}
+[data-skin="ytb"] .wd-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}

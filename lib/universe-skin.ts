@@ -3,9 +3,10 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "ytb";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
+  "youtubeurs-francais": "ytb",
   "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
@@ -159,6 +160,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   bex: { searchPlaceholder: "Exorciste ou démon ?", enterLabel: "Exorciser", deco: "✝" },
   rz: { searchPlaceholder: "Qui croises-tu avant ton prochain retour ?", enterLabel: "Recommencer de zéro", deco: "↺" },
   vs: { searchPlaceholder: "Qui croises-tu sur la route du Vinland ?", enterLabel: "Skål !", deco: "ᚠ" },
+  ytb: { searchPlaceholder: "Rechercher un youtubeur", enterLabel: "S'abonner", deco: "▶" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
