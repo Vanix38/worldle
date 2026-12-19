@@ -5,6 +5,8 @@
  * Idempotent. Puis : `npm run marvel-cineverse:split`.
  *
  * Source : page « Avengers: Doomsday » du wiki MCU (Cast, Uncredited, No Actor), 19/12/2026.
+ * Le Peter Parker de Tobey Maguire et l'Otto Octavius du film viennent de Terre-1127, un variant
+ * distinct de Raimi (Terre-96283) selon le wiki MCU, sans image : pas ajoutés (Vanix, 19/12/2026).
  * Mobius n'y est pas : c'est la sorcière Haazareth Amethyst déguisée. Pas d'ajout du Tony Stark
  * de Terre-1438 ni de Valeria von Doom : aucune image sur le wiki (règle : pas de photo, pas de perso).
  */
@@ -63,7 +65,6 @@ const CAST = [
 const CAMEOS = [
   "logan-mcu-trn1400",
   "wade_wilson-adult-fox_x_men-10005",
-  "peter_parker-raimi_verse-96283",
   "odin_borson-mcu-616",
   "peter_parker-mcu-616",
   "wanda_maximoff-mcu-616",
@@ -72,7 +73,6 @@ const CAMEOS = [
   "wong-mcu-616",
   "carol_danvers-mcu-616",
   "monica_rambeau-mcu-616",
-  "otto_octavius-raimi_verse-96283", // voix
 ];
 
 /** Persos absents des données. */
@@ -128,6 +128,12 @@ const NEW = [
 const DIFFICULTY = { "victor_von_doom-mcu-828": "Facile" };
 
 const data = JSON.parse(fs.readFileSync(FILE, "utf8"));
+// Variants de Terre-1127 : retire le film des fiches Raimi s'il y avait été mis.
+for (const c of data.characters) {
+  if (c.id === "peter_parker-raimi_verse-96283" || c.id === "otto_octavius-raimi_verse-96283") {
+    c.hint3 = c.hint3.split(", ").filter((w) => w !== FILM).join(", ");
+  }
+}
 const byId = new Map(data.characters.map((c) => [c.id, c]));
 let added = 0;
 for (const id of [...CAST, ...CAMEOS]) {
