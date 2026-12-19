@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd" | "hg";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "oshi-no-ko": "onk",
@@ -45,6 +45,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "the-boys": "tb",
   "stranger-things": "st",
   "harry-potter": "hpt",
+  "hunger-games": "hg",
   bleach: "bl",
   "jujutsu-kaisen": "jjk",
   "demons-souls": "dso",
@@ -118,6 +119,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   tb: { searchPlaceholder: "Super ou simple humain ?", enterLabel: "Entrée", deco: "★" },
   st: { searchPlaceholder: "Qui se cache à Hawkins ?", enterLabel: "À vous", deco: "✦" },
   hpt: { searchPlaceholder: "Quel sorcier cherches-tu ?", enterLabel: "Accio !", deco: "ϟ" },
+  hg: { searchPlaceholder: "Quel nom sort de l'urne ?", enterLabel: "Volontaire !", deco: "🏹" },
   bl: { searchPlaceholder: "Shinigami, Hollow ou Quincy ?", enterLabel: "Bankai !", deco: "死神" },
   jjk: { searchPlaceholder: "Exorciste ou fléau ?", enterLabel: "Exorciser", deco: "呪" },
   ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
