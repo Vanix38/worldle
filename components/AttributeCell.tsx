@@ -1,7 +1,12 @@
 "use client";
 
 import { FaHeart, FaMars, FaQuestion, FaSkull, FaVenus } from "react-icons/fa";
-import { TbArrowBigDownFilled, TbArrowBigUpFilled } from "react-icons/tb";
+import {
+  TbArrowBigDownFilled,
+  TbArrowBigLeftFilled,
+  TbArrowBigRightFilled,
+  TbArrowBigUpFilled,
+} from "react-icons/tb";
 import type { FeedbackStatus } from "@/types/game";
 import { resolveGenderDisplay } from "@/lib/gender-display";
 import { resolveVitalityDisplay } from "@/lib/vitality-display";
@@ -42,12 +47,17 @@ const statusText: Record<FeedbackStatus, string> = {
   lower: "plus bas",
 };
 
+const horizontalGlyph: Partial<Record<FeedbackStatus, string>> = { higher: "→", lower: "←" };
+const horizontalText: Partial<Record<FeedbackStatus, string>> = { higher: "plus à droite", lower: "plus à gauche" };
+
 const arrowIconClass =
   "pointer-events-none h-full min-h-0 max-h-full w-auto max-w-full shrink-0";
 
 export function AttributeCell({ label, fieldKey, value, status }: AttributeCellProps) {
-  const { specificSymbols } = useUniverseData();
+  const { specificSymbols, fieldMapping } = useUniverseData();
   const className = statusClasses[status];
+  /** Flèches ← / → (ex. bord politique) : « higher » = la cible est plus loin dans `order`, donc à droite. */
+  const horizontal = fieldMapping[fieldKey]?.arrowAxis === "horizontal";
   const vitality = resolveVitalityDisplay(value, fieldKey);
   const gender = vitality === null ? resolveGenderDisplay(value, fieldKey) : null;
 
@@ -86,17 +96,25 @@ export function AttributeCell({ label, fieldKey, value, status }: AttributeCellP
     <div
       className={`wd-cell gap-1.5 ${className}`}
       title={stripAccents(`${label}: ${value}`)}
-      aria-label={stripAccents(`${label}: ${value} (${statusText[status]})`)}
+      aria-label={stripAccents(
+        `${label}: ${value} (${horizontal ? horizontalText[status] ?? statusText[status] : statusText[status]})`,
+      )}
     >
       <span className="wd-gl" aria-hidden>
-        {statusGlyph[status]}
+        {horizontal ? horizontalGlyph[status] ?? statusGlyph[status] : statusGlyph[status]}
       </span>
       {showArrowIcon ? (
         <span
           className="wd-arw pointer-events-none absolute inset-0 flex items-stretch justify-center px-0.5 py-1"
           aria-hidden
         >
-          {status === "higher" ? (
+          {horizontal ? (
+            status === "higher" ? (
+              <TbArrowBigRightFilled className={arrowIconClass} />
+            ) : (
+              <TbArrowBigLeftFilled className={arrowIconClass} />
+            )
+          ) : status === "higher" ? (
             <TbArrowBigUpFilled className={arrowIconClass} />
           ) : (
             <TbArrowBigDownFilled className={arrowIconClass} />

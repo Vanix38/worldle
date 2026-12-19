@@ -25,7 +25,7 @@ export function slug(s) {
     .replace(/^-|-$/g, "");
 }
 
-const BORDS = ["Extrême gauche", "Gauche", "Centre", "Droite", "Extrême droite"];
+const BORDS = ["Extrême gauche", "Gauche", "Centre gauche", "Centre", "Centre droit", "Droite", "Extrême droite"];
 const FONCTIONS = [
   "Président de la République",
   "Premier ministre",
@@ -86,12 +86,12 @@ const universe = {
   fieldMapping: {
     gender: { header: "Genre", fonction: "Classique", columnWidth: "small", description: "Homme ou Femme." },
     bord: {
-      header: "Bord",
+      header: "Boussole",
       fonction: "Comparaison",
-      columnWidth: "small",
+      arrowAxis: "horizontal",
       order: BORDS,
       description:
-        "Position sur l'échiquier politique, d'après le parti : Extrême gauche, Gauche, Centre, Droite, Extrême droite. La flèche indique si la personnalité cherchée est plus à gauche ou plus à droite. Les macronistes comptent au Centre.",
+        "Position sur l'échiquier politique : Extrême gauche, Gauche, Centre gauche, Centre, Centre droit, Droite, Extrême droite. La flèche ← ou → indique si la personnalité cherchée est plus à gauche ou plus à droite. Parti d'abord (LFI, PCF, écologistes, PS = Gauche ; Renaissance, MoDem = Centre ; Horizons, UDF, UDI = Centre droit ; LR = Droite ; RN, Reconquête = Extrême droite), ajusté pour les sociaux-libéraux (Centre gauche) et les macronistes venus de la droite (Centre droit).",
     },
     party: {
       header: "Parti",

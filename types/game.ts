@@ -120,6 +120,11 @@ export interface FieldMappingEntry {
    * unlock order follows `hint.order` then fieldMapping key order.
    */
   hint?: FieldMappingHintMeta;
+  /**
+   * Comparaison : sens des flèches dans la grille. « horizontal » = ← / → (la cible est plus
+   * à gauche / à droite dans `order`, ex. bord politique). Défaut : ↑ / ↓.
+   */
+  arrowAxis?: "vertical" | "horizontal";
   /** Include this field in character autocomplete (e.g. Naruto hint agrège équipes / affiliations). */
   includeInSearch?: boolean;
 }
