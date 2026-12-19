@@ -59,6 +59,7 @@ const WORK_FRANCHISE = {
   Deadpool: "Fox X-Men",
   "Deadpool 2": "Fox X-Men",
   "Deadpool & Wolverine": "MCU",
+  "Avengers : Doomsday": "MCU", // aucun perso n'y fait sa 1ʳᵉ apparition
   Venom: "SSU",
 };
 
@@ -66,6 +67,13 @@ const WORK_FRANCHISE = {
 const IGNORE_CROSS = new Set([
   "wilson_fisk-mcu-616 → Indépendants", // « Daredevil » = la série Netflix, pas le film de 2003
   "stan_lee-spider-verse-8311b → SSU", // caméo d'un autre Stan Lee
+  // X-Men Fox d'Avengers : Doomsday : restent dans leur univers (Vanix, 19/12/2026).
+  "charles_xavier-adult-fox_x_men-10005 → MCU",
+  "erik_lehnsherr-adult-fox_x_men-10005 → MCU",
+  "scott_summers-adult-fox_x_men-10005 → MCU",
+  "hank_mccoy-adult-fox_x_men-10005 → MCU",
+  "kurt_wagner-fox_x_men-10005 → MCU",
+  "raven_darkholme-fox_x_men-10005 → MCU",
 ]);
 
 /** Saga des films indépendants (colonne qui remplace « Franchise »), d'après la Terre. */
