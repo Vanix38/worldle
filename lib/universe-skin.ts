@@ -3,7 +3,7 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "tvf";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "oshi-no-ko": "onk",
@@ -75,6 +75,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "re-zero": "rz",
   "the-promised-neverland": "tpn",
   "bungo-stray-dogs": "bsd",
+  "personnalites-tele": "tvf",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -133,6 +134,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" },
   gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" },
   dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" },
+  tvf: { searchPlaceholder: "Qui passe à l'antenne ?", enterLabel: "Top !", deco: "ON AIR" },
   sxf: { searchPlaceholder: "Qui se cache derrière cette couverture ?", enterLabel: "Waku waku !", deco: "🥜" },
   hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" },
   twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
