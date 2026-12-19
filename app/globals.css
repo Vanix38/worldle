@@ -11302,3 +11302,175 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ---------- Sportifs français : maillot bleu des Bleus, liseré tricolore, piste d'athlétisme et or olympique ----------
+   Fond bleu nuit de stade, bandes de couloirs blanches sur piste brique, filets bleu-blanc-rouge,
+   capitales Bebas comme un tableau d'affichage, médaille d'or sur les révélations. */
+[data-skin="spf"] {
+  --acc: #f2c94c;
+  --acc-ink: #0b1640;
+  --acc-soft: rgba(242, 201, 76, 0.14);
+  --acc-link: #7fa8ff;
+  --spf-blue: #002395;
+  --spf-navy: #0b1640;
+  --spf-white: #f5f7fb;
+  --spf-red: #ed2939;
+  --spf-gold: #f2c94c;
+  --spf-tricolore: linear-gradient(90deg, var(--spf-blue) 0 33.3%, var(--spf-white) 33.3% 66.6%, var(--spf-red) 66.6%);
+  /* couloirs de piste : lignes blanches régulières */
+  --spf-lanes: repeating-linear-gradient(180deg, transparent 0 26px, rgba(245, 247, 251, 0.06) 26px 28px);
+}
+[data-skin="spf"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 260px at 50% -6%, rgba(245, 247, 251, 0.14), transparent 70%),
+    radial-gradient(420px 260px at 0% 100%, rgba(237, 41, 57, 0.18), transparent 70%),
+    radial-gradient(420px 260px at 100% 100%, rgba(0, 35, 149, 0.35), transparent 70%),
+    var(--spf-lanes),
+    linear-gradient(180deg, #0d1c52, #081033 60%, #050a22);
+}
+[data-skin="spf"] .wd-title,
+[data-skin="spf"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="spf"] .wd-title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  color: var(--spf-white);
+  text-shadow: -3px 0 0 var(--spf-blue), 3px 0 0 var(--spf-red), 0 0 22px rgba(242, 201, 76, 0.25);
+}
+[data-skin="spf"] .wd-modal-title {
+  color: var(--spf-gold);
+}
+/* Panneaux : maillot bleu avec liseré tricolore en haut */
+[data-skin="spf"] .wd-panel {
+  position: relative;
+  border: 1px solid rgba(127, 168, 255, 0.35);
+  border-radius: 10px;
+  background:
+    var(--spf-tricolore) top / 100% 4px no-repeat,
+    linear-gradient(180deg, rgba(0, 35, 149, 0.55), rgba(11, 22, 64, 0.95));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 10px 26px rgba(0, 0, 0, 0.5);
+}
+/* Cases : dossards aux coins arrondis */
+[data-skin="spf"] .wd-cell {
+  border-radius: 8px;
+}
+[data-skin="spf"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--spf-white);
+  border-bottom: 2px solid transparent;
+  border-image: var(--spf-tricolore) 1;
+}
+/* Avatars : photo officielle cerclée de bleu, filet rouge */
+[data-skin="spf"] .wd-av {
+  border: 2px solid var(--spf-white);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--spf-blue), 0 0 0 4px var(--spf-red);
+}
+[data-skin="spf"] .wd-hint,
+[data-skin="spf"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: rgba(127, 168, 255, 0.4);
+  background-image: var(--spf-lanes);
+}
+/* Recherche : couloir de piste, ligne de départ tricolore */
+[data-skin="spf"] .wd-srch {
+  border: 1px solid rgba(127, 168, 255, 0.45);
+  border-radius: 999px;
+  background:
+    var(--spf-tricolore) left / 6px 100% no-repeat,
+    linear-gradient(180deg, #13246b, #0b1640);
+  padding-left: 0.9rem;
+}
+[data-skin="spf"] .wd-srch input {
+  font-family: var(--font-teko), var(--font-display);
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+[data-skin="spf"] .wd-srch:focus-within {
+  border-color: var(--spf-gold);
+  box-shadow: 0 0 0 3px rgba(242, 201, 76, 0.25);
+}
+[data-skin="spf"] .wd-srch input::placeholder {
+  color: #9fb0dd;
+}
+[data-skin="spf"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffe9a3, var(--spf-gold) 55%, #a87b12);
+  font-size: 1.15rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px var(--spf-white), 0 0 14px rgba(242, 201, 76, 0.45);
+}
+[data-skin="spf"] .wd-sug-box {
+  border: 1px solid rgba(127, 168, 255, 0.4);
+  border-radius: 12px;
+  background: var(--spf-lanes), #0b1640;
+}
+[data-skin="spf"] .wd-opt[aria-selected="true"] {
+  background: rgba(0, 35, 149, 0.55);
+}
+[data-skin="spf"] .wd-modal {
+  border: 1px solid rgba(127, 168, 255, 0.4);
+  border-radius: 14px;
+  background:
+    var(--spf-tricolore) top / 100% 5px no-repeat,
+    radial-gradient(300px 180px at 90% 0%, rgba(242, 201, 76, 0.18), transparent 70%),
+    linear-gradient(180deg, #13246b, #081033);
+}
+[data-skin="spf"] .wd-modal-icon {
+  border: 2px solid var(--spf-gold);
+  border-radius: 50%;
+  background: var(--spf-navy);
+  color: var(--spf-gold);
+}
+/* Révélation : portrait sur le podium, médaille d'or */
+[data-skin="spf"] .wd-reveal {
+  border: 4px solid var(--spf-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--spf-white), 0 0 0 8px var(--spf-blue), 0 0 30px rgba(242, 201, 76, 0.5);
+}
+[data-skin="spf"] .wd-name-tag {
+  border-radius: 6px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+[data-skin="spf"] .wd-btn {
+  border: 1px solid rgba(245, 247, 251, 0.6);
+  border-radius: 999px;
+  background: var(--spf-blue);
+  color: var(--spf-white);
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 3px 0 var(--spf-red);
+}
+[data-skin="spf"] .wd-btn:hover {
+  background: #1a3bc0;
+}
+[data-skin="spf"] .wd-btn-primary {
+  background: var(--spf-gold);
+  color: var(--spf-navy);
+  box-shadow: 0 3px 0 #a87b12;
+}
+[data-skin="spf"] .wd-btn-primary:hover {
+  background: #ffd866;
+}
+[data-skin="spf"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--spf-white);
+  box-shadow: none;
+}
