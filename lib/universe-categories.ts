@@ -5,12 +5,13 @@
  * Les packs d'Icônes sans univers lié (ex. Voitures) sont affichés dans la section « Divers » de l'accueil.
  * Un univers non classé tombe dans « Autres ».
  */
-export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "melanges" | "autres";
+export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "personnalites" | "melanges" | "autres";
 
 export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
   { id: "anime", label: "Anime / Manga" },
   { id: "jeux-video", label: "Jeux vidéo" },
   { id: "films-series", label: "Films & séries" },
+  { id: "personnalites", label: "Personnalités" },
   { id: "melanges", label: "Mélanges" },
   { id: "autres", label: "Autres" },
 ];

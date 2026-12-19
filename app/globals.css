@@ -11302,3 +11302,184 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ---------- Humoristes français : comedy club, mur de briques, rideau de velours rouge, poursuite
+   et enseigne à ampoules. Lettres Bebas Neue façon affiche de spectacle, accent jaune ampoule. ---------- */
+[data-skin="hfr"] {
+  --acc: #ffcc3d;
+  --acc-ink: #1a0a06;
+  --acc-soft: rgba(255, 204, 61, 0.14);
+  --acc-link: #ff8a5c;
+  --hfr-bulb: #ffd65a;
+  --hfr-velvet: #8e1022;
+  --hfr-velvet-dark: #4a0710;
+  --hfr-brick: #2a1410;
+  --hfr-ink: #140806;
+  /* mur de briques : joints horizontaux + joints verticaux décalés */
+  --hfr-bricks:
+    repeating-linear-gradient(180deg, transparent 0 22px, rgba(0, 0, 0, 0.55) 22px 24px),
+    repeating-linear-gradient(90deg, transparent 0 46px, rgba(0, 0, 0, 0.45) 46px 48px);
+  /* plis du rideau */
+  --hfr-folds: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.32) 0 6px, rgba(255, 255, 255, 0.05) 12px, rgba(0, 0, 0, 0.32) 22px);
+  /* rangée d'ampoules d'enseigne */
+  --hfr-bulbs: radial-gradient(circle at 50% 50%, #fff6c8 0 2px, var(--hfr-bulb) 2.6px, rgba(255, 214, 90, 0.35) 4px, transparent 5px);
+}
+[data-skin="hfr"] .wd-skin-bg {
+  background:
+    radial-gradient(420px 520px at 50% -8%, rgba(255, 236, 170, 0.22), transparent 70%),
+    linear-gradient(90deg, var(--hfr-velvet-dark) 0, var(--hfr-velvet) 4%, transparent 11%, transparent 89%, var(--hfr-velvet) 96%, var(--hfr-velvet-dark) 100%),
+    var(--hfr-bricks),
+    radial-gradient(900px 500px at 50% 110%, rgba(142, 16, 34, 0.35), transparent 70%),
+    linear-gradient(180deg, #3a1c14, var(--hfr-brick) 45%, #120806);
+}
+[data-skin="hfr"] .wd-title,
+[data-skin="hfr"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="hfr"] .wd-title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  color: #fff4cf;
+  text-shadow: 0 0 6px rgba(255, 214, 90, 0.9), 0 0 22px rgba(255, 180, 40, 0.55), 3px 3px 0 var(--hfr-velvet);
+}
+[data-skin="hfr"] .wd-modal-title {
+  color: var(--hfr-bulb);
+  text-shadow: 2px 2px 0 var(--hfr-velvet-dark);
+}
+/* Panneaux : enseigne de comedy club, cadre d'ampoules en haut et en bas */
+[data-skin="hfr"] .wd-panel {
+  border: 2px solid #5a2a12;
+  border-radius: 10px;
+  background:
+    var(--hfr-bulbs) top 2px left 0 / 18px 12px repeat-x,
+    var(--hfr-bulbs) bottom 2px left 0 / 18px 12px repeat-x,
+    linear-gradient(180deg, rgba(36, 16, 11, 0.96), rgba(18, 8, 6, 0.97));
+  padding-top: max(1rem, 18px);
+  padding-bottom: max(1rem, 18px);
+  box-shadow: inset 0 0 0 4px rgba(20, 8, 6, 0.9), inset 0 0 0 5px rgba(255, 204, 61, 0.35), 0 16px 36px -16px rgba(0, 0, 0, 0.9);
+}
+/* Cases : ticket de spectacle (encoches sur les côtés) */
+[data-skin="hfr"] .wd-cell {
+  border-radius: 4px;
+  -webkit-mask: radial-gradient(circle 5px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 5px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+  mask: radial-gradient(circle 5px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 5px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+}
+[data-skin="hfr"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 0.98rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hfr-bulb);
+}
+/* Avatars : photo sous la poursuite, cadre rouge velours */
+[data-skin="hfr"] .wd-av {
+  border: 2px solid var(--hfr-velvet);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(255, 214, 90, 0.55), 0 0 14px rgba(255, 214, 90, 0.35);
+}
+[data-skin="hfr"] .wd-hint,
+[data-skin="hfr"] .wd-hint-reveal {
+  border-radius: 8px;
+  border-color: rgba(255, 204, 61, 0.35);
+  background-image: linear-gradient(180deg, rgba(142, 16, 34, 0.25), rgba(20, 8, 6, 0.2));
+}
+[data-skin="hfr"] .wd-hint[data-state="available"],
+[data-skin="hfr"] .wd-hint[data-state="open"] {
+  border-color: var(--hfr-bulb);
+  box-shadow: 0 0 14px rgba(255, 214, 90, 0.35);
+}
+/* Recherche : pied de micro sur la scène */
+[data-skin="hfr"] .wd-srch {
+  border: 2px solid #5a2a12;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #24110b, #140806);
+}
+[data-skin="hfr"] .wd-srch:focus-within {
+  border-color: var(--hfr-bulb);
+  box-shadow: 0 0 0 3px rgba(255, 214, 90, 0.18), 0 0 24px rgba(255, 214, 90, 0.25);
+}
+[data-skin="hfr"] .wd-srch input {
+  font-family: var(--font-display);
+}
+[data-skin="hfr"] .wd-srch input::placeholder {
+  color: #b99a7e;
+}
+[data-skin="hfr"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #c0182e, var(--hfr-velvet-dark) 75%);
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 90, 0.6), 0 0 12px rgba(255, 214, 90, 0.3);
+}
+[data-skin="hfr"] .wd-sug-box {
+  border: 2px solid #5a2a12;
+  border-radius: 10px;
+  background: var(--hfr-bricks), #1a0b07;
+}
+[data-skin="hfr"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 204, 61, 0.16);
+}
+/* Modales : rideau rouge ouvert sur la scène */
+[data-skin="hfr"] .wd-modal {
+  border: 2px solid #5a2a12;
+  border-radius: 12px;
+  background:
+    var(--hfr-bulbs) top 3px left 0 / 18px 12px repeat-x,
+    linear-gradient(90deg, var(--hfr-velvet) 0, rgba(142, 16, 34, 0.6) 5%, transparent 12%, transparent 88%, rgba(142, 16, 34, 0.6) 95%, var(--hfr-velvet) 100%),
+    radial-gradient(320px 220px at 50% 0%, rgba(255, 236, 170, 0.16), transparent 70%),
+    linear-gradient(180deg, #24110b, #120806);
+}
+[data-skin="hfr"] .wd-modal-icon {
+  border: 1px solid var(--hfr-bulb);
+  border-radius: 50%;
+  background: var(--hfr-velvet-dark);
+  color: var(--hfr-bulb);
+}
+[data-skin="hfr"] .wd-reveal {
+  border: 3px solid var(--hfr-bulb);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px var(--hfr-velvet), 0 0 40px rgba(255, 214, 90, 0.45);
+}
+[data-skin="hfr"] .wd-name-tag {
+  border-radius: 4px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.08em;
+}
+[data-skin="hfr"] .wd-btn {
+  border: 2px solid var(--hfr-bulb);
+  border-radius: 999px;
+  background: var(--hfr-velvet);
+  color: #fff4cf;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(255, 214, 90, 0.25);
+}
+[data-skin="hfr"] .wd-btn:hover {
+  background: #b0152b;
+  box-shadow: 0 0 18px rgba(255, 214, 90, 0.45);
+}
+[data-skin="hfr"] .wd-btn-primary {
+  background: var(--hfr-bulb);
+  color: var(--hfr-ink);
+}
+[data-skin="hfr"] .wd-btn-primary:hover {
+  background: #ffe17e;
+}
+[data-skin="hfr"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}
