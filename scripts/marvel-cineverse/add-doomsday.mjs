@@ -4,8 +4,9 @@
  * des persos vus à l'écran, et ajoute les persos qui n'existaient pas encore.
  * Idempotent. Puis : `npm run marvel-cineverse:split`.
  *
- * Sources : distribution Wikipédia EN / IMDb + listes de caméos publiées après la sortie
- * (theholofiles.com, gamerant.com, thepinknews.com, 17–18/12/2026).
+ * Source : page « Avengers: Doomsday » du wiki MCU (Cast, Uncredited, No Actor), 19/12/2026.
+ * Mobius n'y est pas : c'est la sorcière Haazareth Amethyst déguisée. Pas d'ajout du Tony Stark
+ * de Terre-1438 ni de Valeria von Doom : aucune image sur le wiki (règle : pas de photo, pas de perso).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -51,10 +52,11 @@ const CAST = [
   "erik_lehnsherr-adult-fox_x_men-10005",
   "charles_xavier-adult-fox_x_men-10005",
   "love-mcu-616",
-  "mobius-mcu-616",
   "kamala_khan-mcu-616",
   "franklin_richards-mcu-828",
   "humanoid_experimental_robot_b_type_integrated_electronics-mcu-828",
+  "gary-mcu-616",
+  "annie_reynolds-mcu-616",
 ];
 
 /** Caméos révélés à la sortie (ouverture, coffre de Fatalis, scènes post-générique). */
@@ -70,7 +72,7 @@ const CAMEOS = [
   "wong-mcu-616",
   "carol_danvers-mcu-616",
   "monica_rambeau-mcu-616",
-  "thaddeus_ross-mcu-616",
+  "otto_octavius-raimi_verse-96283", // voix
 ];
 
 /** Persos absents des données. */
@@ -94,6 +96,32 @@ const NEW = [
     alignment: "gentil",
     actor: "Channing Tatum",
   },
+  ...[
+    ["james_rogers-mcu-828", "James Rogers", ["James"], "Humain", "Homme", "Indépendant(e)", "Décédé", ["Aucune"], "Moyen", "gentil", "Wesley Holloway"],
+    ["malachi_von_doom-mcu-828", "Malachi von Doom", ["Malachi"], "Humain", "Homme", "Latverie", "Décédé", ["Aucune"], "Difficile", "neutre", "Jax James"],
+    ["haazareth_emerald-mcu-828", "Haazareth Emerald", ["Emerald"], "Inconnu", "Femme", "Haazareth", "En Vie", ["Magiques", "Métamorphose"], "Difficile", "méchant", "Josie Pocock"],
+    ["haazareth_amethyst-mcu-828", "Haazareth Amethyst", ["Amethyst"], "Inconnu", "Femme", "Haazareth", "Décédé", ["Magiques", "Métamorphose"], "Difficile", "méchant", "Katya Hazel Boirand"],
+    ["haazareth_heliodor-mcu-828", "Haazareth Heliodor", ["Heliodor"], "Inconnu", "Femme", "Haazareth", "Décédé", ["Magiques", "Métamorphose"], "Difficile", "méchant", "Kendal Olivia Barrett"],
+    ["derbie-mcu-828", "D.E.R.B.I.E.", ["D.E.R.B.I.E.", "DERBIE"], "Artificiel", "Homme", "4 Fantastiques", "Décédé", ["Technologiques"], "Moyen", "gentil", "Matthew Wood"],
+  ].map(([id, name, aliases, species, gender, affiliation, status, abilities, difficulty, alignment, actor]) => ({
+    id,
+    name,
+    status,
+    aliases: [...aliases, name].filter((a, i, l) => l.indexOf(a) === i),
+    species,
+    gender,
+    affiliation,
+    firstAppearance: FILM,
+    hint1: "2026",
+    hint3: FILM,
+    abilities,
+    earth: 828,
+    universe: "MCU",
+    difficulty,
+    hint4: name.includes(".") ? name[0] + "." : name.split(" ").map((w) => w[0].toUpperCase() + ".").join(""),
+    alignment,
+    actor,
+  })),
 ];
 
 /** Difficulté revue : Fatalis est le méchant principal du film. */
