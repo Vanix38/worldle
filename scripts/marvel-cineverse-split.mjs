@@ -59,6 +59,7 @@ const WORK_FRANCHISE = {
   Deadpool: "Fox X-Men",
   "Deadpool 2": "Fox X-Men",
   "Deadpool & Wolverine": "MCU",
+  "Avengers : Doomsday": "MCU", // aucun perso n'y fait sa 1ʳᵉ apparition
   Venom: "SSU",
 };
 
