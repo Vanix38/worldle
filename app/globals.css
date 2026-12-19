@@ -11302,3 +11302,186 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ============================================================
+   Skin « hg » — Hunger Games : charbon du District 12, or du geai
+   moqueur, braises de « la fille du feu », capitales romaines de Panem.
+   ============================================================ */
+[data-skin="hg"] {
+  --acc: #e0a63a;
+  --acc-ink: #160d04;
+  --acc-soft: rgba(224, 166, 58, 0.16);
+  --acc-link: #f2c766;
+  --hg-gold: #d9a441;
+  --hg-gold-hi: #f6dc94;
+  --hg-gold-dim: rgba(217, 164, 65, 0.45);
+  --hg-ember: #ff6a1a;
+  --hg-coal: #14110f;
+  --hg-ash: #2a2420;
+  /* Fines braises qui montent du bas des panneaux. */
+  --hg-embers:
+    radial-gradient(2px 2px at 12% 96%, rgba(255, 140, 40, 0.9), transparent 60%),
+    radial-gradient(1.5px 1.5px at 31% 88%, rgba(255, 190, 80, 0.75), transparent 60%),
+    radial-gradient(2px 2px at 58% 93%, rgba(255, 120, 30, 0.85), transparent 60%),
+    radial-gradient(1.5px 1.5px at 77% 85%, rgba(255, 200, 90, 0.7), transparent 60%),
+    radial-gradient(2px 2px at 91% 97%, rgba(255, 110, 25, 0.85), transparent 60%);
+}
+[data-skin="hg"] .wd-skin-bg {
+  background:
+    radial-gradient(900px 380px at 50% 112%, rgba(255, 106, 26, 0.28), transparent 70%),
+    radial-gradient(700px 300px at 50% -10%, rgba(217, 164, 65, 0.14), transparent 70%),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.015) 0 1px, transparent 1px 64px),
+    linear-gradient(180deg, #0f0d0c, #17120f 55%, #0b0807);
+}
+[data-skin="hg"] .wd-title,
+[data-skin="hg"] .wd-modal-title {
+  font-family: var(--font-forum), "Times New Roman", serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--hg-gold);
+}
+[data-skin="hg"] .wd-title {
+  font-size: clamp(2.1rem, 5.2vw, 3.4rem);
+  background: linear-gradient(180deg, #fff1c4 6%, #e7b85a 42%, #a8681c 70%, #f0c66a 96%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 14px rgba(255, 106, 26, 0.45));
+}
+/* Panneaux : plaque de charbon, double filet doré et anneau du geai moqueur en filigrane. */
+[data-skin="hg"] .wd-panel {
+  position: relative;
+  border-radius: 4px;
+  border: 1px solid var(--hg-gold-dim);
+  background:
+    var(--hg-embers),
+    radial-gradient(circle at 50% 50%, transparent 0 58%, rgba(217, 164, 65, 0.06) 58.5% 60%, transparent 60.5%),
+    linear-gradient(180deg, rgba(30, 25, 22, 0.96), rgba(14, 11, 10, 0.98));
+  box-shadow: inset 0 0 0 4px rgba(0, 0, 0, 0.55), inset 0 0 0 5px rgba(217, 164, 65, 0.28), 0 18px 40px -18px rgba(0, 0, 0, 0.95);
+}
+[data-skin="hg"] .wd-cell {
+  border-radius: 2px;
+  border-width: 1.5px;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.5), inset 0 -12px 16px -12px rgba(0, 0, 0, 0.65);
+  font-size: 0.9rem;
+  text-shadow: 0 1px 1px #000;
+}
+[data-skin="hg"] .wd-ok {
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.45), inset 0 0 0 3px rgba(246, 220, 148, 0.55), inset 0 0 14px rgba(246, 220, 148, 0.18);
+}
+[data-skin="hg"] .wd-th {
+  font-family: var(--font-forum), "Times New Roman", serif;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: var(--hg-gold);
+  text-shadow: 0 1px 0 #000;
+}
+/* Avatars : médaillon cerclé d'or, comme la broche. */
+[data-skin="hg"] .wd-av {
+  border: 2px solid var(--hg-gold);
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 35%, #3a2c1d, #0d0a08 75%);
+  box-shadow: 0 0 0 1px #000, 0 0 0 3px rgba(217, 164, 65, 0.25);
+}
+/* Indices : carte de cendre ; prête = elle s'embrase. */
+[data-skin="hg"] .wd-hint,
+[data-skin="hg"] .wd-hint-reveal {
+  border-radius: 3px;
+  border-color: rgba(217, 164, 65, 0.35);
+  background: linear-gradient(180deg, #221c18, #120e0c);
+  font-family: var(--font-forum), "Times New Roman", serif;
+}
+[data-skin="hg"] .wd-hint[data-state="available"],
+[data-skin="hg"] .wd-hint[data-state="open"] {
+  border-color: var(--hg-ember);
+  background: var(--hg-embers), linear-gradient(180deg, #2b1a10, #140b07);
+  box-shadow: inset 0 -18px 24px -14px rgba(255, 106, 26, 0.55), 0 0 12px rgba(255, 106, 26, 0.45);
+  color: #ffe9c9;
+}
+[data-skin="hg"] .wd-srch {
+  border: 1px solid var(--hg-gold-dim);
+  border-radius: 3px;
+  background: linear-gradient(180deg, #1d1814, #0f0c0a);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.6), inset 0 0 0 4px rgba(217, 164, 65, 0.22);
+}
+[data-skin="hg"] .wd-srch:focus-within {
+  border-color: var(--hg-gold);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.6), inset 0 0 0 4px rgba(246, 220, 148, 0.5), 0 0 16px rgba(255, 106, 26, 0.35);
+}
+[data-skin="hg"] .wd-srch input {
+  font-family: var(--font-forum), "Times New Roman", serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+}
+[data-skin="hg"] .wd-srch input::placeholder {
+  color: #8d7f6e;
+}
+[data-skin="hg"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  filter: sepia(1) saturate(2.2) hue-rotate(-12deg) drop-shadow(0 0 6px rgba(255, 140, 40, 0.7));
+}
+[data-skin="hg"] .wd-sug-box {
+  border: 1px solid var(--hg-gold-dim);
+  border-radius: 3px;
+  background: rgba(16, 12, 10, 0.97);
+}
+[data-skin="hg"] .wd-opt[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--hg-ember);
+  background: rgba(255, 106, 26, 0.12);
+}
+[data-skin="hg"] .wd-modal {
+  border: 1px solid var(--hg-gold-dim);
+  border-radius: 4px;
+  background:
+    var(--hg-embers),
+    radial-gradient(520px 220px at 50% 110%, rgba(255, 106, 26, 0.22), transparent 70%),
+    linear-gradient(180deg, #1d1814, #0c0908);
+  box-shadow: inset 0 0 0 4px rgba(0, 0, 0, 0.55), inset 0 0 0 5px rgba(217, 164, 65, 0.3);
+}
+[data-skin="hg"] .wd-modal-icon {
+  border: 2px solid var(--hg-gold);
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 35%, #3a2412, #0d0806);
+  color: var(--hg-gold-hi);
+  box-shadow: 0 0 0 1px #000, 0 0 16px rgba(255, 106, 26, 0.55);
+}
+/* Révélation : la robe qui prend feu. */
+[data-skin="hg"] .wd-reveal {
+  border: 2px solid var(--hg-ember);
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #000, inset 0 -30px 40px -20px rgba(255, 106, 26, 0.6), 0 0 22px rgba(255, 106, 26, 0.45);
+}
+[data-skin="hg"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-forum), "Times New Roman", serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--hg-gold-hi);
+}
+/* Boutons : plaque dorée gravée du Capitole. */
+[data-skin="hg"] .wd-btn {
+  border: 1px solid #5a3a10;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #f3d488 0%, #d6a043 45%, #a8701f 55%, #c8913a 100%);
+  color: #1a0f03;
+  font-family: var(--font-forum), "Times New Roman", serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: inset 0 1px 0 rgba(255, 248, 220, 0.7), 0 0 0 1px #000;
+}
+[data-skin="hg"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ffe3a0 0%, #e7b354 45%, #b97f28 55%, #daa247 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 220, 0.8), 0 0 0 1px #000, 0 0 14px rgba(255, 106, 26, 0.45);
+}
+[data-skin="hg"] .wd-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--hg-gold);
+  box-shadow: none;
+}

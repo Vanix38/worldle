@@ -45,6 +45,7 @@ import {
   Kaisei_Decol,
   Cabin_Sketch,
   Metamorphous,
+  Forum,
 } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -118,11 +119,12 @@ const baloo = Baloo_2({ subsets: ["latin"], weight: ["600", "800"], variable: "-
 const kanit = Kanit({ subsets: ["latin"], weight: ["800", "900"], style: ["italic"], variable: "--font-kanit", display: "swap" });
 
 const metamorphous = Metamorphous({ subsets: ["latin"], weight: "400", variable: "--font-metamorphous", display: "swap" });
+const forum = Forum({ subsets: ["latin"], weight: "400", variable: "--font-forum", display: "swap" });
 
 const zenAntique = Zen_Antique({ subsets: ["latin"], weight: "400", variable: "--font-zen-antique", display: "swap" });
 
 const fontVars = [
-  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka, baloo, zenAntique, cabinSketch, exo, yuji, kaisei, uncial, almendra, playfair, righteous, mochiy, russo, shojumaru, metamorphous,
+  inter, chakra, pirata, orbitron, bangers, mono, bungee, bebas, teko, elite, luckiest, cinzel, shippori, cormorant, rubikDirt, anton, marker, dela, lilita, fell, fellEn, marcellus, marcellusSc, baskerville, kanit, oxanium, zenMaru, fraktur, stencil, pressStart, fredoka, baloo, zenAntique, cabinSketch, exo, yuji, kaisei, uncial, almendra, playfair, righteous, mochiy, russo, shojumaru, metamorphous, forum,
   uNaruto, uMcu, uRivals, uDbd, uInvincible,
 ].map((f) => f.variable).join(" ");
 

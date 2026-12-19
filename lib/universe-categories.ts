@@ -83,6 +83,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "the-boys": "films-series",
   "stranger-things": "films-series",
   "harry-potter": "films-series",
+  "hunger-games": "films-series",
   "the-walking-dead": "films-series",
   "star-wars": "films-series",
 };
