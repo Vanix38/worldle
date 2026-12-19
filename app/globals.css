@@ -394,12 +394,18 @@ body {
 .wd-hint-inner {
   display: grid;
   height: 100%;
-  min-height: 6.5rem;
+  min-height: 4.25rem;
   transform-style: preserve-3d;
   transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
 }
-.wd-hint-inner[data-flipped="true"] {
-  transform: rotateY(180deg);
+/* Mobile : petite carte qui ne se retourne pas (la valeur s'affiche sous la rangee). */
+@media (min-width: 640px) {
+  .wd-hint-inner {
+    min-height: 6.5rem;
+  }
+  .wd-hint-inner[data-flipped="true"] {
+    transform: rotateY(180deg);
+  }
 }
 .wd-hint-face {
   grid-area: 1 / 1;
