@@ -1,0 +1,75 @@
+# Crédits des photos — YouTubeurs français
+
+Photos issues de Wikimedia Commons (recadrées et réduites). Les youtubeurs sans photo libre utilisent l'avatar de leur chaîne YouTube.
+
+- akim-omiri : « Akim Omiri.jpg » — Thesealyman — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Akim_Omiri.jpg
+- amixem : « Portrait de Amixem - ZEVENT 2026 par Mickaël Schauli.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Portrait_de_Amixem_-_ZEVENT_2026_par_Mickaël_Schauli.jpg
+- andy : « Andy Raconte Montpellier.jpg » — MirandaKeurr — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Andy_Raconte_Montpellier.jpg
+- antoine-daniel : « Antoine Daniel.jpg » — Maxime Noodle Grandjean (MNG 84) — Public domain — https://commons.wikimedia.org/wiki/File:Antoine_Daniel.jpg
+- aypierre : « 2019-06 ZrT Trackmania Cup 35.jpg » — Antoine Lamielle — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019-06_ZrT_Trackmania_Cup_35.jpg
+- benzaie : « Benzaie - Animasia 2014 - P1940753.jpg » — Yves Tennevin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Benzaie_-_Animasia_2014_-_P1940753.jpg
+- bob-lennon : « 2018-06 Bob Lennon 11 (cropped).jpg » — Antoine Lamielle — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2018-06_Bob_Lennon_11_(cropped).jpg
+- carlito : « Arrivée de McFly et Carlito - ZEVENT 2026 par Mickaël Schauli (cropped).jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Arrivée_de_McFly_et_Carlito_-_ZEVENT_2026_par_Mickaël_Schauli_(cropped).jpg
+- charlie-danger : « Charlie Danger, 2022 (cropped).jpg » — Elliot Le Corre — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Charlie_Danger,_2022_(cropped).jpg
+- chef-michel-dumas : « Chef Michel Dumas.jpg » — Dany Legay — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chef_Michel_Dumas.jpg
+- cyprien : « Cyprien en 2022.jpg » — ZACK — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Cyprien_en_2022.jpg
+- cyrus-north : « Wikimania 2026 in Paris by Dyolf77 ZVE00870 (cropped).jpg » — Habib M'henni — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wikimania_2026_in_Paris_by_Dyolf77_ZVE00870_(cropped).jpg
+- davidlafargepokemon : « David Lafarge-IMG 0241.JPG » — Rama — CC BY-SA 2.0 fr — https://commons.wikimedia.org/wiki/File:David_Lafarge-IMG_0241.JPG
+- djilsi : « Djilsi 1.png » — Zack Nani — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Djilsi_1.png
+- doc-seven : « Doc Seven 2017.jpg » — World Poker Tour — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Doc_Seven_2017.jpg
+- doigby : « Doigby, lors du ZEVENT 2025.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Doigby,_lors_du_ZEVENT_2025.jpg
+- dr-nozman : « Dr Nozman Geekopolis 2015.jpg » — Café des Sciences — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Dr_Nozman_Geekopolis_2015.jpg
+- e-penser : « 2018-06 Bruce Benamran 10.jpg » — Antoine Lamielle — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2018-06_Bruce_Benamran_10.jpg
+- enjoyphoenix : « Marie Lopez (EnjoyPhoenix), lors du ZEVENT 2025.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Marie_Lopez_(EnjoyPhoenix),_lors_du_ZEVENT_2025.jpg
+- fabien-olicard : « Fabien Olicard en 2023.png » — VL. — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Fabien_Olicard_en_2023.png
+- fastgoodcuisine : « FastGoodCuisine en 2025.png » — Zack Nani — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:FastGoodCuisine_en_2025.png
+- feldup : « Feldup en 2022.png » — Zack Nani — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Feldup_en_2022.png
+- frigiel : « Frigiel-IMG 0142.JPG » — Rama — CC BY-SA 2.0 fr — https://commons.wikimedia.org/wiki/File:Frigiel-IMG_0142.JPG
+- gaspard-g : « Gaspard "G" Guermonprez 2020.jpg » — Victoria972 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gaspard_"G"_Guermonprez_2020.jpg
+- gotaga : « Gotaga 2026.jpg » — Zack Nani — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Gotaga_2026.jpg
+- greg-guillotin : « Greg Guillotin in 2020.png » — VL. — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Greg_Guillotin_in_2020.png
+- hugodecrypte : « Hugo Travers 2022.png » — Julien Potié — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hugo_Travers_2022.png
+- hugoposay : « Hugoposé en 2023.png » — Anthony Priolo — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Hugoposé_en_2023.png
+- inoxtag : « Inoxtag en 2023.png » — Anthony Priolo — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Inoxtag_en_2023.png
+- jamy : « Jamy gourmaud LSlaP 101013.jpg » — G.Garitan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Jamy_gourmaud_LSlaP_101013.jpg
+- joueur-du-grenier : « 2018-06 Frédéric Molas 04.jpg » — Antoine Lamielle — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2018-06_Frédéric_Molas_04.jpg
+- joyca : « Jordan Rondelli (Joyca) lors du ZEVENT 2025.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Jordan_Rondelli_(Joyca)_lors_du_ZEVENT_2025.jpg
+- juju-fitcats : « Photo Jujufitcats.jpg » — AdamTush — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Photo_Jujufitcats.jpg
+- julien-chieze : « Julien Chièze en 2022.png » — Zack Nani — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Julien_Chièze_en_2022.png
+- kemar : « Kemar in 2017 (cropped).png » — Fondation Nicolas Hulot pour la Nature et l'Homme — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Kemar_in_2017_(cropped).png
+- kyan-khojandi : « Kyan Khojandi Cannes 2012.jpg » — Georges Biard — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Kyan_Khojandi_Cannes_2012.jpg
+- le-fossoyeur-de-films : « Francois Theurel-IMG 0391.JPG » — Rama — CC BY-SA 2.0 fr — https://commons.wikimedia.org/wiki/File:Francois_Theurel-IMG_0391.JPG
+- lebouseuh : « LeBouseuh 2020.jpg » — CodFamilya_ — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LeBouseuh_2020.jpg
+- lena-situations : « Opening ceremony of the Deauville American Film Festival 2026 — Lena Mahfouf (cropped).jpg » — Elyot Boudart — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Opening_ceremony_of_the_Deauville_American_Film_Festival_2026_—_Lena_Mahfouf_(cropped).jpg
+- linguisticae : « Romain Filstroff (crop & level).jpg » — Romain Filstroff — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Romain_Filstroff_(crop_&_level).jpg
+- linksthesun : « 2018-06 Alexis Breut - LinksTheSun 09.jpg » — Antoine Lamielle — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2018-06_Alexis_Breut_-_LinksTheSun_09.jpg
+- lola-dubini : « Lola Dubini en 2022.png » — VL. — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Lola_Dubini_en_2022.png
+- mastu : « Mastu lors du ZEVENT 2025.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mastu_lors_du_ZEVENT_2025.jpg
+- mathieu-sommet : « Mathieu Sommet - Geek faeries 2015.jpg » — JoyTek — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Mathieu_Sommet_-_Geek_faeries_2015.jpg
+- max-bird : « Max Bird Cabourg 2016.jpg » — Georges Biard — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Max_Bird_Cabourg_2016.jpg
+- maxime-biaggi : « Maxime Biaggi en 2025.jpg » — Claire Laverne — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Maxime_Biaggi_en_2025.jpg
+- mcfly : « Portrait de McFly - ZEVENT 2026 par Mickaël Schauli.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Portrait_de_McFly_-_ZEVENT_2026_par_Mickaël_Schauli.jpg
+- michou : « Michou 2023.jpg » — ZACK — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Michou_2023.jpg
+- micmaths : « Mickael Launay Livre sur la Place 30003.jpg » — G.Garitan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mickael_Launay_Livre_sur_la_Place_30003.jpg
+- micode : « Micode en 2026 dans Zack en Roue Libre.png » — Zack Nani — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Micode_en_2026_dans_Zack_en_Roue_Libre.png
+- missjirachi : « MissJirachi-IMG 0252.JPG » — Rama — CC BY-SA 2.0 fr — https://commons.wikimedia.org/wiki/File:MissJirachi-IMG_0252.JPG
+- mister-v : « Mister V.jpg » — Zack — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Mister_V.jpg
+- natoo : « Natoo avantpremiere grandrex.jpg » — VincentZafra / Illusion Story — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Natoo_avantpremiere_grandrex.jpg
+- norman : « Norman Thavaud Cannes 2015.jpg » — Georges Biard — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Norman_Thavaud_Cannes_2015.jpg
+- nota-bene : « Rencontre Abonnés 2016 Montbazon - 001.jpg » — X-Javier — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rencontre_Abonnés_2016_Montbazon_-_001.jpg
+- pierre-croce : « Pierre Croce FirstTeam 2019 (cropped).jpg » — First Team — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Pierre_Croce_FirstTeam_2019_(cropped).jpg
+- poisson-fecond : « Poisson Fécond en 2023.png » — Brice Chris Conte-Ydier — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Poisson_Fécond_en_2023.png
+- raska : « Raska Zack en Roue Libre 2022.png » — Zack Nani — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Raska_Zack_en_Roue_Libre_2022.png
+- remi-gaillard : « Rémi Gaillard - O Tour de la Bulle - 2011 - P1250410 - 2011-09-17.jpg » — Yves Tennevin — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Rémi_Gaillard_-_O_Tour_de_la_Bulle_-_2011_-_P1250410_-_2011-09-17.jpg
+- sananas : « Sananas en 2015.png » — Sananas — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Sananas_en_2015.png
+- science-etonnante : « David Louapre 2018.jpg » — David Louapre, Fondation La main à la pâte — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:David_Louapre_2018.jpg
+- scoot2street : « Scoot2Street en mai 2022.png » — Anthony Priolo — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Scoot2Street_en_mai_2022.png
+- seb-du-grenier : « 2018-06 Sébastien Rassiat 06.jpg » — Antoine Lamielle — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2018-06_Sébastien_Rassiat_06.jpg
+- seb-la-frite : « Sébastien Frit - SEB.jpg » — Zack — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Sébastien_Frit_-_SEB.jpg
+- squeezie : « Squeezie Zack en Roue Libre 2025 (cropped).png » — Zack Nani — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Squeezie_Zack_en_Roue_Libre_2025_(cropped).png
+- sylvain-levy : « Sylvain Levy, vainqueur du Culture Clash, lors du ZEVENT 2025.jpg » — Mickaël Schauli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Sylvain_Levy,_vainqueur_du_Culture_Clash,_lors_du_ZEVENT_2025.jpg
+- thekairi78 : « TheKairi78 prenant des selfies, Paris Games Week, 2019.png » — GXTrust — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:TheKairi78_prenant_des_selfies,_Paris_Games_Week,_2019.png
+- theodort : « Theodort rappeur et vidéaste.png » — ZACK — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Theodort_rappeur_et_vidéaste.png
+- tibo-inshape : « Tibo InShape en 2026 07.png » — Zack Nani — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Tibo_InShape_en_2026_07.png
+- vinsky : « Vinsky en 2023.png » — Vinsky — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Vinsky_en_2023.png
+- zack-nani : « Zack Nani - Zack en Roue Libre (S06E16).jpg » — Zack Nani — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Zack_Nani_-_Zack_en_Roue_Libre_(S06E16).jpg

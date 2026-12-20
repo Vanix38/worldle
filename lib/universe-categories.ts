@@ -1,16 +1,17 @@
 /**
  * Types d'univers affichés en sections sur la page d'accueil.
  * Pour classer un nouvel univers : l'ajouter dans UNIVERSE_CATEGORY_BY_ID,
- * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "melanges"` dans son JSON (prioritaire).
+ * ou mettre `"category": "anime" | "jeux-video" | "films-series" | "personnalites" | "melanges"` dans son JSON (prioritaire).
  * Les packs d'Icônes sans univers lié (ex. Voitures) sont affichés dans la section « Divers » de l'accueil.
  * Un univers non classé tombe dans « Autres ».
  */
-export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "melanges" | "autres";
+export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "personnalites" | "melanges" | "autres";
 
 export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
   { id: "anime", label: "Anime / Manga" },
   { id: "jeux-video", label: "Jeux vidéo" },
   { id: "films-series", label: "Films & séries" },
+  { id: "personnalites", label: "Personnalités" },
   { id: "melanges", label: "Mélanges" },
   { id: "autres", label: "Autres" },
 ];
@@ -83,8 +84,10 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "the-boys": "films-series",
   "stranger-things": "films-series",
   "harry-potter": "films-series",
+  "hunger-games": "films-series",
   "the-walking-dead": "films-series",
   "star-wars": "films-series",
+  "youtubeurs-francais": "personnalites",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {
