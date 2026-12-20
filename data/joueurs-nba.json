@@ -1,0 +1,4462 @@
+{
+  "id": "joueurs-nba",
+  "name": "Joueurs NBA",
+  "category": "personnalites",
+  "hintInterval": 5,
+  "gridFields": [
+    "team",
+    "position",
+    "birthCountry",
+    "career",
+    "rings"
+  ],
+  "fieldMapping": {
+    "team": {
+      "header": "Équipe",
+      "fonction": "Classique",
+      "description": "Franchise emblématique du joueur (celle où il a le plus marqué l'histoire), sous son nom de l'époque (Seattle SuperSonics, New Jersey Nets…)."
+    },
+    "position": {
+      "header": "Poste",
+      "fonction": "Classique",
+      "columnWidth": "medium",
+      "description": "Poste principal : Meneur, Arrière, Ailier, Ailier fort ou Pivot."
+    },
+    "birthCountry": {
+      "header": "Pays de naissance",
+      "fonction": "Classique",
+      "description": "Pays de naissance d'après Wikidata (attention : Tony Parker est né en Belgique, Kyrie Irving en Australie…)."
+    },
+    "height": {
+      "header": "Taille",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Taille en cm d'après Wikidata ; la flèche indique s'il est plus grand ou plus petit."
+    },
+    "birthYear": {
+      "header": "Né en",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance ; la flèche indique si le joueur est né avant ou après."
+    },
+    "rings": {
+      "header": "Bagues",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de titres NBA remportés comme joueur (titre 2026 des Knicks compris)."
+    },
+    "mvp": {
+      "header": "MVP",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de titres de MVP de la saison régulière (jusqu'à 2026)."
+    },
+    "career": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "medium",
+      "description": "En NBA (sous contrat NBA en 2026-2027), Hors NBA (pas retraité mais sans équipe NBA : Europe, agent libre…), Retraité ou Décédé."
+    },
+    "jersey": {
+      "header": "Numéro",
+      "fonction": "Indice",
+      "description": "Indice 1 : numéro de maillot emblématique.",
+      "hint": {
+        "prompt": "Numéro de maillot",
+        "icon": "FaTshirt",
+        "order": 1
+      }
+    },
+    "fact": {
+      "header": "Fait marquant",
+      "fonction": "Indice",
+      "description": "Indice 2 : un exploit ou un fait marquant de sa carrière.",
+      "hint": {
+        "prompt": "Fait marquant",
+        "icon": "FaTrophy",
+        "order": 2
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Surnoms",
+      "fonction": "Recherche",
+      "description": "Surnoms et orthographes alternatives (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "team": 1.0,
+    "position": 1.0,
+    "birthCountry": 1.0,
+    "height": 1.0,
+    "birthYear": 1.0,
+    "rings": 1.0,
+    "mvp": 1.0,
+    "career": 1.0,
+    "jersey": 1.0,
+    "fact": 1.0,
+    "difficulty": 1.0,
+    "aliases": 1.0
+  },
+  "characters": [
+    {
+      "id": "aaron-gordon",
+      "name": "Aaron Gordon",
+      "aliases": [
+        "AG",
+        "Gordon"
+      ],
+      "team": "Denver Nuggets",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°50",
+      "fact": "Dunk par-dessus la mascotte au concours 2016",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "al-horford",
+      "name": "Al Horford",
+      "aliases": [
+        "Big Al",
+        "Horford"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Pivot",
+      "birthCountry": "République dominicaine",
+      "height": 208,
+      "birthYear": 1986,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°42",
+      "fact": "Champion 2024 avec Boston à 38 ans",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alex-caruso",
+      "name": "Alex Caruso",
+      "aliases": [
+        "Bald Mamba",
+        "Caruso",
+        "Carushow"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1994,
+      "rings": 2,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°9",
+      "fact": "Chouchou du public, titres 2020 (Lakers) et 2025 (Thunder)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "alexandre-sarr",
+      "name": "Alexandre Sarr",
+      "aliases": [
+        "Alex Sarr",
+        "Sarr"
+      ],
+      "team": "Washington Wizards",
+      "position": "Pivot",
+      "birthCountry": "France",
+      "height": 213,
+      "birthYear": 2005,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°20",
+      "fact": "Deuxième choix de la draft 2024",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "allen-iverson",
+      "name": "Allen Iverson",
+      "aliases": [
+        "AI",
+        "The Answer",
+        "Iverson"
+      ],
+      "team": "Philadelphia 76ers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 183,
+      "birthYear": 1975,
+      "rings": 0,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°3",
+      "fact": "Le « step over » au-dessus de Tyronn Lue en finale 2001",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "alonzo-mourning",
+      "name": "Alonzo Mourning",
+      "aliases": [
+        "Zo",
+        "Mourning"
+      ],
+      "team": "Miami Heat",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1970,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Revenu jouer après une greffe de rein et champion en 2006",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alperen-sengun",
+      "name": "Alperen Şengün",
+      "aliases": [
+        "Sengun",
+        "Baby Jokic"
+      ],
+      "team": "Houston Rockets",
+      "position": "Pivot",
+      "birthCountry": "Turquie",
+      "height": 211,
+      "birthYear": 2002,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°28",
+      "fact": "Pivot créateur surnommé « Baby Jokić »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "amar-e-stoudemire",
+      "name": "Amar'e Stoudemire",
+      "aliases": [
+        "STAT",
+        "Amare"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1982,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "Duo de pick-and-roll avec Steve Nash à Phoenix",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "andre-drummond",
+      "name": "Andre Drummond",
+      "aliases": [
+        "Dre",
+        "Drummond"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 210,
+      "birthYear": 1993,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Quatre fois meilleur rebondeur de la ligue",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "andre-iguodala",
+      "name": "Andre Iguodala",
+      "aliases": [
+        "Iggy",
+        "Iguodala"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1984,
+      "rings": 4,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°9",
+      "fact": "MVP des finales 2015 en sortie de banc",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "andrei-kirilenko",
+      "name": "Andrei Kirilenko",
+      "aliases": [
+        "AK-47",
+        "Kirilenko"
+      ],
+      "team": "Utah Jazz",
+      "position": "Ailier",
+      "birthCountry": "Russie",
+      "height": 209,
+      "birthYear": 1981,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°47",
+      "fact": "Polyvalence défensive rare, élu MVP de l'Euroligue 2012",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "andrew-wiggins",
+      "name": "Andrew Wiggins",
+      "aliases": [
+        "Maple Jordan",
+        "Wiggins"
+      ],
+      "team": "Minnesota Timberwolves",
+      "position": "Ailier",
+      "birthCountry": "Canada",
+      "height": 203,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°22",
+      "fact": "Premier choix de la draft 2014, titre 2022 avec Golden State",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "anthony-bennett",
+      "name": "Anthony Bennett",
+      "aliases": [
+        "Bennett"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Ailier fort",
+      "birthCountry": "Canada",
+      "height": 203,
+      "birthYear": 1993,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°15",
+      "fact": "Premier choix de la draft 2013, souvent cité comme le pire de l'histoire",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "anthony-davis",
+      "name": "Anthony Davis",
+      "aliases": [
+        "AD",
+        "The Brow"
+      ],
+      "team": "New Orleans Pelicans",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1993,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°23",
+      "fact": "Champion 2020 avec les Lakers dans la bulle d'Orlando",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "anthony-edwards",
+      "name": "Anthony Edwards",
+      "aliases": [
+        "Ant",
+        "Ant-Man",
+        "Ant Edwards"
+      ],
+      "team": "Minnesota Timberwolves",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 197,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°5",
+      "fact": "Premier choix de la draft 2020",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "arvydas-sabonis",
+      "name": "Arvydas Sabonis",
+      "aliases": [
+        "Sabas",
+        "Sabonis"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Pivot",
+      "birthCountry": "Lituanie",
+      "height": 220,
+      "birthYear": 1964,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°11",
+      "fact": "Légende européenne arrivée en NBA à 31 ans",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bam-adebayo",
+      "name": "Bam Adebayo",
+      "aliases": [
+        "Bam",
+        "Edrice Adebayo"
+      ],
+      "team": "Miami Heat",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1997,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°13",
+      "fact": "83 points en un match en 2026, deuxième meilleur total de l'histoire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "baron-davis",
+      "name": "Baron Davis",
+      "aliases": [
+        "B-Diddy",
+        "Boom Dizzle"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1979,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°5",
+      "fact": "« We Believe » : Golden State élimine les Mavericks premiers en 2007",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ben-simmons",
+      "name": "Ben Simmons",
+      "aliases": [
+        "Simmons"
+      ],
+      "team": "Philadelphia 76ers",
+      "position": "Meneur",
+      "birthCountry": "Australie",
+      "height": 208,
+      "birthYear": 1996,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°25",
+      "fact": "Premier choix de la draft 2016, rookie de l'année 2018",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ben-wallace",
+      "name": "Ben Wallace",
+      "aliases": [
+        "Big Ben",
+        "Wallace"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1974,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°3",
+      "fact": "Quatre fois défenseur de l'année sans avoir été drafté",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bennedict-mathurin",
+      "name": "Bennedict Mathurin",
+      "aliases": [
+        "Benn",
+        "Mathurin"
+      ],
+      "team": "Indiana Pacers",
+      "position": "Ailier",
+      "birthCountry": "Canada",
+      "height": 196,
+      "birthYear": 2002,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°00",
+      "fact": "Sixième choix de la draft 2022, finale 2025 avec Indiana",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bilal-coulibaly",
+      "name": "Bilal Coulibaly",
+      "aliases": [
+        "Bilal",
+        "Coulibaly"
+      ],
+      "team": "Washington Wizards",
+      "position": "Ailier",
+      "birthCountry": "France",
+      "height": 203,
+      "birthYear": 2004,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Septième choix de la draft 2023, coéquipier de Wembanyama chez les Mets 92",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bill-laimbeer",
+      "name": "Bill Laimbeer",
+      "aliases": [
+        "Laimbeer"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1957,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°40",
+      "fact": "Pivot rugueux des « Bad Boys » de Detroit",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bill-russell",
+      "name": "Bill Russell",
+      "aliases": [
+        "Russell",
+        "Mr. Eleven"
+      ],
+      "team": "Boston Celtics",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1934,
+      "rings": 11,
+      "mvp": 5,
+      "career": "Décédé",
+      "jersey": "n°6",
+      "fact": "Recordman de titres NBA avec 11 bagues",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "bill-walton",
+      "name": "Bill Walton",
+      "aliases": [
+        "Big Red",
+        "Walton"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1952,
+      "rings": 2,
+      "mvp": 1,
+      "career": "Décédé",
+      "jersey": "n°32",
+      "fact": "Titre 1977 avec Portland, devenu commentateur excentrique",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "blake-griffin",
+      "name": "Blake Griffin",
+      "aliases": [
+        "Blake",
+        "Lob City"
+      ],
+      "team": "Los Angeles Clippers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1989,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°32",
+      "fact": "A sauté au-dessus d'une voiture au concours de dunks 2011",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bob-cousy",
+      "name": "Bob Cousy",
+      "aliases": [
+        "The Houdini of the Hardwood",
+        "Cooz"
+      ],
+      "team": "Boston Celtics",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1928,
+      "rings": 6,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°14",
+      "fact": "Meneur magicien des premières années de la dynastie des Celtics",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bob-pettit",
+      "name": "Bob Pettit",
+      "aliases": [
+        "Pettit"
+      ],
+      "team": "St. Louis Hawks",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1932,
+      "rings": 1,
+      "mvp": 2,
+      "career": "Décédé",
+      "jersey": "n°9",
+      "fact": "Premier MVP de l'histoire de la NBA (1956)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "boris-diaw",
+      "name": "Boris Diaw",
+      "aliases": [
+        "Bobo",
+        "Diaw"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Ailier fort",
+      "birthCountry": "France",
+      "height": 203,
+      "birthYear": 1982,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Champion 2014 avec les Spurs, connu pour ses talents de passeur",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bradley-beal",
+      "name": "Bradley Beal",
+      "aliases": [
+        "Big Panda",
+        "Beal"
+      ],
+      "team": "Washington Wizards",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 190,
+      "birthYear": 1993,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°3",
+      "fact": "Deux saisons à plus de 30 points de moyenne à Washington",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "brandon-ingram",
+      "name": "Brandon Ingram",
+      "aliases": [
+        "BI",
+        "Slim Reaper"
+      ],
+      "team": "New Orleans Pelicans",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1997,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°14",
+      "fact": "Deuxième choix de la draft 2016, joueur le plus amélioré 2020",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "brook-lopez",
+      "name": "Brook Lopez",
+      "aliases": [
+        "Splash Mountain",
+        "Brook"
+      ],
+      "team": "Milwaukee Bucks",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 213,
+      "birthYear": 1988,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°11",
+      "fact": "Pivot devenu tireur à 3 points, titre 2021 avec Milwaukee",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "cj-mccollum",
+      "name": "CJ McCollum",
+      "aliases": [
+        "CJ",
+        "McCollum"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1991,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°3",
+      "fact": "Duo d'arrières avec Damian Lillard à Portland",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "cade-cunningham",
+      "name": "Cade Cunningham",
+      "aliases": [
+        "Cade"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°2",
+      "fact": "Premier choix de la draft 2021",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "carmelo-anthony",
+      "name": "Carmelo Anthony",
+      "aliases": [
+        "Melo",
+        "Carmelo"
+      ],
+      "team": "New York Knicks",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1984,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°7",
+      "fact": "Trois médailles d'or olympiques, 62 points au Madison Square Garden",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "charles-barkley",
+      "name": "Charles Barkley",
+      "aliases": [
+        "Sir Charles",
+        "Chuck",
+        "The Round Mound of Rebound"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 195,
+      "birthYear": 1963,
+      "rings": 0,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°34",
+      "fact": "MVP 1993, aujourd'hui consultant star de la télévision",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chauncey-billups",
+      "name": "Chauncey Billups",
+      "aliases": [
+        "Mr. Big Shot",
+        "Billups"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 190,
+      "birthYear": 1976,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "MVP des finales 2004 avec Detroit",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chet-holmgren",
+      "name": "Chet Holmgren",
+      "aliases": [
+        "Chet"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 216,
+      "birthYear": 2002,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°7",
+      "fact": "Pivot de 2,16 m au physique filiforme, titre 2025",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chris-bosh",
+      "name": "Chris Bosh",
+      "aliases": [
+        "CB4",
+        "Bosh"
+      ],
+      "team": "Miami Heat",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1984,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "Membre du « Big Three » de Miami avec LeBron et Wade",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chris-paul",
+      "name": "Chris Paul",
+      "aliases": [
+        "CP3",
+        "Point God"
+      ],
+      "team": "Los Angeles Clippers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 183,
+      "birthYear": 1985,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°3",
+      "fact": "Surnommé le « Point God », retraite annoncée pendant le All-Star Weekend 2026",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chris-webber",
+      "name": "Chris Webber",
+      "aliases": [
+        "C-Webb",
+        "Webber"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1973,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°4",
+      "fact": "Premier choix de la draft 1993, star des Kings des années 2000",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "clyde-drexler",
+      "name": "Clyde Drexler",
+      "aliases": [
+        "Clyde the Glide",
+        "Drexler"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1962,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°22",
+      "fact": "Champion 1995 avec Houston aux côtés d'Olajuwon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "cooper-flagg",
+      "name": "Cooper Flagg",
+      "aliases": [
+        "Cooper",
+        "Flagg"
+      ],
+      "team": "Dallas Mavericks",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 2006,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°32",
+      "fact": "Premier choix de la draft 2025",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "d-angelo-russell",
+      "name": "D'Angelo Russell",
+      "aliases": [
+        "DLo",
+        "D'Lo"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1996,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "Deuxième choix de la draft 2015, célébration « ice in my veins »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "damian-lillard",
+      "name": "Damian Lillard",
+      "aliases": [
+        "Dame",
+        "Dame Time",
+        "Lillard"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Tir au buzzer de 11 mètres pour éliminer le Thunder en 2019",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "danny-green",
+      "name": "Danny Green",
+      "aliases": [
+        "Icy Hot",
+        "Green"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1987,
+      "rings": 3,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°14",
+      "fact": "Titres avec trois franchises (Spurs, Raptors, Lakers)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "darius-garland",
+      "name": "Darius Garland",
+      "aliases": [
+        "Garland"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 2000,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°10",
+      "fact": "Meneur All-Star des Cavaliers",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "darko-milicic",
+      "name": "Darko Miličić",
+      "aliases": [
+        "Darko",
+        "Milicic"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Pivot",
+      "birthCountry": "Serbie",
+      "height": 213,
+      "birthYear": 1985,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°31",
+      "fact": "Deuxième choix de la draft 2003 devant Carmelo, Bosh et Wade",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dave-cowens",
+      "name": "Dave Cowens",
+      "aliases": [
+        "Cowens"
+      ],
+      "team": "Boston Celtics",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1948,
+      "rings": 2,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°18",
+      "fact": "MVP 1973 malgré une taille modeste pour un pivot",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "david-robinson",
+      "name": "David Robinson",
+      "aliases": [
+        "The Admiral",
+        "Robinson"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 216,
+      "birthYear": 1965,
+      "rings": 2,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°50",
+      "fact": "71 points le dernier jour de la saison 1994 pour être meilleur marqueur",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "de-aaron-fox",
+      "name": "De'Aaron Fox",
+      "aliases": [
+        "Swipa",
+        "Fox"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1997,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°5",
+      "fact": "Un des joueurs les plus rapides de la ligue, « Clutch player » 2023",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "demar-derozan",
+      "name": "DeMar DeRozan",
+      "aliases": [
+        "Deebo",
+        "DeRozan"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1989,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°10",
+      "fact": "Meilleur marqueur de l'histoire des Raptors",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "demarcus-cousins",
+      "name": "DeMarcus Cousins",
+      "aliases": [
+        "Boogie",
+        "Cousins"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°15",
+      "fact": "Pivot au caractère volcanique des Kings",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dennis-rodman",
+      "name": "Dennis Rodman",
+      "aliases": [
+        "The Worm",
+        "Rodman"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 202,
+      "birthYear": 1961,
+      "rings": 5,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°91",
+      "fact": "Sept titres de meilleur rebondeur consécutifs, cheveux colorés",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "dennis-schroder",
+      "name": "Dennis Schröder",
+      "aliases": [
+        "Schröder",
+        "Schroder"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Meneur",
+      "birthCountry": "Allemagne",
+      "height": 186,
+      "birthYear": 1993,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°17",
+      "fact": "MVP de la Coupe du monde 2023 avec l'Allemagne",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "derek-fisher",
+      "name": "Derek Fisher",
+      "aliases": [
+        "Fish",
+        "Fisher"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1974,
+      "rings": 5,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°2",
+      "fact": "Tir en 0,4 seconde contre les Spurs en 2004",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "derrick-rose",
+      "name": "Derrick Rose",
+      "aliases": [
+        "D-Rose",
+        "Pooh"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1988,
+      "rings": 0,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "Plus jeune MVP de l'histoire (22 ans, 2011)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "derrick-white",
+      "name": "Derrick White",
+      "aliases": [
+        "White"
+      ],
+      "team": "Boston Celtics",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1994,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°9",
+      "fact": "Contre décisif sur la ligne de fond en playoffs 2023",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "desmond-bane",
+      "name": "Desmond Bane",
+      "aliases": [
+        "Bane"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1998,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°22",
+      "fact": "Arrière shooteur choisi en 30e position",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "devin-booker",
+      "name": "Devin Booker",
+      "aliases": [
+        "Book",
+        "D-Book"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1996,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "70 points dans un match à 20 ans",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dirk-nowitzki",
+      "name": "Dirk Nowitzki",
+      "aliases": [
+        "Dirk",
+        "The Big German",
+        "Nowitzki"
+      ],
+      "team": "Dallas Mavericks",
+      "position": "Ailier fort",
+      "birthCountry": "Allemagne",
+      "height": 213,
+      "birthYear": 1978,
+      "rings": 1,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°41",
+      "fact": "21 saisons dans la même franchise et son célèbre « fadeaway » sur une jambe",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "domantas-sabonis",
+      "name": "Domantas Sabonis",
+      "aliases": [
+        "Domas",
+        "Sabonis"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1996,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°10",
+      "fact": "Fils de la légende lituanienne Arvydas Sabonis",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dominique-wilkins",
+      "name": "Dominique Wilkins",
+      "aliases": [
+        "The Human Highlight Film",
+        "Nique"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Ailier",
+      "birthCountry": "France",
+      "height": 201,
+      "birthYear": 1960,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°21",
+      "fact": "Duel de dunks mythique avec Michael Jordan en 1988",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "donovan-mitchell",
+      "name": "Donovan Mitchell",
+      "aliases": [
+        "Spida",
+        "Spida Mitchell"
+      ],
+      "team": "Utah Jazz",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1996,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°45",
+      "fact": "71 points en un match avec Cleveland en 2023",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "draymond-green",
+      "name": "Draymond Green",
+      "aliases": [
+        "Dray",
+        "Draymond"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1990,
+      "rings": 4,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°23",
+      "fact": "Défenseur de l'année 2017, pilier de la dynastie des Warriors",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "drazen-petrovic",
+      "name": "Dražen Petrović",
+      "aliases": [
+        "Petro",
+        "Mozart",
+        "Petrovic"
+      ],
+      "team": "New Jersey Nets",
+      "position": "Arrière",
+      "birthCountry": "Croatie",
+      "height": 196,
+      "birthYear": 1964,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°3",
+      "fact": "Star européenne disparue dans un accident de voiture en 1993",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dwight-howard",
+      "name": "Dwight Howard",
+      "aliases": [
+        "Superman",
+        "D12"
+      ],
+      "team": "Orlando Magic",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1985,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°12",
+      "fact": "Trois fois défenseur de l'année consécutivement",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "dwyane-wade",
+      "name": "Dwyane Wade",
+      "aliases": [
+        "D-Wade",
+        "Flash",
+        "Wade"
+      ],
+      "team": "Miami Heat",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1982,
+      "rings": 3,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°3",
+      "fact": "MVP des finales 2006 à 24 ans",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "elgin-baylor",
+      "name": "Elgin Baylor",
+      "aliases": [
+        "Mr. Inside",
+        "Baylor"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1934,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°22",
+      "fact": "61 points dans un match de finales en 1962",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elvin-hayes",
+      "name": "Elvin Hayes",
+      "aliases": [
+        "The Big E",
+        "Hayes"
+      ],
+      "team": "Washington Bullets",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1945,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°11",
+      "fact": "Titre 1978 avec Washington",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "evan-fournier",
+      "name": "Evan Fournier",
+      "aliases": [
+        "Never Google",
+        "Fournier"
+      ],
+      "team": "Orlando Magic",
+      "position": "Arrière",
+      "birthCountry": "France",
+      "height": 198,
+      "birthYear": 1992,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°10",
+      "fact": "Recordman de paniers à trois points des Knicks sur une saison (2022)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "evan-mobley",
+      "name": "Evan Mobley",
+      "aliases": [
+        "Mobley"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 213,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°4",
+      "fact": "Défenseur de l'année 2025",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "frank-ntilikina",
+      "name": "Frank Ntilikina",
+      "aliases": [
+        "Frankie Smokes",
+        "Ntilikina"
+      ],
+      "team": "New York Knicks",
+      "position": "Meneur",
+      "birthCountry": "Belgique",
+      "height": 193,
+      "birthYear": 1998,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°11",
+      "fact": "Huitième choix de la draft 2017 par les Knicks",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "franz-wagner",
+      "name": "Franz Wagner",
+      "aliases": [
+        "Franz"
+      ],
+      "team": "Orlando Magic",
+      "position": "Ailier",
+      "birthCountry": "Allemagne",
+      "height": 208,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°22",
+      "fact": "Champion du monde 2023 avec l'Allemagne, frère de Moritz",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "fred-vanvleet",
+      "name": "Fred VanVleet",
+      "aliases": [
+        "Steady Freddy",
+        "VanVleet"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 183,
+      "birthYear": 1994,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°23",
+      "fact": "Non drafté devenu champion 2019 avec Toronto",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gary-payton",
+      "name": "Gary Payton",
+      "aliases": [
+        "The Glove",
+        "GP"
+      ],
+      "team": "Seattle SuperSonics",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1968,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°20",
+      "fact": "Défenseur de l'année 1996, une rareté pour un meneur",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "george-gervin",
+      "name": "George Gervin",
+      "aliases": [
+        "The Iceman",
+        "Ice"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1952,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°44",
+      "fact": "Quatre titres de meilleur marqueur, célèbre « finger roll »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "george-mikan",
+      "name": "George Mikan",
+      "aliases": [
+        "Mr. Basketball",
+        "Mikan"
+      ],
+      "team": "Minneapolis Lakers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1924,
+      "rings": 5,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°99",
+      "fact": "Premier grand pivot dominant, cinq titres avec Minneapolis",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "gheorghe-muresan",
+      "name": "Gheorghe Mureșan",
+      "aliases": [
+        "Gheorghe",
+        "Muresan"
+      ],
+      "team": "Washington Bullets",
+      "position": "Pivot",
+      "birthCountry": "Roumanie",
+      "height": 231,
+      "birthYear": 1971,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°77",
+      "fact": "Plus grand joueur de l'histoire de la NBA (2,31 m)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "giannis-antetokounmpo",
+      "name": "Giannis Antetokounmpo",
+      "aliases": [
+        "Greek Freak",
+        "Giannis"
+      ],
+      "team": "Milwaukee Bucks",
+      "position": "Ailier fort",
+      "birthCountry": "Grèce",
+      "height": 211,
+      "birthYear": 1994,
+      "rings": 1,
+      "mvp": 2,
+      "career": "En NBA",
+      "jersey": "n°34",
+      "fact": "50 points dans le match du titre en 2021",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gilbert-arenas",
+      "name": "Gilbert Arenas",
+      "aliases": [
+        "Agent Zero",
+        "Hibachi"
+      ],
+      "team": "Washington Wizards",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1982,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°0",
+      "fact": "Choisi au second tour, devenu trois fois All-Star",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gordon-hayward",
+      "name": "Gordon Hayward",
+      "aliases": [
+        "Hayward"
+      ],
+      "team": "Utah Jazz",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 199,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°20",
+      "fact": "Grave blessure à la cheville à son premier match avec Boston (2017)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "grant-hill",
+      "name": "Grant Hill",
+      "aliases": [
+        "Grant"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1972,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Premier rookie à finir en tête des votes du All-Star Game",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "greg-oden",
+      "name": "Greg Oden",
+      "aliases": [
+        "Oden"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 213,
+      "birthYear": 1988,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°52",
+      "fact": "Premier choix de la draft 2007 devant Kevin Durant, carrière minée par les blessures",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "hakeem-olajuwon",
+      "name": "Hakeem Olajuwon",
+      "aliases": [
+        "The Dream",
+        "Hakeem",
+        "Akeem"
+      ],
+      "team": "Houston Rockets",
+      "position": "Pivot",
+      "birthCountry": "Nigeria",
+      "height": 213,
+      "birthYear": 1963,
+      "rings": 2,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°34",
+      "fact": "Inventeur du « Dream Shake », deux titres (1994, 1995)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "hassan-whiteside",
+      "name": "Hassan Whiteside",
+      "aliases": [
+        "Whiteside"
+      ],
+      "team": "Miami Heat",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 213,
+      "birthYear": 1989,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°21",
+      "fact": "Revenu de Chine et du Liban pour devenir meilleur contreur de la NBA",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ian-mahinmi",
+      "name": "Ian Mahinmi",
+      "aliases": [
+        "Mahinmi"
+      ],
+      "team": "Indiana Pacers",
+      "position": "Pivot",
+      "birthCountry": "France",
+      "height": 211,
+      "birthYear": 1986,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°28",
+      "fact": "Champion 2011 avec Dallas",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "isaiah-thomas",
+      "name": "Isaiah Thomas",
+      "aliases": [
+        "IT",
+        "The King in the Fourth"
+      ],
+      "team": "Boston Celtics",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 175,
+      "birthYear": 1989,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°4",
+      "fact": "Dernier choix de la draft 2011 (60e), 28,9 points de moyenne en 2017",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "isiah-thomas",
+      "name": "Isiah Thomas",
+      "aliases": [
+        "Zeke",
+        "Isiah"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1961,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°11",
+      "fact": "Leader des « Bad Boys » de Detroit (titres 1989 et 1990)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jj-redick",
+      "name": "JJ Redick",
+      "aliases": [
+        "Redick",
+        "J.J. Redick"
+      ],
+      "team": "Orlando Magic",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1984,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°7",
+      "fact": "Tireur devenu entraîneur des Lakers en 2024",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ja-morant",
+      "name": "Ja Morant",
+      "aliases": [
+        "Ja"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 1999,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°12",
+      "fact": "Dunks spectaculaires, rookie de l'année 2020",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jalen-brunson",
+      "name": "Jalen Brunson",
+      "aliases": [
+        "JB",
+        "Brunson"
+      ],
+      "team": "New York Knicks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 1996,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°11",
+      "fact": "Leader du titre 2026 des Knicks, le premier depuis 1973",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jalen-green",
+      "name": "Jalen Green",
+      "aliases": [
+        "Green"
+      ],
+      "team": "Houston Rockets",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 2002,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°4",
+      "fact": "Deuxième choix de la draft 2021",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jalen-williams",
+      "name": "Jalen Williams",
+      "aliases": [
+        "J-Dub",
+        "JDub"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 2001,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°8",
+      "fact": "Deuxième option du Thunder champion 2025",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jamal-crawford",
+      "name": "Jamal Crawford",
+      "aliases": [
+        "J-Crossover",
+        "Crawford"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1980,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°11",
+      "fact": "Trois fois sixième homme de l'année, maître du « shake and bake »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jamal-murray",
+      "name": "Jamal Murray",
+      "aliases": [
+        "Blue Arrow",
+        "Murray"
+      ],
+      "team": "Denver Nuggets",
+      "position": "Meneur",
+      "birthCountry": "Canada",
+      "height": 193,
+      "birthYear": 1997,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°27",
+      "fact": "Duo « Jokić-Murray » du titre 2023 de Denver",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "james-harden",
+      "name": "James Harden",
+      "aliases": [
+        "The Beard",
+        "Harden"
+      ],
+      "team": "Houston Rockets",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1989,
+      "rings": 0,
+      "mvp": 1,
+      "career": "En NBA",
+      "jersey": "n°13",
+      "fact": "Moyenne de 36,1 points par match en 2018-2019",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "james-worthy",
+      "name": "James Worthy",
+      "aliases": [
+        "Big Game James",
+        "Worthy"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1961,
+      "rings": 3,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°42",
+      "fact": "MVP des finales 1988 avec le « Showtime »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jaren-jackson-jr",
+      "name": "Jaren Jackson Jr.",
+      "aliases": [
+        "Triple J",
+        "JJJ"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1999,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°13",
+      "fact": "Défenseur de l'année 2023",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jarrett-allen",
+      "name": "Jarrett Allen",
+      "aliases": [
+        "Fro",
+        "JA"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1998,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°31",
+      "fact": "Pivot à la coupe afro des Cavaliers",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jason-kidd",
+      "name": "Jason Kidd",
+      "aliases": [
+        "J-Kidd",
+        "Kidd"
+      ],
+      "team": "New Jersey Nets",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1973,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°5",
+      "fact": "Deuxième total de passes et d'interceptions de l'histoire",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jason-terry",
+      "name": "Jason Terry",
+      "aliases": [
+        "The Jet",
+        "JET"
+      ],
+      "team": "Dallas Mavericks",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 1977,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°31",
+      "fact": "S'était tatoué le trophée avant le titre 2011",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jason-williams",
+      "name": "Jason Williams",
+      "aliases": [
+        "White Chocolate",
+        "J-Will"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1975,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°55",
+      "fact": "Passes en douce et passe du coude au Rookie Challenge",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jaylen-brown",
+      "name": "Jaylen Brown",
+      "aliases": [
+        "JB",
+        "Jaylen"
+      ],
+      "team": "Boston Celtics",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1996,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°7",
+      "fact": "MVP des finales 2024",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jayson-tatum",
+      "name": "Jayson Tatum",
+      "aliases": [
+        "JT",
+        "Tatum"
+      ],
+      "team": "Boston Celtics",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1998,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Titre 2024 avec les Celtics, 18e bannière de la franchise",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jeremy-lin",
+      "name": "Jeremy Lin",
+      "aliases": [
+        "Linsanity",
+        "Lin"
+      ],
+      "team": "New York Knicks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1988,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°17",
+      "fact": "« Linsanity » : explosion soudaine avec les Knicks en février 2012",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jerry-west",
+      "name": "Jerry West",
+      "aliases": [
+        "The Logo",
+        "Mr. Clutch"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 1938,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°44",
+      "fact": "Sa silhouette a inspiré le logo de la NBA",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jimmy-butler",
+      "name": "Jimmy Butler",
+      "aliases": [
+        "Jimmy Buckets",
+        "Butler"
+      ],
+      "team": "Miami Heat",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1989,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°22",
+      "fact": "Choisi en 30e position, deux finales NBA avec Miami",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "joakim-noah",
+      "name": "Joakim Noah",
+      "aliases": [
+        "Jooks",
+        "Noah"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1985,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°13",
+      "fact": "Défenseur de l'année 2014, fils de Yannick Noah",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "joel-embiid",
+      "name": "Joel Embiid",
+      "aliases": [
+        "The Process",
+        "Embiid",
+        "JoJo"
+      ],
+      "team": "Philadelphia 76ers",
+      "position": "Pivot",
+      "birthCountry": "Cameroun",
+      "height": 213,
+      "birthYear": 1994,
+      "rings": 0,
+      "mvp": 1,
+      "career": "En NBA",
+      "jersey": "n°21",
+      "fact": "« Trust the Process », MVP 2023",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "johan-petro",
+      "name": "Johan Petro",
+      "aliases": [
+        "Petro"
+      ],
+      "team": "Seattle SuperSonics",
+      "position": "Pivot",
+      "birthCountry": "France",
+      "height": 213,
+      "birthYear": 1986,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°27",
+      "fact": "Pivot drafté au premier tour en 2005 par Seattle",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "john-havlicek",
+      "name": "John Havlicek",
+      "aliases": [
+        "Hondo",
+        "Havlicek"
+      ],
+      "team": "Boston Celtics",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1940,
+      "rings": 8,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°17",
+      "fact": "« Havlicek stole the ball ! » en finale de conférence 1965",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "john-stockton",
+      "name": "John Stockton",
+      "aliases": [
+        "Stock",
+        "Stockton"
+      ],
+      "team": "Utah Jazz",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1962,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°12",
+      "fact": "Recordman de passes et d'interceptions en carrière",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "john-wall",
+      "name": "John Wall",
+      "aliases": [
+        "Wall",
+        "Optimus Dime"
+      ],
+      "team": "Washington Wizards",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°2",
+      "fact": "Premier choix de la draft 2010, danse « John Wall »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jordan-poole",
+      "name": "Jordan Poole",
+      "aliases": [
+        "JP",
+        "Poole"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1999,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°3",
+      "fact": "Titre 2022 avec Golden State, frappé par Draymond Green à l'entraînement",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "josh-giddey",
+      "name": "Josh Giddey",
+      "aliases": [
+        "Giddey"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Meneur",
+      "birthCountry": "Australie",
+      "height": 203,
+      "birthYear": 2002,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°3",
+      "fact": "Plus jeune joueur à réussir un triple-double (19 ans)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "josh-hart",
+      "name": "Josh Hart",
+      "aliases": [
+        "Hart"
+      ],
+      "team": "New York Knicks",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°3",
+      "fact": "Ailier rebondeur aux triple-doubles en série, titre 2026",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jrue-holiday",
+      "name": "Jrue Holiday",
+      "aliases": [
+        "Jrue"
+      ],
+      "team": "Milwaukee Bucks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1990,
+      "rings": 2,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°21",
+      "fact": "Deux titres avec deux franchises différentes (2021, 2024)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "julius-erving",
+      "name": "Julius Erving",
+      "aliases": [
+        "Dr. J",
+        "Doctor J",
+        "Erving"
+      ],
+      "team": "Philadelphia 76ers",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1950,
+      "rings": 1,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°6",
+      "fact": "Dunk depuis la ligne des lancers francs au concours de 1976",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "julius-randle",
+      "name": "Julius Randle",
+      "aliases": [
+        "Randle"
+      ],
+      "team": "New York Knicks",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1994,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°30",
+      "fact": "Joueur le plus amélioré 2021",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kareem-abdul-jabbar",
+      "name": "Kareem Abdul-Jabbar",
+      "aliases": [
+        "Kareem",
+        "Lew Alcindor"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 218,
+      "birthYear": 1947,
+      "rings": 6,
+      "mvp": 6,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Recordman de titres de MVP (6) et inventeur du « skyhook »",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "karl-malone",
+      "name": "Karl Malone",
+      "aliases": [
+        "The Mailman",
+        "Malone"
+      ],
+      "team": "Utah Jazz",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1963,
+      "rings": 0,
+      "mvp": 2,
+      "career": "Retraité",
+      "jersey": "n°32",
+      "fact": "Duo pick-and-roll légendaire avec John Stockton",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "karl-anthony-towns",
+      "name": "Karl-Anthony Towns",
+      "aliases": [
+        "KAT",
+        "Towns"
+      ],
+      "team": "Minnesota Timberwolves",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°32",
+      "fact": "Rookie de l'année 2016, titre 2026 avec New York",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kawhi-leonard",
+      "name": "Kawhi Leonard",
+      "aliases": [
+        "The Klaw",
+        "Kawhi"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1991,
+      "rings": 2,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°2",
+      "fact": "Tir au buzzer qui rebondit quatre fois sur le cercle en playoffs 2019",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kemba-walker",
+      "name": "Kemba Walker",
+      "aliases": [
+        "Kemba",
+        "Cardiac Kemba"
+      ],
+      "team": "Charlotte Hornets",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°15",
+      "fact": "Meilleur marqueur de l'histoire des Hornets",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kendrick-perkins",
+      "name": "Kendrick Perkins",
+      "aliases": [
+        "Perk",
+        "Perkins"
+      ],
+      "team": "Boston Celtics",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1984,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°43",
+      "fact": "Pivot rugueux du titre 2008, devenu consultant télé",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kentavious-caldwell-pope",
+      "name": "Kentavious Caldwell-Pope",
+      "aliases": [
+        "KCP"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1993,
+      "rings": 2,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "Titres 2020 (Lakers) et 2023 (Nuggets)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kevin-durant",
+      "name": "Kevin Durant",
+      "aliases": [
+        "KD",
+        "Durantula",
+        "Slim Reaper"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1988,
+      "rings": 2,
+      "mvp": 1,
+      "career": "En NBA",
+      "jersey": "n°35",
+      "fact": "Deux titres de MVP des finales avec Golden State (2017, 2018)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kevin-garnett",
+      "name": "Kevin Garnett",
+      "aliases": [
+        "KG",
+        "The Big Ticket"
+      ],
+      "team": "Minnesota Timberwolves",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1976,
+      "rings": 1,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°21",
+      "fact": "« Anything is possible ! » après le titre 2008 avec Boston",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kevin-love",
+      "name": "Kevin Love",
+      "aliases": [
+        "K-Love",
+        "Love"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1988,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°0",
+      "fact": "Titre 2016 avec LeBron et Kyrie à Cleveland",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kevin-martin",
+      "name": "Kevin Martin",
+      "aliases": [
+        "K-Mart"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1983,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°23",
+      "fact": "Tireur au geste atypique, 20 points de moyenne en 2008-2009",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kevin-mchale",
+      "name": "Kevin McHale",
+      "aliases": [
+        "McHale"
+      ],
+      "team": "Boston Celtics",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1957,
+      "rings": 3,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°32",
+      "fact": "Membre du « Big Three » de Boston avec Bird et Parish",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "khris-middleton",
+      "name": "Khris Middleton",
+      "aliases": [
+        "Khash Money",
+        "Middleton"
+      ],
+      "team": "Milwaukee Bucks",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1991,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°22",
+      "fact": "Lieutenant de Giannis lors du titre 2021",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "killian-hayes",
+      "name": "Killian Hayes",
+      "aliases": [
+        "Hayes"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 195,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°7",
+      "fact": "Septième choix de la draft 2020",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "klay-thompson",
+      "name": "Klay Thompson",
+      "aliases": [
+        "Klay",
+        "Splash Brother"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1990,
+      "rings": 4,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°11",
+      "fact": "37 points en un quart-temps en 2015",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "kobe-bryant",
+      "name": "Kobe Bryant",
+      "aliases": [
+        "Black Mamba",
+        "Kobe"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1978,
+      "rings": 5,
+      "mvp": 1,
+      "career": "Décédé",
+      "jersey": "n°24",
+      "fact": "81 points en un match contre Toronto en 2006",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "kristaps-porzingis",
+      "name": "Kristaps Porziņģis",
+      "aliases": [
+        "The Unicorn",
+        "KP",
+        "Porzingis"
+      ],
+      "team": "New York Knicks",
+      "position": "Pivot",
+      "birthCountry": "Lettonie",
+      "height": 218,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°6",
+      "fact": "Champion 2024 avec Boston",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kyle-korver",
+      "name": "Kyle Korver",
+      "aliases": [
+        "Korver"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1981,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°26",
+      "fact": "Tireur d'élite, 127 matchs consécutifs avec un 3 points réussi",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kyle-kuzma",
+      "name": "Kyle Kuzma",
+      "aliases": [
+        "Kuz",
+        "Kuzma"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 209,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Champion 2020 avec les Lakers, connu pour ses tenues",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kyle-lowry",
+      "name": "Kyle Lowry",
+      "aliases": [
+        "KLow",
+        "Lowry"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 183,
+      "birthYear": 1986,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°7",
+      "fact": "Champion 2019 avec Toronto, retraite après un contrat d'un jour avec les Raptors",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kyrie-irving",
+      "name": "Kyrie Irving",
+      "aliases": [
+        "Uncle Drew",
+        "Kyrie"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Meneur",
+      "birthCountry": "Australie",
+      "height": 188,
+      "birthYear": 1992,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°2",
+      "fact": "Le tir à trois points décisif du match 7 des finales 2016",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "lamarcus-aldridge",
+      "name": "LaMarcus Aldridge",
+      "aliases": [
+        "LMA",
+        "Aldridge"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1985,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°12",
+      "fact": "Meilleur marqueur et rebondeur de l'histoire des Blazers",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lamelo-ball",
+      "name": "LaMelo Ball",
+      "aliases": [
+        "Melo",
+        "LaMelo"
+      ],
+      "team": "Charlotte Hornets",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "Petit frère de Lonzo, rookie de l'année 2021",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "lamar-odom",
+      "name": "Lamar Odom",
+      "aliases": [
+        "Lamar",
+        "LO"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1979,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°7",
+      "fact": "Sixième homme de l'année 2011",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "larry-bird",
+      "name": "Larry Bird",
+      "aliases": [
+        "Larry Legend",
+        "The Hick from French Lick"
+      ],
+      "team": "Boston Celtics",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1956,
+      "rings": 3,
+      "mvp": 3,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Trois titres de MVP consécutifs (1984 à 1986)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "lauri-markkanen",
+      "name": "Lauri Markkanen",
+      "aliases": [
+        "The Finnisher",
+        "Markkanen"
+      ],
+      "team": "Utah Jazz",
+      "position": "Ailier fort",
+      "birthCountry": "Finlande",
+      "height": 213,
+      "birthYear": 1997,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°23",
+      "fact": "Joueur le plus amélioré 2023",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lebron-james",
+      "name": "LeBron James",
+      "aliases": [
+        "King James",
+        "LBJ",
+        "The King",
+        "Bron"
+      ],
+      "team": "Cleveland Cavaliers",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1984,
+      "rings": 4,
+      "mvp": 4,
+      "career": "En NBA",
+      "jersey": "n°23",
+      "fact": "Meilleur marqueur de l'histoire de la NBA, premier à dépasser 40 000 points",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "lonzo-ball",
+      "name": "Lonzo Ball",
+      "aliases": [
+        "Lonzo",
+        "Zo"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1997,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°2",
+      "fact": "Aîné de la fratrie Ball, deuxième choix de la draft 2017",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "lou-williams",
+      "name": "Lou Williams",
+      "aliases": [
+        "Sweet Lou",
+        "Lou Will"
+      ],
+      "team": "Los Angeles Clippers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1986,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°23",
+      "fact": "Trois fois sixième homme de l'année",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "luguentz-dort",
+      "name": "Luguentz Dort",
+      "aliases": [
+        "Lu Dort",
+        "Dort"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Arrière",
+      "birthCountry": "Canada",
+      "height": 189,
+      "birthYear": 1999,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°5",
+      "fact": "Défenseur acharné du Thunder champion 2025",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "luka-doncic",
+      "name": "Luka Dončić",
+      "aliases": [
+        "Luka",
+        "Luka Magic",
+        "Doncic"
+      ],
+      "team": "Dallas Mavericks",
+      "position": "Meneur",
+      "birthCountry": "Slovénie",
+      "height": 201,
+      "birthYear": 1999,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°77",
+      "fact": "Échangé à la surprise générale vers les Lakers en février 2025",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "magic-johnson",
+      "name": "Magic Johnson",
+      "aliases": [
+        "Magic",
+        "Earvin Johnson"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1959,
+      "rings": 5,
+      "mvp": 3,
+      "career": "Retraité",
+      "jersey": "n°32",
+      "fact": "MVP des finales en rookie en jouant pivot lors du match 6 de 1980",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "manu-ginobili",
+      "name": "Manu Ginóbili",
+      "aliases": [
+        "Manu",
+        "Ginobili"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Arrière",
+      "birthCountry": "Argentine",
+      "height": 187,
+      "birthYear": 1977,
+      "rings": 4,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°20",
+      "fact": "A popularisé l'« eurostep » en NBA, champion olympique 2004 avec l'Argentine",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "manute-bol",
+      "name": "Manute Bol",
+      "aliases": [
+        "Manute"
+      ],
+      "team": "Washington Bullets",
+      "position": "Pivot",
+      "birthCountry": "Soudan du Sud",
+      "height": 231,
+      "birthYear": 1962,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°10",
+      "fact": "L'un des plus grands joueurs de l'histoire avec 2,31 m",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "marc-gasol",
+      "name": "Marc Gasol",
+      "aliases": [
+        "Big Spain",
+        "Gasol"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Pivot",
+      "birthCountry": "Espagne",
+      "height": 216,
+      "birthYear": 1985,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Défenseur de l'année 2013 et champion 2019 avec Toronto",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mario-chalmers",
+      "name": "Mario Chalmers",
+      "aliases": [
+        "Rio",
+        "Chalmers"
+      ],
+      "team": "Miami Heat",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1986,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°15",
+      "fact": "Tir décisif pour le titre universitaire 2008 de Kansas",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "metta-world-peace",
+      "name": "Metta World Peace",
+      "aliases": [
+        "Ron Artest",
+        "Metta Sandiford-Artest",
+        "Artest"
+      ],
+      "team": "Indiana Pacers",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1979,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°15",
+      "fact": "Défenseur de l'année 2004, a ensuite changé son nom",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "aliases": [
+        "MJ",
+        "His Airness",
+        "Air Jordan"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1963,
+      "rings": 6,
+      "mvp": 5,
+      "career": "Retraité",
+      "jersey": "n°23",
+      "fact": "Six titres en six finales, tous avec le titre de MVP des finales",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "michael-porter-jr",
+      "name": "Michael Porter Jr.",
+      "aliases": [
+        "MPJ",
+        "Porter"
+      ],
+      "team": "Denver Nuggets",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1998,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "Ailier shooteur du titre 2023 de Denver",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mickael-pietrus",
+      "name": "Mickaël Piétrus",
+      "aliases": [
+        "Air France",
+        "Pietrus"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Ailier",
+      "birthCountry": "France",
+      "height": 198,
+      "birthYear": 1982,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°20",
+      "fact": "Finale NBA 2009 avec Orlando face aux Lakers",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mikal-bridges",
+      "name": "Mikal Bridges",
+      "aliases": [
+        "Bridges"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1996,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°25",
+      "fact": "N'a jamais manqué un match de sa carrière, titre 2026 avec New York",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mike-conley",
+      "name": "Mike Conley",
+      "aliases": [
+        "Conley"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1987,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°11",
+      "fact": "Meneur historique des Grizzlies, sportivité récompensée quatre fois",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mitchell-robinson",
+      "name": "Mitchell Robinson",
+      "aliases": [
+        "Mitch",
+        "Robinson"
+      ],
+      "team": "New York Knicks",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 216,
+      "birthYear": 1998,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°23",
+      "fact": "Pivot rebondeur des Knicks champions 2026",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "moses-malone",
+      "name": "Moses Malone",
+      "aliases": [
+        "Chairman of the Boards",
+        "Moses"
+      ],
+      "team": "Philadelphia 76ers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1955,
+      "rings": 1,
+      "mvp": 3,
+      "career": "Décédé",
+      "jersey": "n°2",
+      "fact": "« Fo', fo', fo' », titre 1983 avec Philadelphie",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "muggsy-bogues",
+      "name": "Muggsy Bogues",
+      "aliases": [
+        "Muggsy"
+      ],
+      "team": "Charlotte Hornets",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 160,
+      "birthYear": 1965,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "Plus petit joueur de l'histoire de la NBA (1,60 m)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nate-robinson",
+      "name": "Nate Robinson",
+      "aliases": [
+        "KryptoNate",
+        "Nate"
+      ],
+      "team": "New York Knicks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 175,
+      "birthYear": 1984,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°2",
+      "fact": "Trois fois vainqueur du concours de dunks avec 1,75 m",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nicolas-batum",
+      "name": "Nicolas Batum",
+      "aliases": [
+        "Batman",
+        "Batum"
+      ],
+      "team": "Portland Trail Blazers",
+      "position": "Ailier",
+      "birthCountry": "France",
+      "height": 203,
+      "birthYear": 1988,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°88",
+      "fact": "Retraite en 2026 après 18 saisons en NBA",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nikola-jokic",
+      "name": "Nikola Jokić",
+      "aliases": [
+        "Joker",
+        "Jokic"
+      ],
+      "team": "Denver Nuggets",
+      "position": "Pivot",
+      "birthCountry": "Serbie",
+      "height": 208,
+      "birthYear": 1995,
+      "rings": 1,
+      "mvp": 3,
+      "career": "En NBA",
+      "jersey": "n°15",
+      "fact": "Titre 2023 avec Denver, MVP des finales en étant choisi en 41e position de la draft",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nikola-vucevic",
+      "name": "Nikola Vučević",
+      "aliases": [
+        "Vooch",
+        "Vucevic"
+      ],
+      "team": "Orlando Magic",
+      "position": "Pivot",
+      "birthCountry": "Suisse",
+      "height": 213,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°9",
+      "fact": "Meilleur rebondeur de l'histoire du Magic",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "og-anunoby",
+      "name": "OG Anunoby",
+      "aliases": [
+        "OG",
+        "Anunoby"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Ailier",
+      "birthCountry": "Royaume-Uni",
+      "height": 203,
+      "birthYear": 1997,
+      "rings": 2,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°8",
+      "fact": "Champion 2019 avec Toronto et 2026 avec New York",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "oscar-robertson",
+      "name": "Oscar Robertson",
+      "aliases": [
+        "The Big O",
+        "Oscar"
+      ],
+      "team": "Cincinnati Royals",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1938,
+      "rings": 1,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°14",
+      "fact": "Moyenne de triple-double sur toute la saison 1961-1962",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "ousmane-dieng",
+      "name": "Ousmane Dieng",
+      "aliases": [
+        "Dieng"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Ailier",
+      "birthCountry": "France",
+      "height": 208,
+      "birthYear": 2003,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°13",
+      "fact": "Onzième choix de la draft 2022, titre 2025 avec le Thunder avant de rejoindre Milwaukee",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "paolo-banchero",
+      "name": "Paolo Banchero",
+      "aliases": [
+        "Paolo",
+        "Banchero"
+      ],
+      "team": "Orlando Magic",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 2002,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°5",
+      "fact": "Premier choix de la draft 2022",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pascal-siakam",
+      "name": "Pascal Siakam",
+      "aliases": [
+        "Spicy P",
+        "Siakam"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Ailier fort",
+      "birthCountry": "Cameroun",
+      "height": 208,
+      "birthYear": 1994,
+      "rings": 1,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°43",
+      "fact": "Joueur le plus amélioré 2019 et champion la même année avec Toronto",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patrick-ewing",
+      "name": "Patrick Ewing",
+      "aliases": [
+        "Ewing",
+        "Hoya Destroya"
+      ],
+      "team": "New York Knicks",
+      "position": "Pivot",
+      "birthCountry": "Jamaïque",
+      "height": 213,
+      "birthYear": 1962,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Meilleur marqueur de l'histoire des Knicks",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pau-gasol",
+      "name": "Pau Gasol",
+      "aliases": [
+        "Pau",
+        "El Español"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Ailier fort",
+      "birthCountry": "Espagne",
+      "height": 215,
+      "birthYear": 1980,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°16",
+      "fact": "Deux titres aux côtés de Kobe (2009, 2010)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "paul-george",
+      "name": "Paul George",
+      "aliases": [
+        "PG13",
+        "Playoff P"
+      ],
+      "team": "Indiana Pacers",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1990,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°13",
+      "fact": "Revenu au plus haut niveau après une fracture ouverte de la jambe en 2014",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "paul-pierce",
+      "name": "Paul Pierce",
+      "aliases": [
+        "The Truth",
+        "Pierce"
+      ],
+      "team": "Boston Celtics",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1977,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°34",
+      "fact": "MVP des finales 2008 après l'épisode du fauteuil roulant",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "peja-stojakovic",
+      "name": "Peja Stojaković",
+      "aliases": [
+        "Peja",
+        "Stojakovic"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Ailier",
+      "birthCountry": "Croatie",
+      "height": 206,
+      "birthYear": 1977,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°16",
+      "fact": "Deux fois vainqueur du concours à 3 points",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "penny-hardaway",
+      "name": "Penny Hardaway",
+      "aliases": [
+        "Penny",
+        "Anfernee Hardaway"
+      ],
+      "team": "Orlando Magic",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1971,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "Duo avec Shaquille O'Neal au Magic dans les années 1990",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pete-maravich",
+      "name": "Pete Maravich",
+      "aliases": [
+        "Pistol Pete",
+        "Maravich"
+      ],
+      "team": "New Orleans Jazz",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1947,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Décédé",
+      "jersey": "n°7",
+      "fact": "Dribbleur virtuose aux chaussettes tombantes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rajon-rondo",
+      "name": "Rajon Rondo",
+      "aliases": [
+        "Rondo",
+        "Playoff Rondo"
+      ],
+      "team": "Boston Celtics",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 185,
+      "birthYear": 1986,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°9",
+      "fact": "Titres avec Boston (2008) et les Lakers (2020)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "rasheed-wallace",
+      "name": "Rasheed Wallace",
+      "aliases": [
+        "Sheed",
+        "Ball Don't Lie"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 211,
+      "birthYear": 1974,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°36",
+      "fact": "Recordman de fautes techniques sur une saison (41)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ray-allen",
+      "name": "Ray Allen",
+      "aliases": [
+        "Jesus Shuttlesworth",
+        "Ray Ray"
+      ],
+      "team": "Boston Celtics",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1975,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°20",
+      "fact": "Le tir dans le coin qui sauve Miami au match 6 des finales 2013",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "reggie-miller",
+      "name": "Reggie Miller",
+      "aliases": [
+        "Reggie",
+        "Knick Killer"
+      ],
+      "team": "Indiana Pacers",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1965,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°31",
+      "fact": "8 points en 8,9 secondes au Madison Square Garden en 1995",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "richard-hamilton",
+      "name": "Richard Hamilton",
+      "aliases": [
+        "Rip",
+        "Rip Hamilton"
+      ],
+      "team": "Detroit Pistons",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1978,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°32",
+      "fact": "Toujours avec un masque de protection, titre 2004",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "robert-horry",
+      "name": "Robert Horry",
+      "aliases": [
+        "Big Shot Bob",
+        "Horry"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1970,
+      "rings": 7,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°5",
+      "fact": "Sept titres avec trois franchises et une série de tirs décisifs",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "robert-parish",
+      "name": "Robert Parish",
+      "aliases": [
+        "The Chief",
+        "Parish"
+      ],
+      "team": "Boston Celtics",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 213,
+      "birthYear": 1953,
+      "rings": 4,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°0",
+      "fact": "Recordman de matchs joués en carrière (1 611)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "robin-lopez",
+      "name": "Robin Lopez",
+      "aliases": [
+        "RoLo"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 213,
+      "birthYear": 1988,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°42",
+      "fact": "Jumeau de Brook, célèbre pour ses querelles avec les mascottes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "rodrigue-beaubois",
+      "name": "Rodrigue Beaubois",
+      "aliases": [
+        "Roddy B",
+        "Beaubois"
+      ],
+      "team": "Dallas Mavericks",
+      "position": "Meneur",
+      "birthCountry": "France",
+      "height": 188,
+      "birthYear": 1988,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°3",
+      "fact": "Champion 2011 avec Dallas",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "ronny-turiaf",
+      "name": "Ronny Turiaf",
+      "aliases": [
+        "Turiaf"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Pivot",
+      "birthCountry": "France",
+      "height": 208,
+      "birthYear": 1983,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°21",
+      "fact": "Opéré du cœur avant ses débuts NBA, titre 2012 avec Miami",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "rudy-gobert",
+      "name": "Rudy Gobert",
+      "aliases": [
+        "Gobzilla",
+        "The Stifle Tower",
+        "La Tour Eiffel"
+      ],
+      "team": "Utah Jazz",
+      "position": "Pivot",
+      "birthCountry": "France",
+      "height": 216,
+      "birthYear": 1992,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°27",
+      "fact": "Quatre fois défenseur de l'année, un record partagé",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "russell-westbrook",
+      "name": "Russell Westbrook",
+      "aliases": [
+        "Russ",
+        "Brodie",
+        "Westbrook"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 194,
+      "birthYear": 1988,
+      "rings": 0,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°0",
+      "fact": "Recordman de triple-doubles en carrière",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "scottie-barnes",
+      "name": "Scottie Barnes",
+      "aliases": [
+        "Scottie"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°4",
+      "fact": "Rookie de l'année 2022",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "scottie-pippen",
+      "name": "Scottie Pippen",
+      "aliases": [
+        "Pip",
+        "Pippen"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 204,
+      "birthYear": 1965,
+      "rings": 6,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°33",
+      "fact": "Bras droit de Jordan pour les six titres des Bulls",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "serge-ibaka",
+      "name": "Serge Ibaka",
+      "aliases": [
+        "Air Congo",
+        "Ibaka"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Ailier fort",
+      "birthCountry": "Congo",
+      "height": 208,
+      "birthYear": 1989,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°9",
+      "fact": "Né au Congo, deux fois meilleur contreur, titre 2019",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shai-gilgeous-alexander",
+      "name": "Shai Gilgeous-Alexander",
+      "aliases": [
+        "SGA",
+        "Shai"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Meneur",
+      "birthCountry": "Canada",
+      "height": 198,
+      "birthYear": 1998,
+      "rings": 1,
+      "mvp": 2,
+      "career": "En NBA",
+      "jersey": "n°2",
+      "fact": "MVP 2025 et 2026, titre 2025 avec Oklahoma City",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "shane-battier",
+      "name": "Shane Battier",
+      "aliases": [
+        "Battier"
+      ],
+      "team": "Houston Rockets",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1978,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°31",
+      "fact": "Spécialiste défensif, deux titres avec Miami",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shaquille-o-neal",
+      "name": "Shaquille O'Neal",
+      "aliases": [
+        "Shaq",
+        "Diesel",
+        "Superman"
+      ],
+      "team": "Los Angeles Lakers",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 216,
+      "birthYear": 1972,
+      "rings": 4,
+      "mvp": 1,
+      "career": "Retraité",
+      "jersey": "n°34",
+      "fact": "Trois titres de MVP des finales consécutifs (2000 à 2002)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "shawn-kemp",
+      "name": "Shawn Kemp",
+      "aliases": [
+        "Reign Man",
+        "Kemp"
+      ],
+      "team": "Seattle SuperSonics",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1969,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°40",
+      "fact": "Dunkeur explosif, duo « Sonics » avec Gary Payton",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shawn-marion",
+      "name": "Shawn Marion",
+      "aliases": [
+        "The Matrix",
+        "Marion"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Ailier",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1978,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°31",
+      "fact": "Ailier polyvalent au tir atypique, titre 2011 avec Dallas",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "spud-webb",
+      "name": "Spud Webb",
+      "aliases": [
+        "Spud"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 168,
+      "birthYear": 1963,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°4",
+      "fact": "Vainqueur du concours de dunks 1986 du haut de 1,68 m",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "stephen-curry",
+      "name": "Stephen Curry",
+      "aliases": [
+        "Steph",
+        "Chef Curry",
+        "Baby Face Assassin"
+      ],
+      "team": "Golden State Warriors",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 1988,
+      "rings": 4,
+      "mvp": 2,
+      "career": "En NBA",
+      "jersey": "n°30",
+      "fact": "Recordman de tirs à 3 points en carrière, seul MVP élu à l'unanimité",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "stephon-castle",
+      "name": "Stephon Castle",
+      "aliases": [
+        "Castle"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 2004,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°5",
+      "fact": "Rookie de l'année 2025 aux côtés de Wembanyama",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "steve-francis",
+      "name": "Steve Francis",
+      "aliases": [
+        "Stevie Franchise",
+        "Francis"
+      ],
+      "team": "Houston Rockets",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 191,
+      "birthYear": 1977,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°3",
+      "fact": "Co-rookie de l'année 2000, refuse de jouer à Vancouver",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "steve-kerr",
+      "name": "Steve Kerr",
+      "aliases": [
+        "Kerr"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Meneur",
+      "birthCountry": "Liban",
+      "height": 190,
+      "birthYear": 1965,
+      "rings": 5,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°25",
+      "fact": "Tir du titre 1997 sur une passe de Jordan, puis entraîneur des Warriors",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "steve-nash",
+      "name": "Steve Nash",
+      "aliases": [
+        "Nash",
+        "Two-Time"
+      ],
+      "team": "Phoenix Suns",
+      "position": "Meneur",
+      "birthCountry": "Afrique du Sud",
+      "height": 190,
+      "birthYear": 1974,
+      "rings": 0,
+      "mvp": 2,
+      "career": "Retraité",
+      "jersey": "n°13",
+      "fact": "Deux titres de MVP consécutifs (2005, 2006) avec Phoenix",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "tariq-abdul-wahad",
+      "name": "Tariq Abdul-Wahad",
+      "aliases": [
+        "Olivier Saint-Jean",
+        "Abdul-Wahad"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Arrière",
+      "birthCountry": "France",
+      "height": 198,
+      "birthYear": 1974,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°9",
+      "fact": "Premier Français drafté au premier tour (1997)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "theo-maledon",
+      "name": "Théo Maledon",
+      "aliases": [
+        "Maledon"
+      ],
+      "team": "Oklahoma City Thunder",
+      "position": "Meneur",
+      "birthCountry": "France",
+      "height": 195,
+      "birthYear": 2001,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Hors NBA",
+      "jersey": "n°11",
+      "fact": "Meneur formé à l'ASVEL",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tim-duncan",
+      "name": "Tim Duncan",
+      "aliases": [
+        "The Big Fundamental",
+        "Duncan"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Ailier fort",
+      "birthCountry": "Îles Vierges des États-Unis",
+      "height": 211,
+      "birthYear": 1976,
+      "rings": 5,
+      "mvp": 2,
+      "career": "Retraité",
+      "jersey": "n°21",
+      "fact": "Cinq titres sur trois décennies différentes (1999 à 2014)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "toni-kukoc",
+      "name": "Toni Kukoč",
+      "aliases": [
+        "The Pink Panther",
+        "Kukoc"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Ailier",
+      "birthCountry": "Croatie",
+      "height": 207,
+      "birthYear": 1968,
+      "rings": 3,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°7",
+      "fact": "Sixième homme de l'année 1996 avec les Bulls",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tony-allen",
+      "name": "Tony Allen",
+      "aliases": [
+        "The Grindfather",
+        "TA"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1982,
+      "rings": 1,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°9",
+      "fact": "Défenseur hargneux du « Grit and Grind » de Memphis",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tony-parker",
+      "name": "Tony Parker",
+      "aliases": [
+        "TP"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Meneur",
+      "birthCountry": "Belgique",
+      "height": 188,
+      "birthYear": 1982,
+      "rings": 4,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°9",
+      "fact": "MVP des finales 2007, premier Européen à recevoir ce trophée",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "tracy-mcgrady",
+      "name": "Tracy McGrady",
+      "aliases": [
+        "T-Mac",
+        "McGrady"
+      ],
+      "team": "Orlando Magic",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 203,
+      "birthYear": 1979,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°1",
+      "fact": "13 points en 35 secondes contre les Spurs en 2004",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "trae-young",
+      "name": "Trae Young",
+      "aliases": [
+        "Ice Trae",
+        "Trae"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 190,
+      "birthYear": 1998,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°11",
+      "fact": "Saluts au public du Madison Square Garden en playoffs 2021",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tyrese-haliburton",
+      "name": "Tyrese Haliburton",
+      "aliases": [
+        "Hali",
+        "Haliburton"
+      ],
+      "team": "Indiana Pacers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 2000,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Plusieurs tirs décisifs lors des playoffs 2025 jusqu'aux finales",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "tyrese-maxey",
+      "name": "Tyrese Maxey",
+      "aliases": [
+        "Maxey"
+      ],
+      "team": "Philadelphia 76ers",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 188,
+      "birthYear": 2000,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°0",
+      "fact": "Joueur le plus amélioré 2024",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "udonis-haslem",
+      "name": "Udonis Haslem",
+      "aliases": [
+        "UD",
+        "Haslem"
+      ],
+      "team": "Miami Heat",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 208,
+      "birthYear": 1980,
+      "rings": 3,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°40",
+      "fact": "20 saisons, toutes au Miami Heat, sa ville natale",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "victor-wembanyama",
+      "name": "Victor Wembanyama",
+      "aliases": [
+        "Wemby",
+        "Alien"
+      ],
+      "team": "San Antonio Spurs",
+      "position": "Pivot",
+      "birthCountry": "France",
+      "height": 224,
+      "birthYear": 2004,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "Premier choix de la draft 2023, rookie de l'année 2024",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "vince-carter",
+      "name": "Vince Carter",
+      "aliases": [
+        "Vinsanity",
+        "Air Canada",
+        "Half-Man Half-Amazing"
+      ],
+      "team": "Toronto Raptors",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 1977,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°15",
+      "fact": "Concours de dunks 2000 légendaire, 22 saisons en NBA",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "vlade-divac",
+      "name": "Vlade Divac",
+      "aliases": [
+        "Vlade",
+        "Divac"
+      ],
+      "team": "Sacramento Kings",
+      "position": "Pivot",
+      "birthCountry": "Serbie",
+      "height": 217,
+      "birthYear": 1968,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°21",
+      "fact": "Échangé contre Kobe Bryant le soir de la draft 1996",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "walt-frazier",
+      "name": "Walt Frazier",
+      "aliases": [
+        "Clyde",
+        "Frazier"
+      ],
+      "team": "New York Knicks",
+      "position": "Meneur",
+      "birthCountry": "États-Unis",
+      "height": 193,
+      "birthYear": 1945,
+      "rings": 2,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°10",
+      "fact": "Meneur élégant des deux titres des Knicks (1970, 1973)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "wes-unseld",
+      "name": "Wes Unseld",
+      "aliases": [
+        "Unseld"
+      ],
+      "team": "Washington Bullets",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 201,
+      "birthYear": 1946,
+      "rings": 1,
+      "mvp": 1,
+      "career": "Décédé",
+      "jersey": "n°41",
+      "fact": "Rookie de l'année et MVP la même saison (1969)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "willis-reed",
+      "name": "Willis Reed",
+      "aliases": [
+        "The Captain",
+        "Reed"
+      ],
+      "team": "New York Knicks",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1942,
+      "rings": 2,
+      "mvp": 1,
+      "career": "Décédé",
+      "jersey": "n°19",
+      "fact": "Entrée héroïque en boitant au match 7 des finales 1970",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "wilt-chamberlain",
+      "name": "Wilt Chamberlain",
+      "aliases": [
+        "Wilt the Stilt",
+        "The Big Dipper",
+        "Wilt"
+      ],
+      "team": "Philadelphia Warriors",
+      "position": "Pivot",
+      "birthCountry": "États-Unis",
+      "height": 216,
+      "birthYear": 1936,
+      "rings": 2,
+      "mvp": 4,
+      "career": "Décédé",
+      "jersey": "n°13",
+      "fact": "100 points en un seul match en 1962",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "yao-ming",
+      "name": "Yao Ming",
+      "aliases": [
+        "Yao",
+        "The Great Wall"
+      ],
+      "team": "Houston Rockets",
+      "position": "Pivot",
+      "birthCountry": "Chine",
+      "height": 229,
+      "birthYear": 1980,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°11",
+      "fact": "Premier choix de la draft 2002, 2,29 m",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "zaccharie-risacher",
+      "name": "Zaccharie Risacher",
+      "aliases": [
+        "Zach Risacher",
+        "Risacher"
+      ],
+      "team": "Atlanta Hawks",
+      "position": "Ailier",
+      "birthCountry": "Espagne",
+      "height": 208,
+      "birthYear": 2005,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°10",
+      "fact": "Premier choix de la draft 2024",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "zach-lavine",
+      "name": "Zach LaVine",
+      "aliases": [
+        "Zach",
+        "LaVine"
+      ],
+      "team": "Chicago Bulls",
+      "position": "Arrière",
+      "birthCountry": "États-Unis",
+      "height": 196,
+      "birthYear": 1995,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°8",
+      "fact": "Double vainqueur du concours de dunks (2015, 2016)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "zach-randolph",
+      "name": "Zach Randolph",
+      "aliases": [
+        "Z-Bo",
+        "Randolph"
+      ],
+      "team": "Memphis Grizzlies",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 206,
+      "birthYear": 1981,
+      "rings": 0,
+      "mvp": 0,
+      "career": "Retraité",
+      "jersey": "n°50",
+      "fact": "Âme du « Grit and Grind » de Memphis",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "zion-williamson",
+      "name": "Zion Williamson",
+      "aliases": [
+        "Zion"
+      ],
+      "team": "New Orleans Pelicans",
+      "position": "Ailier fort",
+      "birthCountry": "États-Unis",
+      "height": 198,
+      "birthYear": 2000,
+      "rings": 0,
+      "mvp": 0,
+      "career": "En NBA",
+      "jersey": "n°1",
+      "fact": "Premier choix de la draft 2019 après une saison phénoménale à Duke",
+      "difficulty": "Moyen"
+    }
+  ]
+}

@@ -13047,3 +13047,172 @@ body {
   color: var(--spf-white);
   box-shadow: none;
 }
+
+/* ===== Joueurs NBA : parquet de salle, ballon orange, tableau d'affichage ===== */
+[data-skin="nba"] {
+  --acc: #f58426;
+  --acc-ink: #1a0f06;
+  --acc-soft: rgba(245, 132, 38, 0.15);
+  --acc-link: #ffb36b;
+  --nba-orange: #f58426;
+  --nba-wood: #c8894b;
+  --nba-wood-dark: #6b3e1c;
+  --nba-navy: #0c1530;
+  --nba-red: #c8102e;
+  --nba-blue: #1d428a;
+  --nba-line: rgba(255, 255, 255, 0.85);
+  /* lames de parquet : bandes verticales + joints décalés */
+  --nba-parquet:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 46px),
+    repeating-linear-gradient(90deg, rgba(255, 220, 170, 0.06) 0 23px, rgba(80, 40, 10, 0.08) 23px 46px);
+  --nba-tricolor: linear-gradient(90deg, var(--nba-blue) 0 45%, #fff 45% 55%, var(--nba-red) 55%);
+}
+[data-skin="nba"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 220px at 50% 108%, transparent 60%, rgba(255, 255, 255, 0.18) 60.4%, transparent 61%),
+    radial-gradient(900px 380px at 50% -10%, rgba(255, 196, 120, 0.25), transparent 70%),
+    var(--nba-parquet),
+    linear-gradient(180deg, #8a5226, #5a3214 70%, #2c1708);
+}
+[data-skin="nba"] .wd-title,
+[data-skin="nba"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-skin="nba"] .wd-title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  color: #fff;
+  text-shadow: 3px 3px 0 var(--nba-red), -3px -3px 0 var(--nba-blue), 0 0 24px rgba(245, 132, 38, 0.35);
+}
+[data-skin="nba"] .wd-modal-title {
+  color: var(--nba-orange);
+}
+/* Panneaux : tableau d'affichage sombre, liseré bleu-blanc-rouge */
+[data-skin="nba"] .wd-panel {
+  position: relative;
+  border: 2px solid rgba(245, 132, 38, 0.55);
+  border-radius: 12px;
+  background:
+    var(--nba-tricolor) top / 100% 4px no-repeat,
+    linear-gradient(180deg, rgba(12, 21, 48, 0.92), rgba(6, 10, 24, 0.97));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06), 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+[data-skin="nba"] .wd-cell {
+  border-radius: 6px;
+}
+[data-skin="nba"] .wd-th {
+  font-family: var(--font-teko), var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nba-orange);
+  border-bottom: 2px solid var(--nba-line);
+}
+/* Avatars : cerclés comme un ballon (orange, coutures noires) */
+[data-skin="nba"] .wd-av {
+  border: 2px solid var(--nba-orange);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #1a0f06;
+}
+[data-skin="nba"] .wd-hint,
+[data-skin="nba"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: rgba(245, 132, 38, 0.5);
+  background-image: var(--nba-parquet);
+}
+/* Recherche : ligne de touche blanche sur parquet */
+[data-skin="nba"] .wd-srch {
+  border: 2px solid var(--nba-line);
+  border-radius: 999px;
+  background: var(--nba-parquet), linear-gradient(180deg, #7a4520, #4e2a10);
+}
+[data-skin="nba"] .wd-srch input {
+  font-family: var(--font-teko), var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+[data-skin="nba"] .wd-srch:focus-within {
+  border-color: var(--nba-orange);
+  box-shadow: 0 0 0 3px rgba(245, 132, 38, 0.35);
+}
+[data-skin="nba"] .wd-srch input::placeholder {
+  color: #f3d2b0;
+}
+[data-skin="nba"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffb36b, var(--nba-orange) 55%, #a3500f);
+  font-size: 1.15rem;
+  line-height: 1;
+  box-shadow: 0 0 0 2px #1a0f06, 0 0 14px rgba(245, 132, 38, 0.5);
+}
+[data-skin="nba"] .wd-sug-box {
+  border: 2px solid rgba(245, 132, 38, 0.5);
+  border-radius: 12px;
+  background: linear-gradient(180deg, #0f1a3a, #070c1d);
+}
+[data-skin="nba"] .wd-opt[aria-selected="true"] {
+  background: rgba(245, 132, 38, 0.25);
+}
+[data-skin="nba"] .wd-modal {
+  border: 2px solid rgba(245, 132, 38, 0.55);
+  border-radius: 14px;
+  background:
+    var(--nba-tricolor) top / 100% 5px no-repeat,
+    radial-gradient(320px 180px at 90% 0%, rgba(245, 132, 38, 0.2), transparent 70%),
+    linear-gradient(180deg, #13214a, #070c1d);
+}
+[data-skin="nba"] .wd-modal-icon {
+  border: 2px solid var(--nba-orange);
+  border-radius: 50%;
+  background: var(--nba-navy);
+  color: var(--nba-orange);
+}
+/* Révélation : portrait dans le cercle central du terrain */
+[data-skin="nba"] .wd-reveal {
+  border: 4px solid var(--nba-orange);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--nba-line), 0 0 0 8px var(--nba-wood-dark), 0 0 30px rgba(245, 132, 38, 0.5);
+}
+[data-skin="nba"] .wd-name-tag {
+  border-radius: 6px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+[data-skin="nba"] .wd-btn {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  background: var(--nba-blue);
+  color: #fff;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 3px 0 var(--nba-red);
+}
+[data-skin="nba"] .wd-btn:hover {
+  background: #2a56ad;
+}
+[data-skin="nba"] .wd-btn-primary {
+  background: var(--nba-orange);
+  color: #1a0f06;
+  box-shadow: 0 3px 0 #a3500f;
+}
+[data-skin="nba"] .wd-btn-primary:hover {
+  background: #ff9a45;
+}
+[data-skin="nba"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: #fff;
+  box-shadow: none;
+}
