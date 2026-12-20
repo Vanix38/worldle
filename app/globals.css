@@ -13047,3 +13047,168 @@ body {
   color: var(--spf-white);
   box-shadow: none;
 }
+
+/* ---------- Influenceurs français : fil de réseau social sur téléphone (fond noir TikTok, liserés
+   cyan/rose décalés), avatars entourés de l'anneau dégradé des stories Instagram, bouton « Suivre ». ---------- */
+[data-skin="ifr"] {
+  --acc: #fe2c55;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(254, 44, 85, 0.16);
+  --acc-link: #25f4ee;
+  --ifr-bg: #0b0b0f;
+  --ifr-raised: #16161d;
+  --ifr-line: #2b2b36;
+  --ifr-cyan: #25f4ee;
+  --ifr-pink: #fe2c55;
+  --ifr-ring: linear-gradient(45deg, #feda75, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5);
+  --ifr-muted: #a1a1b0;
+}
+[data-skin="ifr"] .wd-skin-bg {
+  background:
+    radial-gradient(520px 300px at 12% 0%, rgba(37, 244, 238, 0.14), transparent 70%),
+    radial-gradient(560px 320px at 88% 8%, rgba(214, 41, 118, 0.2), transparent 70%),
+    radial-gradient(600px 360px at 50% 110%, rgba(79, 91, 213, 0.16), transparent 70%),
+    linear-gradient(180deg, #111118, var(--ifr-bg) 45%, #07070a);
+}
+[data-skin="ifr"] .wd-title,
+[data-skin="ifr"] .wd-modal-title {
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+/* Titre : effet de glitch TikTok (ombres cyan et rose décalées). */
+[data-skin="ifr"] .wd-title {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  text-shadow: -2px -1px 0 var(--ifr-cyan), 2px 1px 0 var(--ifr-pink);
+}
+/* Panneaux : carte de publication arrondie, liseré dégradé Instagram en haut. */
+[data-skin="ifr"] .wd-panel {
+  border-radius: 18px;
+  border: 1px solid var(--ifr-line);
+  background:
+    var(--ifr-ring) top / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(22, 22, 29, 0.97), rgba(11, 11, 15, 0.98));
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.95);
+}
+[data-skin="ifr"] .wd-cell {
+  border-radius: 12px;
+  border-width: 1px;
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+[data-skin="ifr"] .wd-ok {
+  box-shadow: -2px 0 0 var(--ifr-cyan), 2px 0 0 var(--ifr-pink);
+}
+[data-skin="ifr"] .wd-th {
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.76rem;
+  letter-spacing: 0.03em;
+  color: var(--ifr-muted);
+}
+/* Avatars : anneau dégradé de story Instagram. */
+[data-skin="ifr"] .wd-av {
+  border-radius: 999px;
+  border: 2.5px solid transparent;
+  background: linear-gradient(var(--ifr-raised), var(--ifr-raised)) padding-box, var(--ifr-ring) border-box;
+}
+/* Indices : bulles de hashtags ; prêt = bulle rose. */
+[data-skin="ifr"] .wd-hint,
+[data-skin="ifr"] .wd-hint-reveal {
+  border-radius: 16px;
+  border-color: var(--ifr-line);
+  background: var(--ifr-raised);
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+}
+[data-skin="ifr"] .wd-hint[data-state="available"],
+[data-skin="ifr"] .wd-hint[data-state="open"] {
+  border-color: var(--ifr-pink);
+  box-shadow: 0 0 0 1px var(--ifr-pink), 0 0 18px rgba(254, 44, 85, 0.35);
+}
+/* Recherche : barre de recherche d'application, pilule grise. */
+[data-skin="ifr"] .wd-srch {
+  border: 1px solid var(--ifr-line);
+  border-radius: 999px;
+  background: #1c1c24;
+}
+[data-skin="ifr"] .wd-srch:focus-within {
+  border-color: var(--ifr-cyan);
+  box-shadow: 0 0 0 1px var(--ifr-cyan);
+}
+[data-skin="ifr"] .wd-srch input {
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.02rem;
+}
+[data-skin="ifr"] .wd-srch input::placeholder {
+  color: #7d7d8c;
+}
+/* Déco : le cœur « j'aime ». */
+[data-skin="ifr"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 999px;
+  background: var(--ifr-pink);
+  color: #fff;
+  font-size: 0.95rem;
+  line-height: 1;
+}
+[data-skin="ifr"] .wd-sug-box {
+  border: 1px solid var(--ifr-line);
+  border-radius: 16px;
+  background: rgba(22, 22, 29, 0.98);
+}
+[data-skin="ifr"] .wd-opt[aria-selected="true"] {
+  background: rgba(255, 255, 255, 0.08);
+}
+[data-skin="ifr"] .wd-modal {
+  border: 1px solid var(--ifr-line);
+  border-radius: 20px;
+  background:
+    var(--ifr-ring) top / 100% 4px no-repeat,
+    linear-gradient(180deg, #1b1b23, #111117);
+}
+[data-skin="ifr"] .wd-modal-icon {
+  border-radius: 999px;
+  background: var(--ifr-ring);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(214, 41, 118, 0.45);
+}
+[data-skin="ifr"] .wd-reveal {
+  border: 3px solid transparent;
+  border-radius: 18px;
+  background: linear-gradient(#111117, #111117) padding-box, var(--ifr-ring) border-box;
+  box-shadow: 0 0 24px rgba(214, 41, 118, 0.35);
+}
+[data-skin="ifr"] .wd-name-tag {
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+}
+/* Boutons : « Suivre » rose TikTok. */
+[data-skin="ifr"] .wd-btn {
+  border: none;
+  border-radius: 10px;
+  background: var(--ifr-pink);
+  color: #fff;
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+}
+[data-skin="ifr"] .wd-btn:hover {
+  background: #ff4d6f;
+}
+[data-skin="ifr"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffffff;
+  box-shadow: inset 0 0 0 1px var(--ifr-line);
+}
+[data-skin="ifr"] .wd-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
