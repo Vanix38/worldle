@@ -87,6 +87,7 @@ export const UNIVERSE_CATEGORY_BY_ID: Record<string, UniverseCategory> = {
   "hunger-games": "films-series",
   "the-walking-dead": "films-series",
   "star-wars": "films-series",
+  "youtubeurs-francais": "personnalites",
 };
 
 export function isUniverseCategory(value: unknown): value is UniverseCategory {
