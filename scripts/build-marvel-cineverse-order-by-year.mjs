@@ -49,6 +49,7 @@ const MANUAL_RELEASE_YEARS = {
   "Daredevil : Born Again (Saison 2)": "2025",
   "Avengers : Doomsday": "2026",
   "Spider-Man : Brand New Day": "2026",
+  "VisionQuest (Saison 1)": "2026",
 };
 
 const YEAR_OVERRIDES = {

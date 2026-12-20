@@ -1,0 +1,2601 @@
+{
+  "id": "acteurs-francais",
+  "name": "Acteurs français",
+  "category": "personnalites",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (Wikidata) ; la flèche indique s'il ou elle est né(e) avant ou après."
+    },
+    "birthPlace": {
+      "header": "Lieu de naissance",
+      "fonction": "Classique",
+      "description": "Paris, ou région actuelle de la ville de naissance (Île-de-France hors Paris, Normandie…), ou pays pour les acteurs nés hors de France (Algérie, Maroc, Italie…)."
+    },
+    "genres": {
+      "header": "Genres",
+      "fonction": "Multivalue",
+      "description": "Genres de films qui ont fait sa carrière (Comédie, Drame, Policier, Action, Thriller, Romance…). Orange si au moins un genre est commun."
+    },
+    "awards": {
+      "header": "César",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de César gagnés en compétition (interprétation, révélation, réalisation, scénario, premier film), d'après les palmarès de Wikipédia. César d'honneur non comptés."
+    },
+    "otherJobs": {
+      "header": "Autres casquettes",
+      "fonction": "Multivalue",
+      "description": "Autres métiers connus en plus d'acteur : Réalisation, Scénario, Production, Humour, Chanson, Mannequinat, Écriture… « Aucune » sinon. Orange si une casquette est commune."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort (décembre 2026)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile"
+      ],
+      "description": "Notoriété de l'acteur ou de l'actrice auprès du grand public. Ordre : Très facile → Facile → Moyen → Difficile."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Film culte",
+        "icon": "FaFilm",
+        "order": 1
+      },
+      "description": "Un film culte de sa carrière."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Rôle iconique",
+        "icon": "FaTheaterMasks",
+        "order": 2
+      },
+      "description": "Son rôle le plus connu (personnage, avec le film ou la série entre parenthèses s'il diffère de l'indice 1)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Nom de naissance et surnoms (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "birthYear": 1,
+    "birthPlace": 1,
+    "genres": 1,
+    "awards": 1,
+    "otherJobs": 1,
+    "status": 1,
+    "difficulty": 1,
+    "hint1": 1,
+    "hint2": 1,
+    "aliases": 0.186
+  },
+  "characters": [
+    {
+      "id": "omar-sy",
+      "name": "Omar Sy",
+      "gender": "Homme",
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Policier"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Intouchables",
+      "hint2": "Assane Diop (Lupin)"
+    },
+    {
+      "id": "jean-dujardin",
+      "name": "Jean Dujardin",
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "The Artist",
+      "hint2": "OSS 117"
+    },
+    {
+      "id": "gerard-depardieu",
+      "name": "Gérard Depardieu",
+      "aliases": [
+        "Gégé"
+      ],
+      "gender": "Homme",
+      "birthYear": 1948,
+      "birthPlace": "Centre-Val de Loire",
+      "genres": [
+        "Comédie",
+        "Drame",
+        "Historique"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Chanson",
+        "Production"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Les Valseuses",
+      "hint2": "Obélix"
+    },
+    {
+      "id": "jean-reno",
+      "name": "Jean Reno",
+      "aliases": [
+        "Juan Moreno"
+      ],
+      "gender": "Homme",
+      "birthYear": 1948,
+      "birthPlace": "Maroc",
+      "genres": [
+        "Action",
+        "Comédie",
+        "Policier"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Léon",
+      "hint2": "Godefroy de Montmirail (Les Visiteurs)"
+    },
+    {
+      "id": "louis-de-funes",
+      "name": "Louis de Funès",
+      "gender": "Homme",
+      "birthYear": 1914,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "La Grande Vadrouille",
+      "hint2": "Ludovic Cruchot (Le Gendarme)"
+    },
+    {
+      "id": "jean-paul-belmondo",
+      "name": "Jean-Paul Belmondo",
+      "gender": "Homme",
+      "birthYear": 1933,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Action",
+        "Policier",
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Production"
+      ],
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "À bout de souffle",
+      "hint2": "Le Professionnel (Josselin Beaumont)"
+    },
+    {
+      "id": "alain-delon",
+      "name": "Alain Delon",
+      "gender": "Homme",
+      "birthYear": 1935,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Policier",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Production",
+        "Chanson"
+      ],
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Le Samouraï",
+      "hint2": "Jef Costello"
+    },
+    {
+      "id": "marion-cotillard",
+      "name": "Marion Cotillard",
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "La Môme",
+      "hint2": "Édith Piaf"
+    },
+    {
+      "id": "audrey-tautou",
+      "name": "Audrey Tautou",
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "genres": [
+        "Comédie",
+        "Romance"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Le Fabuleux Destin d'Amélie Poulain",
+      "hint2": "Amélie Poulain"
+    },
+    {
+      "id": "sophie-marceau",
+      "name": "Sophie Marceau",
+      "gender": "Femme",
+      "birthYear": 1966,
+      "birthPlace": "Paris",
+      "genres": [
+        "Romance",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation",
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "La Boum",
+      "hint2": "Vic"
+    },
+    {
+      "id": "christian-clavier",
+      "name": "Christian Clavier",
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Scénario",
+        "Production"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Les Visiteurs",
+      "hint2": "Jacquouille la Fripouille"
+    },
+    {
+      "id": "dany-boon",
+      "name": "Dany Boon",
+      "aliases": [
+        "Daniel Hamidou"
+      ],
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Hauts-de-France",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Bienvenue chez les Ch'tis",
+      "hint2": "Antoine Bailleul"
+    },
+    {
+      "id": "kad-merad",
+      "name": "Kad Merad",
+      "aliases": [
+        "Kaddour Merad"
+      ],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Algérie",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Bienvenue chez les Ch'tis",
+      "hint2": "Philippe Abrams"
+    },
+    {
+      "id": "jamel-debbouze",
+      "name": "Jamel Debbouze",
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Production"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Astérix et Obélix : Mission Cléopâtre",
+      "hint2": "Numérobis"
+    },
+    {
+      "id": "brigitte-bardot",
+      "name": "Brigitte Bardot",
+      "aliases": [
+        "BB"
+      ],
+      "gender": "Femme",
+      "birthYear": 1934,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson",
+        "Mannequinat"
+      ],
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Et Dieu… créa la femme",
+      "hint2": "Juliette Hardy"
+    },
+    {
+      "id": "catherine-deneuve",
+      "name": "Catherine Deneuve",
+      "gender": "Femme",
+      "birthYear": 1943,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Les Parapluies de Cherbourg",
+      "hint2": "Geneviève Emery"
+    },
+    {
+      "id": "vincent-cassel",
+      "name": "Vincent Cassel",
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Paris",
+      "genres": [
+        "Policier",
+        "Thriller",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "La Haine",
+      "hint2": "Vinz"
+    },
+    {
+      "id": "lea-seydoux",
+      "name": "Léa Seydoux",
+      "gender": "Femme",
+      "birthYear": 1985,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "La Vie d'Adèle",
+      "hint2": "Madeleine Swann (James Bond)"
+    },
+    {
+      "id": "bourvil",
+      "name": "Bourvil",
+      "aliases": [
+        "André Raimbourg"
+      ],
+      "gender": "Homme",
+      "birthYear": 1917,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "La Grande Vadrouille",
+      "hint2": "Augustin Bouvet"
+    },
+    {
+      "id": "pierre-richard",
+      "name": "Pierre Richard",
+      "aliases": [
+        "Pierre Defays"
+      ],
+      "gender": "Homme",
+      "birthYear": 1934,
+      "birthPlace": "Hauts-de-France",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Grand Blond avec une chaussure noire",
+      "hint2": "François Perrin"
+    },
+    {
+      "id": "jean-gabin",
+      "name": "Jean Gabin",
+      "aliases": [
+        "Jean-Alexis Moncorgé"
+      ],
+      "gender": "Homme",
+      "birthYear": 1904,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "La Grande Illusion",
+      "hint2": "Le commissaire Maigret"
+    },
+    {
+      "id": "guillaume-canet",
+      "name": "Guillaume Canet",
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Les Petits Mouchoirs",
+      "hint2": "Astérix"
+    },
+    {
+      "id": "franck-dubosc",
+      "name": "Franck Dubosc",
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Camping",
+      "hint2": "Patrick Chirac"
+    },
+    {
+      "id": "jose-garcia",
+      "name": "José Garcia",
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Vérité si je mens !",
+      "hint2": "Serge Benamou"
+    },
+    {
+      "id": "gad-elmaleh",
+      "name": "Gad Elmaleh",
+      "gender": "Homme",
+      "birthYear": 1971,
+      "birthPlace": "Maroc",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Coco",
+      "hint2": "Chouchou"
+    },
+    {
+      "id": "isabelle-adjani",
+      "name": "Isabelle Adjani",
+      "gender": "Femme",
+      "birthYear": 1955,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 5,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Reine Margot",
+      "hint2": "Camille Claudel"
+    },
+    {
+      "id": "juliette-binoche",
+      "name": "Juliette Binoche",
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Patient anglais",
+      "hint2": "Hana"
+    },
+    {
+      "id": "francois-cluzet",
+      "name": "François Cluzet",
+      "gender": "Homme",
+      "birthYear": 1955,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Intouchables",
+      "hint2": "Philippe"
+    },
+    {
+      "id": "pierre-niney",
+      "name": "Pierre Niney",
+      "gender": "Homme",
+      "birthYear": 1989,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Yves Saint Laurent",
+      "hint2": "Edmond Dantès (Le Comte de Monte-Cristo)"
+    },
+    {
+      "id": "fernandel",
+      "name": "Fernandel",
+      "aliases": [
+        "Fernand Contandin"
+      ],
+      "gender": "Homme",
+      "birthYear": 1903,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Petit Monde de don Camillo",
+      "hint2": "Don Camillo"
+    },
+    {
+      "id": "coluche",
+      "name": "Coluche",
+      "aliases": [
+        "Michel Colucci"
+      ],
+      "gender": "Homme",
+      "birthYear": 1944,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Tchao Pantin",
+      "hint2": "Lambert"
+    },
+    {
+      "id": "melanie-laurent",
+      "name": "Mélanie Laurent",
+      "gender": "Femme",
+      "birthYear": 1983,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation",
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Inglourious Basterds",
+      "hint2": "Shosanna Dreyfus"
+    },
+    {
+      "id": "eva-green",
+      "name": "Eva Green",
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Fantastique"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Casino Royale",
+      "hint2": "Vesper Lynd"
+    },
+    {
+      "id": "vanessa-paradis",
+      "name": "Vanessa Paradis",
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chanson",
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Fille sur le pont",
+      "hint2": "Adèle"
+    },
+    {
+      "id": "charlotte-gainsbourg",
+      "name": "Charlotte Gainsbourg",
+      "gender": "Femme",
+      "birthYear": 1971,
+      "birthPlace": "Royaume-Uni",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Antichrist",
+      "hint2": "Elle"
+    },
+    {
+      "id": "isabelle-huppert",
+      "name": "Isabelle Huppert",
+      "gender": "Femme",
+      "birthYear": 1953,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Elle",
+      "hint2": "Michèle Leblanc"
+    },
+    {
+      "id": "daniel-auteuil",
+      "name": "Daniel Auteuil",
+      "gender": "Homme",
+      "birthYear": 1950,
+      "birthPlace": "Algérie",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jean de Florette",
+      "hint2": "Ugolin"
+    },
+    {
+      "id": "lino-ventura",
+      "name": "Lino Ventura",
+      "aliases": [
+        "Angiolino Ventura"
+      ],
+      "gender": "Homme",
+      "birthYear": 1919,
+      "birthPlace": "Italie",
+      "genres": [
+        "Policier",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Les Tontons flingueurs",
+      "hint2": "Fernand Naudin"
+    },
+    {
+      "id": "fabrice-luchini",
+      "name": "Fabrice Luchini",
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Les Femmes du 6e étage",
+      "hint2": "Robert Pujol (Potiche)"
+    },
+    {
+      "id": "thierry-lhermitte",
+      "name": "Thierry Lhermitte",
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Scénario"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Dîner de cons",
+      "hint2": "Pierre Brochant"
+    },
+    {
+      "id": "michel-blanc",
+      "name": "Michel Blanc",
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation",
+        "Scénario"
+      ],
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Les Bronzés",
+      "hint2": "Jean-Claude Dusse"
+    },
+    {
+      "id": "gerard-jugnot",
+      "name": "Gérard Jugnot",
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Les Choristes",
+      "hint2": "Clément Mathieu"
+    },
+    {
+      "id": "josiane-balasko",
+      "name": "Josiane Balasko",
+      "gender": "Femme",
+      "birthYear": 1950,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation",
+        "Scénario"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Père Noël est une ordure",
+      "hint2": "Josette"
+    },
+    {
+      "id": "valerie-lemercier",
+      "name": "Valérie Lemercier",
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Réalisation",
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Les Visiteurs",
+      "hint2": "Frénégonde de Montmirail"
+    },
+    {
+      "id": "jean-pierre-bacri",
+      "name": "Jean-Pierre Bacri",
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Algérie",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 5,
+      "otherJobs": [
+        "Scénario"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Le Sens de la fête",
+      "hint2": "Max Angély"
+    },
+    {
+      "id": "agnes-jaoui",
+      "name": "Agnès Jaoui",
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 6,
+      "otherJobs": [
+        "Réalisation",
+        "Scénario",
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Goût des autres",
+      "hint2": "Manie"
+    },
+    {
+      "id": "mathieu-kassovitz",
+      "name": "Mathieu Kassovitz",
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Fabuleux Destin d'Amélie Poulain",
+      "hint2": "Nino Quincampoix"
+    },
+    {
+      "id": "tahar-rahim",
+      "name": "Tahar Rahim",
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Un prophète",
+      "hint2": "Malik El Djebena"
+    },
+    {
+      "id": "romain-duris",
+      "name": "Romain Duris",
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "L'Auberge espagnole",
+      "hint2": "Xavier"
+    },
+    {
+      "id": "gilles-lellouche",
+      "name": "Gilles Lellouche",
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Policier"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Grand Bain",
+      "hint2": "Greg (BAC Nord)"
+    },
+    {
+      "id": "alexandra-lamy",
+      "name": "Alexandra Lamy",
+      "gender": "Femme",
+      "birthYear": 1971,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Un gars, une fille",
+      "hint2": "Chouchou"
+    },
+    {
+      "id": "berenice-bejo",
+      "name": "Bérénice Bejo",
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Argentine",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "The Artist",
+      "hint2": "Peppy Miller"
+    },
+    {
+      "id": "laetitia-casta",
+      "name": "Laetitia Casta",
+      "gender": "Femme",
+      "birthYear": 1978,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Gainsbourg (vie héroïque)",
+      "hint2": "Falbala (Astérix)"
+    },
+    {
+      "id": "philippe-noiret",
+      "name": "Philippe Noiret",
+      "gender": "Homme",
+      "birthYear": 1930,
+      "birthPlace": "Hauts-de-France",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Cinema Paradiso",
+      "hint2": "Alfredo"
+    },
+    {
+      "id": "michel-galabru",
+      "name": "Michel Galabru",
+      "aliases": [
+        "Galabru"
+      ],
+      "gender": "Homme",
+      "birthYear": 1922,
+      "birthPlace": "Maroc",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Le Gendarme de Saint-Tropez",
+      "hint2": "L'adjudant Gerber"
+    },
+    {
+      "id": "jean-rochefort",
+      "name": "Jean Rochefort",
+      "gender": "Homme",
+      "birthYear": 1930,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Un éléphant ça trompe énormément",
+      "hint2": "Étienne"
+    },
+    {
+      "id": "michel-serrault",
+      "name": "Michel Serrault",
+      "gender": "Homme",
+      "birthYear": 1928,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Policier"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "La Cage aux folles",
+      "hint2": "Albin (Zaza)"
+    },
+    {
+      "id": "yves-montand",
+      "name": "Yves Montand",
+      "aliases": [
+        "Ivo Livi"
+      ],
+      "gender": "Homme",
+      "birthYear": 1921,
+      "birthPlace": "Italie",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Le Salaire de la peur",
+      "hint2": "César Soubeyran (Jean de Florette)"
+    },
+    {
+      "id": "simone-signoret",
+      "name": "Simone Signoret",
+      "aliases": [
+        "Simone Kaminker"
+      ],
+      "gender": "Femme",
+      "birthYear": 1921,
+      "birthPlace": "Allemagne",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Casque d'or",
+      "hint2": "Marie"
+    },
+    {
+      "id": "patrick-dewaere",
+      "name": "Patrick Dewaere",
+      "aliases": [
+        "Patrick Bourdeaux"
+      ],
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Bretagne",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Les Valseuses",
+      "hint2": "Pierrot"
+    },
+    {
+      "id": "jean-marais",
+      "name": "Jean Marais",
+      "aliases": [
+        "Jean Villain-Marais"
+      ],
+      "gender": "Homme",
+      "birthYear": 1913,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Aventure",
+        "Fantastique"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "La Belle et la Bête",
+      "hint2": "Fantômas"
+    },
+    {
+      "id": "jean-louis-trintignant",
+      "name": "Jean-Louis Trintignant",
+      "gender": "Homme",
+      "birthYear": 1930,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Un homme et une femme",
+      "hint2": "Jean-Louis Duroc"
+    },
+    {
+      "id": "annie-girardot",
+      "name": "Annie Girardot",
+      "gender": "Femme",
+      "birthYear": 1931,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Rocco et ses frères",
+      "hint2": "Nadia"
+    },
+    {
+      "id": "michel-piccoli",
+      "name": "Michel Piccoli",
+      "gender": "Homme",
+      "birthYear": 1925,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Production"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Mépris",
+      "hint2": "Paul Javal"
+    },
+    {
+      "id": "jeanne-moreau",
+      "name": "Jeanne Moreau",
+      "gender": "Femme",
+      "birthYear": 1928,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Chanson",
+        "Réalisation"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Jules et Jim",
+      "hint2": "Catherine"
+    },
+    {
+      "id": "gaspard-ulliel",
+      "name": "Gaspard Ulliel",
+      "gender": "Homme",
+      "birthYear": 1984,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Juste la fin du monde",
+      "hint2": "Yves Saint Laurent"
+    },
+    {
+      "id": "louis-garrel",
+      "name": "Louis Garrel",
+      "gender": "Homme",
+      "birthYear": 1983,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Les Amants réguliers",
+      "hint2": "Jean-Luc Godard (Le Redoutable)"
+    },
+    {
+      "id": "adele-exarchopoulos",
+      "name": "Adèle Exarchopoulos",
+      "gender": "Femme",
+      "birthYear": 1993,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "La Vie d'Adèle",
+      "hint2": "Adèle"
+    },
+    {
+      "id": "timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "gender": "Homme",
+      "birthYear": 1995,
+      "birthPlace": "États-Unis",
+      "genres": [
+        "Drame",
+        "Science-fiction"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Call Me by Your Name",
+      "hint2": "Paul Atréides (Dune)"
+    },
+    {
+      "id": "clovis-cornillac",
+      "name": "Clovis Cornillac",
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "genres": [
+        "Comédie",
+        "Aventure"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Astérix aux Jeux olympiques",
+      "hint2": "Astérix"
+    },
+    {
+      "id": "jean-paul-rouve",
+      "name": "Jean-Paul Rouve",
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Hauts-de-France",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation",
+        "Scénario"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Podium",
+      "hint2": "Couscous"
+    },
+    {
+      "id": "vincent-lindon",
+      "name": "Vincent Lindon",
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "La Loi du marché",
+      "hint2": "Thierry Taugourdeau"
+    },
+    {
+      "id": "karin-viard",
+      "name": "Karin Viard",
+      "gender": "Femme",
+      "birthYear": 1966,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "La Famille Bélier",
+      "hint2": "Gigi Bélier"
+    },
+    {
+      "id": "kev-adams",
+      "name": "Kev Adams",
+      "aliases": [
+        "Kevin Smadja"
+      ],
+      "gender": "Homme",
+      "birthYear": 1991,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Les Profs",
+      "hint2": "Adam (Soda)"
+    },
+    {
+      "id": "ahmed-sylla",
+      "name": "Ahmed Sylla",
+      "gender": "Homme",
+      "birthYear": 1990,
+      "birthPlace": "Pays de la Loire",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "L'Ascension",
+      "hint2": "Samy"
+    },
+    {
+      "id": "pio-marmai",
+      "name": "Pio Marmaï",
+      "gender": "Homme",
+      "birthYear": 1984,
+      "birthPlace": "Grand Est",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "En liberté !",
+      "hint2": "Porthos (Les Trois Mousquetaires)"
+    },
+    {
+      "id": "francois-civil",
+      "name": "François Civil",
+      "gender": "Homme",
+      "birthYear": 1990,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Chant du loup",
+      "hint2": "D'Artagnan"
+    },
+    {
+      "id": "reda-kateb",
+      "name": "Reda Kateb",
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Hors normes",
+      "hint2": "Malik"
+    },
+    {
+      "id": "roschdy-zem",
+      "name": "Roschdy Zem",
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Indigènes",
+      "hint2": "Daoud (Roubaix, une lumière)"
+    },
+    {
+      "id": "sami-bouajila",
+      "name": "Sami Bouajila",
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Indigènes",
+      "hint2": "Abdelkader"
+    },
+    {
+      "id": "leila-bekhti",
+      "name": "Leïla Bekhti",
+      "gender": "Femme",
+      "birthYear": 1984,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Tout ce qui brille",
+      "hint2": "Lila"
+    },
+    {
+      "id": "geraldine-nakache",
+      "name": "Géraldine Nakache",
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Tout ce qui brille",
+      "hint2": "Ely"
+    },
+    {
+      "id": "camille-cottin",
+      "name": "Camille Cottin",
+      "gender": "Femme",
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Connasse, princesse des cœurs",
+      "hint2": "Andréa Martel (Dix pour cent)"
+    },
+    {
+      "id": "marina-fois",
+      "name": "Marina Foïs",
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "RRRrrrr!!!",
+      "hint2": "Sophie Pétoncule (Les Robins des Bois)"
+    },
+    {
+      "id": "elodie-fontan",
+      "name": "Élodie Fontan",
+      "gender": "Femme",
+      "birthYear": 1987,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Qu'est-ce qu'on a fait au Bon Dieu ?",
+      "hint2": "Laure Verneuil"
+    },
+    {
+      "id": "noemie-merlant",
+      "name": "Noémie Merlant",
+      "gender": "Femme",
+      "birthYear": 1988,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Portrait de la jeune fille en feu",
+      "hint2": "Marianne"
+    },
+    {
+      "id": "emmanuelle-beart",
+      "name": "Emmanuelle Béart",
+      "gender": "Femme",
+      "birthYear": 1963,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Manon des sources",
+      "hint2": "Manon"
+    },
+    {
+      "id": "sandrine-kiberlain",
+      "name": "Sandrine Kiberlain",
+      "gender": "Femme",
+      "birthYear": 1968,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation",
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "9 mois ferme",
+      "hint2": "Ariane Felder"
+    },
+    {
+      "id": "nathalie-baye",
+      "name": "Nathalie Baye",
+      "gender": "Femme",
+      "birthYear": 1948,
+      "birthPlace": "Normandie",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 4,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Catch Me If You Can",
+      "hint2": "Paula Abagnale"
+    },
+    {
+      "id": "fanny-ardant",
+      "name": "Fanny Ardant",
+      "gender": "Femme",
+      "birthYear": 1949,
+      "birthPlace": "Pays de la Loire",
+      "genres": [
+        "Drame",
+        "Romance"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Femme d'à côté",
+      "hint2": "Mathilde"
+    },
+    {
+      "id": "sabine-azema",
+      "name": "Sabine Azéma",
+      "gender": "Femme",
+      "birthYear": 1949,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "On connaît la chanson",
+      "hint2": "Odile"
+    },
+    {
+      "id": "carole-bouquet",
+      "name": "Carole Bouquet",
+      "gender": "Femme",
+      "birthYear": 1957,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Action"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Mannequinat"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Trop belle pour toi",
+      "hint2": "Melina Havelock (Rien que pour vos yeux)"
+    },
+    {
+      "id": "mathieu-amalric",
+      "name": "Mathieu Amalric",
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Scaphandre et le Papillon",
+      "hint2": "Dominic Greene (James Bond)"
+    },
+    {
+      "id": "jean-hugues-anglade",
+      "name": "Jean-Hugues Anglade",
+      "gender": "Homme",
+      "birthYear": 1955,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "37°2 le matin",
+      "hint2": "Zorg"
+    },
+    {
+      "id": "jacques-villeret",
+      "name": "Jacques Villeret",
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Centre-Val de Loire",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Le Dîner de cons",
+      "hint2": "François Pignon"
+    },
+    {
+      "id": "lambert-wilson",
+      "name": "Lambert Wilson",
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Science-fiction"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Des hommes et des dieux",
+      "hint2": "Le Mérovingien (Matrix)"
+    },
+    {
+      "id": "samy-naceri",
+      "name": "Samy Naceri",
+      "aliases": [
+        "Saïd Naceri"
+      ],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Paris",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Taxi",
+      "hint2": "Daniel Morales"
+    },
+    {
+      "id": "frederic-diefenthal",
+      "name": "Frédéric Diefenthal",
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Action",
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Taxi",
+      "hint2": "Émilien Coutant-Kerbalec"
+    },
+    {
+      "id": "jean-pierre-darroussin",
+      "name": "Jean-Pierre Darroussin",
+      "gender": "Homme",
+      "birthYear": 1953,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Cœur des hommes",
+      "hint2": "Manu"
+    },
+    {
+      "id": "michele-laroque",
+      "name": "Michèle Laroque",
+      "gender": "Femme",
+      "birthYear": 1960,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Pédale douce",
+      "hint2": "Eva"
+    },
+    {
+      "id": "isabelle-carre",
+      "name": "Isabelle Carré",
+      "gender": "Femme",
+      "birthYear": 1971,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Écriture"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Se souvenir des belles choses",
+      "hint2": "Claire Poussin"
+    },
+    {
+      "id": "vincent-elbaz",
+      "name": "Vincent Elbaz",
+      "gender": "Homme",
+      "birthYear": 1971,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Vérité si je mens !",
+      "hint2": "Dov Mimran"
+    },
+    {
+      "id": "jonathan-cohen",
+      "name": "Jonathan Cohen",
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "La Flamme",
+      "hint2": "Serge le Mytho"
+    },
+    {
+      "id": "laurent-lafitte",
+      "name": "Laurent Lafitte",
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Elle",
+      "hint2": "Antoine (Les Petits Mouchoirs)"
+    },
+    {
+      "id": "benoit-magimel",
+      "name": "Benoît Magimel",
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Policier"
+      ],
+      "awards": 3,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "La Pianiste",
+      "hint2": "Walter Klemmer"
+    },
+    {
+      "id": "jean-pierre-marielle",
+      "name": "Jean-Pierre Marielle",
+      "gender": "Homme",
+      "birthYear": 1932,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Les Galettes de Pont-Aven",
+      "hint2": "Henri Serin"
+    },
+    {
+      "id": "bernard-blier",
+      "name": "Bernard Blier",
+      "gender": "Homme",
+      "birthYear": 1916,
+      "birthPlace": "Argentine",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Les Tontons flingueurs",
+      "hint2": "Raoul Volfoni"
+    },
+    {
+      "id": "francis-blanche",
+      "name": "Francis Blanche",
+      "gender": "Homme",
+      "birthYear": 1921,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Écriture"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Les Tontons flingueurs",
+      "hint2": "Maître Folace"
+    },
+    {
+      "id": "jacques-tati",
+      "name": "Jacques Tati",
+      "aliases": [
+        "Jacques Tatischeff"
+      ],
+      "gender": "Homme",
+      "birthYear": 1907,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Les Vacances de M. Hulot",
+      "hint2": "Monsieur Hulot"
+    },
+    {
+      "id": "jean-lefebvre",
+      "name": "Jean Lefebvre",
+      "gender": "Homme",
+      "birthYear": 1919,
+      "birthPlace": "Hauts-de-France",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Gendarme de Saint-Tropez",
+      "hint2": "Lucien Fougasse"
+    },
+    {
+      "id": "romane-bohringer",
+      "name": "Romane Bohringer",
+      "gender": "Femme",
+      "birthYear": 1973,
+      "birthPlace": "Hauts-de-France",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Les Nuits fauves",
+      "hint2": "Laura"
+    },
+    {
+      "id": "richard-berry",
+      "name": "Richard Berry",
+      "gender": "Homme",
+      "birthYear": 1950,
+      "birthPlace": "Paris",
+      "genres": [
+        "Policier",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Balance",
+      "hint2": "L'Inspecteur Palouzi"
+    },
+    {
+      "id": "patrick-bruel",
+      "name": "Patrick Bruel",
+      "aliases": [
+        "Patrick Benguigui"
+      ],
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Algérie",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Prénom",
+      "hint2": "Vincent Larchet"
+    },
+    {
+      "id": "alain-chabat",
+      "name": "Alain Chabat",
+      "aliases": [
+        "Chabat"
+      ],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Algérie",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Réalisation",
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Cité de la peur",
+      "hint2": "Serge Karamazov"
+    },
+    {
+      "id": "albert-dupontel",
+      "name": "Albert Dupontel",
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 4,
+      "otherJobs": [
+        "Réalisation",
+        "Humour"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Bernie",
+      "hint2": "Albert Maillard (Au revoir là-haut)"
+    },
+    {
+      "id": "edouard-baer",
+      "name": "Édouard Baer",
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Animation TV/radio"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Astérix et Obélix : Mission Cléopâtre",
+      "hint2": "Otis"
+    },
+    {
+      "id": "philippe-lacheau",
+      "name": "Philippe Lacheau",
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Action"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Babysitting",
+      "hint2": "Nicky Larson"
+    },
+    {
+      "id": "michael-youn",
+      "name": "Michaël Youn",
+      "aliases": [
+        "Michaël Benayoun",
+        "Michael Youn"
+      ],
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Humour",
+        "Chanson",
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Les 11 commandements",
+      "hint2": "Fatal Bazooka"
+    },
+    {
+      "id": "gerard-darmon",
+      "name": "Gérard Darmon",
+      "gender": "Homme",
+      "birthYear": 1948,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Policier"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Chanson"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Astérix et Obélix : Mission Cléopâtre",
+      "hint2": "Amonbofis"
+    },
+    {
+      "id": "claude-brasseur",
+      "name": "Claude Brasseur",
+      "gender": "Homme",
+      "birthYear": 1936,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 2,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "La Boum",
+      "hint2": "Daniel (Un éléphant ça trompe énormément)"
+    },
+    {
+      "id": "miou-miou",
+      "name": "Miou-Miou",
+      "aliases": [
+        "Sylvette Herry"
+      ],
+      "gender": "Femme",
+      "birthYear": 1950,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie",
+        "Drame"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Les Valseuses",
+      "hint2": "Marie-Ange"
+    },
+    {
+      "id": "anne-parillaud",
+      "name": "Anne Parillaud",
+      "gender": "Femme",
+      "birthYear": 1960,
+      "birthPlace": "Paris",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Nikita",
+      "hint2": "Nikita"
+    },
+    {
+      "id": "julie-delpy",
+      "name": "Julie Delpy",
+      "gender": "Femme",
+      "birthYear": 1969,
+      "birthPlace": "Paris",
+      "genres": [
+        "Romance",
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation",
+        "Scénario"
+      ],
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Before Sunrise",
+      "hint2": "Céline"
+    },
+    {
+      "id": "ludivine-sagnier",
+      "name": "Ludivine Sagnier",
+      "gender": "Femme",
+      "birthYear": 1979,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Thriller"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Swimming Pool",
+      "hint2": "La fée Clochette (Peter Pan)"
+    },
+    {
+      "id": "clemence-poesy",
+      "name": "Clémence Poésy",
+      "gender": "Femme",
+      "birthYear": 1982,
+      "birthPlace": "Île-de-France (hors Paris)",
+      "genres": [
+        "Drame",
+        "Fantastique"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Bons baisers de Bruges",
+      "hint2": "Fleur Delacour (Harry Potter)"
+    },
+    {
+      "id": "virginie-ledoyen",
+      "name": "Virginie Ledoyen",
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame",
+        "Aventure"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Plage",
+      "hint2": "Françoise"
+    },
+    {
+      "id": "jean-pierre-leaud",
+      "name": "Jean-Pierre Léaud",
+      "gender": "Homme",
+      "birthYear": 1944,
+      "birthPlace": "Paris",
+      "genres": [
+        "Drame"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Les Quatre Cents Coups",
+      "hint2": "Antoine Doinel"
+    },
+    {
+      "id": "marie-anne-chazel",
+      "name": "Marie-Anne Chazel",
+      "gender": "Femme",
+      "birthYear": 1951,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 0,
+      "otherJobs": [
+        "Réalisation"
+      ],
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Le Père Noël est une ordure",
+      "hint2": "Zézette"
+    },
+    {
+      "id": "anemone",
+      "name": "Anémone",
+      "aliases": [
+        "Anne Bourguignon"
+      ],
+      "gender": "Femme",
+      "birthYear": 1950,
+      "birthPlace": "Paris",
+      "genres": [
+        "Comédie"
+      ],
+      "awards": 1,
+      "otherJobs": [
+        "Aucune"
+      ],
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Père Noël est une ordure",
+      "hint2": "Thérèse"
+    }
+  ]
+}

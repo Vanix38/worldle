@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { FaCalendarDay, FaInfinity, FaRedo, FaTrophy } from "react-icons/fa";
+import { FaInfinity, FaRedo, FaTrophy } from "react-icons/fa";
 import type { DailyInfo } from "@/hooks/useDailyGame";
 import { formatDailyDate, msUntilParisMidnight } from "@/lib/daily";
 import { formatDuration } from "@/lib/leaderboard";
@@ -28,8 +28,9 @@ export function useCountdown(): string {
 }
 
 /**
- * Bandeau au-dessus de chaque plateau : « Défi du jour » tant qu'il n'est pas terminé,
- * puis « Mode infini » (sans retour possible au défi avant minuit).
+ * Ligne au-dessus de chaque plateau : « Défi du … » tant qu'il n'est pas terminé,
+ * puis « Parties aléatoires à volonté » (mode infini, sans retour au défi avant minuit).
+ * Pas de badge « Défi du jour / Mode infini » (retiré pour gagner de la place, Vanix 12-19).
  */
 export function DailyModeBar({ daily, className }: { daily: DailyInfo | null; className?: string }) {
   const countdown = useCountdown();
@@ -47,14 +48,6 @@ export function DailyModeBar({ daily, className }: { daily: DailyInfo | null; cl
 
   return (
     <div className={`flex flex-col items-center gap-1.5 ${className ?? ""}`}>
-      <span className="wd-btn-primary inline-flex min-h-[2.25rem] items-center gap-1.5 rounded-full px-4 text-sm font-semibold shadow-lg shadow-black/30">
-        {mode === "daily" ? (
-          <FaCalendarDay className="h-3.5 w-3.5 shrink-0" aria-hidden />
-        ) : (
-          <FaInfinity className="h-3.5 w-3.5 shrink-0" aria-hidden />
-        )}
-        {stripAccents(mode === "daily" ? "Défi du jour" : "Mode infini")}
-      </span>
       <p className="text-center text-xs text-gray-400">
         {stripAccents(status)}
         {daily.ranking ? (
