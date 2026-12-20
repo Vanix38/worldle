@@ -1,0 +1,6433 @@
+{
+  "id": "chanteurs-internationaux",
+  "name": "Chanteurs internationaux",
+  "category": "personnalites",
+  "gridFields": [
+    "gender",
+    "styles",
+    "nationality",
+    "continent",
+    "languages",
+    "birthYear",
+    "debutYear"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme, Femme ou Non-binaire."
+    },
+    "styles": {
+      "header": "Styles",
+      "fonction": "Multivalue",
+      "description": "Styles musicaux principaux (Pop, Rock, Rap, R&B, Soul, Country, Reggaeton, K-pop, Afrobeats…). Orange si au moins un style est commun."
+    },
+    "nationality": {
+      "header": "Nationalité",
+      "fonction": "Multivalue",
+      "description": "Nationalité(s) d'après Wikidata (double nationalité comprise). Orange si au moins une est commune."
+    },
+    "continent": {
+      "header": "Continent",
+      "fonction": "Classique",
+      "description": "Continent de la nationalité principale (Amérique du Nord, Amérique latine, Caraïbes, Europe, Afrique, Asie, Océanie)."
+    },
+    "languages": {
+      "header": "Langue",
+      "fonction": "Multivalue",
+      "description": "Langue(s) dans lesquelles l'artiste chante ses tubes. Orange si au moins une est commune."
+    },
+    "birthYear": {
+      "header": "Né(e) en",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance ; la flèche indique si l'artiste est né(e) avant ou après."
+    },
+    "debutYear": {
+      "header": "Débuts",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année des débuts de carrière musicale (Wikidata). La flèche indique si la carrière a commencé avant ou après."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort (décembre 2026)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Notoriété de l'artiste en France. Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom, autres orthographes et groupes, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Une chanson",
+        "icon": "FaMusic"
+      },
+      "description": "Une autre chanson connue de l'artiste (pas son plus grand tube)."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Son tube",
+        "icon": "FaCompactDisc"
+      },
+      "description": "Le tube le plus connu de l'artiste."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "styles": 1.0,
+    "nationality": 1.0,
+    "continent": 1.0,
+    "languages": 1.0,
+    "birthYear": 1.0,
+    "debutYear": 1.0,
+    "status": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.887,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "michael-jackson",
+      "name": "Michael Jackson",
+      "aliases": [
+        "Michael Joseph Jackson",
+        "Jackson 5"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "R&B",
+        "Funk"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1958,
+      "debutYear": 1964,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Beat It",
+      "hint2": "Billie Jean"
+    },
+    {
+      "id": "madonna",
+      "name": "Madonna",
+      "aliases": [
+        "Madonna Louise Ciccone"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Dance"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1958,
+      "debutYear": 1979,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Vogue",
+      "hint2": "Like a Virgin"
+    },
+    {
+      "id": "elvis-presley",
+      "name": "Elvis Presley",
+      "aliases": [
+        "Elvis Aaron Presley"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1935,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Love Me Tender",
+      "hint2": "Jailhouse Rock"
+    },
+    {
+      "id": "beyonce",
+      "name": "Beyoncé",
+      "aliases": [
+        "Beyonce Giselle Knowles",
+        "Destiny's Child",
+        "Beyonce"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1981,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Halo",
+      "hint2": "Crazy in Love"
+    },
+    {
+      "id": "rihanna",
+      "name": "Rihanna",
+      "aliases": [
+        "Robyn Rihanna Fenty"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "Barbade"
+      ],
+      "continent": "Caraïbes",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Diamonds",
+      "hint2": "Umbrella"
+    },
+    {
+      "id": "taylor-swift",
+      "name": "Taylor Swift",
+      "aliases": [
+        "Taylor Alison Swift"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Blank Space",
+      "hint2": "Shake It Off"
+    },
+    {
+      "id": "lady-gaga",
+      "name": "Lady Gaga",
+      "aliases": [
+        "Stefani Joanne Angelina Germanotta"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Dance"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Bad Romance",
+      "hint2": "Poker Face"
+    },
+    {
+      "id": "ed-sheeran",
+      "name": "Ed Sheeran",
+      "aliases": [
+        "Edward Christopher Sheeran"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Folk"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2004,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Perfect",
+      "hint2": "Shape of You"
+    },
+    {
+      "id": "adele",
+      "name": "Adele",
+      "aliases": [
+        "Adele Laurie Blue Adkins"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Soul"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Rolling in the Deep",
+      "hint2": "Hello"
+    },
+    {
+      "id": "shakira",
+      "name": "Shakira",
+      "aliases": [
+        "Shakira Isabel Mebarak Ripoll"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Colombie",
+        "Espagne"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1977,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Waka Waka",
+      "hint2": "Hips Don't Lie"
+    },
+    {
+      "id": "bruno-mars",
+      "name": "Bruno Mars",
+      "aliases": [
+        "Peter Gene Hernandez"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Funk",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1985,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Just the Way You Are",
+      "hint2": "Uptown Funk"
+    },
+    {
+      "id": "eminem",
+      "name": "Eminem",
+      "aliases": [
+        "Marshall Bruce Mathers III"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1972,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Without Me",
+      "hint2": "Lose Yourself"
+    },
+    {
+      "id": "justin-bieber",
+      "name": "Justin Bieber",
+      "aliases": [
+        "Justin Drew Bieber"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2007,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Sorry",
+      "hint2": "Baby"
+    },
+    {
+      "id": "britney-spears",
+      "name": "Britney Spears",
+      "aliases": [
+        "Britney Jean Spears"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1981,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Toxic",
+      "hint2": "...Baby One More Time"
+    },
+    {
+      "id": "freddie-mercury",
+      "name": "Freddie Mercury",
+      "aliases": [
+        "Queen"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1946,
+      "debutYear": 1969,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Don't Stop Me Now",
+      "hint2": "Bohemian Rhapsody"
+    },
+    {
+      "id": "whitney-houston",
+      "name": "Whitney Houston",
+      "aliases": [
+        "Whitney Elizabeth Houston"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1963,
+      "debutYear": 1976,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "I Wanna Dance with Somebody",
+      "hint2": "I Will Always Love You"
+    },
+    {
+      "id": "elton-john",
+      "name": "Elton John",
+      "aliases": [
+        "Reginald Kenneth Dwight"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1947,
+      "debutYear": 1962,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "I'm Still Standing",
+      "hint2": "Rocket Man"
+    },
+    {
+      "id": "bob-marley",
+      "name": "Bob Marley",
+      "aliases": [
+        "Robert Nesta Marley"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggae"
+      ],
+      "nationality": [
+        "Jamaïque"
+      ],
+      "continent": "Caraïbes",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1945,
+      "debutYear": 1962,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Could You Be Loved",
+      "hint2": "No Woman, No Cry"
+    },
+    {
+      "id": "ariana-grande",
+      "name": "Ariana Grande",
+      "aliases": [
+        "Ariana Grande-Butera"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "7 Rings",
+      "hint2": "Thank U, Next"
+    },
+    {
+      "id": "billie-eilish",
+      "name": "Billie Eilish",
+      "aliases": [
+        "Billie Eilish Pirate Baird O'Connell"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 2001,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Lovely",
+      "hint2": "Bad Guy"
+    },
+    {
+      "id": "dua-lipa",
+      "name": "Dua Lipa",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Dance"
+      ],
+      "nationality": [
+        "Royaume-Uni",
+        "Albanie",
+        "Kosovo"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Levitating",
+      "hint2": "New Rules"
+    },
+    {
+      "id": "the-weeknd",
+      "name": "The Weeknd",
+      "aliases": [
+        "Abel Makkonen Tesfaye"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Starboy",
+      "hint2": "Blinding Lights"
+    },
+    {
+      "id": "katy-perry",
+      "name": "Katy Perry",
+      "aliases": [
+        "Katheryn Elizabeth Hudson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1984,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Roar",
+      "hint2": "I Kissed a Girl"
+    },
+    {
+      "id": "drake",
+      "name": "Drake",
+      "aliases": [
+        "Aubrey Drake Graham"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "R&B"
+      ],
+      "nationality": [
+        "Canada",
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "God's Plan",
+      "hint2": "Hotline Bling"
+    },
+    {
+      "id": "frank-sinatra",
+      "name": "Frank Sinatra",
+      "aliases": [
+        "Francis Albert Sinatra"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Jazz",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis",
+        "Italie"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1915,
+      "debutYear": 1935,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Fly Me to the Moon",
+      "hint2": "My Way"
+    },
+    {
+      "id": "mariah-carey",
+      "name": "Mariah Carey",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1969,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Hero",
+      "hint2": "All I Want for Christmas Is You"
+    },
+    {
+      "id": "snoop-dogg",
+      "name": "Snoop Dogg",
+      "aliases": [
+        "Calvin Cordozar Broadus Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1991,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Young, Wild & Free",
+      "hint2": "Drop It Like It's Hot"
+    },
+    {
+      "id": "david-bowie",
+      "name": "David Bowie",
+      "aliases": [
+        "David Robert Jones"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1947,
+      "debutYear": 1964,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Space Oddity",
+      "hint2": "Heroes"
+    },
+    {
+      "id": "john-lennon",
+      "name": "John Lennon",
+      "aliases": [
+        "John Winston Lennon",
+        "The Beatles"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1940,
+      "debutYear": 1956,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Happy Xmas (War Is Over)",
+      "hint2": "Imagine"
+    },
+    {
+      "id": "tina-turner",
+      "name": "Tina Turner",
+      "aliases": [
+        "Anna Mae Bullock"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rock",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis",
+        "Suisse"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1939,
+      "debutYear": 1960,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Proud Mary",
+      "hint2": "The Best"
+    },
+    {
+      "id": "miley-cyrus",
+      "name": "Miley Cyrus",
+      "aliases": [
+        "Destiny Hope Cyrus"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Wrecking Ball",
+      "hint2": "Flowers"
+    },
+    {
+      "id": "harry-styles",
+      "name": "Harry Styles",
+      "aliases": [
+        "Harry Edward Styles",
+        "One Direction"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Watermelon Sugar",
+      "hint2": "As It Was"
+    },
+    {
+      "id": "kanye-west",
+      "name": "Kanye West",
+      "aliases": [
+        "Kanye Omari West",
+        "Ye"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1977,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Gold Digger",
+      "hint2": "Stronger"
+    },
+    {
+      "id": "bad-bunny",
+      "name": "Bad Bunny",
+      "aliases": [
+        "Benito Antonio Martínez Ocasio"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggaeton",
+        "Latino"
+      ],
+      "nationality": [
+        "Porto Rico",
+        "États-Unis"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Tití Me Preguntó",
+      "hint2": "Dákiti"
+    },
+    {
+      "id": "selena-gomez",
+      "name": "Selena Gomez",
+      "aliases": [
+        "Selena Marie Gomez"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Come & Get It",
+      "hint2": "Lose You to Love Me"
+    },
+    {
+      "id": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "aliases": [
+        "Jennifer Lynn Lopez"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Latino",
+        "Dance"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais",
+        "Espagnol"
+      ],
+      "birthYear": 1969,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jenny from the Block",
+      "hint2": "On the Floor"
+    },
+    {
+      "id": "stevie-wonder",
+      "name": "Stevie Wonder",
+      "aliases": [
+        "Stevland Hardaway Judkins"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Soul",
+        "Funk"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1950,
+      "debutYear": 1961,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Superstition",
+      "hint2": "Isn't She Lovely"
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "aliases": [
+        "Prince Rogers Nelson"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Funk",
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1958,
+      "debutYear": 1978,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Kiss",
+      "hint2": "Purple Rain"
+    },
+    {
+      "id": "ray-charles",
+      "name": "Ray Charles",
+      "aliases": [
+        "Raymond Charles Robinson",
+        "Ray Charles Robinson"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Soul",
+        "Jazz",
+        "Blues"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1930,
+      "debutYear": 1947,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Georgia on My Mind",
+      "hint2": "Hit the Road Jack"
+    },
+    {
+      "id": "aretha-franklin",
+      "name": "Aretha Franklin",
+      "gender": "Femme",
+      "styles": [
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1942,
+      "debutYear": 1956,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Think",
+      "hint2": "Respect"
+    },
+    {
+      "id": "louis-armstrong",
+      "name": "Louis Armstrong",
+      "aliases": [
+        "Louis Daniel Armstrong"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Jazz"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1901,
+      "debutYear": 1914,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Hello, Dolly!",
+      "hint2": "What a Wonderful World"
+    },
+    {
+      "id": "amy-winehouse",
+      "name": "Amy Winehouse",
+      "aliases": [
+        "Amy Jade Winehouse"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Soul",
+        "Jazz"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1983,
+      "debutYear": 2000,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Back to Black",
+      "hint2": "Rehab"
+    },
+    {
+      "id": "bob-dylan",
+      "name": "Bob Dylan",
+      "aliases": [
+        "Robert Allen Zimmerman"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Folk",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1941,
+      "debutYear": 1962,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Blowin' in the Wind",
+      "hint2": "Like a Rolling Stone"
+    },
+    {
+      "id": "bruce-springsteen",
+      "name": "Bruce Springsteen",
+      "aliases": [
+        "Bruce Frederick Joseph Springsteen"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1949,
+      "debutYear": 1969,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Dancing in the Dark",
+      "hint2": "Born in the U.S.A."
+    },
+    {
+      "id": "paul-mccartney",
+      "name": "Paul McCartney",
+      "aliases": [
+        "James Paul McCartney",
+        "The Beatles"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1942,
+      "debutYear": 1957,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Live and Let Die",
+      "hint2": "Yesterday"
+    },
+    {
+      "id": "mick-jagger",
+      "name": "Mick Jagger",
+      "aliases": [
+        "Michael Philip Jagger",
+        "The Rolling Stones"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1943,
+      "debutYear": 1960,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Angie",
+      "hint2": "(I Can't Get No) Satisfaction"
+    },
+    {
+      "id": "jon-bon-jovi",
+      "name": "Jon Bon Jovi",
+      "aliases": [
+        "John Francis Bongiovi Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1962,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "It's My Life",
+      "hint2": "Livin' on a Prayer"
+    },
+    {
+      "id": "kurt-cobain",
+      "name": "Kurt Cobain",
+      "aliases": [
+        "Nirvana"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1967,
+      "debutYear": 1982,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Come as You Are",
+      "hint2": "Smells Like Teen Spirit"
+    },
+    {
+      "id": "phil-collins",
+      "name": "Phil Collins",
+      "aliases": [
+        "Philip David Charles Collins",
+        "Genesis"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1951,
+      "debutYear": 1968,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Another Day in Paradise",
+      "hint2": "In the Air Tonight"
+    },
+    {
+      "id": "sting",
+      "name": "Sting",
+      "aliases": [
+        "Gordon Matthew Thomas Sumner",
+        "The Police"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1951,
+      "debutYear": 1971,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Englishman in New York",
+      "hint2": "Every Breath You Take"
+    },
+    {
+      "id": "george-michael",
+      "name": "George Michael",
+      "aliases": [
+        "Georgios Kyriacos Panayiotou",
+        "Wham!"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1963,
+      "debutYear": 1981,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Faith",
+      "hint2": "Careless Whisper"
+    },
+    {
+      "id": "justin-timberlake",
+      "name": "Justin Timberlake",
+      "aliases": [
+        "Justin Randall Timberlake",
+        "NSYNC"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1981,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "SexyBack",
+      "hint2": "Can't Stop the Feeling!"
+    },
+    {
+      "id": "christina-aguilera",
+      "name": "Christina Aguilera",
+      "aliases": [
+        "Christina María Aguilera",
+        "Christine María Aguilera"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1980,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Beautiful",
+      "hint2": "Genie in a Bottle"
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "aliases": [
+        "Alecia Beth Moore",
+        "P!nk"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1979,
+      "debutYear": 1995,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Try",
+      "hint2": "So What"
+    },
+    {
+      "id": "avril-lavigne",
+      "name": "Avril Lavigne",
+      "aliases": [
+        "Avril Ramona Lavigne"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Canada",
+        "France"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1984,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Girlfriend",
+      "hint2": "Complicated"
+    },
+    {
+      "id": "sia",
+      "name": "Sia",
+      "aliases": [
+        "Sia Kate Isobelle Furler"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Australie"
+      ],
+      "continent": "Océanie",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Cheap Thrills",
+      "hint2": "Chandelier"
+    },
+    {
+      "id": "lana-del-rey",
+      "name": "Lana Del Rey",
+      "aliases": [
+        "Elizabeth Woolridge Grant"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Indie"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Young and Beautiful",
+      "hint2": "Summertime Sadness"
+    },
+    {
+      "id": "post-malone",
+      "name": "Post Malone",
+      "aliases": [
+        "Austin Richard Post"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Circles",
+      "hint2": "Rockstar"
+    },
+    {
+      "id": "travis-scott",
+      "name": "Travis Scott",
+      "aliases": [
+        "Jacques Bermon Webster II"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Goosebumps",
+      "hint2": "Sicko Mode"
+    },
+    {
+      "id": "kendrick-lamar",
+      "name": "Kendrick Lamar",
+      "aliases": [
+        "Kendrick Lamar Duckworth"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Not Like Us",
+      "hint2": "Humble"
+    },
+    {
+      "id": "jay-z",
+      "name": "Jay-Z",
+      "aliases": [
+        "Shawn Corey Carter"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1969,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "99 Problems",
+      "hint2": "Empire State of Mind"
+    },
+    {
+      "id": "50-cent",
+      "name": "50 Cent",
+      "aliases": [
+        "Curtis James Jackson III"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Candy Shop",
+      "hint2": "In da Club"
+    },
+    {
+      "id": "2pac",
+      "name": "2Pac",
+      "aliases": [
+        "Parish Lesane Crooks",
+        "Tupac",
+        "Tupac Shakur",
+        "Makaveli"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1989,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Changes",
+      "hint2": "California Love"
+    },
+    {
+      "id": "dr-dre",
+      "name": "Dr. Dre",
+      "aliases": [
+        "Andre Romell Young"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1965,
+      "debutYear": 1984,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "The Next Episode",
+      "hint2": "Still D.R.E."
+    },
+    {
+      "id": "nicki-minaj",
+      "name": "Nicki Minaj",
+      "aliases": [
+        "Onika Tanya Maraj"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rap",
+        "Pop"
+      ],
+      "nationality": [
+        "Trinité-et-Tobago"
+      ],
+      "continent": "Caraïbes",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Starships",
+      "hint2": "Super Bass"
+    },
+    {
+      "id": "pharrell-williams",
+      "name": "Pharrell Williams",
+      "aliases": [
+        "Pharrell Lanscilo Williams"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "R&B",
+        "Funk"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1973,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Freedom",
+      "hint2": "Happy"
+    },
+    {
+      "id": "usher",
+      "name": "Usher",
+      "aliases": [
+        "Usher Raymond IV"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1978,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Burn",
+      "hint2": "Yeah!"
+    },
+    {
+      "id": "akon",
+      "name": "Akon",
+      "aliases": [
+        "Aliaune Damala Bouga Time Puru Nacka Lu Lu Lu Badara Akon Thiam"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "Sénégal",
+        "États-Unis"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1973,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Smack That",
+      "hint2": "Lonely"
+    },
+    {
+      "id": "pitbull",
+      "name": "Pitbull",
+      "aliases": [
+        "Armando Christian Pérez"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Latino",
+        "Rap",
+        "Dance"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais",
+        "Espagnol"
+      ],
+      "birthYear": 1981,
+      "debutYear": 1998,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Timber",
+      "hint2": "Give Me Everything"
+    },
+    {
+      "id": "enrique-iglesias",
+      "name": "Enrique Iglesias",
+      "aliases": [
+        "Enrique Miguel Iglesias Preysler"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Espagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1995,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Hero",
+      "hint2": "Bailando"
+    },
+    {
+      "id": "ricky-martin",
+      "name": "Ricky Martin",
+      "aliases": [
+        "Enrique José Martín Morales"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Porto Rico",
+        "États-Unis",
+        "Espagne"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1984,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Maria",
+      "hint2": "Livin' la Vida Loca"
+    },
+    {
+      "id": "camila-cabello",
+      "name": "Camila Cabello",
+      "aliases": [
+        "Karla Camila Cabello Estrabao"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Cuba",
+        "États-Unis",
+        "Mexique"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Anglais",
+        "Espagnol"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Señorita",
+      "hint2": "Havana"
+    },
+    {
+      "id": "jimi-hendrix",
+      "name": "Jimi Hendrix",
+      "aliases": [
+        "Johnny Allen Hendrix"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Blues"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1942,
+      "debutYear": 1965,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Hey Joe",
+      "hint2": "Purple Haze"
+    },
+    {
+      "id": "bryan-adams",
+      "name": "Bryan Adams",
+      "aliases": [
+        "Bryan Guy Adams"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Canada",
+        "Royaume-Uni"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1959,
+      "debutYear": 1975,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Summer of '69",
+      "hint2": "(Everything I Do) I Do It for You"
+    },
+    {
+      "id": "cher",
+      "name": "Cher",
+      "aliases": [
+        "Cheryl Sarkisian"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Dance"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1946,
+      "debutYear": 1963,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "If I Could Turn Back Time",
+      "hint2": "Believe"
+    },
+    {
+      "id": "kylie-minogue",
+      "name": "Kylie Minogue",
+      "aliases": [
+        "Kylie Ann Minogue"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Dance"
+      ],
+      "nationality": [
+        "Australie",
+        "Royaume-Uni"
+      ],
+      "continent": "Océanie",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1968,
+      "debutYear": 1979,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Padam Padam",
+      "hint2": "Can't Get You Out of My Head"
+    },
+    {
+      "id": "alicia-keys",
+      "name": "Alicia Keys",
+      "aliases": [
+        "Alicia Augello Cook"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1981,
+      "debutYear": 1985,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "No One",
+      "hint2": "Fallin'"
+    },
+    {
+      "id": "james-brown",
+      "name": "James Brown",
+      "aliases": [
+        "James Joseph Brown"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Funk",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1933,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Get Up (I Feel Like Being a) Sex Machine",
+      "hint2": "I Got You (I Feel Good)"
+    },
+    {
+      "id": "psy",
+      "name": "Psy",
+      "aliases": [
+        "PSY"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "K-pop"
+      ],
+      "nationality": [
+        "Corée du Sud"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Coréen"
+      ],
+      "birthYear": 1977,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Gentleman",
+      "hint2": "Gangnam Style"
+    },
+    {
+      "id": "ozzy-osbourne",
+      "name": "Ozzy Osbourne",
+      "aliases": [
+        "Black Sabbath"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Metal",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1948,
+      "debutYear": 1967,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Paranoid",
+      "hint2": "Crazy Train"
+    },
+    {
+      "id": "shawn-mendes",
+      "name": "Shawn Mendes",
+      "aliases": [
+        "Shawn Peter Raul Mendes"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "There's Nothing Holdin' Me Back",
+      "hint2": "Stitches"
+    },
+    {
+      "id": "doja-cat",
+      "name": "Doja Cat",
+      "aliases": [
+        "Amala Ratna Zandile Dlamini"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Paint the Town Red",
+      "hint2": "Say So"
+    },
+    {
+      "id": "cardi-b",
+      "name": "Cardi B",
+      "aliases": [
+        "Belcalis Marlenis Almánzar"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "WAP",
+      "hint2": "Bodak Yellow"
+    },
+    {
+      "id": "chris-brown",
+      "name": "Chris Brown",
+      "aliases": [
+        "Christopher Maurice Brown"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Look at Me Now",
+      "hint2": "Forever"
+    },
+    {
+      "id": "julio-iglesias",
+      "name": "Julio Iglesias",
+      "aliases": [
+        "Julio José Iglesias de la Cueva"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Espagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Espagnol",
+        "Français",
+        "Anglais"
+      ],
+      "birthYear": 1943,
+      "debutYear": 1968,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Hey!",
+      "hint2": "Vous les femmes"
+    },
+    {
+      "id": "daddy-yankee",
+      "name": "Daddy Yankee",
+      "aliases": [
+        "Ramón Luis Ayala Rodríguez"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggaeton"
+      ],
+      "nationality": [
+        "Porto Rico",
+        "États-Unis"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1976,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Despacito",
+      "hint2": "Gasolina"
+    },
+    {
+      "id": "luis-fonsi",
+      "name": "Luis Fonsi",
+      "gender": "Homme",
+      "styles": [
+        "Latino",
+        "Pop"
+      ],
+      "nationality": [
+        "Porto Rico",
+        "États-Unis"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1978,
+      "debutYear": 1998,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Échame la Culpa",
+      "hint2": "Despacito"
+    },
+    {
+      "id": "j-balvin",
+      "name": "J Balvin",
+      "gender": "Homme",
+      "styles": [
+        "Reggaeton"
+      ],
+      "nationality": [
+        "Colombie"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2004,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Safari",
+      "hint2": "Mi Gente"
+    },
+    {
+      "id": "karol-g",
+      "name": "Karol G",
+      "aliases": [
+        "Carolina Giraldo Navarro"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Reggaeton",
+        "Latino"
+      ],
+      "nationality": [
+        "Colombie"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Bichota",
+      "hint2": "Tusa"
+    },
+    {
+      "id": "rosalia",
+      "name": "Rosalía",
+      "aliases": [
+        "Rosalía Vila Tobella",
+        "Rosalia"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Flamenco",
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Espagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Malamente",
+      "hint2": "Despechá"
+    },
+    {
+      "id": "maluma",
+      "name": "Maluma",
+      "aliases": [
+        "Juan Luis Londoño Arias"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggaeton"
+      ],
+      "nationality": [
+        "Colombie"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Felices los 4",
+      "hint2": "Hawái"
+    },
+    {
+      "id": "lil-nas-x",
+      "name": "Lil Nas X",
+      "aliases": [
+        "Montero Lamar Hill"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1999,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Montero (Call Me by Your Name)",
+      "hint2": "Old Town Road"
+    },
+    {
+      "id": "olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "aliases": [
+        "Olivia Isabel Rodrigo"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 2003,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Good 4 U",
+      "hint2": "Drivers License"
+    },
+    {
+      "id": "sabrina-carpenter",
+      "name": "Sabrina Carpenter",
+      "aliases": [
+        "Sabrina Annlynn Carpenter"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1999,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Please Please Please",
+      "hint2": "Espresso"
+    },
+    {
+      "id": "sza",
+      "name": "SZA",
+      "aliases": [
+        "queen"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Snooze",
+      "hint2": "Kill Bill"
+    },
+    {
+      "id": "halsey",
+      "name": "Halsey",
+      "aliases": [
+        "Ashley Nicolette Frangipane"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Closer",
+      "hint2": "Without Me"
+    },
+    {
+      "id": "lorde",
+      "name": "Lorde",
+      "aliases": [
+        "Ella Marija Lani Yelich-O'Connor"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Indie"
+      ],
+      "nationality": [
+        "Nouvelle-Zélande",
+        "Croatie"
+      ],
+      "continent": "Océanie",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Green Light",
+      "hint2": "Royals"
+    },
+    {
+      "id": "ellie-goulding",
+      "name": "Ellie Goulding",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Burn",
+      "hint2": "Love Me like You Do"
+    },
+    {
+      "id": "jessie-j",
+      "name": "Jessie J",
+      "aliases": [
+        "Jessica Ellen Cornish"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1988,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Bang Bang",
+      "hint2": "Price Tag"
+    },
+    {
+      "id": "meghan-trainor",
+      "name": "Meghan Trainor",
+      "aliases": [
+        "Meghan Elizabeth Trainor"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Lips Are Movin",
+      "hint2": "All About That Bass"
+    },
+    {
+      "id": "kesha",
+      "name": "Kesha",
+      "aliases": [
+        "Kesha Rose Sebert"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Dance"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Die Young",
+      "hint2": "Tik Tok"
+    },
+    {
+      "id": "will-i-am",
+      "name": "will.i.am",
+      "aliases": [
+        "William James Adams Jr.",
+        "Will I Am",
+        "Black Eyed Peas"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rap",
+        "Électro"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "This Is Love",
+      "hint2": "Scream & Shout"
+    },
+    {
+      "id": "gwen-stefani",
+      "name": "Gwen Stefani",
+      "aliases": [
+        "Gwen Renée Stefani",
+        "No Doubt"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1969,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rich Girl",
+      "hint2": "Hollaback Girl"
+    },
+    {
+      "id": "janet-jackson",
+      "name": "Janet Jackson",
+      "aliases": [
+        "Janet Damita Jo Jackson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1966,
+      "debutYear": 1974,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "All for You",
+      "hint2": "Rhythm Nation"
+    },
+    {
+      "id": "lionel-richie",
+      "name": "Lionel Richie",
+      "aliases": [
+        "Lionel Brockman Richie, Jr.",
+        "Commodores"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1949,
+      "debutYear": 1968,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "All Night Long (All Night)",
+      "hint2": "Hello"
+    },
+    {
+      "id": "marvin-gaye",
+      "name": "Marvin Gaye",
+      "aliases": [
+        "Marvin Pentz Gay, Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1939,
+      "debutYear": 1959,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Let's Get It On",
+      "hint2": "Sexual Healing"
+    },
+    {
+      "id": "barry-white",
+      "name": "Barry White",
+      "aliases": [
+        "Barry Eugene Carter"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Soul",
+        "Disco"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1944,
+      "debutYear": 1960,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "You're the First, the Last, My Everything",
+      "hint2": "Can't Get Enough of Your Love, Babe"
+    },
+    {
+      "id": "diana-ross",
+      "name": "Diana Ross",
+      "aliases": [
+        "Diana Ernestine Earle Ross",
+        "The Supremes"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Soul",
+        "Disco",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1944,
+      "debutYear": 1959,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Upside Down",
+      "hint2": "I'm Coming Out"
+    },
+    {
+      "id": "donna-summer",
+      "name": "Donna Summer",
+      "aliases": [
+        "LaDonna Adrian Gaines"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Disco"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1948,
+      "debutYear": 1968,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Hot Stuff",
+      "hint2": "I Feel Love"
+    },
+    {
+      "id": "gloria-gaynor",
+      "name": "Gloria Gaynor",
+      "aliases": [
+        "Gloria Fowles"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Disco"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1943,
+      "debutYear": 1965,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Never Can Say Goodbye",
+      "hint2": "I Will Survive"
+    },
+    {
+      "id": "dolly-parton",
+      "name": "Dolly Parton",
+      "aliases": [
+        "Dolly Rebecca Parton"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1946,
+      "debutYear": 1959,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "9 to 5",
+      "hint2": "Jolene"
+    },
+    {
+      "id": "johnny-cash",
+      "name": "Johnny Cash",
+      "aliases": [
+        "J. R. Cash"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1932,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Hurt",
+      "hint2": "Ring of Fire"
+    },
+    {
+      "id": "shania-twain",
+      "name": "Shania Twain",
+      "aliases": [
+        "Eilleen Regina Edwards"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Country",
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1965,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "You're Still the One",
+      "hint2": "Man! I Feel Like a Woman!"
+    },
+    {
+      "id": "chuck-berry",
+      "name": "Chuck Berry",
+      "aliases": [
+        "Charles Edward Anderson Berry"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1926,
+      "debutYear": 1953,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Roll Over Beethoven",
+      "hint2": "Johnny B. Goode"
+    },
+    {
+      "id": "janis-joplin",
+      "name": "Janis Joplin",
+      "aliases": [
+        "Janis Lyn Joplin"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rock",
+        "Blues"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1943,
+      "debutYear": 1962,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Piece of My Heart",
+      "hint2": "Me and Bobby McGee"
+    },
+    {
+      "id": "jim-morrison",
+      "name": "Jim Morrison",
+      "aliases": [
+        "The Doors"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1943,
+      "debutYear": 1965,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Riders on the Storm",
+      "hint2": "Light My Fire"
+    },
+    {
+      "id": "eric-clapton",
+      "name": "Eric Clapton",
+      "aliases": [
+        "Eric Patrick Clapton"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Blues"
+      ],
+      "nationality": [
+        "Royaume-Uni",
+        "États-Unis"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1945,
+      "debutYear": 1962,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Layla",
+      "hint2": "Tears in Heaven"
+    },
+    {
+      "id": "rod-stewart",
+      "name": "Rod Stewart",
+      "aliases": [
+        "Roderick David Stewart"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1945,
+      "debutYear": 1961,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sailing",
+      "hint2": "Da Ya Think I'm Sexy?"
+    },
+    {
+      "id": "billy-joel",
+      "name": "Billy Joel",
+      "aliases": [
+        "William Martin Joel"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1949,
+      "debutYear": 1964,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "We Didn't Start the Fire",
+      "hint2": "Piano Man"
+    },
+    {
+      "id": "joe-cocker",
+      "name": "Joe Cocker",
+      "aliases": [
+        "John Robert Cocker"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Soul"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1944,
+      "debutYear": 1960,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Unchain My Heart",
+      "hint2": "You Can Leave Your Hat On"
+    },
+    {
+      "id": "lenny-kravitz",
+      "name": "Lenny Kravitz",
+      "aliases": [
+        "Leonard Albert Kravitz"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1964,
+      "debutYear": 1981,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Fly Away",
+      "hint2": "Are You Gonna Go My Way"
+    },
+    {
+      "id": "robbie-williams",
+      "name": "Robbie Williams",
+      "aliases": [
+        "Robert Peter Williams"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1974,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Feel",
+      "hint2": "Angels"
+    },
+    {
+      "id": "bono",
+      "name": "Bono",
+      "aliases": [
+        "Paul David Hewson",
+        "U2"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Irlande"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1960,
+      "debutYear": 1976,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sunday Bloody Sunday",
+      "hint2": "With or Without You"
+    },
+    {
+      "id": "axl-rose",
+      "name": "Axl Rose",
+      "aliases": [
+        "William Bruce Rose Jr.",
+        "Guns N' Roses"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1962,
+      "debutYear": 1982,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Welcome to the Jungle",
+      "hint2": "Sweet Child o' Mine"
+    },
+    {
+      "id": "chester-bennington",
+      "name": "Chester Bennington",
+      "aliases": [
+        "Chester Charles Bennington",
+        "Linkin Park"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Metal"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1976,
+      "debutYear": 1992,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Numb",
+      "hint2": "In the End"
+    },
+    {
+      "id": "chris-martin",
+      "name": "Chris Martin",
+      "aliases": [
+        "Coldplay"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1977,
+      "debutYear": 1997,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Yellow",
+      "hint2": "Viva la Vida"
+    },
+    {
+      "id": "adam-levine",
+      "name": "Adam Levine",
+      "aliases": [
+        "Adam Noah Levine",
+        "Maroon 5"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1979,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sugar",
+      "hint2": "Moves like Jagger"
+    },
+    {
+      "id": "leonard-cohen",
+      "name": "Leonard Cohen",
+      "aliases": [
+        "Leonard Norman Cohen"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Folk"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1934,
+      "debutYear": 1956,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Suzanne",
+      "hint2": "Hallelujah"
+    },
+    {
+      "id": "nina-simone",
+      "name": "Nina Simone",
+      "aliases": [
+        "Eunice Kathleen Waymon"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Jazz",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1933,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "My Baby Just Cares for Me",
+      "hint2": "Feeling Good"
+    },
+    {
+      "id": "michael-buble",
+      "name": "Michael Bublé",
+      "aliases": [
+        "Michael Steven Bublé",
+        "Michael Buble"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Jazz",
+        "Pop"
+      ],
+      "nationality": [
+        "Canada",
+        "Italie"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Haven't Met You Yet",
+      "hint2": "Feeling Good"
+    },
+    {
+      "id": "andrea-bocelli",
+      "name": "Andrea Bocelli",
+      "gender": "Homme",
+      "styles": [
+        "Opéra",
+        "Pop"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Italien"
+      ],
+      "birthYear": 1958,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Vivo per lei",
+      "hint2": "Con te partirò"
+    },
+    {
+      "id": "luciano-pavarotti",
+      "name": "Luciano Pavarotti",
+      "gender": "Homme",
+      "styles": [
+        "Opéra"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Italien"
+      ],
+      "birthYear": 1935,
+      "debutYear": 1955,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "La donna è mobile",
+      "hint2": "Nessun dorma"
+    },
+    {
+      "id": "bjork",
+      "name": "Björk",
+      "aliases": [
+        "Bjork"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Électro",
+        "Pop"
+      ],
+      "nationality": [
+        "Islande"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais",
+        "Islandais"
+      ],
+      "birthYear": 1965,
+      "debutYear": 1977,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Army of Me",
+      "hint2": "It's Oh So Quiet"
+    },
+    {
+      "id": "burna-boy",
+      "name": "Burna Boy",
+      "aliases": [
+        "Damini Ebunoluwa Ogulu"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Afrobeats"
+      ],
+      "nationality": [
+        "Nigeria"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ye",
+      "hint2": "Last Last"
+    },
+    {
+      "id": "rema",
+      "name": "Rema",
+      "aliases": [
+        "Divine Ikubor"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Afrobeats"
+      ],
+      "nationality": [
+        "Nigeria"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2019,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Dumebi",
+      "hint2": "Calm Down"
+    },
+    {
+      "id": "youssou-n-dour",
+      "name": "Youssou N'Dour",
+      "gender": "Homme",
+      "styles": [
+        "Musique africaine"
+      ],
+      "nationality": [
+        "Sénégal"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Wolof",
+        "Anglais"
+      ],
+      "birthYear": 1959,
+      "debutYear": 1971,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Shaking the Tree",
+      "hint2": "7 Seconds"
+    },
+    {
+      "id": "jungkook",
+      "name": "Jungkook",
+      "aliases": [
+        "Jung Kook",
+        "BTS"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "K-pop"
+      ],
+      "nationality": [
+        "Corée du Sud"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Anglais",
+        "Coréen"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Standing Next to You",
+      "hint2": "Seven"
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "aliases": [
+        "Blackpink",
+        "Lalisa Manobal"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "K-pop",
+        "Rap"
+      ],
+      "nationality": [
+        "Thaïlande"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Anglais",
+        "Coréen"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Lalisa",
+      "hint2": "Money"
+    },
+    {
+      "id": "rose",
+      "name": "Rosé",
+      "aliases": [
+        "Roseanne Park",
+        "Blackpink"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "K-pop"
+      ],
+      "nationality": [
+        "Corée du Sud",
+        "Nouvelle-Zélande"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Anglais",
+        "Coréen"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "On the Ground",
+      "hint2": "APT."
+    },
+    {
+      "id": "jennie",
+      "name": "Jennie",
+      "aliases": [
+        "Kim Jennie",
+        "Blackpink",
+        "Jennie Kim"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "K-pop"
+      ],
+      "nationality": [
+        "Corée du Sud"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Anglais",
+        "Coréen"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Like Jennie",
+      "hint2": "Solo"
+    },
+    {
+      "id": "alanis-morissette",
+      "name": "Alanis Morissette",
+      "gender": "Femme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Canada",
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1974,
+      "debutYear": 1991,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "You Oughta Know",
+      "hint2": "Ironic"
+    },
+    {
+      "id": "nelly-furtado",
+      "name": "Nelly Furtado",
+      "aliases": [
+        "Nelly Kim Furtado"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Canada",
+        "Portugal"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1978,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Say It Right",
+      "hint2": "Maneater"
+    },
+    {
+      "id": "carly-rae-jepsen",
+      "name": "Carly Rae Jepsen",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2007,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "I Really Like You",
+      "hint2": "Call Me Maybe"
+    },
+    {
+      "id": "james-blunt",
+      "name": "James Blunt",
+      "aliases": [
+        "James Hillier Blount"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Folk"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1974,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "1973",
+      "hint2": "You're Beautiful"
+    },
+    {
+      "id": "lewis-capaldi",
+      "name": "Lewis Capaldi",
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2017,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Before You Go",
+      "hint2": "Someone You Loved"
+    },
+    {
+      "id": "zayn",
+      "name": "Zayn",
+      "aliases": [
+        "Zain Javadd Malik",
+        "Zayn Malik",
+        "One Direction"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Dusk Till Dawn",
+      "hint2": "Pillowtalk"
+    },
+    {
+      "id": "hozier",
+      "name": "Hozier",
+      "aliases": [
+        "Andrew John Hozier-Byrne"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Soul"
+      ],
+      "nationality": [
+        "Irlande"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Too Sweet",
+      "hint2": "Take Me to Church"
+    },
+    {
+      "id": "sinead-o-connor",
+      "name": "Sinéad O'Connor",
+      "aliases": [
+        "Sinéad Marie Bernadette O'Connor",
+        "Sinead O'Connor"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Irlande"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1966,
+      "debutYear": 1986,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Mandinka",
+      "hint2": "Nothing Compares 2 U"
+    },
+    {
+      "id": "dolores-o-riordan",
+      "name": "Dolores O'Riordan",
+      "aliases": [
+        "Dolores Mary Eileen O'Riordan",
+        "The Cranberries"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Irlande"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1989,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Linger",
+      "hint2": "Zombie"
+    },
+    {
+      "id": "enya",
+      "name": "Enya",
+      "aliases": [
+        "Eithne Pádraigín Ní Bhraonáin"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "New age"
+      ],
+      "nationality": [
+        "Irlande"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1961,
+      "debutYear": 1980,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Orinoco Flow",
+      "hint2": "Only Time"
+    },
+    {
+      "id": "bonnie-tyler",
+      "name": "Bonnie Tyler",
+      "aliases": [
+        "Gaynor Hopkins"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rock",
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1951,
+      "debutYear": 1975,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "It's a Heartache",
+      "hint2": "Total Eclipse of the Heart"
+    },
+    {
+      "id": "kate-bush",
+      "name": "Kate Bush",
+      "aliases": [
+        "Catherine Bush"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1958,
+      "debutYear": 1975,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Wuthering Heights",
+      "hint2": "Running Up That Hill"
+    },
+    {
+      "id": "annie-lennox",
+      "name": "Annie Lennox",
+      "aliases": [
+        "Eurythmics"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1954,
+      "debutYear": 1976,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "No More I Love You's",
+      "hint2": "Sweet Dreams (Are Made of This)"
+    },
+    {
+      "id": "seal",
+      "name": "Seal",
+      "aliases": [
+        "Seal Henry Olusegun Olumide Adeola Samuel"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Soul"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1963,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Crazy",
+      "hint2": "Kiss from a Rose"
+    },
+    {
+      "id": "lizzo",
+      "name": "Lizzo",
+      "aliases": [
+        "Melissa Viviane Jefferson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "About Damn Time",
+      "hint2": "Truth Hurts"
+    },
+    {
+      "id": "lil-wayne",
+      "name": "Lil Wayne",
+      "aliases": [
+        "Dwayne Michael Carter Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1982,
+      "debutYear": 1991,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "A Milli",
+      "hint2": "Lollipop"
+    },
+    {
+      "id": "wiz-khalifa",
+      "name": "Wiz Khalifa",
+      "aliases": [
+        "Cameron Jibril Thomaz"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Black and Yellow",
+      "hint2": "See You Again"
+    },
+    {
+      "id": "xxxtentacion",
+      "name": "XXXTentacion",
+      "aliases": [
+        "Jahseh Dwayne Ricardo Onfroy"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2013,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Moonlight",
+      "hint2": "Sad!"
+    },
+    {
+      "id": "juice-wrld",
+      "name": "Juice Wrld",
+      "aliases": [
+        "Jarad Anthony Higgins"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2015,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Robbery",
+      "hint2": "Lucid Dreams"
+    },
+    {
+      "id": "coolio",
+      "name": "Coolio",
+      "aliases": [
+        "Artis Leon Ivey Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1963,
+      "debutYear": 1987,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Fantastic Voyage",
+      "hint2": "Gangsta's Paradise"
+    },
+    {
+      "id": "childish-gambino",
+      "name": "Childish Gambino",
+      "aliases": [
+        "Donald Glover"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1983,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Redbone",
+      "hint2": "This Is America"
+    },
+    {
+      "id": "john-legend",
+      "name": "John Legend",
+      "aliases": [
+        "John Roger Stephens"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1978,
+      "debutYear": 2000,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ordinary People",
+      "hint2": "All of Me"
+    },
+    {
+      "id": "jason-derulo",
+      "name": "Jason Derulo",
+      "aliases": [
+        "Jason Joel Desrouleaux"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Want to Want Me",
+      "hint2": "Talk Dirty"
+    },
+    {
+      "id": "flo-rida",
+      "name": "Flo Rida",
+      "aliases": [
+        "Tramar Lacel Dillard"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1979,
+      "debutYear": 2000,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Whistle",
+      "hint2": "Low"
+    },
+    {
+      "id": "sean-paul",
+      "name": "Sean Paul",
+      "aliases": [
+        "Sean Paul Ryan Francis Henriques"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggae"
+      ],
+      "nationality": [
+        "Jamaïque"
+      ],
+      "continent": "Caraïbes",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1973,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Get Busy",
+      "hint2": "Temperature"
+    },
+    {
+      "id": "shaggy",
+      "name": "Shaggy",
+      "gender": "Homme",
+      "styles": [
+        "Reggae"
+      ],
+      "nationality": [
+        "Jamaïque"
+      ],
+      "continent": "Caraïbes",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1968,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Boombastic",
+      "hint2": "It Wasn't Me"
+    },
+    {
+      "id": "kelly-clarkson",
+      "name": "Kelly Clarkson",
+      "aliases": [
+        "Kelly Brianne Clarkson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Stronger (What Doesn't Kill You)",
+      "hint2": "Since U Been Gone"
+    },
+    {
+      "id": "demi-lovato",
+      "name": "Demi Lovato",
+      "aliases": [
+        "Demetria Devonne Lovato"
+      ],
+      "gender": "Non-binaire",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Heart Attack",
+      "hint2": "Sorry Not Sorry"
+    },
+    {
+      "id": "cyndi-lauper",
+      "name": "Cyndi Lauper",
+      "aliases": [
+        "Cynthia Ann Stephanie Lauper"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1953,
+      "debutYear": 1977,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Time After Time",
+      "hint2": "Girls Just Want to Have Fun"
+    },
+    {
+      "id": "steven-tyler",
+      "name": "Steven Tyler",
+      "aliases": [
+        "Steven Victor Tallarico",
+        "Aerosmith"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1948,
+      "debutYear": 1964,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Dream On",
+      "hint2": "I Don't Want to Miss a Thing"
+    },
+    {
+      "id": "mika",
+      "name": "Mika",
+      "aliases": [
+        "Michael Holbrook Penniman Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni",
+        "Liban",
+        "États-Unis"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais",
+        "Français"
+      ],
+      "birthYear": 1983,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Grace Kelly",
+      "hint2": "Relax, Take It Easy"
+    },
+    {
+      "id": "ozuna",
+      "name": "Ozuna",
+      "aliases": [
+        "Juan Carlos Ozuna Rosado"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggaeton"
+      ],
+      "nationality": [
+        "Porto Rico",
+        "États-Unis"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Te Boté",
+      "hint2": "Taki Taki"
+    },
+    {
+      "id": "marc-anthony",
+      "name": "Marc Anthony",
+      "aliases": [
+        "Marco Antonio Muñiz Quiñones"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Salsa",
+        "Latino"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1968,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "I Need to Know",
+      "hint2": "Vivir Mi Vida"
+    },
+    {
+      "id": "gloria-estefan",
+      "name": "Gloria Estefan",
+      "aliases": [
+        "Gloria María Milagrosa Fajardo García"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Cuba",
+        "États-Unis"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1957,
+      "debutYear": 1977,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Rhythm Is Gonna Get You",
+      "hint2": "Conga"
+    },
+    {
+      "id": "celia-cruz",
+      "name": "Celia Cruz",
+      "aliases": [
+        "Úrsula Hilaria Celia de la Caridad de la Santísima Trinidad Cruz Alfonso",
+        "Reine de la salsa"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Salsa"
+      ],
+      "nationality": [
+        "Cuba",
+        "États-Unis"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1924,
+      "debutYear": 1948,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Quimbara",
+      "hint2": "La vida es un carnaval"
+    },
+    {
+      "id": "charli-xcx",
+      "name": "Charli XCX",
+      "aliases": [
+        "Charlotte Emma Aitchison"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "360",
+      "hint2": "Boom Clap"
+    },
+    {
+      "id": "chappell-roan",
+      "name": "Chappell Roan",
+      "aliases": [
+        "Kayleigh Rose Amstutz"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Pink Pony Club",
+      "hint2": "Good Luck, Babe!"
+    },
+    {
+      "id": "rita-ora",
+      "name": "Rita Ora",
+      "aliases": [
+        "Rita Sahatçiu"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni",
+        "Kosovo"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2004,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Your Song",
+      "hint2": "Anywhere"
+    },
+    {
+      "id": "fergie",
+      "name": "Fergie",
+      "aliases": [
+        "Stacy Ann Ferguson",
+        "Black Eyed Peas"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Big Girls Don't Cry",
+      "hint2": "Fergalicious"
+    },
+    {
+      "id": "mary-j-blige",
+      "name": "Mary J. Blige",
+      "aliases": [
+        "Mary Jane Blige"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Be Without You",
+      "hint2": "Family Affair"
+    },
+    {
+      "id": "lauryn-hill",
+      "name": "Lauryn Hill",
+      "aliases": [
+        "Lauryn Noelle Hill",
+        "Fugees"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Rap",
+        "Soul"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ex-Factor",
+      "hint2": "Doo Wop (That Thing)"
+    },
+    {
+      "id": "barbra-streisand",
+      "name": "Barbra Streisand",
+      "aliases": [
+        "Barbara Joan Streisand"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1942,
+      "debutYear": 1960,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "The Way We Were",
+      "hint2": "Woman in Love"
+    },
+    {
+      "id": "kenny-rogers",
+      "name": "Kenny Rogers",
+      "aliases": [
+        "Kenneth Donald Rogers"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1938,
+      "debutYear": 1958,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Islands in the Stream",
+      "hint2": "The Gambler"
+    },
+    {
+      "id": "willie-nelson",
+      "name": "Willie Nelson",
+      "aliases": [
+        "Willie Hugh Nelson"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Country"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1933,
+      "debutYear": 1956,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Always on My Mind",
+      "hint2": "On the Road Again"
+    },
+    {
+      "id": "little-richard",
+      "name": "Little Richard",
+      "aliases": [
+        "Richard Wayne Penniman"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1932,
+      "debutYear": 1951,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Long Tall Sally",
+      "hint2": "Tutti Frutti"
+    },
+    {
+      "id": "jerry-lee-lewis",
+      "name": "Jerry Lee Lewis",
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1935,
+      "debutYear": 1949,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Whole Lotta Shakin' Goin' On",
+      "hint2": "Great Balls of Fire"
+    },
+    {
+      "id": "roy-orbison",
+      "name": "Roy Orbison",
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1936,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Crying",
+      "hint2": "Oh, Pretty Woman"
+    },
+    {
+      "id": "neil-young",
+      "name": "Neil Young",
+      "aliases": [
+        "Neil Percival Young"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Folk"
+      ],
+      "nationality": [
+        "Canada",
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1945,
+      "debutYear": 1961,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Rockin' in the Free World",
+      "hint2": "Heart of Gold"
+    },
+    {
+      "id": "tom-jones",
+      "name": "Tom Jones",
+      "aliases": [
+        "Thomas Jones Woodward"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1940,
+      "debutYear": 1964,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "It's Not Unusual",
+      "hint2": "Sex Bomb"
+    },
+    {
+      "id": "dean-martin",
+      "name": "Dean Martin",
+      "aliases": [
+        "Dino Paul Crocetti"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Jazz",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1917,
+      "debutYear": 1932,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Let It Snow! Let It Snow! Let It Snow!",
+      "hint2": "That's Amore"
+    },
+    {
+      "id": "nat-king-cole",
+      "name": "Nat King Cole",
+      "aliases": [
+        "Nathaniel Adams Coles"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Jazz"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1919,
+      "debutYear": 1934,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "L-O-V-E",
+      "hint2": "Unforgettable"
+    },
+    {
+      "id": "ella-fitzgerald",
+      "name": "Ella Fitzgerald",
+      "aliases": [
+        "Ella Jane Fitzgerald"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Jazz"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1917,
+      "debutYear": 1934,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Summertime",
+      "hint2": "Dream a Little Dream of Me"
+    },
+    {
+      "id": "billie-holiday",
+      "name": "Billie Holiday",
+      "aliases": [
+        "Eleanora Fagan"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Jazz"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1915,
+      "debutYear": 1933,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "God Bless the Child",
+      "hint2": "Strange Fruit"
+    },
+    {
+      "id": "bing-crosby",
+      "name": "Bing Crosby",
+      "aliases": [
+        "Harry Lillis Crosby"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Jazz",
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1903,
+      "debutYear": 1923,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Swinging on a Star",
+      "hint2": "White Christmas"
+    },
+    {
+      "id": "eros-ramazzotti",
+      "name": "Eros Ramazzotti",
+      "aliases": [
+        "Eros Luciano Walter Ramazzotti"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Italien"
+      ],
+      "birthYear": 1963,
+      "debutYear": 1980,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Se bastasse una canzone",
+      "hint2": "Più bella cosa"
+    },
+    {
+      "id": "laura-pausini",
+      "name": "Laura Pausini",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Italien"
+      ],
+      "birthYear": 1974,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Strani amori",
+      "hint2": "La solitudine"
+    },
+    {
+      "id": "damiano-david",
+      "name": "Damiano David",
+      "aliases": [
+        "Måneskin"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Pop"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais",
+        "Italien"
+      ],
+      "birthYear": 1999,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Born with a Broken Heart",
+      "hint2": "Beggin'"
+    },
+    {
+      "id": "zara-larsson",
+      "name": "Zara Larsson",
+      "aliases": [
+        "Zara Maria Larsson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Suède"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Never Forget You",
+      "hint2": "Lush Life"
+    },
+    {
+      "id": "tove-lo",
+      "name": "Tove Lo",
+      "aliases": [
+        "Ebba Tove Elsa Nilsson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Suède"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Talking Body",
+      "hint2": "Habits (Stay High)"
+    },
+    {
+      "id": "nena",
+      "name": "Nena",
+      "aliases": [
+        "Gabriele Susanne Kerner"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Allemagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Allemand"
+      ],
+      "birthYear": 1960,
+      "debutYear": 1978,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Irgendwie, irgendwo, irgendwann",
+      "hint2": "99 Luftballons"
+    },
+    {
+      "id": "falco",
+      "name": "Falco",
+      "aliases": [
+        "Johann Hölzel"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Autriche"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Allemand"
+      ],
+      "birthYear": 1957,
+      "debutYear": 1977,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Der Kommissar",
+      "hint2": "Rock Me Amadeus"
+    },
+    {
+      "id": "till-lindemann",
+      "name": "Till Lindemann",
+      "aliases": [
+        "Rammstein"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Metal"
+      ],
+      "nationality": [
+        "Allemagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Allemand"
+      ],
+      "birthYear": 1963,
+      "debutYear": 1981,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Sonne",
+      "hint2": "Du hast"
+    },
+    {
+      "id": "lou-bega",
+      "name": "Lou Bega",
+      "aliases": [
+        "David Lubega Balemezi"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Allemagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "I Got a Girl",
+      "hint2": "Mambo No. 5"
+    },
+    {
+      "id": "juanes",
+      "name": "Juanes",
+      "aliases": [
+        "Juan Esteban Aristizábal Vásquez"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock",
+        "Latino"
+      ],
+      "nationality": [
+        "Colombie"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1972,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "A Dios le pido",
+      "hint2": "La camisa negra"
+    },
+    {
+      "id": "anitta",
+      "name": "Anitta",
+      "aliases": [
+        "Larissa de Macedo Machado"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Funk"
+      ],
+      "nationality": [
+        "Brésil"
+      ],
+      "continent": "Amérique latine",
+      "languages": [
+        "Portugais",
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Downtown",
+      "hint2": "Envolver"
+    },
+    {
+      "id": "wizkid",
+      "name": "Wizkid",
+      "aliases": [
+        "Ayodeji Ibrahim Balogun"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Afrobeats"
+      ],
+      "nationality": [
+        "Nigeria"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais",
+        "Yoruba"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ojuelegba",
+      "hint2": "Essence"
+    },
+    {
+      "id": "tems",
+      "name": "Tems",
+      "aliases": [
+        "Temilade Openiyi"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Afrobeats",
+        "R&B"
+      ],
+      "nationality": [
+        "Nigeria"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Me & U",
+      "hint2": "Free Mind"
+    },
+    {
+      "id": "davido",
+      "name": "Davido",
+      "aliases": [
+        "David Adedeji Adeleke"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Afrobeats"
+      ],
+      "nationality": [
+        "Nigeria",
+        "États-Unis"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais",
+        "Yoruba"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "If",
+      "hint2": "Fall"
+    },
+    {
+      "id": "fela-kuti",
+      "name": "Fela Kuti",
+      "aliases": [
+        "Fela Anikulapo Kuti",
+        "Olufela Olusegun Oludotun Ransome-Kuti"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Afrobeats"
+      ],
+      "nationality": [
+        "Nigeria"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1938,
+      "debutYear": 1958,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Water No Get Enemy",
+      "hint2": "Zombie"
+    },
+    {
+      "id": "miriam-makeba",
+      "name": "Miriam Makeba",
+      "aliases": [
+        "Zenzile Miriam Makeba"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Musique africaine"
+      ],
+      "nationality": [
+        "Afrique du Sud",
+        "Guinée",
+        "Algérie"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Xhosa",
+        "Anglais"
+      ],
+      "birthYear": 1932,
+      "debutYear": 1953,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Malaika",
+      "hint2": "Pata Pata"
+    },
+    {
+      "id": "cesaria-evora",
+      "name": "Cesária Évora",
+      "aliases": [
+        "Cesaria Evora"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Morna"
+      ],
+      "nationality": [
+        "Cap-Vert"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Créole cap-verdien"
+      ],
+      "birthYear": 1941,
+      "debutYear": 1957,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Petit pays",
+      "hint2": "Sodade"
+    },
+    {
+      "id": "amr-diab",
+      "name": "Amr Diab",
+      "gender": "Homme",
+      "styles": [
+        "Musique arabe"
+      ],
+      "nationality": [
+        "Égypte"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Arabe"
+      ],
+      "birthYear": 1961,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Tamally Maak",
+      "hint2": "Nour El Ein"
+    },
+    {
+      "id": "tarkan",
+      "name": "Tarkan",
+      "aliases": [
+        "Tarkan Tevetoğlu"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Turquie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Turc"
+      ],
+      "birthYear": 1972,
+      "debutYear": 1991,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Dudu",
+      "hint2": "Şımarık"
+    },
+    {
+      "id": "jimin",
+      "name": "Jimin",
+      "aliases": [
+        "BTS"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "K-pop"
+      ],
+      "nationality": [
+        "Corée du Sud"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Coréen"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Like Crazy",
+      "hint2": "Who"
+    },
+    {
+      "id": "g-dragon",
+      "name": "G-Dragon",
+      "aliases": [
+        "BigBang"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "K-pop",
+        "Rap"
+      ],
+      "nationality": [
+        "Corée du Sud"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Coréen"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Crooked",
+      "hint2": "Power"
+    },
+    {
+      "id": "utada-hikaru",
+      "name": "Utada Hikaru",
+      "aliases": [
+        "Hikaru Utada"
+      ],
+      "gender": "Non-binaire",
+      "styles": [
+        "J-pop"
+      ],
+      "nationality": [
+        "Japon",
+        "États-Unis"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Japonais",
+        "Anglais"
+      ],
+      "birthYear": 1983,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Simple and Clean",
+      "hint2": "First Love"
+    },
+    {
+      "id": "arijit-singh",
+      "name": "Arijit Singh",
+      "gender": "Homme",
+      "styles": [
+        "Bollywood"
+      ],
+      "nationality": [
+        "Inde"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Hindi"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2007,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Kesariya",
+      "hint2": "Tum Hi Ho"
+    },
+    {
+      "id": "natalie-imbruglia",
+      "name": "Natalie Imbruglia",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Australie",
+        "Royaume-Uni"
+      ],
+      "continent": "Océanie",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1975,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Big Mistake",
+      "hint2": "Torn"
+    },
+    {
+      "id": "tones-and-i",
+      "name": "Tones and I",
+      "aliases": [
+        "Toni Watson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Australie"
+      ],
+      "continent": "Océanie",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Never Seen the Rain",
+      "hint2": "Dance Monkey"
+    },
+    {
+      "id": "gotye",
+      "name": "Gotye",
+      "aliases": [
+        "Wouter André De Backer"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Australie",
+        "Belgique"
+      ],
+      "continent": "Océanie",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1980,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Eyes Wide Open",
+      "hint2": "Somebody That I Used to Know"
+    },
+    {
+      "id": "lily-allen",
+      "name": "Lily Allen",
+      "aliases": [
+        "Lily Rose Beatrice Allen"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Not Fair",
+      "hint2": "Smile"
+    },
+    {
+      "id": "leona-lewis",
+      "name": "Leona Lewis",
+      "aliases": [
+        "Leona Louise Lewis"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Run",
+      "hint2": "Bleeding Love"
+    },
+    {
+      "id": "tom-odell",
+      "name": "Tom Odell",
+      "aliases": [
+        "Thomas Peter Odell"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Heal",
+      "hint2": "Another Love"
+    },
+    {
+      "id": "george-ezra",
+      "name": "George Ezra",
+      "aliases": [
+        "George Ezra Barnett"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Folk"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Shotgun",
+      "hint2": "Budapest"
+    },
+    {
+      "id": "rag-n-bone-man",
+      "name": "Rag'n'Bone Man",
+      "aliases": [
+        "Rory Charles Graham"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Soul",
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Skin",
+      "hint2": "Human"
+    },
+    {
+      "id": "van-morrison",
+      "name": "Van Morrison",
+      "aliases": [
+        "George Ivan Morrison"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1945,
+      "debutYear": 1958,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Moondance",
+      "hint2": "Brown Eyed Girl"
+    },
+    {
+      "id": "boy-george",
+      "name": "Boy George",
+      "aliases": [
+        "George Alan O'Dowd"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1961,
+      "debutYear": 1982,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Do You Really Want to Hurt Me",
+      "hint2": "Karma Chameleon"
+    },
+    {
+      "id": "craig-david",
+      "name": "Craig David",
+      "gender": "Homme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "Royaume-Uni"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1981,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fill Me In",
+      "hint2": "7 Days"
+    },
+    {
+      "id": "megan-thee-stallion",
+      "name": "Megan Thee Stallion",
+      "aliases": [
+        "Megan Jovon Ruth Pete"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Hiss",
+      "hint2": "Savage"
+    },
+    {
+      "id": "ice-cube",
+      "name": "Ice Cube",
+      "aliases": [
+        "O'Shea Jackson"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1969,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Check Yo Self",
+      "hint2": "It Was a Good Day"
+    },
+    {
+      "id": "nelly",
+      "name": "Nelly",
+      "aliases": [
+        "Cornell Iral Haynes Jr."
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1974,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Dilemma",
+      "hint2": "Hot in Herre"
+    },
+    {
+      "id": "missy-elliott",
+      "name": "Missy Elliott",
+      "aliases": [
+        "Melissa Arnette Elliott"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Get Ur Freak On",
+      "hint2": "Work It"
+    },
+    {
+      "id": "frank-ocean",
+      "name": "Frank Ocean",
+      "aliases": [
+        "Christopher Edwin Breaux"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lost",
+      "hint2": "Thinkin Bout You"
+    },
+    {
+      "id": "ne-yo",
+      "name": "Ne-Yo",
+      "aliases": [
+        "Shaffer Chimere Smith"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1979,
+      "debutYear": 1998,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Miss Independent",
+      "hint2": "So Sick"
+    },
+    {
+      "id": "jimmy-cliff",
+      "name": "Jimmy Cliff",
+      "aliases": [
+        "James Chambers"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Reggae"
+      ],
+      "nationality": [
+        "Jamaïque"
+      ],
+      "continent": "Caraïbes",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1944,
+      "debutYear": 1962,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Many Rivers to Cross",
+      "hint2": "I Can See Clearly Now"
+    },
+    {
+      "id": "harry-belafonte",
+      "name": "Harry Belafonte",
+      "aliases": [
+        "Harold George Bellanfanti"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Calypso"
+      ],
+      "nationality": [
+        "États-Unis",
+        "Jamaïque"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1927,
+      "debutYear": 1949,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Jump in the Line",
+      "hint2": "Day-O (The Banana Boat Song)"
+    },
+    {
+      "id": "jason-mraz",
+      "name": "Jason Mraz",
+      "aliases": [
+        "Jason Thomas Mraz"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1977,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Lucky",
+      "hint2": "I'm Yours"
+    },
+    {
+      "id": "toni-braxton",
+      "name": "Toni Braxton",
+      "gender": "Femme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1966,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "He Wasn't Man Enough",
+      "hint2": "Un-Break My Heart"
+    },
+    {
+      "id": "joan-jett",
+      "name": "Joan Jett",
+      "gender": "Femme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1958,
+      "debutYear": 1975,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "I Hate Myself for Loving You",
+      "hint2": "I Love Rock 'n' Roll"
+    },
+    {
+      "id": "stevie-nicks",
+      "name": "Stevie Nicks",
+      "aliases": [
+        "Stephanie Lynn Nicks",
+        "Fleetwood Mac"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1948,
+      "debutYear": 1969,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Edge of Seventeen",
+      "hint2": "Dreams"
+    },
+    {
+      "id": "meat-loaf",
+      "name": "Meat Loaf",
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1947,
+      "debutYear": 1968,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Bat Out of Hell",
+      "hint2": "I'd Do Anything for Love (But I Won't Do That)"
+    },
+    {
+      "id": "alice-cooper",
+      "name": "Alice Cooper",
+      "aliases": [
+        "Vincent Damon Furnier"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Metal"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1948,
+      "debutYear": 1963,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Poison",
+      "hint2": "School's Out"
+    },
+    {
+      "id": "iggy-pop",
+      "name": "Iggy Pop",
+      "aliases": [
+        "James Newell Osterberg",
+        "The Stooges"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Punk"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1947,
+      "debutYear": 1965,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "The Passenger",
+      "hint2": "Lust for Life"
+    },
+    {
+      "id": "lou-reed",
+      "name": "Lou Reed",
+      "aliases": [
+        "The Velvet Underground"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1942,
+      "debutYear": 1964,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Perfect Day",
+      "hint2": "Walk on the Wild Side"
+    },
+    {
+      "id": "benson-boone",
+      "name": "Benson Boone",
+      "aliases": [
+        "Benson James Boone"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 2002,
+      "debutYear": 2021,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Ghost Town",
+      "hint2": "Beautiful Things"
+    },
+    {
+      "id": "selena",
+      "name": "Selena",
+      "aliases": [
+        "Selena Quintanilla"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Latino"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Espagnol",
+        "Anglais"
+      ],
+      "birthYear": 1971,
+      "debutYear": 1981,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Bidi Bidi Bom Bom",
+      "hint2": "Como la Flor"
+    },
+    {
+      "id": "buddy-holly",
+      "name": "Buddy Holly",
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "États-Unis"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1936,
+      "debutYear": 1952,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "That'll Be the Day",
+      "hint2": "Peggy Sue"
+    },
+    {
+      "id": "alejandro-sanz",
+      "name": "Alejandro Sanz",
+      "aliases": [
+        "Alejandro Sánchez Pizarro"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Espagne"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1968,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "La tortura",
+      "hint2": "Corazón partío"
+    },
+    {
+      "id": "adriano-celentano",
+      "name": "Adriano Celentano",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Italien"
+      ],
+      "birthYear": 1938,
+      "debutYear": 1956,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Prisencolinensinainciusol",
+      "hint2": "Azzurro"
+    },
+    {
+      "id": "domenico-modugno",
+      "name": "Domenico Modugno",
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Italie"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Italien"
+      ],
+      "birthYear": 1928,
+      "debutYear": 1953,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Piove",
+      "hint2": "Nel blu, dipinto di blu"
+    },
+    {
+      "id": "robyn",
+      "name": "Robyn",
+      "aliases": [
+        "Robin Miriam Carlsson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "Suède"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Anglais"
+      ],
+      "birthYear": 1979,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "With Every Heartbeat",
+      "hint2": "Dancing On My Own"
+    },
+    {
+      "id": "kyu-sakamoto",
+      "name": "Kyu Sakamoto",
+      "gender": "Homme",
+      "styles": [
+        "J-pop"
+      ],
+      "nationality": [
+        "Japon"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Japonais"
+      ],
+      "birthYear": 1941,
+      "debutYear": 1958,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Ashita ga Aru Sa",
+      "hint2": "Sukiyaki"
+    },
+    {
+      "id": "umm-kulthum",
+      "name": "Umm Kulthum",
+      "aliases": [
+        "Oum Kalthoum"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Musique arabe"
+      ],
+      "nationality": [
+        "Égypte"
+      ],
+      "continent": "Afrique",
+      "languages": [
+        "Arabe"
+      ],
+      "birthYear": 1898,
+      "debutYear": 1923,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Alf Leila wa Leila",
+      "hint2": "Enta Omri"
+    },
+    {
+      "id": "fairuz",
+      "name": "Fairuz",
+      "gender": "Femme",
+      "styles": [
+        "Musique arabe"
+      ],
+      "nationality": [
+        "Liban"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Arabe"
+      ],
+      "birthYear": 1935,
+      "debutYear": 1957,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Li Beirut",
+      "hint2": "Nassam Alayna El Hawa"
+    },
+    {
+      "id": "luis-miguel",
+      "name": "Luis Miguel",
+      "aliases": [
+        "Luis Miguel Gallego Basteri"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Latino"
+      ],
+      "nationality": [
+        "Mexique"
+      ],
+      "continent": "Amérique du Nord",
+      "languages": [
+        "Espagnol"
+      ],
+      "birthYear": 1970,
+      "debutYear": 1981,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Ahora te puedes marchar",
+      "hint2": "La Incondicional"
+    },
+    {
+      "id": "amalia-rodrigues",
+      "name": "Amália Rodrigues",
+      "aliases": [
+        "Amália da Piedade Rebordão Rodrigues",
+        "Amalia Rodrigues"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Fado"
+      ],
+      "nationality": [
+        "Portugal"
+      ],
+      "continent": "Europe",
+      "languages": [
+        "Portugais"
+      ],
+      "birthYear": 1920,
+      "debutYear": 1939,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Uma Casa Portuguesa",
+      "hint2": "Barco Negro"
+    },
+    {
+      "id": "lata-mangeshkar",
+      "name": "Lata Mangeshkar",
+      "gender": "Femme",
+      "styles": [
+        "Bollywood"
+      ],
+      "nationality": [
+        "Inde"
+      ],
+      "continent": "Asie",
+      "languages": [
+        "Hindi"
+      ],
+      "birthYear": 1929,
+      "debutYear": 1942,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Lag Ja Gale",
+      "hint2": "Ajeeb Dastan Hai Yeh"
+    }
+  ]
+}
