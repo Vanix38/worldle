@@ -12551,3 +12551,169 @@ body {
   color: var(--afr-white);
   box-shadow: none;
 }
+
+/* ---------- Chanteurs français : music-hall de nuit (Olympia), vinyle noir, liseré bleu-blanc-rouge ---------- */
+[data-skin="chf"] {
+  --acc: #e63946;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(230, 57, 70, 0.14);
+  --acc-link: #ff7b86;
+  --chf-blue: #1d3fbf;
+  --chf-cream: #f5f0e6;
+  --chf-red: #e63946;
+  --chf-night: #0b1026;
+  /* liseré tricolore */
+  --chf-tricolor: linear-gradient(90deg, var(--chf-blue) 0 33.3%, var(--chf-cream) 33.3% 66.6%, var(--chf-red) 66.6% 100%);
+  /* sillons de vinyle */
+  --chf-grooves: repeating-radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 5px);
+}
+[data-skin="chf"] .wd-skin-bg {
+  background:
+    radial-gradient(700px 380px at 50% -8%, rgba(255, 214, 150, 0.16), transparent 70%),
+    radial-gradient(420px 300px at 8% 100%, rgba(29, 63, 191, 0.28), transparent 70%),
+    radial-gradient(420px 300px at 92% 100%, rgba(230, 57, 70, 0.26), transparent 70%),
+    linear-gradient(180deg, #121a3a, var(--chf-night) 55%, #05070f);
+}
+[data-skin="chf"] .wd-title,
+[data-skin="chf"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="chf"] .wd-title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  color: var(--chf-cream);
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.35), 0 0 22px rgba(230, 57, 70, 0.7), 0 0 44px rgba(230, 57, 70, 0.35);
+}
+[data-skin="chf"] .wd-modal-title {
+  color: var(--chf-cream);
+  text-shadow: 0 0 14px rgba(230, 57, 70, 0.6);
+}
+/* Panneaux : pochette de disque, liseré tricolore en haut */
+[data-skin="chf"] .wd-panel {
+  position: relative;
+  border: 1px solid rgba(245, 240, 230, 0.16);
+  border-radius: 6px;
+  background:
+    linear-gradient(180deg, rgba(20, 26, 58, 0.96), rgba(9, 12, 30, 0.97));
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+}
+[data-skin="chf"] .wd-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  border-radius: 6px 6px 0 0;
+  background: var(--chf-tricolor);
+  pointer-events: none;
+}
+[data-skin="chf"] .wd-btn {
+  border-radius: 999px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.08em;
+}
+/* Cases : étiquettes de vinyle légèrement arrondies */
+[data-skin="chf"] .wd-cell {
+  border-radius: 10px;
+  background-image: var(--chf-grooves);
+}
+[data-skin="chf"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--chf-cream);
+}
+/* Avatars : disque vinyle, photo au centre */
+[data-skin="chf"] .wd-av {
+  border-radius: 50%;
+  border: 3px solid #111;
+  box-shadow: 0 0 0 2px rgba(245, 240, 230, 0.55), 0 0 0 5px #111, 0 0 0 6px rgba(230, 57, 70, 0.6);
+}
+[data-skin="chf"] .wd-hint,
+[data-skin="chf"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: rgba(245, 240, 230, 0.22);
+  background-image: var(--chf-grooves);
+}
+/* Recherche : pied de micro, soulignement tricolore */
+[data-skin="chf"] .wd-srch {
+  position: relative;
+  border: 1px solid rgba(245, 240, 230, 0.2);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #161d42, #0c1129);
+  padding-left: 0.5rem;
+  overflow: hidden;
+}
+[data-skin="chf"] .wd-srch::after {
+  content: "";
+  position: absolute;
+  left: 1.2rem;
+  right: 1.2rem;
+  bottom: 0;
+  height: 2px;
+  background: var(--chf-tricolor);
+  opacity: 0.8;
+  pointer-events: none;
+}
+[data-skin="chf"] .wd-srch:focus-within {
+  border-color: rgba(230, 57, 70, 0.7);
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.18), 0 0 22px rgba(230, 57, 70, 0.25);
+}
+[data-skin="chf"] .wd-srch input::placeholder {
+  color: #9aa3c7;
+  font-style: italic;
+}
+[data-skin="chf"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--chf-red) 0 26%, #0d0d10 27% 100%),
+    #0d0d10;
+  color: var(--chf-cream);
+  font-size: 1.05rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px rgba(245, 240, 230, 0.4);
+}
+[data-skin="chf"] .wd-sug-box {
+  border: 1px solid rgba(245, 240, 230, 0.18);
+  border-radius: 12px;
+  background: #0d1230;
+}
+[data-skin="chf"] .wd-opt[aria-selected="true"] {
+  background: rgba(230, 57, 70, 0.18);
+}
+[data-skin="chf"] .wd-modal {
+  border: 1px solid rgba(245, 240, 230, 0.18);
+  border-radius: 10px;
+  background:
+    radial-gradient(320px 180px at 50% 0%, rgba(255, 214, 150, 0.14), transparent 70%),
+    linear-gradient(180deg, #161d42, #090c1e);
+}
+[data-skin="chf"] .wd-modal-icon {
+  border-radius: 50%;
+  border: 1px solid var(--chf-red);
+  background: #0d0d10;
+  color: var(--chf-cream);
+}
+/* Révélation : photo dans un vinyle */
+[data-skin="chf"] .wd-reveal {
+  border-radius: 50%;
+  border: 6px solid #111;
+  box-shadow: 0 0 0 3px rgba(245, 240, 230, 0.7), 0 0 0 12px #111, 0 0 0 14px var(--chf-red), 0 0 40px rgba(230, 57, 70, 0.35);
+}
+[data-skin="chf"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+[data-skin="chf"] .wd-kbd {
+  border-radius: 999px;
+}
