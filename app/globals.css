@@ -12717,3 +12717,161 @@ body {
 [data-skin="chf"] .wd-kbd {
   border-radius: 999px;
 }
+
+/* ---------- Politiques français (pol) : hémicycle bleu nuit, écharpe tricolore, bulletins de vote blancs, urne transparente ---------- */
+[data-skin="pol"] {
+  --acc: #e1000f;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(225, 0, 15, 0.14);
+  --acc-link: #ff8a92;
+  --pol-blue: #1d4ed8;
+  --pol-navy: #0c1631;
+  --pol-white: #f5f6fa;
+  --pol-red: #e1000f;
+  --pol-gold: #d9b45a;
+  /* écharpe tricolore */
+  --pol-sash: linear-gradient(90deg, #1d4ed8 0 33.33%, #f5f6fa 33.33% 66.66%, #e1000f 66.66%);
+}
+/* Fond : l'hémicycle vu d'en haut (rangées concentriques de sièges) sous les lumières de l'Assemblée */
+[data-skin="pol"] .wd-skin-bg {
+  background:
+    repeating-radial-gradient(circle at 50% 118%, transparent 0 34px, rgba(225, 0, 15, 0.1) 34px 40px, transparent 40px 52px),
+    radial-gradient(900px 420px at 50% 115%, rgba(225, 0, 15, 0.22), transparent 70%),
+    radial-gradient(700px 360px at 50% -10%, rgba(29, 78, 216, 0.35), transparent 70%),
+    linear-gradient(180deg, #13214a, #0c1631 55%, #070d20);
+}
+[data-skin="pol"] .wd-title,
+[data-skin="pol"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-skin="pol"] .wd-title {
+  font-size: clamp(2.4rem, 5.4vw, 3.6rem);
+  color: var(--pol-white);
+  text-shadow: 3px 3px 0 var(--pol-red), -3px -3px 0 var(--pol-blue);
+}
+[data-skin="pol"] .wd-modal-title {
+  color: var(--pol-white);
+}
+/* Panneaux : dossier bleu nuit barré de l'écharpe tricolore */
+[data-skin="pol"] .wd-panel {
+  border: 1px solid rgba(245, 246, 250, 0.16);
+  border-radius: 6px;
+  background:
+    var(--pol-sash) top / 100% 5px no-repeat,
+    linear-gradient(180deg, rgba(23, 37, 80, 0.96), rgba(12, 22, 49, 0.97));
+  box-shadow: 0 10px 26px rgba(3, 6, 18, 0.55);
+}
+/* Cases : bulletins de vote (coins nets, fin liseré blanc) */
+[data-skin="pol"] .wd-cell {
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22), inset 0 -8px 14px rgba(0, 0, 0, 0.12);
+}
+[data-skin="pol"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  color: var(--pol-white);
+  border-bottom: 2px solid transparent;
+  border-image: var(--pol-sash) 1;
+}
+/* Avatars : photo officielle encadrée, ruban tricolore dessous */
+[data-skin="pol"] .wd-av {
+  border: 2px solid var(--pol-white);
+  border-radius: 4px;
+  box-shadow: 0 3px 0 -1px var(--pol-red), 0 0 0 1px rgba(12, 22, 49, 0.9);
+}
+[data-skin="pol"] .wd-hint,
+[data-skin="pol"] .wd-hint-reveal {
+  border-radius: 6px;
+  border-color: rgba(245, 246, 250, 0.35);
+  background:
+    var(--pol-sash) bottom / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(28, 44, 94, 0.96), rgba(14, 25, 56, 0.96));
+}
+/* Recherche : fente de l'urne */
+[data-skin="pol"] .wd-srch {
+  border: 2px solid rgba(245, 246, 250, 0.7);
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(245, 246, 250, 0.1), rgba(245, 246, 250, 0.03)), #0f1c40;
+  padding-left: 0.5rem;
+  box-shadow: inset 0 4px 0 rgba(0, 0, 0, 0.35);
+}
+[data-skin="pol"] .wd-srch:focus-within {
+  border-color: var(--pol-white);
+  box-shadow: inset 0 4px 0 rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(29, 78, 216, 0.55), 0 0 18px rgba(225, 0, 15, 0.35);
+}
+[data-skin="pol"] .wd-srch input::placeholder {
+  color: #9aa6c8;
+}
+/* Pastille : urne dans un rond tricolore */
+[data-skin="pol"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--pol-sash);
+  font-size: 1.25rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px rgba(12, 22, 49, 0.9), 0 0 0 1px rgba(245, 246, 250, 0.6);
+}
+[data-skin="pol"] .wd-sug-box {
+  border: 1px solid rgba(245, 246, 250, 0.35);
+  border-radius: 8px;
+  background: #101d42;
+}
+[data-skin="pol"] .wd-opt[aria-selected="true"] {
+  background: rgba(29, 78, 216, 0.3);
+}
+[data-skin="pol"] .wd-modal {
+  border: 1px solid rgba(245, 246, 250, 0.2);
+  border-radius: 8px;
+  background:
+    var(--pol-sash) top / 100% 6px no-repeat,
+    radial-gradient(320px 180px at 85% 0%, rgba(29, 78, 216, 0.25), transparent 70%),
+    linear-gradient(180deg, #172552, #0c1631);
+  box-shadow: 0 18px 40px rgba(3, 6, 18, 0.6);
+}
+[data-skin="pol"] .wd-modal-icon {
+  border: 2px solid var(--pol-white);
+  border-radius: 50%;
+  background: var(--pol-blue);
+  color: var(--pol-white);
+}
+/* Révélation : portrait officiel sous cadre doré */
+[data-skin="pol"] .wd-reveal {
+  border: 3px solid var(--pol-gold);
+  border-radius: 6px;
+  box-shadow: 0 0 0 5px rgba(12, 22, 49, 0.9), 0 0 0 7px var(--pol-white), 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+[data-skin="pol"] .wd-name-tag {
+  border-radius: 3px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+/* Bouton : « A voté ! » rouge républicain */
+[data-skin="pol"] .wd-btn {
+  border: 0;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #f2283a, #c3000d);
+  color: #ffffff;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.25), 0 0 0 2px rgba(245, 246, 250, 0.85);
+}
+[data-skin="pol"] .wd-btn:hover {
+  background: linear-gradient(180deg, #ff3a4b, #d6000f);
+}
+[data-skin="pol"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--pol-white);
+  box-shadow: inset 0 0 0 1px rgba(245, 246, 250, 0.6);
+}
