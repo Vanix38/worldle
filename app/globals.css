@@ -13381,3 +13381,158 @@ body {
 [data-skin="ifr"] .wd-btn-ghost:hover {
   background: rgba(255, 255, 255, 0.08);
 }
+
+/* ---------- Chanteurs internationaux (chi) : tournée mondiale en aréna, faisceaux magenta/cyan, disques de platine, classement #1 ---------- */
+[data-skin="chi"] {
+  --acc: #ff2e93;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(255, 46, 147, 0.15);
+  --acc-link: #ff7ac0;
+  --chi-magenta: #ff2e93;
+  --chi-cyan: #22d3ee;
+  --chi-gold: #f5c542;
+  --chi-platinum: #e6e8f0;
+  --chi-night: #0d0620;
+  /* faisceaux de projecteurs */
+  --chi-beams: conic-gradient(from 200deg at 50% -10%, transparent 0deg, rgba(255, 46, 147, 0.10) 8deg, transparent 16deg, transparent 30deg, rgba(34, 211, 238, 0.09) 38deg, transparent 46deg, transparent 60deg, rgba(255, 46, 147, 0.08) 68deg, transparent 76deg);
+  /* liseré « dégradé de scène » */
+  --chi-stripe: linear-gradient(90deg, var(--chi-cyan), #8b5cf6 50%, var(--chi-magenta));
+}
+[data-skin="chi"] .wd-skin-bg {
+  background:
+    var(--chi-beams),
+    radial-gradient(800px 320px at 50% 108%, rgba(255, 46, 147, 0.28), transparent 70%),
+    radial-gradient(520px 300px at 0% 30%, rgba(34, 211, 238, 0.16), transparent 70%),
+    radial-gradient(520px 300px at 100% 30%, rgba(139, 92, 246, 0.2), transparent 70%),
+    linear-gradient(180deg, #1a0b3a, var(--chi-night) 60%, #05020c);
+}
+[data-skin="chi"] .wd-title,
+[data-skin="chi"] .wd-modal-title {
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+[data-skin="chi"] .wd-title {
+  font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+  background: linear-gradient(90deg, #7ef0ff, #ffffff 45%, #ff8cc6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 14px rgba(255, 46, 147, 0.45));
+}
+[data-skin="chi"] .wd-modal-title {
+  color: #ffffff;
+  text-shadow: 0 0 14px rgba(34, 211, 238, 0.55);
+}
+/* Panneaux : écran géant de concert, liseré dégradé en bas */
+[data-skin="chi"] .wd-panel {
+  position: relative;
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(30, 14, 62, 0.95), rgba(13, 6, 32, 0.97));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+[data-skin="chi"] .wd-panel::after {
+  content: "";
+  position: absolute;
+  inset: auto 12px 0 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--chi-stripe);
+  opacity: 0.85;
+  pointer-events: none;
+}
+[data-skin="chi"] .wd-btn {
+  border-radius: 999px;
+  font-family: var(--font-righteous), var(--font-display);
+  letter-spacing: 0.04em;
+}
+/* Cases : pads lumineux de console */
+[data-skin="chi"] .wd-cell {
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -2px 0 rgba(0, 0, 0, 0.25);
+}
+[data-skin="chi"] .wd-th {
+  font-family: var(--font-righteous), var(--font-display);
+  font-weight: 400;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: #cfe9ff;
+}
+/* Avatars : disque de platine */
+[data-skin="chi"] .wd-av {
+  border-radius: 50%;
+  border: 3px solid var(--chi-platinum);
+  box-shadow: 0 0 0 2px #2a2440, 0 0 0 4px rgba(230, 232, 240, 0.55), 0 0 12px rgba(34, 211, 238, 0.35);
+}
+[data-skin="chi"] .wd-hint,
+[data-skin="chi"] .wd-hint-reveal {
+  border-radius: 14px;
+  border-color: rgba(139, 92, 246, 0.4);
+}
+/* Recherche : bracelet de festival */
+[data-skin="chi"] .wd-srch {
+  position: relative;
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #221048, #120828);
+  padding-left: 0.5rem;
+  overflow: hidden;
+}
+[data-skin="chi"] .wd-srch:focus-within {
+  border-color: rgba(255, 46, 147, 0.75);
+  box-shadow: 0 0 0 3px rgba(255, 46, 147, 0.18), 0 0 26px rgba(34, 211, 238, 0.25);
+}
+[data-skin="chi"] .wd-srch input::placeholder {
+  color: #a99cd6;
+}
+[data-skin="chi"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--chi-gold) 0 24%, transparent 25%),
+    repeating-radial-gradient(circle, #d9dce6 0 1px, #b9bccb 1px 3px);
+  color: #1a0b3a;
+  font-size: 1rem;
+  line-height: 1;
+  box-shadow: 0 0 10px rgba(230, 232, 240, 0.4);
+}
+[data-skin="chi"] .wd-sug-box {
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  border-radius: 14px;
+  background: #140a2e;
+}
+[data-skin="chi"] .wd-opt[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(34, 211, 238, 0.16), rgba(255, 46, 147, 0.18));
+}
+[data-skin="chi"] .wd-modal {
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  border-radius: 16px;
+  background:
+    var(--chi-beams),
+    linear-gradient(180deg, #221048, #0d0620);
+}
+[data-skin="chi"] .wd-modal-icon {
+  border-radius: 50%;
+  border: 2px solid var(--chi-platinum);
+  background: #1a0b3a;
+  color: var(--chi-gold);
+}
+/* Révélation : photo dans un disque de platine encadré */
+[data-skin="chi"] .wd-reveal {
+  border-radius: 50%;
+  border: 6px solid var(--chi-platinum);
+  box-shadow: 0 0 0 3px #2a2440, 0 0 0 10px #c9ccd8, 0 0 0 12px var(--chi-gold), 0 0 46px rgba(255, 46, 147, 0.45);
+}
+[data-skin="chi"] .wd-name-tag {
+  border-radius: 999px;
+  font-family: var(--font-righteous), var(--font-display);
+}
+[data-skin="chi"] .wd-kbd {
+  border-radius: 999px;
+}
