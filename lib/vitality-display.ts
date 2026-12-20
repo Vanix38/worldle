@@ -96,8 +96,8 @@ function isStatusFieldKey(fieldKey: string): boolean {
   return k === "status" || k === "statut";
 }
 
-/** Statuts à afficher en texte (pas d'icône « ? ») : ex. « Vampire » (Bungo Stray Dogs). */
-const SHOWN_AS_TEXT = new Set(["vampire", "vampires"].map(normalizeVitality));
+/** Statuts à afficher en texte (pas d'icône « ? ») : ex. « Vampire » (Bungo Stray Dogs), « Au pouvoir » (Dirigeants du monde). */
+const SHOWN_AS_TEXT = new Set(["vampire", "vampires", "au pouvoir"].map(normalizeVitality));
 
 /**
  * Décide si la cellule affiche une icône vitalité :
