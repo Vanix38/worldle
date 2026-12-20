@@ -1,0 +1,5148 @@
+{
+  "id": "dirigeants-du-monde",
+  "name": "Dirigeants du monde",
+  "category": "personnalites",
+  "hintInterval": 5,
+  "gridFields": [
+    "gender",
+    "country",
+    "continent",
+    "role",
+    "regime",
+    "bord",
+    "status"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "country": {
+      "header": "Pays",
+      "fonction": "Classique",
+      "description": "Pays dirigé (nom de l'époque pour l'URSS, la Yougoslavie et l'Allemagne de l'Est)."
+    },
+    "continent": {
+      "header": "Continent",
+      "fonction": "Classique",
+      "description": "Amérique, Europe, Asie (Moyen-Orient et Turquie compris), Afrique ou Océanie."
+    },
+    "role": {
+      "header": "Fonction",
+      "fonction": "Classique",
+      "description": "Titre principal : Président, Premier ministre, Chancelier, Monarque, Pape, Secrétaire général (dirigeant d'un parti unique communiste) ou Guide suprême (Guide iranien, Caudillo, Guide libyen, dirigeants nord-coréens…)."
+    },
+    "regime": {
+      "header": "Régime",
+      "fonction": "Classique",
+      "description": "Nature du régime pendant son pouvoir : Démocratie (monarchies parlementaires comprises), Régime autoritaire, Dictature, Monarchie absolue ou Théocratie (Vatican, Iran)."
+    },
+    "bord": {
+      "header": "Boussole",
+      "fonction": "Comparaison",
+      "arrowAxis": "horizontal",
+      "order": [
+        "Extrême gauche",
+        "Gauche",
+        "Centre gauche",
+        "Centre",
+        "Centre droit",
+        "Droite",
+        "Extrême droite"
+      ],
+      "description": "Position sur l'échiquier politique (de l'Extrême gauche à l'Extrême droite). La flèche ← ou → indique si le dirigeant cherché est plus à gauche ou plus à droite. Communistes = Extrême gauche, fascistes et dictatures militaires de droite = Extrême droite. « Aucun bord » pour les monarques, papes, guides religieux et régimes sans idéologie claire (pas de flèche)."
+    },
+    "startYear": {
+      "header": "Arrivée",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de sa première arrivée au pouvoir (chef d'État ou de gouvernement) ; la flèche indique s'il est arrivé avant ou après."
+    },
+    "yearsInPower": {
+      "header": "Années",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre d'années complètes au pouvoir, tous mandats cumulés (décembre 2026)."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Au pouvoir (décembre 2026), Vivant ou Mort (Wikidata)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à reconnaître le dirigeant depuis la France (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Surnoms et autres graphies, utilisés pour la recherche."
+    },
+    "party": {
+      "header": "Parti",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Parti, mouvement ou dynastie",
+        "icon": "FaFlag",
+        "order": 1
+      }
+    },
+    "highlight": {
+      "header": "Fait marquant",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Fait marquant",
+        "icon": "FaLandmark",
+        "order": 2
+      }
+    }
+  },
+  "characters": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "aliases": [
+        "Trump",
+        "The Donald"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2017,
+      "yearsInPower": 6,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Parti républicain",
+      "highlight": "Ancien animateur de l'émission The Apprentice"
+    },
+    {
+      "id": "joe-biden",
+      "name": "Joe Biden",
+      "aliases": [
+        "Biden",
+        "Sleepy Joe"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2021,
+      "yearsInPower": 4,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "Parti démocrate",
+      "highlight": "Président le plus âgé jamais investi, à 78 ans"
+    },
+    {
+      "id": "barack-obama",
+      "name": "Barack Obama",
+      "aliases": [
+        "Obama"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2009,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "Parti démocrate",
+      "highlight": "Prix Nobel de la paix 2009, slogan « Yes We Can »"
+    },
+    {
+      "id": "george-w-bush",
+      "name": "George W. Bush",
+      "aliases": [
+        "Bush",
+        "W"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2001,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "Parti républicain",
+      "highlight": "Président lors des attentats du 11 septembre 2001"
+    },
+    {
+      "id": "bill-clinton",
+      "name": "Bill Clinton",
+      "aliases": [
+        "Clinton"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1993,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "Parti démocrate",
+      "highlight": "Visé par une procédure de destitution après l'affaire Monica Lewinsky"
+    },
+    {
+      "id": "george-h-w-bush",
+      "name": "George H. W. Bush",
+      "aliases": [
+        "Bush père"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1989,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti républicain",
+      "highlight": "Ancien directeur de la CIA, président pendant la guerre du Golfe"
+    },
+    {
+      "id": "ronald-reagan",
+      "name": "Ronald Reagan",
+      "aliases": [
+        "Reagan"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1981,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Parti républicain",
+      "highlight": "Ancien acteur de cinéma hollywoodien"
+    },
+    {
+      "id": "jimmy-carter",
+      "name": "Jimmy Carter",
+      "aliases": [
+        "Carter"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1977,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti démocrate",
+      "highlight": "Ancien producteur de cacahuètes, artisan des accords de Camp David"
+    },
+    {
+      "id": "gerald-ford",
+      "name": "Gerald Ford",
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1974,
+      "yearsInPower": 2,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti républicain",
+      "highlight": "Seul président jamais élu ni président ni vice-président"
+    },
+    {
+      "id": "richard-nixon",
+      "name": "Richard Nixon",
+      "aliases": [
+        "Nixon",
+        "Tricky Dick"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1969,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Parti républicain",
+      "highlight": "Seul président à avoir démissionné, après le Watergate"
+    },
+    {
+      "id": "lyndon-b-johnson",
+      "name": "Lyndon B. Johnson",
+      "aliases": [
+        "LBJ"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1963,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti démocrate",
+      "highlight": "A prêté serment dans l'avion présidentiel après un assassinat"
+    },
+    {
+      "id": "john-f-kennedy",
+      "name": "John F. Kennedy",
+      "aliases": [
+        "JFK",
+        "Kennedy"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1961,
+      "yearsInPower": 2,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti démocrate",
+      "highlight": "Assassiné à Dallas en 1963"
+    },
+    {
+      "id": "dwight-d-eisenhower",
+      "name": "Dwight D. Eisenhower",
+      "aliases": [
+        "Ike",
+        "Eisenhower"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1953,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti républicain",
+      "highlight": "Commandant suprême des Alliés lors du Débarquement en Normandie"
+    },
+    {
+      "id": "harry-s-truman",
+      "name": "Harry S. Truman",
+      "aliases": [
+        "Truman"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1945,
+      "yearsInPower": 7,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti démocrate",
+      "highlight": "A ordonné les bombardements atomiques sur le Japon"
+    },
+    {
+      "id": "franklin-delano-roosevelt",
+      "name": "Franklin Delano Roosevelt",
+      "aliases": [
+        "FDR",
+        "Roosevelt"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1933,
+      "yearsInPower": 12,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Parti démocrate",
+      "highlight": "Seul président élu quatre fois, auteur du New Deal"
+    },
+    {
+      "id": "theodore-roosevelt",
+      "name": "Theodore Roosevelt",
+      "aliases": [
+        "Teddy Roosevelt",
+        "Teddy"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1901,
+      "yearsInPower": 7,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti républicain",
+      "highlight": "L'ours en peluche « Teddy bear » porte son nom"
+    },
+    {
+      "id": "woodrow-wilson",
+      "name": "Woodrow Wilson",
+      "aliases": [
+        "Wilson"
+      ],
+      "gender": "Homme",
+      "country": "États-Unis",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1913,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti démocrate",
+      "highlight": "Inspirateur de la Société des Nations après 1918"
+    },
+    {
+      "id": "justin-trudeau",
+      "name": "Justin Trudeau",
+      "aliases": [
+        "Trudeau"
+      ],
+      "gender": "Homme",
+      "country": "Canada",
+      "continent": "Amérique",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2015,
+      "yearsInPower": 9,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Parti libéral",
+      "highlight": "Fils d'un ancien Premier ministre du pays"
+    },
+    {
+      "id": "mark-carney",
+      "name": "Mark Carney",
+      "aliases": [
+        "Carney"
+      ],
+      "gender": "Homme",
+      "country": "Canada",
+      "continent": "Amérique",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2025,
+      "yearsInPower": 1,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Parti libéral",
+      "highlight": "Ancien gouverneur des banques centrales du Canada et d'Angleterre"
+    },
+    {
+      "id": "pierre-elliott-trudeau",
+      "name": "Pierre Elliott Trudeau",
+      "gender": "Homme",
+      "country": "Canada",
+      "continent": "Amérique",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1968,
+      "yearsInPower": 15,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti libéral",
+      "highlight": "A rapatrié la Constitution du pays en 1982"
+    },
+    {
+      "id": "stephen-harper",
+      "name": "Stephen Harper",
+      "aliases": [
+        "Harper"
+      ],
+      "gender": "Homme",
+      "country": "Canada",
+      "continent": "Amérique",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2006,
+      "yearsInPower": 9,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti conservateur",
+      "highlight": "A gouverné près de 10 ans avant d'être battu par le fils d'un ancien Premier ministre"
+    },
+    {
+      "id": "claudia-sheinbaum",
+      "name": "Claudia Sheinbaum",
+      "aliases": [
+        "Sheinbaum"
+      ],
+      "gender": "Femme",
+      "country": "Mexique",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2024,
+      "yearsInPower": 2,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Morena",
+      "highlight": "Première femme présidente de son pays, ancienne climatologue"
+    },
+    {
+      "id": "andres-manuel-lopez-obrador",
+      "name": "Andrés Manuel López Obrador",
+      "aliases": [
+        "AMLO"
+      ],
+      "gender": "Homme",
+      "country": "Mexique",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2018,
+      "yearsInPower": 6,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Morena",
+      "highlight": "Connu par ses trois initiales, conférences de presse chaque matin"
+    },
+    {
+      "id": "fidel-castro",
+      "name": "Fidel Castro",
+      "aliases": [
+        "Castro",
+        "El Comandante",
+        "Fidel"
+      ],
+      "gender": "Homme",
+      "country": "Cuba",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1959,
+      "yearsInPower": 49,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti communiste",
+      "highlight": "A renversé Batista en 1959 et défié les États-Unis pendant la crise des missiles"
+    },
+    {
+      "id": "raul-castro",
+      "name": "Raúl Castro",
+      "aliases": [
+        "Raul Castro"
+      ],
+      "gender": "Homme",
+      "country": "Cuba",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 2008,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti communiste",
+      "highlight": "A succédé à son frère aîné"
+    },
+    {
+      "id": "miguel-diaz-canel",
+      "name": "Miguel Díaz-Canel",
+      "aliases": [
+        "Diaz-Canel"
+      ],
+      "gender": "Homme",
+      "country": "Cuba",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 2018,
+      "yearsInPower": 8,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Parti communiste",
+      "highlight": "Premier dirigeant de son pays né après la révolution"
+    },
+    {
+      "id": "hugo-chavez",
+      "name": "Hugo Chávez",
+      "aliases": [
+        "Chavez"
+      ],
+      "gender": "Homme",
+      "country": "Venezuela",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Extrême gauche",
+      "startYear": 1999,
+      "yearsInPower": 14,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "PSUV",
+      "highlight": "Animait sa propre émission télé « Aló Presidente »"
+    },
+    {
+      "id": "nicolas-maduro",
+      "name": "Nicolás Maduro",
+      "aliases": [
+        "Maduro"
+      ],
+      "gender": "Homme",
+      "country": "Venezuela",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Extrême gauche",
+      "startYear": 2013,
+      "yearsInPower": 12,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "PSUV",
+      "highlight": "Ancien chauffeur de bus, capturé par les forces américaines en 2026"
+    },
+    {
+      "id": "luiz-inacio-lula-da-silva",
+      "name": "Luiz Inácio Lula da Silva",
+      "aliases": [
+        "Lula"
+      ],
+      "gender": "Homme",
+      "country": "Brésil",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2003,
+      "yearsInPower": 11,
+      "status": "Au pouvoir",
+      "difficulty": "Facile",
+      "party": "Parti des travailleurs",
+      "highlight": "Ancien ouvrier métallurgiste et syndicaliste"
+    },
+    {
+      "id": "jair-bolsonaro",
+      "name": "Jair Bolsonaro",
+      "aliases": [
+        "Bolsonaro"
+      ],
+      "gender": "Homme",
+      "country": "Brésil",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Extrême droite",
+      "startYear": 2019,
+      "yearsInPower": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Parti libéral",
+      "highlight": "Ancien capitaine de l'armée, condamné pour tentative de coup d'État"
+    },
+    {
+      "id": "dilma-rousseff",
+      "name": "Dilma Rousseff",
+      "aliases": [
+        "Dilma"
+      ],
+      "gender": "Femme",
+      "country": "Brésil",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2011,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti des travailleurs",
+      "highlight": "Première femme présidente de son pays, destituée en 2016"
+    },
+    {
+      "id": "getulio-vargas",
+      "name": "Getúlio Vargas",
+      "aliases": [
+        "Getulio Vargas"
+      ],
+      "gender": "Homme",
+      "country": "Brésil",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1930,
+      "yearsInPower": 18,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Estado Novo, puis Parti travailliste",
+      "highlight": "Instaure l'« Estado Novo » puis se suicide au palais en 1954"
+    },
+    {
+      "id": "javier-milei",
+      "name": "Javier Milei",
+      "aliases": [
+        "Milei",
+        "El Loco"
+      ],
+      "gender": "Homme",
+      "country": "Argentine",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2023,
+      "yearsInPower": 3,
+      "status": "Au pouvoir",
+      "difficulty": "Facile",
+      "party": "La libertad avanza",
+      "highlight": "A fait campagne une tronçonneuse à la main"
+    },
+    {
+      "id": "juan-peron",
+      "name": "Juan Perón",
+      "aliases": [
+        "Peron"
+      ],
+      "gender": "Homme",
+      "country": "Argentine",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1946,
+      "yearsInPower": 10,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti justicialiste",
+      "highlight": "A donné son nom à un mouvement politique, marié à « Evita »"
+    },
+    {
+      "id": "cristina-fernandez-de-kirchner",
+      "name": "Cristina Fernández de Kirchner",
+      "aliases": [
+        "Cristina Kirchner",
+        "CFK"
+      ],
+      "gender": "Femme",
+      "country": "Argentine",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2007,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti justicialiste",
+      "highlight": "A succédé à son propre mari à la présidence"
+    },
+    {
+      "id": "salvador-allende",
+      "name": "Salvador Allende",
+      "aliases": [
+        "Allende"
+      ],
+      "gender": "Homme",
+      "country": "Chili",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Extrême gauche",
+      "startYear": 1970,
+      "yearsInPower": 2,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti socialiste",
+      "highlight": "Mort dans le palais de la Moneda lors du coup d'État de 1973"
+    },
+    {
+      "id": "augusto-pinochet",
+      "name": "Augusto Pinochet",
+      "aliases": [
+        "Pinochet"
+      ],
+      "gender": "Homme",
+      "country": "Chili",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1973,
+      "yearsInPower": 16,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Junte militaire",
+      "highlight": "Général arrivé au pouvoir par le coup d'État du 11 septembre 1973"
+    },
+    {
+      "id": "michelle-bachelet",
+      "name": "Michelle Bachelet",
+      "aliases": [
+        "Bachelet"
+      ],
+      "gender": "Femme",
+      "country": "Chili",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2006,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti socialiste",
+      "highlight": "Pédiatre, devenue ensuite Haute-commissaire de l'ONU aux droits de l'homme"
+    },
+    {
+      "id": "gabriel-boric",
+      "name": "Gabriel Boric",
+      "aliases": [
+        "Boric"
+      ],
+      "gender": "Homme",
+      "country": "Chili",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Convergence sociale",
+      "highlight": "Ancien leader étudiant élu président à 35 ans"
+    },
+    {
+      "id": "jose-antonio-kast",
+      "name": "José Antonio Kast",
+      "aliases": [
+        "Kast"
+      ],
+      "gender": "Homme",
+      "country": "Chili",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Extrême droite",
+      "startYear": 2026,
+      "yearsInPower": 0,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Parti républicain",
+      "highlight": "Élu fin 2025 face à une candidate communiste"
+    },
+    {
+      "id": "gustavo-petro",
+      "name": "Gustavo Petro",
+      "aliases": [
+        "Petro"
+      ],
+      "gender": "Homme",
+      "country": "Colombie",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Colombia humana",
+      "highlight": "Ancien guérillero du M-19, premier président de gauche de son pays"
+    },
+    {
+      "id": "alvaro-uribe",
+      "name": "Álvaro Uribe",
+      "aliases": [
+        "Alvaro Uribe"
+      ],
+      "gender": "Homme",
+      "country": "Colombie",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2002,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Primero Colombia",
+      "highlight": "A mené une guerre totale contre les FARC"
+    },
+    {
+      "id": "alberto-fujimori",
+      "name": "Alberto Fujimori",
+      "aliases": [
+        "Fujimori",
+        "El Chino"
+      ],
+      "gender": "Homme",
+      "country": "Pérou",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 1990,
+      "yearsInPower": 10,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Cambio 90",
+      "highlight": "A fait fermer le Parlement en 1992, condamné ensuite pour crimes"
+    },
+    {
+      "id": "evo-morales",
+      "name": "Evo Morales",
+      "aliases": [
+        "Evo"
+      ],
+      "gender": "Homme",
+      "country": "Bolivie",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Extrême gauche",
+      "startYear": 2006,
+      "yearsInPower": 13,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Mouvement vers le socialisme",
+      "highlight": "Premier président amérindien de son pays, ancien cultivateur de coca"
+    },
+    {
+      "id": "nayib-bukele",
+      "name": "Nayib Bukele",
+      "aliases": [
+        "Bukele"
+      ],
+      "gender": "Homme",
+      "country": "Salvador",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Moyen",
+      "party": "Nuevas Ideas",
+      "highlight": "A fait du bitcoin une monnaie légale et construit une méga-prison"
+    },
+    {
+      "id": "daniel-ortega",
+      "name": "Daniel Ortega",
+      "aliases": [
+        "Ortega"
+      ],
+      "gender": "Homme",
+      "country": "Nicaragua",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Extrême gauche",
+      "startYear": 1985,
+      "yearsInPower": 24,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Front sandiniste",
+      "highlight": "Ancien guérillero sandiniste, codirige le pays avec son épouse"
+    },
+    {
+      "id": "rafael-correa",
+      "name": "Rafael Correa",
+      "aliases": [
+        "Correa"
+      ],
+      "gender": "Homme",
+      "country": "Équateur",
+      "continent": "Amérique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2007,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Alianza PAIS",
+      "highlight": "A accordé l'asile à Julian Assange dans son ambassade à Londres"
+    },
+    {
+      "id": "winston-churchill",
+      "name": "Winston Churchill",
+      "aliases": [
+        "Churchill",
+        "Winnie"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1940,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti conservateur",
+      "highlight": "« Du sang, de la peine, des larmes et de la sueur » ; prix Nobel de littérature"
+    },
+    {
+      "id": "clement-attlee",
+      "name": "Clement Attlee",
+      "aliases": [
+        "Attlee"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1945,
+      "yearsInPower": 6,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti travailliste",
+      "highlight": "A battu le héros de la guerre aux élections de 1945 et créé le NHS"
+    },
+    {
+      "id": "neville-chamberlain",
+      "name": "Neville Chamberlain",
+      "aliases": [
+        "Chamberlain"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1937,
+      "yearsInPower": 2,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti conservateur",
+      "highlight": "Signataire des accords de Munich en 1938"
+    },
+    {
+      "id": "harold-wilson",
+      "name": "Harold Wilson",
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1964,
+      "yearsInPower": 7,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti travailliste",
+      "highlight": "A refusé d'envoyer des troupes au Viêt Nam"
+    },
+    {
+      "id": "margaret-thatcher",
+      "name": "Margaret Thatcher",
+      "aliases": [
+        "Thatcher",
+        "La Dame de fer",
+        "Maggie"
+      ],
+      "gender": "Femme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1979,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti conservateur",
+      "highlight": "Surnommée la « Dame de fer », guerre des Malouines"
+    },
+    {
+      "id": "tony-blair",
+      "name": "Tony Blair",
+      "aliases": [
+        "Blair"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1997,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Parti travailliste",
+      "highlight": "Père du « New Labour », allié des États-Unis en Irak"
+    },
+    {
+      "id": "gordon-brown",
+      "name": "Gordon Brown",
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2007,
+      "yearsInPower": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti travailliste",
+      "highlight": "Chancelier de l'Échiquier pendant 10 ans avant de diriger le pays"
+    },
+    {
+      "id": "david-cameron",
+      "name": "David Cameron",
+      "aliases": [
+        "Cameron"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2010,
+      "yearsInPower": 6,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti conservateur",
+      "highlight": "A organisé le référendum sur le Brexit puis démissionné"
+    },
+    {
+      "id": "theresa-may",
+      "name": "Theresa May",
+      "gender": "Femme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2016,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti conservateur",
+      "highlight": "A échoué trois fois à faire voter son accord de Brexit"
+    },
+    {
+      "id": "boris-johnson",
+      "name": "Boris Johnson",
+      "aliases": [
+        "BoJo",
+        "Boris"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2019,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Parti conservateur",
+      "highlight": "Ancien maire de Londres, « Get Brexit Done », fêtes du Partygate"
+    },
+    {
+      "id": "liz-truss",
+      "name": "Liz Truss",
+      "aliases": [
+        "Truss"
+      ],
+      "gender": "Femme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2022,
+      "yearsInPower": 0,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti conservateur",
+      "highlight": "Mandat le plus court de l'histoire de son pays, battue par une laitue"
+    },
+    {
+      "id": "rishi-sunak",
+      "name": "Rishi Sunak",
+      "aliases": [
+        "Sunak"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2022,
+      "yearsInPower": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti conservateur",
+      "highlight": "Premier chef de gouvernement de son pays d'origine indienne"
+    },
+    {
+      "id": "keir-starmer",
+      "name": "Keir Starmer",
+      "aliases": [
+        "Starmer"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2024,
+      "yearsInPower": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti travailliste",
+      "highlight": "Ancien avocat et directeur des poursuites publiques, anobli en 2014"
+    },
+    {
+      "id": "elizabeth-ii",
+      "name": "Elizabeth II",
+      "aliases": [
+        "La Reine",
+        "Queen Elizabeth",
+        "Elisabeth II"
+      ],
+      "gender": "Femme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1952,
+      "yearsInPower": 70,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Maison Windsor",
+      "highlight": "Plus long règne de l'histoire de son pays"
+    },
+    {
+      "id": "charles-iii",
+      "name": "Charles III",
+      "aliases": [
+        "Prince Charles",
+        "King Charles"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Maison Windsor",
+      "highlight": "A attendu plus de 70 ans avant de monter sur le trône"
+    },
+    {
+      "id": "george-vi",
+      "name": "George VI",
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1936,
+      "yearsInPower": 15,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Maison Windsor",
+      "highlight": "Roi bègue, héros du film « Le Discours d'un roi »"
+    },
+    {
+      "id": "edouard-viii",
+      "name": "Édouard VIII",
+      "aliases": [
+        "Edward VIII"
+      ],
+      "gender": "Homme",
+      "country": "Royaume-Uni",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1936,
+      "yearsInPower": 0,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Maison Windsor",
+      "highlight": "A abdiqué pour épouser une Américaine divorcée"
+    },
+    {
+      "id": "charles-de-gaulle",
+      "name": "Charles de Gaulle",
+      "aliases": [
+        "De Gaulle",
+        "Le Général"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1944,
+      "yearsInPower": 12,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Gaullisme (UNR)",
+      "highlight": "Appel du 18 juin 1940, fondateur de la Vᵉ République"
+    },
+    {
+      "id": "philippe-petain",
+      "name": "Philippe Pétain",
+      "aliases": [
+        "Pétain",
+        "Le Maréchal"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1940,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Révolution nationale (Vichy)",
+      "highlight": "Vainqueur de Verdun, chef du régime de Vichy"
+    },
+    {
+      "id": "georges-pompidou",
+      "name": "Georges Pompidou",
+      "aliases": [
+        "Pompidou"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1962,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "UDR",
+      "highlight": "Mort en fonction en 1974, un centre culturel parisien porte son nom"
+    },
+    {
+      "id": "valery-giscard-d-estaing",
+      "name": "Valéry Giscard d'Estaing",
+      "aliases": [
+        "VGE",
+        "Giscard"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 1974,
+      "yearsInPower": 7,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "UDF",
+      "highlight": "A abaissé la majorité à 18 ans, « Au revoir » télévisé en 1981"
+    },
+    {
+      "id": "francois-mitterrand",
+      "name": "François Mitterrand",
+      "aliases": [
+        "Mitterrand",
+        "Tonton"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1981,
+      "yearsInPower": 14,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti socialiste",
+      "highlight": "A aboli la peine de mort, plus long mandat de la Vᵉ République"
+    },
+    {
+      "id": "jacques-chirac",
+      "name": "Jacques Chirac",
+      "aliases": [
+        "Chirac",
+        "Chichi"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1974,
+      "yearsInPower": 16,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "RPR",
+      "highlight": "A refusé l'engagement de son pays dans la guerre d'Irak en 2003"
+    },
+    {
+      "id": "nicolas-sarkozy",
+      "name": "Nicolas Sarkozy",
+      "aliases": [
+        "Sarko"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2007,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "UMP",
+      "highlight": "Premier ancien chef d'État de son pays à dormir en prison"
+    },
+    {
+      "id": "francois-hollande",
+      "name": "François Hollande",
+      "aliases": [
+        "Hollande",
+        "Flamby",
+        "Monsieur Normal"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2012,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "Parti socialiste",
+      "highlight": "A promis d'être un président « normal »"
+    },
+    {
+      "id": "emmanuel-macron",
+      "name": "Emmanuel Macron",
+      "aliases": [
+        "Macron",
+        "Jupiter"
+      ],
+      "gender": "Homme",
+      "country": "France",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 2017,
+      "yearsInPower": 9,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Renaissance",
+      "highlight": "Plus jeune chef d'État de son pays, élu à 39 ans"
+    },
+    {
+      "id": "guillaume-ii",
+      "name": "Guillaume II",
+      "aliases": [
+        "Kaiser",
+        "Wilhelm II"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1888,
+      "yearsInPower": 30,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Maison de Hohenzollern",
+      "highlight": "Dernier empereur de son pays, a abdiqué en 1918"
+    },
+    {
+      "id": "adolf-hitler",
+      "name": "Adolf Hitler",
+      "aliases": [
+        "Hitler",
+        "Le Führer"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1933,
+      "yearsInPower": 12,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti nazi (NSDAP)",
+      "highlight": "A déclenché la Seconde Guerre mondiale, auteur de « Mein Kampf »"
+    },
+    {
+      "id": "konrad-adenauer",
+      "name": "Konrad Adenauer",
+      "aliases": [
+        "Adenauer"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 1949,
+      "yearsInPower": 14,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "CDU",
+      "highlight": "Premier chancelier de la RFA, artisan de la réconciliation avec la France"
+    },
+    {
+      "id": "willy-brandt",
+      "name": "Willy Brandt",
+      "aliases": [
+        "Brandt"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1969,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "SPD",
+      "highlight": "S'est agenouillé devant le mémorial du ghetto de Varsovie, Nobel de la paix"
+    },
+    {
+      "id": "helmut-schmidt",
+      "name": "Helmut Schmidt",
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1974,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "SPD",
+      "highlight": "Grand ami de Valéry Giscard d'Estaing, fumeur invétéré"
+    },
+    {
+      "id": "helmut-kohl",
+      "name": "Helmut Kohl",
+      "aliases": [
+        "Kohl"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 1982,
+      "yearsInPower": 16,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "CDU",
+      "highlight": "Chancelier de la réunification en 1990"
+    },
+    {
+      "id": "gerhard-schroder",
+      "name": "Gerhard Schröder",
+      "aliases": [
+        "Schröder",
+        "Schroeder"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1998,
+      "yearsInPower": 7,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "SPD",
+      "highlight": "Devenu ensuite proche de Gazprom et de Vladimir Poutine"
+    },
+    {
+      "id": "angela-merkel",
+      "name": "Angela Merkel",
+      "aliases": [
+        "Merkel",
+        "Mutti"
+      ],
+      "gender": "Femme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2005,
+      "yearsInPower": 16,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "party": "CDU",
+      "highlight": "Première femme chancelière, « Wir schaffen das » en 2015"
+    },
+    {
+      "id": "olaf-scholz",
+      "name": "Olaf Scholz",
+      "aliases": [
+        "Scholz"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2021,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "SPD",
+      "highlight": "Sa coalition « feu tricolore » a explosé en 2024"
+    },
+    {
+      "id": "friedrich-merz",
+      "name": "Friedrich Merz",
+      "aliases": [
+        "Merz"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne",
+      "continent": "Europe",
+      "role": "Chancelier",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2025,
+      "yearsInPower": 1,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "CDU",
+      "highlight": "Ancien rival d'Angela Merkel, passé par le fonds BlackRock"
+    },
+    {
+      "id": "erich-honecker",
+      "name": "Erich Honecker",
+      "aliases": [
+        "Honecker"
+      ],
+      "gender": "Homme",
+      "country": "Allemagne de l'Est",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1971,
+      "yearsInPower": 18,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "SED (parti communiste)",
+      "highlight": "Dirigeant de la RDA, a perdu le pouvoir à la chute du mur de Berlin"
+    },
+    {
+      "id": "benito-mussolini",
+      "name": "Benito Mussolini",
+      "aliases": [
+        "Mussolini",
+        "Il Duce"
+      ],
+      "gender": "Homme",
+      "country": "Italie",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1922,
+      "yearsInPower": 20,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti national fasciste",
+      "highlight": "Fondateur du fascisme, « Il Duce », marche sur Rome"
+    },
+    {
+      "id": "silvio-berlusconi",
+      "name": "Silvio Berlusconi",
+      "aliases": [
+        "Berlusconi",
+        "Il Cavaliere"
+      ],
+      "gender": "Homme",
+      "country": "Italie",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1994,
+      "yearsInPower": 9,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Forza Italia",
+      "highlight": "Magnat des médias et président du Milan AC"
+    },
+    {
+      "id": "matteo-renzi",
+      "name": "Matteo Renzi",
+      "aliases": [
+        "Renzi"
+      ],
+      "gender": "Homme",
+      "country": "Italie",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2014,
+      "yearsInPower": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti démocrate",
+      "highlight": "Plus jeune chef de gouvernement de son pays, ancien maire de Florence"
+    },
+    {
+      "id": "mario-draghi",
+      "name": "Mario Draghi",
+      "aliases": [
+        "Draghi",
+        "Super Mario"
+      ],
+      "gender": "Homme",
+      "country": "Italie",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 2021,
+      "yearsInPower": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Sans étiquette",
+      "highlight": "« Whatever it takes » : a sauvé l'euro à la tête de la BCE"
+    },
+    {
+      "id": "giorgia-meloni",
+      "name": "Giorgia Meloni",
+      "aliases": [
+        "Meloni"
+      ],
+      "gender": "Femme",
+      "country": "Italie",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Facile",
+      "party": "Fratelli d'Italia",
+      "highlight": "Première femme cheffe du gouvernement de son pays"
+    },
+    {
+      "id": "sergio-mattarella",
+      "name": "Sergio Mattarella",
+      "aliases": [
+        "Mattarella"
+      ],
+      "gender": "Homme",
+      "country": "Italie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 2015,
+      "yearsInPower": 11,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Sans étiquette",
+      "highlight": "Réélu à contrecœur en 2022 à plus de 80 ans"
+    },
+    {
+      "id": "francisco-franco",
+      "name": "Francisco Franco",
+      "aliases": [
+        "Franco",
+        "El Caudillo"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Guide suprême",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1936,
+      "yearsInPower": 39,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Phalange",
+      "highlight": "« Caudillo », vainqueur de la guerre civile"
+    },
+    {
+      "id": "juan-carlos-ier",
+      "name": "Juan Carlos Ier",
+      "aliases": [
+        "Juan Carlos"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1975,
+      "yearsInPower": 38,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Maison de Bourbon",
+      "highlight": "A fait échouer la tentative de coup d'État de 1981"
+    },
+    {
+      "id": "felipe-vi",
+      "name": "Felipe VI",
+      "aliases": [
+        "Philippe VI"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 2014,
+      "yearsInPower": 12,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Maison de Bourbon",
+      "highlight": "Ancien porte-drapeau de son pays aux Jeux olympiques, en voile"
+    },
+    {
+      "id": "felipe-gonzalez",
+      "name": "Felipe González",
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1982,
+      "yearsInPower": 13,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "PSOE",
+      "highlight": "A fait entrer son pays dans la CEE en 1986"
+    },
+    {
+      "id": "jose-maria-aznar",
+      "name": "José María Aznar",
+      "aliases": [
+        "Aznar"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1996,
+      "yearsInPower": 7,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti populaire",
+      "highlight": "A accusé l'ETA des attentats de Madrid de 2004"
+    },
+    {
+      "id": "jose-luis-rodriguez-zapatero",
+      "name": "José Luis Rodríguez Zapatero",
+      "aliases": [
+        "Zapatero"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2004,
+      "yearsInPower": 7,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "PSOE",
+      "highlight": "A légalisé le mariage homosexuel en 2005"
+    },
+    {
+      "id": "mariano-rajoy",
+      "name": "Mariano Rajoy",
+      "aliases": [
+        "Rajoy"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2011,
+      "yearsInPower": 6,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti populaire",
+      "highlight": "Premier chef de gouvernement renversé par une motion de censure"
+    },
+    {
+      "id": "pedro-sanchez",
+      "name": "Pedro Sánchez",
+      "aliases": [
+        "Sanchez"
+      ],
+      "gender": "Homme",
+      "country": "Espagne",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2018,
+      "yearsInPower": 8,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "PSOE",
+      "highlight": "Arrivé au pouvoir par une motion de censure"
+    },
+    {
+      "id": "antonio-de-oliveira-salazar",
+      "name": "António de Oliveira Salazar",
+      "aliases": [
+        "Salazar"
+      ],
+      "gender": "Homme",
+      "country": "Portugal",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1932,
+      "yearsInPower": 36,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Estado Novo",
+      "highlight": "Fondateur de l'« Estado Novo », renversé après sa mort par la révolution des Œillets"
+    },
+    {
+      "id": "mark-rutte",
+      "name": "Mark Rutte",
+      "aliases": [
+        "Rutte"
+      ],
+      "gender": "Homme",
+      "country": "Pays-Bas",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2010,
+      "yearsInPower": 13,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "VVD",
+      "highlight": "Venait au travail à vélo, devenu secrétaire général de l'OTAN"
+    },
+    {
+      "id": "alexis-tsipras",
+      "name": "Alexis Tsipras",
+      "aliases": [
+        "Tsipras"
+      ],
+      "gender": "Homme",
+      "country": "Grèce",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Extrême gauche",
+      "startYear": 2015,
+      "yearsInPower": 4,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Syriza",
+      "highlight": "A organisé un référendum contre l'austérité en pleine crise de la dette"
+    },
+    {
+      "id": "kyriakos-mitsotakis",
+      "name": "Kyriákos Mitsotákis",
+      "aliases": [
+        "Mitsotakis"
+      ],
+      "gender": "Homme",
+      "country": "Grèce",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Nouvelle Démocratie",
+      "highlight": "Fils d'un ancien Premier ministre de son pays"
+    },
+    {
+      "id": "lech-wa-esa",
+      "name": "Lech Wałęsa",
+      "aliases": [
+        "Lech Walesa",
+        "Walesa"
+      ],
+      "gender": "Homme",
+      "country": "Pologne",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 1990,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Solidarność",
+      "highlight": "Électricien des chantiers navals de Gdańsk, fondateur de Solidarność"
+    },
+    {
+      "id": "donald-tusk",
+      "name": "Donald Tusk",
+      "aliases": [
+        "Tusk"
+      ],
+      "gender": "Homme",
+      "country": "Pologne",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2007,
+      "yearsInPower": 10,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Plateforme civique",
+      "highlight": "A été président du Conseil européen entre deux mandats nationaux"
+    },
+    {
+      "id": "andrzej-duda",
+      "name": "Andrzej Duda",
+      "aliases": [
+        "Duda"
+      ],
+      "gender": "Homme",
+      "country": "Pologne",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2015,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Droit et justice (PiS)",
+      "highlight": "Président pendant l'accueil de millions de réfugiés ukrainiens"
+    },
+    {
+      "id": "viktor-orban",
+      "name": "Viktor Orbán",
+      "aliases": [
+        "Orban"
+      ],
+      "gender": "Homme",
+      "country": "Hongrie",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 1998,
+      "yearsInPower": 19,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Fidesz",
+      "highlight": "Défenseur de la « démocratie illibérale »"
+    },
+    {
+      "id": "volodymyr-zelensky",
+      "name": "Volodymyr Zelensky",
+      "aliases": [
+        "Zelensky",
+        "Zelenski"
+      ],
+      "gender": "Homme",
+      "country": "Ukraine",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Serviteur du peuple",
+      "highlight": "Ancien acteur qui jouait un président dans une série télé"
+    },
+    {
+      "id": "viktor-ianoukovytch",
+      "name": "Viktor Ianoukovytch",
+      "aliases": [
+        "Ianoukovitch",
+        "Yanukovych"
+      ],
+      "gender": "Homme",
+      "country": "Ukraine",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 2002,
+      "yearsInPower": 7,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti des régions",
+      "highlight": "A fui le pays après la révolution de Maïdan en 2014"
+    },
+    {
+      "id": "petro-porochenko",
+      "name": "Petro Porochenko",
+      "aliases": [
+        "Porochenko",
+        "Poroshenko"
+      ],
+      "gender": "Homme",
+      "country": "Ukraine",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2014,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Solidarité européenne",
+      "highlight": "Surnommé le « roi du chocolat »"
+    },
+    {
+      "id": "nicolas-ii",
+      "name": "Nicolas II",
+      "aliases": [
+        "Le Tsar"
+      ],
+      "gender": "Homme",
+      "country": "Russie",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 1894,
+      "yearsInPower": 22,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Maison Romanov",
+      "highlight": "Dernier tsar, exécuté avec sa famille en 1918"
+    },
+    {
+      "id": "lenine",
+      "name": "Lénine",
+      "aliases": [
+        "Lenine",
+        "Vladimir Lénine",
+        "Vladimir Ilitch Oulianov"
+      ],
+      "gender": "Homme",
+      "country": "URSS",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1917,
+      "yearsInPower": 6,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Parti bolchevik",
+      "highlight": "Chef de la révolution d'Octobre, son corps est embaumé dans un mausolée"
+    },
+    {
+      "id": "joseph-staline",
+      "name": "Joseph Staline",
+      "aliases": [
+        "Staline",
+        "Petit père des peuples"
+      ],
+      "gender": "Homme",
+      "country": "URSS",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1924,
+      "yearsInPower": 28,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti communiste",
+      "highlight": "« Petit père des peuples », Grandes Purges et goulags"
+    },
+    {
+      "id": "nikita-khrouchtchev",
+      "name": "Nikita Khrouchtchev",
+      "aliases": [
+        "Khrouchtchev",
+        "Khrushchev"
+      ],
+      "gender": "Homme",
+      "country": "URSS",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1953,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti communiste",
+      "highlight": "Aurait tapé sa chaussure sur un pupitre de l'ONU en 1960"
+    },
+    {
+      "id": "leonid-brejnev",
+      "name": "Léonid Brejnev",
+      "aliases": [
+        "Brejnev",
+        "Brezhnev"
+      ],
+      "gender": "Homme",
+      "country": "URSS",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1964,
+      "yearsInPower": 18,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti communiste",
+      "highlight": "Célèbre pour son « baiser fraternel » avec Honecker"
+    },
+    {
+      "id": "mikhail-gorbatchev",
+      "name": "Mikhaïl Gorbatchev",
+      "aliases": [
+        "Gorbatchev",
+        "Gorby"
+      ],
+      "gender": "Homme",
+      "country": "URSS",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1985,
+      "yearsInPower": 6,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Parti communiste",
+      "highlight": "Perestroïka et glasnost, dernier dirigeant de son pays"
+    },
+    {
+      "id": "boris-eltsine",
+      "name": "Boris Eltsine",
+      "aliases": [
+        "Eltsine",
+        "Yeltsin"
+      ],
+      "gender": "Homme",
+      "country": "Russie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 1991,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Sans étiquette",
+      "highlight": "Monté sur un char face au putsch de 1991"
+    },
+    {
+      "id": "vladimir-poutine",
+      "name": "Vladimir Poutine",
+      "aliases": [
+        "Poutine",
+        "Putin",
+        "Tsar"
+      ],
+      "gender": "Homme",
+      "country": "Russie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 1999,
+      "yearsInPower": 27,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Russie unie",
+      "highlight": "Ancien officier du KGB, a lancé l'invasion de l'Ukraine en 2022"
+    },
+    {
+      "id": "dmitri-medvedev",
+      "name": "Dmitri Medvedev",
+      "aliases": [
+        "Medvedev"
+      ],
+      "gender": "Homme",
+      "country": "Russie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 2008,
+      "yearsInPower": 12,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Russie unie",
+      "highlight": "A gardé la place au chaud pour son mentor entre 2008 et 2012"
+    },
+    {
+      "id": "alexandre-loukachenko",
+      "name": "Alexandre Loukachenko",
+      "aliases": [
+        "Loukachenko",
+        "Lukashenko"
+      ],
+      "gender": "Homme",
+      "country": "Biélorussie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1994,
+      "yearsInPower": 32,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Sans étiquette",
+      "highlight": "Surnommé le « dernier dictateur d'Europe »"
+    },
+    {
+      "id": "josip-broz-tito",
+      "name": "Josip Broz Tito",
+      "aliases": [
+        "Tito"
+      ],
+      "gender": "Homme",
+      "country": "Yougoslavie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1945,
+      "yearsInPower": 35,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Ligue des communistes",
+      "highlight": "Héros de la résistance, a tenu tête à Staline"
+    },
+    {
+      "id": "slobodan-milosevic",
+      "name": "Slobodan Milošević",
+      "aliases": [
+        "Milosevic"
+      ],
+      "gender": "Homme",
+      "country": "Yougoslavie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Extrême gauche",
+      "startYear": 1989,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti socialiste de Serbie",
+      "highlight": "Mort pendant son procès au Tribunal pénal international"
+    },
+    {
+      "id": "nicolae-ceausescu",
+      "name": "Nicolae Ceaușescu",
+      "aliases": [
+        "Ceausescu"
+      ],
+      "gender": "Homme",
+      "country": "Roumanie",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1965,
+      "yearsInPower": 24,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti communiste",
+      "highlight": "Exécuté avec son épouse le jour de Noël 1989"
+    },
+    {
+      "id": "enver-hoxha",
+      "name": "Enver Hoxha",
+      "aliases": [
+        "Hoxha"
+      ],
+      "gender": "Homme",
+      "country": "Albanie",
+      "continent": "Europe",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1944,
+      "yearsInPower": 40,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti du travail",
+      "highlight": "A fait construire des centaines de milliers de bunkers dans son pays"
+    },
+    {
+      "id": "vaclav-havel",
+      "name": "Václav Havel",
+      "aliases": [
+        "Havel"
+      ],
+      "gender": "Homme",
+      "country": "Tchéquie",
+      "continent": "Europe",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 1989,
+      "yearsInPower": 13,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Forum civique",
+      "highlight": "Dramaturge dissident, héros de la révolution de Velours"
+    },
+    {
+      "id": "mustafa-kemal-ataturk",
+      "name": "Mustafa Kemal Atatürk",
+      "aliases": [
+        "Atatürk",
+        "Ataturk",
+        "Mustafa Kemal"
+      ],
+      "gender": "Homme",
+      "country": "Turquie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1923,
+      "yearsInPower": 15,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti républicain du peuple",
+      "highlight": "Fondateur de la république laïque, a imposé l'alphabet latin"
+    },
+    {
+      "id": "recep-tayyip-erdogan",
+      "name": "Recep Tayyip Erdoğan",
+      "aliases": [
+        "Erdogan"
+      ],
+      "gender": "Homme",
+      "country": "Turquie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 2003,
+      "yearsInPower": 23,
+      "status": "Au pouvoir",
+      "difficulty": "Facile",
+      "party": "AKP",
+      "highlight": "Ancien maire d'Istanbul, a survécu à un coup d'État en 2016"
+    },
+    {
+      "id": "olof-palme",
+      "name": "Olof Palme",
+      "aliases": [
+        "Palme"
+      ],
+      "gender": "Homme",
+      "country": "Suède",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1969,
+      "yearsInPower": 10,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti social-démocrate",
+      "highlight": "Assassiné en pleine rue à Stockholm en 1986"
+    },
+    {
+      "id": "sanna-marin",
+      "name": "Sanna Marin",
+      "gender": "Femme",
+      "country": "Finlande",
+      "continent": "Europe",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2019,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti social-démocrate",
+      "highlight": "Plus jeune cheffe de gouvernement du monde à 34 ans"
+    },
+    {
+      "id": "margrethe-ii",
+      "name": "Margrethe II",
+      "aliases": [
+        "Marguerite II"
+      ],
+      "gender": "Femme",
+      "country": "Danemark",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1972,
+      "yearsInPower": 51,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Maison de Glücksbourg",
+      "highlight": "A abdiqué le 31 décembre 2023, illustratrice du « Seigneur des anneaux »"
+    },
+    {
+      "id": "baudouin",
+      "name": "Baudouin",
+      "aliases": [
+        "Baudouin Ier"
+      ],
+      "gender": "Homme",
+      "country": "Belgique",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1951,
+      "yearsInPower": 42,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Maison de Saxe-Cobourg",
+      "highlight": "A refusé de signer la loi sur l'avortement en 1990"
+    },
+    {
+      "id": "philippe",
+      "name": "Philippe",
+      "aliases": [
+        "Philippe de Belgique",
+        "Roi Philippe"
+      ],
+      "gender": "Homme",
+      "country": "Belgique",
+      "continent": "Europe",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 2013,
+      "yearsInPower": 13,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Maison de Saxe-Cobourg",
+      "highlight": "A succédé à son père Albert II en 2013"
+    },
+    {
+      "id": "jean-paul-ii",
+      "name": "Jean-Paul II",
+      "aliases": [
+        "Jean Paul II",
+        "Karol Wojtyla"
+      ],
+      "gender": "Homme",
+      "country": "Vatican",
+      "continent": "Europe",
+      "role": "Pape",
+      "regime": "Théocratie",
+      "bord": "Aucun bord",
+      "startYear": 1978,
+      "yearsInPower": 26,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Église catholique",
+      "highlight": "Premier pape polonais, a survécu à une tentative d'assassinat en 1981"
+    },
+    {
+      "id": "benoit-xvi",
+      "name": "Benoît XVI",
+      "aliases": [
+        "Benoit XVI",
+        "Joseph Ratzinger"
+      ],
+      "gender": "Homme",
+      "country": "Vatican",
+      "continent": "Europe",
+      "role": "Pape",
+      "regime": "Théocratie",
+      "bord": "Aucun bord",
+      "startYear": 2005,
+      "yearsInPower": 7,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Église catholique",
+      "highlight": "Premier pape à renoncer à sa charge depuis le Moyen Âge"
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [
+        "Pape François",
+        "Jorge Mario Bergoglio"
+      ],
+      "gender": "Homme",
+      "country": "Vatican",
+      "continent": "Europe",
+      "role": "Pape",
+      "regime": "Théocratie",
+      "bord": "Aucun bord",
+      "startYear": 2013,
+      "yearsInPower": 12,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Église catholique",
+      "highlight": "Premier pape venu d'Amérique, jésuite argentin"
+    },
+    {
+      "id": "leon-xiv",
+      "name": "Léon XIV",
+      "aliases": [
+        "Robert Francis Prevost",
+        "Leon XIV"
+      ],
+      "gender": "Homme",
+      "country": "Vatican",
+      "continent": "Europe",
+      "role": "Pape",
+      "regime": "Théocratie",
+      "bord": "Aucun bord",
+      "startYear": 2025,
+      "yearsInPower": 1,
+      "status": "Au pouvoir",
+      "difficulty": "Moyen",
+      "party": "Église catholique",
+      "highlight": "Premier pape né aux États-Unis"
+    },
+    {
+      "id": "david-ben-gourion",
+      "name": "David Ben Gourion",
+      "aliases": [
+        "Ben Gourion",
+        "Ben Gurion"
+      ],
+      "gender": "Homme",
+      "country": "Israël",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1948,
+      "yearsInPower": 13,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Mapaï",
+      "highlight": "A proclamé l'indépendance de son pays en 1948"
+    },
+    {
+      "id": "golda-meir",
+      "name": "Golda Meir",
+      "gender": "Femme",
+      "country": "Israël",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1969,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti travailliste",
+      "highlight": "Première femme à la tête de son pays, guerre du Kippour"
+    },
+    {
+      "id": "yitzhak-rabin",
+      "name": "Yitzhak Rabin",
+      "aliases": [
+        "Rabin"
+      ],
+      "gender": "Homme",
+      "country": "Israël",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1974,
+      "yearsInPower": 6,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti travailliste",
+      "highlight": "Accords d'Oslo, assassiné en 1995 par un extrémiste"
+    },
+    {
+      "id": "ariel-sharon",
+      "name": "Ariel Sharon",
+      "aliases": [
+        "Sharon",
+        "Arik"
+      ],
+      "gender": "Homme",
+      "country": "Israël",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2001,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Likoud puis Kadima",
+      "highlight": "Ancien général, a ordonné le retrait de Gaza en 2005"
+    },
+    {
+      "id": "benyamin-netanyahou",
+      "name": "Benyamin Netanyahou",
+      "aliases": [
+        "Netanyahou",
+        "Netanyahu",
+        "Bibi"
+      ],
+      "gender": "Homme",
+      "country": "Israël",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1996,
+      "yearsInPower": 19,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Likoud",
+      "highlight": "Plus long mandat à la tête du gouvernement de son pays"
+    },
+    {
+      "id": "yasser-arafat",
+      "name": "Yasser Arafat",
+      "aliases": [
+        "Arafat"
+      ],
+      "gender": "Homme",
+      "country": "Palestine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1969,
+      "yearsInPower": 35,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Fatah",
+      "highlight": "Toujours coiffé d'un keffieh, prix Nobel de la paix 1994"
+    },
+    {
+      "id": "mahmoud-abbas",
+      "name": "Mahmoud Abbas",
+      "aliases": [
+        "Abou Mazen"
+      ],
+      "gender": "Homme",
+      "country": "Palestine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre gauche",
+      "startYear": 2005,
+      "yearsInPower": 21,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Fatah",
+      "highlight": "Élu pour 4 ans en 2005, toujours en poste depuis"
+    },
+    {
+      "id": "mohammad-reza-pahlavi",
+      "name": "Mohammad Reza Pahlavi",
+      "aliases": [
+        "Le Shah",
+        "Shah d'Iran"
+      ],
+      "gender": "Homme",
+      "country": "Iran",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 1941,
+      "yearsInPower": 37,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Dynastie Pahlavi",
+      "highlight": "Dernier shah de son pays, renversé par la révolution de 1979"
+    },
+    {
+      "id": "rouhollah-khomeini",
+      "name": "Rouhollah Khomeini",
+      "aliases": [
+        "Khomeini",
+        "Ayatollah Khomeini"
+      ],
+      "gender": "Homme",
+      "country": "Iran",
+      "continent": "Asie",
+      "role": "Guide suprême",
+      "regime": "Théocratie",
+      "bord": "Aucun bord",
+      "startYear": 1979,
+      "yearsInPower": 10,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Clergé chiite",
+      "highlight": "A préparé la révolution depuis son exil à Neauphle-le-Château"
+    },
+    {
+      "id": "ali-khamenei",
+      "name": "Ali Khamenei",
+      "aliases": [
+        "Khamenei",
+        "Ayatollah Khamenei"
+      ],
+      "gender": "Homme",
+      "country": "Iran",
+      "continent": "Asie",
+      "role": "Guide suprême",
+      "regime": "Théocratie",
+      "bord": "Aucun bord",
+      "startYear": 1981,
+      "yearsInPower": 44,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Clergé chiite",
+      "highlight": "Président de son pays avant d'en devenir le Guide"
+    },
+    {
+      "id": "mahmoud-ahmadinejad",
+      "name": "Mahmoud Ahmadinejad",
+      "aliases": [
+        "Ahmadinejad"
+      ],
+      "gender": "Homme",
+      "country": "Iran",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Théocratie",
+      "bord": "Droite",
+      "startYear": 2005,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Abadgaran",
+      "highlight": "A nié la Shoah et relancé le programme nucléaire"
+    },
+    {
+      "id": "saddam-hussein",
+      "name": "Saddam Hussein",
+      "aliases": [
+        "Saddam"
+      ],
+      "gender": "Homme",
+      "country": "Irak",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1979,
+      "yearsInPower": 23,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti Baas",
+      "highlight": "Retrouvé caché dans un trou en 2003 puis pendu"
+    },
+    {
+      "id": "hafez-el-assad",
+      "name": "Hafez el-Assad",
+      "aliases": [
+        "Hafez al-Assad"
+      ],
+      "gender": "Homme",
+      "country": "Syrie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1970,
+      "yearsInPower": 29,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti Baas",
+      "highlight": "Massacre de Hama en 1982, son fils lui a succédé"
+    },
+    {
+      "id": "bachar-el-assad",
+      "name": "Bachar el-Assad",
+      "aliases": [
+        "Bachar al-Assad",
+        "Assad"
+      ],
+      "gender": "Homme",
+      "country": "Syrie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 2000,
+      "yearsInPower": 24,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "party": "Parti Baas",
+      "highlight": "Ancien ophtalmologue à Londres, a fui à Moscou en 2024"
+    },
+    {
+      "id": "ahmed-al-charaa",
+      "name": "Ahmed al-Charaa",
+      "aliases": [
+        "Abou Mohammed al-Joulani",
+        "al-Joulani",
+        "Al-Sharaa"
+      ],
+      "gender": "Homme",
+      "country": "Syrie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 2024,
+      "yearsInPower": 2,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Hayat Tahrir al-Cham",
+      "highlight": "Ancien chef djihadiste devenu président après la chute d'Assad"
+    },
+    {
+      "id": "salmane-ben-abdelaziz-al-saoud",
+      "name": "Salmane ben Abdelaziz Al Saoud",
+      "aliases": [
+        "Roi Salmane",
+        "Salman"
+      ],
+      "gender": "Homme",
+      "country": "Arabie saoudite",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 2015,
+      "yearsInPower": 11,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Maison Saoud",
+      "highlight": "Gardien des deux saintes mosquées depuis 2015"
+    },
+    {
+      "id": "mohammed-ben-salmane",
+      "name": "Mohammed ben Salmane",
+      "aliases": [
+        "MBS"
+      ],
+      "gender": "Homme",
+      "country": "Arabie saoudite",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Moyen",
+      "party": "Maison Saoud",
+      "highlight": "Connu par ses trois initiales, prince héritier depuis 2017"
+    },
+    {
+      "id": "gamal-abdel-nasser",
+      "name": "Gamal Abdel Nasser",
+      "aliases": [
+        "Nasser"
+      ],
+      "gender": "Homme",
+      "country": "Égypte",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1954,
+      "yearsInPower": 16,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Union socialiste arabe",
+      "highlight": "A nationalisé le canal de Suez en 1956"
+    },
+    {
+      "id": "anouar-el-sadate",
+      "name": "Anouar el-Sadate",
+      "aliases": [
+        "Sadate",
+        "Sadat"
+      ],
+      "gender": "Homme",
+      "country": "Égypte",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 1970,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti national démocrate",
+      "highlight": "Paix avec Israël à Camp David, assassiné en 1981"
+    },
+    {
+      "id": "hosni-moubarak",
+      "name": "Hosni Moubarak",
+      "aliases": [
+        "Moubarak",
+        "Mubarak"
+      ],
+      "gender": "Homme",
+      "country": "Égypte",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1981,
+      "yearsInPower": 29,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti national démocrate",
+      "highlight": "Renversé par le Printemps arabe en 2011"
+    },
+    {
+      "id": "abdel-fattah-al-sissi",
+      "name": "Abdel Fattah al-Sissi",
+      "aliases": [
+        "Sissi",
+        "al-Sisi"
+      ],
+      "gender": "Homme",
+      "country": "Égypte",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 2014,
+      "yearsInPower": 12,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Sans étiquette",
+      "highlight": "Maréchal arrivé au pouvoir après avoir renversé Mohamed Morsi"
+    },
+    {
+      "id": "mouammar-kadhafi",
+      "name": "Mouammar Kadhafi",
+      "aliases": [
+        "Kadhafi",
+        "Gaddafi"
+      ],
+      "gender": "Homme",
+      "country": "Libye",
+      "continent": "Afrique",
+      "role": "Guide suprême",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1969,
+      "yearsInPower": 41,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Jamahiriya (Livre vert)",
+      "highlight": "Plantait sa tente bédouine lors de ses visites officielles"
+    },
+    {
+      "id": "habib-bourguiba",
+      "name": "Habib Bourguiba",
+      "aliases": [
+        "Bourguiba"
+      ],
+      "gender": "Homme",
+      "country": "Tunisie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre gauche",
+      "startYear": 1956,
+      "yearsInPower": 31,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Néo-Destour",
+      "highlight": "« Combattant suprême », a accordé des droits inédits aux femmes"
+    },
+    {
+      "id": "zine-el-abidine-ben-ali",
+      "name": "Zine el-Abidine Ben Ali",
+      "aliases": [
+        "Ben Ali"
+      ],
+      "gender": "Homme",
+      "country": "Tunisie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1987,
+      "yearsInPower": 23,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "RCD",
+      "highlight": "Premier dirigeant renversé par le Printemps arabe en 2011"
+    },
+    {
+      "id": "kais-saied",
+      "name": "Kaïs Saïed",
+      "aliases": [
+        "Kais Saied"
+      ],
+      "gender": "Homme",
+      "country": "Tunisie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Sans étiquette",
+      "highlight": "Professeur de droit constitutionnel au parler très soutenu"
+    },
+    {
+      "id": "hassan-ii",
+      "name": "Hassan II",
+      "gender": "Homme",
+      "country": "Maroc",
+      "continent": "Afrique",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 1961,
+      "yearsInPower": 38,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Dynastie alaouite",
+      "highlight": "A organisé la Marche verte en 1975"
+    },
+    {
+      "id": "mohammed-vi",
+      "name": "Mohammed VI",
+      "aliases": [
+        "M6"
+      ],
+      "gender": "Homme",
+      "country": "Maroc",
+      "continent": "Afrique",
+      "role": "Monarque",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1999,
+      "yearsInPower": 27,
+      "status": "Au pouvoir",
+      "difficulty": "Facile",
+      "party": "Dynastie alaouite",
+      "highlight": "Réforme du code de la famille en 2004"
+    },
+    {
+      "id": "houari-boumediene",
+      "name": "Houari Boumédiène",
+      "aliases": [
+        "Boumediene"
+      ],
+      "gender": "Homme",
+      "country": "Algérie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1965,
+      "yearsInPower": 13,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "FLN",
+      "highlight": "Arrivé au pouvoir par un coup d'État contre Ben Bella"
+    },
+    {
+      "id": "abdelaziz-bouteflika",
+      "name": "Abdelaziz Bouteflika",
+      "aliases": [
+        "Bouteflika",
+        "Boutef"
+      ],
+      "gender": "Homme",
+      "country": "Algérie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1999,
+      "yearsInPower": 20,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "FLN",
+      "highlight": "Le Hirak l'a empêché de briguer un 5ᵉ mandat en 2019"
+    },
+    {
+      "id": "abdelmadjid-tebboune",
+      "name": "Abdelmadjid Tebboune",
+      "aliases": [
+        "Tebboune"
+      ],
+      "gender": "Homme",
+      "country": "Algérie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Sans étiquette",
+      "highlight": "Élu après le Hirak, réélu en 2024"
+    },
+    {
+      "id": "abdallah-ii",
+      "name": "Abdallah II",
+      "aliases": [
+        "Abdullah II"
+      ],
+      "gender": "Homme",
+      "country": "Jordanie",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 1999,
+      "yearsInPower": 27,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Dynastie hachémite",
+      "highlight": "A fait une apparition dans la série Star Trek"
+    },
+    {
+      "id": "tamim-ben-hamad-al-thani",
+      "name": "Tamim ben Hamad Al Thani",
+      "aliases": [
+        "Tamim",
+        "Émir du Qatar"
+      ],
+      "gender": "Homme",
+      "country": "Qatar",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 2013,
+      "yearsInPower": 13,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Maison Al Thani",
+      "highlight": "A obtenu l'organisation de la Coupe du monde 2022, propriétaire du PSG via QSI"
+    },
+    {
+      "id": "mohammed-ben-zayed",
+      "name": "Mohammed ben Zayed",
+      "aliases": [
+        "MBZ"
+      ],
+      "gender": "Homme",
+      "country": "Émirats arabes unis",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Maison Al Nahyane",
+      "highlight": "Propriétaire du club de football de Manchester City via sa famille"
+    },
+    {
+      "id": "hamid-karzai",
+      "name": "Hamid Karzai",
+      "aliases": [
+        "Karzai"
+      ],
+      "gender": "Homme",
+      "country": "Afghanistan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 2001,
+      "yearsInPower": 12,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Sans étiquette",
+      "highlight": "Toujours vêtu d'une cape et d'un bonnet en astrakan"
+    },
+    {
+      "id": "nelson-mandela",
+      "name": "Nelson Mandela",
+      "aliases": [
+        "Mandela",
+        "Madiba"
+      ],
+      "gender": "Homme",
+      "country": "Afrique du Sud",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1994,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "ANC",
+      "highlight": "27 ans de prison avant de devenir le premier président noir de son pays"
+    },
+    {
+      "id": "frederik-de-klerk",
+      "name": "Frederik de Klerk",
+      "aliases": [
+        "de Klerk",
+        "F. W. de Klerk"
+      ],
+      "gender": "Homme",
+      "country": "Afrique du Sud",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 1989,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti national",
+      "highlight": "A fait libérer Mandela, prix Nobel de la paix avec lui"
+    },
+    {
+      "id": "thabo-mbeki",
+      "name": "Thabo Mbeki",
+      "aliases": [
+        "Mbeki"
+      ],
+      "gender": "Homme",
+      "country": "Afrique du Sud",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1999,
+      "yearsInPower": 9,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "ANC",
+      "highlight": "A nié le lien entre VIH et sida"
+    },
+    {
+      "id": "jacob-zuma",
+      "name": "Jacob Zuma",
+      "aliases": [
+        "Zuma"
+      ],
+      "gender": "Homme",
+      "country": "Afrique du Sud",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2009,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "ANC",
+      "highlight": "Contraint à la démission en 2018 sur fond de corruption"
+    },
+    {
+      "id": "cyril-ramaphosa",
+      "name": "Cyril Ramaphosa",
+      "aliases": [
+        "Ramaphosa"
+      ],
+      "gender": "Homme",
+      "country": "Afrique du Sud",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2018,
+      "yearsInPower": 8,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "ANC",
+      "highlight": "Ancien syndicaliste des mineurs devenu milliardaire"
+    },
+    {
+      "id": "robert-mugabe",
+      "name": "Robert Mugabe",
+      "aliases": [
+        "Mugabe"
+      ],
+      "gender": "Homme",
+      "country": "Zimbabwe",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1980,
+      "yearsInPower": 37,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "ZANU-PF",
+      "highlight": "Renversé à 93 ans par l'armée en 2017"
+    },
+    {
+      "id": "idi-amin-dada",
+      "name": "Idi Amin Dada",
+      "aliases": [
+        "Idi Amin",
+        "Amin Dada"
+      ],
+      "gender": "Homme",
+      "country": "Ouganda",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1971,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Militaire",
+      "highlight": "S'était proclamé « dernier roi d'Écosse »"
+    },
+    {
+      "id": "yoweri-museveni",
+      "name": "Yoweri Museveni",
+      "aliases": [
+        "Museveni"
+      ],
+      "gender": "Homme",
+      "country": "Ouganda",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1986,
+      "yearsInPower": 40,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "NRM",
+      "highlight": "Ancien chef rebelle, au pouvoir depuis 1986"
+    },
+    {
+      "id": "patrice-lumumba",
+      "name": "Patrice Lumumba",
+      "aliases": [
+        "Lumumba"
+      ],
+      "gender": "Homme",
+      "country": "RD Congo",
+      "continent": "Afrique",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1960,
+      "yearsInPower": 0,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Mouvement national congolais",
+      "highlight": "Héros de l'indépendance, assassiné en 1961"
+    },
+    {
+      "id": "mobutu-sese-seko",
+      "name": "Mobutu Sese Seko",
+      "aliases": [
+        "Mobutu"
+      ],
+      "gender": "Homme",
+      "country": "RD Congo",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1965,
+      "yearsInPower": 31,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "MPR",
+      "highlight": "A rebaptisé son pays « Zaïre », toque en léopard"
+    },
+    {
+      "id": "joseph-kabila",
+      "name": "Joseph Kabila",
+      "aliases": [
+        "Kabila"
+      ],
+      "gender": "Homme",
+      "country": "RD Congo",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 2001,
+      "yearsInPower": 17,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "PPRD",
+      "highlight": "Plus jeune chef d'État du monde à son arrivée, à 29 ans"
+    },
+    {
+      "id": "felix-tshisekedi",
+      "name": "Félix Tshisekedi",
+      "aliases": [
+        "Tshisekedi",
+        "Fatshi"
+      ],
+      "gender": "Homme",
+      "country": "RD Congo",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre gauche",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "UDPS",
+      "highlight": "Fils d'un célèbre opposant historique de son pays"
+    },
+    {
+      "id": "paul-kagame",
+      "name": "Paul Kagame",
+      "aliases": [
+        "Kagame"
+      ],
+      "gender": "Homme",
+      "country": "Rwanda",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 2000,
+      "yearsInPower": 26,
+      "status": "Au pouvoir",
+      "difficulty": "Moyen",
+      "party": "Front patriotique rwandais",
+      "highlight": "Chef rebelle qui a mis fin au génocide des Tutsi en 1994"
+    },
+    {
+      "id": "leopold-sedar-senghor",
+      "name": "Léopold Sédar Senghor",
+      "aliases": [
+        "Senghor"
+      ],
+      "gender": "Homme",
+      "country": "Sénégal",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1960,
+      "yearsInPower": 20,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti socialiste",
+      "highlight": "Poète de la négritude, premier Africain à l'Académie française"
+    },
+    {
+      "id": "abdoulaye-wade",
+      "name": "Abdoulaye Wade",
+      "aliases": [
+        "Wade",
+        "Gorgui"
+      ],
+      "gender": "Homme",
+      "country": "Sénégal",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2000,
+      "yearsInPower": 12,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "PDS",
+      "highlight": "A fait construire le monument de la Renaissance africaine"
+    },
+    {
+      "id": "macky-sall",
+      "name": "Macky Sall",
+      "gender": "Homme",
+      "country": "Sénégal",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2012,
+      "yearsInPower": 12,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "APR",
+      "highlight": "A tenté de reporter la présidentielle de 2024"
+    },
+    {
+      "id": "bassirou-diomaye-faye",
+      "name": "Bassirou Diomaye Faye",
+      "aliases": [
+        "Diomaye Faye"
+      ],
+      "gender": "Homme",
+      "country": "Sénégal",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 2024,
+      "yearsInPower": 2,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Pastef",
+      "highlight": "Sorti de prison dix jours avant d'être élu président"
+    },
+    {
+      "id": "felix-houphouet-boigny",
+      "name": "Félix Houphouët-Boigny",
+      "aliases": [
+        "Houphouët",
+        "Le Vieux"
+      ],
+      "gender": "Homme",
+      "country": "Côte d'Ivoire",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 1960,
+      "yearsInPower": 33,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "PDCI",
+      "highlight": "A fait construire une basilique géante dans son village natal"
+    },
+    {
+      "id": "laurent-gbagbo",
+      "name": "Laurent Gbagbo",
+      "aliases": [
+        "Gbagbo"
+      ],
+      "gender": "Homme",
+      "country": "Côte d'Ivoire",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 2000,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "FPI",
+      "highlight": "A refusé sa défaite en 2010, acquitté par la Cour pénale internationale"
+    },
+    {
+      "id": "alassane-ouattara",
+      "name": "Alassane Ouattara",
+      "aliases": [
+        "Ouattara",
+        "ADO"
+      ],
+      "gender": "Homme",
+      "country": "Côte d'Ivoire",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 2010,
+      "yearsInPower": 15,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "RHDP",
+      "highlight": "Ancien directeur adjoint du FMI"
+    },
+    {
+      "id": "thomas-sankara",
+      "name": "Thomas Sankara",
+      "aliases": [
+        "Sankara"
+      ],
+      "gender": "Homme",
+      "country": "Burkina Faso",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1983,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "CNR (révolution)",
+      "highlight": "A rebaptisé la Haute-Volta, surnommé le « Che africain »"
+    },
+    {
+      "id": "ibrahim-traore",
+      "name": "Ibrahim Traoré",
+      "aliases": [
+        "IB"
+      ],
+      "gender": "Homme",
+      "country": "Burkina Faso",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Militaire",
+      "highlight": "Capitaine devenu plus jeune chef d'État du monde à 34 ans"
+    },
+    {
+      "id": "assimi-goita",
+      "name": "Assimi Goïta",
+      "aliases": [
+        "Goita"
+      ],
+      "gender": "Homme",
+      "country": "Mali",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 2020,
+      "yearsInPower": 6,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Militaire",
+      "highlight": "Colonel auteur de deux coups d'État en moins d'un an"
+    },
+    {
+      "id": "kwame-nkrumah",
+      "name": "Kwame Nkrumah",
+      "aliases": [
+        "Nkrumah"
+      ],
+      "gender": "Homme",
+      "country": "Ghana",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Extrême gauche",
+      "startYear": 1957,
+      "yearsInPower": 9,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Convention People's Party",
+      "highlight": "Père de l'indépendance du premier pays d'Afrique noire décolonisé"
+    },
+    {
+      "id": "haile-selassie-ier",
+      "name": "Haïlé Sélassié Ier",
+      "aliases": [
+        "Haile Selassie",
+        "Ras Tafari"
+      ],
+      "gender": "Homme",
+      "country": "Éthiopie",
+      "continent": "Afrique",
+      "role": "Monarque",
+      "regime": "Monarchie absolue",
+      "bord": "Aucun bord",
+      "startYear": 1930,
+      "yearsInPower": 43,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Dynastie salomonide",
+      "highlight": "Vénéré comme un dieu par le mouvement rastafari"
+    },
+    {
+      "id": "abiy-ahmed",
+      "name": "Abiy Ahmed",
+      "aliases": [
+        "Abiy"
+      ],
+      "gender": "Homme",
+      "country": "Éthiopie",
+      "continent": "Afrique",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Centre gauche",
+      "startYear": 2018,
+      "yearsInPower": 8,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Parti de la prospérité",
+      "highlight": "Prix Nobel de la paix 2019, puis guerre du Tigré"
+    },
+    {
+      "id": "julius-nyerere",
+      "name": "Julius Nyerere",
+      "aliases": [
+        "Nyerere",
+        "Mwalimu"
+      ],
+      "gender": "Homme",
+      "country": "Tanzanie",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1961,
+      "yearsInPower": 24,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "CCM",
+      "highlight": "Surnommé « Mwalimu » (l'instituteur)"
+    },
+    {
+      "id": "omar-bongo",
+      "name": "Omar Bongo",
+      "gender": "Homme",
+      "country": "Gabon",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1967,
+      "yearsInPower": 41,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "PDG",
+      "highlight": "Pilier de la « Françafrique », mort en fonction en 2009"
+    },
+    {
+      "id": "paul-biya",
+      "name": "Paul Biya",
+      "aliases": [
+        "Biya"
+      ],
+      "gender": "Homme",
+      "country": "Cameroun",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1975,
+      "yearsInPower": 51,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "RDPC",
+      "highlight": "Plus vieux chef d'État en exercice du monde"
+    },
+    {
+      "id": "jean-bedel-bokassa",
+      "name": "Jean-Bedel Bokassa",
+      "aliases": [
+        "Bokassa"
+      ],
+      "gender": "Homme",
+      "country": "Centrafrique",
+      "continent": "Afrique",
+      "role": "Monarque",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1966,
+      "yearsInPower": 13,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "MESAN",
+      "highlight": "S'est couronné empereur lors d'une cérémonie inspirée de Napoléon"
+    },
+    {
+      "id": "ellen-johnson-sirleaf",
+      "name": "Ellen Johnson Sirleaf",
+      "aliases": [
+        "Sirleaf"
+      ],
+      "gender": "Femme",
+      "country": "Liberia",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre droit",
+      "startYear": 2006,
+      "yearsInPower": 12,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti de l'unité",
+      "highlight": "Première femme élue cheffe d'État en Afrique"
+    },
+    {
+      "id": "teodoro-obiang",
+      "name": "Teodoro Obiang",
+      "aliases": [
+        "Obiang"
+      ],
+      "gender": "Homme",
+      "country": "Guinée équatoriale",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1979,
+      "yearsInPower": 47,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "PDGE",
+      "highlight": "Chef d'État au plus long règne du monde hors monarchies"
+    },
+    {
+      "id": "idriss-deby",
+      "name": "Idriss Déby",
+      "aliases": [
+        "Deby"
+      ],
+      "gender": "Homme",
+      "country": "Tchad",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1990,
+      "yearsInPower": 30,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "MPS",
+      "highlight": "Mort au front en 2021"
+    },
+    {
+      "id": "omar-el-bechir",
+      "name": "Omar el-Béchir",
+      "aliases": [
+        "Omar al-Bachir",
+        "Bashir"
+      ],
+      "gender": "Homme",
+      "country": "Soudan",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1989,
+      "yearsInPower": 29,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti du congrès national",
+      "highlight": "Premier chef d'État en exercice visé par un mandat d'arrêt de la CPI"
+    },
+    {
+      "id": "ahmed-sekou-toure",
+      "name": "Ahmed Sékou Touré",
+      "aliases": [
+        "Sekou Toure"
+      ],
+      "gender": "Homme",
+      "country": "Guinée",
+      "continent": "Afrique",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1958,
+      "yearsInPower": 25,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "PDG",
+      "highlight": "« Nous préférons la liberté dans la pauvreté à la richesse dans l'esclavage »"
+    },
+    {
+      "id": "tchang-kai-chek",
+      "name": "Tchang Kaï-chek",
+      "aliases": [
+        "Chiang Kai-shek"
+      ],
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 1928,
+      "yearsInPower": 46,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Kuomintang",
+      "highlight": "Vaincu par Mao, s'est réfugié à Taïwan en 1949"
+    },
+    {
+      "id": "mao-zedong",
+      "name": "Mao Zedong",
+      "aliases": [
+        "Mao",
+        "Mao Tsé-toung",
+        "Grand Timonier"
+      ],
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1949,
+      "yearsInPower": 26,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "party": "Parti communiste",
+      "highlight": "« Grand Timonier », auteur du Petit Livre rouge"
+    },
+    {
+      "id": "zhou-enlai",
+      "name": "Zhou Enlai",
+      "aliases": [
+        "Chou En-lai"
+      ],
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1949,
+      "yearsInPower": 26,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti communiste",
+      "highlight": "A accueilli Nixon à Pékin en 1972"
+    },
+    {
+      "id": "deng-xiaoping",
+      "name": "Deng Xiaoping",
+      "aliases": [
+        "Deng"
+      ],
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Guide suprême",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1978,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti communiste",
+      "highlight": "« Peu importe que le chat soit noir ou blanc… », réformes économiques"
+    },
+    {
+      "id": "jiang-zemin",
+      "name": "Jiang Zemin",
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1989,
+      "yearsInPower": 13,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti communiste",
+      "highlight": "A vu le retour de Hong Kong dans son pays en 1997"
+    },
+    {
+      "id": "hu-jintao",
+      "name": "Hu Jintao",
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 2002,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti communiste",
+      "highlight": "Escorté hors du congrès du Parti devant les caméras en 2022"
+    },
+    {
+      "id": "xi-jinping",
+      "name": "Xi Jinping",
+      "aliases": [
+        "Xi",
+        "Winnie l'ourson"
+      ],
+      "gender": "Homme",
+      "country": "Chine",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 2012,
+      "yearsInPower": 14,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Parti communiste",
+      "highlight": "A supprimé la limite de deux mandats présidentiels en 2018"
+    },
+    {
+      "id": "tsai-ing-wen",
+      "name": "Tsai Ing-wen",
+      "aliases": [
+        "Tsai"
+      ],
+      "gender": "Femme",
+      "country": "Taïwan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2016,
+      "yearsInPower": 8,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti démocrate progressiste",
+      "highlight": "Première femme présidente de son île"
+    },
+    {
+      "id": "lai-ching-te",
+      "name": "Lai Ching-te",
+      "aliases": [
+        "William Lai"
+      ],
+      "gender": "Homme",
+      "country": "Taïwan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2024,
+      "yearsInPower": 2,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Parti démocrate progressiste",
+      "highlight": "Ancien médecin, élu en 2024"
+    },
+    {
+      "id": "hirohito",
+      "name": "Hirohito",
+      "aliases": [
+        "Showa"
+      ],
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1926,
+      "yearsInPower": 62,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Maison impériale",
+      "highlight": "A annoncé la reddition de son pays à la radio en 1945"
+    },
+    {
+      "id": "akihito",
+      "name": "Akihito",
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1989,
+      "yearsInPower": 30,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Maison impériale",
+      "highlight": "Premier empereur à abdiquer depuis plus de 200 ans"
+    },
+    {
+      "id": "naruhito",
+      "name": "Naruhito",
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 2019,
+      "yearsInPower": 7,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Maison impériale",
+      "highlight": "A étudié à Oxford, monté sur le trône du Chrysanthème en 2019"
+    },
+    {
+      "id": "hideki-tojo",
+      "name": "Hideki Tōjō",
+      "aliases": [
+        "Tojo"
+      ],
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Dictature",
+      "bord": "Extrême droite",
+      "startYear": 1941,
+      "yearsInPower": 2,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Militaire",
+      "highlight": "A ordonné l'attaque de Pearl Harbor"
+    },
+    {
+      "id": "jun-ichiro-koizumi",
+      "name": "Jun'ichirō Koizumi",
+      "aliases": [
+        "Koizumi"
+      ],
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2001,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti libéral-démocrate",
+      "highlight": "Fan d'Elvis Presley à la coiffure ondulée"
+    },
+    {
+      "id": "shinzo-abe",
+      "name": "Shinzō Abe",
+      "aliases": [
+        "Shinzo Abe",
+        "Abe"
+      ],
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2006,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti libéral-démocrate",
+      "highlight": "« Abenomics », assassiné en 2022 en pleine campagne"
+    },
+    {
+      "id": "fumio-kishida",
+      "name": "Fumio Kishida",
+      "aliases": [
+        "Kishida"
+      ],
+      "gender": "Homme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2021,
+      "yearsInPower": 2,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti libéral-démocrate",
+      "highlight": "A accueilli le sommet du G7 à Hiroshima en 2023"
+    },
+    {
+      "id": "sanae-takaichi",
+      "name": "Sanae Takaichi",
+      "aliases": [
+        "Takaichi"
+      ],
+      "gender": "Femme",
+      "country": "Japon",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2025,
+      "yearsInPower": 1,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Parti libéral-démocrate",
+      "highlight": "Première femme cheffe du gouvernement de son pays, batteuse de heavy metal"
+    },
+    {
+      "id": "kim-il-sung",
+      "name": "Kim Il-sung",
+      "aliases": [
+        "Kim Il Sung"
+      ],
+      "gender": "Homme",
+      "country": "Corée du Nord",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1948,
+      "yearsInPower": 45,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti du travail",
+      "highlight": "« Président éternel » de son pays"
+    },
+    {
+      "id": "kim-jong-il",
+      "name": "Kim Jong-il",
+      "aliases": [
+        "Kim Jong Il"
+      ],
+      "gender": "Homme",
+      "country": "Corée du Nord",
+      "continent": "Asie",
+      "role": "Guide suprême",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1994,
+      "yearsInPower": 17,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti du travail",
+      "highlight": "Passionné de cinéma, a fait enlever un réalisateur sud-coréen"
+    },
+    {
+      "id": "kim-jong-un",
+      "name": "Kim Jong-un",
+      "aliases": [
+        "Kim Jong Un"
+      ],
+      "gender": "Homme",
+      "country": "Corée du Nord",
+      "continent": "Asie",
+      "role": "Guide suprême",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 2011,
+      "yearsInPower": 15,
+      "status": "Au pouvoir",
+      "difficulty": "Très facile",
+      "party": "Parti du travail",
+      "highlight": "A rencontré Donald Trump en 2018 à Singapour"
+    },
+    {
+      "id": "park-chung-hee",
+      "name": "Park Chung-hee",
+      "gender": "Homme",
+      "country": "Corée du Sud",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Droite",
+      "startYear": 1961,
+      "yearsInPower": 18,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti républicain démocrate",
+      "highlight": "Assassiné par son propre chef des services secrets en 1979"
+    },
+    {
+      "id": "moon-jae-in",
+      "name": "Moon Jae-in",
+      "aliases": [
+        "Moon"
+      ],
+      "gender": "Homme",
+      "country": "Corée du Sud",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2017,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti démocrate",
+      "highlight": "A franchi la frontière avec Kim Jong-un main dans la main en 2018"
+    },
+    {
+      "id": "yoon-suk-yeol",
+      "name": "Yoon Suk-yeol",
+      "aliases": [
+        "Yoon"
+      ],
+      "gender": "Homme",
+      "country": "Corée du Sud",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2022,
+      "yearsInPower": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Parti du pouvoir au peuple",
+      "highlight": "A décrété la loi martiale en décembre 2024, destitué"
+    },
+    {
+      "id": "lee-jae-myung",
+      "name": "Lee Jae-myung",
+      "gender": "Homme",
+      "country": "Corée du Sud",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2025,
+      "yearsInPower": 1,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Parti démocrate",
+      "highlight": "A survécu à un coup de couteau au cou en 2024"
+    },
+    {
+      "id": "jawaharlal-nehru",
+      "name": "Jawaharlal Nehru",
+      "aliases": [
+        "Nehru"
+      ],
+      "gender": "Homme",
+      "country": "Inde",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1947,
+      "yearsInPower": 16,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Congrès national indien",
+      "highlight": "Premier chef du gouvernement de son pays indépendant, a donné son nom à un col de veste"
+    },
+    {
+      "id": "indira-gandhi",
+      "name": "Indira Gandhi",
+      "aliases": [
+        "Indira"
+      ],
+      "gender": "Femme",
+      "country": "Inde",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1966,
+      "yearsInPower": 15,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "party": "Congrès national indien",
+      "highlight": "Assassinée par ses gardes du corps sikhs en 1984"
+    },
+    {
+      "id": "rajiv-gandhi",
+      "name": "Rajiv Gandhi",
+      "gender": "Homme",
+      "country": "Inde",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1984,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Congrès national indien",
+      "highlight": "Ancien pilote de ligne, assassiné en 1991"
+    },
+    {
+      "id": "manmohan-singh",
+      "name": "Manmohan Singh",
+      "gender": "Homme",
+      "country": "Inde",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2004,
+      "yearsInPower": 10,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Congrès national indien",
+      "highlight": "Économiste au turban bleu, premier sikh à diriger son pays"
+    },
+    {
+      "id": "narendra-modi",
+      "name": "Narendra Modi",
+      "aliases": [
+        "Modi"
+      ],
+      "gender": "Homme",
+      "country": "Inde",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2014,
+      "yearsInPower": 12,
+      "status": "Au pouvoir",
+      "difficulty": "Facile",
+      "party": "BJP",
+      "highlight": "Ancien vendeur de thé, nationaliste hindou"
+    },
+    {
+      "id": "muhammad-ali-jinnah",
+      "name": "Muhammad Ali Jinnah",
+      "aliases": [
+        "Jinnah",
+        "Quaid-e-Azam"
+      ],
+      "gender": "Homme",
+      "country": "Pakistan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 1947,
+      "yearsInPower": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Ligue musulmane",
+      "highlight": "Fondateur de son pays, « Quaid-e-Azam » (grand chef)"
+    },
+    {
+      "id": "zulfikar-ali-bhutto",
+      "name": "Zulfikar Ali Bhutto",
+      "gender": "Homme",
+      "country": "Pakistan",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1971,
+      "yearsInPower": 5,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti du peuple pakistanais",
+      "highlight": "Renversé par Zia puis pendu en 1979"
+    },
+    {
+      "id": "muhammad-zia-ul-haq",
+      "name": "Muhammad Zia-ul-Haq",
+      "aliases": [
+        "Zia"
+      ],
+      "gender": "Homme",
+      "country": "Pakistan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Droite",
+      "startYear": 1977,
+      "yearsInPower": 11,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Militaire",
+      "highlight": "Mort dans un mystérieux accident d'avion en 1988"
+    },
+    {
+      "id": "benazir-bhutto",
+      "name": "Benazir Bhutto",
+      "aliases": [
+        "Bhutto"
+      ],
+      "gender": "Femme",
+      "country": "Pakistan",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 1988,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti du peuple pakistanais",
+      "highlight": "Première femme à diriger un pays musulman, assassinée en 2007"
+    },
+    {
+      "id": "pervez-musharraf",
+      "name": "Pervez Musharraf",
+      "aliases": [
+        "Musharraf"
+      ],
+      "gender": "Homme",
+      "country": "Pakistan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1999,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Militaire",
+      "highlight": "Général arrivé au pouvoir par un coup d'État, allié des États-Unis après le 11-Septembre"
+    },
+    {
+      "id": "imran-khan",
+      "name": "Imran Khan",
+      "gender": "Homme",
+      "country": "Pakistan",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 2018,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "PTI",
+      "highlight": "Ancien capitaine champion du monde de cricket"
+    },
+    {
+      "id": "sheikh-mujibur-rahman",
+      "name": "Sheikh Mujibur Rahman",
+      "aliases": [
+        "Mujib",
+        "Bangabandhu"
+      ],
+      "gender": "Homme",
+      "country": "Bangladesh",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1971,
+      "yearsInPower": 4,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Ligue Awami",
+      "highlight": "« Père de la nation », assassiné en 1975 avec sa famille"
+    },
+    {
+      "id": "sheikh-hasina",
+      "name": "Sheikh Hasina",
+      "aliases": [
+        "Hasina"
+      ],
+      "gender": "Femme",
+      "country": "Bangladesh",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Centre gauche",
+      "startYear": 1996,
+      "yearsInPower": 20,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "party": "Ligue Awami",
+      "highlight": "A fui son pays en hélicoptère en 2024"
+    },
+    {
+      "id": "ho-chi-minh",
+      "name": "Hô Chi Minh",
+      "aliases": [
+        "Ho Chi Minh",
+        "Oncle Hô"
+      ],
+      "gender": "Homme",
+      "country": "Viêt Nam",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1945,
+      "yearsInPower": 24,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Parti communiste",
+      "highlight": "Une ancienne capitale porte son nom"
+    },
+    {
+      "id": "pol-pot",
+      "name": "Pol Pot",
+      "aliases": [
+        "Saloth Sar"
+      ],
+      "gender": "Homme",
+      "country": "Cambodge",
+      "continent": "Asie",
+      "role": "Secrétaire général",
+      "regime": "Dictature",
+      "bord": "Extrême gauche",
+      "startYear": 1975,
+      "yearsInPower": 3,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "Khmers rouges",
+      "highlight": "Chef des Khmers rouges, génocide cambodgien"
+    },
+    {
+      "id": "hun-sen",
+      "name": "Hun Sen",
+      "gender": "Homme",
+      "country": "Cambodge",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Aucun bord",
+      "startYear": 1985,
+      "yearsInPower": 38,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti du peuple cambodgien",
+      "highlight": "A cédé le pouvoir à son fils en 2023"
+    },
+    {
+      "id": "soekarno",
+      "name": "Soekarno",
+      "aliases": [
+        "Sukarno"
+      ],
+      "gender": "Homme",
+      "country": "Indonésie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Gauche",
+      "startYear": 1945,
+      "yearsInPower": 21,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti national indonésien",
+      "highlight": "Père de l'indépendance, fondateur du mouvement des non-alignés à Bandung"
+    },
+    {
+      "id": "soeharto",
+      "name": "Soeharto",
+      "aliases": [
+        "Suharto"
+      ],
+      "gender": "Homme",
+      "country": "Indonésie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Droite",
+      "startYear": 1967,
+      "yearsInPower": 31,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Golkar",
+      "highlight": "« Ordre nouveau », massacres anticommunistes de 1965"
+    },
+    {
+      "id": "joko-widodo",
+      "name": "Joko Widodo",
+      "aliases": [
+        "Jokowi"
+      ],
+      "gender": "Homme",
+      "country": "Indonésie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 2014,
+      "yearsInPower": 10,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "PDI-P",
+      "highlight": "Ancien vendeur de meubles fan de heavy metal"
+    },
+    {
+      "id": "prabowo-subianto",
+      "name": "Prabowo Subianto",
+      "aliases": [
+        "Prabowo"
+      ],
+      "gender": "Homme",
+      "country": "Indonésie",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2024,
+      "yearsInPower": 2,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Gerindra",
+      "highlight": "Ancien général, ex-gendre de Soeharto"
+    },
+    {
+      "id": "ferdinand-marcos",
+      "name": "Ferdinand Marcos",
+      "gender": "Homme",
+      "country": "Philippines",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Droite",
+      "startYear": 1965,
+      "yearsInPower": 20,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "party": "KBL",
+      "highlight": "Sa femme Imelda possédait des milliers de paires de chaussures"
+    },
+    {
+      "id": "corazon-aquino",
+      "name": "Corazon Aquino",
+      "aliases": [
+        "Cory Aquino"
+      ],
+      "gender": "Femme",
+      "country": "Philippines",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Centre",
+      "startYear": 1986,
+      "yearsInPower": 6,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti libéral (UNIDO)",
+      "highlight": "Portée au pouvoir par la révolution « People Power »"
+    },
+    {
+      "id": "rodrigo-duterte",
+      "name": "Rodrigo Duterte",
+      "aliases": [
+        "Duterte"
+      ],
+      "gender": "Homme",
+      "country": "Philippines",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Régime autoritaire",
+      "bord": "Droite",
+      "startYear": 2016,
+      "yearsInPower": 6,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "PDP-Laban",
+      "highlight": "Guerre sanglante contre la drogue, arrêté pour la CPI en 2025"
+    },
+    {
+      "id": "ferdinand-marcos-jr",
+      "name": "Ferdinand Marcos Jr.",
+      "aliases": [
+        "Bongbong Marcos",
+        "Bongbong"
+      ],
+      "gender": "Homme",
+      "country": "Philippines",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Partido Federal",
+      "highlight": "Fils d'un ancien dictateur de son pays"
+    },
+    {
+      "id": "lee-kuan-yew",
+      "name": "Lee Kuan Yew",
+      "aliases": [
+        "LKY"
+      ],
+      "gender": "Homme",
+      "country": "Singapour",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 1959,
+      "yearsInPower": 31,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "party": "Parti d'action populaire",
+      "highlight": "Père fondateur de la cité-État moderne"
+    },
+    {
+      "id": "mahathir-mohamad",
+      "name": "Mahathir Mohamad",
+      "aliases": [
+        "Mahathir"
+      ],
+      "gender": "Homme",
+      "country": "Malaisie",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Régime autoritaire",
+      "bord": "Centre droit",
+      "startYear": 1981,
+      "yearsInPower": 23,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "UMNO",
+      "highlight": "Redevenu Premier ministre à 92 ans en 2018"
+    },
+    {
+      "id": "aung-san-suu-kyi",
+      "name": "Aung San Suu Kyi",
+      "gender": "Femme",
+      "country": "Birmanie",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2016,
+      "yearsInPower": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Ligue nationale pour la démocratie",
+      "highlight": "Prix Nobel de la paix 1991, 15 ans en résidence surveillée"
+    },
+    {
+      "id": "min-aung-hlaing",
+      "name": "Min Aung Hlaing",
+      "gender": "Homme",
+      "country": "Birmanie",
+      "continent": "Asie",
+      "role": "Premier ministre",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 2021,
+      "yearsInPower": 5,
+      "status": "Au pouvoir",
+      "difficulty": "Impossible",
+      "party": "Militaire",
+      "highlight": "Général auteur du coup d'État de 2021"
+    },
+    {
+      "id": "bhumibol-adulyadej",
+      "name": "Bhumibol Adulyadej",
+      "aliases": [
+        "Rama IX"
+      ],
+      "gender": "Homme",
+      "country": "Thaïlande",
+      "continent": "Asie",
+      "role": "Monarque",
+      "regime": "Démocratie",
+      "bord": "Aucun bord",
+      "startYear": 1946,
+      "yearsInPower": 70,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Dynastie Chakri",
+      "highlight": "Monarque au règne de 70 ans, saxophoniste de jazz"
+    },
+    {
+      "id": "noursoultan-nazarbaiev",
+      "name": "Noursoultan Nazarbaïev",
+      "aliases": [
+        "Nazarbayev"
+      ],
+      "gender": "Homme",
+      "country": "Kazakhstan",
+      "continent": "Asie",
+      "role": "Président",
+      "regime": "Dictature",
+      "bord": "Aucun bord",
+      "startYear": 1990,
+      "yearsInPower": 29,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Nour Otan",
+      "highlight": "La capitale de son pays a porté son prénom"
+    },
+    {
+      "id": "bob-hawke",
+      "name": "Bob Hawke",
+      "gender": "Homme",
+      "country": "Australie",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Gauche",
+      "startYear": 1983,
+      "yearsInPower": 8,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "party": "Parti travailliste",
+      "highlight": "Détenteur d'un record de vitesse pour avaler une bière"
+    },
+    {
+      "id": "john-howard",
+      "name": "John Howard",
+      "gender": "Homme",
+      "country": "Australie",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 1996,
+      "yearsInPower": 11,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti libéral",
+      "highlight": "A interdit les armes semi-automatiques après la tuerie de Port-Arthur"
+    },
+    {
+      "id": "kevin-rudd",
+      "name": "Kevin Rudd",
+      "gender": "Homme",
+      "country": "Australie",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2007,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti travailliste",
+      "highlight": "Parle couramment le mandarin, a présenté des excuses aux Aborigènes"
+    },
+    {
+      "id": "julia-gillard",
+      "name": "Julia Gillard",
+      "gender": "Femme",
+      "country": "Australie",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2010,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti travailliste",
+      "highlight": "« Discours sur la misogynie » devenu viral en 2012"
+    },
+    {
+      "id": "scott-morrison",
+      "name": "Scott Morrison",
+      "aliases": [
+        "ScoMo"
+      ],
+      "gender": "Homme",
+      "country": "Australie",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Droite",
+      "startYear": 2018,
+      "yearsInPower": 3,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "party": "Parti libéral",
+      "highlight": "En vacances à Hawaï pendant les feux de forêt de 2019"
+    },
+    {
+      "id": "anthony-albanese",
+      "name": "Anthony Albanese",
+      "aliases": [
+        "Albo"
+      ],
+      "gender": "Homme",
+      "country": "Australie",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2022,
+      "yearsInPower": 4,
+      "status": "Au pouvoir",
+      "difficulty": "Difficile",
+      "party": "Parti travailliste",
+      "highlight": "Fils d'une mère célibataire élevé en logement social, surnommé « Albo »"
+    },
+    {
+      "id": "jacinda-ardern",
+      "name": "Jacinda Ardern",
+      "aliases": [
+        "Ardern"
+      ],
+      "gender": "Femme",
+      "country": "Nouvelle-Zélande",
+      "continent": "Océanie",
+      "role": "Premier ministre",
+      "regime": "Démocratie",
+      "bord": "Centre gauche",
+      "startYear": 2017,
+      "yearsInPower": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "party": "Parti travailliste",
+      "highlight": "A accouché pendant son mandat, gestion de l'attentat de Christchurch"
+    }
+  ]
+}

@@ -13047,3 +13047,171 @@ body {
   color: var(--spf-white);
   box-shadow: none;
 }
+
+/* ---------- Dirigeants du monde (ddm) : salle de sommet international, bleu diplomatique, méridiens du globe, liseré doré ---------- */
+[data-skin="ddm"] {
+  --acc: #e7c066;
+  --acc-ink: #0b1a2e;
+  --acc-soft: rgba(231, 192, 102, 0.16);
+  --acc-link: #f3d78f;
+  --ddm-blue: #4b92db;
+  --ddm-navy: #0b1a2e;
+  --ddm-deep: #06101f;
+  --ddm-gold: #e7c066;
+  --ddm-ivory: #f4efe3;
+  /* rangée de drapeaux stylisés (couleurs génériques) */
+  --ddm-flags: linear-gradient(
+    90deg,
+    #c8102e 0 12.5%,
+    #f4efe3 12.5% 25%,
+    #0055a4 25% 37.5%,
+    #ffcd00 37.5% 50%,
+    #009b3a 50% 62.5%,
+    #000000 62.5% 75%,
+    #de2910 75% 87.5%,
+    #4b92db 87.5%
+  );
+}
+/* Fond : globe vu de loin, méridiens et parallèles sur bleu nuit */
+[data-skin="ddm"] .wd-skin-bg {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 79px, rgba(75, 146, 219, 0.09) 79px 80px),
+    repeating-linear-gradient(0deg, transparent 0 79px, rgba(75, 146, 219, 0.07) 79px 80px),
+    repeating-radial-gradient(ellipse at 50% 125%, transparent 0 58px, rgba(231, 192, 102, 0.07) 58px 60px),
+    radial-gradient(900px 480px at 50% 120%, rgba(75, 146, 219, 0.3), transparent 70%),
+    radial-gradient(600px 300px at 15% -5%, rgba(231, 192, 102, 0.14), transparent 70%),
+    linear-gradient(180deg, #0f2440, #0b1a2e 55%, #06101f);
+}
+[data-skin="ddm"] .wd-title,
+[data-skin="ddm"] .wd-modal-title {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="ddm"] .wd-title {
+  font-size: clamp(2.4rem, 5.4vw, 3.6rem);
+  color: var(--ddm-ivory);
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.5), 0 0 24px rgba(231, 192, 102, 0.35);
+}
+[data-skin="ddm"] .wd-modal-title {
+  color: var(--ddm-gold);
+}
+/* Panneaux : table de conférence bleu nuit, rangée de drapeaux en haut */
+[data-skin="ddm"] .wd-panel {
+  border: 1px solid rgba(231, 192, 102, 0.35);
+  border-radius: 10px;
+  background:
+    var(--ddm-flags) top / 100% 4px no-repeat,
+    linear-gradient(180deg, rgba(20, 42, 74, 0.96), rgba(11, 26, 46, 0.97));
+  box-shadow: 0 10px 26px rgba(2, 6, 14, 0.55), inset 0 1px 0 rgba(244, 239, 227, 0.08);
+}
+/* Cases : plaques nominatives de délégation (bord doré fin) */
+[data-skin="ddm"] .wd-cell {
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(231, 192, 102, 0.35), inset 0 -8px 14px rgba(0, 0, 0, 0.14);
+}
+[data-skin="ddm"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  color: var(--ddm-gold);
+  border-bottom: 2px solid rgba(231, 192, 102, 0.55);
+}
+/* Avatars : portrait officiel en médaillon doré */
+[data-skin="ddm"] .wd-av {
+  border: 2px solid var(--ddm-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--ddm-navy), 0 0 10px rgba(231, 192, 102, 0.35);
+}
+[data-skin="ddm"] .wd-hint,
+[data-skin="ddm"] .wd-hint-reveal {
+  border-radius: 10px;
+  border-color: rgba(231, 192, 102, 0.45);
+  background:
+    var(--ddm-flags) bottom / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(24, 50, 88, 0.96), rgba(12, 28, 50, 0.96));
+}
+/* Recherche : pupitre de l'orateur */
+[data-skin="ddm"] .wd-srch {
+  border: 2px solid rgba(231, 192, 102, 0.7);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(75, 146, 219, 0.16), rgba(75, 146, 219, 0.04)), #0d1f38;
+  padding-left: 0.5rem;
+}
+[data-skin="ddm"] .wd-srch:focus-within {
+  border-color: var(--ddm-gold);
+  box-shadow: 0 0 0 3px rgba(75, 146, 219, 0.5), 0 0 18px rgba(231, 192, 102, 0.35);
+}
+[data-skin="ddm"] .wd-srch input::placeholder {
+  color: #9fb4cf;
+}
+/* Pastille : globe sur fond bleu diplomatique */
+[data-skin="ddm"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #7fb6ea, #2f6fb3 60%, #173b66);
+  font-size: 1.25rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 2px rgba(11, 26, 46, 0.9), 0 0 0 2px var(--ddm-gold);
+}
+[data-skin="ddm"] .wd-sug-box {
+  border: 1px solid rgba(231, 192, 102, 0.4);
+  border-radius: 10px;
+  background: #0e2039;
+}
+[data-skin="ddm"] .wd-opt[aria-selected="true"] {
+  background: rgba(75, 146, 219, 0.28);
+}
+[data-skin="ddm"] .wd-modal {
+  border: 1px solid rgba(231, 192, 102, 0.35);
+  border-radius: 12px;
+  background:
+    var(--ddm-flags) top / 100% 5px no-repeat,
+    radial-gradient(320px 180px at 85% 0%, rgba(75, 146, 219, 0.28), transparent 70%),
+    linear-gradient(180deg, #14304f, #0b1a2e);
+  box-shadow: 0 18px 40px rgba(2, 6, 14, 0.6);
+}
+[data-skin="ddm"] .wd-modal-icon {
+  border: 2px solid var(--ddm-gold);
+  border-radius: 50%;
+  background: var(--ddm-blue);
+  color: #ffffff;
+}
+/* Révélation : portrait officiel encadré d'or, comme une photo de famille du G20 */
+[data-skin="ddm"] .wd-reveal {
+  border: 3px solid var(--ddm-gold);
+  border-radius: 10px;
+  box-shadow: 0 0 0 5px rgba(11, 26, 46, 0.9), 0 0 0 7px rgba(75, 146, 219, 0.8), 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+[data-skin="ddm"] .wd-name-tag {
+  border-radius: 4px;
+  font-family: var(--font-bebas), var(--font-display);
+  letter-spacing: 0.06em;
+}
+/* Bouton : « Au sommet ! » doré */
+[data-skin="ddm"] .wd-btn {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f2d48a, #c99a3c);
+  color: #0b1a2e;
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2), 0 0 0 2px rgba(11, 26, 46, 0.9), 0 0 0 3px rgba(231, 192, 102, 0.6);
+}
+[data-skin="ddm"] .wd-btn:hover {
+  background: linear-gradient(180deg, #f8e0a2, #d6a849);
+}
+[data-skin="ddm"] .wd-btn-ghost {
+  background: transparent;
+  color: var(--ddm-ivory);
+  box-shadow: inset 0 0 0 1px rgba(231, 192, 102, 0.6);
+}
