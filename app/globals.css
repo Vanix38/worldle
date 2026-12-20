@@ -12375,3 +12375,179 @@ body {
   background: transparent;
   box-shadow: none;
 }
+
+/* ---------- Acteurs français : salle de cinéma à l'ancienne, velours rouge, pellicule et liseré tricolore ----------
+   Panneaux en velours bordeaux avec filet bleu-blanc-rouge, cases en photogramme (perforations de pellicule),
+   avatars en tirage photo à bord blanc, titres Playfair italique façon affiche de la Nouvelle Vague. */
+[data-skin="afr"] {
+  --acc: #e63946;
+  --acc-ink: #fff8f0;
+  --acc-soft: rgba(230, 57, 70, 0.16);
+  --acc-link: #8fb8ff;
+  --afr-blue: #1d4fa3;
+  --afr-white: #f4efe6;
+  --afr-red: #d62839;
+  --afr-velvet: #3b0a12;
+  --afr-tricolore: linear-gradient(90deg, var(--afr-blue) 0 33.3%, var(--afr-white) 33.3% 66.6%, var(--afr-red) 66.6%);
+  /* perforations de pellicule */
+  --afr-perfs: repeating-linear-gradient(90deg, rgba(244, 239, 230, 0.35) 0 6px, transparent 6px 14px);
+}
+[data-skin="afr"] .wd-skin-bg {
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.25) 0 14px, rgba(255, 255, 255, 0.02) 14px 28px),
+    radial-gradient(900px 420px at 50% -10%, rgba(143, 184, 255, 0.16), transparent 70%),
+    radial-gradient(700px 360px at 50% 110%, rgba(214, 40, 57, 0.28), transparent 70%),
+    linear-gradient(180deg, #170409, #0b0205 60%, #050102);
+}
+[data-skin="afr"] .wd-title,
+[data-skin="afr"] .wd-modal-title {
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+[data-skin="afr"] .wd-title {
+  font-size: clamp(2.3rem, 5.2vw, 3.6rem);
+  color: var(--afr-white);
+  text-shadow: -3px 0 0 var(--afr-blue), 3px 0 0 var(--afr-red), 0 0 22px rgba(244, 239, 230, 0.18);
+}
+[data-skin="afr"] .wd-modal-title {
+  color: var(--afr-white);
+  text-shadow: -2px 0 0 var(--afr-blue), 2px 0 0 var(--afr-red);
+}
+/* Panneaux : velours de fauteuil de cinéma + filet tricolore en haut */
+[data-skin="afr"] .wd-panel {
+  border: 1px solid rgba(244, 239, 230, 0.14);
+  border-radius: 6px;
+  background:
+    var(--afr-tricolore) top / 100% 3px no-repeat,
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 3px, transparent 3px 7px),
+    linear-gradient(180deg, rgba(74, 12, 22, 0.96), rgba(28, 4, 9, 0.97));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 26px rgba(0, 0, 0, 0.6);
+}
+/* Cases : photogramme avec perforations haut et bas */
+[data-skin="afr"] .wd-cell {
+  border-radius: 2px;
+  background-image: var(--afr-perfs), var(--afr-perfs);
+  background-size: 100% 3px, 100% 3px;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+}
+[data-skin="afr"] .wd-th {
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--afr-white);
+}
+/* Avatars : tirage photo noir et blanc à bord blanc */
+[data-skin="afr"] .wd-av {
+  border: 3px solid var(--afr-white);
+  border-bottom-width: 7px;
+  border-radius: 2px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+}
+[data-skin="afr"] .wd-hint,
+[data-skin="afr"] .wd-hint-reveal {
+  border-radius: 4px;
+  border-color: rgba(244, 239, 230, 0.28);
+  background-image: var(--afr-perfs), var(--afr-perfs);
+  background-size: 100% 3px, 100% 3px;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+}
+/* Recherche : bandeau de marquise de cinéma */
+[data-skin="afr"] .wd-srch {
+  border: 1px solid rgba(244, 239, 230, 0.22);
+  border-radius: 4px;
+  background:
+    var(--afr-tricolore) bottom / 100% 2px no-repeat,
+    linear-gradient(180deg, #241015, #12060a);
+}
+[data-skin="afr"] .wd-srch input {
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+}
+[data-skin="afr"] .wd-srch:focus-within {
+  border-color: rgba(244, 239, 230, 0.5);
+  box-shadow: 0 0 0 1px rgba(143, 184, 255, 0.35), 0 8px 22px -10px rgba(214, 40, 57, 0.7);
+}
+[data-skin="afr"] .wd-srch input::placeholder {
+  color: #a8968f;
+}
+[data-skin="afr"] .wd-deco {
+  display: flex;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  background: #0d0d0d;
+  font-size: 1.2rem;
+  line-height: 1;
+  box-shadow: inset 0 3px 0 var(--afr-white), inset 0 -3px 0 var(--afr-red), 0 0 10px rgba(0, 0, 0, 0.5);
+}
+[data-skin="afr"] .wd-sug-box {
+  border: 1px solid rgba(244, 239, 230, 0.2);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #1e0a0f, #0e0407);
+}
+[data-skin="afr"] .wd-opt[aria-selected="true"] {
+  background: rgba(214, 40, 57, 0.22);
+}
+[data-skin="afr"] .wd-modal {
+  border: 1px solid rgba(244, 239, 230, 0.18);
+  border-radius: 6px;
+  background:
+    var(--afr-tricolore) top / 100% 4px no-repeat,
+    radial-gradient(320px 180px at 50% 0%, rgba(143, 184, 255, 0.14), transparent 70%),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 3px, transparent 3px 7px),
+    linear-gradient(180deg, #3d0a13, #14030a);
+}
+[data-skin="afr"] .wd-modal-icon {
+  border: 1px solid var(--afr-white);
+  border-radius: 50%;
+  background: var(--afr-velvet);
+  color: var(--afr-white);
+}
+[data-skin="afr"] .wd-reveal {
+  border: 4px solid var(--afr-white);
+  border-bottom-width: 14px;
+  border-radius: 2px;
+  box-shadow: -4px 0 0 var(--afr-blue), 4px 0 0 var(--afr-red), 0 0 28px rgba(143, 184, 255, 0.3);
+}
+[data-skin="afr"] .wd-name-tag {
+  border-radius: 2px;
+  font-family: var(--font-playfair), var(--font-display);
+  font-style: italic;
+}
+[data-skin="afr"] .wd-btn {
+  border: 1px solid rgba(244, 239, 230, 0.5);
+  border-radius: 3px;
+  background: linear-gradient(180deg, #5a0f1c, #33070f);
+  color: var(--afr-white);
+  font-family: var(--font-bebas), var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-skin="afr"] .wd-btn:hover {
+  background: linear-gradient(180deg, #741427, #430a15);
+}
+[data-skin="afr"] .wd-btn-primary {
+  background: var(--afr-white);
+  color: #1a0508;
+  box-shadow: -3px 0 0 var(--afr-blue), 3px 0 0 var(--afr-red);
+}
+[data-skin="afr"] .wd-btn-primary:hover {
+  background: #ffffff;
+}
+[data-skin="afr"] .wd-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--afr-white);
+  box-shadow: none;
+}
