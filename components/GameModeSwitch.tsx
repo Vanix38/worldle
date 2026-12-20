@@ -88,7 +88,7 @@ export function GameModeSwitch({ modes, className }: { modes?: GameModes | null;
   );
   const currentLabel = stripAccents(modeLabel(modes.current, modes));
   const circle =
-    "flex h-11 w-11 items-center justify-center rounded-full border transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-950";
+    "flex h-10 w-10 items-center justify-center rounded-full border transition sm:h-11 sm:w-11 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-950";
 
   const renderButton = (link: GameModeLink) => {
     const isCurrent = link.kind === modes.current.kind && link.id === modes.current.id;
@@ -135,17 +135,19 @@ export function GameModeSwitch({ modes, className }: { modes?: GameModes | null;
       aria-label={stripAccents("Modes de jeu")}
       className={`flex flex-col items-center gap-1.5 ${className ?? ""}`}
     >
-      <div className="flex max-w-full flex-wrap items-stretch justify-center gap-x-3 gap-y-3 sm:gap-x-4">
+      {/* Mobile : les groupes restent sur une seule ligne (défilement de côté s'il y a trop de modes). */}
+      <div className="max-w-full max-sm:overflow-x-auto max-sm:[scrollbar-width:none]">
+      <div className="mx-auto flex w-max max-w-none flex-nowrap items-stretch justify-center gap-x-2 gap-y-3 sm:w-auto sm:max-w-full sm:flex-wrap sm:gap-x-4">
         {groups.map((group, i) => {
           const GroupIcon = group.icon;
           return (
-            <div key={group.id} className="flex items-stretch gap-x-3 sm:gap-x-4">
+            <div key={group.id} className="flex items-stretch gap-x-2 sm:gap-x-4">
               {i > 0 ? <span className="hidden w-px self-stretch bg-white/20 sm:block" aria-hidden /> : null}
               <div
                 role="group"
                 aria-label={stripAccents(group.title)}
                 className={`flex flex-col items-center gap-1.5 ${
-                  showGroupTitles ? "rounded-2xl border border-white/10 bg-gray-950/40 px-2.5 pb-2.5 pt-1.5 backdrop-blur-sm" : ""
+                  showGroupTitles ? "rounded-2xl border border-white/10 bg-gray-950/40 px-1.5 pb-1.5 pt-1 backdrop-blur-sm sm:px-2.5 sm:pb-2.5 sm:pt-1.5" : ""
                 }`}
               >
                 {showGroupTitles ? (
@@ -154,13 +156,14 @@ export function GameModeSwitch({ modes, className }: { modes?: GameModes | null;
                     {stripAccents(group.title)}
                   </span>
                 ) : null}
-                <ul className="flex max-w-full flex-wrap justify-center gap-2 sm:gap-2.5">
+                <ul className="flex max-w-full flex-nowrap justify-center gap-1.5 sm:flex-wrap sm:gap-2.5">
                   {group.links.map(renderButton)}
                 </ul>
               </div>
             </div>
           );
         })}
+      </div>
       </div>
       <p className="text-xs font-semibold uppercase tracking-[0.08em] text-gray-300" aria-hidden>
         {currentLabel}

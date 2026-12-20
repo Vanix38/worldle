@@ -142,6 +142,8 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
     return m;
   }, [schema]);
   const tableScrollRef = useRef<HTMLDivElement>(null);
+  const tablePanelRef = useRef<HTMLDivElement>(null);
+  const searchStickyRef = useRef<HTMLDivElement>(null);
   const { showRightFade, update: updateScrollFade } = useScrollOverflowFade(tableScrollRef);
 
   const openNewGameModal = useCallback(() => setNewGameModalOpen(true), []);
@@ -173,6 +175,19 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
     (character: Character) => {
       submitGuess(character);
       if (state && !finished && character.id === state.targetId) setVictoryModalDismissed(false);
+      // Mobile : on descend tout seul jusqu'au tableau pour voir la nouvelle ligne (en haut du
+      // tableau), juste sous la recherche collée en haut de l'écran.
+      if (typeof window !== "undefined" && window.matchMedia("(max-width: 639px)").matches) {
+        window.requestAnimationFrame(() => {
+          const panel = tablePanelRef.current;
+          const search = searchStickyRef.current;
+          if (!panel || !search) return;
+          // Position de la recherche une fois collée (valeur CSS « top »), pas sa position actuelle.
+          const stickyTop = parseFloat(window.getComputedStyle(search).top) || 0;
+          const delta = panel.getBoundingClientRect().top - (stickyTop + search.offsetHeight + 8);
+          if (Math.abs(delta) > 4) window.scrollBy({ top: delta, behavior: "smooth" });
+        });
+      }
     },
     [submitGuess, state, finished]
   );
@@ -229,46 +244,41 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
 
   return (
     <DailyPoolScope active={daily?.mode === "daily"}>
-    <div className="min-w-0 max-w-full space-y-6">
+    <div className="min-w-0 max-w-full space-y-4 sm:space-y-6">
       <DailyModeBar daily={daily} />
       <div
-        className={`wd-panel flex flex-col-reverse gap-4 p-4 sm:flex-row sm:items-stretch sm:p-5 ${showHintsBar ? "sm:justify-between" : "sm:justify-end"}`}
+        className={`wd-panel flex flex-col-reverse gap-3 p-3 sm:flex-row sm:items-stretch sm:gap-4 sm:p-5 ${showHintsBar ? "sm:justify-between" : "sm:justify-end"}`}
       >
         {showHintsBar && target ? (
           <div className="w-full min-w-0 sm:flex-1">
             <GameHintsBar target={target} guessCount={guessRows.length} />
           </div>
         ) : null}
-        <div className="flex items-center justify-between gap-3 sm:hidden">
-          <span className="text-sm font-semibold text-gray-400">
-            {stripAccents("Essais :")}{" "}
-            <b className="font-display text-lg text-[#ffd23f]">{guessRows.length}</b>
-          </span>
-        </div>
         {showHintsBar ? <div className="hidden w-px self-stretch bg-white/10 sm:block" aria-hidden /> : null}
-        <div className="flex w-full shrink-0 flex-col justify-center gap-2.5 sm:w-[13.5rem] sm:max-w-[13.5rem]">
-          <p className="hidden text-right text-sm font-semibold text-gray-400 sm:block">
+        {/* Mobile : une seule ligne « Essais » + petits boutons ; ordinateur : colonne à droite. */}
+        <div className="flex w-full shrink-0 flex-row flex-wrap items-center justify-end gap-2 sm:w-[13.5rem] sm:max-w-[13.5rem] sm:flex-col sm:flex-nowrap sm:items-stretch sm:justify-center sm:gap-2.5">
+          <p className="mr-auto text-sm font-semibold text-gray-400 sm:mr-0 sm:text-right">
             {stripAccents("Essais :")}{" "}
             <b className="font-display text-lg text-[#ffd23f]">{guessRows.length}</b>
           </p>
           {gaveUp && target ? (
-            <p className="text-center text-sm text-gray-300 sm:text-right">
+            <p className="basis-full text-center text-sm text-gray-300 max-sm:order-last sm:text-right">
               {stripAccents("C'était")} <strong className="text-white">{stripAccents(target.name)}</strong>
             </p>
           ) : null}
           {isDaily ? (
             daily?.dailyDone ? (
-              <NextGameButton daily={daily} onNewGame={startNewGame} className="min-h-[2.75rem] w-full" />
+              <NextGameButton daily={daily} onNewGame={startNewGame} className="min-h-[2.5rem] sm:min-h-[2.75rem] sm:w-full" />
             ) : null
           ) : (
             <Button
               variant="primary"
               size="md"
-              className="min-h-[2.75rem] w-full"
+              className="min-h-[2.5rem] !px-3 sm:min-h-[2.75rem] sm:w-full sm:!px-4"
               onClick={openNewGameModal}
               aria-label={stripAccents("Nouvelle partie")}
             >
-              <span className="flex items-center justify-center gap-2">
+              <span className="flex items-center justify-center gap-2 max-sm:text-sm">
                 <FaRedo className="h-4 w-4 shrink-0" aria-hidden />
                 {stripAccents("Nouvelle partie")}
               </span>
@@ -278,12 +288,12 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
             <Button
               variant="secondary"
               size="md"
-              className="min-h-[2.75rem] w-full"
+              className="min-h-[2.5rem] !px-3 sm:min-h-[2.75rem] sm:w-full sm:!px-4"
               type="button"
               onClick={openAbandonModal}
               aria-label={stripAccents("Abandonner la partie")}
             >
-              <span className="flex items-center justify-center gap-2">
+              <span className="flex items-center justify-center gap-2 max-sm:text-sm">
                 <FaFlag className="h-4 w-4 shrink-0" aria-hidden />
                 {stripAccents("Abandonner")}
               </span>
@@ -292,7 +302,11 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
         </div>
       </div>
 
-      <div className="relative z-20 mx-auto w-full max-w-3xl">
+      {/* Mobile : la recherche reste collée sous la barre du site pendant qu'on fait défiler. */}
+      <div
+        ref={searchStickyRef}
+        className="relative z-20 mx-auto w-full max-w-3xl max-sm:sticky max-sm:top-[57px] max-sm:pb-1 max-sm:pt-2"
+      >
         <CharacterSearch
           universeId={universeId}
           onSubmit={handleGuess}
@@ -424,7 +438,10 @@ export function GameBoard({ universeId, modes }: GameBoardProps) {
         </div>
       </Modal>
 
-      <div className="wd-panel relative isolate max-w-full overflow-x-auto overflow-y-visible p-2 sm:p-3 lg:overflow-hidden">
+      <div
+        ref={tablePanelRef}
+        className="wd-panel relative isolate max-w-full overflow-x-auto overflow-y-visible p-2 sm:p-3 lg:overflow-hidden"
+      >
         <div
           ref={tableScrollRef}
           onScroll={updateScrollFade}
