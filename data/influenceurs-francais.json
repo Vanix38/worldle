@@ -1,0 +1,959 @@
+{
+  "id": "influenceurs-francais",
+  "name": "Influenceurs français",
+  "category": "personnalites",
+  "hintInterval": 4,
+  "gridFields": [
+    "gender",
+    "content",
+    "platform",
+    "followers",
+    "realityTv",
+    "birthYear"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "content": {
+      "header": "Contenu",
+      "fonction": "Multivalue",
+      "description": "Grands types de contenus (Humour, Lifestyle, Beauté, Mode, Famille, Cuisine, Fitness, Danse, Musique, Divertissement, Business, Santé, Gaming). Orange si au moins un type est commun."
+    },
+    "platform": {
+      "header": "Réseau phare",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Réseau où il ou elle a le plus d'abonnés : TikTok ou Instagram."
+    },
+    "followers": {
+      "header": "Abonnés (M)",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Abonnés sur son réseau phare, en millions (relevé du 20 décembre 2026 ; Instagram arrondit au million au-delà d'un million)."
+    },
+    "realityTv": {
+      "header": "Téléréalité",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Oui si la personne a été révélée ou est passée par la téléréalité (Les Marseillais, Les Anges, Secret Story…)."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (Wikidata). « ? » si elle n'est pas publique. ↑ = né(e) plus tard ; ↓ = plus tôt."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Notoriété, surtout d'après les abonnés. Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom, pseudo et noms de compte, utilisés pour la recherche."
+    },
+    "signature": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Contenu phare",
+        "icon": "FaHashtag",
+        "order": 1
+      },
+      "description": "Ce qui l'a fait connaître sur les réseaux."
+    },
+    "realName": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Vrai nom",
+        "icon": "FaIdCard",
+        "order": 2
+      },
+      "description": "Vrai nom quand il est public."
+    }
+  },
+  "characters": [
+    {
+      "id": "lea-elui",
+      "name": "Léa Elui",
+      "aliases": [
+        "Lea Elui"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Danse",
+        "Lifestyle"
+      ],
+      "platform": "TikTok",
+      "followers": 18.1,
+      "realityTv": "Non",
+      "birthYear": 2001,
+      "difficulty": "Très facile",
+      "signature": "Chorégraphies et playbacks, star de Musical.ly",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "just-riadh",
+      "name": "Just Riadh",
+      "aliases": [
+        "Riadh Belaïche",
+        "Riadh"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 7.7,
+      "realityTv": "Non",
+      "birthYear": 1998,
+      "difficulty": "Très facile",
+      "signature": "Sketchs face caméra où il joue tous les rôles",
+      "realName": "Riadh Belaïche"
+    },
+    {
+      "id": "paola-locatelli",
+      "name": "Paola Locatelli",
+      "aliases": [
+        "Paolalct"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Mode"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Non",
+      "birthYear": 2004,
+      "difficulty": "Moyen",
+      "signature": "Vie d'ado, mode puis cinéma",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "cedric-grolet",
+      "name": "Cédric Grolet",
+      "gender": "Homme",
+      "content": [
+        "Cuisine"
+      ],
+      "platform": "Instagram",
+      "followers": 14.0,
+      "realityTv": "Non",
+      "birthYear": 1985,
+      "difficulty": "Facile",
+      "signature": "Pâtisseries en trompe-l'œil (fruits sculptés)",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "shayvise",
+      "name": "Shayvise",
+      "aliases": [
+        "Anna"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "platform": "TikTok",
+      "followers": 8.8,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Saynètes et défis du quotidien",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "matos",
+      "name": "Matos",
+      "aliases": [
+        "Matos Beatbox"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Cuisine",
+        "Fitness"
+      ],
+      "platform": "TikTok",
+      "followers": 6.3,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Très facile",
+      "signature": "Défis bouffe XXL d'un « Professional Eater »",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "adele-tsy",
+      "name": "Adèle Tsy",
+      "aliases": [
+        "Adele_Tsy"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Divertissement"
+      ],
+      "platform": "TikTok",
+      "followers": 5.4,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Vlogs, tendances et lives Twitch",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "louka",
+      "name": "Louka",
+      "gender": "Homme",
+      "content": [
+        "Humour",
+        "Famille"
+      ],
+      "platform": "TikTok",
+      "followers": 4.8,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Humour en famille",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "mlle-fantazia",
+      "name": "Mlle Fantazia",
+      "aliases": [
+        "Laurie"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Divertissement"
+      ],
+      "platform": "TikTok",
+      "followers": 3.8,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Mini-fictions de prévention",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "logan",
+      "name": "Logan (LogFive)",
+      "aliases": [
+        "Logan Sicoli",
+        "LogFive",
+        "Logan"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 3.8,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Humour, « ça va mes douces ? », marque Chokbar",
+      "realName": "Logan Sicoli"
+    },
+    {
+      "id": "elysha",
+      "name": "Elysha",
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Divertissement"
+      ],
+      "platform": "TikTok",
+      "followers": 3.8,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Tendances, playbacks et quotidien",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "tommy-pierre",
+      "name": "Tommy Pierre",
+      "aliases": [
+        "Tommypierremakeup"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Beauté"
+      ],
+      "platform": "TikTok",
+      "followers": 2.7,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Tutos maquillage expliqués simplement",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "poupette-kenza",
+      "name": "Poupette Kenza",
+      "aliases": [
+        "Kenza Benchrif",
+        "Poupette",
+        "Kenza"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Famille"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Non",
+      "birthYear": 2000,
+      "difficulty": "Facile",
+      "signature": "Vie de famille et sa marque, star de Snapchat",
+      "realName": "Kenza Benchrif"
+    },
+    {
+      "id": "ovsie",
+      "name": "Ovsie",
+      "aliases": [
+        "Ovsannaaaa"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "platform": "TikTok",
+      "followers": 1.1,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Difficile",
+      "signature": "Lifestyle, beauté et tendances",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "zoe-tondut",
+      "name": "Zoé Tondut",
+      "aliases": [
+        "Justezoe"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 1.1,
+      "realityTv": "Non",
+      "birthYear": 2001,
+      "difficulty": "Difficile",
+      "signature": "Sa vie entre Paris et Marrakech, autodérision",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "cassandra-cano",
+      "name": "Cassandra Cano",
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 3.2,
+      "realityTv": "Non",
+      "birthYear": 2003,
+      "difficulty": "Facile",
+      "signature": "Vie franco-mexicaine, playbacks",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "maeva-ghennam",
+      "name": "Maeva Ghennam",
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "platform": "TikTok",
+      "followers": 4.1,
+      "realityTv": "Oui",
+      "birthYear": 1997,
+      "difficulty": "Facile",
+      "signature": "Ex-Marseillaise, beauté et coulisses de sa vie",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "polska",
+      "name": "Polska",
+      "gender": "Femme",
+      "content": [
+        "Lifestyle"
+      ],
+      "platform": "TikTok",
+      "followers": 1.7,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Vie quotidienne, star de Snapchat",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "ogee",
+      "name": "Ogee",
+      "gender": "Homme",
+      "content": [
+        "Musique",
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 2.2,
+      "realityTv": "Non",
+      "birthYear": 2003,
+      "difficulty": "Moyen",
+      "signature": "Chansons et sketchs, puis albums",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "sulivan-gwed",
+      "name": "Sulivan Gwed",
+      "aliases": [
+        "Sulivan Guedouar"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Lifestyle",
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 1.4,
+      "realityTv": "Non",
+      "birthYear": 2000,
+      "difficulty": "Difficile",
+      "signature": "Tendances, mode et humour",
+      "realName": "Sulivan Guedouar"
+    },
+    {
+      "id": "jeremstar",
+      "name": "Jeremstar",
+      "aliases": [
+        "Jérémy Gisclon"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Divertissement"
+      ],
+      "platform": "TikTok",
+      "followers": 3.1,
+      "realityTv": "Non",
+      "birthYear": 1987,
+      "difficulty": "Facile",
+      "signature": "Interviews de stars de téléréalité (dans un bain)",
+      "realName": "Jérémy Gisclon"
+    },
+    {
+      "id": "magali-berdah",
+      "name": "Magali Berdah",
+      "aliases": [
+        "Magali Liévois"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Business"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Non",
+      "birthYear": 1981,
+      "difficulty": "Facile",
+      "signature": "Agente d'influenceurs, fondatrice de Shauna Events",
+      "realName": "Magali Liévois"
+    },
+    {
+      "id": "caroline-receveur",
+      "name": "Caroline Receveur",
+      "gender": "Femme",
+      "content": [
+        "Mode",
+        "Beauté"
+      ],
+      "platform": "Instagram",
+      "followers": 5.0,
+      "realityTv": "Oui",
+      "birthYear": 1987,
+      "difficulty": "Facile",
+      "signature": "Mode, beauté et sa marque, révélée par Secret Story",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "jessica-thivenin",
+      "name": "Jessica Thivenin",
+      "gender": "Femme",
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "platform": "Instagram",
+      "followers": 6.0,
+      "realityTv": "Oui",
+      "birthYear": 1989,
+      "difficulty": "Facile",
+      "signature": "Ex-Marseillaise, vie de famille avec Thibault",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "manon-tanti",
+      "name": "Manon Tanti",
+      "aliases": [
+        "Manon Marsault"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "platform": "Instagram",
+      "followers": 3.0,
+      "realityTv": "Oui",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Ex-Marseillaise, vie de famille avec Julien Tanti",
+      "realName": "Manon Marsault"
+    },
+    {
+      "id": "maddy-burciaga",
+      "name": "Maddy Burciaga",
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "platform": "Instagram",
+      "followers": 3.0,
+      "realityTv": "Oui",
+      "birthYear": "?",
+      "difficulty": "Facile",
+      "signature": "Ex-Marseillaise, beauté et vie quotidienne",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "melanie-da-cruz",
+      "name": "Mélanie Da Cruz",
+      "gender": "Femme",
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "platform": "Instagram",
+      "followers": 4.0,
+      "realityTv": "Oui",
+      "birthYear": 1991,
+      "difficulty": "Facile",
+      "signature": "Ex-Ange de la téléréalité, maman influenceuse",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "sissy-mua",
+      "name": "Sissy Mua",
+      "aliases": [
+        "Sissy"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Fitness"
+      ],
+      "platform": "Instagram",
+      "followers": 1.0,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Difficile",
+      "signature": "Coach sportive, séances pour « bouger tes petites fesses »",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "ilyes-djadel",
+      "name": "Ilyes Djadel",
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "Instagram",
+      "followers": 0.9,
+      "realityTv": "Non",
+      "birthYear": 1998,
+      "difficulty": "Difficile",
+      "signature": "Sketchs et caméras cachées",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "jerome-jarre",
+      "name": "Jérôme Jarre",
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "Instagram",
+      "followers": 1.0,
+      "realityTv": "Non",
+      "birthYear": 1990,
+      "difficulty": "Difficile",
+      "signature": "Pionnier de Vine, défis de rue",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "elsa-bois",
+      "name": "Elsa Bois",
+      "gender": "Femme",
+      "content": [
+        "Danse",
+        "Humour"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Non",
+      "birthYear": 2000,
+      "difficulty": "Moyen",
+      "signature": "Danse et humour, puis Danse avec les stars",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "roman-doduik",
+      "name": "Roman Doduik",
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 2.9,
+      "realityTv": "Non",
+      "birthYear": 1998,
+      "difficulty": "Moyen",
+      "signature": "Humoriste qui joue sa « mère juive » en sketchs",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "louise-aubery",
+      "name": "Louise Aubery",
+      "aliases": [
+        "My Better Self"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Business"
+      ],
+      "platform": "Instagram",
+      "followers": 0.6,
+      "realityTv": "Non",
+      "birthYear": 1997,
+      "difficulty": "Impossible",
+      "signature": "Développement personnel (My Better Self)",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "sabina-socol",
+      "name": "Sabina Socol",
+      "gender": "Femme",
+      "content": [
+        "Mode"
+      ],
+      "platform": "Instagram",
+      "followers": 0.9,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Difficile",
+      "signature": "Mode parisienne et lifestyle",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "jeanne-damas",
+      "name": "Jeanne Damas",
+      "gender": "Femme",
+      "content": [
+        "Mode"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Non",
+      "birthYear": 1992,
+      "difficulty": "Moyen",
+      "signature": "Style parisien et sa marque Rouje",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "thylane-blondeau",
+      "name": "Thylane Blondeau",
+      "gender": "Femme",
+      "content": [
+        "Mode"
+      ],
+      "platform": "Instagram",
+      "followers": 7.0,
+      "realityTv": "Non",
+      "birthYear": 2001,
+      "difficulty": "Moyen",
+      "signature": "Mannequin, « la plus belle petite fille du monde »",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "nikola-lozina",
+      "name": "Nikola Lozina",
+      "gender": "Homme",
+      "content": [
+        "Lifestyle",
+        "Business"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Oui",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Ex-Marseillais, voitures, voyages et investissements",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "aqababe",
+      "name": "Aqababe",
+      "aliases": [
+        "Aniss Zitouni"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Divertissement"
+      ],
+      "platform": "Instagram",
+      "followers": 1.0,
+      "realityTv": "Non",
+      "birthYear": 1998,
+      "difficulty": "Difficile",
+      "signature": "Potins et scoops people",
+      "realName": "Aniss Zitouni"
+    },
+    {
+      "id": "sundy-jules",
+      "name": "Sundy Jules",
+      "gender": "Homme",
+      "content": [
+        "Lifestyle",
+        "Musique"
+      ],
+      "platform": "TikTok",
+      "followers": 2.6,
+      "realityTv": "Non",
+      "birthYear": 1999,
+      "difficulty": "Moyen",
+      "signature": "Mode, lifestyle puis musique",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "kevin-guedj",
+      "name": "Kevin Guedj",
+      "gender": "Homme",
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "platform": "Instagram",
+      "followers": 2.0,
+      "realityTv": "Oui",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Ex-Marseillais, vie de famille avec Carla Moreau",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "diego-alary",
+      "name": "Diego Alary",
+      "gender": "Homme",
+      "content": [
+        "Cuisine"
+      ],
+      "platform": "TikTok",
+      "followers": 3.2,
+      "realityTv": "Non",
+      "birthYear": 1997,
+      "difficulty": "Facile",
+      "signature": "Recettes de chef, ancien de Top Chef",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "abrege-frere",
+      "name": "Abrège Frère",
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 1.7,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Anecdotes du quotidien racontées en voix off",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "redha-jr",
+      "name": "Redha JR",
+      "aliases": [
+        "Redha"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 5.7,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Saynètes humoristiques",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "kyoshi-sad",
+      "name": "Kyoshi Sad",
+      "gender": "Homme",
+      "content": [
+        "Humour",
+        "Cuisine"
+      ],
+      "platform": "TikTok",
+      "followers": 1.7,
+      "realityTv": "Non",
+      "birthYear": 1997,
+      "difficulty": "Moyen",
+      "signature": "Humour et tests de bouffe",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "djayson-karavane",
+      "name": "Djayson Karavane",
+      "aliases": [
+        "Diego Sarthou",
+        "Djayson"
+      ],
+      "gender": "Homme",
+      "content": [
+        "Humour",
+        "Gaming"
+      ],
+      "platform": "TikTok",
+      "followers": 2.3,
+      "realityTv": "Non",
+      "birthYear": 2001,
+      "difficulty": "Moyen",
+      "signature": "Sketchs, imitations et lives gaming",
+      "realName": "Diego Sarthou"
+    },
+    {
+      "id": "vincent-pourchot",
+      "name": "Vincent Pourchot",
+      "gender": "Homme",
+      "content": [
+        "Humour"
+      ],
+      "platform": "TikTok",
+      "followers": 1.6,
+      "realityTv": "Non",
+      "birthYear": 1992,
+      "difficulty": "Moyen",
+      "signature": "Sketchs et réactions",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "jessica-errero",
+      "name": "Jessica Errero",
+      "gender": "Femme",
+      "content": [
+        "Lifestyle",
+        "Famille"
+      ],
+      "platform": "Instagram",
+      "followers": 1.0,
+      "realityTv": "Oui",
+      "birthYear": 1993,
+      "difficulty": "Difficile",
+      "signature": "Ex-Marseillaise, vie de famille",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "jessie-inchauspe",
+      "name": "Jessie Inchauspé",
+      "aliases": [
+        "Glucose Goddess"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Santé",
+        "Cuisine"
+      ],
+      "platform": "Instagram",
+      "followers": 6.0,
+      "realityTv": "Non",
+      "birthYear": 1992,
+      "difficulty": "Difficile",
+      "signature": "Glucose Goddess : astuces anti-pics de glycémie",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "ayem-nour",
+      "name": "Ayem Nour",
+      "aliases": [
+        "Ayem Zamen Nour",
+        "Ayem"
+      ],
+      "gender": "Femme",
+      "content": [
+        "Mode",
+        "Lifestyle"
+      ],
+      "platform": "Instagram",
+      "followers": 0.9,
+      "realityTv": "Oui",
+      "birthYear": 1988,
+      "difficulty": "Difficile",
+      "signature": "Révélée par Secret Story, mode et lifestyle",
+      "realName": "Ayem Zamen Nour"
+    },
+    {
+      "id": "noholito",
+      "name": "Noholito",
+      "gender": "Homme",
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "platform": "TikTok",
+      "followers": 6.8,
+      "realityTv": "Non",
+      "birthYear": "?",
+      "difficulty": "Moyen",
+      "signature": "Saynètes et objets insolites, auteur de livres",
+      "realName": "Non communiqué"
+    }
+  ],
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "content": 1.0,
+    "platform": 1.0,
+    "followers": 1.0,
+    "realityTv": 1.0,
+    "birthYear": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.46,
+    "signature": 1.0,
+    "realName": 1.0
+  }
+}

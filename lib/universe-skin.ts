@@ -3,10 +3,11 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd" | "hg" | "tvf" | "stf" | "ytb" | "hfr" | "afr" | "chf" | "pol" | "spf" | "fbm";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd" | "hg" | "tvf" | "stf" | "ytb" | "hfr" | "afr" | "chf" | "pol" | "spf" | "fbm" | "chi" | "ifr" | "nba";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "youtubeurs-francais": "ytb",
+  "influenceurs-francais": "ifr",
   "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
@@ -78,6 +79,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "politiques-francais": "pol",
   "sportifs-francais": "spf",
   footballeurs: "fbm",
+  "joueurs-nba": "nba",
   "blue-exorcist": "bex",
   "re-zero": "rz",
   "the-promised-neverland": "tpn",
@@ -86,6 +88,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "humoristes-francais": "hfr",
   "acteurs-francais": "afr",
   "chanteurs-francais": "chf",
+  "chanteurs-internationaux": "chi",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -170,6 +173,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   hwd: { searchPlaceholder: "Quelle star d'Hollywood cherches-tu ?", enterLabel: "Action !", deco: "★" },
   stf: { searchPlaceholder: "Quel streamer est en live ?", enterLabel: "Envoyer", deco: "LIVE" },
   hfr: { searchPlaceholder: "Qui monte sur scène ce soir ?", enterLabel: "Applaudir", deco: "🎤" },
+  chi: { searchPlaceholder: "Quelle star mondiale est en tournée ?", enterLabel: "Encore !", deco: "♫" },
   chf: { searchPlaceholder: "Quel artiste est sur scène ?", enterLabel: "En scène !", deco: "♪" },
   pol: { searchPlaceholder: "Pour qui votes-tu ?", enterLabel: "A voté !", deco: "🗳" },
   drs: { searchPlaceholder: "Qui vas-tu dépétrifier ?", enterLabel: "Dépétrifier", deco: "⚗" },
@@ -181,6 +185,8 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   afr: { searchPlaceholder: "Quel acteur ou quelle actrice ?", enterLabel: "Action !", deco: "🎬" },
   spf: { searchPlaceholder: "Quel champion tricolore cherches-tu ?", enterLabel: "Allez les Bleus !", deco: "🏅" },
   fbm: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Au but !", deco: "⚽" },
+  ifr: { searchPlaceholder: "Rechercher un compte", enterLabel: "Suivre", deco: "♥" },
+  nba: { searchPlaceholder: "Quel joueur NBA cherches-tu ?", enterLabel: "Swish !", deco: "🏀" },
 };
 
 export function getSkinCopy(skin: UniverseSkin): SkinCopy {
