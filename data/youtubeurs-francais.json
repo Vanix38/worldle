@@ -1,0 +1,1664 @@
+{
+  "id": "youtubeurs-francais",
+  "name": "YouTubeurs français",
+  "category": "personnalites",
+  "hintInterval": 4,
+  "gridFields": [
+    "gender",
+    "content",
+    "birthRegion",
+    "birthYear",
+    "debutYear",
+    "subscribers"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "content": {
+      "header": "Contenu",
+      "fonction": "Multivalue",
+      "description": "Grands types de vidéos de la chaîne principale (Humour, Gaming, Divertissement, Vulgarisation, Lifestyle, Beauté, Vlog, Musique, Sport, Cuisine, Actualité, Cinéma, Tech, Automobile, Culture web). Orange si au moins un type est commun."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (Wikidata). « ? » si inconnue. ↑ = né(e) plus tard ; ↓ = plus tôt."
+    },
+    "debutYear": {
+      "header": "Débuts",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de création de la chaîne YouTube principale (« Actif depuis » sur YouTube)."
+    },
+    "subscribers": {
+      "header": "Abonnés (M)",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Abonnés de la chaîne principale, en millions (relevé de décembre 2026). Une chaîne commune (McFly et Carlito, Vilebrequin) compte pour les deux."
+    },
+    "birthRegion": {
+      "header": "Région",
+      "fonction": "Classique",
+      "description": "Région de naissance (régions actuelles). « Étranger » si né hors de France, « Outre-mer » pour les DROM, « ? » si inconnue."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Notoriété du youtubeur, surtout d'après ses abonnés. Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom et autres noms de chaîne, utilisés pour la recherche."
+    },
+    "birthCity": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Ville de naissance",
+        "icon": "FaCity",
+        "order": 1
+      },
+      "description": "Ville de naissance (Wikidata)."
+    },
+    "realName": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Vrai nom",
+        "icon": "FaIdCard",
+        "order": 2
+      },
+      "description": "Vrai nom quand il est public."
+    }
+  },
+  "characters": [
+    {
+      "id": "squeezie",
+      "name": "Squeezie",
+      "aliases": [
+        "Lucas Hauchard"
+      ],
+      "gender": "Homme",
+      "birthYear": 1996,
+      "debutYear": 2011,
+      "subscribers": 20.3,
+      "content": [
+        "Gaming",
+        "Divertissement",
+        "Musique"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Très facile",
+      "birthCity": "Vitry-sur-Seine",
+      "realName": "Lucas Hauchard"
+    },
+    {
+      "id": "cyprien",
+      "name": "Cyprien",
+      "aliases": [
+        "Cyprien Iov"
+      ],
+      "gender": "Homme",
+      "birthYear": 1989,
+      "debutYear": 2007,
+      "subscribers": 14.5,
+      "content": [
+        "Humour",
+        "Gaming"
+      ],
+      "birthRegion": "Provence-Alpes-Côte d'Azur",
+      "difficulty": "Très facile",
+      "birthCity": "Nice",
+      "realName": "Cyprien Iov"
+    },
+    {
+      "id": "norman",
+      "name": "Norman",
+      "aliases": [
+        "Norman Thavaud"
+      ],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 11.2,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Hauts-de-France",
+      "difficulty": "Très facile",
+      "birthCity": "Arras",
+      "realName": "Norman Thavaud"
+    },
+    {
+      "id": "natoo",
+      "name": "Natoo",
+      "aliases": [
+        "Nathalie Odzierejko"
+      ],
+      "gender": "Femme",
+      "birthYear": 1985,
+      "debutYear": 2006,
+      "subscribers": 5.2,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Paris",
+      "realName": "Nathalie Odzierejko"
+    },
+    {
+      "id": "tibo-inshape",
+      "name": "Tibo InShape",
+      "aliases": [
+        "Thibaud Delapart",
+        "Tibo"
+      ],
+      "gender": "Homme",
+      "birthYear": 1992,
+      "debutYear": 2008,
+      "subscribers": 26.9,
+      "content": [
+        "Sport",
+        "Divertissement"
+      ],
+      "birthRegion": "Occitanie",
+      "difficulty": "Très facile",
+      "birthCity": "Toulouse",
+      "realName": "Thibaud Delapart"
+    },
+    {
+      "id": "michou",
+      "name": "Michou",
+      "aliases": [
+        "Miguel Mattioli"
+      ],
+      "gender": "Homme",
+      "birthYear": 2001,
+      "debutYear": 2015,
+      "subscribers": 11.0,
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthRegion": "Hauts-de-France",
+      "difficulty": "Très facile",
+      "birthCity": "Amiens",
+      "realName": "Miguel Mattioli"
+    },
+    {
+      "id": "inoxtag",
+      "name": "Inoxtag",
+      "aliases": [
+        "Inès Benazzouz"
+      ],
+      "gender": "Homme",
+      "birthYear": 2002,
+      "debutYear": 2015,
+      "subscribers": 9.7,
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Très facile",
+      "birthCity": "Levallois-Perret",
+      "realName": "Inès Benazzouz"
+    },
+    {
+      "id": "amixem",
+      "name": "Amixem",
+      "aliases": [
+        "Maxime Chabroud"
+      ],
+      "gender": "Homme",
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "subscribers": 9.7,
+      "content": [
+        "Divertissement",
+        "Gaming"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Très facile",
+      "birthCity": "Lyon",
+      "realName": "Maxime Chabroud"
+    },
+    {
+      "id": "seb-la-frite",
+      "name": "Seb la Frite",
+      "aliases": [
+        "Sébastien Frit",
+        "SEB"
+      ],
+      "gender": "Homme",
+      "birthYear": 1996,
+      "debutYear": 2011,
+      "subscribers": 5.8,
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthRegion": "Nouvelle-Aquitaine",
+      "difficulty": "Facile",
+      "birthCity": "Périgueux",
+      "realName": "Sébastien Frit"
+    },
+    {
+      "id": "mister-v",
+      "name": "Mister V",
+      "aliases": [
+        "Yvick Letexier"
+      ],
+      "gender": "Homme",
+      "birthYear": 1993,
+      "debutYear": 2008,
+      "subscribers": 6.6,
+      "content": [
+        "Humour",
+        "Musique"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Facile",
+      "birthCity": "Grenoble",
+      "realName": "Yvick Letexier"
+    },
+    {
+      "id": "joyca",
+      "name": "Joyca",
+      "aliases": [
+        "Jordan Rondelli"
+      ],
+      "gender": "Homme",
+      "birthYear": 1995,
+      "debutYear": 2016,
+      "subscribers": 7.0,
+      "content": [
+        "Divertissement",
+        "Musique"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Facile",
+      "birthCity": "Grenoble",
+      "realName": "Jordan Rondelli"
+    },
+    {
+      "id": "mastu",
+      "name": "Mastu",
+      "gender": "Homme",
+      "birthYear": 1997,
+      "debutYear": 2015,
+      "subscribers": 7.1,
+      "content": [
+        "Divertissement",
+        "Musique"
+      ],
+      "birthRegion": "Grand Est",
+      "difficulty": "Facile",
+      "birthCity": "Reims",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "lebouseuh",
+      "name": "LeBouseuh",
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2015,
+      "subscribers": 4.6,
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthRegion": "Bretagne",
+      "difficulty": "Facile",
+      "birthCity": "Rennes",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "pierre-croce",
+      "name": "Pierre Croce",
+      "gender": "Homme",
+      "birthYear": 1986,
+      "debutYear": 2012,
+      "subscribers": 3.8,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Grand Est",
+      "difficulty": "Moyen",
+      "birthCity": "Villerupt",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "hugodecrypte",
+      "name": "HugoDécrypte",
+      "aliases": [
+        "Hugo Travers",
+        "Hugo Décrypte"
+      ],
+      "gender": "Homme",
+      "birthYear": 1997,
+      "debutYear": 2015,
+      "subscribers": 3.9,
+      "content": [
+        "Actualité"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Versailles",
+      "realName": "Hugo Travers"
+    },
+    {
+      "id": "lena-situations",
+      "name": "Léna Situations",
+      "aliases": [
+        "Léna Mahfouf",
+        "Lena Situations"
+      ],
+      "gender": "Femme",
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "subscribers": 3.2,
+      "content": [
+        "Vlog",
+        "Lifestyle"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Paris",
+      "realName": "Léna Mahfouf"
+    },
+    {
+      "id": "enjoyphoenix",
+      "name": "EnjoyPhoenix",
+      "aliases": [
+        "Marie Lopez"
+      ],
+      "gender": "Femme",
+      "birthYear": 1995,
+      "debutYear": 2010,
+      "subscribers": 3.7,
+      "content": [
+        "Beauté",
+        "Lifestyle"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Paris",
+      "realName": "Marie Lopez"
+    },
+    {
+      "id": "poisson-fecond",
+      "name": "Poisson Fécond",
+      "gender": "Homme",
+      "birthYear": 1988,
+      "debutYear": 2011,
+      "subscribers": 3.9,
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Moyen",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "mcfly",
+      "name": "McFly",
+      "aliases": [
+        "David Coscas",
+        "McFly et Carlito"
+      ],
+      "gender": "Homme",
+      "birthYear": 1986,
+      "debutYear": 2012,
+      "subscribers": 7.7,
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Gennevilliers",
+      "realName": "David Coscas"
+    },
+    {
+      "id": "carlito",
+      "name": "Carlito",
+      "aliases": [
+        "Raphaël Carlier",
+        "McFly et Carlito"
+      ],
+      "gender": "Homme",
+      "birthYear": 1986,
+      "debutYear": 2012,
+      "subscribers": 7.7,
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Bois-Colombes",
+      "realName": "Raphaël Carlier"
+    },
+    {
+      "id": "remi-gaillard",
+      "name": "Rémi Gaillard",
+      "gender": "Homme",
+      "birthYear": 1975,
+      "debutYear": 2007,
+      "subscribers": 7.4,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Occitanie",
+      "difficulty": "Facile",
+      "birthCity": "Montpellier",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "furious-jumper",
+      "name": "Furious Jumper",
+      "gender": "Homme",
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "subscribers": 11.0,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "Hauts-de-France",
+      "difficulty": "Très facile",
+      "birthCity": "Compiègne",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "hugoposay",
+      "name": "Hugoposé",
+      "aliases": [
+        "Hugo Posay"
+      ],
+      "gender": "Homme",
+      "birthYear": 1999,
+      "debutYear": 2011,
+      "subscribers": 5.2,
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Facile",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "andy",
+      "name": "Andy",
+      "aliases": [
+        "Andy Raconte"
+      ],
+      "gender": "Femme",
+      "birthYear": 1986,
+      "debutYear": 2013,
+      "subscribers": 3.3,
+      "content": [
+        "Humour",
+        "Vlog"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Brou-sur-Chantereine",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "theodort",
+      "name": "Théodort",
+      "gender": "Homme",
+      "birthYear": 2002,
+      "debutYear": 2013,
+      "subscribers": 3.1,
+      "content": [
+        "Divertissement",
+        "Musique"
+      ],
+      "birthRegion": "Hauts-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Lille",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "fuze-iii",
+      "name": "Fuze III",
+      "gender": "Homme",
+      "birthYear": 1998,
+      "debutYear": 2011,
+      "subscribers": 3.1,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Moyen",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "antoine-daniel",
+      "name": "Antoine Daniel",
+      "aliases": [
+        "What the Cut"
+      ],
+      "gender": "Homme",
+      "birthYear": 1989,
+      "debutYear": 2012,
+      "subscribers": 2.8,
+      "content": [
+        "Humour",
+        "Cinéma"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Enghien-les-Bains",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "mathieu-sommet",
+      "name": "Mathieu Sommet",
+      "aliases": [
+        "Salut les Geeks",
+        "SLG"
+      ],
+      "gender": "Homme",
+      "birthYear": 1988,
+      "debutYear": 2011,
+      "subscribers": 1.5,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Difficile",
+      "birthCity": "Saint-Étienne",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "doc-seven",
+      "name": "Doc Seven",
+      "gender": "Homme",
+      "birthYear": 1991,
+      "debutYear": 2015,
+      "subscribers": 2.3,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Outre-mer",
+      "difficulty": "Moyen",
+      "birthCity": "Saint-Laurent-du-Maroni",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "jamy",
+      "name": "Jamy",
+      "aliases": [
+        "Jamy Gourmaud",
+        "Epicurieux"
+      ],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "debutYear": 2020,
+      "subscribers": 2.4,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Pays de la Loire",
+      "difficulty": "Facile",
+      "birthCity": "Fontenay-le-Comte",
+      "realName": "Jamy Gourmaud"
+    },
+    {
+      "id": "frigiel",
+      "name": "Frigiel",
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2009,
+      "subscribers": 2.0,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "Occitanie",
+      "difficulty": "Moyen",
+      "birthCity": "Montpellier",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "locklear",
+      "name": "Locklear",
+      "gender": "Homme",
+      "birthYear": 1990,
+      "debutYear": 2010,
+      "subscribers": 1.7,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Difficile",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "micode",
+      "name": "Micode",
+      "gender": "Homme",
+      "birthYear": 1999,
+      "debutYear": 2017,
+      "subscribers": 2.0,
+      "content": [
+        "Tech",
+        "Vulgarisation"
+      ],
+      "birthRegion": "Nouvelle-Aquitaine",
+      "difficulty": "Moyen",
+      "birthCity": "Pau",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "linksthesun",
+      "name": "LinksTheSun",
+      "aliases": [
+        "Alexis Breut",
+        "Links"
+      ],
+      "gender": "Homme",
+      "birthYear": 1988,
+      "debutYear": 2006,
+      "subscribers": 1.6,
+      "content": [
+        "Humour",
+        "Gaming"
+      ],
+      "birthRegion": "Normandie",
+      "difficulty": "Difficile",
+      "birthCity": "Caen",
+      "realName": "Alexis Breut"
+    },
+    {
+      "id": "vinsky",
+      "name": "Vinsky",
+      "gender": "Homme",
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "subscribers": 1.5,
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Difficile",
+      "birthCity": "Mantes-la-Jolie",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "dr-nozman",
+      "name": "Dr Nozman",
+      "aliases": [
+        "Germain O'Livry",
+        "Nozman"
+      ],
+      "gender": "Homme",
+      "birthYear": 1990,
+      "debutYear": 2011,
+      "subscribers": 4.9,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Bretagne",
+      "difficulty": "Facile",
+      "birthCity": "Plouha",
+      "realName": "Germain O'Livry"
+    },
+    {
+      "id": "e-penser",
+      "name": "e-penser",
+      "aliases": [
+        "Bruce Benamran",
+        "e-penser 2.0"
+      ],
+      "gender": "Homme",
+      "birthYear": 1977,
+      "debutYear": 2013,
+      "subscribers": 1.1,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Grand Est",
+      "difficulty": "Difficile",
+      "birthCity": "Strasbourg",
+      "realName": "Bruce Benamran"
+    },
+    {
+      "id": "science-etonnante",
+      "name": "Science étonnante",
+      "aliases": [
+        "David Louapre",
+        "ScienceEtonnante"
+      ],
+      "gender": "Homme",
+      "birthYear": 1978,
+      "debutYear": 2011,
+      "subscribers": 1.5,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Grand Est",
+      "difficulty": "Difficile",
+      "birthCity": "Reims",
+      "realName": "David Louapre"
+    },
+    {
+      "id": "experimentboy",
+      "name": "Experimentboy",
+      "aliases": [
+        "Baptiste Mortier-Dumont"
+      ],
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "subscribers": 1.1,
+      "content": [
+        "Vulgarisation",
+        "Divertissement"
+      ],
+      "birthRegion": "Provence-Alpes-Côte d'Azur",
+      "difficulty": "Difficile",
+      "birthCity": "Ollioules",
+      "realName": "Baptiste Mortier-Dumont"
+    },
+    {
+      "id": "charlie-danger",
+      "name": "Charlie Danger",
+      "aliases": [
+        "Les Revues du Monde"
+      ],
+      "gender": "Femme",
+      "birthYear": 1996,
+      "debutYear": 2014,
+      "subscribers": 1.2,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Pays de la Loire",
+      "difficulty": "Difficile",
+      "birthCity": "Saint-Nazaire",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "missjirachi",
+      "name": "MissJirachi",
+      "aliases": [
+        "Élodie Nassar"
+      ],
+      "gender": "Femme",
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "subscribers": 0.7,
+      "content": [
+        "Culture web"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Impossible",
+      "birthCity": "Inconnue",
+      "realName": "Élodie Nassar"
+    },
+    {
+      "id": "max-bird",
+      "name": "Max Bird",
+      "aliases": [
+        "Maxime Déchelle"
+      ],
+      "gender": "Homme",
+      "birthYear": 1990,
+      "debutYear": 2016,
+      "subscribers": 0.8,
+      "content": [
+        "Humour",
+        "Vulgarisation"
+      ],
+      "birthRegion": "Centre-Val de Loire",
+      "difficulty": "Impossible",
+      "birthCity": "Tours",
+      "realName": "Maxime Déchelle"
+    },
+    {
+      "id": "benzaie",
+      "name": "Benzaie",
+      "aliases": [
+        "Benjamin Daniel"
+      ],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 0.7,
+      "content": [
+        "Culture web",
+        "Humour"
+      ],
+      "birthRegion": "Nouvelle-Aquitaine",
+      "difficulty": "Impossible",
+      "birthCity": "Niort",
+      "realName": "Benjamin Daniel"
+    },
+    {
+      "id": "le-raptor",
+      "name": "Le Raptor",
+      "aliases": [
+        "Ismaïl Ouslimani"
+      ],
+      "gender": "Homme",
+      "birthYear": 1993,
+      "debutYear": 2015,
+      "subscribers": 0.7,
+      "content": [
+        "Actualité"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Impossible",
+      "birthCity": "Orsay",
+      "realName": "Ismaïl Ouslimani"
+    },
+    {
+      "id": "swann-perisse",
+      "name": "Swann Périssé",
+      "gender": "Femme",
+      "birthYear": 1990,
+      "debutYear": 2011,
+      "subscribers": 0.6,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Impossible",
+      "birthCity": "Pontoise",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "micmaths",
+      "name": "Micmaths",
+      "aliases": [
+        "Mickaël Launay"
+      ],
+      "gender": "Homme",
+      "birthYear": 1984,
+      "debutYear": 2011,
+      "subscribers": 0.6,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Nouvelle-Aquitaine",
+      "difficulty": "Impossible",
+      "birthCity": "La Rochelle",
+      "realName": "Mickaël Launay"
+    },
+    {
+      "id": "lola-dubini",
+      "name": "Lola Dubini",
+      "gender": "Femme",
+      "birthYear": 1993,
+      "debutYear": 2009,
+      "subscribers": 0.5,
+      "content": [
+        "Musique",
+        "Humour"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Impossible",
+      "birthCity": "Lyon",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "maxime-biaggi",
+      "name": "Maxime Biaggi",
+      "gender": "Homme",
+      "birthYear": 1997,
+      "debutYear": 2017,
+      "subscribers": 1.3,
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthRegion": "Corse",
+      "difficulty": "Difficile",
+      "birthCity": "Bastia",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "nota-bene",
+      "name": "Nota Bene",
+      "aliases": [
+        "Benjamin Brillaud"
+      ],
+      "gender": "Homme",
+      "birthYear": 1988,
+      "debutYear": 2014,
+      "subscribers": 2.8,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Athis-Mons",
+      "realName": "Benjamin Brillaud"
+    },
+    {
+      "id": "joueur-du-grenier",
+      "name": "Joueur du Grenier",
+      "aliases": [
+        "Frédéric Molas",
+        "JDG"
+      ],
+      "gender": "Homme",
+      "birthYear": 1982,
+      "debutYear": 2009,
+      "subscribers": 3.9,
+      "content": [
+        "Gaming",
+        "Humour"
+      ],
+      "birthRegion": "Occitanie",
+      "difficulty": "Facile",
+      "birthCity": "Perpignan",
+      "realName": "Frédéric Molas"
+    },
+    {
+      "id": "seb-du-grenier",
+      "name": "Seb du Grenier",
+      "aliases": [
+        "Sébastien Rassiat"
+      ],
+      "gender": "Homme",
+      "birthYear": 1982,
+      "debutYear": 2014,
+      "subscribers": 2.1,
+      "content": [
+        "Gaming",
+        "Humour"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Moyen",
+      "birthCity": "Inconnue",
+      "realName": "Sébastien Rassiat"
+    },
+    {
+      "id": "bob-lennon",
+      "name": "Bob Lennon",
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 2.0,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Moyen",
+      "birthCity": "Romans-sur-Isère",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "aypierre",
+      "name": "Aypierre",
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2007,
+      "subscribers": 1.5,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Difficile",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "doigby",
+      "name": "Doigby",
+      "gender": "Homme",
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "subscribers": 1.4,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Difficile",
+      "birthCity": "Paris",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "le-fossoyeur-de-films",
+      "name": "Le Fossoyeur de Films",
+      "aliases": [
+        "François Theurel",
+        "Fossoyeur"
+      ],
+      "gender": "Homme",
+      "birthYear": 1983,
+      "debutYear": 2012,
+      "subscribers": 0.8,
+      "content": [
+        "Cinéma"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Impossible",
+      "birthCity": "Lyon",
+      "realName": "François Theurel"
+    },
+    {
+      "id": "fastgoodcuisine",
+      "name": "FastGoodCuisine",
+      "aliases": [
+        "Charles Gilles-Compagnon"
+      ],
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "subscribers": 9.2,
+      "content": [
+        "Cuisine"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Très facile",
+      "birthCity": "Inconnue",
+      "realName": "Charles Gilles-Compagnon"
+    },
+    {
+      "id": "herve-cuisine",
+      "name": "Hervé Cuisine",
+      "aliases": [
+        "Hervé Palmieri"
+      ],
+      "gender": "Homme",
+      "birthYear": 1979,
+      "debutYear": 2007,
+      "subscribers": 1.6,
+      "content": [
+        "Cuisine"
+      ],
+      "birthRegion": "Provence-Alpes-Côte d'Azur",
+      "difficulty": "Difficile",
+      "birthCity": "Martigues",
+      "realName": "Hervé Palmieri"
+    },
+    {
+      "id": "chef-michel-dumas",
+      "name": "Chef Michel Dumas",
+      "aliases": [
+        "Michel Dumas"
+      ],
+      "gender": "Homme",
+      "birthYear": 1954,
+      "debutYear": 2013,
+      "subscribers": 1.3,
+      "content": [
+        "Cuisine"
+      ],
+      "birthRegion": "Nouvelle-Aquitaine",
+      "difficulty": "Difficile",
+      "birthCity": "Poitiers",
+      "realName": "Michel Dumas"
+    },
+    {
+      "id": "feldup",
+      "name": "Feldup",
+      "gender": "Homme",
+      "birthYear": 2002,
+      "debutYear": 2014,
+      "subscribers": 2.0,
+      "content": [
+        "Culture web"
+      ],
+      "birthRegion": "Bourgogne-Franche-Comté",
+      "difficulty": "Moyen",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "gotaga",
+      "name": "Gotaga",
+      "aliases": [
+        "Corentin Houssein"
+      ],
+      "gender": "Homme",
+      "birthYear": 1993,
+      "debutYear": 2008,
+      "subscribers": 4.5,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Mantes-la-Jolie",
+      "realName": "Corentin Houssein"
+    },
+    {
+      "id": "thekairi78",
+      "name": "TheKairi78",
+      "aliases": [
+        "Jaouad Daouki"
+      ],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 4.1,
+      "content": [
+        "Gaming",
+        "Humour"
+      ],
+      "birthRegion": "Étranger",
+      "difficulty": "Facile",
+      "birthCity": "Sidi Smaïl (Maroc)",
+      "realName": "Jaouad Daouki"
+    },
+    {
+      "id": "gaspard-g",
+      "name": "Gaspard G",
+      "aliases": [
+        "Gaspard Guermonprez"
+      ],
+      "gender": "Homme",
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "subscribers": 1.7,
+      "content": [
+        "Actualité"
+      ],
+      "birthRegion": "Hauts-de-France",
+      "difficulty": "Difficile",
+      "birthCity": "Lille",
+      "realName": "Gaspard Guermonprez"
+    },
+    {
+      "id": "valouzz",
+      "name": "Valouzz",
+      "aliases": [
+        "Valentin Roellinger"
+      ],
+      "gender": "Homme",
+      "birthYear": 1992,
+      "debutYear": 2015,
+      "subscribers": 3.3,
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthRegion": "Hauts-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Croix",
+      "realName": "Valentin Roellinger"
+    },
+    {
+      "id": "juju-fitcats",
+      "name": "Juju Fitcats",
+      "aliases": [
+        "Justine Becattini"
+      ],
+      "gender": "Femme",
+      "birthYear": 1995,
+      "debutYear": 2017,
+      "subscribers": 3.2,
+      "content": [
+        "Sport",
+        "Lifestyle"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Paris",
+      "realName": "Justine Becattini"
+    },
+    {
+      "id": "sananas",
+      "name": "Sananas",
+      "aliases": [
+        "Sanaa El Mahalli"
+      ],
+      "gender": "Femme",
+      "birthYear": 1989,
+      "debutYear": 2010,
+      "subscribers": 3.0,
+      "content": [
+        "Beauté",
+        "Lifestyle"
+      ],
+      "birthRegion": "Normandie",
+      "difficulty": "Moyen",
+      "birthCity": "Inconnue",
+      "realName": "Sanaa El Mahalli"
+    },
+    {
+      "id": "emma-cakecup",
+      "name": "Emma CakeCup",
+      "aliases": [
+        "Emma Charatz",
+        "Emma Paris"
+      ],
+      "gender": "Femme",
+      "birthYear": 1996,
+      "debutYear": 2013,
+      "subscribers": 1.3,
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Difficile",
+      "birthCity": "Inconnue",
+      "realName": "Emma Charatz"
+    },
+    {
+      "id": "greg-guillotin",
+      "name": "Greg Guillotin",
+      "gender": "Homme",
+      "birthYear": 1983,
+      "debutYear": 2016,
+      "subscribers": 4.4,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Facile",
+      "birthCity": "Rueil-Malmaison",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "kemar",
+      "name": "Kemar",
+      "aliases": [
+        "Marc Jarousseau"
+      ],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 1.3,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Difficile",
+      "birthCity": "Inconnue",
+      "realName": "Marc Jarousseau"
+    },
+    {
+      "id": "cyrus-north",
+      "name": "Cyrus North",
+      "gender": "Homme",
+      "birthYear": 1990,
+      "debutYear": 2013,
+      "subscribers": 0.9,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Impossible",
+      "birthCity": "Clamart",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "linguisticae",
+      "name": "Linguisticae",
+      "aliases": [
+        "Romain Filstroff"
+      ],
+      "gender": "Homme",
+      "birthYear": 1991,
+      "debutYear": 2014,
+      "subscribers": 0.5,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Grand Est",
+      "difficulty": "Impossible",
+      "birthCity": "Chaumont",
+      "realName": "Romain Filstroff"
+    },
+    {
+      "id": "hugo-tout-seul",
+      "name": "Hugo Tout Seul",
+      "aliases": [
+        "Hugo Dessioux"
+      ],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 2.1,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Paris",
+      "realName": "Hugo Dessioux"
+    },
+    {
+      "id": "zack-nani",
+      "name": "Zack Nani",
+      "gender": "Homme",
+      "birthYear": 1995,
+      "debutYear": 2014,
+      "subscribers": 1.0,
+      "content": [
+        "Sport"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Difficile",
+      "birthCity": "Lyon",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "pierre-chabrier",
+      "name": "Pierre Chabrier",
+      "aliases": [
+        "Vilebrequin"
+      ],
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2017,
+      "subscribers": 2.4,
+      "content": [
+        "Automobile"
+      ],
+      "birthRegion": "Centre-Val de Loire",
+      "difficulty": "Moyen",
+      "birthCity": "Tours",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "sylvain-levy",
+      "name": "Sylvain Levy",
+      "aliases": [
+        "Vilebrequin"
+      ],
+      "gender": "Homme",
+      "birthYear": 1993,
+      "debutYear": 2017,
+      "subscribers": 2.4,
+      "content": [
+        "Automobile"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Moyen",
+      "birthCity": "Saint-Priest-en-Jarez",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "akim-omiri",
+      "name": "Akim Omiri",
+      "gender": "Homme",
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "subscribers": 0.9,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Normandie",
+      "difficulty": "Impossible",
+      "birthCity": "Le Havre",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "fabien-olicard",
+      "name": "Fabien Olicard",
+      "gender": "Homme",
+      "birthYear": 1982,
+      "debutYear": 2011,
+      "subscribers": 2.3,
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthRegion": "Nouvelle-Aquitaine",
+      "difficulty": "Moyen",
+      "birthCity": "La Rochelle",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "julien-chieze",
+      "name": "Julien Chièze",
+      "gender": "Homme",
+      "birthYear": 1980,
+      "debutYear": 2011,
+      "subscribers": 1.0,
+      "content": [
+        "Gaming"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Difficile",
+      "birthCity": "Inconnue",
+      "realName": "C'est son vrai nom"
+    },
+    {
+      "id": "denyzee",
+      "name": "Denyzee",
+      "aliases": [
+        "Delphine Giuliano"
+      ],
+      "gender": "Femme",
+      "birthYear": 1992,
+      "debutYear": 2016,
+      "subscribers": 2.6,
+      "content": [
+        "Vlog",
+        "Lifestyle"
+      ],
+      "birthRegion": "Provence-Alpes-Côte d'Azur",
+      "difficulty": "Moyen",
+      "birthCity": "Nice",
+      "realName": "Delphine Giuliano"
+    },
+    {
+      "id": "djilsi",
+      "name": "Djilsi",
+      "gender": "Homme",
+      "birthYear": 1997,
+      "debutYear": 2018,
+      "subscribers": 2.5,
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Moyen",
+      "birthCity": "Paris",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "loris-giuliano",
+      "name": "Loris Giuliano",
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2013,
+      "subscribers": 1.9,
+      "content": [
+        "Divertissement"
+      ],
+      "birthRegion": "Occitanie",
+      "difficulty": "Difficile",
+      "birthCity": "Montpellier",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "davidlafargepokemon",
+      "name": "DavidLafargePokemon",
+      "aliases": [
+        "David Lafarge"
+      ],
+      "gender": "Homme",
+      "birthYear": 1996,
+      "debutYear": 2013,
+      "subscribers": 2.0,
+      "content": [
+        "Divertissement"
+      ],
+      "birthRegion": "Centre-Val de Loire",
+      "difficulty": "Moyen",
+      "birthCity": "Blois",
+      "realName": "David Lafarge"
+    },
+    {
+      "id": "emy-ltr",
+      "name": "Emy LTR",
+      "aliases": [
+        "Emy Letertre"
+      ],
+      "gender": "Femme",
+      "birthYear": 1991,
+      "debutYear": 2015,
+      "subscribers": 1.5,
+      "content": [
+        "Humour",
+        "Lifestyle"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Difficile",
+      "birthCity": "Issy-les-Moulineaux",
+      "realName": "Emy Letertre"
+    },
+    {
+      "id": "le-roi-des-rats",
+      "name": "Le Roi des Rats",
+      "gender": "Homme",
+      "birthYear": 1994,
+      "debutYear": 2011,
+      "subscribers": 1.4,
+      "content": [
+        "Divertissement"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Difficile",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "scoot2street",
+      "name": "Scoot2Street",
+      "gender": "Homme",
+      "birthYear": 2000,
+      "debutYear": 2012,
+      "subscribers": 2.3,
+      "content": [
+        "Sport"
+      ],
+      "birthRegion": "?",
+      "difficulty": "Moyen",
+      "birthCity": "Inconnue",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "romy",
+      "name": "Romy",
+      "aliases": [
+        "Romane Jimonet"
+      ],
+      "gender": "Femme",
+      "birthYear": 1998,
+      "debutYear": 2014,
+      "subscribers": 1.5,
+      "content": [
+        "Lifestyle",
+        "Vlog"
+      ],
+      "birthRegion": "Normandie",
+      "difficulty": "Difficile",
+      "birthCity": "Rouen",
+      "realName": "Romane Jimonet"
+    },
+    {
+      "id": "raska",
+      "name": "Raska",
+      "gender": "Homme",
+      "birthYear": 1997,
+      "debutYear": 2016,
+      "subscribers": 0.9,
+      "content": [
+        "Divertissement"
+      ],
+      "birthRegion": "Pays de la Loire",
+      "difficulty": "Impossible",
+      "birthCity": "Angers",
+      "realName": "Non communiqué"
+    },
+    {
+      "id": "prime",
+      "name": "Prime",
+      "aliases": [
+        "Amine Mekri"
+      ],
+      "gender": "Homme",
+      "birthYear": 1992,
+      "debutYear": 2012,
+      "subscribers": 1.6,
+      "content": [
+        "Humour",
+        "Musique"
+      ],
+      "birthRegion": "Île-de-France",
+      "difficulty": "Difficile",
+      "birthCity": "Aubervilliers",
+      "realName": "Amine Mekri"
+    },
+    {
+      "id": "steven",
+      "name": "Steven",
+      "aliases": [
+        "Steven Lathoud"
+      ],
+      "gender": "Homme",
+      "birthYear": 1993,
+      "debutYear": 2010,
+      "subscribers": 1.1,
+      "content": [
+        "Tech"
+      ],
+      "birthRegion": "Auvergne-Rhône-Alpes",
+      "difficulty": "Difficile",
+      "birthCity": "Chambéry",
+      "realName": "Steven Lathoud"
+    },
+    {
+      "id": "kyan-khojandi",
+      "name": "Kyan Khojandi",
+      "gender": "Homme",
+      "birthYear": 1982,
+      "debutYear": 2006,
+      "subscribers": 0.6,
+      "content": [
+        "Humour"
+      ],
+      "birthRegion": "Grand Est",
+      "difficulty": "Moyen",
+      "birthCity": "Reims",
+      "realName": "C'est son vrai nom"
+    }
+  ],
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "content": 1.0,
+    "birthYear": 1.0,
+    "debutYear": 1.0,
+    "subscribers": 1.0,
+    "birthRegion": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.64,
+    "birthCity": 1.0,
+    "realName": 1.0
+  }
+}
