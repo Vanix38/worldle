@@ -1,0 +1,3332 @@
+{
+  "id": "politiques-francais",
+  "name": "Politiques français",
+  "category": "personnalites",
+  "hintInterval": 5,
+  "gridFields": [
+    "gender",
+    "bord",
+    "party",
+    "topRole",
+    "mandates",
+    "birthPlace",
+    "status"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "bord": {
+      "header": "Boussole",
+      "fonction": "Comparaison",
+      "arrowAxis": "horizontal",
+      "order": [
+        "Extrême gauche",
+        "Gauche",
+        "Centre gauche",
+        "Centre",
+        "Centre droit",
+        "Droite",
+        "Extrême droite"
+      ],
+      "description": "Position sur l'échiquier politique : Extrême gauche, Gauche, Centre gauche, Centre, Centre droit, Droite, Extrême droite. La flèche ← ou → indique si la personnalité cherchée est plus à gauche ou plus à droite. Parti d'abord (LFI, PCF, écologistes, PS = Gauche ; Renaissance, MoDem = Centre ; Horizons, UDF, UDI = Centre droit ; LR = Droite ; RN, Reconquête = Extrême droite), ajusté pour les sociaux-libéraux (Centre gauche) et les macronistes venus de la droite (Centre droit)."
+    },
+    "party": {
+      "header": "Parti",
+      "fonction": "Classique",
+      "description": "Parti actuel ; pour une personnalité morte ou retirée, le parti de sa carrière (sous le nom de l'époque : RPR, UMP, UDF…). « Sans étiquette » si aucun."
+    },
+    "topRole": {
+      "header": "Plus haute fonction",
+      "fonction": "Comparaison",
+      "order": [
+        "Président de la République",
+        "Premier ministre",
+        "Président d'assemblée",
+        "Ministre",
+        "Secrétaire d'État",
+        "Parlementaire",
+        "Élu local",
+        "Aucun mandat"
+      ],
+      "description": "Plus haute fonction occupée sous la Vᵉ République : Président de la République, Premier ministre, Président d'assemblée (Assemblée nationale ou Sénat), Ministre (ministres délégués compris), Secrétaire d'État, Parlementaire, Élu local, Aucun mandat. La flèche indique si la personnalité cherchée a occupé une fonction plus haute ou plus basse."
+    },
+    "mandates": {
+      "header": "Mandats",
+      "fonction": "Multivalue",
+      "description": "Mandats électifs exercés : Député, Sénateur, Député européen, Maire, Président de région, Président de département. « Aucun » sinon. Orange si au moins un mandat est commun."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (Wikidata) ; la flèche indique s'il est né avant ou après."
+    },
+    "birthPlace": {
+      "header": "Né(e) en",
+      "fonction": "Classique",
+      "description": "Région de naissance (régions actuelles, outre-mer compris), ou pays pour les personnes nées à l'étranger (Wikidata)."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort (décembre 2026)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à reconnaître la personnalité (notoriété)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Surnoms et sigles, utilisés pour la recherche."
+    },
+    "background": {
+      "header": "Parcours",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Formation ou métier d'origine",
+        "icon": "FaGraduationCap",
+        "order": 1
+      }
+    },
+    "highlight": {
+      "header": "Fait marquant",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Fait marquant",
+        "icon": "FaLandmark",
+        "order": 2
+      }
+    }
+  },
+  "characters": [
+    {
+      "id": "emmanuel-macron",
+      "name": "Emmanuel Macron",
+      "aliases": [
+        "Manu",
+        "Jupiter"
+      ],
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1977,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "ENA, inspecteur des finances puis banquier d'affaires",
+      "highlight": "Plus jeune président de la Vᵉ République, élu à 39 ans"
+    },
+    {
+      "id": "francois-hollande",
+      "name": "François Hollande",
+      "aliases": [
+        "Flamby",
+        "Monsieur Normal"
+      ],
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1954,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "ENA, magistrat à la Cour des comptes",
+      "highlight": "Arrivé en scooter rue du Cirque, en Une d'un magazine people"
+    },
+    {
+      "id": "nicolas-sarkozy",
+      "name": "Nicolas Sarkozy",
+      "aliases": [
+        "Sarko"
+      ],
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1955,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Avocat",
+      "highlight": "Premier ancien président de la Vᵉ à dormir en prison"
+    },
+    {
+      "id": "jacques-chirac",
+      "name": "Jacques Chirac",
+      "aliases": [
+        "Chichi",
+        "Le Grand Jacques"
+      ],
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1932,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "background": "ENA, haut fonctionnaire",
+      "highlight": "A refusé l'engagement de la France dans la guerre d'Irak en 2003"
+    },
+    {
+      "id": "francois-mitterrand",
+      "name": "François Mitterrand",
+      "aliases": [
+        "Tonton",
+        "Le Sphinx"
+      ],
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Président de département"
+      ],
+      "birthYear": 1916,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "background": "Avocat",
+      "highlight": "A aboli la peine de mort et fait deux septennats"
+    },
+    {
+      "id": "valery-giscard-d-estaing",
+      "name": "Valéry Giscard d'Estaing",
+      "aliases": [
+        "VGE",
+        "Giscard"
+      ],
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "UDF",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région",
+        "Député européen"
+      ],
+      "birthYear": 1926,
+      "birthPlace": "Allemagne",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "background": "Polytechnique et ENA",
+      "highlight": "A abaissé la majorité à 18 ans et a écrit un roman sur Lady Di"
+    },
+    {
+      "id": "georges-pompidou",
+      "name": "Georges Pompidou",
+      "aliases": [
+        "Pompidou"
+      ],
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UDR",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1911,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "background": "Normale sup, professeur puis banquier chez Rothschild",
+      "highlight": "Mort en cours de mandat ; un grand centre d'art parisien porte son nom"
+    },
+    {
+      "id": "charles-de-gaulle",
+      "name": "Charles de Gaulle",
+      "aliases": [
+        "Le Général",
+        "De Gaulle"
+      ],
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UNR",
+      "topRole": "Président de la République",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1890,
+      "birthPlace": "Hauts-de-France",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "background": "Saint-Cyr, officier de carrière",
+      "highlight": "Auteur de l'Appel du 18 juin 1940 et fondateur de la Vᵉ République"
+    },
+    {
+      "id": "sebastien-lecornu",
+      "name": "Sébastien Lecornu",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Renaissance",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Sénateur",
+        "Maire",
+        "Président de département"
+      ],
+      "birthYear": 1986,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Assistant parlementaire dès 19 ans, réserviste de la gendarmerie",
+      "highlight": "Ministre des Armées, puis nommé deux fois à Matignon en quelques jours à l'automne 2025"
+    },
+    {
+      "id": "francois-bayrou",
+      "name": "François Bayrou",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "MoDem",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1951,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Agrégé de lettres classiques",
+      "highlight": "Trois fois candidat à la présidentielle, a giflé un enfant qui lui faisait les poches en 2002"
+    },
+    {
+      "id": "michel-barnier",
+      "name": "Michel Barnier",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1951,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "École de commerce (ESCP)",
+      "highlight": "Négociateur en chef de l'Union européenne pour le Brexit"
+    },
+    {
+      "id": "gabriel-attal",
+      "name": "Gabriel Attal",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1989,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Sciences Po, conseiller ministériel",
+      "highlight": "Plus jeune Premier ministre de la Vᵉ République, à 34 ans"
+    },
+    {
+      "id": "elisabeth-borne",
+      "name": "Élisabeth Borne",
+      "gender": "Femme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1961,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Polytechnique et École des ponts, ex-PDG de la RATP",
+      "highlight": "A fait adopter la réforme des retraites avec le 49.3 en 2023"
+    },
+    {
+      "id": "jean-castex",
+      "name": "Jean Castex",
+      "aliases": [
+        "Monsieur Déconfinement"
+      ],
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Sans étiquette",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Maire"
+      ],
+      "birthYear": 1965,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "ENA, haut fonctionnaire",
+      "highlight": "A piloté le déconfinement, puis a pris la tête de la RATP et de la SNCF"
+    },
+    {
+      "id": "edouard-philippe",
+      "name": "Édouard Philippe",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Horizons",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1970,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "ENA, avocat",
+      "highlight": "Maire du Havre, a fondé son propre parti en 2021"
+    },
+    {
+      "id": "bernard-cazeneuve",
+      "name": "Bernard Cazeneuve",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1963,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Sciences Po Bordeaux, juriste",
+      "highlight": "Ministre de l'Intérieur pendant les attentats de 2015"
+    },
+    {
+      "id": "manuel-valls",
+      "name": "Manuel Valls",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1962,
+      "birthPlace": "Espagne",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Sciences Po (études d'histoire), conseiller de Michel Rocard",
+      "highlight": "Après Matignon, s'est présenté à la mairie de Barcelone"
+    },
+    {
+      "id": "jean-marc-ayrault",
+      "name": "Jean-Marc Ayrault",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1950,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Professeur d'allemand",
+      "highlight": "Maire de Nantes pendant plus de 20 ans"
+    },
+    {
+      "id": "francois-fillon",
+      "name": "François Fillon",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Président de région",
+        "Président de département"
+      ],
+      "birthYear": 1954,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Juriste, assistant parlementaire dès 22 ans",
+      "highlight": "Favori de la présidentielle 2017, rattrapé par l'affaire des emplois de son épouse"
+    },
+    {
+      "id": "dominique-de-villepin",
+      "name": "Dominique de Villepin",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "La France humaniste",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1953,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "ENA, diplomate",
+      "highlight": "Discours contre la guerre d'Irak à l'ONU en 2003"
+    },
+    {
+      "id": "jean-pierre-raffarin",
+      "name": "Jean-Pierre Raffarin",
+      "aliases": [
+        "Raffarinades"
+      ],
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "UMP",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Sénateur",
+        "Président de région",
+        "Député européen"
+      ],
+      "birthYear": 1948,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "École de commerce (ESCP), communicant",
+      "highlight": "Célèbre pour ses « raffarinades », dont « la route est droite mais la pente est forte »"
+    },
+    {
+      "id": "lionel-jospin",
+      "name": "Lionel Jospin",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1937,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "background": "ENA, diplomate puis professeur d'économie",
+      "highlight": "Éliminé dès le 1er tour de la présidentielle 2002 face à Le Pen"
+    },
+    {
+      "id": "alain-juppe",
+      "name": "Alain Juppé",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UMP",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1945,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Normale sup et ENA",
+      "highlight": "Maire de Bordeaux, puis membre du Conseil constitutionnel"
+    },
+    {
+      "id": "edouard-balladur",
+      "name": "Édouard Balladur",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1929,
+      "birthPlace": "Turquie",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "ENA, conseiller d'État",
+      "highlight": "Battu par Chirac, son « ami de trente ans », à la présidentielle 1995"
+    },
+    {
+      "id": "pierre-beregovoy",
+      "name": "Pierre Bérégovoy",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1925,
+      "birthPlace": "Normandie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Ouvrier ajusteur, cheminot puis cadre de Gaz de France",
+      "highlight": "S'est donné la mort le 1er mai 1993, peu après avoir quitté Matignon"
+    },
+    {
+      "id": "edith-cresson",
+      "name": "Édith Cresson",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1934,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "École de commerce (HEC jeunes filles), docteure en démographie",
+      "highlight": "Seule femme Premier ministre au XXᵉ siècle"
+    },
+    {
+      "id": "michel-rocard",
+      "name": "Michel Rocard",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1930,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "ENA, inspecteur des finances",
+      "highlight": "A créé le RMI et la CSG"
+    },
+    {
+      "id": "laurent-fabius",
+      "name": "Laurent Fabius",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1946,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Normale sup et ENA",
+      "highlight": "Plus jeune Premier ministre de son époque (37 ans), puis président du Conseil constitutionnel"
+    },
+    {
+      "id": "pierre-mauroy",
+      "name": "Pierre Mauroy",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1928,
+      "birthPlace": "Hauts-de-France",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Professeur d'enseignement technique",
+      "highlight": "Premier chef de gouvernement de Mitterrand, maire de Lille pendant 28 ans"
+    },
+    {
+      "id": "raymond-barre",
+      "name": "Raymond Barre",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "UDF",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1924,
+      "birthPlace": "La Réunion",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Agrégé d'économie, professeur",
+      "highlight": "Présenté par Giscard comme « le meilleur économiste de France »"
+    },
+    {
+      "id": "jacques-chaban-delmas",
+      "name": "Jacques Chaban-Delmas",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1915,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Sciences Po, plus jeune général de la Résistance",
+      "highlight": "Maire de Bordeaux pendant 48 ans, porteur de la « Nouvelle Société »"
+    },
+    {
+      "id": "pierre-messmer",
+      "name": "Pierre Messmer",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1916,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "background": "École coloniale, officier de la France libre",
+      "highlight": "Ministre des Armées sous de Gaulle pendant près de 9 ans"
+    },
+    {
+      "id": "maurice-couve-de-murville",
+      "name": "Maurice Couve de Murville",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UDR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur"
+      ],
+      "birthYear": 1907,
+      "birthPlace": "Grand Est",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "background": "Inspecteur des finances, diplomate",
+      "highlight": "Ministre des Affaires étrangères de de Gaulle pendant 10 ans"
+    },
+    {
+      "id": "michel-debre",
+      "name": "Michel Debré",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Premier ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1912,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Conseiller d'État, créateur de l'ENA",
+      "highlight": "Principal rédacteur de la Constitution de 1958, premier chef de gouvernement de la Vᵉ"
+    },
+    {
+      "id": "marine-le-pen",
+      "name": "Marine Le Pen",
+      "gender": "Femme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1968,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Avocate",
+      "highlight": "Deux fois finaliste de la présidentielle (2017 et 2022)"
+    },
+    {
+      "id": "jean-marie-le-pen",
+      "name": "Jean-Marie Le Pen",
+      "aliases": [
+        "Le Menhir"
+      ],
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "FN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1928,
+      "birthPlace": "Bretagne",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "background": "Juriste, ancien parachutiste",
+      "highlight": "Qualifié au second tour de la présidentielle 2002, cofondateur du Front national"
+    },
+    {
+      "id": "jordan-bardella",
+      "name": "Jordan Bardella",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1995,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Étudiant en géographie (sans diplôme)",
+      "highlight": "Plus jeune président d'un grand parti français, élu à la tête du sien à 27 ans"
+    },
+    {
+      "id": "marion-marechal",
+      "name": "Marion Maréchal",
+      "aliases": [
+        "Marion Maréchal-Le Pen"
+      ],
+      "gender": "Femme",
+      "bord": "Extrême droite",
+      "party": "Identité-Libertés",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1989,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Juriste, fondatrice d'une école de sciences politiques à Lyon",
+      "highlight": "Plus jeune députée de la Vᵉ République en 2012, à 22 ans"
+    },
+    {
+      "id": "eric-zemmour",
+      "name": "Éric Zemmour",
+      "aliases": [
+        "Z"
+      ],
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "Reconquête",
+      "topRole": "Aucun mandat",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Sciences Po, journaliste et éditorialiste",
+      "highlight": "A créé son parti en 2021 après des années de débats télévisés"
+    },
+    {
+      "id": "nicolas-dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "aliases": [
+        "NDA"
+      ],
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "Debout la France",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1961,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "ENA, haut fonctionnaire",
+      "highlight": "Maire de Yerres, s'est allié à Marine Le Pen entre les deux tours en 2017"
+    },
+    {
+      "id": "florian-philippot",
+      "name": "Florian Philippot",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "Les Patriotes",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1981,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "HEC et ENA",
+      "highlight": "Ancien numéro 2 du FN, figure des manifestations anti-pass sanitaire"
+    },
+    {
+      "id": "louis-aliot",
+      "name": "Louis Aliot",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1969,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Juriste, avocat",
+      "highlight": "Maire de Perpignan, plus grande ville gérée par son parti"
+    },
+    {
+      "id": "sebastien-chenu",
+      "name": "Sébastien Chenu",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Cadre de l'UMP passé au Front national",
+      "highlight": "Fondateur de GayLib avant de rejoindre le Front national"
+    },
+    {
+      "id": "jean-philippe-tanguy",
+      "name": "Jean-Philippe Tanguy",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1986,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ESSEC",
+      "highlight": "Ancien cadre de Debout la France, figure du RN sur l'économie"
+    },
+    {
+      "id": "steeve-briois",
+      "name": "Steeve Briois",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1972,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Employé de bureau",
+      "highlight": "Maire d'Hénin-Beaumont depuis 2014"
+    },
+    {
+      "id": "robert-menard",
+      "name": "Robert Ménard",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "Sans étiquette",
+      "topRole": "Élu local",
+      "mandates": [
+        "Maire"
+      ],
+      "birthYear": 1953,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Journaliste, cofondateur de Reporters sans frontières",
+      "highlight": "Maire de Béziers"
+    },
+    {
+      "id": "jean-luc-melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "aliases": [
+        "Méluche"
+      ],
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Député européen"
+      ],
+      "birthYear": 1951,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Professeur de lettres",
+      "highlight": "« La République, c'est moi ! » lors d'une perquisition en 2018"
+    },
+    {
+      "id": "mathilde-panot",
+      "name": "Mathilde Panot",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1989,
+      "birthPlace": "Centre-Val de Loire",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Animatrice de quartier, Sciences Po",
+      "highlight": "Présidente du groupe insoumis à l'Assemblée"
+    },
+    {
+      "id": "manuel-bompard",
+      "name": "Manuel Bompard",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1986,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Docteur en mathématiques, ingénieur",
+      "highlight": "Coordinateur national de son mouvement depuis 2022"
+    },
+    {
+      "id": "clementine-autain",
+      "name": "Clémentine Autain",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "L'Après",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Historienne, militante féministe",
+      "highlight": "A quitté le mouvement insoumis en 2024 avec d'autres « frondeurs »"
+    },
+    {
+      "id": "francois-ruffin",
+      "name": "François Ruffin",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Debout !",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1975,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Journaliste, fondateur du journal Fakir",
+      "highlight": "Réalisateur du documentaire « Merci patron ! »"
+    },
+    {
+      "id": "louis-boyard",
+      "name": "Louis Boyard",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 2000,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Étudiant, syndicaliste lycéen",
+      "highlight": "Clash télévisé avec Cyril Hanouna en 2022"
+    },
+    {
+      "id": "raquel-garrido",
+      "name": "Raquel Garrido",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "L'Après",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1974,
+      "birthPlace": "Chili",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Avocate",
+      "highlight": "Ancienne porte-parole insoumise exclue des instances en 2024"
+    },
+    {
+      "id": "adrien-quatennens",
+      "name": "Adrien Quatennens",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1990,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Conseiller clientèle chez EDF",
+      "highlight": "Ancien coordinateur de son mouvement, retiré après une condamnation en 2022"
+    },
+    {
+      "id": "alexis-corbiere",
+      "name": "Alexis Corbière",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "L'Après",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1968,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Professeur d'histoire-géographie",
+      "highlight": "Ancien porte-parole de Mélenchon, non réinvesti en 2024"
+    },
+    {
+      "id": "sophia-chikirou",
+      "name": "Sophia Chikirou",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1979,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Communicante, dirigeante d'une agence",
+      "highlight": "Députée de Paris, ancienne directrice de communication de Mélenchon"
+    },
+    {
+      "id": "rima-hassan",
+      "name": "Rima Hassan",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1992,
+      "birthPlace": "Syrie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Juriste en droit international, née dans un camp de réfugiés",
+      "highlight": "Militante de la cause palestinienne, a embarqué sur une flottille pour Gaza"
+    },
+    {
+      "id": "daniele-obono",
+      "name": "Danièle Obono",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1980,
+      "birthPlace": "Gabon",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Bibliothécaire",
+      "highlight": "Députée de Paris, représentée en esclave par un magazine en 2020"
+    },
+    {
+      "id": "olivier-faure",
+      "name": "Olivier Faure",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1968,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Assistant parlementaire, collaborateur de Hollande",
+      "highlight": "Premier secrétaire de son parti depuis 2018"
+    },
+    {
+      "id": "raphael-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Place publique",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1979,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Essayiste, documentariste",
+      "highlight": "Tête de liste socialiste arrivée 3ᵉ aux européennes de 2024"
+    },
+    {
+      "id": "anne-hidalgo",
+      "name": "Anne Hidalgo",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Élu local",
+      "mandates": [
+        "Maire"
+      ],
+      "birthYear": 1959,
+      "birthPlace": "Espagne",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Inspectrice du travail",
+      "highlight": "Maire de Paris, a fait ouvrir la Seine à la baignade après les JO"
+    },
+    {
+      "id": "segolene-royal",
+      "name": "Ségolène Royal",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Président de région"
+      ],
+      "birthYear": 1953,
+      "birthPlace": "Sénégal",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "ENA",
+      "highlight": "Première femme qualifiée au second tour d'une présidentielle (2007)"
+    },
+    {
+      "id": "martine-aubry",
+      "name": "Martine Aubry",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1950,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "ENA, administratrice civile",
+      "highlight": "A fait passer les 35 heures, maire de Lille pendant 25 ans"
+    },
+    {
+      "id": "benoit-hamon",
+      "name": "Benoît Hamon",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Génération.s",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1967,
+      "birthPlace": "Bretagne",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Licence d'histoire, militant du MJS",
+      "highlight": "Candidat socialiste à la présidentielle 2017, avec 6,4 %"
+    },
+    {
+      "id": "arnaud-montebourg",
+      "name": "Arnaud Montebourg",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Président de département"
+      ],
+      "birthYear": 1962,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Avocat",
+      "highlight": "A posé en marinière pour défendre le « made in France »"
+    },
+    {
+      "id": "christiane-taubira",
+      "name": "Christiane Taubira",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Walwari",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1952,
+      "birthPlace": "Guyane",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Économiste et agronome",
+      "highlight": "A porté la loi sur le mariage pour tous en 2013"
+    },
+    {
+      "id": "najat-vallaud-belkacem",
+      "name": "Najat Vallaud-Belkacem",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1977,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Sciences Po",
+      "highlight": "Première femme ministre de l'Éducation nationale"
+    },
+    {
+      "id": "jack-lang",
+      "name": "Jack Lang",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1939,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Professeur de droit, créateur du festival de Nancy",
+      "highlight": "A créé la Fête de la musique en 1982"
+    },
+    {
+      "id": "robert-badinter",
+      "name": "Robert Badinter",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Sénateur"
+      ],
+      "birthYear": 1928,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "background": "Avocat, professeur de droit",
+      "highlight": "A porté l'abolition de la peine de mort en 1981, entré au Panthéon"
+    },
+    {
+      "id": "dominique-strauss-kahn",
+      "name": "Dominique Strauss-Kahn",
+      "aliases": [
+        "DSK"
+      ],
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1949,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "HEC, professeur d'économie",
+      "highlight": "Directeur du FMI arrêté à New York en 2011"
+    },
+    {
+      "id": "jean-pierre-chevenement",
+      "name": "Jean-Pierre Chevènement",
+      "aliases": [
+        "Le Che"
+      ],
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Refondation républicaine",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1939,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "ENA",
+      "highlight": "« Un ministre, ça ferme sa gueule ou ça démissionne »"
+    },
+    {
+      "id": "bernard-kouchner",
+      "name": "Bernard Kouchner",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1939,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Médecin",
+      "highlight": "Cofondateur de Médecins sans frontières, photographié avec un sac de riz en Somalie"
+    },
+    {
+      "id": "hubert-vedrine",
+      "name": "Hubert Védrine",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1947,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA, conseiller de Mitterrand",
+      "highlight": "Ministre des Affaires étrangères de Jospin, a inventé le terme d'« hyperpuissance »"
+    },
+    {
+      "id": "michel-sapin",
+      "name": "Michel Sapin",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1952,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA, camarade de promotion de Hollande",
+      "highlight": "Ministre des Finances deux fois, à 20 ans d'écart"
+    },
+    {
+      "id": "stephane-le-foll",
+      "name": "Stéphane Le Foll",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1960,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Professeur d'économie dans l'enseignement agricole",
+      "highlight": "Porte-parole du gouvernement sous Hollande, maire du Mans"
+    },
+    {
+      "id": "carole-delga",
+      "name": "Carole Delga",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1971,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Fonctionnaire territoriale",
+      "highlight": "Présidente de la région Occitanie"
+    },
+    {
+      "id": "boris-vallaud",
+      "name": "Boris Vallaud",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1975,
+      "birthPlace": "Liban",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA",
+      "highlight": "Président du groupe socialiste à l'Assemblée, époux d'une ancienne ministre"
+    },
+    {
+      "id": "fabien-roussel",
+      "name": "Fabien Roussel",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PCF",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1969,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Journaliste, attaché de presse",
+      "highlight": "Secrétaire national de son parti, défenseur du « bon vin, bonne viande, bon fromage »"
+    },
+    {
+      "id": "georges-marchais",
+      "name": "Georges Marchais",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PCF",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1920,
+      "birthPlace": "Normandie",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "Ouvrier mécanicien",
+      "highlight": "Secrétaire général de son parti 1972-1994, célèbre pour son « Taisez-vous Elkabbach ! »"
+    },
+    {
+      "id": "robert-hue",
+      "name": "Robert Hue",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PCF",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1946,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Infirmier psychiatrique",
+      "highlight": "Secrétaire national de son parti (1994-2001)"
+    },
+    {
+      "id": "arlette-laguiller",
+      "name": "Arlette Laguiller",
+      "gender": "Femme",
+      "bord": "Extrême gauche",
+      "party": "Lutte ouvrière",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1940,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Employée au Crédit lyonnais",
+      "highlight": "Six fois candidate à la présidentielle, « Travailleuses, travailleurs ! »"
+    },
+    {
+      "id": "nathalie-arthaud",
+      "name": "Nathalie Arthaud",
+      "gender": "Femme",
+      "bord": "Extrême gauche",
+      "party": "Lutte ouvrière",
+      "topRole": "Aucun mandat",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1970,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Professeure d'économie-gestion",
+      "highlight": "Porte-parole de son parti, quatre fois candidate à la présidentielle"
+    },
+    {
+      "id": "olivier-besancenot",
+      "name": "Olivier Besancenot",
+      "gender": "Homme",
+      "bord": "Extrême gauche",
+      "party": "NPA",
+      "topRole": "Aucun mandat",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1974,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Facteur",
+      "highlight": "Le « facteur de Neuilly », candidat trotskiste en 2002 et 2007"
+    },
+    {
+      "id": "philippe-poutou",
+      "name": "Philippe Poutou",
+      "gender": "Homme",
+      "bord": "Extrême gauche",
+      "party": "NPA",
+      "topRole": "Élu local",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1967,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Ouvrier chez Ford",
+      "highlight": "Ouvrier candidat qui a refusé la photo de famille au débat de 2017"
+    },
+    {
+      "id": "marine-tondelier",
+      "name": "Marine Tondelier",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Élu local",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1986,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Sciences Po Lille",
+      "highlight": "Secrétaire nationale des écologistes, toujours vêtue d'une veste verte"
+    },
+    {
+      "id": "yannick-jadot",
+      "name": "Yannick Jadot",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Sénateur",
+        "Député européen"
+      ],
+      "birthYear": 1967,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Économiste, militant chez Greenpeace",
+      "highlight": "Candidat écologiste à la présidentielle 2022"
+    },
+    {
+      "id": "sandrine-rousseau",
+      "name": "Sandrine Rousseau",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1972,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Économiste, universitaire",
+      "highlight": "A lancé le débat sur le barbecue et la virilité en 2022"
+    },
+    {
+      "id": "eva-joly",
+      "name": "Eva Joly",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1943,
+      "birthPlace": "Norvège",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Juge d'instruction",
+      "highlight": "Juge de l'affaire Elf, candidate écologiste à la présidentielle 2012"
+    },
+    {
+      "id": "daniel-cohn-bendit",
+      "name": "Daniel Cohn-Bendit",
+      "aliases": [
+        "Dany le Rouge"
+      ],
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Les Écologistes",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1945,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Étudiant en sociologie à Nanterre",
+      "highlight": "Figure de Mai 68"
+    },
+    {
+      "id": "noel-mamere",
+      "name": "Noël Mamère",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1948,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Présentateur du journal télévisé",
+      "highlight": "A célébré le premier mariage homosexuel en France (Bègles, 2004)"
+    },
+    {
+      "id": "cecile-duflot",
+      "name": "Cécile Duflot",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1975,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Urbaniste",
+      "highlight": "Ministre du Logement, a porté la loi ALUR"
+    },
+    {
+      "id": "nicolas-hulot",
+      "name": "Nicolas Hulot",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1955,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Photographe, animateur télé d'Ushuaïa",
+      "highlight": "A démissionné du gouvernement en direct à la radio en 2018"
+    },
+    {
+      "id": "gregory-doucet",
+      "name": "Grégory Doucet",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Élu local",
+      "mandates": [
+        "Maire"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "École de commerce, humanitaire",
+      "highlight": "Maire de Lyon élu en 2020"
+    },
+    {
+      "id": "eric-piolle",
+      "name": "Éric Piolle",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Élu local",
+      "mandates": [
+        "Maire"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Ingénieur",
+      "highlight": "Maire de Grenoble, première grande ville écologiste"
+    },
+    {
+      "id": "benoit-payan",
+      "name": "Benoît Payan",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Élu local",
+      "mandates": [
+        "Maire"
+      ],
+      "birthYear": 1978,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Collaborateur politique au conseil municipal de Marseille",
+      "highlight": "Maire de Marseille depuis 2020"
+    },
+    {
+      "id": "jean-claude-gaudin",
+      "name": "Jean-Claude Gaudin",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1939,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "Professeur d'histoire-géographie",
+      "highlight": "Maire de Marseille pendant 25 ans"
+    },
+    {
+      "id": "christian-estrosi",
+      "name": "Christian Estrosi",
+      "aliases": [
+        "Le Motodidacte"
+      ],
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Horizons",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région",
+        "Président de département"
+      ],
+      "birthYear": 1955,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Champion de moto",
+      "highlight": "Ancien pilote de moto devenu figure de la droite niçoise"
+    },
+    {
+      "id": "gerard-collomb",
+      "name": "Gérard Collomb",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1947,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "Professeur de lettres classiques",
+      "highlight": "Maire de Lyon, puis ministre de l'Intérieur de Macron"
+    },
+    {
+      "id": "laurent-wauquiez",
+      "name": "Laurent Wauquiez",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1975,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Normale sup et ENA",
+      "highlight": "Président de la région Auvergne-Rhône-Alpes, en parka rouge"
+    },
+    {
+      "id": "valerie-pecresse",
+      "name": "Valérie Pécresse",
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Président de région"
+      ],
+      "birthYear": 1967,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "HEC et ENA",
+      "highlight": "Candidate de la droite à la présidentielle 2022 (4,8 %)"
+    },
+    {
+      "id": "xavier-bertrand",
+      "name": "Xavier Bertrand",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1965,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Agent d'assurances",
+      "highlight": "Président de la région Hauts-de-France"
+    },
+    {
+      "id": "bruno-retailleau",
+      "name": "Bruno Retailleau",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Président de région",
+        "Président de département"
+      ],
+      "birthYear": 1960,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "École de commerce, cofondateur d'une radio avec Philippe de Villiers",
+      "highlight": "Ministre de l'Intérieur en 2024-2025, élu président de son parti en 2025"
+    },
+    {
+      "id": "eric-ciotti",
+      "name": "Éric Ciotti",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UDR",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Président de département"
+      ],
+      "birthYear": 1965,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Sciences Po, collaborateur de Christian Estrosi",
+      "highlight": "S'est retranché au siège de son parti après s'être allié au RN en 2024"
+    },
+    {
+      "id": "gerard-larcher",
+      "name": "Gérard Larcher",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Président d'assemblée",
+      "mandates": [
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1949,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Vétérinaire",
+      "highlight": "Président du Sénat depuis 2014 (avec une pause)"
+    },
+    {
+      "id": "christian-jacob",
+      "name": "Christian Jacob",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1959,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Agriculteur, ancien président des Jeunes agriculteurs",
+      "highlight": "Président de son parti de 2019 à 2022"
+    },
+    {
+      "id": "jean-francois-cope",
+      "name": "Jean-François Copé",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1964,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "ENA",
+      "highlight": "A évoqué en 2012 le « pain au chocolat » arraché à un enfant"
+    },
+    {
+      "id": "rachida-dati",
+      "name": "Rachida Dati",
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1965,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Magistrate",
+      "highlight": "Garde des Sceaux de Sarkozy, ministre de la Culture en 2024"
+    },
+    {
+      "id": "nadine-morano",
+      "name": "Nadine Morano",
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1963,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Commerciale",
+      "highlight": "A parlé de la France comme d'un « pays de race blanche » en 2015"
+    },
+    {
+      "id": "roselyne-bachelot",
+      "name": "Roselyne Bachelot",
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "UMP",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1946,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Pharmacienne",
+      "highlight": "Ministre de la Santé lors de la grippe H1N1, puis chroniqueuse télé"
+    },
+    {
+      "id": "christine-lagarde",
+      "name": "Christine Lagarde",
+      "gender": "Femme",
+      "bord": "Centre droit",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1956,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Avocate d'affaires aux États-Unis",
+      "highlight": "Directrice du FMI puis présidente de la Banque centrale européenne"
+    },
+    {
+      "id": "brice-hortefeux",
+      "name": "Brice Hortefeux",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Sciences Po, ami de Sarkozy",
+      "highlight": "Ministre de l'Intérieur, condamné avec Sarkozy dans l'affaire libyenne"
+    },
+    {
+      "id": "claude-gueant",
+      "name": "Claude Guéant",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UMP",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1945,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA, préfet",
+      "highlight": "Secrétaire général de l'Élysée sous Sarkozy"
+    },
+    {
+      "id": "charles-pasqua",
+      "name": "Charles Pasqua",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Sénateur",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1927,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "Commercial chez Ricard",
+      "highlight": "« Il faut terroriser les terroristes »"
+    },
+    {
+      "id": "philippe-seguin",
+      "name": "Philippe Séguin",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "RPR",
+      "topRole": "Président d'assemblée",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1943,
+      "birthPlace": "Tunisie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "ENA",
+      "highlight": "A mené le « non » au traité de Maastricht face à Mitterrand en 1992"
+    },
+    {
+      "id": "simone-veil",
+      "name": "Simone Veil",
+      "gender": "Femme",
+      "bord": "Centre droit",
+      "party": "UDF",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1927,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "background": "Magistrate, rescapée d'Auschwitz",
+      "highlight": "A porté la loi dépénalisant l'avortement en 1975, première présidente élue du Parlement européen"
+    },
+    {
+      "id": "jean-louis-borloo",
+      "name": "Jean-Louis Borloo",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "UDI",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1951,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Avocat d'affaires",
+      "highlight": "Maire de Valenciennes, a lancé le Grenelle de l'environnement"
+    },
+    {
+      "id": "herve-morin",
+      "name": "Hervé Morin",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Les Centristes",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Président de région"
+      ],
+      "birthYear": 1961,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Administrateur de l'Assemblée",
+      "highlight": "Ministre de la Défense de Sarkozy, président de la région Normandie"
+    },
+    {
+      "id": "jean-lassalle",
+      "name": "Jean Lassalle",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "Résistons !",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1955,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Technicien agricole, berger",
+      "highlight": "A chanté à l'Assemblée et fait une grève de la faim, candidat à la présidentielle"
+    },
+    {
+      "id": "philippe-de-villiers",
+      "name": "Philippe de Villiers",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "MPF",
+      "topRole": "Secrétaire d'État",
+      "mandates": [
+        "Député",
+        "Président de département",
+        "Député européen"
+      ],
+      "birthYear": 1949,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "ENA",
+      "highlight": "Créateur du Puy du Fou"
+    },
+    {
+      "id": "bruno-le-maire",
+      "name": "Bruno Le Maire",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1969,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Normale sup et ENA",
+      "highlight": "Ministre de l'Économie le plus longtemps en poste (7 ans), auteur d'un roman érotique remarqué"
+    },
+    {
+      "id": "gerald-darmanin",
+      "name": "Gérald Darmanin",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1982,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "background": "Sciences Po Lille",
+      "highlight": "Maire de Tourcoing, ministre de l'Intérieur puis de la Justice"
+    },
+    {
+      "id": "jean-michel-blanquer",
+      "name": "Jean-Michel Blanquer",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1964,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Juriste, recteur d'académie",
+      "highlight": "Ministre de l'Éducation qui annonçait le protocole sanitaire depuis Ibiza"
+    },
+    {
+      "id": "marlene-schiappa",
+      "name": "Marlène Schiappa",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1982,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Blogueuse et écrivaine",
+      "highlight": "A posé en couverture de Playboy alors qu'elle était ministre"
+    },
+    {
+      "id": "olivier-veran",
+      "name": "Olivier Véran",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1980,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Médecin neurologue",
+      "highlight": "Ministre de la Santé pendant le Covid"
+    },
+    {
+      "id": "agnes-buzyn",
+      "name": "Agnès Buzyn",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1962,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Médecin hématologue",
+      "highlight": "A quitté la Santé au début du Covid pour se présenter à la mairie de Paris"
+    },
+    {
+      "id": "christophe-castaner",
+      "name": "Christophe Castaner",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1966,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Juriste",
+      "highlight": "Ministre de l'Intérieur pendant les Gilets jaunes, vu en boîte de nuit en 2019"
+    },
+    {
+      "id": "aurore-berge",
+      "name": "Aurore Bergé",
+      "gender": "Femme",
+      "bord": "Centre droit",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1986,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Sciences Po",
+      "highlight": "Présidente du groupe macroniste à l'Assemblée, puis ministre de l'Égalité"
+    },
+    {
+      "id": "prisca-thevenot",
+      "name": "Prisca Thevenot",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1985,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "École de commerce, entrepreneuse",
+      "highlight": "Porte-parole du gouvernement Attal"
+    },
+    {
+      "id": "yael-braun-pivet",
+      "name": "Yaël Braun-Pivet",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Président d'assemblée",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1970,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Avocate pénaliste",
+      "highlight": "Première femme présidente de l'Assemblée nationale"
+    },
+    {
+      "id": "richard-ferrand",
+      "name": "Richard Ferrand",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Président d'assemblée",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1962,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Journaliste, directeur des Mutuelles de Bretagne",
+      "highlight": "Président de l'Assemblée, puis du Conseil constitutionnel"
+    },
+    {
+      "id": "stanislas-guerini",
+      "name": "Stanislas Guerini",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1982,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "HEC, entrepreneur",
+      "highlight": "Délégué général du parti présidentiel de 2018 à 2022"
+    },
+    {
+      "id": "olivia-gregoire",
+      "name": "Olivia Grégoire",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Sciences Po, communicante",
+      "highlight": "Ministre des PME et du Commerce"
+    },
+    {
+      "id": "clement-beaune",
+      "name": "Clément Beaune",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1981,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA",
+      "highlight": "Ministre des Transports, a fait son coming out dans la presse"
+    },
+    {
+      "id": "amelie-oudea-castera",
+      "name": "Amélie Oudéa-Castéra",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Joueuse de tennis puis ENA",
+      "highlight": "Ministre des Sports des JO de Paris, polémique sur la scolarité de ses enfants"
+    },
+    {
+      "id": "pap-ndiaye",
+      "name": "Pap Ndiaye",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1965,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Historien, directeur du Musée de l'histoire de l'immigration",
+      "highlight": "Ministre de l'Éducation nationale en 2022-2023"
+    },
+    {
+      "id": "eric-dupond-moretti",
+      "name": "Éric Dupond-Moretti",
+      "aliases": [
+        "Acquittator"
+      ],
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1961,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Avocat pénaliste",
+      "highlight": "Premier ministre de la Justice jugé en exercice devant la Cour de justice de la République"
+    },
+    {
+      "id": "marisol-touraine",
+      "name": "Marisol Touraine",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1959,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Normale sup et ENA",
+      "highlight": "Ministre de la Santé pendant tout le quinquennat Hollande"
+    },
+    {
+      "id": "fleur-pellerin",
+      "name": "Fleur Pellerin",
+      "gender": "Femme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Corée du Sud",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "ESSEC et ENA, née en Corée du Sud",
+      "highlight": "Ministre de la Culture qui avouait ne pas avoir lu de livre de Modiano"
+    },
+    {
+      "id": "jerome-cahuzac",
+      "name": "Jérôme Cahuzac",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1952,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Chirurgien spécialiste des implants capillaires",
+      "highlight": "Ministre du Budget qui avait un compte caché en Suisse"
+    },
+    {
+      "id": "patrick-balkany",
+      "name": "Patrick Balkany",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1948,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "background": "Commerçant dans l'entreprise familiale",
+      "highlight": "Maire de Levallois-Perret condamné pour fraude fiscale"
+    },
+    {
+      "id": "bernard-tapie",
+      "name": "Bernard Tapie",
+      "aliases": [
+        "Nanard"
+      ],
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PRG",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1943,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "background": "Chanteur puis homme d'affaires",
+      "highlight": "Président de l'OM vainqueur de la Ligue des champions 1993"
+    },
+    {
+      "id": "jacques-delors",
+      "name": "Jacques Delors",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1925,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "Banque de France, syndicaliste",
+      "highlight": "Président de la Commission européenne pendant 10 ans, père de la monnaie unique"
+    },
+    {
+      "id": "roland-dumas",
+      "name": "Roland Dumas",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1922,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Avocat",
+      "highlight": "Ministre des Affaires étrangères, puis président du Conseil constitutionnel, impliqué dans l'affaire Elf"
+    },
+    {
+      "id": "jean-yves-le-drian",
+      "name": "Jean-Yves Le Drian",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Président de région"
+      ],
+      "birthYear": 1947,
+      "birthPlace": "Bretagne",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Professeur d'histoire",
+      "highlight": "Ministre de la Défense de Hollande puis des Affaires étrangères de Macron"
+    },
+    {
+      "id": "florence-parly",
+      "name": "Florence Parly",
+      "gender": "Femme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1963,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA",
+      "highlight": "Ministre des Armées pendant tout le 1er quinquennat Macron"
+    },
+    {
+      "id": "catherine-vautrin",
+      "name": "Catherine Vautrin",
+      "gender": "Femme",
+      "bord": "Centre droit",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1960,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Juriste, assureuse",
+      "highlight": "Ministre du Travail et de la Santé, presque nommée Première ministre en 2022"
+    },
+    {
+      "id": "jean-noel-barrot",
+      "name": "Jean-Noël Barrot",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "MoDem",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1983,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Économiste, professeur au MIT",
+      "highlight": "Ministre des Affaires étrangères depuis 2024"
+    },
+    {
+      "id": "marc-fesneau",
+      "name": "Marc Fesneau",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "MoDem",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1971,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Sciences Po",
+      "highlight": "Ministre de l'Agriculture pendant la crise agricole de 2024"
+    },
+    {
+      "id": "ian-brossat",
+      "name": "Ian Brossat",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PCF",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Sénateur"
+      ],
+      "birthYear": 1980,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Normale sup, professeur de lettres",
+      "highlight": "Adjoint au logement de la maire de Paris"
+    },
+    {
+      "id": "jean-lecanuet",
+      "name": "Jean Lecanuet",
+      "gender": "Homme",
+      "bord": "Centre droit",
+      "party": "UDF",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1920,
+      "birthPlace": "Normandie",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "background": "Professeur de philosophie",
+      "highlight": "A mis de Gaulle en ballottage en 1965 grâce à son sourire « Kennedy »"
+    },
+    {
+      "id": "alain-krivine",
+      "name": "Alain Krivine",
+      "gender": "Homme",
+      "bord": "Extrême gauche",
+      "party": "NPA",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1941,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "background": "Étudiant, militant trotskiste",
+      "highlight": "Premier candidat trotskiste à une présidentielle (1969)"
+    },
+    {
+      "id": "gaston-defferre",
+      "name": "Gaston Defferre",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1910,
+      "birthPlace": "Occitanie",
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "background": "Avocat",
+      "highlight": "Maire de Marseille 33 ans, père de la décentralisation"
+    },
+    {
+      "id": "andre-malraux",
+      "name": "André Malraux",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UNR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1901,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Facile",
+      "background": "Écrivain, prix Goncourt",
+      "highlight": "Premier ministre des Affaires culturelles, discours de Jean Moulin au Panthéon"
+    },
+    {
+      "id": "christine-boutin",
+      "name": "Christine Boutin",
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "Parti chrétien-démocrate",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1944,
+      "birthPlace": "Centre-Val de Loire",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Journaliste",
+      "highlight": "A brandi une Bible à l'Assemblée contre le Pacs"
+    },
+    {
+      "id": "rama-yade",
+      "name": "Rama Yade",
+      "gender": "Femme",
+      "bord": "Centre droit",
+      "party": "UDI",
+      "topRole": "Secrétaire d'État",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1976,
+      "birthPlace": "Sénégal",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Sciences Po, administratrice du Sénat",
+      "highlight": "Plus jeune membre du gouvernement Fillon, secrétaire d'État aux Droits de l'homme"
+    },
+    {
+      "id": "fadela-amara",
+      "name": "Fadela Amara",
+      "gender": "Femme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Secrétaire d'État",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1964,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Militante associative",
+      "highlight": "Présidente de Ni putes ni soumises, puis secrétaire d'État à la Politique de la ville"
+    },
+    {
+      "id": "frederic-mitterrand",
+      "name": "Frédéric Mitterrand",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "Sans étiquette",
+      "topRole": "Ministre",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1947,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "background": "Animateur télé, cinéaste",
+      "highlight": "Neveu d'un président, ministre de la Culture sous Sarkozy"
+    },
+    {
+      "id": "jean-vincent-place",
+      "name": "Jean-Vincent Placé",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Sans étiquette",
+      "topRole": "Secrétaire d'État",
+      "mandates": [
+        "Sénateur"
+      ],
+      "birthYear": 1968,
+      "birthPlace": "Corée du Sud",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "École de commerce, militant écologiste",
+      "highlight": "Secrétaire d'État à la Réforme de l'État, condamné pour violences en 2018"
+    },
+    {
+      "id": "thierry-mariani",
+      "name": "Thierry Mariani",
+      "gender": "Homme",
+      "bord": "Extrême droite",
+      "party": "RN",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1958,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "École de commerce",
+      "highlight": "Ancien ministre des Transports de Sarkozy passé au RN"
+    },
+    {
+      "id": "francois-asselineau",
+      "name": "François Asselineau",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "UPR",
+      "topRole": "Aucun mandat",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1957,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "HEC et ENA, inspecteur des finances",
+      "highlight": "Candidat en 2017 qui réclamait la sortie de l'UE en citant les articles des traités"
+    },
+    {
+      "id": "jacques-cheminade",
+      "name": "Jacques Cheminade",
+      "gender": "Homme",
+      "bord": "Centre",
+      "party": "Solidarité et progrès",
+      "topRole": "Aucun mandat",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1941,
+      "birthPlace": "Argentine",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "HEC et ENA",
+      "highlight": "Trois fois candidat à la présidentielle, a proposé de coloniser Mars"
+    },
+    {
+      "id": "francois-baroin",
+      "name": "François Baroin",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire"
+      ],
+      "birthYear": 1965,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Journaliste à Europe 1, avocat",
+      "highlight": "Maire de Troyes, ministre de l'Économie de Sarkozy, ancien président des maires de France"
+    },
+    {
+      "id": "nathalie-kosciusko-morizet",
+      "name": "Nathalie Kosciusko-Morizet",
+      "aliases": [
+        "NKM"
+      ],
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Polytechnique, ingénieure",
+      "highlight": "Candidate à la mairie de Paris en 2014, photographiée en pause cigarette avec des SDF"
+    },
+    {
+      "id": "alain-madelin",
+      "name": "Alain Madelin",
+      "gender": "Homme",
+      "bord": "Droite",
+      "party": "Démocratie libérale",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1946,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Avocat",
+      "highlight": "Chantre du libéralisme, candidat à la présidentielle 2002"
+    },
+    {
+      "id": "benjamin-griveaux",
+      "name": "Benjamin Griveaux",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Secrétaire d'État",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1977,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "HEC et Sciences Po",
+      "highlight": "A renoncé à la mairie de Paris en 2020 après la diffusion d'une vidéo intime"
+    },
+    {
+      "id": "sibeth-ndiaye",
+      "name": "Sibeth Ndiaye",
+      "gender": "Femme",
+      "bord": "Centre gauche",
+      "party": "Renaissance",
+      "topRole": "Secrétaire d'État",
+      "mandates": [
+        "Aucun"
+      ],
+      "birthYear": 1979,
+      "birthPlace": "Sénégal",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Économiste, communicante",
+      "highlight": "Porte-parole du gouvernement au début du Covid"
+    },
+    {
+      "id": "manon-aubry",
+      "name": "Manon Aubry",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1989,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Sciences Po, porte-parole d'Oxfam",
+      "highlight": "Coprésidente du groupe de la gauche au Parlement européen"
+    },
+    {
+      "id": "sebastien-delogu",
+      "name": "Sébastien Delogu",
+      "gender": "Homme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1987,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Chauffeur de taxi",
+      "highlight": "A brandi un drapeau palestinien dans l'hémicycle en 2024"
+    },
+    {
+      "id": "rachel-keke",
+      "name": "Rachel Keke",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "LFI",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1974,
+      "birthPlace": "Côte d'Ivoire",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Femme de chambre, gouvernante d'hôtel",
+      "highlight": "Meneuse de la grève de l'hôtel Ibis Batignolles, élue députée en 2022"
+    },
+    {
+      "id": "agnes-pannier-runacher",
+      "name": "Agnès Pannier-Runacher",
+      "gender": "Femme",
+      "bord": "Centre",
+      "party": "Renaissance",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1974,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "HEC et ENA",
+      "highlight": "Ministre de l'Énergie puis de la Transition écologique"
+    },
+    {
+      "id": "elisabeth-guigou",
+      "name": "Élisabeth Guigou",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1946,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA",
+      "highlight": "Garde des Sceaux qui a fait voter le Pacs et la parité"
+    },
+    {
+      "id": "michele-alliot-marie",
+      "name": "Michèle Alliot-Marie",
+      "aliases": [
+        "MAM"
+      ],
+      "gender": "Femme",
+      "bord": "Droite",
+      "party": "LR",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1946,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Docteure en droit et en sciences politiques",
+      "highlight": "A occupé la Défense, l'Intérieur, la Justice et les Affaires étrangères"
+    },
+    {
+      "id": "dominique-voynet",
+      "name": "Dominique Voynet",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Les Écologistes",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Sénateur",
+        "Maire",
+        "Député européen"
+      ],
+      "birthYear": 1958,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Médecin anesthésiste",
+      "highlight": "Ministre de l'Environnement de Jospin, deux fois candidate à la présidentielle"
+    },
+    {
+      "id": "pierre-moscovici",
+      "name": "Pierre Moscovici",
+      "gender": "Homme",
+      "bord": "Centre gauche",
+      "party": "PS",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député",
+        "Député européen"
+      ],
+      "birthYear": 1957,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "ENA",
+      "highlight": "Ministre de l'Économie, commissaire européen puis premier président de la Cour des comptes"
+    },
+    {
+      "id": "sarah-knafo",
+      "name": "Sarah Knafo",
+      "gender": "Femme",
+      "bord": "Extrême droite",
+      "party": "Reconquête",
+      "topRole": "Parlementaire",
+      "mandates": [
+        "Député européen"
+      ],
+      "birthYear": 1993,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "background": "Sciences Po et ENA, magistrate à la Cour des comptes",
+      "highlight": "Stratège de la campagne d'Éric Zemmour, élue au Parlement européen en 2024"
+    },
+    {
+      "id": "delphine-batho",
+      "name": "Delphine Batho",
+      "gender": "Femme",
+      "bord": "Gauche",
+      "party": "Génération écologie",
+      "topRole": "Ministre",
+      "mandates": [
+        "Député"
+      ],
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "background": "Militante lycéenne (présidente de la FIDL)",
+      "highlight": "Ministre de l'Écologie limogée en 2013 après avoir critiqué son budget"
+    }
+  ]
+}

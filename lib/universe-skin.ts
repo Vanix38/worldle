@@ -3,9 +3,10 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "spf";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd" | "hg" | "tvf" | "stf" | "ytb" | "hfr" | "afr" | "chf" | "pol" | "spf";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
+  "youtubeurs-francais": "ytb",
   "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
@@ -45,6 +46,7 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "the-boys": "tb",
   "stranger-things": "st",
   "harry-potter": "hpt",
+  "hunger-games": "hg",
   bleach: "bl",
   "jujutsu-kaisen": "jjk",
   "demons-souls": "dso",
@@ -71,11 +73,18 @@ const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "star-wars": "sw",
   "tokyo-revengers": "trv",
   "world-of-warcraft": "wow",
+  "acteurs-americains": "hwd",
+  "streamers-francais": "stf",
+  "politiques-francais": "pol",
   "sportifs-francais": "spf",
   "blue-exorcist": "bex",
   "re-zero": "rz",
   "the-promised-neverland": "tpn",
   "bungo-stray-dogs": "bsd",
+  "personnalites-tele": "tvf",
+  "humoristes-francais": "hfr",
+  "acteurs-francais": "afr",
+  "chanteurs-francais": "chf",
 };
 
 export function getUniverseSkin(universeId: string | null | undefined): UniverseSkin {
@@ -118,6 +127,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   tb: { searchPlaceholder: "Super ou simple humain ?", enterLabel: "Entrée", deco: "★" },
   st: { searchPlaceholder: "Qui se cache à Hawkins ?", enterLabel: "À vous", deco: "✦" },
   hpt: { searchPlaceholder: "Quel sorcier cherches-tu ?", enterLabel: "Accio !", deco: "ϟ" },
+  hg: { searchPlaceholder: "Quel nom sort de l'urne ?", enterLabel: "Volontaire !", deco: "🏹" },
   bl: { searchPlaceholder: "Shinigami, Hollow ou Quincy ?", enterLabel: "Bankai !", deco: "死神" },
   jjk: { searchPlaceholder: "Exorciste ou fléau ?", enterLabel: "Exorciser", deco: "呪" },
   ed: { searchPlaceholder: "Quel edgerunner cherches-tu ?", enterLabel: "Go !", deco: "☾" },
@@ -134,6 +144,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   sl: { searchPlaceholder: "Chasseur, monstre ou ombre ?", enterLabel: "Arise !", deco: "!" },
   gi: { searchPlaceholder: "Qui croises-tu en Teyvat ?", enterLabel: "Confirmer", deco: "✦" },
   dn: { searchPlaceholder: "Quel nom vas-tu écrire ?", enterLabel: "Écrire", deco: "🍎" },
+  tvf: { searchPlaceholder: "Qui passe à l'antenne ?", enterLabel: "Top !", deco: "ON AIR" },
   sxf: { searchPlaceholder: "Qui se cache derrière cette couverture ?", enterLabel: "Waku waku !", deco: "🥜" },
   hd: { searchPlaceholder: "Quelle âme croises-tu aux Enfers ?", enterLabel: "S'évader", deco: "☠" },
   twd: { searchPlaceholder: "Survivant ou rôdeur ?", enterLabel: "Entrée", deco: "✕" },
@@ -155,11 +166,18 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   mi: { searchPlaceholder: "Quel personnage cherches-tu ?", enterLabel: "Entrée" },
   trv: { searchPlaceholder: "Quel voyou de Shibuya cherches-tu ?", enterLabel: "Bagarre !", deco: "🏍" },
   wow: { searchPlaceholder: "Quel héros d'Azeroth cherches-tu ?", enterLabel: "Pour Azeroth !", deco: "⚔" },
+  hwd: { searchPlaceholder: "Quelle star d'Hollywood cherches-tu ?", enterLabel: "Action !", deco: "★" },
+  stf: { searchPlaceholder: "Quel streamer est en live ?", enterLabel: "Envoyer", deco: "LIVE" },
+  hfr: { searchPlaceholder: "Qui monte sur scène ce soir ?", enterLabel: "Applaudir", deco: "🎤" },
+  chf: { searchPlaceholder: "Quel artiste est sur scène ?", enterLabel: "En scène !", deco: "♪" },
+  pol: { searchPlaceholder: "Pour qui votes-tu ?", enterLabel: "A voté !", deco: "🗳" },
   drs: { searchPlaceholder: "Qui vas-tu dépétrifier ?", enterLabel: "Dépétrifier", deco: "⚗" },
   onk: { searchPlaceholder: "Qui est ton oshi ?", enterLabel: "Mon oshi !", deco: "★" },
   bex: { searchPlaceholder: "Exorciste ou démon ?", enterLabel: "Exorciser", deco: "✝" },
   rz: { searchPlaceholder: "Qui croises-tu avant ton prochain retour ?", enterLabel: "Recommencer de zéro", deco: "↺" },
   vs: { searchPlaceholder: "Qui croises-tu sur la route du Vinland ?", enterLabel: "Skål !", deco: "ᚠ" },
+  ytb: { searchPlaceholder: "Rechercher un youtubeur", enterLabel: "S'abonner", deco: "▶" },
+  afr: { searchPlaceholder: "Quel acteur ou quelle actrice ?", enterLabel: "Action !", deco: "🎬" },
   spf: { searchPlaceholder: "Quel champion tricolore cherches-tu ?", enterLabel: "Allez les Bleus !", deco: "🏅" },
 };
 

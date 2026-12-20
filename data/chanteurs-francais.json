@@ -1,0 +1,4196 @@
+{
+  "id": "chanteurs-francais",
+  "name": "Chanteurs français",
+  "category": "personnalites",
+  "gridFields": [
+    "gender",
+    "styles",
+    "nationality",
+    "birthPlace",
+    "birthYear",
+    "debutYear"
+  ],
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "styles": {
+      "header": "Styles",
+      "fonction": "Multivalue",
+      "description": "Styles musicaux principaux (Chanson française, Variété, Pop, Rock, Rap, R&B, Électro, Jazz, Yéyé…). Orange si au moins un style est commun."
+    },
+    "nationality": {
+      "header": "Nationalité",
+      "fonction": "Multivalue",
+      "description": "Nationalité(s) d'après Wikidata (double nationalité comprise). Orange si au moins une est commune."
+    },
+    "birthPlace": {
+      "header": "Naissance",
+      "fonction": "Classique",
+      "description": "Lieu de naissance : la région pour la France (Île-de-France, Occitanie, Guadeloupe…), sinon le pays."
+    },
+    "birthYear": {
+      "header": "Né(e) en",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance ; la flèche indique si l'artiste est né(e) avant ou après."
+    },
+    "debutYear": {
+      "header": "Débuts",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année des débuts de carrière musicale (Wikidata). La flèche indique si la carrière a commencé avant ou après."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort (décembre 2026)."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Notoriété de l'artiste. Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom, anciens noms de scène et groupes, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Une chanson",
+        "icon": "FaMusic"
+      },
+      "description": "Une autre chanson connue de l'artiste (pas son plus grand tube)."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Son tube",
+        "icon": "FaCompactDisc"
+      },
+      "description": "Le tube le plus connu de l'artiste."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "styles": 1.0,
+    "nationality": 1.0,
+    "birthPlace": 1.0,
+    "birthYear": 1.0,
+    "debutYear": 1.0,
+    "status": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.687,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "johnny-hallyday",
+      "name": "Johnny Hallyday",
+      "aliases": [
+        "Jean-Philippe Smet"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1943,
+      "debutYear": 1957,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Que je t'aime",
+      "hint2": "Allumer le feu"
+    },
+    {
+      "id": "edith-piaf",
+      "name": "Édith Piaf",
+      "aliases": [
+        "Édith Giovanna Gassion"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1915,
+      "debutYear": 1935,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "La Vie en rose",
+      "hint2": "Non, je ne regrette rien"
+    },
+    {
+      "id": "celine-dion",
+      "name": "Céline Dion",
+      "aliases": [
+        "Céline Marie Claudette Dion"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1968,
+      "debutYear": 1980,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "My Heart Will Go On",
+      "hint2": "Pour que tu m'aimes encore"
+    },
+    {
+      "id": "stromae",
+      "name": "Stromae",
+      "gender": "Homme",
+      "styles": [
+        "Électro",
+        "Pop",
+        "Rap"
+      ],
+      "nationality": [
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1985,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Papaoutai",
+      "hint2": "Alors on danse"
+    },
+    {
+      "id": "aya-nakamura",
+      "name": "Aya Nakamura",
+      "aliases": [
+        "Aya Danioko"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "France",
+        "Mali"
+      ],
+      "birthPlace": "Mali",
+      "birthYear": 1995,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Copines",
+      "hint2": "Djadja"
+    },
+    {
+      "id": "jul",
+      "name": "Jul",
+      "aliases": [
+        "Julien François Alain Mari"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1990,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Bande organisée",
+      "hint2": "Tchikita"
+    },
+    {
+      "id": "mylene-farmer",
+      "name": "Mylène Farmer",
+      "aliases": [
+        "Mylène Jeanne Gautier"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "France",
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1961,
+      "debutYear": 1984,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Libertine",
+      "hint2": "Désenchantée"
+    },
+    {
+      "id": "angele",
+      "name": "Angèle",
+      "aliases": [
+        "Angèle Joséphine Aimée Van Laeken"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1995,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Tout oublier",
+      "hint2": "Balance ton quoi"
+    },
+    {
+      "id": "jean-jacques-goldman",
+      "name": "Jean-Jacques Goldman",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1951,
+      "debutYear": 1975,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Quand la musique est bonne",
+      "hint2": "Je te donne"
+    },
+    {
+      "id": "serge-gainsbourg",
+      "name": "Serge Gainsbourg",
+      "aliases": [
+        "Lucien Ginsburg"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1928,
+      "debutYear": 1957,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Je t'aime… moi non plus",
+      "hint2": "La Javanaise"
+    },
+    {
+      "id": "charles-aznavour",
+      "name": "Charles Aznavour",
+      "aliases": [
+        "Charles Aznavourian"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France",
+        "Arménie"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1924,
+      "debutYear": 1933,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Emmenez-moi",
+      "hint2": "La Bohème"
+    },
+    {
+      "id": "michel-sardou",
+      "name": "Michel Sardou",
+      "aliases": [
+        "Michel Charles Sardou"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1947,
+      "debutYear": 1965,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "En chantant",
+      "hint2": "Les Lacs du Connemara"
+    },
+    {
+      "id": "indila",
+      "name": "Indila",
+      "aliases": [
+        "Adila Sedraïa"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1984,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Tourner dans le vide",
+      "hint2": "Dernière danse"
+    },
+    {
+      "id": "vianney",
+      "name": "Vianney",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1991,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Pas là",
+      "hint2": "Je m'en vais"
+    },
+    {
+      "id": "soprano",
+      "name": "Soprano",
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1979,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Fresh Prince",
+      "hint2": "En feu"
+    },
+    {
+      "id": "orelsan",
+      "name": "Orelsan",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Normandie",
+      "birthYear": 1982,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "La pluie",
+      "hint2": "Basique"
+    },
+    {
+      "id": "kendji-girac",
+      "name": "Kendji Girac",
+      "aliases": [
+        "Kendji Jason Maillé"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1996,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Andalouse",
+      "hint2": "Color Gitano"
+    },
+    {
+      "id": "claude-francois",
+      "name": "Claude François",
+      "aliases": [
+        "Claude Antoine Marie François"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Disco",
+        "Yéyé"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Égypte",
+      "birthYear": 1939,
+      "debutYear": 1962,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Comme d'habitude",
+      "hint2": "Alexandrie Alexandra"
+    },
+    {
+      "id": "jacques-brel",
+      "name": "Jacques Brel",
+      "aliases": [
+        "Jacques Romain Georges Brel"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1929,
+      "debutYear": 1953,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Amsterdam",
+      "hint2": "Ne me quitte pas"
+    },
+    {
+      "id": "patrick-bruel",
+      "name": "Patrick Bruel",
+      "aliases": [
+        "Patrick Maurice Benguigui"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Algérie",
+      "birthYear": 1959,
+      "debutYear": 1979,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Place des grands hommes",
+      "hint2": "Casser la voix"
+    },
+    {
+      "id": "zaz",
+      "name": "Zaz",
+      "aliases": [
+        "Isabelle Geffroy."
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Chanson française",
+        "Jazz"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Centre-Val de Loire",
+      "birthYear": 1980,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Paris sera toujours Paris",
+      "hint2": "Je veux"
+    },
+    {
+      "id": "m-pokora",
+      "name": "M. Pokora",
+      "aliases": [
+        "Matt Pokora"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Grand Est",
+      "birthYear": 1985,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Elle me contrôle",
+      "hint2": "Juste une photo de toi"
+    },
+    {
+      "id": "gims",
+      "name": "Gims",
+      "aliases": [
+        "Gandhi Alimasi Djuna",
+        "Maître Gims"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Pop"
+      ],
+      "nationality": [
+        "République démocratique du Congo"
+      ],
+      "birthPlace": "République démocratique du Congo",
+      "birthYear": 1986,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Est-ce que tu m'aimes ?",
+      "hint2": "Bella"
+    },
+    {
+      "id": "booba",
+      "name": "Booba",
+      "aliases": [
+        "Élie Thitia Yaffa"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1976,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Boulbi",
+      "hint2": "Validée"
+    },
+    {
+      "id": "nekfeu",
+      "name": "Nekfeu",
+      "aliases": [
+        "Ken Samaras"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1990,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Reuf",
+      "hint2": "On verra"
+    },
+    {
+      "id": "ninho",
+      "name": "Ninho",
+      "aliases": [
+        "William Nzobazola"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1996,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Goutte d'eau",
+      "hint2": "Lettre à une femme"
+    },
+    {
+      "id": "louane",
+      "name": "Louane",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Hauts-de-France",
+      "birthYear": 1996,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Jour 1",
+      "hint2": "Avenir"
+    },
+    {
+      "id": "calogero",
+      "name": "Calogero",
+      "aliases": [
+        "Calogero Giuseppe Salvatore Maurici"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "France",
+        "Italie"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1971,
+      "debutYear": 1987,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Face à la mer",
+      "hint2": "En apesanteur"
+    },
+    {
+      "id": "florent-pagny",
+      "name": "Florent Pagny",
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "birthYear": 1961,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Savoir aimer",
+      "hint2": "Ma liberté de penser"
+    },
+    {
+      "id": "renaud",
+      "name": "Renaud",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1952,
+      "debutYear": 1975,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Morgane de toi",
+      "hint2": "Mistral gagnant"
+    },
+    {
+      "id": "francis-cabrel",
+      "name": "Francis Cabrel",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Folk"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1953,
+      "debutYear": 1974,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Petite Marie",
+      "hint2": "Je l'aime à mourir"
+    },
+    {
+      "id": "daniel-balavoine",
+      "name": "Daniel Balavoine",
+      "aliases": [
+        "Daniel Xavier Marie Balavoine"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Normandie",
+      "birthYear": 1952,
+      "debutYear": 1971,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Le Chanteur",
+      "hint2": "L'Aziza"
+    },
+    {
+      "id": "alain-souchon",
+      "name": "Alain Souchon",
+      "aliases": [
+        "Alain Édouard Kienast"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Maroc",
+      "birthYear": 1944,
+      "debutYear": 1971,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Allô maman bobo",
+      "hint2": "Foule sentimentale"
+    },
+    {
+      "id": "jacques-dutronc",
+      "name": "Jacques Dutronc",
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Yéyé"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1943,
+      "debutYear": 1961,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Et moi, et moi, et moi",
+      "hint2": "Il est cinq heures, Paris s'éveille"
+    },
+    {
+      "id": "francoise-hardy",
+      "name": "Françoise Hardy",
+      "gender": "Femme",
+      "styles": [
+        "Yéyé",
+        "Pop",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1944,
+      "debutYear": 1962,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Message personnel",
+      "hint2": "Tous les garçons et les filles"
+    },
+    {
+      "id": "sylvie-vartan",
+      "name": "Sylvie Vartan",
+      "aliases": [
+        "Силви Жорж Вартан"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Yéyé",
+        "Variété"
+      ],
+      "nationality": [
+        "France",
+        "Bulgarie"
+      ],
+      "birthPlace": "Bulgarie",
+      "birthYear": 1944,
+      "debutYear": 1961,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Maritza",
+      "hint2": "La plus belle pour aller danser"
+    },
+    {
+      "id": "dalida",
+      "name": "Dalida",
+      "aliases": [
+        "Iolanda Cristina Gigliotti"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Disco"
+      ],
+      "nationality": [
+        "France",
+        "Italie"
+      ],
+      "birthPlace": "Égypte",
+      "birthYear": 1933,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Gigi l'amoroso",
+      "hint2": "Paroles, paroles"
+    },
+    {
+      "id": "joe-dassin",
+      "name": "Joe Dassin",
+      "aliases": [
+        "Joseph Ira Dassin"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France",
+        "États-Unis"
+      ],
+      "birthPlace": "États-Unis",
+      "birthYear": 1938,
+      "debutYear": 1964,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "L'Été indien",
+      "hint2": "Les Champs-Élysées"
+    },
+    {
+      "id": "julien-dore",
+      "name": "Julien Doré",
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1982,
+      "debutYear": 1991,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Paris-Seychelles",
+      "hint2": "Le Lac"
+    },
+    {
+      "id": "amir",
+      "name": "Amir",
+      "aliases": [
+        "Laurent Amir Khlifa Khedider Haddad",
+        "Amir Haddad"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France",
+        "Israël"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1984,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "On dirait",
+      "hint2": "J'ai cherché"
+    },
+    {
+      "id": "slimane",
+      "name": "Slimane",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1989,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Viens on s'aime",
+      "hint2": "Mon amour"
+    },
+    {
+      "id": "grand-corps-malade",
+      "name": "Grand Corps Malade",
+      "aliases": [
+        "Fabien Marsaud"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Slam"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1977,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Pendant 24 h",
+      "hint2": "Mais je t'aime"
+    },
+    {
+      "id": "christine-and-the-queens",
+      "name": "Christine and the Queens",
+      "aliases": [
+        "Chris",
+        "Redcar",
+        "Héloïse Letissier"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Pays de la Loire",
+      "birthYear": 1988,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Saint Claude",
+      "hint2": "Christine"
+    },
+    {
+      "id": "vitaa",
+      "name": "Vitaa",
+      "aliases": [
+        "Charlotte Gonin"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Grand Est",
+      "birthYear": 1983,
+      "debutYear": 2000,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Game Over",
+      "hint2": "Ça va ça vient"
+    },
+    {
+      "id": "lomepal",
+      "name": "Lomepal",
+      "aliases": [
+        "Antoine Valentinelli"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1991,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Yeux disent",
+      "hint2": "Trop beau"
+    },
+    {
+      "id": "sch",
+      "name": "SCH",
+      "aliases": [
+        "Julien Justin Fritz Schwarzer"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1993,
+      "debutYear": 2007,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Bande organisée",
+      "hint2": "Champs-Élysées"
+    },
+    {
+      "id": "damso",
+      "name": "Damso",
+      "aliases": [
+        "William Kalubi Mwamba"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "Belgique",
+        "République démocratique du Congo"
+      ],
+      "birthPlace": "République démocratique du Congo",
+      "birthYear": 1991,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Dégaine",
+      "hint2": "Macarena"
+    },
+    {
+      "id": "dadju",
+      "name": "Dadju",
+      "aliases": [
+        "Dadju Djuna Nsungula"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "France",
+        "République démocratique du Congo"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1991,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jaloux",
+      "hint2": "Reine"
+    },
+    {
+      "id": "tayc",
+      "name": "Tayc",
+      "aliases": [
+        "Julien Bouadjie"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1996,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Temps",
+      "hint2": "N'y pense plus"
+    },
+    {
+      "id": "black-m",
+      "name": "Black M",
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Pop"
+      ],
+      "nationality": [
+        "France",
+        "Guinée"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1984,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Prince Aladin",
+      "hint2": "Sur ma route"
+    },
+    {
+      "id": "jenifer",
+      "name": "Jenifer",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1982,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Au soleil",
+      "hint2": "J'attends l'amour"
+    },
+    {
+      "id": "nolwenn-leroy",
+      "name": "Nolwenn Leroy",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Bretagne",
+      "birthYear": 1982,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Cassé",
+      "hint2": "Tri Martolod"
+    },
+    {
+      "id": "lorie",
+      "name": "Lorie",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1982,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Je serai (ta meilleure amie)",
+      "hint2": "Toute seule"
+    },
+    {
+      "id": "alizee",
+      "name": "Alizée",
+      "aliases": [
+        "Alizée Jacotey"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Corse",
+      "birthYear": 1984,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "J'en ai marre !",
+      "hint2": "Moi… Lolita"
+    },
+    {
+      "id": "lara-fabian",
+      "name": "Lara Fabian",
+      "aliases": [
+        "Lara Sophie Katy Crokaert"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "Canada",
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1970,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Croire",
+      "hint2": "Je t'aime"
+    },
+    {
+      "id": "garou",
+      "name": "Garou",
+      "aliases": [
+        "Pierre Garand"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1972,
+      "debutYear": 1998,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Belle",
+      "hint2": "Sous le vent"
+    },
+    {
+      "id": "patricia-kaas",
+      "name": "Patricia Kaas",
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Jazz"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Grand Est",
+      "birthYear": 1966,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mademoiselle chante le blues",
+      "hint2": "Mon mec à moi"
+    },
+    {
+      "id": "vanessa-paradis",
+      "name": "Vanessa Paradis",
+      "aliases": [
+        "Vanessa Chantal Paradis"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1972,
+      "debutYear": 1980,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Marilyn et John",
+      "hint2": "Joe le taxi"
+    },
+    {
+      "id": "m",
+      "name": "-M-",
+      "aliases": [
+        "Mathieu Arnaud Sidney Chedid",
+        "M",
+        "Matthieu Chedid"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Pop",
+        "Funk"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1971,
+      "debutYear": 1978,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Seine",
+      "hint2": "Je dis aime"
+    },
+    {
+      "id": "benjamin-biolay",
+      "name": "Benjamin Biolay",
+      "aliases": [
+        "Benjamin Gérard Fabien Biolay"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1973,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rose Kennedy",
+      "hint2": "Comment est ta peine ?"
+    },
+    {
+      "id": "pascal-obispo",
+      "name": "Pascal Obispo",
+      "aliases": [
+        "Pascal Michel Obispo"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1965,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Fan",
+      "hint2": "Lucie"
+    },
+    {
+      "id": "marc-lavoine",
+      "name": "Marc Lavoine",
+      "aliases": [
+        "Marc Lucien Denis Lavoine"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1962,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Pont Mirabeau",
+      "hint2": "Elle a les yeux revolver"
+    },
+    {
+      "id": "eddy-mitchell",
+      "name": "Eddy Mitchell",
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1942,
+      "debutYear": 1961,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Dernière Séance",
+      "hint2": "Couleur menthe à l'eau"
+    },
+    {
+      "id": "michel-polnareff",
+      "name": "Michel Polnareff",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1944,
+      "debutYear": 1966,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "La Poupée qui fait non",
+      "hint2": "Lettre à France"
+    },
+    {
+      "id": "jean-ferrat",
+      "name": "Jean Ferrat",
+      "aliases": [
+        "Jean Tenenbaum"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1930,
+      "debutYear": 1958,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Aimer à perdre la raison",
+      "hint2": "La Montagne"
+    },
+    {
+      "id": "georges-brassens",
+      "name": "Georges Brassens",
+      "aliases": [
+        "Georges Charles Brassens"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1921,
+      "debutYear": 1951,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "La Mauvaise Réputation",
+      "hint2": "Les Copains d'abord"
+    },
+    {
+      "id": "barbara",
+      "name": "Barbara",
+      "aliases": [
+        "Monique Andrée Serf"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1930,
+      "debutYear": 1958,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Nantes",
+      "hint2": "L'Aigle noir"
+    },
+    {
+      "id": "yves-montand",
+      "name": "Yves Montand",
+      "aliases": [
+        "Ivo Livi"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France",
+        "Italie"
+      ],
+      "birthPlace": "Italie",
+      "birthYear": 1921,
+      "debutYear": 1945,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "La Bicyclette",
+      "hint2": "Les Feuilles mortes"
+    },
+    {
+      "id": "henri-salvador",
+      "name": "Henri Salvador",
+      "aliases": [
+        "Henri Gabriel Salvador"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Jazz"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Guyane",
+      "birthYear": 1917,
+      "debutYear": 1933,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Le travail c'est la santé",
+      "hint2": "Jardin d'hiver"
+    },
+    {
+      "id": "gilbert-becaud",
+      "name": "Gilbert Bécaud",
+      "aliases": [
+        "François Gilbert Léopold Silly"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1927,
+      "debutYear": 1947,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Nathalie",
+      "hint2": "Et maintenant"
+    },
+    {
+      "id": "juliette-armanet",
+      "name": "Juliette Armanet",
+      "aliases": [
+        "Juliette Anne Solange Armanet"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Hauts-de-France",
+      "birthYear": 1984,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "L'Amour en solitaire",
+      "hint2": "Le Dernier Jour du disco"
+    },
+    {
+      "id": "clara-luciani",
+      "name": "Clara Luciani",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1992,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Le Reste",
+      "hint2": "La Grenade"
+    },
+    {
+      "id": "pomme",
+      "name": "Pomme",
+      "aliases": [
+        "Claire Isabelle Geo Pommet"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Folk",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1996,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Les Oiseaux",
+      "hint2": "Je sais pas danser"
+    },
+    {
+      "id": "hoshi",
+      "name": "Hoshi",
+      "aliases": [
+        "Mathilde Gerner"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1996,
+      "debutYear": 2017,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Femme à la mer",
+      "hint2": "Ta marinière"
+    },
+    {
+      "id": "benabar",
+      "name": "Bénabar",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1969,
+      "debutYear": 1997,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "L'Effet papillon",
+      "hint2": "Le Dîner"
+    },
+    {
+      "id": "thomas-dutronc",
+      "name": "Thomas Dutronc",
+      "gender": "Homme",
+      "styles": [
+        "Jazz",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1973,
+      "debutYear": 1995,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Comme un manouche sans guitare",
+      "hint2": "J'aime plus Paris"
+    },
+    {
+      "id": "nicola-sirkis",
+      "name": "Nicola Sirkis",
+      "aliases": [
+        "Nicolas Henri Didier Sirchis",
+        "Indochine"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1959,
+      "debutYear": 1981,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "J'ai demandé à la lune",
+      "hint2": "L'Aventurier"
+    },
+    {
+      "id": "bernard-lavilliers",
+      "name": "Bernard Lavilliers",
+      "aliases": [
+        "Bernard Oulion"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Rock",
+        "Reggae"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1946,
+      "debutYear": 1965,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Noir et Blanc",
+      "hint2": "On the Road Again"
+    },
+    {
+      "id": "alain-bashung",
+      "name": "Alain Bashung",
+      "aliases": [
+        "Alain Claude Baschung"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1947,
+      "debutYear": 1966,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Gaby oh Gaby",
+      "hint2": "Osez Joséphine"
+    },
+    {
+      "id": "etienne-daho",
+      "name": "Étienne Daho",
+      "aliases": [
+        "Étienne Warren Daho"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Algérie",
+      "birthYear": 1956,
+      "debutYear": 1980,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Tombé pour la France",
+      "hint2": "Week-end à Rome"
+    },
+    {
+      "id": "jean-louis-aubert",
+      "name": "Jean-Louis Aubert",
+      "aliases": [
+        "Téléphone"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1955,
+      "debutYear": 1976,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Alter Ego",
+      "hint2": "Voilà, c'est fini"
+    },
+    {
+      "id": "gerald-de-palmas",
+      "name": "Gérald de Palmas",
+      "aliases": [
+        "Gérald Gardrinier"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "La Réunion",
+      "birthYear": 1967,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "J'en rêve encore",
+      "hint2": "Sur la route"
+    },
+    {
+      "id": "raphael",
+      "name": "Raphaël",
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1975,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ne partons pas fâchés",
+      "hint2": "Caravane"
+    },
+    {
+      "id": "cali",
+      "name": "Cali",
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1968,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Elle m'a dit",
+      "hint2": "C'est quand le bonheur ?"
+    },
+    {
+      "id": "sheila",
+      "name": "Sheila",
+      "aliases": [
+        "Annie Yvonne Jeanne Gisèle Chancel"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Yéyé",
+        "Disco",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1945,
+      "debutYear": 1962,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Spacer",
+      "hint2": "L'école est finie"
+    },
+    {
+      "id": "herve-vilard",
+      "name": "Hervé Vilard",
+      "aliases": [
+        "René Paul Villard"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1946,
+      "debutYear": 1965,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Nous",
+      "hint2": "Capri c'est fini"
+    },
+    {
+      "id": "mireille-mathieu",
+      "name": "Mireille Mathieu",
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1946,
+      "debutYear": 1962,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Pardonne-moi ce caprice d'enfant",
+      "hint2": "Mon credo"
+    },
+    {
+      "id": "nana-mouskouri",
+      "name": "Nana Mouskouri",
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Folk"
+      ],
+      "nationality": [
+        "Grèce"
+      ],
+      "birthPlace": "Grèce",
+      "birthYear": 1934,
+      "debutYear": 1958,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Plaisir d'amour",
+      "hint2": "Le Ciel est noir"
+    },
+    {
+      "id": "enrico-macias",
+      "name": "Enrico Macias",
+      "aliases": [
+        "Gaston Ghrenassia"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Algérie",
+      "birthYear": 1938,
+      "debutYear": 1962,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Enfants de tous pays",
+      "hint2": "Les Filles de mon pays"
+    },
+    {
+      "id": "hugues-aufray",
+      "name": "Hugues Aufray",
+      "aliases": [
+        "Hugues Jean-Marie Auffray"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Folk",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1929,
+      "debutYear": 1959,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Céline",
+      "hint2": "Santiano"
+    },
+    {
+      "id": "serge-lama",
+      "name": "Serge Lama",
+      "aliases": [
+        "Serge Claude Bernard Chauvier"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1943,
+      "debutYear": 1964,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Les P'tites Femmes de Pigalle",
+      "hint2": "Je suis malade"
+    },
+    {
+      "id": "julien-clerc",
+      "name": "Julien Clerc",
+      "aliases": [
+        "Paul-Alain Auguste Leclerc"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1947,
+      "debutYear": 1968,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Ce n'est rien",
+      "hint2": "Ma préférence"
+    },
+    {
+      "id": "yannick-noah",
+      "name": "Yannick Noah",
+      "gender": "Homme",
+      "styles": [
+        "Reggae",
+        "Pop"
+      ],
+      "nationality": [
+        "France",
+        "Cameroun"
+      ],
+      "birthPlace": "Grand Est",
+      "birthYear": 1960,
+      "debutYear": 1977,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Aux arbres citoyens",
+      "hint2": "Saga Africa"
+    },
+    {
+      "id": "mc-solaar",
+      "name": "MC Solaar",
+      "aliases": [
+        "Claude Honoré M'Barali"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "Tchad"
+      ],
+      "birthPlace": "Sénégal",
+      "birthYear": 1969,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Bouge de là",
+      "hint2": "Caroline"
+    },
+    {
+      "id": "akhenaton",
+      "name": "Akhenaton",
+      "aliases": [
+        "Philippe Fragione",
+        "IAM"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1968,
+      "debutYear": 1988,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Je suis Marseille",
+      "hint2": "Bad Boys de Marseille"
+    },
+    {
+      "id": "kery-james",
+      "name": "Kery James",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "Haïti"
+      ],
+      "birthPlace": "Guadeloupe",
+      "birthYear": 1977,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "À l'ombre du show business",
+      "hint2": "Lettre à la République"
+    },
+    {
+      "id": "diam-s",
+      "name": "Diam's",
+      "aliases": [
+        "Μελανί Γεωργιάδης",
+        "Diams"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Chypre",
+      "birthYear": 1980,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Jeune demoiselle",
+      "hint2": "La Boulette"
+    },
+    {
+      "id": "lacrim",
+      "name": "Lacrim",
+      "aliases": [
+        "Karim Zenoud"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1985,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Traîtres",
+      "hint2": "Oh bah oui"
+    },
+    {
+      "id": "rohff",
+      "name": "Rohff",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Madagascar",
+      "birthYear": 1977,
+      "debutYear": 1990,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Dounia",
+      "hint2": "Qui est l'exemple ?"
+    },
+    {
+      "id": "kaaris",
+      "name": "Kaaris",
+      "aliases": [
+        "Armand Olivier Gnakouri Okou"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Côte d'Ivoire",
+      "birthYear": 1980,
+      "debutYear": 2000,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Tchoin",
+      "hint2": "Zoo"
+    },
+    {
+      "id": "niska",
+      "name": "Niska",
+      "aliases": [
+        "Georges Stanislas Malif Dinga-Pinto"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1994,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sapés comme jamais",
+      "hint2": "Réseaux"
+    },
+    {
+      "id": "gazo",
+      "name": "Gazo",
+      "aliases": [
+        "Ibrahima Diakité"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "Guinée"
+      ],
+      "birthPlace": "Centre-Val de Loire",
+      "birthYear": 1994,
+      "debutYear": 2019,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Casanova",
+      "hint2": "Die"
+    },
+    {
+      "id": "tiakola",
+      "name": "Tiakola",
+      "aliases": [
+        "William Mundala"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1999,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cartier",
+      "hint2": "Meuda"
+    },
+    {
+      "id": "plk",
+      "name": "PLK",
+      "aliases": [
+        "Mathieu Claude Daniel Pruski"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1997,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Hier",
+      "hint2": "Petrouchka"
+    },
+    {
+      "id": "hamza",
+      "name": "Hamza",
+      "aliases": [
+        "حمزة الفارسي",
+        "Hamza Al-Farissi",
+        "ⵃⴰⵎⵣⴰ ⵍⴼⴰⵔⵉⵙⵉ"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "R&B"
+      ],
+      "nationality": [
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "God Bless",
+      "hint2": "Paradise"
+    },
+    {
+      "id": "werenoi",
+      "name": "Werenoi",
+      "aliases": [
+        "Jérémy Bana Owona",
+        "Werenoï"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1994,
+      "debutYear": 2021,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Chemin d'or",
+      "hint2": "Laboratoire"
+    },
+    {
+      "id": "keen-v",
+      "name": "Keen'V",
+      "aliases": [
+        "Kevin Bonnet",
+        "Keen V"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Reggae"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Normandie",
+      "birthYear": 1983,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Les Mots",
+      "hint2": "J'aimerais trop"
+    },
+    {
+      "id": "shy-m",
+      "name": "Shy'm",
+      "aliases": [
+        "Tamara Marthe",
+        "Shym"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1985,
+      "debutYear": 2005,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Et alors !",
+      "hint2": "Femme de couleur"
+    },
+    {
+      "id": "amel-bent",
+      "name": "Amel Bent",
+      "aliases": [
+        "Amel Bent Bachir"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1985,
+      "debutYear": 2004,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Où je vais",
+      "hint2": "Ma philosophie"
+    },
+    {
+      "id": "tal",
+      "name": "Tal",
+      "aliases": [
+        "Tal Benyezri",
+        "טל בניזרי"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Israël",
+      "birthYear": 1989,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Envole-moi",
+      "hint2": "Le Sens de la vie"
+    },
+    {
+      "id": "chimene-badi",
+      "name": "Chimène Badi",
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Soul"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1982,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Là-haut",
+      "hint2": "Entre nous"
+    },
+    {
+      "id": "christophe-willem",
+      "name": "Christophe Willem",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1983,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Jacques a dit",
+      "hint2": "Double je"
+    },
+    {
+      "id": "emmanuel-moire",
+      "name": "Emmanuel Moire",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Pays de la Loire",
+      "birthYear": 1979,
+      "debutYear": 2004,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Sois tranquille",
+      "hint2": "Beau Malheur"
+    },
+    {
+      "id": "gregoire",
+      "name": "Grégoire",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Hauts-de-France",
+      "birthYear": 1979,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Rue des étoiles",
+      "hint2": "Toi + moi"
+    },
+    {
+      "id": "zazie",
+      "name": "Zazie",
+      "aliases": [
+        "Isabelle Marie Anne de Truchis de Varennes"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1964,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rue de la Paix",
+      "hint2": "Je suis un homme"
+    },
+    {
+      "id": "axelle-red",
+      "name": "Axelle Red",
+      "aliases": [
+        "Fabienne Demal"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Soul"
+      ],
+      "nationality": [
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1968,
+      "debutYear": 1983,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Parce que c'est toi",
+      "hint2": "Sensualité"
+    },
+    {
+      "id": "lio",
+      "name": "Lio",
+      "aliases": [
+        "Vanda Maria Ribeiro Furtado Tavares de Vasconcelos"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Belgique",
+        "Portugal"
+      ],
+      "birthPlace": "Portugal",
+      "birthYear": 1962,
+      "debutYear": 1979,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Amoureux solitaires",
+      "hint2": "Banana Split"
+    },
+    {
+      "id": "renan-luce",
+      "name": "Renan Luce",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1980,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Lettre",
+      "hint2": "Les Voisines"
+    },
+    {
+      "id": "pierre-garnier",
+      "name": "Pierre Garnier",
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Normandie",
+      "birthYear": 2002,
+      "debutYear": 2023,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chaque seconde",
+      "hint2": "Ceux qu'on était"
+    },
+    {
+      "id": "patrick-fiori",
+      "name": "Patrick Fiori",
+      "aliases": [
+        "Patrick Jean-François Chouchayan"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1969,
+      "debutYear": 1987,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mama Corsica",
+      "hint2": "Elle est"
+    },
+    {
+      "id": "roch-voisine",
+      "name": "Roch Voisine",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1963,
+      "debutYear": 1986,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Avant de partir",
+      "hint2": "Hélène"
+    },
+    {
+      "id": "isabelle-boulay",
+      "name": "Isabelle Boulay",
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Folk"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1972,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Je t'oublierai, je t'oublierai",
+      "hint2": "Parle-moi"
+    },
+    {
+      "id": "natasha-st-pier",
+      "name": "Natasha St-Pier",
+      "aliases": [
+        "Natasha Annick Saint-Pierre"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France",
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1981,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Je n'ai que mon âme",
+      "hint2": "Tu trouveras"
+    },
+    {
+      "id": "boby-lapointe",
+      "name": "Boby Lapointe",
+      "aliases": [
+        "Robert Jean-François Joseph Pascal Lapointe"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1922,
+      "debutYear": 1956,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Avanie et Framboise",
+      "hint2": "Ta Katie t'a quitté"
+    },
+    {
+      "id": "bourvil",
+      "name": "Bourvil",
+      "aliases": [
+        "André Robert Raimbourg"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Normandie",
+      "birthYear": 1917,
+      "debutYear": 1941,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Salade de fruits",
+      "hint2": "La Tendresse"
+    },
+    {
+      "id": "leo-ferre",
+      "name": "Léo Ferré",
+      "aliases": [
+        "Léo Albert Charles Antoine Ferré"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France",
+        "Monaco"
+      ],
+      "birthPlace": "Monaco",
+      "birthYear": 1916,
+      "debutYear": 1941,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Paris canaille",
+      "hint2": "Avec le temps"
+    },
+    {
+      "id": "alain-chamfort",
+      "name": "Alain Chamfort",
+      "aliases": [
+        "Alain Joseph Yves Le Govic"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1949,
+      "debutYear": 1966,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Bambou",
+      "hint2": "Manureva"
+    },
+    {
+      "id": "christophe",
+      "name": "Christophe",
+      "aliases": [
+        "Daniel Georges Jacques Bevilacqua",
+        "Daniel Bevilacqua"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1945,
+      "debutYear": 1963,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Les Mots bleus",
+      "hint2": "Aline"
+    },
+    {
+      "id": "michel-delpech",
+      "name": "Michel Delpech",
+      "aliases": [
+        "Jean Michel Bertrand Delpech"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1946,
+      "debutYear": 1964,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Le Loir-et-Cher",
+      "hint2": "Pour un flirt"
+    },
+    {
+      "id": "gerard-lenorman",
+      "name": "Gérard Lenorman",
+      "aliases": [
+        "Gérard Christian Éric Lenormand"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Normandie",
+      "birthYear": 1945,
+      "debutYear": 1968,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Ballade des gens heureux",
+      "hint2": "Si j'étais président"
+    },
+    {
+      "id": "michel-berger",
+      "name": "Michel Berger",
+      "aliases": [
+        "Michel Jean Hamburger"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1947,
+      "debutYear": 1963,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "La Groupie du pianiste",
+      "hint2": "Quelques mots d'amour"
+    },
+    {
+      "id": "france-gall",
+      "name": "France Gall",
+      "aliases": [
+        "Isabelle Geneviève Marie Anne Gall"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Yéyé",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1947,
+      "debutYear": 1963,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Poupée de cire, poupée de son",
+      "hint2": "Ella, elle l'a"
+    },
+    {
+      "id": "william-sheller",
+      "name": "William Sheller",
+      "aliases": [
+        "William Jean Desbœuf"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1946,
+      "debutYear": 1968,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Le Carnet à spirale",
+      "hint2": "Un homme heureux"
+    },
+    {
+      "id": "veronique-sanson",
+      "name": "Véronique Sanson",
+      "aliases": [
+        "Véronique Marie Line Sanson"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1949,
+      "debutYear": 1967,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chanson sur ma drôle de vie",
+      "hint2": "Amoureuse"
+    },
+    {
+      "id": "jacques-higelin",
+      "name": "Jacques Higelin",
+      "aliases": [
+        "Jacques Joseph Victor Higelin"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1940,
+      "debutYear": 1965,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Champagne",
+      "hint2": "Tombé du ciel"
+    },
+    {
+      "id": "damien-saez",
+      "name": "Damien Saez",
+      "aliases": [
+        "Saez"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1977,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fils de France",
+      "hint2": "Jeune et con"
+    },
+    {
+      "id": "hubert-felix-thiefaine",
+      "name": "Hubert-Félix Thiéfaine",
+      "aliases": [
+        "Hubert-Félix Gérard Thiéfaine"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "birthYear": 1948,
+      "debutYear": 1971,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Les Dingues et les Paumés",
+      "hint2": "La Fille du coupeur de joints"
+    },
+    {
+      "id": "gaetan-roussel",
+      "name": "Gaëtan Roussel",
+      "aliases": [
+        "Louise Attaque"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rock",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1972,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Dis-moi encore que tu m'aimes",
+      "hint2": "Help Myself"
+    },
+    {
+      "id": "philippe-katerine",
+      "name": "Philippe Katerine",
+      "aliases": [
+        "Philippe Blanchard"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1968,
+      "debutYear": 1991,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Moustache",
+      "hint2": "Louxor, j'adore"
+    },
+    {
+      "id": "sebastien-tellier",
+      "name": "Sébastien Tellier",
+      "gender": "Homme",
+      "styles": [
+        "Électro",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1975,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Divine",
+      "hint2": "La Ritournelle"
+    },
+    {
+      "id": "jain",
+      "name": "Jain",
+      "aliases": [
+        "Jeanne Louise Galice"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Électro"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1992,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Come",
+      "hint2": "Makeba"
+    },
+    {
+      "id": "camelia-jordana",
+      "name": "Camélia Jordana",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Soul"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1992,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Moi c'est",
+      "hint2": "Non non non"
+    },
+    {
+      "id": "imany",
+      "name": "Imany",
+      "aliases": [
+        "Nadia Mladjao"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Soul",
+        "Folk"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1979,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "You Will Never Know",
+      "hint2": "Don't Be So Shy"
+    },
+    {
+      "id": "bilal-hassani",
+      "name": "Bilal Hassani",
+      "gender": "Homme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1999,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Jaloux",
+      "hint2": "Roi"
+    },
+    {
+      "id": "barbara-pravi",
+      "name": "Barbara Pravi",
+      "aliases": [
+        "Barbara Pjević"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1993,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Le Malamour",
+      "hint2": "Voilà"
+    },
+    {
+      "id": "la-zarra",
+      "name": "La Zarra",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Canada"
+      ],
+      "birthPlace": "Canada",
+      "birthYear": 1987,
+      "debutYear": 2019,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Évidemment",
+      "hint2": "Tu t'en iras"
+    },
+    {
+      "id": "mentissa",
+      "name": "Mentissa",
+      "aliases": [
+        "Mentissa Aziza"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1999,
+      "debutYear": 2014,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mamma Mia",
+      "hint2": "Et bien plus encore"
+    },
+    {
+      "id": "marwa-loud",
+      "name": "Marwa Loud",
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Grand Est",
+      "birthYear": 1996,
+      "debutYear": 2017,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Bad Boy",
+      "hint2": "Fallait pas"
+    },
+    {
+      "id": "wejdene",
+      "name": "Wejdene",
+      "aliases": [
+        "Wejdene Chaïb"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 2004,
+      "debutYear": 2019,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Coco",
+      "hint2": "Anissa"
+    },
+    {
+      "id": "gradur",
+      "name": "Gradur",
+      "aliases": [
+        "Wanani Gradi Mariadi"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "République démocratique du Congo"
+      ],
+      "birthPlace": "Hauts-de-France",
+      "birthYear": 1990,
+      "debutYear": 2013,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Sheguey",
+      "hint2": "Ne reviens pas"
+    },
+    {
+      "id": "alonzo",
+      "name": "Alonzo",
+      "aliases": [
+        "Kassim Djae"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1982,
+      "debutYear": 1995,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Finis-les",
+      "hint2": "Tout va bien"
+    },
+    {
+      "id": "soolking",
+      "name": "Soolking",
+      "aliases": [
+        "عبد الرؤوف دراجي",
+        "Abderraouf Derradji",
+        "ⵄⴰⴱⴷⴻⵕⵕⴰⵓⴼ ⴷⵕⵕⴰⵊⵉ"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Raï"
+      ],
+      "nationality": [
+        "France",
+        "Algérie"
+      ],
+      "birthPlace": "Algérie",
+      "birthYear": 1989,
+      "debutYear": 2008,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Zemër",
+      "hint2": "Suavemente"
+    },
+    {
+      "id": "rim-k",
+      "name": "Rim'K",
+      "aliases": [
+        "Rim K",
+        "113"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "Algérie"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1978,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Tonton du bled",
+      "hint2": "Air Max"
+    },
+    {
+      "id": "lartiste",
+      "name": "Lartiste",
+      "aliases": [
+        "يوسف أقديم",
+        "Youssef Akdim",
+        "ⵢⵓⵙⴻⴼ ⴰⵇⴷⵉⵎ"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "R&B"
+      ],
+      "nationality": [
+        "France",
+        "Maroc"
+      ],
+      "birthPlace": "Maroc",
+      "birthYear": 1985,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Mafiosa",
+      "hint2": "Chocolat"
+    },
+    {
+      "id": "naza",
+      "name": "Naza",
+      "aliases": [
+        "Jean-Désiré Dimitri Sosso Dzabatou"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Hauts-de-France",
+      "birthYear": 1991,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "MMM",
+      "hint2": "Joli bébé"
+    },
+    {
+      "id": "keblack",
+      "name": "Keblack",
+      "aliases": [
+        "Cédric Mateta-Nkomi"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "République démocratique du Congo"
+      ],
+      "birthPlace": "Hauts-de-France",
+      "birthYear": 1992,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Aucune attache",
+      "hint2": "Bazardée"
+    },
+    {
+      "id": "dinos",
+      "name": "Dinos",
+      "aliases": [
+        "Jules Jomby"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Cameroun",
+      "birthYear": 1993,
+      "debutYear": 2011,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Flashé",
+      "hint2": "Hiver à Paris"
+    },
+    {
+      "id": "vald",
+      "name": "Vald",
+      "aliases": [
+        "Valentin Le Du"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1992,
+      "debutYear": 2010,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Eurotrap",
+      "hint2": "Désaccordé"
+    },
+    {
+      "id": "freeze-corleone",
+      "name": "Freeze Corleone",
+      "aliases": [
+        "Lorenzo Issa Diakhaté"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1992,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "IRM",
+      "hint2": "Freeze Raël"
+    },
+    {
+      "id": "laylow",
+      "name": "Laylow",
+      "aliases": [
+        "Jérémy Larroux"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1993,
+      "debutYear": 2012,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Dernière ligne droite",
+      "hint2": "Megatron"
+    },
+    {
+      "id": "zola",
+      "name": "Zola",
+      "aliases": [
+        "Aurélien N'Zuzi Zola"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1999,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Wow",
+      "hint2": "Amber"
+    },
+    {
+      "id": "koba-lad",
+      "name": "Koba LaD",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 2000,
+      "debutYear": 2015,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Train de vie",
+      "hint2": "RR 9.1"
+    },
+    {
+      "id": "maes",
+      "name": "Maes",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1995,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Distant",
+      "hint2": "Madrina"
+    },
+    {
+      "id": "ophelie-winter",
+      "name": "Ophélie Winter",
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "R&B"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1974,
+      "debutYear": 1992,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Shame on U",
+      "hint2": "Dieu m'a donné la foi"
+    },
+    {
+      "id": "michel-fugain",
+      "name": "Michel Fugain",
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "birthYear": 1942,
+      "debutYear": 1965,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fais comme l'oiseau",
+      "hint2": "Une belle histoire"
+    },
+    {
+      "id": "carla-bruni",
+      "name": "Carla Bruni",
+      "aliases": [
+        "Carla Gilberta Bruni Tedeschi"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Folk",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France",
+        "Italie"
+      ],
+      "birthPlace": "Italie",
+      "birthYear": 1967,
+      "debutYear": 2002,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Raphaël",
+      "hint2": "Quelqu'un m'a dit"
+    },
+    {
+      "id": "jane-birkin",
+      "name": "Jane Birkin",
+      "aliases": [
+        "Jane Mallory Birkin"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France",
+        "Royaume-Uni"
+      ],
+      "birthPlace": "Royaume-Uni",
+      "birthYear": 1946,
+      "debutYear": 1966,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Je t'aime… moi non plus",
+      "hint2": "Ex fan des sixties"
+    },
+    {
+      "id": "gilbert-montagne",
+      "name": "Gilbert Montagné",
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1951,
+      "debutYear": 1969,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Les Sunlights des tropiques",
+      "hint2": "On va s'aimer"
+    },
+    {
+      "id": "corneille",
+      "name": "Corneille",
+      "gender": "Homme",
+      "styles": [
+        "R&B",
+        "Soul"
+      ],
+      "nationality": [
+        "Canada",
+        "Rwanda"
+      ],
+      "birthPlace": "Allemagne",
+      "birthYear": 1977,
+      "debutYear": 1993,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Seul au monde",
+      "hint2": "Parce qu'on vient de loin"
+    },
+    {
+      "id": "kenza-farah",
+      "name": "Kenza Farah",
+      "aliases": [
+        "Kenza Farah Maouche"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B"
+      ],
+      "nationality": [
+        "France",
+        "Algérie"
+      ],
+      "birthPlace": "Algérie",
+      "birthYear": 1986,
+      "debutYear": 2006,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Je me bats",
+      "hint2": "Lettre du front"
+    },
+    {
+      "id": "sinik",
+      "name": "Sinik",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1980,
+      "debutYear": 1996,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Une époque formidable",
+      "hint2": "Je réalise"
+    },
+    {
+      "id": "oxmo-puccino",
+      "name": "Oxmo Puccino",
+      "aliases": [
+        "Abdoulaye Plea Diarra"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Mali",
+      "birthYear": 1974,
+      "debutYear": 1995,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mama Lova",
+      "hint2": "L'Enfant seul"
+    },
+    {
+      "id": "youssoupha",
+      "name": "Youssoupha",
+      "aliases": [
+        "Youssoupha Olito Mabiki"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France",
+        "République démocratique du Congo"
+      ],
+      "birthPlace": "République démocratique du Congo",
+      "birthYear": 1979,
+      "debutYear": 2003,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Avoir de l'argent",
+      "hint2": "Dreamin'"
+    },
+    {
+      "id": "nadiya",
+      "name": "Nâdiya",
+      "aliases": [
+        "Nadiya"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "R&B",
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Centre-Val de Loire",
+      "birthYear": 1973,
+      "debutYear": 1999,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Et c'est parti…",
+      "hint2": "Roc"
+    },
+    {
+      "id": "joyce-jonathan",
+      "name": "Joyce Jonathan",
+      "gender": "Femme",
+      "styles": [
+        "Pop"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1989,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Je ne sais pas",
+      "hint2": "Ça ira"
+    },
+    {
+      "id": "claudio-capeo",
+      "name": "Claudio Capéo",
+      "aliases": [
+        "Claudio Ruccolo"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété",
+        "Pop"
+      ],
+      "nationality": [
+        "France",
+        "Italie"
+      ],
+      "birthPlace": "Grand Est",
+      "birthYear": 1985,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Ça va ça va",
+      "hint2": "Un homme debout"
+    },
+    {
+      "id": "marie-laforet",
+      "name": "Marie Laforêt",
+      "aliases": [
+        "Maïtena Marie Brigitte Douménach"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Variété",
+        "Chanson française"
+      ],
+      "nationality": [
+        "France",
+        "Suisse"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1939,
+      "debutYear": 1959,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Mon amour, mon ami",
+      "hint2": "Viens, viens"
+    },
+    {
+      "id": "juliette-greco",
+      "name": "Juliette Gréco",
+      "gender": "Femme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1927,
+      "debutYear": 1946,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Sous le ciel de Paris",
+      "hint2": "Déshabillez-moi"
+    },
+    {
+      "id": "boris-vian",
+      "name": "Boris Vian",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Jazz"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1920,
+      "debutYear": 1954,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "J'suis snob",
+      "hint2": "Le Déserteur"
+    },
+    {
+      "id": "tino-rossi",
+      "name": "Tino Rossi",
+      "aliases": [
+        "Constantin Rossi"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Corse",
+      "birthYear": 1907,
+      "debutYear": 1932,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Marinella",
+      "hint2": "Petit Papa Noël"
+    },
+    {
+      "id": "annie-cordy",
+      "name": "Annie Cordy",
+      "aliases": [
+        "Léonia Juliana Cooreman"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France",
+        "Belgique"
+      ],
+      "birthPlace": "Belgique",
+      "birthYear": 1928,
+      "debutYear": 1939,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "La Bonne du curé",
+      "hint2": "Tata Yoyo"
+    },
+    {
+      "id": "chantal-goya",
+      "name": "Chantal Goya",
+      "aliases": [
+        "Chantal de Guerre"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Vietnam",
+      "birthYear": 1942,
+      "debutYear": 1963,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Pandi-Panda",
+      "hint2": "Bécassine, c'est ma cousine"
+    },
+    {
+      "id": "dorothee",
+      "name": "Dorothée",
+      "gender": "Femme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1953,
+      "debutYear": 1973,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Rox et Rouky",
+      "hint2": "Hou ! La menteuse"
+    },
+    {
+      "id": "patrick-sebastien",
+      "name": "Patrick Sébastien",
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Nouvelle-Aquitaine",
+      "birthYear": 1953,
+      "debutYear": 1974,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Les Sardines",
+      "hint2": "Le Petit Bonhomme en mousse"
+    },
+    {
+      "id": "frederic-francois",
+      "name": "Frédéric François",
+      "gender": "Homme",
+      "styles": [
+        "Variété"
+      ],
+      "nationality": [
+        "Belgique",
+        "Italie"
+      ],
+      "birthPlace": "Italie",
+      "birthYear": 1950,
+      "debutYear": 1966,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Je t'aime à l'italienne",
+      "hint2": "Mon cœur te dit je t'aime"
+    },
+    {
+      "id": "claude-nougaro",
+      "name": "Claude Nougaro",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Jazz"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Occitanie",
+      "birthYear": 1929,
+      "debutYear": 1958,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Armstrong",
+      "hint2": "Toulouse"
+    },
+    {
+      "id": "maxime-le-forestier",
+      "name": "Maxime Le Forestier",
+      "aliases": [
+        "Bruno Le Forestier"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Chanson française",
+        "Folk"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1949,
+      "debutYear": 1966,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Né quelque part",
+      "hint2": "San Francisco"
+    },
+    {
+      "id": "yves-duteil",
+      "name": "Yves Duteil",
+      "gender": "Homme",
+      "styles": [
+        "Chanson française"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1949,
+      "debutYear": 1972,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "La Langue de chez nous",
+      "hint2": "Prendre un enfant"
+    },
+    {
+      "id": "santa",
+      "name": "Santa",
+      "aliases": [
+        "Samanta Maria Eckert Cotta"
+      ],
+      "gender": "Femme",
+      "styles": [
+        "Pop",
+        "Rock"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "birthYear": 1991,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Recommence-moi",
+      "hint2": "Popcorn salé"
+    },
+    {
+      "id": "gael-faye",
+      "name": "Gaël Faye",
+      "gender": "Homme",
+      "styles": [
+        "Rap",
+        "Slam"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Burundi",
+      "birthYear": 1982,
+      "debutYear": 2009,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Paris métèque",
+      "hint2": "Petit Pays"
+    },
+    {
+      "id": "eddy-de-pretto",
+      "name": "Eddy de Pretto",
+      "gender": "Homme",
+      "styles": [
+        "Pop",
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1993,
+      "debutYear": 2016,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Fête de trop",
+      "hint2": "Kid"
+    },
+    {
+      "id": "doc-gyneco",
+      "name": "Doc Gynéco",
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1974,
+      "debutYear": 1994,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Viens voir le docteur",
+      "hint2": "Nirvana"
+    },
+    {
+      "id": "joeystarr",
+      "name": "JoeyStarr",
+      "aliases": [
+        "Didier Morville",
+        "Joey Starr",
+        "NTM"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1967,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Gare au Jaguarr",
+      "hint2": "La Seine-Saint-Denis style"
+    },
+    {
+      "id": "kool-shen",
+      "name": "Kool Shen",
+      "aliases": [
+        "Bruno Lopes",
+        "NTM"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1966,
+      "debutYear": 1989,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Un ange dans le ciel",
+      "hint2": "Laisse pas traîner ton fils"
+    },
+    {
+      "id": "la-fouine",
+      "name": "La Fouine",
+      "aliases": [
+        "لاوني محيد",
+        "Laouni Mouhid"
+      ],
+      "gender": "Homme",
+      "styles": [
+        "Rap"
+      ],
+      "nationality": [
+        "France"
+      ],
+      "birthPlace": "Île-de-France",
+      "birthYear": 1981,
+      "debutYear": 2001,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Veni vidi vici",
+      "hint2": "Ma meilleure"
+    }
+  ]
+}

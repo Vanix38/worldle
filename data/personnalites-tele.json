@@ -1,0 +1,3191 @@
+{
+  "id": "personnalites-tele",
+  "name": "Personnalités télé françaises",
+  "category": "personnalites",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (flèche plus tôt / plus tard)."
+    },
+    "birthPlace": {
+      "header": "Lieu de naissance",
+      "fonction": "Classique",
+      "columnWidth": "medium",
+      "description": "Région française de naissance (régions actuelles, Guadeloupe comprise), ou pays si né à l'étranger."
+    },
+    "jobs": {
+      "header": "Métier",
+      "fonction": "Multivalue",
+      "description": "Animateur, Journaliste, Chroniqueur, Chef cuisinier, Miss France, Producteur… Orange si un métier est commun."
+    },
+    "channels": {
+      "header": "Chaînes",
+      "fonction": "Multivalue",
+      "description": "Chaînes où la personnalité est la plus connue (TF1, France 2 — Antenne 2 compris —, France 3, France 5, M6, Canal+, C8, CNews, BFM TV, ORTF…). Orange si une chaîne est commune."
+    },
+    "genres": {
+      "header": "Type d'émissions",
+      "fonction": "Multivalue",
+      "description": "Info, Jeu, Divertissement, Talk-show, Téléréalité, Cuisine, Sport, Magazine, Culture, Jeunesse… Orange si un type est commun."
+    },
+    "debut": {
+      "header": "Débuts à la télé",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Décennie des débuts à la télévision (flèche avant / après).",
+      "order": [
+        "Années 1950",
+        "Années 1960",
+        "Années 1970",
+        "Années 1980",
+        "Années 1990",
+        "Années 2000",
+        "Années 2010"
+      ]
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort."
+    },
+    "birthCity": {
+      "header": "Ville natale",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Ville natale",
+        "icon": "FaMapMarkerAlt",
+        "order": 1
+      }
+    },
+    "show": {
+      "header": "Émission",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Émission emblématique",
+        "icon": "FaTv",
+        "order": 2
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche"
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1,
+    "birthYear": 1,
+    "birthPlace": 1,
+    "jobs": 1,
+    "channels": 1,
+    "genres": 1,
+    "debut": 1,
+    "status": 1,
+    "birthCity": 1,
+    "show": 1,
+    "difficulty": 1,
+    "aliases": 0.102
+  },
+  "characters": [
+    {
+      "id": "alain-duhamel",
+      "name": "Alain Duhamel",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1940,
+      "birthPlace": "Normandie",
+      "jobs": [
+        "Journaliste politique"
+      ],
+      "channels": [
+        "TF1",
+        "France 2",
+        "BFM TV"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Caen",
+      "show": "Débat présidentiel",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "alessandra-sublet",
+      "name": "Alessandra Sublet",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "France 5",
+        "TF1"
+      ],
+      "genres": [
+        "Talk-show",
+        "Divertissement"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Lyon",
+      "show": "C à vous",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "alexia-laroche-joubert",
+      "name": "Alexia Laroche-Joubert",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1969,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Productrice",
+        "Animatrice"
+      ],
+      "channels": [
+        "M6",
+        "TF1"
+      ],
+      "genres": [
+        "Téléréalité"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Star Academy",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "anne-sinclair",
+      "name": "Anne Sinclair",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1948,
+      "birthPlace": "États-Unis",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "New York",
+      "show": "7 sur 7",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "anne-claire-coudray",
+      "name": "Anne-Claire Coudray",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1977,
+      "birthPlace": "Bretagne",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Rennes",
+      "show": "Journal de 20 heures",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "anne-sophie-lapix",
+      "name": "Anne-Sophie Lapix",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "France 5",
+        "Canal+",
+        "TF1"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Saint-Jean-de-Luz",
+      "show": "Journal de 20 heures",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "antoine-de-caunes",
+      "name": "Antoine de Caunes",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1953,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Comédien",
+        "Réalisateur"
+      ],
+      "channels": [
+        "Canal+",
+        "France 2"
+      ],
+      "genres": [
+        "Talk-show",
+        "Divertissement",
+        "Musique"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Nulle part ailleurs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ariane-massenet",
+      "name": "Ariane Massenet",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1965,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Journaliste",
+        "Chroniqueuse"
+      ],
+      "channels": [
+        "Canal+"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Pau",
+      "show": "Le Grand Journal",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "aliases": [
+        "Jacques Essebag"
+      ],
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Maroc",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Divertissement",
+        "Jeu"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Casablanca",
+      "show": "Les Enfants de la télé",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "bernard-de-la-villardiere",
+      "name": "Bernard de La Villardière",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "M6",
+        "C8"
+      ],
+      "genres": [
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Boulogne-Billancourt",
+      "show": "Zone interdite",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bernard-montiel",
+      "name": "Bernard Montiel",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1957,
+      "birthPlace": "Maroc",
+      "jobs": [
+        "Animateur"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Divertissement"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Casablanca",
+      "show": "Vidéo Gag",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "bernard-pivot",
+      "name": "Bernard Pivot",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1935,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Journaliste",
+        "Écrivain"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Culture"
+      ],
+      "debut": "Années 1970",
+      "status": "Mort",
+      "birthCity": "Lyon",
+      "show": "Apostrophes",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "bertrand-chameroy",
+      "name": "Bertrand Chameroy",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1989,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Chroniqueur",
+        "Animateur"
+      ],
+      "channels": [
+        "C8",
+        "W9",
+        "France 5"
+      ],
+      "genres": [
+        "Divertissement",
+        "Talk-show"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Nice",
+      "show": "OFNI",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bruno-masure",
+      "name": "Bruno Masure",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Lille",
+      "show": "Journal de 20 heures",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "camille-combal",
+      "name": "Camille Combal",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Animateur"
+      ],
+      "channels": [
+        "C8",
+        "TF1"
+      ],
+      "genres": [
+        "Divertissement",
+        "Jeu"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Gap",
+      "show": "Danse avec les stars",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "caroline-ithurbide",
+      "name": "Caroline Ithurbide",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1979,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Animatrice"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Magazine"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "C'est ma vie",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "christine-kelly",
+      "name": "Christine Kelly",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1969,
+      "birthPlace": "Guadeloupe",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "CNews",
+        "LCI"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Lamentin",
+      "show": "Face à l'info",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "christine-ockrent",
+      "name": "Christine Ockrent",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1944,
+      "birthPlace": "Belgique",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "TF1",
+        "France 3"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Bruxelles",
+      "show": "Journal de 20 heures",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "christophe-beaugrand",
+      "name": "Christophe Beaugrand",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "TF1",
+        "LCI"
+      ],
+      "genres": [
+        "Téléréalité",
+        "Divertissement"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Massy",
+      "show": "Secret Story",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "christophe-dechavanne",
+      "name": "Christophe Dechavanne",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Talk-show",
+        "Divertissement",
+        "Jeu"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Ciel, mon mardi !",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "christophe-hondelatte",
+      "name": "Christophe Hondelatte",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Magazine",
+        "Faits divers"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Bayonne",
+      "show": "Faites entrer l'accusé",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "claire-chazal",
+      "name": "Claire Chazal",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1956,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "France 5"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Thiers",
+      "show": "Journal de 20 heures",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "cristina-cordula",
+      "name": "Cristina Cordula",
+      "aliases": [
+        "Cristina Córdula"
+      ],
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Brésil",
+      "jobs": [
+        "Animatrice",
+        "Conseillère en image"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Mode"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Rio de Janeiro",
+      "show": "Les Reines du shopping",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "cyril-feraud",
+      "name": "Cyril Féraud",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1985,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Animateur"
+      ],
+      "channels": [
+        "France 3",
+        "France 2"
+      ],
+      "genres": [
+        "Jeu"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Digne-les-Bains",
+      "show": "Slam",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "cyril-hanouna",
+      "name": "Cyril Hanouna",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "C8",
+        "France 4",
+        "W9"
+      ],
+      "genres": [
+        "Talk-show",
+        "Divertissement"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "cyril-lignac",
+      "name": "Cyril Lignac",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Occitanie",
+      "jobs": [
+        "Chef cuisinier"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Rodez",
+      "show": "Le Meilleur Pâtissier",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "daniela-lumbroso",
+      "name": "Daniela Lumbroso",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1961,
+      "birthPlace": "Tunisie",
+      "jobs": [
+        "Journaliste",
+        "Animatrice"
+      ],
+      "channels": [
+        "France 2",
+        "France 3"
+      ],
+      "genres": [
+        "Divertissement",
+        "Magazine"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Tunis",
+      "show": "Chabada",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "daphne-burki",
+      "name": "Daphné Bürki",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "Canal+",
+        "France 2"
+      ],
+      "genres": [
+        "Divertissement",
+        "Talk-show",
+        "Mode"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Je t'aime etc.",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "david-pujadas",
+      "name": "David Pujadas",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Espagne",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "LCI"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Barcelone",
+      "show": "Journal de 20 heures",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "denis-brogniart",
+      "name": "Denis Brogniart",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Téléréalité",
+        "Sport"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Dijon",
+      "show": "Koh-Lanta",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "dorothee",
+      "name": "Dorothée",
+      "aliases": [
+        "Frédérique Hoschedé"
+      ],
+      "gender": "Femme",
+      "birthYear": 1953,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice",
+        "Chanteuse"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Jeunesse"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Club Dorothée",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "eglantine-emeye",
+      "name": "Églantine Éméyé",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1973,
+      "birthPlace": "Occitanie",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "France 2",
+        "France 3"
+      ],
+      "genres": [
+        "Divertissement",
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Toulouse",
+      "show": "Midi en France",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elise-lucet",
+      "name": "Élise Lucet",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1963,
+      "birthPlace": "Normandie",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 3",
+        "France 2"
+      ],
+      "genres": [
+        "Info",
+        "Magazine"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Rouen",
+      "show": "Cash Investigation",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "elodie-gossuin",
+      "name": "Élodie Gossuin",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Miss France",
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1",
+        "M6"
+      ],
+      "genres": [
+        "Concours de beauté",
+        "Divertissement"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Reims",
+      "show": "Miss France",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "enora-malagre",
+      "name": "Enora Malagré",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Bretagne",
+      "jobs": [
+        "Chroniqueuse",
+        "Animatrice"
+      ],
+      "channels": [
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Morlaix",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "eric-naulleau",
+      "name": "Éric Naulleau",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Allemagne",
+      "jobs": [
+        "Éditeur",
+        "Chroniqueur"
+      ],
+      "channels": [
+        "France 2",
+        "Paris Première",
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Baden-Baden",
+      "show": "On n'est pas couché",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "estelle-denis",
+      "name": "Estelle Denis",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Animatrice"
+      ],
+      "channels": [
+        "M6",
+        "RMC Story"
+      ],
+      "genres": [
+        "Sport",
+        "Talk-show"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "100 % Foot",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "faustine-bollaert",
+      "name": "Faustine Bollaert",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1979,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "France 2",
+        "M6"
+      ],
+      "genres": [
+        "Talk-show",
+        "Magazine"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Ça commence aujourd'hui",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "flavie-flament",
+      "name": "Flavie Flament",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1974,
+      "birthPlace": "Normandie",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1",
+        "M6"
+      ],
+      "genres": [
+        "Divertissement",
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Valognes",
+      "show": "Morning Live",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "frederic-lopez",
+      "name": "Frédéric Lopez",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Animateur",
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Magazine",
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Pau",
+      "show": "Rendez-vous en terre inconnue",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "frederic-taddei",
+      "name": "Frédéric Taddeï",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 3",
+        "France 2"
+      ],
+      "genres": [
+        "Culture",
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Ce soir (ou jamais !)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "genevieve-de-fontenay",
+      "name": "Geneviève de Fontenay",
+      "aliases": [
+        "Madame de Fontenay"
+      ],
+      "gender": "Femme",
+      "birthYear": 1932,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Présidente du comité Miss France"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Concours de beauté"
+      ],
+      "debut": "Années 1980",
+      "status": "Mort",
+      "birthCity": "Longwy",
+      "show": "Miss France",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "geraldine-maillet",
+      "name": "Géraldine Maillet",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1972,
+      "birthPlace": "Occitanie",
+      "jobs": [
+        "Chroniqueuse",
+        "Écrivaine"
+      ],
+      "channels": [
+        "C8",
+        "RMC Story"
+      ],
+      "genres": [
+        "Talk-show",
+        "Sport"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "L'Union",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "gilles-bouleau",
+      "name": "Gilles Bouleau",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "LCI"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Journal de 20 heures",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "gilles-verdez",
+      "name": "Gilles Verdez",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Chroniqueur"
+      ],
+      "channels": [
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Saint-Germain-en-Laye",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hapsatou-sy",
+      "name": "Hapsatou Sy",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1981,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Cheffe d'entreprise",
+        "Chroniqueuse"
+      ],
+      "channels": [
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Sèvres",
+      "show": "Les Terriens du dimanche !",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "helene-darroze",
+      "name": "Hélène Darroze",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1967,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Cheffe cuisinière"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Mont-de-Marsan",
+      "show": "Top Chef",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "hugo-clement",
+      "name": "Hugo Clément",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1989,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "France 5"
+      ],
+      "genres": [
+        "Magazine"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Strasbourg",
+      "show": "Sur le front",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "iris-mittenaere",
+      "name": "Iris Mittenaere",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1993,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Miss France",
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Concours de beauté",
+        "Divertissement"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Lille",
+      "show": "Miss Univers",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "isabelle-morini-bosc",
+      "name": "Isabelle Morini-Bosc",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1956,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Chroniqueuse"
+      ],
+      "channels": [
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jacques-chancel",
+      "name": "Jacques Chancel",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1928,
+      "birthPlace": "Occitanie",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "ORTF",
+        "France 2"
+      ],
+      "genres": [
+        "Culture",
+        "Talk-show"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Ayzac-Ost",
+      "show": "Le Grand Échiquier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jacques-martin",
+      "name": "Jacques Martin",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1933,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Animateur",
+        "Humoriste"
+      ],
+      "channels": [
+        "ORTF",
+        "France 2"
+      ],
+      "genres": [
+        "Divertissement",
+        "Jeunesse"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Lyon",
+      "show": "L'École des fans",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jacques-pradel",
+      "name": "Jacques Pradel",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Magazine",
+        "Faits divers"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Perdu de vue",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jamy-gourmaud",
+      "name": "Jamy Gourmaud",
+      "aliases": [
+        "Jamy"
+      ],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Pays de la Loire",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "France 3",
+        "France 5"
+      ],
+      "genres": [
+        "Science",
+        "Jeunesse"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Fontenay-le-Comte",
+      "show": "C'est pas sorcier",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jean-claude-bourret",
+      "name": "Jean-Claude Bourret",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1941,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1960",
+      "status": "Vivant",
+      "birthCity": "Lyon",
+      "show": "Journal de 20 heures",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jean-francois-piege",
+      "name": "Jean-François Piège",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1970,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Chef cuisinier"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Valence",
+      "show": "Top Chef",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-jacques-bourdin",
+      "name": "Jean-Jacques Bourdin",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1949,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "BFM TV",
+        "RMC Story"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Colombes",
+      "show": "Bourdin Direct",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jean-luc-lemoine",
+      "name": "Jean-Luc Lemoine",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1970,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Humoriste",
+        "Chroniqueur",
+        "Animateur"
+      ],
+      "channels": [
+        "C8",
+        "France 2"
+      ],
+      "genres": [
+        "Talk-show",
+        "Divertissement"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Morangis",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-luc-reichmann",
+      "name": "Jean-Luc Reichmann",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1960,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Comédien"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Jeu",
+        "Fiction"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Fontainebleau",
+      "show": "Les 12 coups de midi !",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jean-marc-morandini",
+      "name": "Jean-Marc Morandini",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "TF1",
+        "C8",
+        "CNews"
+      ],
+      "genres": [
+        "Talk-show",
+        "Magazine",
+        "Info"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Marseille",
+      "show": "Tout est possible",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jean-marie-cavada",
+      "name": "Jean-Marie Cavada",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1940,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Journaliste",
+        "Homme politique"
+      ],
+      "channels": [
+        "France 3",
+        "TF1"
+      ],
+      "genres": [
+        "Magazine",
+        "Talk-show"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Épinal",
+      "show": "La Marche du siècle",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jean-michel-aphatie",
+      "name": "Jean-Michel Aphatie",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "Canal+",
+        "France 5",
+        "TMC"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Moncayolle-Larrory-Mendibieu",
+      "show": "Le Grand Journal",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-michel-maire",
+      "name": "Jean-Michel Maire",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Journaliste",
+        "Chroniqueur"
+      ],
+      "channels": [
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Nancy",
+      "show": "Touche pas à mon poste !",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-pierre-coffe",
+      "name": "Jean-Pierre Coffe",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1938,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Critique gastronomique",
+        "Animateur"
+      ],
+      "channels": [
+        "Canal+",
+        "France 2"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 1980",
+      "status": "Mort",
+      "birthCity": "Lunéville",
+      "show": "Vivement dimanche",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-pierre-elkabbach",
+      "name": "Jean-Pierre Elkabbach",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1937,
+      "birthPlace": "Algérie",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "ORTF",
+        "France 2",
+        "CNews"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Oran",
+      "show": "Interviews politiques",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jean-pierre-foucault",
+      "name": "Jean-Pierre Foucault",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Animateur"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Jeu",
+        "Divertissement"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Marseille",
+      "show": "Qui veut gagner des millions ?",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jean-pierre-pernaut",
+      "name": "Jean-Pierre Pernaut",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1950,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "LCI"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1970",
+      "status": "Mort",
+      "birthCity": "Amiens",
+      "show": "Journal de 13 heures",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "julian-bugier",
+      "name": "Julian Bugier",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "Centre-Val de Loire",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "BFM TV",
+        "France 2"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Blois",
+      "show": "Journal de 13 heures",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "julien-courbet",
+      "name": "Julien Courbet",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1965,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Animateur",
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "M6",
+        "France 2",
+        "C8"
+      ],
+      "genres": [
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Bordeaux",
+      "show": "Sans aucun doute",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "julien-lepers",
+      "name": "Julien Lepers",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1949,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Chanteur"
+      ],
+      "channels": [
+        "France 3"
+      ],
+      "genres": [
+        "Jeu"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Questions pour un champion",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "karen-cheryl",
+      "name": "Karen Cheryl",
+      "aliases": [
+        "Isabelle Morizet"
+      ],
+      "gender": "Femme",
+      "birthYear": 1955,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice",
+        "Chanteuse"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Jeunesse",
+        "Musique"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Saint-Germain-en-Laye",
+      "show": "Vitamine",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "karima-charni",
+      "name": "Karima Charni",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1985,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Animatrice",
+        "Chanteuse"
+      ],
+      "channels": [
+        "TF1",
+        "NRJ 12"
+      ],
+      "genres": [
+        "Téléréalité",
+        "Musique"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Reims",
+      "show": "Star Academy",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "karine-ferri",
+      "name": "Karine Ferri",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1982,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Divertissement",
+        "Téléréalité"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Suresnes",
+      "show": "The Voice",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "karine-le-marchand",
+      "name": "Karine Le Marchand",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1968,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Téléréalité",
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Nancy",
+      "show": "L'amour est dans le pré",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "laurence-ferrari",
+      "name": "Laurence Ferrari",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1966,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "Canal+",
+        "CNews"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Aix-les-Bains",
+      "show": "Journal de 20 heures",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "laurent-boyer",
+      "name": "Laurent Boyer",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Musique"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Graines de star",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laurent-delahousse",
+      "name": "Laurent Delahousse",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "M6"
+      ],
+      "genres": [
+        "Info",
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Croix",
+      "show": "20h30 le dimanche",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "laurent-mariotte",
+      "name": "Laurent Mariotte",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Animateur",
+        "Journaliste culinaire"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Épinal",
+      "show": "Petits Plats en équilibre",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laurent-romejko",
+      "name": "Laurent Romejko",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Présentateur météo"
+      ],
+      "channels": [
+        "France 2",
+        "France 3"
+      ],
+      "genres": [
+        "Jeu",
+        "Météo"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Meulan-en-Yvelines",
+      "show": "Des chiffres et des lettres",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laurent-ruquier",
+      "name": "Laurent Ruquier",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Normandie",
+      "jobs": [
+        "Animateur",
+        "Humoriste",
+        "Producteur"
+      ],
+      "channels": [
+        "France 2",
+        "BFM TV"
+      ],
+      "genres": [
+        "Talk-show",
+        "Divertissement"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Le Havre",
+      "show": "On n'est pas couché",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "laury-thilleman",
+      "name": "Laury Thilleman",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1991,
+      "birthPlace": "Bretagne",
+      "jobs": [
+        "Miss France",
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Concours de beauté",
+        "Divertissement"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Brest",
+      "show": "Miss France",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "leon-zitrone",
+      "name": "Léon Zitrone",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1914,
+      "birthPlace": "Russie",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "ORTF",
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Info",
+        "Sport",
+        "Divertissement"
+      ],
+      "debut": "Années 1950",
+      "status": "Mort",
+      "birthCity": "Saint-Pétersbourg",
+      "show": "Intervilles",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "loana",
+      "name": "Loana",
+      "aliases": [
+        "Loana Petrucciani"
+      ],
+      "gender": "Femme",
+      "birthYear": 1977,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Candidate de téléréalité"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Téléréalité"
+      ],
+      "debut": "Années 2000",
+      "status": "Mort",
+      "birthCity": "Cannes",
+      "show": "Loft Story",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "mac-lesggy",
+      "name": "Mac Lesggy",
+      "aliases": [
+        "Olivier Lesgourgues"
+      ],
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Animateur",
+        "Ingénieur"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Science"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Bayonne",
+      "show": "E=M6",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "maite",
+      "name": "Maïté",
+      "aliases": [
+        "Marie-Thérèse Ordonez"
+      ],
+      "gender": "Femme",
+      "birthYear": 1938,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Cuisinière"
+      ],
+      "channels": [
+        "France 3"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 1980",
+      "status": "Mort",
+      "birthCity": "Rion-des-Landes",
+      "show": "La Cuisine des mousquetaires",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "marie-drucker",
+      "name": "Marie Drucker",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1974,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "France 3"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Soir 3",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "marie-sophie-lacarrau",
+      "name": "Marie-Sophie Lacarrau",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Occitanie",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "TF1"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Villefranche-de-Rouergue",
+      "show": "Journal de 13 heures",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "michel-cymes",
+      "name": "Michel Cymes",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1957,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Médecin",
+        "Animateur"
+      ],
+      "channels": [
+        "France 5",
+        "France 2"
+      ],
+      "genres": [
+        "Santé"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Le Magazine de la santé",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "michel-denisot",
+      "name": "Michel Denisot",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1945,
+      "birthPlace": "Centre-Val de Loire",
+      "jobs": [
+        "Journaliste",
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "Canal+",
+        "TF1"
+      ],
+      "genres": [
+        "Talk-show",
+        "Sport"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Buzançais",
+      "show": "Le Grand Journal",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "michel-drucker",
+      "name": "Michel Drucker",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1942,
+      "birthPlace": "Normandie",
+      "jobs": [
+        "Animateur",
+        "Journaliste"
+      ],
+      "channels": [
+        "ORTF",
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Divertissement",
+        "Talk-show",
+        "Sport"
+      ],
+      "debut": "Années 1960",
+      "status": "Vivant",
+      "birthCity": "Vire",
+      "show": "Vivement dimanche",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "michel-field",
+      "name": "Michel Field",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1954,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Journaliste",
+        "Philosophe"
+      ],
+      "channels": [
+        "France 2",
+        "TF1",
+        "LCI"
+      ],
+      "genres": [
+        "Talk-show",
+        "Culture"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Saint-Saturnin-lès-Apt",
+      "show": "Le Cercle de minuit",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "mireille-dumas",
+      "name": "Mireille Dumas",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1953,
+      "birthPlace": "Centre-Val de Loire",
+      "jobs": [
+        "Journaliste",
+        "Productrice"
+      ],
+      "channels": [
+        "France 2",
+        "France 3"
+      ],
+      "genres": [
+        "Magazine",
+        "Talk-show"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Chartres",
+      "show": "Bas les masques",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nabilla-benattia",
+      "name": "Nabilla Benattia",
+      "aliases": [
+        "Nabilla"
+      ],
+      "gender": "Femme",
+      "birthYear": 1992,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Candidate de téléréalité",
+        "Influenceuse"
+      ],
+      "channels": [
+        "NRJ 12"
+      ],
+      "genres": [
+        "Téléréalité"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Ambilly",
+      "show": "Les Anges de la téléréalité",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "nagui",
+      "name": "Nagui",
+      "aliases": [
+        "Nagui Fam"
+      ],
+      "gender": "Homme",
+      "birthYear": 1961,
+      "birthPlace": "Égypte",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Jeu",
+        "Divertissement",
+        "Musique"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Alexandrie",
+      "show": "N'oubliez pas les paroles !",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "natacha-polony",
+      "name": "Natacha Polony",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Essayiste"
+      ],
+      "channels": [
+        "France 2",
+        "Paris Première"
+      ],
+      "genres": [
+        "Talk-show",
+        "Info"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "On n'est pas couché",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "nelson-monfort",
+      "name": "Nelson Monfort",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1953,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste sportif"
+      ],
+      "channels": [
+        "France 2",
+        "France 3"
+      ],
+      "genres": [
+        "Sport"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Boulogne-Billancourt",
+      "show": "Jeux olympiques",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nikos-aliagas",
+      "name": "Nikos Aliagas",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Divertissement",
+        "Musique",
+        "Téléréalité"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Star Academy",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "norbert-tarayre",
+      "name": "Norbert Tarayre",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1980,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Chef cuisinier"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Cuisine",
+        "Téléréalité"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Enghien-les-Bains",
+      "show": "Top Chef",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ophelie-meunier",
+      "name": "Ophélie Meunier",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1987,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Animatrice"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Magazine"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Versailles",
+      "show": "Zone interdite",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pascal-praud",
+      "name": "Pascal Praud",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Pays de la Loire",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1",
+        "CNews"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show",
+        "Sport"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Nantes",
+      "show": "L'Heure des pros",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "patrice-laffont",
+      "name": "Patrice Laffont",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1939,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "jobs": [
+        "Animateur",
+        "Comédien"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Jeu"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Marseille",
+      "show": "Des chiffres et des lettres",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patrick-poivre-d-arvor",
+      "name": "Patrick Poivre d'Arvor",
+      "aliases": [
+        "PPDA"
+      ],
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Journaliste",
+        "Écrivain"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Info",
+        "Culture"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Reims",
+      "show": "Journal de 20 heures",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "patrick-sabatier",
+      "name": "Patrick Sabatier",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1951,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Jeu",
+        "Divertissement"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Le Jeu de la vérité",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patrick-sebastien",
+      "name": "Patrick Sébastien",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1953,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Animateur",
+        "Humoriste",
+        "Chanteur"
+      ],
+      "channels": [
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Divertissement"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Brive-la-Gaillarde",
+      "show": "Le Plus Grand Cabaret du monde",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "philippe-bouvard",
+      "name": "Philippe Bouvard",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1929,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Humoriste"
+      ],
+      "channels": [
+        "France 2",
+        "TF1"
+      ],
+      "genres": [
+        "Divertissement",
+        "Talk-show"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Coulommiers",
+      "show": "Le Petit Théâtre de Bouvard",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "philippe-etchebest",
+      "name": "Philippe Etchebest",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Chef cuisinier"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Cuisine"
+      ],
+      "debut": "Années 2010",
+      "status": "Vivant",
+      "birthCity": "Soissons",
+      "show": "Cauchemar en cuisine",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "philippe-gildas",
+      "name": "Philippe Gildas",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1935,
+      "birthPlace": "Bretagne",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "ORTF",
+        "Canal+"
+      ],
+      "genres": [
+        "Talk-show",
+        "Info"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Auray",
+      "show": "Nulle part ailleurs",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "pierre-bellemare",
+      "name": "Pierre Bellemare",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1929,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Conteur",
+        "Producteur"
+      ],
+      "channels": [
+        "ORTF",
+        "TF1",
+        "France 2"
+      ],
+      "genres": [
+        "Jeu",
+        "Magazine"
+      ],
+      "debut": "Années 1950",
+      "status": "Mort",
+      "birthCity": "Boulogne-Billancourt",
+      "show": "La Tête et les Jambes",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pierre-lescure",
+      "name": "Pierre Lescure",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1945,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste",
+        "Dirigeant de télévision"
+      ],
+      "channels": [
+        "Canal+",
+        "France 5"
+      ],
+      "genres": [
+        "Talk-show",
+        "Culture"
+      ],
+      "debut": "Années 1970",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "C à vous",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pierre-menes",
+      "name": "Pierre Ménès",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste sportif",
+        "Chroniqueur"
+      ],
+      "channels": [
+        "Canal+"
+      ],
+      "genres": [
+        "Sport"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Canal Football Club",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "roger-gicquel",
+      "name": "Roger Gicquel",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1933,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1970",
+      "status": "Mort",
+      "birthCity": "Thiers-sur-Thève",
+      "show": "Journal de 20 heures",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sandrine-quetier",
+      "name": "Sandrine Quétier",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Divertissement"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Danse avec les stars",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sebastien-cauet",
+      "name": "Sébastien Cauet",
+      "aliases": [
+        "Cauet"
+      ],
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "TF1",
+        "NRJ 12",
+        "C8"
+      ],
+      "genres": [
+        "Divertissement",
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Saint-Quentin",
+      "show": "La Méthode Cauet",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sophie-davant",
+      "name": "Sophie Davant",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1963,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Journaliste",
+        "Animatrice"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Magazine",
+        "Divertissement"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Bordeaux",
+      "show": "Affaire conclue",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "sophie-thalmann",
+      "name": "Sophie Thalmann",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1976,
+      "birthPlace": "Grand Est",
+      "jobs": [
+        "Miss France",
+        "Animatrice"
+      ],
+      "channels": [
+        "TF1",
+        "France 3"
+      ],
+      "genres": [
+        "Concours de beauté",
+        "Divertissement"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Bar-le-Duc",
+      "show": "Miss France",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "stephane-bern",
+      "name": "Stéphane Bern",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Animateur",
+        "Journaliste"
+      ],
+      "channels": [
+        "France 2",
+        "France 3",
+        "TF1"
+      ],
+      "genres": [
+        "Culture",
+        "Magazine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Lyon",
+      "show": "Secrets d'histoire",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "stephane-plaza",
+      "name": "Stéphane Plaza",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1970,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Agent immobilier"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Déco et immobilier"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Suresnes",
+      "show": "Recherche appartement ou maison",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "stephane-rotenberg",
+      "name": "Stéphane Rotenberg",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Hauts-de-France",
+      "jobs": [
+        "Animateur",
+        "Journaliste"
+      ],
+      "channels": [
+        "M6"
+      ],
+      "genres": [
+        "Jeu",
+        "Téléréalité",
+        "Cuisine"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Lens",
+      "show": "Pékin Express",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "sylvie-tellier",
+      "name": "Sylvie Tellier",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1978,
+      "birthPlace": "Pays de la Loire",
+      "jobs": [
+        "Miss France",
+        "Cheffe d'entreprise"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Concours de beauté"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Nantes",
+      "show": "Miss France",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "thierry-ardisson",
+      "name": "Thierry Ardisson",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1949,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "jobs": [
+        "Animateur",
+        "Producteur"
+      ],
+      "channels": [
+        "France 2",
+        "Canal+",
+        "C8"
+      ],
+      "genres": [
+        "Talk-show"
+      ],
+      "debut": "Années 1980",
+      "status": "Mort",
+      "birthCity": "Bourganeuf",
+      "show": "Tout le monde en parle",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "thierry-beccaro",
+      "name": "Thierry Beccaro",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1956,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animateur",
+        "Comédien"
+      ],
+      "channels": [
+        "France 2"
+      ],
+      "genres": [
+        "Jeu"
+      ],
+      "debut": "Années 1980",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Motus",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "thierry-roland",
+      "name": "Thierry Roland",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1937,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste sportif"
+      ],
+      "channels": [
+        "ORTF",
+        "TF1",
+        "M6"
+      ],
+      "genres": [
+        "Sport"
+      ],
+      "debut": "Années 1960",
+      "status": "Mort",
+      "birthCity": "Boulogne-Billancourt",
+      "show": "Coupe du monde de football",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "thomas-sotto",
+      "name": "Thomas Sotto",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "M6",
+        "France 2"
+      ],
+      "genres": [
+        "Info",
+        "Magazine"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Paris",
+      "show": "Capital",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "valerie-damidot",
+      "name": "Valérie Damidot",
+      "aliases": [],
+      "gender": "Femme",
+      "birthYear": 1965,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Animatrice"
+      ],
+      "channels": [
+        "M6",
+        "NRJ 12"
+      ],
+      "genres": [
+        "Déco et immobilier"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "La Garenne-Colombes",
+      "show": "D&CO",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "yann-barthes",
+      "name": "Yann Barthès",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "jobs": [
+        "Journaliste",
+        "Animateur"
+      ],
+      "channels": [
+        "Canal+",
+        "TMC"
+      ],
+      "genres": [
+        "Talk-show",
+        "Info"
+      ],
+      "debut": "Années 2000",
+      "status": "Vivant",
+      "birthCity": "Chambéry",
+      "show": "Quotidien",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "yves-calvi",
+      "name": "Yves Calvi",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "France 5",
+        "France 2",
+        "LCI",
+        "Canal+"
+      ],
+      "genres": [
+        "Info",
+        "Talk-show"
+      ],
+      "debut": "Années 1990",
+      "status": "Vivant",
+      "birthCity": "Boulogne-Billancourt",
+      "show": "C dans l'air",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "yves-mourousi",
+      "name": "Yves Mourousi",
+      "aliases": [],
+      "gender": "Homme",
+      "birthYear": 1942,
+      "birthPlace": "Île-de-France",
+      "jobs": [
+        "Journaliste"
+      ],
+      "channels": [
+        "TF1"
+      ],
+      "genres": [
+        "Info"
+      ],
+      "debut": "Années 1970",
+      "status": "Mort",
+      "birthCity": "Suresnes",
+      "show": "Journal de 13 heures",
+      "difficulty": "Difficile"
+    }
+  ]
+}

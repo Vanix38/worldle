@@ -1,0 +1,2591 @@
+{
+  "id": "humoristes-francais",
+  "name": "Humoristes français",
+  "category": "personnalites",
+  "hintInterval": 5,
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (Wikidata) ; la flèche indique s'il ou elle est né(e) avant ou après."
+    },
+    "birthPlace": {
+      "header": "Lieu de naissance",
+      "fonction": "Classique",
+      "description": "Région française de naissance (Wikidata), ou le pays pour les humoristes nés à l'étranger (Algérie, Maroc, Belgique…)."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant ou Mort."
+    },
+    "breakthrough": {
+      "header": "Percée",
+      "fonction": "Comparaison",
+      "columnWidth": "medium",
+      "description": "Décennie où l'humoriste est devenu(e) connu(e) du grand public (flèche avant/après).",
+      "order": [
+        "Années 1930",
+        "Années 1940",
+        "Années 1950",
+        "Années 1960",
+        "Années 1970",
+        "Années 1980",
+        "Années 1990",
+        "Années 2000",
+        "Années 2010",
+        "Années 2020"
+      ]
+    },
+    "style": {
+      "header": "Style",
+      "fonction": "Multivalue",
+      "description": "Stand-up, Sketchs (personnages, one-man-show), Imitations, Chroniques (radio/télé), Canulars (caméras cachées, faux appels) ou Humour musical. Orange si un style est commun."
+    },
+    "group": {
+      "header": "Troupe / tremplin",
+      "fonction": "Multivalue",
+      "description": "Duo, troupe ou émission-tremplin collective : Les Inconnus, Les Nuls, Les Robins des Bois, Jamel Comedy Club, Le Petit Théâtre de Bouvard, On n'demande qu'à en rire, Les Grosses Têtes, chroniqueurs de France Inter… « Aucun » sinon. Orange si un collectif est commun."
+    },
+    "hint1": {
+      "header": "Spectacle ou sketch",
+      "fonction": "Indice",
+      "description": "Indice 1 : un spectacle, sketch ou personnage culte.",
+      "hint": {
+        "prompt": "Spectacle ou sketch culte",
+        "icon": "FaMicrophone",
+        "order": 1
+      }
+    },
+    "hint2": {
+      "header": "Signe distinctif",
+      "fonction": "Indice",
+      "description": "Indice 2 : un film, une émission ou un signe distinctif.",
+      "hint": {
+        "prompt": "Film, émission ou signe distinctif",
+        "icon": "FaTheaterMasks",
+        "order": 2
+      }
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ]
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom des humoristes à nom de scène (recherche uniquement)."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "birthYear": 1.0,
+    "birthPlace": 1.0,
+    "status": 1.0,
+    "breakthrough": 1.0,
+    "style": 1.0,
+    "group": 1.0,
+    "hint1": 1.0,
+    "hint2": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.152
+  },
+  "characters": [
+    {
+      "id": "ahmed-sylla",
+      "name": "Ahmed Sylla",
+      "gender": "Homme",
+      "birthYear": 1990,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "On n'demande qu'à en rire"
+      ],
+      "hint1": "« Avec un grand A »",
+      "hint2": "L'Ascension (film)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "alain-chabat",
+      "name": "Alain Chabat",
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Nuls"
+      ],
+      "hint1": "« La Cité de la peur » (Serge Karamazov)",
+      "hint2": "Astérix et Obélix : Mission Cléopâtre (réalisateur)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "alban-ivanov",
+      "name": "Alban Ivanov",
+      "gender": "Homme",
+      "birthYear": 1984,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Élément perturbateur »",
+      "hint2": "Le Sens de la fête (Samy)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "alexandre-astier",
+      "name": "Alexandre Astier",
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Que ma joie demeure ! »",
+      "hint2": "Kaamelott (le roi Arthur)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "amelle-chahbi",
+      "name": "Amelle Chahbi",
+      "gender": "Femme",
+      "birthYear": 1980,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "Une des rares femmes de la 1re troupe du Jamel Comedy Club",
+      "hint2": "Chroniqueuse télé et actrice",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "anne-roumanoff",
+      "name": "Anne Roumanoff",
+      "gender": "Femme",
+      "birthYear": 1965,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Radio Bistrot »",
+      "hint2": "Son tailleur rouge",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "arnaud-ducret",
+      "name": "Arnaud Ducret",
+      "gender": "Homme",
+      "birthYear": 1978,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Arnaud Ducret vous fait plaisir »",
+      "hint2": "Parents mode d'emploi (Gilles)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "arnaud-tsamere",
+      "name": "Arnaud Tsamere",
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs",
+        "Stand-up"
+      ],
+      "group": [
+        "On n'demande qu'à en rire"
+      ],
+      "hint1": "« Chose promise »",
+      "hint2": "Duo de spectacle avec Ben (« Enfin »)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "artus",
+      "name": "Artus",
+      "aliases": [
+        "Victor-Artus Solaro"
+      ],
+      "gender": "Homme",
+      "birthYear": 1987,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "On n'demande qu'à en rire"
+      ],
+      "hint1": "« Saignant à point »",
+      "hint2": "Un p'tit truc en plus (réalisateur)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "ary-abittan",
+      "name": "Ary Abittan",
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« My Story »",
+      "hint2": "Qu'est-ce qu'on a fait au Bon Dieu ? (David Benichou)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "baptiste-lecaplain",
+      "name": "Baptiste Lecaplain",
+      "gender": "Homme",
+      "birthYear": 1985,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Origines »",
+      "hint2": "Révélé avec « Baptiste Lecaplain se tape l'affiche »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bernard-campan",
+      "name": "Bernard Campan",
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Inconnus",
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« Les Chasseurs »",
+      "hint2": "Les Trois Frères (Bernard Latour)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "blanche-gardin",
+      "name": "Blanche Gardin",
+      "gender": "Femme",
+      "birthYear": 1977,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Je parle toute seule »",
+      "hint2": "Humour noir et Molière de l'humour (2018)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "booder",
+      "name": "Booder",
+      "aliases": [
+        "Mohamed Benyamna"
+      ],
+      "gender": "Homme",
+      "birthYear": 1978,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Booder is back »",
+      "hint2": "Le petit gabarit à la voix aiguë",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "bruno-carette",
+      "name": "Bruno Carette",
+      "gender": "Homme",
+      "birthYear": 1956,
+      "birthPlace": "Algérie",
+      "status": "Mort",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs",
+        "Imitations"
+      ],
+      "group": [
+        "Les Nuls"
+      ],
+      "hint1": "Les parodies des Nuls (Polnareff)",
+      "hint2": "« Objectif Nul », mort en 1989",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "bun-hay-mean",
+      "name": "Bun Hay Mean",
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Mort",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Chinois marrant »",
+      "hint2": "Le Chinois marrant au crâne rasé",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "berengere-krief",
+      "name": "Bérengère Krief",
+      "gender": "Femme",
+      "birthYear": 1983,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Bref"
+      ],
+      "hint1": "« Amour »",
+      "hint2": "Bref (Marla)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "camille-lellouche",
+      "name": "Camille Lellouche",
+      "gender": "Femme",
+      "birthYear": 1986,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Sketchs",
+        "Humour musical"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses personnages dans « Quotidien »",
+      "hint2": "Chanteuse (« N'insiste pas ») et The Voice",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "caroline-vigneaux",
+      "name": "Caroline Vigneaux",
+      "gender": "Femme",
+      "birthYear": 1975,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Caroline Vigneaux quitte la robe »",
+      "hint2": "Ancienne avocate devenue humoriste",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chantal-ladesou",
+      "name": "Chantal Ladesou",
+      "gender": "Femme",
+      "birthYear": 1948,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Grosses Têtes"
+      ],
+      "hint1": "Sa voix rauque et son rire tonitruant",
+      "hint2": "Humoriste nordiste au franc-parler",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "chantal-lauby",
+      "name": "Chantal Lauby",
+      "gender": "Femme",
+      "birthYear": 1948,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Nuls"
+      ],
+      "hint1": "« La Cité de la peur » (Odile Deray)",
+      "hint2": "Qu'est-ce qu'on a fait au Bon Dieu ? (Marie Verneuil)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "chris-esquerre",
+      "name": "Chris Esquerre",
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Chroniques"
+      ],
+      "group": [
+        "Chroniqueurs de France Inter"
+      ],
+      "hint1": "Chroniques absurdes sur France Inter",
+      "hint2": "Ton pince-sans-rire, ancien de Canal+",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "christophe-aleveque",
+      "name": "Christophe Alévêque",
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Super Rebelle »",
+      "hint2": "Revue de presse au vitriol sur scène",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "claudia-tagbo",
+      "name": "Claudia Tagbo",
+      "gender": "Femme",
+      "birthYear": 1973,
+      "birthPlace": "Côte d'Ivoire",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Crazy »",
+      "hint2": "Énergie ivoirienne, née à Abidjan",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "coluche",
+      "name": "Coluche",
+      "aliases": [
+        "Michel Colucci"
+      ],
+      "gender": "Homme",
+      "birthYear": 1944,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "breakthrough": "Années 1970",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "Café de la Gare"
+      ],
+      "hint1": "« L'Histoire d'un mec »",
+      "hint2": "A fondé les Restos du Cœur",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "d-jal",
+      "name": "D'Jal",
+      "aliases": [
+        "D'Jal"
+      ],
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up",
+        "Imitations"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Just D'jal »",
+      "hint2": "Ses imitations d'accents (portugais, chinois…)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "dany-boon",
+      "name": "Dany Boon",
+      "aliases": [
+        "Daniel Hamidou"
+      ],
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Le K-Way »",
+      "hint2": "Bienvenue chez les Ch'tis (réalisateur)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "david-marsais",
+      "name": "David Marsais",
+      "gender": "Homme",
+      "birthYear": 1984,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Palmashow"
+      ],
+      "hint1": "« Very Bad Blagues »",
+      "hint2": "La Folle Histoire de Max et Léon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "didier-bourdon",
+      "name": "Didier Bourdon",
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Inconnus",
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« Les Rap-tout »",
+      "hint2": "Les Trois Frères (Didier Latour)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "didier-gustin",
+      "name": "Didier Gustin",
+      "gender": "Homme",
+      "birthYear": 1966,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Imitations"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses imitations de chanteurs (Eddy Mitchell…)",
+      "hint2": "Imitateur révélé à la télé dans les années 90",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "djimo",
+      "name": "Djimo",
+      "gender": "Homme",
+      "birthYear": 1990,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "Stand-up au Jamel Comedy Club",
+      "hint2": "Le grand gars au bob",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "dominique-farrugia",
+      "name": "Dominique Farrugia",
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Nuls"
+      ],
+      "hint1": "« La Cité de la peur » (Simon Jérémi)",
+      "hint2": "Cofondateur de la chaîne Comédie !",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "fabrice-eboue",
+      "name": "Fabrice Éboué",
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Faites entrer Fabrice Éboué »",
+      "hint2": "Case départ / Coexister",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "fadily-camara",
+      "name": "Fadily Camara",
+      "gender": "Femme",
+      "birthYear": 1992,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« La plus drôle de tes copines »",
+      "hint2": "Ses personnages de femmes de cité",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "fellag",
+      "name": "Fellag",
+      "aliases": [
+        "Mohamed Fellag"
+      ],
+      "gender": "Homme",
+      "birthYear": 1950,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Djurdjurassique Bled »",
+      "hint2": "Monsieur Lazhar (film)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "fernand-raynaud",
+      "name": "Fernand Raynaud",
+      "gender": "Homme",
+      "birthYear": 1926,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Mort",
+      "breakthrough": "Années 1950",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Le 22 à Asnières »",
+      "hint2": "« Ça eut payé »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "florence-foresti",
+      "name": "Florence Foresti",
+      "gender": "Femme",
+      "birthYear": 1973,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs",
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Mother Fucker »",
+      "hint2": "Ses imitations d'Isabelle Adjani et de la gym tonic",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "francis-blanche",
+      "name": "Francis Blanche",
+      "gender": "Homme",
+      "birthYear": 1921,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "breakthrough": "Années 1950",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Le Sâr Rabindranath Duval » (avec Pierre Dac)",
+      "hint2": "Les Tontons flingueurs (Maître Folace)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "francis-ginibre",
+      "name": "Francis Ginibre",
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Chevaliers du fiel"
+      ],
+      "hint1": "« Les Municipaux » (film)",
+      "hint2": "Duo toulousain",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "franck-dubosc",
+      "name": "Franck Dubosc",
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Pour toi public »",
+      "hint2": "Camping (Patrick Chirac)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "francois-xavier-demaison",
+      "name": "François-Xavier Demaison",
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Demaison s'envole »",
+      "hint2": "Ancien fiscaliste à New York, Coluche (biopic)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "fred-testot",
+      "name": "Fred Testot",
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Corse",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Omar et Fred"
+      ],
+      "hint1": "Le SAV des émissions",
+      "hint2": "« Service après-vente » en duo, Le Vrai Faux SAV",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "frederic-chau",
+      "name": "Frédéric Chau",
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Viêt Nam",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "Le Chinois du Jamel Comedy Club",
+      "hint2": "Qu'est-ce qu'on a fait au Bon Dieu ? (Chao Ling)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gad-elmaleh",
+      "name": "Gad Elmaleh",
+      "gender": "Homme",
+      "birthYear": 1971,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« L'Autre c'est moi » / Chouchou",
+      "hint2": "La Doublure / Coco",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "gaspard-proust",
+      "name": "Gaspard Proust",
+      "gender": "Homme",
+      "birthYear": 1976,
+      "birthPlace": "Slovénie",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Gaspard Proust tapine »",
+      "hint2": "L'éditorialiste cynique de « Salut les Terriens ! »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gregoire-ludig",
+      "name": "Grégoire Ludig",
+      "gender": "Homme",
+      "birthYear": 1982,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Palmashow"
+      ],
+      "hint1": "« Very Bad Blagues »",
+      "hint2": "La Folle Histoire de Max et Léon",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "guillaume-meurice",
+      "name": "Guillaume Meurice",
+      "gender": "Homme",
+      "birthYear": 1981,
+      "birthPlace": "Bourgogne-Franche-Comté",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Chroniques"
+      ],
+      "group": [
+        "Chroniqueurs de France Inter"
+      ],
+      "hint1": "Ses micros-trottoirs dans les manifs",
+      "hint2": "« Le Grand Dimanche Soir » (France Inter)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gustave-parking",
+      "name": "Gustave Parking",
+      "gender": "Homme",
+      "birthYear": 1955,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Spectacles burlesques d'objets recyclés",
+      "hint2": "Clown aux cheveux blancs ébouriffés",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "guy-bedos",
+      "name": "Guy Bedos",
+      "gender": "Homme",
+      "birthYear": 1934,
+      "birthPlace": "Algérie",
+      "status": "Mort",
+      "breakthrough": "Années 1960",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Revues de presse sur scène",
+      "hint2": "Duo de sketchs avec Sophie Daumier (« La Drague »)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "gerald-dahan",
+      "name": "Gérald Dahan",
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Imitations",
+        "Canulars"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses canulars téléphoniques aux politiques",
+      "hint2": "Imitateur piégeur de Ségolène Royal (2007)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "haroun",
+      "name": "Haroun",
+      "gender": "Homme",
+      "birthYear": 1986,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Seuls »",
+      "hint2": "Humour pince-sans-rire et engagé",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "isabelle-mergault",
+      "name": "Isabelle Mergault",
+      "gender": "Femme",
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Chroniques"
+      ],
+      "group": [
+        "Les Grosses Têtes"
+      ],
+      "hint1": "Son « r » roulé et son fou rire aux Grosses Têtes",
+      "hint2": "Réalisatrice de « Je vous trouve très beau »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jamel-debbouze",
+      "name": "Jamel Debbouze",
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« 100 % Debbouze »",
+      "hint2": "Astérix Mission Cléopâtre (Numérobis), Amélie Poulain",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "jarry",
+      "name": "Jarry",
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Pays de la Loire",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Atypique »",
+      "hint2": "Ses spectacles « Atypique » puis « Titanesque »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-roucas",
+      "name": "Jean Roucas",
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Imitations"
+      ],
+      "group": [
+        "Le Bébête Show",
+        "Les Grosses Têtes"
+      ],
+      "hint1": "Les voix du Bébête Show",
+      "hint2": "Imitateur à chapeau melon des Grosses Têtes",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "jean-luc-lemoine",
+      "name": "Jean-Luc Lemoine",
+      "gender": "Homme",
+      "birthYear": 1970,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "Les Grosses Têtes"
+      ],
+      "hint1": "« Si vous avez manqué le début »",
+      "hint2": "Chroniqueur pince-sans-rire de « Touche pas à mon poste ! »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-marie-bigard",
+      "name": "Jean-Marie Bigard",
+      "gender": "Homme",
+      "birthYear": 1954,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "Le Petit Théâtre de Bouvard",
+        "Les Grosses Têtes"
+      ],
+      "hint1": "« La Chauve-souris »",
+      "hint2": "Spectacle au Stade de France (2004)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jean-paul-rouve",
+      "name": "Jean-Paul Rouve",
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Robins des Bois"
+      ],
+      "hint1": "La Grosse Émission (Comédie!)",
+      "hint2": "Podium (Couscous)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jean-yves-lafesse",
+      "name": "Jean-Yves Lafesse",
+      "gender": "Homme",
+      "birthYear": 1957,
+      "birthPlace": "Bretagne",
+      "status": "Mort",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Canulars"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses canulars téléphoniques et caméras cachées",
+      "hint2": "« Lafesse gauche droite »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jeanfi-janssens",
+      "name": "Jeanfi Janssens",
+      "aliases": [
+        "Jean-Philippe Janssens"
+      ],
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Jeanfi décolle »",
+      "hint2": "Ancien steward, ses anecdotes de vol",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "jonathan-lambert",
+      "name": "Jonathan Lambert",
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "L'Hebdo de Jonathan Lambert / L'Hôpital",
+      "hint2": "Ses personnages grimés dans « On n'est pas couché »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "jeremy-ferrari",
+      "name": "Jérémy Ferrari",
+      "gender": "Homme",
+      "birthYear": 1985,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "On n'demande qu'à en rire"
+      ],
+      "hint1": "« Vends 2 pièces à Beyrouth »",
+      "hint2": "« Anesthésie générale », humour noir",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "jerome-commandeur",
+      "name": "Jérôme Commandeur",
+      "gender": "Homme",
+      "birthYear": 1976,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs",
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Tout en douceur »",
+      "hint2": "Bienvenue chez les Ch'tis (l'inspecteur) / réalisateur d'« Irréductible »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "kad-merad",
+      "name": "Kad Merad",
+      "aliases": [
+        "Kaddour Merad"
+      ],
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Kad et Olivier"
+      ],
+      "hint1": "« Bienvenue chez les Ch'tis » (Philippe Abrams)",
+      "hint2": "« Kamoulox ! » (avec Olivier Baroux)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "kev-adams",
+      "name": "Kev Adams",
+      "aliases": [
+        "Kevin Smadja"
+      ],
+      "gender": "Homme",
+      "birthYear": 1991,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« The Young Man Show »",
+      "hint2": "Soda (série) / Les Profs",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "kevin-razy",
+      "name": "Kevin Razy",
+      "gender": "Homme",
+      "birthYear": 1987,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Mise à jour »",
+      "hint2": "Kevin Razy Show (France 4)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "kheiron",
+      "name": "Kheiron",
+      "aliases": [
+        "Manouchehr Tabib"
+      ],
+      "gender": "Homme",
+      "birthYear": 1982,
+      "birthPlace": "Iran",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« 60 minutes avec Kheiron »",
+      "hint2": "Nous trois ou rien (réalisateur) / Bref (Kheiron)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "kyan-khojandi",
+      "name": "Kyan Khojandi",
+      "gender": "Homme",
+      "birthYear": 1982,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up",
+        "Sketchs"
+      ],
+      "group": [
+        "Bref"
+      ],
+      "hint1": "« Pulsions »",
+      "hint2": "Bref (série, « Bref. »)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laura-felpin",
+      "name": "Laura Felpin",
+      "gender": "Femme",
+      "birthYear": 1990,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Ça passe »",
+      "hint2": "Ses personnages dans « Quotidien »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "laurent-baffie",
+      "name": "Laurent Baffie",
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Canulars",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses caméras cachées (« C'est pas malin »)",
+      "hint2": "Le sniper de « Tout le monde en parle »",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "laurent-gerra",
+      "name": "Laurent Gerra",
+      "gender": "Homme",
+      "birthYear": 1967,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Imitations",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses chroniques d'imitations du matin à la radio (RTL)",
+      "hint2": "Imite Johnny, Aznavour et les présidents",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "malik-bentalha",
+      "name": "Malik Bentalha",
+      "gender": "Homme",
+      "birthYear": 1989,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "« Encore »",
+      "hint2": "Taxi 5 (Eddy Maklouf)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "manu-payet",
+      "name": "Manu Payet",
+      "gender": "Homme",
+      "birthYear": 1975,
+      "birthPlace": "La Réunion",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Emmanuel »",
+      "hint2": "Coco (le meilleur ami de Coco) / Situation amoureuse : c'est compliqué",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "marc-antoine-le-bret",
+      "name": "Marc-Antoine Le Bret",
+      "gender": "Homme",
+      "birthYear": 1985,
+      "birthPlace": "Bretagne",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Imitations"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Imitations dans Quotidien et à la radio",
+      "hint2": "Imite Macron, Mélenchon et les footballeurs",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "marina-fois",
+      "name": "Marina Foïs",
+      "gender": "Femme",
+      "birthYear": 1970,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Robins des Bois"
+      ],
+      "hint1": "La Grosse Émission (Comédie!)",
+      "hint2": "Polisse / L'Ennemi intime (actrice dramatique)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "maurice-barthelemy",
+      "name": "Maurice Barthelemy",
+      "gender": "Homme",
+      "birthYear": 1969,
+      "birthPlace": "Bolivie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Robins des Bois"
+      ],
+      "hint1": "La Grosse Émission (Comédie!)",
+      "hint2": "Réalisateur de « Casablanca Driver »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "max-boublil",
+      "name": "Max Boublil",
+      "gender": "Homme",
+      "birthYear": 1979,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Humour musical",
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Ce soir tu vas prendre » (chanson)",
+      "hint2": "Ses chansons parodiques sur internet",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "michael-gregorio",
+      "name": "Michaël Gregorio",
+      "gender": "Homme",
+      "birthYear": 1984,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Imitations",
+        "Humour musical"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« pirate les chanteurs »",
+      "hint2": "Imitateur vocal de chanteurs pop et rock",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "michael-youn",
+      "name": "Michaël Youn",
+      "gender": "Homme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Canulars",
+        "Humour musical"
+      ],
+      "group": [
+        "Morning Live"
+      ],
+      "hint1": "« Le Morning Live » (M6)",
+      "hint2": "Fatal Bazooka (« Fous ta cagoule »)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "michel-boujenah",
+      "name": "Michel Boujenah",
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Tunisie",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Albert » (les Magnifiques)",
+      "hint2": "Trois hommes et un couffin (Michel)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "michel-leeb",
+      "name": "Michel Leeb",
+      "gender": "Homme",
+      "birthYear": 1947,
+      "birthPlace": "Allemagne",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs",
+        "Imitations"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses imitations d'accents (« l'Africain », « le Chinois »)",
+      "hint2": "Fais-moi rire, Leeb ! (crooner et comique)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "michele-bernier",
+      "name": "Michèle Bernier",
+      "gender": "Femme",
+      "birthYear": 1956,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« Le Démon de midi »",
+      "hint2": "Fille du Professeur Choron, trio « Les Filles » avec Mimie Mathy",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "michele-laroque",
+      "name": "Michèle Laroque",
+      "gender": "Femme",
+      "birthYear": 1960,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Ils s'aiment » (avec Pierre Palmade)",
+      "hint2": "Pédale douce / Ma vie en rose",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "mimie-mathy",
+      "name": "Mimie Mathy",
+      "aliases": [
+        "Michèle Mathy"
+      ],
+      "gender": "Femme",
+      "birthYear": 1957,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "Trio « Les Filles » avec Michèle Bernier",
+      "hint2": "Joséphine, ange gardien",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "muriel-robin",
+      "name": "Muriel Robin",
+      "gender": "Femme",
+      "birthYear": 1955,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« L'Addition »",
+      "hint2": "Marie Besnard l'empoisonneuse (téléfilm)",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "nicolas-canteloup",
+      "name": "Nicolas Canteloup",
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Imitations",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« C'est Canteloup » (TF1)",
+      "hint2": "La revue de presque (Europe 1)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "nicole-ferroni",
+      "name": "Nicole Ferroni",
+      "gender": "Femme",
+      "birthYear": 1982,
+      "birthPlace": "Maroc",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Chroniques",
+        "Stand-up"
+      ],
+      "group": [
+        "On n'demande qu'à en rire",
+        "Chroniqueurs de France Inter"
+      ],
+      "hint1": "« L'Œuf, la poule ou Nicole ? »",
+      "hint2": "Ancienne prof de SVT, chroniques en mimes",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "noom-diawara",
+      "name": "Noom Diawara",
+      "gender": "Homme",
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "Stand-up au Jamel Comedy Club",
+      "hint2": "Qu'est-ce qu'on a fait au Bon Dieu ? (Charles Koffi)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "nora-hamzawi",
+      "name": "Nora Hamzawi",
+      "gender": "Femme",
+      "birthYear": 1983,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Nora Hamzawi »",
+      "hint2": "Chroniqueuse de « Quotidien » et « Les Grosses Têtes »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "noelle-perna",
+      "name": "Noëlle Perna",
+      "gender": "Femme",
+      "birthYear": 1954,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Mado la Niçoise",
+      "hint2": "L'accent niçois de Mado",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "olivier-baroux",
+      "name": "Olivier Baroux",
+      "gender": "Homme",
+      "birthYear": 1964,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Kad et Olivier"
+      ],
+      "hint1": "« Kamoulox ! »",
+      "hint2": "Réalisateur de « Safari » et « Les Tuche »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "olivier-de-benoist",
+      "name": "Olivier de Benoist",
+      "aliases": [
+        "ODB"
+      ],
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« 0/40 »",
+      "hint2": "Ses blagues sur sa belle-mère",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "omar-sy",
+      "name": "Omar Sy",
+      "gender": "Homme",
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Omar et Fred"
+      ],
+      "hint1": "Le SAV des émissions",
+      "hint2": "Intouchables (Driss), Lupin",
+      "difficulty": "Très facile"
+    },
+    {
+      "id": "panayotis-pascot",
+      "name": "Panayotis Pascot",
+      "gender": "Homme",
+      "birthYear": 1998,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Presque »",
+      "hint2": "Jeune chroniqueur du « Petit Journal » et « Quotidien »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pascal-legitimus",
+      "name": "Pascal Légitimus",
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Inconnus",
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« Auteuil, Neuilly, Passy »",
+      "hint2": "Les Trois Frères (Pascal Latour)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "patrick-bosso",
+      "name": "Patrick Bosso",
+      "gender": "Homme",
+      "birthYear": 1962,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses spectacles sur Marseille et son accent",
+      "hint2": "L'humour marseillais au cœur de ses sketchs",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "patrick-sebastien",
+      "name": "Patrick Sébastien",
+      "aliases": [
+        "Patrick Boutot"
+      ],
+      "gender": "Homme",
+      "birthYear": 1953,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1970",
+      "style": [
+        "Imitations",
+        "Humour musical"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Le Petit Bonhomme en mousse »",
+      "hint2": "Le Plus Grand Cabaret du monde",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "patrick-timsit",
+      "name": "Patrick Timsit",
+      "gender": "Homme",
+      "birthYear": 1959,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses spectacles à l'humour noir des années 90",
+      "hint2": "Un Indien dans la ville / Pédale douce",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "paul-mirabel",
+      "name": "Paul Mirabel",
+      "gender": "Homme",
+      "birthYear": 1995,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "breakthrough": "Années 2020",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Zèbre »",
+      "hint2": "Le grand timide qui dit « je ne sais pas »",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "paul-taylor",
+      "name": "Paul Taylor",
+      "gender": "Homme",
+      "birthYear": 1986,
+      "birthPlace": "Royaume-Uni",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« #FrenchieThatsNotRight »",
+      "hint2": "Un Anglais qui se moque des Français",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "philippe-chevallier",
+      "name": "Philippe Chevallier",
+      "gender": "Homme",
+      "birthYear": 1956,
+      "birthPlace": "Bretagne",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Chevallier et Laspalès",
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« C'est vous qui voyez ! »",
+      "hint2": "Duo de sketchs avec Régis Laspalès",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "pierre-dac",
+      "name": "Pierre Dac",
+      "aliases": [
+        "André Isaac"
+      ],
+      "gender": "Homme",
+      "birthYear": 1893,
+      "birthPlace": "Grand Est",
+      "status": "Mort",
+      "breakthrough": "Années 1930",
+      "style": [
+        "Sketchs",
+        "Chroniques"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Le Sâr Rabindranath Duval » (avec Francis Blanche)",
+      "hint2": "L'Os à moelle (journal)",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "pierre-desproges",
+      "name": "Pierre Desproges",
+      "gender": "Homme",
+      "birthYear": 1939,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "breakthrough": "Années 1970",
+      "style": [
+        "Chroniques",
+        "Stand-up"
+      ],
+      "group": [
+        "Le Petit Rapporteur"
+      ],
+      "hint1": "« Le Tribunal des flagrants délires » (réquisitoires)",
+      "hint2": "La Minute nécessaire de monsieur Cyclopède",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pierre-palmade",
+      "name": "Pierre Palmade",
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Ils s'aiment » (avec Michèle Laroque)",
+      "hint2": "Auteur des sketchs de Muriel Robin",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "pierre-francois-martin-laval",
+      "name": "Pierre-François Martin-Laval",
+      "aliases": [
+        "Pef"
+      ],
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Robins des Bois"
+      ],
+      "hint1": "La Grosse Émission (Comédie!)",
+      "hint2": "Réalisateur de « Les Profs » et « Gaston Lagaffe »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "popeck",
+      "name": "Popeck",
+      "aliases": [
+        "Judka Herpstu"
+      ],
+      "gender": "Homme",
+      "birthYear": 1936,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1970",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Le personnage du vieux tailleur juif",
+      "hint2": "« On n'est pas des sauvages ! »",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "ramzy-bedia",
+      "name": "Ramzy Bedia",
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Éric et Ramzy"
+      ],
+      "hint1": "« H » (série)",
+      "hint2": "La Tour Montparnasse infernale",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "raymond-devos",
+      "name": "Raymond Devos",
+      "gender": "Homme",
+      "birthYear": 1922,
+      "birthPlace": "Belgique",
+      "status": "Mort",
+      "breakthrough": "Années 1950",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Sens dessus dessous »",
+      "hint2": "Maître des jeux de mots absurdes, clown musicien",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "roland-magdane",
+      "name": "Roland Magdane",
+      "gender": "Homme",
+      "birthYear": 1949,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs",
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses sketchs sur la famille dans les années 80",
+      "hint2": "Les sketchs sur la vie de couple",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "roman-frayssinet",
+      "name": "Roman Frayssinet",
+      "gender": "Homme",
+      "birthYear": 1994,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Alors »",
+      "hint2": "Humour décalé, chronique dans « Clique »",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "regis-laspales",
+      "name": "Régis Laspalès",
+      "gender": "Homme",
+      "birthYear": 1957,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Chevallier et Laspalès",
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« C'est vous qui voyez ! »",
+      "hint2": "Duo de sketchs avec Philippe Chevallier",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "shirley-souagnon",
+      "name": "Shirley Souagnon",
+      "gender": "Femme",
+      "birthYear": 1986,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "Stand-up au Jamel Comedy Club",
+      "hint2": "Humoriste engagée, révélée à 20 ans",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "smain",
+      "name": "Smaïn",
+      "aliases": [
+        "Smaïn Fairouze"
+      ],
+      "gender": "Homme",
+      "birthYear": 1958,
+      "birthPlace": "Algérie",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Le Petit Théâtre de Bouvard"
+      ],
+      "hint1": "« Comme ça se prononce »",
+      "hint2": "Les Deux Papas et la Maman (film)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "sophia-aram",
+      "name": "Sophia Aram",
+      "gender": "Femme",
+      "birthYear": 1973,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "Chroniqueurs de France Inter"
+      ],
+      "hint1": "« Le Fond de l'air effraie »",
+      "hint2": "Chroniques du lundi matin sur France Inter",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "stephane-guillon",
+      "name": "Stéphane Guillon",
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Chroniques",
+        "Sketchs"
+      ],
+      "group": [
+        "Chroniqueurs de France Inter"
+      ],
+      "hint1": "Ses chroniques assassines du matin sur France Inter",
+      "hint2": "« Salut les Terriens ! », satire politique",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "sylvie-joly",
+      "name": "Sylvie Joly",
+      "gender": "Femme",
+      "birthYear": 1934,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "breakthrough": "Années 1970",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses portraits de bourgeoises excentriques",
+      "hint2": "Avocate devenue humoriste dans les années 70",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "tania-dutel",
+      "name": "Tania Dutel",
+      "gender": "Femme",
+      "birthYear": 1989,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Stand-up cash sur le sexe et le couple",
+      "hint2": "Humoriste lyonnaise des années 2010",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "thierry-le-luron",
+      "name": "Thierry Le Luron",
+      "gender": "Homme",
+      "birthYear": 1952,
+      "birthPlace": "Île-de-France",
+      "status": "Mort",
+      "breakthrough": "Années 1970",
+      "style": [
+        "Imitations",
+        "Humour musical"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« L'Emmerdant, c'est la rose » (parodie)",
+      "hint2": "Le faux mariage avec Coluche (1985)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "thomas-n-gijol",
+      "name": "Thomas Ngijol",
+      "aliases": [
+        "Thomas Ngijol"
+      ],
+      "gender": "Homme",
+      "birthYear": 1978,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Jamel Comedy Club"
+      ],
+      "hint1": "Membre fondateur du Jamel Comedy Club",
+      "hint2": "Case départ / Fastlife",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "thomas-vdb",
+      "name": "Thomas VDB",
+      "aliases": [
+        "Thomas Vandenberghe"
+      ],
+      "gender": "Homme",
+      "birthYear": 1977,
+      "birthPlace": "Hauts-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "Chroniqueurs de France Inter"
+      ],
+      "hint1": "« Thomas VDB s'acclimate »",
+      "hint2": "Ancien journaliste rock (Rock & Folk)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "titoff",
+      "name": "Titoff",
+      "gender": "Homme",
+      "birthYear": 1972,
+      "birthPlace": "Provence-Alpes-Côte d'Azur",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses one-man-shows des années 2000",
+      "hint2": "Humoriste marseillais des années 2000",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "tomer-sisley",
+      "name": "Tomer Sisley",
+      "gender": "Homme",
+      "birthYear": 1974,
+      "birthPlace": "Allemagne",
+      "status": "Vivant",
+      "breakthrough": "Années 2000",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Stand-up à l'américaine des années 2000",
+      "hint2": "Largo Winch (Largo)",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "valerie-lemercier",
+      "name": "Valérie Lemercier",
+      "gender": "Femme",
+      "birthYear": 1964,
+      "birthPlace": "Normandie",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Ses one-woman-shows de personnages",
+      "hint2": "Les Visiteurs (Frénégonde)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "verino",
+      "name": "Vérino",
+      "gender": "Homme",
+      "birthYear": 1982,
+      "birthPlace": "Grand Est",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Focus »",
+      "hint2": "Stand-up nancéien sur le couple et la paternité",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "waly-dia",
+      "name": "Waly Dia",
+      "gender": "Homme",
+      "birthYear": 1988,
+      "birthPlace": "Auvergne-Rhône-Alpes",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up",
+        "Chroniques"
+      ],
+      "group": [
+        "On n'demande qu'à en rire"
+      ],
+      "hint1": "« Ensemble ou rien »",
+      "hint2": "Chroniqueur sur France Inter",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "yves-lecoq",
+      "name": "Yves Lecoq",
+      "gender": "Homme",
+      "birthYear": 1946,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Imitations"
+      ],
+      "group": [
+        "Les Guignols de l'info"
+      ],
+      "hint1": "Les voix des Guignols de l'info",
+      "hint2": "Prête sa voix à la marionnette de Chirac",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elie-kakou",
+      "name": "Élie Kakou",
+      "aliases": [
+        "Alain Kakou"
+      ],
+      "gender": "Homme",
+      "birthYear": 1960,
+      "birthPlace": "Tunisie",
+      "status": "Mort",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "Madame Sarfati",
+      "hint2": "Ses personnages féminins (Fortunée, Madame Sarfati)",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "elie-semoun",
+      "name": "Élie Semoun",
+      "gender": "Homme",
+      "birthYear": 1963,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Les Petites Annonces »",
+      "hint2": "Cyprien (film, 2009)",
+      "difficulty": "Facile"
+    },
+    {
+      "id": "elise-larnicol",
+      "name": "Élise Larnicol",
+      "gender": "Femme",
+      "birthYear": 1968,
+      "birthPlace": "Nouvelle-Aquitaine",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Robins des Bois"
+      ],
+      "hint1": "La Grosse Émission (Comédie!)",
+      "hint2": "Membre féminin de la troupe avec Marina Foïs",
+      "difficulty": "Impossible"
+    },
+    {
+      "id": "elodie-poux",
+      "name": "Élodie Poux",
+      "gender": "Femme",
+      "birthYear": 1982,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 2010",
+      "style": [
+        "Stand-up"
+      ],
+      "group": [
+        "Aucun"
+      ],
+      "hint1": "« Le Syndrome du papillon »",
+      "hint2": "Ancienne animatrice de centre aéré",
+      "difficulty": "Moyen"
+    },
+    {
+      "id": "eric-carriere",
+      "name": "Éric Carrière",
+      "gender": "Homme",
+      "birthYear": 1957,
+      "birthPlace": "Occitanie",
+      "status": "Vivant",
+      "breakthrough": "Années 1980",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Les Chevaliers du fiel"
+      ],
+      "hint1": "« Les Municipaux » (film)",
+      "hint2": "Duo toulousain",
+      "difficulty": "Difficile"
+    },
+    {
+      "id": "eric-judor",
+      "name": "Éric Judor",
+      "gender": "Homme",
+      "birthYear": 1968,
+      "birthPlace": "Île-de-France",
+      "status": "Vivant",
+      "breakthrough": "Années 1990",
+      "style": [
+        "Sketchs"
+      ],
+      "group": [
+        "Éric et Ramzy"
+      ],
+      "hint1": "« H » (série)",
+      "hint2": "Platane / La Tour Montparnasse infernale",
+      "difficulty": "Facile"
+    }
+  ]
+}

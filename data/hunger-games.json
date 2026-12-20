@@ -1,0 +1,3876 @@
+{
+  "id": "hunger-games",
+  "name": "Hunger Games",
+  "category": "films-series",
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme (Mâle pour le chat)."
+    },
+    "origin": {
+      "header": "Origine",
+      "fonction": "Classique",
+      "description": "District d'origine (1 à 13) ou Capitole."
+    },
+    "role": {
+      "header": "Rôle",
+      "fonction": "Multivalue",
+      "description": "Tribut, Vainqueur, Mentor, Élève (de l'Académie), Organisateur (Juges des Jeux, entraîneurs), Styliste (et équipes de préparation), Escorte, Médias, Dirigeant, Soldat, Pacificateur, Musicien (la Volée), Habitant, Animal. Orange si au moins une entrée est commune."
+    },
+    "games": {
+      "header": "Jeux",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "10ᵉ",
+        "11ᵉ",
+        "34ᵉ",
+        "45ᵉ",
+        "49ᵉ",
+        "50ᵉ",
+        "62ᵉ",
+        "63ᵉ",
+        "64ᵉ",
+        "65ᵉ",
+        "70ᵉ",
+        "71ᵉ",
+        "74ᵉ"
+      ],
+      "description": "Édition des Hunger Games où le personnage a été tribut pour la 1ʳᵉ fois (« ? » = vainqueur d'une édition jamais précisée, « Aucun » = jamais tribut). ↑ = édition plus ancienne ; ↓ = plus récente."
+    },
+    "camp": {
+      "header": "Camp",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Capitole, Rébellion ou Aucun. Sans spoiler : un perso qui rejoint la rébellion reste dans son camp de départ tant que le film du ralliement n'est pas coché."
+    },
+    "films": {
+      "header": "Films",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de films (sur 6) où le personnage apparaît à l'écran. La flèche indique s'il en faut plus ou moins."
+    },
+    "status": {
+      "header": "Statut",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Vivant, Mort ou Inconnu à la fin des films. Sans spoiler : un perso mort après sa 1ʳᵉ apparition reste Vivant tant que le film de sa mort n'est pas coché."
+    },
+    "firstAppearance": {
+      "header": "1ʳᵉ apparition",
+      "fonction": "Comparaison",
+      "order": {
+        "Saga Katniss": [
+          "Hunger Games",
+          "L'Embrasement",
+          "La Révolte (1ʳᵉ partie)",
+          "La Révolte (2ᵉ partie)"
+        ],
+        "Préquelles": [
+          "La Ballade du serpent et de l'oiseau chanteur",
+          "Lever de soleil sur la moisson"
+        ]
+      },
+      "description": "Film de la 1ʳᵉ apparition à l'écran, dans l'ordre de sortie (les préquelles sont sorties après). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Surnoms, noms VO et autres noms, utilisés pour la recherche."
+    },
+    "hint1": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Occupation",
+        "icon": "FaBriefcase"
+      },
+      "description": "Occupation(s) du personnage dans les films."
+    },
+    "hint2": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Lien",
+        "icon": "FaLink"
+      },
+      "description": "Lien avec un autre personnage ou fait marquant."
+    }
+  },
+  "fieldPrevalence": {
+    "gender": 1.0,
+    "origin": 1.0,
+    "role": 1.0,
+    "games": 1.0,
+    "camp": 1.0,
+    "films": 1.0,
+    "status": 1.0,
+    "firstAppearance": 1.0,
+    "difficulty": 1.0,
+    "aliases": 0.172,
+    "hint1": 1.0,
+    "hint2": 1.0
+  },
+  "characters": [
+    {
+      "id": "katniss-everdeen",
+      "name": "Katniss Everdeen",
+      "aliases": [
+        "Geai moqueur",
+        "La Fille du feu",
+        "Catnip"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "74ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Chasseuse, Symbole de la révolte",
+      "hint2": "Se porte volontaire à la place de sa petite sœur"
+    },
+    {
+      "id": "peeta-mellark",
+      "name": "Peeta Mellark",
+      "aliases": [
+        "Le garçon aux pains"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "74ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Fils de boulanger, Peintre",
+      "hint2": "Lui a lancé du pain brûlé quand elle mourait de faim"
+    },
+    {
+      "id": "gale-hawthorne",
+      "name": "Gale Hawthorne",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Mineur, Chasseur, Soldat rebelle",
+      "hint2": "Meilleur ami et partenaire de chasse de l'héroïne"
+    },
+    {
+      "id": "primrose-everdeen",
+      "name": "Primrose Everdeen",
+      "aliases": [
+        "Prim",
+        "Petit Canard"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 4,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Élève, Infirmière",
+      "hint2": "Petite sœur tirée au sort lors de la Moisson"
+    },
+    {
+      "id": "haymitch-abernathy",
+      "name": "Haymitch Abernathy",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Tribut",
+        "Vainqueur",
+        "Mentor"
+      ],
+      "games": "50ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Mentor des tributs du 12",
+      "hint2": "Seul vainqueur vivant de son district pendant des années"
+    },
+    {
+      "id": "effie-trinket",
+      "name": "Effie Trinket",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Escorte"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Capitole"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Très facile",
+      "hint1": "Hôtesse des tributs du District 12",
+      "hint2": "Tire les noms au sort à la Moisson du 12"
+    },
+    {
+      "id": "coriolanus-snow",
+      "name": "Coriolanus Snow",
+      "aliases": [
+        "Président Snow",
+        "Coryo"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Dirigeant",
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 6,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Président de Panem",
+      "hint2": "Porte toujours une rose blanche"
+    },
+    {
+      "id": "cinna",
+      "name": "Cinna",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Capitole"
+        },
+        {
+          "value": "Rébellion",
+          "from": "L'Embrasement"
+        }
+      ],
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "L'Embrasement"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Styliste",
+      "hint2": "A créé une robe qui prend feu"
+    },
+    {
+      "id": "caesar-flickerman",
+      "name": "Caesar Flickerman",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 5,
+      "status": "Inconnu",
+      "difficulty": "Facile",
+      "hint1": "Présentateur des interviews des Jeux",
+      "hint2": "Change de couleur de cheveux à chaque édition"
+    },
+    {
+      "id": "plutarch-heavensbee",
+      "name": "Plutarch Heavensbee",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Organisateur"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Capitole"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Haut Juge des Jeux, Ministre des Communications",
+      "hint2": "Remplace le Haut Juge exécuté"
+    },
+    {
+      "id": "seneca-crane",
+      "name": "Seneca Crane",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Organisateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Haut Juge des Jeux",
+      "hint2": "Barbu taillé en spirale, laisse passer deux vainqueurs"
+    },
+    {
+      "id": "rue",
+      "name": "Rue",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Très facile",
+      "hint1": "Cueilleuse",
+      "hint2": "Plus jeune tribut, communique avec des geais moqueurs"
+    },
+    {
+      "id": "cato",
+      "name": "Cato",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Tribut de carrière",
+      "hint2": "Chef de la meute des carrières"
+    },
+    {
+      "id": "clove",
+      "name": "Clove",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Tribut de carrière",
+      "hint2": "Lanceuse de couteaux de la meute des carrières"
+    },
+    {
+      "id": "glimmer",
+      "name": "Glimmer",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Tribut de carrière",
+      "hint2": "Piquée par des guêpes tueuses, laisse tomber son arc"
+    },
+    {
+      "id": "marvel",
+      "name": "Marvel",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Tribut de carrière",
+      "hint2": "Tue la plus jeune tribut d'une lance"
+    },
+    {
+      "id": "thresh",
+      "name": "Thresh",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Tribut",
+      "hint2": "Épargne l'héroïne pour la remercier d'avoir veillé sur sa partenaire de district"
+    },
+    {
+      "id": "foxface",
+      "name": "La Renarde",
+      "aliases": [
+        "Foxface",
+        "Face de renard"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Tribut",
+      "hint2": "Rusée et rapide, meurt en mangeant des baies vénéneuses"
+    },
+    {
+      "id": "fila",
+      "name": "Fila",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 3",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 3 aux 74ᵉ Jeux"
+    },
+    {
+      "id": "tippet",
+      "name": "Tippet",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 4 aux 74ᵉ Jeux"
+    },
+    {
+      "id": "bravura",
+      "name": "Bravura",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 4 aux 74ᵉ Jeux"
+    },
+    {
+      "id": "heddle",
+      "name": "Heddle",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 8 aux 74ᵉ Jeux"
+    },
+    {
+      "id": "drove",
+      "name": "Drove",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "74ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 10 aux 74ᵉ Jeux"
+    },
+    {
+      "id": "asterid-everdeen",
+      "name": "Asterid Everdeen",
+      "aliases": [
+        "Mme Everdeen",
+        "Asterid March"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 5,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Guérisseuse",
+      "hint2": "Mère de deux filles, sombrée dans la dépression après la mort de son mari"
+    },
+    {
+      "id": "burdock-everdeen",
+      "name": "Burdock Everdeen",
+      "aliases": [
+        "M. Everdeen",
+        "Burdie"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Mineur, Chasseur",
+      "hint2": "Père de l'héroïne, a appris à sa fille à chasser"
+    },
+    {
+      "id": "mrs-mellark",
+      "name": "Mme Mellark",
+      "aliases": [
+        "Mrs Mellark"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Boulangère",
+      "hint2": "Mère de l'un des tributs du 12, a frappé son fils"
+    },
+    {
+      "id": "greasy-sae",
+      "name": "Sae Boui-Boui",
+      "aliases": [
+        "Greasy Sae"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Vendeuse de soupe à la Plaque",
+      "hint2": "Vieille commerçante du marché noir du 12"
+    },
+    {
+      "id": "ripper",
+      "name": "Ripper",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Vendeuse d'alcool blanc à la Plaque",
+      "hint2": "Manchote du marché noir du 12"
+    },
+    {
+      "id": "buttercup",
+      "name": "Buttercup",
+      "firstAppearance": "Hunger Games",
+      "gender": "Mâle",
+      "origin": "District 12",
+      "role": [
+        "Animal"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chat",
+      "hint2": "Matou au poil jaune qui a survécu à la noyade"
+    },
+    {
+      "id": "portia",
+      "name": "Portia",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "hint1": "Styliste",
+      "hint2": "Styliste du garçon du District 12"
+    },
+    {
+      "id": "octavia",
+      "name": "Octavia",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Membre de l'équipe de préparation",
+      "hint2": "Une des trois préparateurs de l'héroïne, peau verte"
+    },
+    {
+      "id": "venia",
+      "name": "Venia",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Membre de l'équipe de préparation",
+      "hint2": "Une des trois préparateurs de l'héroïne, tatouages dorés"
+    },
+    {
+      "id": "flavius",
+      "name": "Flavius",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Membre de l'équipe de préparation",
+      "hint2": "Un des trois préparateurs de l'héroïne, cheveux orange"
+    },
+    {
+      "id": "claudius-templesmith",
+      "name": "Claudius Templesmith",
+      "firstAppearance": "Hunger Games",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 2,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Commentateur des Jeux",
+      "hint2": "Voix qui annonce le changement de règles"
+    },
+    {
+      "id": "atala",
+      "name": "Atala",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Organisateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Entraîneuse en chef",
+      "hint2": "Explique les ateliers du centre d'entraînement"
+    },
+    {
+      "id": "lucia",
+      "name": "Lucia",
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Organisateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Juge des Jeux",
+      "hint2": "Prépare les chiens mutants dans la salle de contrôle"
+    },
+    {
+      "id": "lavinia",
+      "name": "Lavinia",
+      "aliases": [
+        "L'Avox"
+      ],
+      "firstAppearance": "Hunger Games",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 2,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Avox (servante muette)",
+      "hint2": "Servante à la langue coupée"
+    },
+    {
+      "id": "johanna-mason",
+      "name": "Johanna Mason",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 7",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "71ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Se déshabille dans l'ascenseur, maniant la hache"
+    },
+    {
+      "id": "finnick-odair",
+      "name": "Finnick Odair",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 4",
+      "role": [
+        "Tribut",
+        "Vainqueur",
+        "Mentor"
+      ],
+      "games": "65ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 3,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Très facile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Plus jeune vainqueur de l'histoire, armé d'un trident"
+    },
+    {
+      "id": "annie-cresta",
+      "name": "Annie Cresta",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 4",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "70ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 3,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Fiancée d'un vainqueur au trident"
+    },
+    {
+      "id": "beetee-latier",
+      "name": "Beetee Latier",
+      "aliases": [
+        "Volts"
+      ],
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 3",
+      "role": [
+        "Tribut",
+        "Vainqueur",
+        "Mentor"
+      ],
+      "games": "34ᵉ",
+      "camp": "Rébellion",
+      "campTimeline": [
+        {
+          "value": "Aucun"
+        },
+        {
+          "value": "Rébellion",
+          "from": "La Révolte (1ʳᵉ partie)"
+        }
+      ],
+      "films": 4,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Inventeur",
+      "hint2": "Génie de l'électricité aux lunettes"
+    },
+    {
+      "id": "wiress",
+      "name": "Wiress",
+      "aliases": [
+        "Nuts"
+      ],
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 3",
+      "role": [
+        "Tribut",
+        "Vainqueur",
+        "Mentor"
+      ],
+      "games": "49ᵉ",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Comprend l'horloge de l'arène en répétant « tic-tac »"
+    },
+    {
+      "id": "mags-flanagan",
+      "name": "Mags Flanagan",
+      "aliases": [
+        "Mags"
+      ],
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 4",
+      "role": [
+        "Tribut",
+        "Vainqueur",
+        "Mentor"
+      ],
+      "games": "11ᵉ",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Vieille vainqueure muette qui entre dans le brouillard"
+    },
+    {
+      "id": "enobaria",
+      "name": "Enobaria",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "62ᵉ",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Dents limées en crocs"
+    },
+    {
+      "id": "brutus",
+      "name": "Brutus",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "?",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Vainqueur du District 2 volontaire pour l'Expiation"
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 1",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "63ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Frère d'une autre vainqueure du District 1"
+    },
+    {
+      "id": "cashmere",
+      "name": "Cashmere",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 1",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "64ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Sœur d'un autre vainqueur du District 1"
+    },
+    {
+      "id": "chaff",
+      "name": "Chaff",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 11",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "45ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Vieil ami de beuverie du mentor du 12"
+    },
+    {
+      "id": "seeder",
+      "name": "Seeder",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 11",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "?",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Vainqueure du District 11 qui rappelle une jeune tribut disparue"
+    },
+    {
+      "id": "woof",
+      "name": "Woof",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 8",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "?",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Vieux vainqueur du District 8"
+    },
+    {
+      "id": "cecelia",
+      "name": "Cecelia",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Femme",
+      "origin": "District 8",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "?",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Mère de trois enfants qui s'accrochent à elle à la Moisson"
+    },
+    {
+      "id": "blight",
+      "name": "Blight",
+      "firstAppearance": "L'Embrasement",
+      "gender": "Homme",
+      "origin": "District 7",
+      "role": [
+        "Tribut",
+        "Vainqueur"
+      ],
+      "games": "?",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Vainqueur des Jeux",
+      "hint2": "Partenaire de district d'une vainqueure à la hache"
+    },
+    {
+      "id": "alma-coin",
+      "name": "Alma Coin",
+      "aliases": [
+        "Présidente Coin"
+      ],
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Femme",
+      "origin": "District 13",
+      "role": [
+        "Dirigeant"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Présidente du District 13",
+      "hint2": "Dirige le district souterrain"
+    },
+    {
+      "id": "boggs",
+      "name": "Boggs",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Homme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Facile",
+      "hint1": "Colonel, Chef de la sécurité du District 13",
+      "hint2": "Garde du corps du Geai moqueur"
+    },
+    {
+      "id": "cressida",
+      "name": "Cressida",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Réalisatrice",
+      "hint2": "Crâne rasé tatoué de vignes, filme les spots de propagande"
+    },
+    {
+      "id": "pollux",
+      "name": "Pollux",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Cameraman, Avox",
+      "hint2": "Muet, connaît les égouts du Capitole"
+    },
+    {
+      "id": "castor",
+      "name": "Castor",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Cameraman",
+      "hint2": "Frère d'un Avox de l'équipe de tournage"
+    },
+    {
+      "id": "messalla",
+      "name": "Messalla",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Assistant de réalisation",
+      "hint2": "Assistant de la réalisatrice des spots"
+    },
+    {
+      "id": "commander-paylor",
+      "name": "Commandante Paylor",
+      "aliases": [
+        "Paylor"
+      ],
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Femme",
+      "origin": "District 8",
+      "role": [
+        "Soldat",
+        "Dirigeant"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Commandante rebelle",
+      "hint2": "Dirige les rebelles de l'hôpital du District 8"
+    },
+    {
+      "id": "jackson",
+      "name": "Jackson",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Femme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Lieutenant",
+      "hint2": "Seconde de l'escouade 451"
+    },
+    {
+      "id": "leeg-1",
+      "name": "Leeg 1",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Femme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Soldat",
+      "hint2": "Une des deux sœurs jumelles de l'escouade 451"
+    },
+    {
+      "id": "leeg-2",
+      "name": "Leeg 2",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Femme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Impossible",
+      "hint1": "Soldat",
+      "hint2": "Une des deux sœurs jumelles de l'escouade 451"
+    },
+    {
+      "id": "mitchell",
+      "name": "Mitchell",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Homme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Soldat",
+      "hint2": "Membre de l'escouade 451"
+    },
+    {
+      "id": "homes",
+      "name": "Homes",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Homme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Soldat",
+      "hint2": "Membre de l'escouade 451"
+    },
+    {
+      "id": "burton",
+      "name": "Burton",
+      "aliases": [
+        "Capitaine Burton"
+      ],
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Homme",
+      "origin": "District 13",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Capitaine",
+      "hint2": "Participe au sauvetage des prisonniers du Capitole"
+    },
+    {
+      "id": "antonius",
+      "name": "Antonius",
+      "firstAppearance": "La Révolte (1ʳᵉ partie)",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Dirigeant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 2,
+      "status": "Mort",
+      "statusTimeline": [
+        {
+          "value": "Vivant"
+        },
+        {
+          "value": "Mort",
+          "from": "La Révolte (2ᵉ partie)"
+        }
+      ],
+      "difficulty": "Difficile",
+      "hint1": "Ministre de la Défense",
+      "hint2": "Bras droit du président pendant la guerre"
+    },
+    {
+      "id": "pugnax",
+      "name": "Pugnax",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Ouvrier de la Noix",
+      "hint2": "Ouvrier de la forteresse du District 2"
+    },
+    {
+      "id": "lyme",
+      "name": "Lyme",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Vainqueur",
+        "Soldat"
+      ],
+      "games": "?",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Commandante rebelle",
+      "hint2": "Vainqueure du District 2 passée chez les rebelles"
+    },
+    {
+      "id": "tigris",
+      "name": "Tigris",
+      "firstAppearance": "La Révolte (2ᵉ partie)",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Facile",
+      "hint1": "Styliste, Commerçante",
+      "hint2": "Cousine du président, au visage de tigre"
+    },
+    {
+      "id": "casca-highbottom",
+      "name": "Casca Highbottom",
+      "aliases": [
+        "Doyen Highbottom"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Dirigeant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Doyen de l'Académie",
+      "hint2": "Inventeur des Jeux qui le regrette, accro à la morphine"
+    },
+    {
+      "id": "volumnia-gaul",
+      "name": "Volumnia Gaul",
+      "aliases": [
+        "Dr Gaul"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Organisateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Facile",
+      "hint1": "Haute Juge des Jeux, Scientifique",
+      "hint2": "Élève des mutations génétiques dans son laboratoire"
+    },
+    {
+      "id": "lucy-gray-baird",
+      "name": "Lucy Gray Baird",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Tribut",
+        "Vainqueur",
+        "Musicien"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Très facile",
+      "hint1": "Chanteuse",
+      "hint2": "Glisse un serpent dans la robe d'une fille à la Moisson"
+    },
+    {
+      "id": "sejanus-plinth",
+      "name": "Sejanus Plinth",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Mentor",
+        "Élève",
+        "Pacificateur"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Élève de l'Académie, Pacificateur",
+      "hint2": "Meilleur ami de l'élève qui deviendra président"
+    },
+    {
+      "id": "grandma-am",
+      "name": "Grand-M'Dame",
+      "aliases": [
+        "Grandma'am"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Aïeule de la famille Snow",
+      "hint2": "Grand-mère qui chante l'hymne de Panem"
+    },
+    {
+      "id": "crassus-snow",
+      "name": "Crassus Snow",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Soldat"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Général",
+      "hint2": "Père du futur président"
+    },
+    {
+      "id": "lucretius-flickerman",
+      "name": "Lucretius Flickerman",
+      "aliases": [
+        "Lucky Flickerman"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Médias"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "hint1": "Présentateur météo, Animateur des 10ᵉ Jeux",
+      "hint2": "Magicien amateur maladroit"
+    },
+    {
+      "id": "clemensia-dovecote",
+      "name": "Clemensia Dovecote",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mordue par les serpents du laboratoire"
+    },
+    {
+      "id": "arachne-crane",
+      "name": "Arachne Crane",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Nargue sa tribut avec un sandwich à travers les barreaux"
+    },
+    {
+      "id": "felix-ravinstill",
+      "name": "Felix Ravinstill",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Petit-neveu du président de l'époque"
+    },
+    {
+      "id": "livia-cardew",
+      "name": "Livia Cardew",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 1"
+    },
+    {
+      "id": "palmyra-monty",
+      "name": "Palmyra Monty",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 1"
+    },
+    {
+      "id": "florus-friend",
+      "name": "Florus Friend",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 2"
+    },
+    {
+      "id": "io-jasper",
+      "name": "Io Jasper",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 3"
+    },
+    {
+      "id": "urban-canville",
+      "name": "Urban Canville",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 3"
+    },
+    {
+      "id": "persephone-price",
+      "name": "Persephone Price",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Fille d'un magnat du rail voisin des Snow"
+    },
+    {
+      "id": "festus-creed",
+      "name": "Festus Creed",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 4"
+    },
+    {
+      "id": "dennis-fling",
+      "name": "Dennis Fling",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 5"
+    },
+    {
+      "id": "iphigenia-moss",
+      "name": "Iphigenia Moss",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 5"
+    },
+    {
+      "id": "apollo-ring",
+      "name": "Apollo Ring",
+      "aliases": [
+        "Pollo"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Jumeau mentor d'un tribut du District 6"
+    },
+    {
+      "id": "diana-ring",
+      "name": "Diana Ring",
+      "aliases": [
+        "Didi"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Jumelle mentor d'une tribut du District 6"
+    },
+    {
+      "id": "vipsania-sickle",
+      "name": "Vipsania Sickle",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 7"
+    },
+    {
+      "id": "pliny-harrington",
+      "name": "Pliny Harrington",
+      "aliases": [
+        "Pup"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 7"
+    },
+    {
+      "id": "juno-phipps",
+      "name": "Juno Phipps",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 8"
+    },
+    {
+      "id": "hilarius-heavensbee",
+      "name": "Hilarius Heavensbee",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 8"
+    },
+    {
+      "id": "gaius-breen",
+      "name": "Gaius Breen",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 9"
+    },
+    {
+      "id": "androcles-anderson",
+      "name": "Androcles Anderson",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor de la tribut féminine du District 9"
+    },
+    {
+      "id": "domitia-whimsiwick",
+      "name": "Domitia Whimsiwick",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 10"
+    },
+    {
+      "id": "lysistrata-vickers",
+      "name": "Lysistrata Vickers",
+      "aliases": [
+        "Lyssie"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Mentor",
+        "Élève"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Élève de l'Académie",
+      "hint2": "Mentor du tribut masculin du District 11, fille de médecin"
+    },
+    {
+      "id": "facet",
+      "name": "Facet",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 1 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "velvereen",
+      "name": "Velvereen",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 1 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Tribut",
+      "hint2": "Ami d'enfance de son mentor, s'échappe lors de l'attentat de l'arène"
+    },
+    {
+      "id": "sabyn",
+      "name": "Sabyn",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 2 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "circ",
+      "name": "Circ",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 3",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Pirate les drones de sponsors avec sa partenaire"
+    },
+    {
+      "id": "teslee",
+      "name": "Teslee",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 3",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Pirate les drones de sponsors avec son partenaire"
+    },
+    {
+      "id": "mizzen",
+      "name": "Mizzen",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 4 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Armée d'un trident, finit deuxième des 10ᵉ Jeux"
+    },
+    {
+      "id": "hy",
+      "name": "Hy",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 5 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "sol",
+      "name": "Sol",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 5 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "otto",
+      "name": "Otto",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 6",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 6 mort avant le début des Jeux"
+    },
+    {
+      "id": "ginnee",
+      "name": "Ginnee",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 6",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 6 morte avant le début des Jeux"
+    },
+    {
+      "id": "treech",
+      "name": "Treech",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 7",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Bûcheron du District 7, finit dans les trois derniers"
+    },
+    {
+      "id": "lamina",
+      "name": "Lamina",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 7",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Se réfugie en haut d'un poteau de l'arène"
+    },
+    {
+      "id": "bobbin",
+      "name": "Bobbin",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tué par un élève de l'Académie lors de l'attentat"
+    },
+    {
+      "id": "wovey",
+      "name": "Wovey",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Empoisonnée par de l'eau envoyée par un drone"
+    },
+    {
+      "id": "panlo",
+      "name": "Panlo",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 9",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 9 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "sheaf",
+      "name": "Sheaf",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 9",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 9 aux 10ᵉ Jeux"
+    },
+    {
+      "id": "tanner",
+      "name": "Tanner",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 10, travaillait aux abattoirs"
+    },
+    {
+      "id": "brandy",
+      "name": "Brandy",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tue sa mentor à travers les barreaux du zoo"
+    },
+    {
+      "id": "reaper-ash",
+      "name": "Reaper Ash",
+      "aliases": [
+        "Reaper"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Recouvre les corps des tributs d'un drapeau de Panem"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "10ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Jeune tribut malade de tuberculose"
+    },
+    {
+      "id": "arlo-chance",
+      "name": "Arlo Chance",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Mineur",
+      "hint2": "Son exécution inspire la chanson « L'Arbre du pendu »"
+    },
+    {
+      "id": "maude-ivory-baird",
+      "name": "Maude Ivory Baird",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Musicien"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Chanteuse",
+      "hint2": "Plus jeune membre de la Volée, cousine d'une tribut"
+    },
+    {
+      "id": "barb-azure-baird",
+      "name": "Barb Azure Baird",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Musicien"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Contrebassiste",
+      "hint2": "Membre de la Volée, cousine d'une tribut"
+    },
+    {
+      "id": "billy-taupe-clade",
+      "name": "Billy Taupe Clade",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Musicien"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Musicien",
+      "hint2": "Ancien amoureux d'une chanteuse de la Volée"
+    },
+    {
+      "id": "clerk-carmine-clade",
+      "name": "Clerk Carmine Clade",
+      "aliases": [
+        "CC"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Musicien"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 2,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Violoniste",
+      "hint2": "Petit frère d'un musicien de la Volée"
+    },
+    {
+      "id": "tam-amber",
+      "name": "Tam Amber",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Musicien"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Joueur de mandoline",
+      "hint2": "Musicien silencieux de la Volée"
+    },
+    {
+      "id": "mayor-lipp",
+      "name": "Maire Lipp",
+      "aliases": [
+        "Mayor Lipp"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Dirigeant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Maire du District 12",
+      "hint2": "Père de la fille qui reçoit un serpent dans sa robe à la Moisson"
+    },
+    {
+      "id": "mayfair-lipp",
+      "name": "Mayfair Lipp",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Fille du maire",
+      "hint2": "Reçoit un serpent dans sa robe à la Moisson"
+    },
+    {
+      "id": "commander-hoff",
+      "name": "Commandant Hoff",
+      "aliases": [
+        "Hoff"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Pacificateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Commandant des Pacificateurs du 12",
+      "hint2": "Dirige la garnison du District 12"
+    },
+    {
+      "id": "junius",
+      "name": "Junius",
+      "aliases": [
+        "Beanpole",
+        "L'Échalas"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Pacificateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pacificateur",
+      "hint2": "Pacificateur maigre et maladroit du District 12"
+    },
+    {
+      "id": "smiley",
+      "name": "Smiley",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 8",
+      "role": [
+        "Pacificateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Pacificateur",
+      "hint2": "Recrue toujours souriante de la garnison du 12"
+    },
+    {
+      "id": "spruce",
+      "name": "Spruce",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Rebelle",
+      "hint2": "Rebelle du 12 qui cherche à se procurer des armes"
+    },
+    {
+      "id": "strabo-plinth",
+      "name": "Strabo Plinth",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Fabricant de munitions",
+      "hint2": "Riche père d'un élève de l'Académie venu du District 2"
+    },
+    {
+      "id": "mrs-plinth",
+      "name": "Mme Plinth",
+      "aliases": [
+        "Ma Plinth"
+      ],
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Difficile",
+      "hint1": "Mère au foyer",
+      "hint2": "Mère généreuse qui nourrit le futur président"
+    },
+    {
+      "id": "nero-price",
+      "name": "Nero Price",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Magnat du chemin de fer",
+      "hint2": "Voisin des Snow sur le Corso"
+    },
+    {
+      "id": "pontius",
+      "name": "Pontius",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Enfant",
+      "hint2": "Garçon du Capitole qui parle à une tribut au zoo"
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "firstAppearance": "La Ballade du serpent et de l'oiseau chanteur",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Enfant",
+      "hint2": "Fillette de quatre ans qui parle à une tribut au zoo"
+    },
+    {
+      "id": "maysilee-donner",
+      "name": "Maysilee Donner",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Fille de confiseurs",
+      "hint2": "Alliée du futur mentor du 12 dans l'arène de l'Expiation"
+    },
+    {
+      "id": "merrilee-undersee",
+      "name": "Merrilee Undersee",
+      "aliases": [
+        "Merrilee Donner"
+      ],
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Fille de confiseurs",
+      "hint2": "Sœur jumelle d'une tribut de l'Expiation"
+    },
+    {
+      "id": "mr-donner",
+      "name": "M. Donner",
+      "aliases": [
+        "Mr Donner"
+      ],
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Confiseur",
+      "hint2": "Père de jumelles"
+    },
+    {
+      "id": "mrs-donner",
+      "name": "Mme Donner",
+      "aliases": [
+        "Mrs Donner"
+      ],
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Confiseuse",
+      "hint2": "Mère de jumelles"
+    },
+    {
+      "id": "louella-mccoy",
+      "name": "Louella McCoy",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Tribut du 12 aux 50ᵉ Jeux, remplacée par une sosie"
+    },
+    {
+      "id": "wyatt-callow",
+      "name": "Wyatt Callow",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Mineur, Bookmaker",
+      "hint2": "Tribut du 12 qui calcule les cotes des paris"
+    },
+    {
+      "id": "woodbine-chance",
+      "name": "Woodbine Chance",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Tribut du 12 abattu en tentant de fuir la Moisson"
+    },
+    {
+      "id": "lenore-dove-baird",
+      "name": "Lenore Dove Baird",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Musicien"
+      ],
+      "games": "Aucun",
+      "camp": "Rébellion",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Facile",
+      "hint1": "Chanteuse",
+      "hint2": "Petite amie du futur mentor du 12"
+    },
+    {
+      "id": "sid-abernathy",
+      "name": "Sid Abernathy",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Moyen",
+      "hint1": "Élève",
+      "hint2": "Petit frère du futur mentor du 12"
+    },
+    {
+      "id": "willamae-abernathy",
+      "name": "Willamae Abernathy",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Blanchisseuse",
+      "hint2": "Mère du futur mentor du 12"
+    },
+    {
+      "id": "hattie-meeney",
+      "name": "Hattie Meeney",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Bouilleuse d'alcool blanc",
+      "hint2": "Fabrique de l'alcool clandestin avec un jeune homme du 12"
+    },
+    {
+      "id": "blair",
+      "name": "Blair",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 12",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Habitant du 12",
+      "hint2": "Ami d'un mineur chasseur et du futur mentor du 12"
+    },
+    {
+      "id": "drusilla-sickle",
+      "name": "Drusilla Sickle",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Escorte"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Moyen",
+      "hint1": "Hôtesse des tributs du District 12",
+      "hint2": "Escorte du 12 avant celle aux perruques"
+    },
+    {
+      "id": "magno-stift",
+      "name": "Magno Stift",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Moyen",
+      "hint1": "Styliste",
+      "hint2": "Styliste du District 12 pour l'Expiation"
+    },
+    {
+      "id": "proserpina-trinket",
+      "name": "Proserpina Trinket",
+      "aliases": [
+        "Prosie"
+      ],
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Difficile",
+      "hint1": "Étudiante, Membre de l'équipe de préparation",
+      "hint2": "Petite sœur de la future escorte du 12"
+    },
+    {
+      "id": "vitus",
+      "name": "Vitus",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Styliste"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Étudiant, Membre de l'équipe de préparation",
+      "hint2": "Préparateur d'un tribut du 12 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "tibby",
+      "name": "Tibby",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "Capitole",
+      "role": [
+        "Habitant"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Vivant",
+      "difficulty": "Impossible",
+      "hint1": "Serveur",
+      "hint2": "Employé du Capitole"
+    },
+    {
+      "id": "hersilia",
+      "name": "Hersilia",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "Capitole",
+      "role": [
+        "Organisateur"
+      ],
+      "games": "Aucun",
+      "camp": "Capitole",
+      "films": 1,
+      "status": "Inconnu",
+      "difficulty": "Impossible",
+      "hint1": "Entraîneuse",
+      "hint2": "Enseigne le lancer de couteaux aux tributs"
+    },
+    {
+      "id": "silka-sharp",
+      "name": "Silka Sharp",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut de carrière",
+      "hint2": "Finit deuxième de l'Expiation"
+    },
+    {
+      "id": "panache-barker",
+      "name": "Panache Barker",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut de carrière",
+      "hint2": "Carrière vantard aux 50ᵉ Jeux"
+    },
+    {
+      "id": "loupe",
+      "name": "Loupe",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 1 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "carat",
+      "name": "Carat",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 1",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 1 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "alpheus",
+      "name": "Alpheus",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 2 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "janus",
+      "name": "Janus",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 2 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "camilla",
+      "name": "Camilla",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 2 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "nona",
+      "name": "Nona",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 2",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 2 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "lect",
+      "name": "Lect",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 3",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 3 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "dio",
+      "name": "Dio",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 3",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 3 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "coil",
+      "name": "Coil",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 3",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 3 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "urchin",
+      "name": "Urchin",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 4 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "angler",
+      "name": "Angler",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 4 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "barba",
+      "name": "Barba",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 4 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "maritte",
+      "name": "Maritte",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 4",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut de carrière",
+      "hint2": "Carrière du District 4, finit cinquième"
+    },
+    {
+      "id": "hychel",
+      "name": "Hychel",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 5 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "fisser",
+      "name": "Fisser",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 5 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "anion",
+      "name": "Anion",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 5 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "potena",
+      "name": "Potena",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 5",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 5 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "miles",
+      "name": "Miles",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 6",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 6 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "atread",
+      "name": "Atread",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 6",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 6 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "wellie",
+      "name": "Wellie",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 6",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 6 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "velo",
+      "name": "Velo",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 6",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 6 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "heartwood",
+      "name": "Heartwood",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 7",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 7 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 7",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 7, parmi les dix derniers"
+    },
+    {
+      "id": "ringina",
+      "name": "Ringina",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 7",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 7, parmi les dix derniers"
+    },
+    {
+      "id": "wefton",
+      "name": "Wefton",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 8 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "ripman",
+      "name": "Ripman",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 8 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 8 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "alawna",
+      "name": "Alawna",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 8",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 8 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "ryan",
+      "name": "Ryan",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 9",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 9 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "clayton",
+      "name": "Clayton",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 9",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 9 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "kerna",
+      "name": "Kerna",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 9",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 9 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "midge",
+      "name": "Midge",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 9",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 9 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "buck",
+      "name": "Buck",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 10 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "stamp",
+      "name": "Stamp",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 10 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "lannie",
+      "name": "Lannie",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 10 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "peeler",
+      "name": "Peeler",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 10",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 10 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "hull",
+      "name": "Hull",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 11, finit sixième"
+    },
+    {
+      "id": "tile",
+      "name": "Tile",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Homme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 11 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "chicory",
+      "name": "Chicory",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 11 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "blossom",
+      "name": "Blossom",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Impossible",
+      "hint1": "Tribut",
+      "hint2": "Tribut du District 11 aux 50ᵉ Jeux"
+    },
+    {
+      "id": "lou-lou",
+      "name": "Lou Lou",
+      "firstAppearance": "Lever de soleil sur la moisson",
+      "gender": "Femme",
+      "origin": "District 11",
+      "role": [
+        "Tribut"
+      ],
+      "games": "50ᵉ",
+      "camp": "Aucun",
+      "films": 1,
+      "status": "Mort",
+      "difficulty": "Difficile",
+      "hint1": "Tribut",
+      "hint2": "Fillette du 11 envoyée comme sosie d'une tribut du 12"
+    }
+  ]
+}
