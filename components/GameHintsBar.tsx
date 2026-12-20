@@ -65,19 +65,19 @@ function HintCard({ icon, label, unlocked, remaining, flipped, onFlip, back }: H
     >
       <span className="wd-hint-inner" data-flipped={isFlipped ? "true" : "false"}>
         <span
-          className="wd-hint wd-hint-face flex flex-col items-center justify-center gap-1 px-3 py-3 text-center text-sm font-semibold"
+          className="wd-hint wd-hint-face flex flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-center text-[11px] font-semibold sm:gap-1 sm:px-3 sm:py-3 sm:text-sm"
           data-state={unlocked ? "available" : "locked"}
           data-just-unlocked={justUnlocked ? "true" : undefined}
           aria-hidden={isFlipped}
         >
-          <HintIcon name={icon} className="wd-hint-icon h-6 w-6 shrink-0" />
-          <span className="leading-tight">{stripAccents(label)}</span>
-          <span className="text-[11px] font-medium leading-tight opacity-85 sm:text-xs">
+          <HintIcon name={icon} className="wd-hint-icon h-5 w-5 shrink-0 sm:h-6 sm:w-6" />
+          <span className="line-clamp-2 leading-tight sm:line-clamp-none">{stripAccents(label)}</span>
+          <span className="text-[10px] font-medium leading-tight opacity-85 sm:text-xs">
             {hintStatusLabel(unlocked, remaining)}
           </span>
         </span>
         <span
-          className="wd-hint wd-hint-face wd-hint-back flex flex-col items-center justify-center px-3 py-3 text-center"
+          className="wd-hint wd-hint-face wd-hint-back flex flex-col max-sm:hidden items-center justify-center px-3 py-3 text-center"
           data-state="open"
           aria-hidden={!isFlipped}
           role="status"
@@ -112,15 +112,23 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
 
   const toggle = (key: string) => setFlipped((prev) => ({ ...prev, [key]: !prev[key] }));
 
+  const silhouetteUnlocked = Boolean(imageSrc) && guessCount >= silhouetteUnlockAfter;
+  // Mobile : les cartes restent petites (une seule rangée) et ne se retournent pas ;
+  // les indices ouverts s'affichent en dessous, en pleine largeur.
+  const openTiers = hintTiers.filter(
+    (tier, index) => flipped[tier.fieldKey] && guessCount >= getHintUnlockAfter(tier, index, interval)
+  );
+  const showOpenSilhouette = silhouetteUnlocked && Boolean(flipped[SILHOUETTE_KEY]);
+
   return (
     <div role="region" aria-label={stripAccents("Indices")} className="flex h-full flex-col">
-      <p className="mb-3 font-display text-sm font-bold uppercase tracking-[0.08em] text-gray-100">
+      <p className="mb-2 font-display text-xs font-bold uppercase tracking-[0.08em] text-gray-100 sm:mb-3 sm:text-sm">
         {stripAccents("Indices")}{" "}
-        <span className="font-sans text-xs font-medium normal-case tracking-normal text-gray-400">
+        <span className="font-sans text-[11px] font-medium normal-case tracking-normal text-gray-400 sm:text-xs">
           {stripAccents(`(un palier tous les ${interval} tentatives)`)}
         </span>
       </p>
-      <ul className="grid flex-1 auto-rows-fr grid-cols-2 gap-2 sm:grid-flow-col sm:auto-cols-fr sm:grid-cols-none">
+      <ul className="grid flex-1 auto-cols-fr grid-flow-col gap-1.5 sm:gap-2">
         {hintTiers.map((tier, index) => {
           const unlockAfter = getHintUnlockAfter(tier, index, interval);
           return (
@@ -151,7 +159,7 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
             <HintCard
               icon="FaUserSecret"
               label="Silhouette floutée"
-              unlocked={guessCount >= silhouetteUnlockAfter}
+              unlocked={silhouetteUnlocked}
               remaining={silhouetteUnlockAfter - guessCount}
               flipped={Boolean(flipped[SILHOUETTE_KEY])}
               onFlip={() => toggle(SILHOUETTE_KEY)}
@@ -174,6 +182,37 @@ export function GameHintsBar({ target, guessCount }: GameHintsBarProps) {
           </li>
         )}
       </ul>
+      {openTiers.length > 0 || showOpenSilhouette ? (
+        <ul className="mt-2 space-y-1.5 sm:hidden" role="status" aria-live="polite">
+          {openTiers.map((tier) => (
+            <li key={tier.fieldKey} className="wd-hint-reveal flex items-center gap-2 px-3 py-2">
+              <HintIcon name={tier.icon} className="h-4 w-4 shrink-0 text-[var(--acc)]" />
+              <span className="min-w-0 text-sm leading-snug [overflow-wrap:anywhere]">
+                <span className="text-gray-400">{stripAccents(tier.prompt)} : </span>
+                <b className="font-display text-gray-50">{stripAccents(formatHintValue(target[tier.fieldKey]))}</b>
+              </span>
+            </li>
+          ))}
+          {showOpenSilhouette && imageSrc ? (
+            <li className="wd-hint-reveal flex items-center gap-3 px-3 py-2">
+              <span
+                className="block h-16 w-16 shrink-0 overflow-hidden rounded-lg"
+                role="img"
+                aria-label={stripAccents("Image floutée du personnage")}
+              >
+                <img
+                  src={imageSrc}
+                  alt=""
+                  draggable={false}
+                  className="pointer-events-none h-full w-full select-none object-cover object-top"
+                  style={{ filter: "blur(3px)", transform: "scale(1.1)" }}
+                />
+              </span>
+              <span className="text-sm text-gray-400">{stripAccents("Silhouette floutée")}</span>
+            </li>
+          ) : null}
+        </ul>
+      ) : null}
     </div>
   );
 }
