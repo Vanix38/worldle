@@ -165,6 +165,30 @@
       },
       "description": "Œuvre de la 1ʳᵉ apparition à l'écran, dans l'ordre de sortie (films 1977 → 2019, puis séries 2019 → 2025). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
     },
+    "weapon": {
+      "header": "Arme",
+      "fonction": "Multivalue",
+      "description": "Armes qu'on le voit utiliser : Sabre laser, Arme de tir (blaster, arbalète wookiee, fusil…), Arme blanche (lance, vibrolame, électrobâton…) ou Aucune. Orange si au moins une arme est commune."
+    },
+    "era": {
+      "header": "Ère",
+      "fonction": "Multivalue",
+      "columnWidth": "medium",
+      "order": [
+        "Haute République",
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "description": "Époques où on le voit : Haute République (The Acolyte), Chute de la République (épisodes I à III), Règne de l'Empire (épisodes IV à VI, Rogue One, Solo, Andor, Obi-Wan Kenobi), Nouvelle République (The Mandalorian, Le Livre de Boba Fett, Ahsoka, Skeleton Crew), Premier Ordre (épisodes VII à IX). Orange si une ère est commune."
+    },
+    "appearances": {
+      "header": "Apparitions",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de films et d'épisodes de série où il apparaît (Wookieepedia) ; la flèche indique s'il apparaît plus ou moins souvent."
+    },
     "difficulty": {
       "header": "Difficulté",
       "fonction": "Comparaison",
@@ -210,6 +234,9 @@
     "force": 1.0,
     "status": 1.0,
     "firstAppearance": 1.0,
+    "weapon": 1.0,
+    "era": 1.0,
+    "appearances": 1.0,
     "difficulty": 1.0,
     "aliases": 0.638,
     "hint1": 1.0,
@@ -258,7 +285,16 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Seigneur Sith, ancien chevalier Jedi",
-      "hint2": "Père de Luke et Leia"
+      "hint2": "Père de Luke et Leia",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 17
     },
     {
       "id": "obi-wan-kenobi",
@@ -280,7 +316,15 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Maître Jedi, ermite sur Tatooine",
-      "hint2": "Maître d'Anakin, puis mentor de Luke"
+      "hint2": "Maître d'Anakin, puis mentor de Luke",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 12
     },
     {
       "id": "chewbacca",
@@ -301,7 +345,17 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Copilote du Faucon Millenium",
-      "hint2": "Fidèle compagnon de Han Solo"
+      "hint2": "Fidèle compagnon de Han Solo",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 9
     },
     {
       "id": "c-3po",
@@ -324,7 +378,17 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Droïde de protocole",
-      "hint2": "Construit par Anakin enfant"
+      "hint2": "Construit par Anakin enfant",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 13
     },
     {
       "id": "r2-d2",
@@ -347,7 +411,17 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Droïde astromécano",
-      "hint2": "Compagnon d'Anakin puis de Luke"
+      "hint2": "Compagnon d'Anakin puis de Luke",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 15
     },
     {
       "id": "luke-skywalker",
@@ -378,7 +452,18 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Chevalier Jedi, pilote rebelle",
-      "hint2": "Fils de Dark Vador"
+      "hint2": "Fils de Dark Vador",
+      "weapon": [
+        "Sabre laser",
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 14
     },
     {
       "id": "leia-organa",
@@ -412,7 +497,17 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Princesse, sénatrice puis générale",
-      "hint2": "Sœur jumelle de Luke"
+      "hint2": "Sœur jumelle de Luke",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 15
     },
     {
       "id": "han-solo",
@@ -443,7 +538,16 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Contrebandier, capitaine du Faucon Millenium",
-      "hint2": "Père de Kylo Ren"
+      "hint2": "Père de Kylo Ren",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 7
     },
     {
       "id": "owen-lars",
@@ -462,7 +566,15 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Fermier d'humidité",
-      "hint2": "Oncle de Luke"
+      "hint2": "Oncle de Luke",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "beru-lars",
@@ -483,7 +595,15 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Fermière d'humidité",
-      "hint2": "Tante de Luke"
+      "hint2": "Tante de Luke",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "grand-moff-tarkin",
@@ -503,7 +623,16 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Grand Moff, commandant de l'Étoile de la Mort",
-      "hint2": "Fait détruire Alderaan sous les yeux de Leia"
+      "hint2": "Fait détruire Alderaan sous les yeux de Leia",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "greedo",
@@ -520,7 +649,15 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Chasseur de primes",
-      "hint2": "Abattu par Han Solo à la cantina"
+      "hint2": "Abattu par Han Solo à la cantina",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "wedge-antilles",
@@ -540,7 +677,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Pilote de X-wing",
-      "hint2": "Survit aux deux Étoiles de la Mort"
+      "hint2": "Survit aux deux Étoiles de la Mort",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "capitaine-antilles",
@@ -559,7 +704,15 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Capitaine du Tantive IV",
-      "hint2": "Étranglé par Dark Vador"
+      "hint2": "Étranglé par Dark Vador",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "amiral-motti",
@@ -579,7 +732,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Amiral impérial",
-      "hint2": "Étranglé par Vador pour son manque de foi"
+      "hint2": "Étranglé par Vador pour son manque de foi",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "biggs-darklighter",
@@ -598,7 +758,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Pilote de X-wing",
-      "hint2": "Ami d'enfance de Luke"
+      "hint2": "Ami d'enfance de Luke",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "general-dodonna",
@@ -617,7 +784,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Général rebelle",
-      "hint2": "Prépare l'attaque de l'Étoile de la Mort"
+      "hint2": "Prépare l'attaque de l'Étoile de la Mort",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "ponda-baba",
@@ -633,7 +807,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Voyou",
-      "hint2": "Perd un bras à la cantina face à Obi-Wan"
+      "hint2": "Perd un bras à la cantina face à Obi-Wan",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "docteur-evazan",
@@ -653,7 +834,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chirurgien criminel",
-      "hint2": "Menace Luke à la cantina"
+      "hint2": "Menace Luke à la cantina",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "general-tagge",
@@ -673,7 +861,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Général impérial",
-      "hint2": "Doute de l'Étoile de la Mort en réunion"
+      "hint2": "Doute de l'Étoile de la Mort en réunion",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "garven-dreis",
@@ -693,7 +888,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Pilote, chef de l'escadron Rouge",
-      "hint2": "Mène l'attaque sur l'Étoile de la Mort"
+      "hint2": "Mène l'attaque sur l'Étoile de la Mort",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "jek-porkins",
@@ -714,7 +916,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Pilote de X-wing",
-      "hint2": "Rouge Six, abattu pendant la bataille de Yavin"
+      "hint2": "Rouge Six, abattu pendant la bataille de Yavin",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "r5-d4",
@@ -734,7 +943,16 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Droïde astromécano",
-      "hint2": "Droïde au motivateur défaillant vendu par les Jawas"
+      "hint2": "Droïde au motivateur défaillant vendu par les Jawas",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 13
     },
     {
       "id": "colonel-yularen",
@@ -754,7 +972,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Colonel du Bureau de sécurité impériale",
-      "hint2": "Assiste à la réunion de l'Étoile de la Mort"
+      "hint2": "Assiste à la réunion de l'Étoile de la Mort",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "palpatine",
@@ -789,7 +1014,16 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Empereur galactique, Seigneur Sith",
-      "hint2": "Maître de Dark Vador, grand-père de Rey"
+      "hint2": "Maître de Dark Vador, grand-père de Rey",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 7
     },
     {
       "id": "yoda",
@@ -818,7 +1052,17 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Grand Maître de l'Ordre Jedi",
-      "hint2": "Forme Luke sur Dagobah"
+      "hint2": "Forme Luke sur Dagobah",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République",
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 8
     },
     {
       "id": "boba-fett",
@@ -852,7 +1096,17 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Chasseur de primes, puis daïmio de Tatooine",
-      "hint2": "Clone non modifié de Jango Fett"
+      "hint2": "Clone non modifié de Jango Fett",
+      "weapon": [
+        "Arme de tir",
+        "Arme blanche"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 14
     },
     {
       "id": "lando-calrissian",
@@ -874,7 +1128,15 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Joueur et contrebandier, administrateur de Cloud City",
-      "hint2": "Ancien propriétaire du Faucon Millenium"
+      "hint2": "Ancien propriétaire du Faucon Millenium",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "lobot",
@@ -890,7 +1152,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Assistant de Lando à Cloud City",
-      "hint2": "Porte un implant cybernétique autour du crâne"
+      "hint2": "Porte un implant cybernétique autour du crâne",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "amiral-piett",
@@ -919,7 +1188,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Amiral de l'Exécuteur",
-      "hint2": "Remplace l'amiral Ozzel"
+      "hint2": "Remplace l'amiral Ozzel",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "bossk",
@@ -938,7 +1214,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chasseur de primes",
-      "hint2": "Engagé par Vador pour retrouver le Faucon"
+      "hint2": "Engagé par Vador pour retrouver le Faucon",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "ig-88",
@@ -957,7 +1240,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Droïde assassin chasseur de primes",
-      "hint2": "Engagé par Vador pour retrouver le Faucon"
+      "hint2": "Engagé par Vador pour retrouver le Faucon",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "amiral-ozzel",
@@ -977,7 +1267,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Amiral impérial",
-      "hint2": "Étranglé par Vador à distance"
+      "hint2": "Étranglé par Vador à distance",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "general-veers",
@@ -997,7 +1294,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Général impérial",
-      "hint2": "Mène l'assaut des AT-AT sur Hoth"
+      "hint2": "Mène l'assaut des AT-AT sur Hoth",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "capitaine-needa",
@@ -1017,7 +1321,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Capitaine impérial",
-      "hint2": "Présente ses excuses à Vador en personne"
+      "hint2": "Présente ses excuses à Vador en personne",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "dengar",
@@ -1033,7 +1344,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chasseur de primes",
-      "hint2": "Engagé par Vador pour retrouver le Faucon"
+      "hint2": "Engagé par Vador pour retrouver le Faucon",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "general-rieekan",
@@ -1052,7 +1370,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Général rebelle",
-      "hint2": "Commande la base Écho sur Hoth"
+      "hint2": "Commande la base Écho sur Hoth",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "4-lom",
@@ -1068,7 +1393,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Droïde chasseur de primes",
-      "hint2": "Associé de Zuckuss"
+      "hint2": "Associé de Zuckuss",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "zuckuss",
@@ -1084,7 +1416,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Chasseur de primes",
-      "hint2": "Associé de 4-LOM"
+      "hint2": "Associé de 4-LOM",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "hobbie-klivian",
@@ -1104,7 +1443,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Pilote de snowspeeder",
-      "hint2": "Membre de l'escadron Rogue sur Hoth"
+      "hint2": "Membre de l'escadron Rogue sur Hoth",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "jabba-le-hutt",
@@ -1124,7 +1470,17 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Seigneur du crime de Tatooine",
-      "hint2": "Étranglé par Leia avec sa chaîne"
+      "hint2": "Étranglé par Leia avec sa chaîne",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "amiral-ackbar",
@@ -1155,7 +1511,16 @@
       ],
       "difficulty": "Facile",
       "hint1": "Amiral de la flotte rebelle",
-      "hint2": "« C'est un piège ! »"
+      "hint2": "« C'est un piège ! »",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 5
     },
     {
       "id": "mon-mothma",
@@ -1173,7 +1538,16 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Sénatrice, puis cheffe de l'Alliance rebelle",
-      "hint2": "Finance la rébellion avec Luthen"
+      "hint2": "Finance la rébellion avec Luthen",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 23
     },
     {
       "id": "wicket",
@@ -1194,7 +1568,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Éclaireur ewok",
-      "hint2": "Trouve Leia dans la forêt d'Endor"
+      "hint2": "Trouve Leia dans la forêt d'Endor",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "bib-fortuna",
@@ -1219,7 +1601,16 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Majordome de Jabba, puis daïmio",
-      "hint2": "Abattu par Boba Fett"
+      "hint2": "Abattu par Boba Fett",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "salacious-b-crumb",
@@ -1238,7 +1629,15 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Bouffon de la cour de Jabba",
-      "hint2": "Singe-lézard qui ricane près de Jabba"
+      "hint2": "Singe-lézard qui ricane près de Jabba",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 2
     },
     {
       "id": "nien-nunb",
@@ -1264,7 +1663,15 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Copilote",
-      "hint2": "Copilote de Lando sur le Faucon à Endor"
+      "hint2": "Copilote de Lando sur le Faucon à Endor",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "max-rebo",
@@ -1283,7 +1690,15 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Claviériste",
-      "hint2": "Chef d'orchestre au palais de Jabba"
+      "hint2": "Chef d'orchestre au palais de Jabba",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "sy-snootles",
@@ -1299,7 +1714,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chanteuse",
-      "hint2": "Chanteuse du Max Rebo Band"
+      "hint2": "Chanteuse du Max Rebo Band",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "oola",
@@ -1315,7 +1737,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Danseuse",
-      "hint2": "Jetée au rancor par Jabba"
+      "hint2": "Jetée au rancor par Jabba",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "moff-jerjerrod",
@@ -1335,7 +1764,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Commandant de la seconde Étoile de la Mort",
-      "hint2": "Pressé par Vador de finir la station"
+      "hint2": "Pressé par Vador de finir la station",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "8d8",
@@ -1352,7 +1788,15 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Droïde fondeur et tortionnaire",
-      "hint2": "Torture les droïdes au palais de Jabba"
+      "hint2": "Torture les droïdes au palais de Jabba",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 6
     },
     {
       "id": "general-madine",
@@ -1371,7 +1815,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Général rebelle",
-      "hint2": "Planifie la mission sur Endor"
+      "hint2": "Planifie la mission sur Endor",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "malakili",
@@ -1387,7 +1838,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Dresseur du rancor",
-      "hint2": "Pleure la mort de son rancor"
+      "hint2": "Pleure la mort de son rancor",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "ev-9d9",
@@ -1403,7 +1861,15 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Superviseuse des droïdes de Jabba",
-      "hint2": "Assigne R2 et C-3PO à leurs postes"
+      "hint2": "Assigne R2 et C-3PO à leurs postes",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "logray",
@@ -1419,7 +1885,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Chaman ewok",
-      "hint2": "Veut faire rôtir Han et Luke"
+      "hint2": "Veut faire rôtir Han et Luke",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "padme-amidala",
@@ -1452,7 +1925,15 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Reine puis sénatrice de Naboo",
-      "hint2": "Épouse secrète d'Anakin, mère de Luke et Leia"
+      "hint2": "Épouse secrète d'Anakin, mère de Luke et Leia",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 4
     },
     {
       "id": "qui-gon-jinn",
@@ -1472,7 +1953,15 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Maître Jedi",
-      "hint2": "Maître d'Obi-Wan, découvre Anakin"
+      "hint2": "Maître d'Obi-Wan, découvre Anakin",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "mace-windu",
@@ -1502,7 +1991,14 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Affronte Palpatine dans son bureau"
+      "hint2": "Affronte Palpatine dans son bureau",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "dark-maul",
@@ -1523,7 +2019,15 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Seigneur Sith, puis chef de l'Aube écarlate",
-      "hint2": "Apprenti de Dark Sidious, tue Qui-Gon"
+      "hint2": "Apprenti de Dark Sidious, tue Qui-Gon",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "jar-jar-binks",
@@ -1544,7 +2048,14 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Paria gungan devenu représentant au Sénat",
-      "hint2": "Sauvé par Qui-Gon"
+      "hint2": "Sauvé par Qui-Gon",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "watto",
@@ -1560,7 +2071,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ferrailleur à Mos Espa",
-      "hint2": "Propriétaire d'Anakin et Shmi"
+      "hint2": "Propriétaire d'Anakin et Shmi",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "sebulba",
@@ -1576,7 +2094,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Pilote de module",
-      "hint2": "Rival d'Anakin à la course de Boonta"
+      "hint2": "Rival d'Anakin à la course de Boonta",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "nute-gunray",
@@ -1605,7 +2130,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Vice-roi de la Fédération du commerce",
-      "hint2": "Envahit Naboo sur ordre de Sidious"
+      "hint2": "Envahit Naboo sur ordre de Sidious",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "shmi-skywalker",
@@ -1635,7 +2167,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Esclave, puis fermière",
-      "hint2": "Mère d'Anakin"
+      "hint2": "Mère d'Anakin",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "boss-nass",
@@ -1654,7 +2193,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chef des Gungans",
-      "hint2": "Bannit puis réhabilite Jar Jar"
+      "hint2": "Bannit puis réhabilite Jar Jar",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "capitaine-panaka",
@@ -1675,7 +2221,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chef de la sécurité royale",
-      "hint2": "Protège la reine Amidala"
+      "hint2": "Protège la reine Amidala",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "ki-adi-mundi",
@@ -1704,7 +2257,15 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Abattu par ses clones sur Mygeeto"
+      "hint2": "Abattu par ses clones sur Mygeeto",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République",
+        "Chute de la République"
+      ],
+      "appearances": 4
     },
     {
       "id": "plo-koon",
@@ -1730,7 +2291,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Abattu en vol pendant l'Ordre 66"
+      "hint2": "Abattu en vol pendant l'Ordre 66",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "mas-amedda",
@@ -1747,7 +2315,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Vice-président du Sénat",
-      "hint2": "Fidèle de Palpatine"
+      "hint2": "Fidèle de Palpatine",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "rune-haako",
@@ -1773,7 +2348,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Conseiller juridique",
-      "hint2": "Bras droit de Nute Gunray"
+      "hint2": "Bras droit de Nute Gunray",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "sabe",
@@ -1789,7 +2371,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Servante royale",
-      "hint2": "Doublure de la reine Amidala"
+      "hint2": "Doublure de la reine Amidala",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "chancelier-valorum",
@@ -1809,7 +2398,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chancelier suprême",
-      "hint2": "Renversé par une motion d'Amidala"
+      "hint2": "Renversé par une motion d'Amidala",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "saesee-tiin",
@@ -1835,7 +2431,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Accompagne Windu pour arrêter Palpatine"
+      "hint2": "Accompagne Windu pour arrêter Palpatine",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "adi-gallia",
@@ -1852,7 +2455,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Cousine de Stass Allie"
+      "hint2": "Cousine de Stass Allie",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "depa-billaba",
@@ -1869,7 +2479,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Maîtresse de Kanan Jarrus"
+      "hint2": "Maîtresse de Kanan Jarrus",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "yaddle",
@@ -1886,7 +2503,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "De la même espèce que Yoda"
+      "hint2": "De la même espèce que Yoda",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "gouverneur-bibble",
@@ -1905,7 +2529,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Gouverneur de Naboo",
-      "hint2": "Conseiller de la reine Amidala"
+      "hint2": "Conseiller de la reine Amidala",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "ric-olie",
@@ -1921,7 +2552,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Pilote royal",
-      "hint2": "Pilote le vaisseau de la reine"
+      "hint2": "Pilote le vaisseau de la reine",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "aurra-sing",
@@ -1937,7 +2575,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chasseuse de primes",
-      "hint2": "Spectatrice de la course de Boonta"
+      "hint2": "Spectatrice de la course de Boonta",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "even-piell",
@@ -1954,7 +2599,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Jedi borgne au Conseil"
+      "hint2": "Jedi borgne au Conseil",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "yarael-poof",
@@ -1971,7 +2623,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Jedi au très long cou"
+      "hint2": "Jedi au très long cou",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "eeth-koth",
@@ -1988,7 +2647,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Zabrak siégeant au Conseil"
+      "hint2": "Zabrak siégeant au Conseil",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "oppo-rancisis",
@@ -2005,7 +2671,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Jedi au corps de serpent"
+      "hint2": "Jedi au corps de serpent",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "kitster",
@@ -2024,7 +2697,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Esclave à Mos Espa",
-      "hint2": "Meilleur ami d'Anakin enfant"
+      "hint2": "Meilleur ami d'Anakin enfant",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "ben-quadinaros",
@@ -2040,7 +2720,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Pilote de module",
-      "hint2": "Ne parvient pas à démarrer à la Boonta"
+      "hint2": "Ne parvient pas à démarrer à la Boonta",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "orn-free-taa",
@@ -2057,7 +2744,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Sénateur de Ryloth",
-      "hint2": "Sénateur corpulent proche de Palpatine"
+      "hint2": "Sénateur corpulent proche de Palpatine",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "passel-argente",
@@ -2082,7 +2776,14 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Magistrat de l'Alliance corporative",
-      "hint2": "Membre du Conseil séparatiste"
+      "hint2": "Membre du Conseil séparatiste",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 3
     },
     {
       "id": "onaconda-farr",
@@ -2098,7 +2799,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Sénateur de Rodia",
-      "hint2": "Sénateur rodien du temps de Padmé"
+      "hint2": "Sénateur rodien du temps de Padmé",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "comte-dooku",
@@ -2130,7 +2838,14 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Chef des Séparatistes, Seigneur Sith",
-      "hint2": "Ancien maître de Qui-Gon"
+      "hint2": "Ancien maître de Qui-Gon",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "jango-fett",
@@ -2150,7 +2865,14 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Chasseur de primes",
-      "hint2": "Modèle génétique des clones, père de Boba"
+      "hint2": "Modèle génétique des clones, père de Boba",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "bail-organa",
@@ -2171,7 +2893,15 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Sénateur d'Alderaan",
-      "hint2": "Père adoptif de Leia"
+      "hint2": "Père adoptif de Leia",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 9
     },
     {
       "id": "kit-fisto",
@@ -2197,7 +2927,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Accompagne Windu pour arrêter Palpatine"
+      "hint2": "Accompagne Windu pour arrêter Palpatine",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "aayla-secura",
@@ -2223,7 +2960,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Chevalier Jedi",
-      "hint2": "Abattue par ses clones sur Felucia"
+      "hint2": "Abattue par ses clones sur Felucia",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "zam-wesell",
@@ -2239,7 +2983,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Chasseuse de primes métamorphe",
-      "hint2": "Engagée par Jango Fett pour tuer Padmé"
+      "hint2": "Engagée par Jango Fett pour tuer Padmé",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "dexter-jettster",
@@ -2258,7 +3009,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Patron d'un diner sur Coruscant",
-      "hint2": "Vieil ami d'Obi-Wan"
+      "hint2": "Vieil ami d'Obi-Wan",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "poggle-le-bref",
@@ -2287,7 +3045,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Archiduc de Geonosis",
-      "hint2": "Fabrique les droïdes séparatistes"
+      "hint2": "Fabrique les droïdes séparatistes",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "shaak-ti",
@@ -2304,7 +3069,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Superviseuse des clones sur Kamino"
+      "hint2": "Superviseuse des clones sur Kamino",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "luminara-unduli",
@@ -2321,7 +3093,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi",
-      "hint2": "Maîtresse de Barriss Offee"
+      "hint2": "Maîtresse de Barriss Offee",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "agen-kolar",
@@ -2347,7 +3126,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Maître Jedi",
-      "hint2": "Tué par Palpatine dans son bureau"
+      "hint2": "Tué par Palpatine dans son bureau",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "jocasta-nu",
@@ -2364,7 +3150,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Archiviste du Temple Jedi",
-      "hint2": "Renseigne Obi-Wan sur Kamino"
+      "hint2": "Renseigne Obi-Wan sur Kamino",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "lama-su",
@@ -2380,7 +3173,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Premier ministre de Kamino",
-      "hint2": "Fait visiter l'usine de clones à Obi-Wan"
+      "hint2": "Fait visiter l'usine de clones à Obi-Wan",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "taun-we",
@@ -2396,7 +3196,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Administratrice kaminienne",
-      "hint2": "Assistante de Lama Su"
+      "hint2": "Assistante de Lama Su",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "wat-tambor",
@@ -2421,7 +3228,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Contremaître de la Techno Union",
-      "hint2": "Membre du Conseil séparatiste"
+      "hint2": "Membre du Conseil séparatiste",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "cliegg-lars",
@@ -2437,7 +3251,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Fermier d'humidité",
-      "hint2": "Époux de Shmi, père d'Owen"
+      "hint2": "Époux de Shmi, père d'Owen",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "capitaine-typho",
@@ -2456,7 +3277,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chef de la sécurité de Padmé",
-      "hint2": "Neveu du capitaine Panaka"
+      "hint2": "Neveu du capitaine Panaka",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "barriss-offee",
@@ -2473,7 +3301,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Padawan Jedi",
-      "hint2": "Apprentie de Luminara Unduli"
+      "hint2": "Apprentie de Luminara Unduli",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "stass-allie",
@@ -2499,7 +3334,14 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Maître Jedi",
-      "hint2": "Abattue à moto-jet sur Saleucami"
+      "hint2": "Abattue à moto-jet sur Saleucami",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "sly-moore",
@@ -2516,7 +3358,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Assistante du chancelier",
-      "hint2": "Ombre silencieuse de Palpatine"
+      "hint2": "Ombre silencieuse de Palpatine",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "ruwee-naberrie",
@@ -2532,7 +3381,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ancien enseignant",
-      "hint2": "Père de Padmé"
+      "hint2": "Père de Padmé",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 2
     },
     {
       "id": "dorme",
@@ -2548,7 +3404,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Servante de Padmé",
-      "hint2": "Veille sur Padmé à Coruscant"
+      "hint2": "Veille sur Padmé à Coruscant",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "general-grievous",
@@ -2567,7 +3430,14 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Commandant suprême des droïdes séparatistes",
-      "hint2": "Collectionne les sabres des Jedi qu'il tue"
+      "hint2": "Collectionne les sabres des Jedi qu'il tue",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "commandant-cody",
@@ -2588,7 +3458,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Commandant clone",
-      "hint2": "Exécute l'Ordre 66 contre Obi-Wan"
+      "hint2": "Exécute l'Ordre 66 contre Obi-Wan",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "breha-organa",
@@ -2607,7 +3484,15 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Reine d'Alderaan",
-      "hint2": "Mère adoptive de Leia"
+      "hint2": "Mère adoptive de Leia",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "commandant-gree",
@@ -2628,7 +3513,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Commandant clone",
-      "hint2": "Tente de tuer Yoda sur Kashyyyk"
+      "hint2": "Tente de tuer Yoda sur Kashyyyk",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "tarfful",
@@ -2644,7 +3536,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chef wookiee",
-      "hint2": "Aide Yoda à fuir Kashyyyk"
+      "hint2": "Aide Yoda à fuir Kashyyyk",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "coleman-kcaj",
@@ -2661,7 +3560,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Maître Jedi du Haut Conseil",
-      "hint2": "Siège au Conseil pendant la Guerre des clones"
+      "hint2": "Siège au Conseil pendant la Guerre des clones",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "commandant-bacara",
@@ -2682,7 +3588,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Commandant clone",
-      "hint2": "Exécute l'Ordre 66 contre Ki-Adi-Mundi"
+      "hint2": "Exécute l'Ordre 66 contre Ki-Adi-Mundi",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "tion-medon",
@@ -2698,7 +3611,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Administrateur de Pau City",
-      "hint2": "Indique à Obi-Wan où se cache Grievous"
+      "hint2": "Indique à Obi-Wan où se cache Grievous",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République"
+      ],
+      "appearances": 1
     },
     {
       "id": "rey",
@@ -2719,7 +3639,15 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Ferrailleuse devenue Jedi",
-      "hint2": "Petite-fille de Palpatine"
+      "hint2": "Petite-fille de Palpatine",
+      "weapon": [
+        "Sabre laser",
+        "Arme blanche"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 3
     },
     {
       "id": "finn",
@@ -2739,7 +3667,15 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Stormtrooper déserteur",
-      "hint2": "Déserte le Premier Ordre sur Jakku"
+      "hint2": "Déserte le Premier Ordre sur Jakku",
+      "weapon": [
+        "Arme de tir",
+        "Sabre laser"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 3
     },
     {
       "id": "poe-dameron",
@@ -2759,7 +3695,14 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Meilleur pilote de la Résistance",
-      "hint2": "Propriétaire de BB-8"
+      "hint2": "Propriétaire de BB-8",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 3
     },
     {
       "id": "kylo-ren",
@@ -2799,7 +3742,15 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Chevalier de Ren, puis Suprême Leader",
-      "hint2": "Fils de Han et Leia"
+      "hint2": "Fils de Han et Leia",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "bb-8",
@@ -2815,7 +3766,14 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Droïde astromécano sphérique",
-      "hint2": "Droïde de Poe Dameron"
+      "hint2": "Droïde de Poe Dameron",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 3
     },
     {
       "id": "snoke",
@@ -2844,7 +3802,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Suprême Leader du Premier Ordre",
-      "hint2": "Maître de Kylo Ren, créé par Palpatine"
+      "hint2": "Maître de Kylo Ren, créé par Palpatine",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "general-hux",
@@ -2873,7 +3838,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Général du Premier Ordre",
-      "hint2": "Rival de Kylo Ren, espion pour la Résistance"
+      "hint2": "Rival de Kylo Ren, espion pour la Résistance",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 3
     },
     {
       "id": "capitaine-phasma",
@@ -2901,7 +3873,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Capitaine des stormtroopers",
-      "hint2": "Ancienne supérieure de Finn"
+      "hint2": "Ancienne supérieure de Finn",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "maz-kanata",
@@ -2920,7 +3899,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Pirate, tenancière d'un château",
-      "hint2": "Garde le sabre de Luke"
+      "hint2": "Garde le sabre de Luke",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Chute de la République",
+        "Premier Ordre"
+      ],
+      "appearances": 4
     },
     {
       "id": "unkar-plutt",
@@ -2936,7 +3923,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ferrailleur à Jakku",
-      "hint2": "Exploite Rey en échange de portions"
+      "hint2": "Exploite Rey en échange de portions",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "lor-san-tekka",
@@ -2952,7 +3946,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Explorateur, croyant de la Force",
-      "hint2": "Remet à Poe un fragment de carte vers Luke"
+      "hint2": "Remet à Poe un fragment de carte vers Luke",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "kaydel-ko-connix",
@@ -2971,7 +3972,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Officière de la Résistance",
-      "hint2": "Bras droit de Leia en salle de commandement"
+      "hint2": "Bras droit de Leia en salle de commandement",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 3
     },
     {
       "id": "snap-wexley",
@@ -3001,7 +4009,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Pilote de X-wing",
-      "hint2": "Pilote et éclaireur de la Résistance"
+      "hint2": "Pilote et éclaireur de la Résistance",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "tasu-leech",
@@ -3017,7 +4032,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Chef du Kanjiklub",
-      "hint2": "Réclame une dette à Han Solo"
+      "hint2": "Réclame une dette à Han Solo",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "jessika-pava",
@@ -3036,7 +4058,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Pilote de X-wing",
-      "hint2": "Coéquipière de Poe dans l'escadron Noir"
+      "hint2": "Coéquipière de Poe dans l'escadron Noir",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "bazine-netal",
@@ -3052,7 +4081,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Espionne",
-      "hint2": "Avertit le Premier Ordre depuis le château de Maz"
+      "hint2": "Avertit le Premier Ordre depuis le château de Maz",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "sidon-ithano",
@@ -3068,7 +4104,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Capitaine pirate",
-      "hint2": "Pirate au casque rouge"
+      "hint2": "Pirate au casque rouge",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "docteur-kalonia",
@@ -3087,7 +4130,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Médecin de la Résistance",
-      "hint2": "Soigne Chewbacca blessé"
+      "hint2": "Soigne Chewbacca blessé",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "vicrul",
@@ -3112,7 +4162,14 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Chevalier de Ren",
-      "hint2": "Membre des Chevaliers de Ren"
+      "hint2": "Membre des Chevaliers de Ren",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "jyn-erso",
@@ -3133,7 +4190,15 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Rebelle, ancienne délinquante",
-      "hint2": "Fille de Galen Erso"
+      "hint2": "Fille de Galen Erso",
+      "weapon": [
+        "Arme de tir",
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "cassian-andor",
@@ -3156,7 +4221,14 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Espion rebelle",
-      "hint2": "Recruté par Luthen Rael"
+      "hint2": "Recruté par Luthen Rael",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 24
     },
     {
       "id": "k-2so",
@@ -3177,7 +4249,14 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Droïde de sécurité reprogrammé",
-      "hint2": "Droïde impérial reprogrammé par Cassian"
+      "hint2": "Droïde impérial reprogrammé par Cassian",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "chirrut-imwe",
@@ -3197,7 +4276,14 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Gardien des Whills aveugle",
-      "hint2": "Inséparable de Baze Malbus"
+      "hint2": "Inséparable de Baze Malbus",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "baze-malbus",
@@ -3217,7 +4303,14 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Ancien gardien des Whills, mercenaire",
-      "hint2": "Inséparable de Chirrut Îmwe"
+      "hint2": "Inséparable de Chirrut Îmwe",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "directeur-krennic",
@@ -3238,7 +4331,14 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Directeur des armes avancées",
-      "hint2": "Supervise la construction de l'Étoile de la Mort"
+      "hint2": "Supervise la construction de l'Étoile de la Mort",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "saw-gerrera",
@@ -3257,7 +4357,14 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Chef de guerre extrémiste",
-      "hint2": "Élève Jyn Erso après la mort de sa mère"
+      "hint2": "Élève Jyn Erso après la mort de sa mère",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 6
     },
     {
       "id": "bodhi-rook",
@@ -3277,7 +4384,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Pilote de cargo impérial déserteur",
-      "hint2": "Porte le message de Galen Erso"
+      "hint2": "Porte le message de Galen Erso",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "galen-erso",
@@ -3297,7 +4411,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Scientifique",
-      "hint2": "Père de Jyn, conçoit l'Étoile de la Mort"
+      "hint2": "Père de Jyn, conçoit l'Étoile de la Mort",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "chopper",
@@ -3317,7 +4438,15 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Droïde astromécano grincheux",
-      "hint2": "Droïde de Hera Syndulla"
+      "hint2": "Droïde de Hera Syndulla",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire",
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "lyra-erso",
@@ -3336,7 +4465,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Exploratrice",
-      "hint2": "Mère de Jyn"
+      "hint2": "Mère de Jyn",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "sergent-melshi",
@@ -3356,7 +4492,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Sergent rebelle",
-      "hint2": "Évadé de Narkina 5 avec Cassian"
+      "hint2": "Évadé de Narkina 5 avec Cassian",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 8
     },
     {
       "id": "amiral-raddus",
@@ -3375,7 +4518,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Amiral rebelle",
-      "hint2": "Commande la flotte rebelle à Scarif"
+      "hint2": "Commande la flotte rebelle à Scarif",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "general-draven",
@@ -3395,7 +4545,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chef du renseignement rebelle",
-      "hint2": "Ordonne à Cassian de tuer Galen Erso"
+      "hint2": "Ordonne à Cassian de tuer Galen Erso",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "edrio-deux-tubes",
@@ -3415,7 +4572,14 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Partisan",
-      "hint2": "Frère de Benthic"
+      "hint2": "Frère de Benthic",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "benthic-deux-tubes",
@@ -3436,7 +4600,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Partisan",
-      "hint2": "Frère d'Edrio"
+      "hint2": "Frère d'Edrio",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 6
     },
     {
       "id": "moroff",
@@ -3452,7 +4623,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Mercenaire partisan",
-      "hint2": "Garde de Saw Gerrera"
+      "hint2": "Garde de Saw Gerrera",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "pao",
@@ -3471,7 +4649,14 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Commando rebelle",
-      "hint2": "Membre de l'équipe Rogue One"
+      "hint2": "Membre de l'équipe Rogue One",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 2
     },
     {
       "id": "general-merrick",
@@ -3490,7 +4675,14 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Chef de l'escadron Bleu",
-      "hint2": "Mène les X-wings au-dessus de Scarif"
+      "hint2": "Mène les X-wings au-dessus de Scarif",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "rose-tico",
@@ -3509,7 +4701,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Mécanicienne de la Résistance",
-      "hint2": "Sœur de Paige Tico"
+      "hint2": "Sœur de Paige Tico",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 2
     },
     {
       "id": "vice-amirale-holdo",
@@ -3530,7 +4729,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Vice-amirale de la Résistance",
-      "hint2": "Sacrifie le Raddus en hyperespace"
+      "hint2": "Sacrifie le Raddus en hyperespace",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "dj",
@@ -3546,7 +4752,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Pirate informatique",
-      "hint2": "Trahit Finn et Rose à Canto Bight"
+      "hint2": "Trahit Finn et Rose à Canto Bight",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "paige-tico",
@@ -3562,7 +4775,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Mitrailleuse de bombardier",
-      "hint2": "Sœur de Rose Tico"
+      "hint2": "Sœur de Rose Tico",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "bb-9e",
@@ -3578,7 +4798,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Droïde astromécano",
-      "hint2": "Version noire de BB-8 au service du Premier Ordre"
+      "hint2": "Version noire de BB-8 au service du Premier Ordre",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "tallissan-lintra",
@@ -3597,7 +4824,14 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Pilote d'A-wing",
-      "hint2": "Cheffe de l'escadron Bleu"
+      "hint2": "Cheffe de l'escadron Bleu",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "tobias-beckett",
@@ -3616,7 +4850,14 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Voleur et contrebandier",
-      "hint2": "Mentor du jeune Han Solo"
+      "hint2": "Mentor du jeune Han Solo",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "qi-ra",
@@ -3632,7 +4873,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Lieutenante de l'Aube écarlate",
-      "hint2": "Amour de jeunesse de Han"
+      "hint2": "Amour de jeunesse de Han",
+      "weapon": [
+        "Arme blanche",
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "l3-37",
@@ -3651,7 +4900,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Droïde copilote militante",
-      "hint2": "Copilote de Lando"
+      "hint2": "Copilote de Lando",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "dryden-vos",
@@ -3670,7 +4926,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Chef de l'Aube écarlate",
-      "hint2": "Patron de Qi'ra et Beckett"
+      "hint2": "Patron de Qi'ra et Beckett",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "enfys-nest",
@@ -3686,7 +4949,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Cheffe des Cavaliers des nuages",
-      "hint2": "Pirate masquée qui traque Beckett"
+      "hint2": "Pirate masquée qui traque Beckett",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "val",
@@ -3702,7 +4972,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Voleuse",
-      "hint2": "Compagne de Beckett"
+      "hint2": "Compagne de Beckett",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "rio-durant",
@@ -3718,7 +4995,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Pilote",
-      "hint2": "Pilote à quatre bras de la bande de Beckett"
+      "hint2": "Pilote à quatre bras de la bande de Beckett",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "lady-proxima",
@@ -3737,7 +5021,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Cheffe de gang",
-      "hint2": "Exploite les orphelins de Corellia comme Han"
+      "hint2": "Exploite les orphelins de Corellia comme Han",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 1
     },
     {
       "id": "jannah",
@@ -3754,7 +5045,15 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ancienne stormtrooper, cavalière",
-      "hint2": "Cheffe de la Compagnie 77"
+      "hint2": "Cheffe de la Compagnie 77",
+      "weapon": [
+        "Arme blanche",
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "zorii-bliss",
@@ -3773,7 +5072,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Contrebandière d'épice",
-      "hint2": "Ancienne complice de Poe"
+      "hint2": "Ancienne complice de Poe",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "babu-frik",
@@ -3789,7 +5095,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mécanicien de droïdes",
-      "hint2": "Lit la mémoire de C-3PO"
+      "hint2": "Lit la mémoire de C-3PO",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "d-o",
@@ -3805,7 +5118,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Petit droïde à roue",
-      "hint2": "Trouvé dans le vaisseau d'Ochi"
+      "hint2": "Trouvé dans le vaisseau d'Ochi",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "general-pryde",
@@ -3826,7 +5146,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Allégeant général du Premier Ordre",
-      "hint2": "Ancien officier de l'Empire"
+      "hint2": "Ancien officier de l'Empire",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "ochi",
@@ -3846,7 +5173,14 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Assassin",
-      "hint2": "Chargé par Palpatine de ramener Rey enfant"
+      "hint2": "Chargé par Palpatine de ramener Rey enfant",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "beaumont-kin",
@@ -3862,7 +5196,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Historien de la Résistance",
-      "hint2": "Explique la piste du Sith wayfinder"
+      "hint2": "Explique la piste du Sith wayfinder",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Premier Ordre"
+      ],
+      "appearances": 1
     },
     {
       "id": "din-djarin",
@@ -3885,7 +5226,15 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Chasseur de primes mandalorien",
-      "hint2": "Père adoptif de Grogu"
+      "hint2": "Père adoptif de Grogu",
+      "weapon": [
+        "Arme de tir",
+        "Arme blanche"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 27
     },
     {
       "id": "grogu",
@@ -3907,7 +5256,14 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Enfant sensible à la Force",
-      "hint2": "Fils adoptif de Din Djarin"
+      "hint2": "Fils adoptif de Din Djarin",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 25
     },
     {
       "id": "greef-karga",
@@ -3927,7 +5283,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Chef de la guilde, puis magistrat",
-      "hint2": "Recrute Din Djarin sur Nevarro"
+      "hint2": "Recrute Din Djarin sur Nevarro",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 11
     },
     {
       "id": "kuiil",
@@ -3952,7 +5315,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Fermier d'humidité",
-      "hint2": "« J'ai dit ! »"
+      "hint2": "« J'ai dit ! »",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 4
     },
     {
       "id": "ig-11",
@@ -3980,7 +5350,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Droïde chasseur de primes reprogrammé",
-      "hint2": "Reprogrammé par Kuiil pour protéger Grogu"
+      "hint2": "Reprogrammé par Kuiil pour protéger Grogu",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 6
     },
     {
       "id": "l-armuriere",
@@ -4000,7 +5377,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Forgeronne et cheffe de la tribu",
-      "hint2": "Guide spirituel de Din Djarin"
+      "hint2": "Guide spirituel de Din Djarin",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 10
     },
     {
       "id": "le-client",
@@ -4029,7 +5413,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Agent impérial",
-      "hint2": "Commande l'enlèvement de Grogu"
+      "hint2": "Commande l'enlèvement de Grogu",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "docteur-pershing",
@@ -4050,7 +5441,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Scientifique cloneur",
-      "hint2": "Mène des expériences sur Grogu"
+      "hint2": "Mène des expériences sur Grogu",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "le-mythrol",
@@ -4070,7 +5468,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Fugitif, puis comptable",
-      "hint2": "Première prime capturée par Mando"
+      "hint2": "Première prime capturée par Mando",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 2
     },
     {
       "id": "paz-vizsla",
@@ -4098,7 +5503,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Guerrier mandalorien",
-      "hint2": "Descendant de Tarre Vizsla"
+      "hint2": "Descendant de Tarre Vizsla",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "cara-dune",
@@ -4118,7 +5530,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ancienne rebelle devenue marshal",
-      "hint2": "Combat aux côtés de Mando sur Sorgan"
+      "hint2": "Combat aux côtés de Mando sur Sorgan",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "fennec-shand",
@@ -4138,7 +5557,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Mercenaire et tireuse d'élite",
-      "hint2": "Bras droit de Boba Fett"
+      "hint2": "Bras droit de Boba Fett",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 11
     },
     {
       "id": "peli-motto",
@@ -4157,7 +5583,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Mécanicienne de Mos Eisley",
-      "hint2": "Garde le vaisseau de Mando au hangar 3-5"
+      "hint2": "Garde le vaisseau de Mando au hangar 3-5",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "dame-grenouille",
@@ -4177,7 +5610,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Passagère",
-      "hint2": "Transporte ses œufs jusqu'à son mari"
+      "hint2": "Transporte ses œufs jusqu'à son mari",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "toro-calican",
@@ -4196,7 +5636,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Chasseur de primes débutant",
-      "hint2": "Tente de livrer Fennec Shand"
+      "hint2": "Tente de livrer Fennec Shand",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "migs-mayfeld",
@@ -4216,7 +5663,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ancien tireur d'élite impérial, mercenaire",
-      "hint2": "Libéré de prison pour infiltrer Morak"
+      "hint2": "Libéré de prison pour infiltrer Morak",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "zero",
@@ -4235,7 +5689,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Droïde pilote",
-      "hint2": "Pilote de l'équipe de Ranzar Malk"
+      "hint2": "Pilote de l'équipe de Ranzar Malk",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 2
     },
     {
       "id": "burg",
@@ -4251,7 +5712,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mercenaire",
-      "hint2": "Membre musclé de l'équipe de Ranzar Malk"
+      "hint2": "Membre musclé de l'équipe de Ranzar Malk",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "moff-gideon",
@@ -4280,7 +5748,15 @@
       ],
       "difficulty": "Facile",
       "hint1": "Moff impérial",
-      "hint2": "Veut le sang de Grogu"
+      "hint2": "Veut le sang de Grogu",
+      "weapon": [
+        "Sabre laser",
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 9
     },
     {
       "id": "cobb-vanth",
@@ -4299,7 +5775,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Marshal de Freetown",
-      "hint2": "Porte l'armure de Boba Fett"
+      "hint2": "Porte l'armure de Boba Fett",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "carson-teva",
@@ -4319,7 +5802,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Pilote de la Nouvelle République",
-      "hint2": "Capitaine de X-wing qui croise Mando"
+      "hint2": "Capitaine de X-wing qui croise Mando",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "bo-katan-kryze",
@@ -4338,7 +5828,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Héritière du trône de Mandalore",
-      "hint2": "Reprend le Sabre noir"
+      "hint2": "Reprend le Sabre noir",
+      "weapon": [
+        "Arme de tir",
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 10
     },
     {
       "id": "koska-reeves",
@@ -4357,7 +5855,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Guerrière mandalorienne",
-      "hint2": "Membre des Nite Owls de Bo-Katan"
+      "hint2": "Membre des Nite Owls de Bo-Katan",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "axe-woves",
@@ -4373,7 +5878,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Guerrier mandalorien",
-      "hint2": "Lieutenant de Bo-Katan"
+      "hint2": "Lieutenant de Bo-Katan",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 4
     },
     {
       "id": "elia-kane",
@@ -4393,7 +5905,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Officière impériale infiltrée",
-      "hint2": "Bras droit de Moff Gideon"
+      "hint2": "Bras droit de Moff Gideon",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "ahsoka-tano",
@@ -4416,7 +5935,14 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Ancienne Jedi",
-      "hint2": "Ancienne apprentie d'Anakin"
+      "hint2": "Ancienne apprentie d'Anakin",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 10
     },
     {
       "id": "morgan-elsbeth",
@@ -4445,7 +5971,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Magistrate de Calodan",
-      "hint2": "Servante de Thrawn"
+      "hint2": "Servante de Thrawn",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "valin-hess",
@@ -4461,7 +5994,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Officier impérial",
-      "hint2": "Commande la raffinerie de Morak"
+      "hint2": "Commande la raffinerie de Morak",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "garsa-fwip",
@@ -4486,7 +6026,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Propriétaire du Sanctuaire",
-      "hint2": "Tenancière de cantina à Mos Espa"
+      "hint2": "Tenancière de cantina à Mos Espa",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 4
     },
     {
       "id": "le-majordome",
@@ -4506,7 +6053,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Majordome du maire",
-      "hint2": "Ricane devant Boba Fett"
+      "hint2": "Ricane devant Boba Fett",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "krrsantan",
@@ -4527,7 +6081,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chasseur de primes wookiee",
-      "hint2": "Garde du corps engagé par Boba Fett"
+      "hint2": "Garde du corps engagé par Boba Fett",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "mok-shaiz",
@@ -4552,7 +6113,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Maire de Mos Espa",
-      "hint2": "Envoie son majordome voir Boba Fett"
+      "hint2": "Envoie son majordome voir Boba Fett",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 2
     },
     {
       "id": "drash",
@@ -4568,7 +6136,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Membre d'un gang de Mods",
-      "hint2": "Rejoint Boba Fett avec Skad"
+      "hint2": "Rejoint Boba Fett avec Skad",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "skad",
@@ -4584,7 +6159,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Membre d'un gang de Mods",
-      "hint2": "Rejoint Boba Fett avec Drash"
+      "hint2": "Rejoint Boba Fett avec Drash",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "cad-bane",
@@ -4613,7 +6195,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Chasseur de primes",
-      "hint2": "Ancien mentor de Boba Fett"
+      "hint2": "Ancien mentor de Boba Fett",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 2
     },
     {
       "id": "reva",
@@ -4634,7 +6223,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Inquisitrice",
-      "hint2": "Rescapée de l'attaque du Temple, traque Obi-Wan"
+      "hint2": "Rescapée de l'attaque du Temple, traque Obi-Wan",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 6
     },
     {
       "id": "le-grand-inquisiteur",
@@ -4668,7 +6264,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Chef des Inquisiteurs",
-      "hint2": "Ancien garde du Temple Jedi"
+      "hint2": "Ancien garde du Temple Jedi",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 4
     },
     {
       "id": "cinquieme-frere",
@@ -4688,7 +6291,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Inquisiteur",
-      "hint2": "Rival de Reva"
+      "hint2": "Rival de Reva",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 4
     },
     {
       "id": "lola",
@@ -4707,7 +6317,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Petit droïde de compagnie",
-      "hint2": "Droïde de la jeune Leia"
+      "hint2": "Droïde de la jeune Leia",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 6
     },
     {
       "id": "quatrieme-sur",
@@ -4727,7 +6344,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Inquisitrice",
-      "hint2": "Traque les Jedi aux côtés du Cinquième Frère"
+      "hint2": "Traque les Jedi aux côtés du Cinquième Frère",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "haja-estree",
@@ -4746,7 +6370,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Escroc se faisant passer pour un Jedi",
-      "hint2": "Envoie Obi-Wan sur Daiyu"
+      "hint2": "Envoie Obi-Wan sur Daiyu",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "tala-durith",
@@ -4775,7 +6406,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Officière impériale infiltrée",
-      "hint2": "Membre du réseau du Chemin caché"
+      "hint2": "Membre du réseau du Chemin caché",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "ned-b",
@@ -4800,7 +6438,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Droïde chargeur",
-      "hint2": "Droïde de Tala Durith"
+      "hint2": "Droïde de Tala Durith",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "kawlan-roken",
@@ -4819,7 +6464,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chef du Chemin caché",
-      "hint2": "Organise la fuite des Jedi"
+      "hint2": "Organise la fuite des Jedi",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "syril-karn",
@@ -4847,7 +6499,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Inspecteur zélé",
-      "hint2": "Traque Cassian depuis Ferrix"
+      "hint2": "Traque Cassian depuis Ferrix",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 17
     },
     {
       "id": "bix-caleen",
@@ -4867,7 +6526,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Mécanicienne et revendeuse",
-      "hint2": "Amie et compagne de Cassian"
+      "hint2": "Amie et compagne de Cassian",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 17
     },
     {
       "id": "b2emo",
@@ -4886,7 +6552,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Droïde de récupération",
-      "hint2": "Droïde de la famille Andor"
+      "hint2": "Droïde de la famille Andor",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 11
     },
     {
       "id": "brasso",
@@ -4911,7 +6584,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Ouvrier de Ferrix",
-      "hint2": "Ami fidèle de Cassian"
+      "hint2": "Ami fidèle de Cassian",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 9
     },
     {
       "id": "wilmon-paak",
@@ -4931,7 +6611,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Jeune rebelle de Ferrix",
-      "hint2": "Fils de Salman Paak"
+      "hint2": "Fils de Salman Paak",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 14
     },
     {
       "id": "luthen-rael",
@@ -4960,7 +6647,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Antiquaire, chef d'un réseau rebelle",
-      "hint2": "Recrute Cassian Andor"
+      "hint2": "Recrute Cassian Andor",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 18
     },
     {
       "id": "maarva-andor",
@@ -4989,7 +6683,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Récupératrice de Ferrix",
-      "hint2": "Mère adoptive de Cassian"
+      "hint2": "Mère adoptive de Cassian",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 8
     },
     {
       "id": "linus-mosk",
@@ -5008,7 +6709,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Sergent de la sécurité Pre-Mor",
-      "hint2": "Accompagne Syril sur Ferrix"
+      "hint2": "Accompagne Syril sur Ferrix",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "clem-andor",
@@ -5027,7 +6735,14 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Récupérateur",
-      "hint2": "Père adoptif de Cassian"
+      "hint2": "Père adoptif de Cassian",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "dedra-meero",
@@ -5046,7 +6761,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Superviseuse du Bureau de sécurité impériale",
-      "hint2": "Obsédée par la piste d'Axis"
+      "hint2": "Obsédée par la piste d'Axis",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 20
     },
     {
       "id": "kleya-marki",
@@ -5065,7 +6787,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Assistante d'antiquaire, espionne",
-      "hint2": "Bras droit de Luthen Rael"
+      "hint2": "Bras droit de Luthen Rael",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 16
     },
     {
       "id": "vel-sartha",
@@ -5084,7 +6813,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Cheffe rebelle",
-      "hint2": "Cousine de Mon Mothma"
+      "hint2": "Cousine de Mon Mothma",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 15
     },
     {
       "id": "karis-nemik",
@@ -5112,7 +6848,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Jeune rebelle idéaliste",
-      "hint2": "Auteur d'un manifeste"
+      "hint2": "Auteur d'un manifeste",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "major-partagaz",
@@ -5141,7 +6884,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Chef du Bureau de sécurité impériale",
-      "hint2": "Supérieur de Dedra Meero"
+      "hint2": "Supérieur de Dedra Meero",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 16
     },
     {
       "id": "cinta-kaz",
@@ -5169,7 +6919,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Combattante rebelle",
-      "hint2": "Compagne de Vel Sartha"
+      "hint2": "Compagne de Vel Sartha",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 10
     },
     {
       "id": "arvel-skeen",
@@ -5197,7 +6954,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Rebelle",
-      "hint2": "Trahit l'équipe d'Aldhani"
+      "hint2": "Trahit l'équipe d'Aldhani",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "lonni-jung",
@@ -5226,7 +6990,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Agent double au Bureau de sécurité",
-      "hint2": "Informateur de Luthen"
+      "hint2": "Informateur de Luthen",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 10
     },
     {
       "id": "perrin-fertha",
@@ -5245,7 +7016,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mondain",
-      "hint2": "Mari de Mon Mothma"
+      "hint2": "Mari de Mon Mothma",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 11
     },
     {
       "id": "blevin",
@@ -5261,7 +7039,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Superviseur du Bureau de sécurité impériale",
-      "hint2": "Rival de Dedra Meero"
+      "hint2": "Rival de Dedra Meero",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 5
     },
     {
       "id": "eedy-karn",
@@ -5280,7 +7065,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mère au foyer",
-      "hint2": "Mère de Syril Karn"
+      "hint2": "Mère de Syril Karn",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 9
     },
     {
       "id": "taramyn-barcona",
@@ -5306,7 +7098,14 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Ancien stormtrooper rebelle",
-      "hint2": "Membre de l'équipe d'Aldhani"
+      "hint2": "Membre de l'équipe d'Aldhani",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "leida-mothma",
@@ -5325,7 +7124,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Adolescente traditionaliste",
-      "hint2": "Fille de Mon Mothma"
+      "hint2": "Fille de Mon Mothma",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 9
     },
     {
       "id": "tay-kolma",
@@ -5353,7 +7159,14 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Banquier",
-      "hint2": "Ami d'enfance de Mon Mothma"
+      "hint2": "Ami d'enfance de Mon Mothma",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 7
     },
     {
       "id": "kino-loy",
@@ -5381,7 +7194,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Chef d'étage de la prison de Narkina 5",
-      "hint2": "« One way out ! »"
+      "hint2": "« One way out ! »",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 3
     },
     {
       "id": "davo-sculdun",
@@ -5400,7 +7220,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Banquier chandrilien",
-      "hint2": "Arrange le mariage de Leida Mothma"
+      "hint2": "Arrange le mariage de Leida Mothma",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 7
     },
     {
       "id": "vane",
@@ -5416,7 +7243,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Chef pirate",
-      "hint2": "Ancien lieutenant de Gorian Shard"
+      "hint2": "Ancien lieutenant de Gorian Shard",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "kelleran-beq",
@@ -5433,7 +7267,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Maître Jedi",
-      "hint2": "Sauve Grogu pendant l'Ordre 66"
+      "hint2": "Sauve Grogu pendant l'Ordre 66",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "zeb-orrelios",
@@ -5455,7 +7296,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Guerrier lasat",
-      "hint2": "Membre de l'équipage du Ghost"
+      "hint2": "Membre de l'équipage du Ghost",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "capitaine-pellaeon",
@@ -5476,7 +7324,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Capitaine impérial",
-      "hint2": "Siège au Conseil de l'ombre"
+      "hint2": "Siège au Conseil de l'ombre",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "commandant-hux",
@@ -5495,7 +7350,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Commandant impérial",
-      "hint2": "Père d'Armitage Hux"
+      "hint2": "Père d'Armitage Hux",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "hera-syndulla",
@@ -5516,7 +7378,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Générale de la Nouvelle République",
-      "hint2": "Mère de Jacen Syndulla"
+      "hint2": "Mère de Jacen Syndulla",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "sabine-wren",
@@ -5537,7 +7406,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Guerrière mandalorienne et artiste",
-      "hint2": "Apprentie d'Ahsoka"
+      "hint2": "Apprentie d'Ahsoka",
+      "weapon": [
+        "Arme de tir",
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "ezra-bridger",
@@ -5558,7 +7435,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Jedi exilé",
-      "hint2": "Apprenti de Kanan Jarrus"
+      "hint2": "Apprenti de Kanan Jarrus",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "baylan-skoll",
@@ -5578,7 +7462,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ancien Jedi mercenaire",
-      "hint2": "Maître de Shin Hati"
+      "hint2": "Maître de Shin Hati",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "huyang",
@@ -5594,7 +7485,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Droïde architecte de sabres",
-      "hint2": "Enseigne aux jeunes Jedi depuis des millénaires"
+      "hint2": "Enseigne aux jeunes Jedi depuis des millénaires",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "shin-hati",
@@ -5613,7 +7511,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mercenaire",
-      "hint2": "Apprentie de Baylan Skoll"
+      "hint2": "Apprentie de Baylan Skoll",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "marrok",
@@ -5639,7 +7544,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Ancien Inquisiteur mercenaire",
-      "hint2": "Guerrier masqué au service d'Elsbeth"
+      "hint2": "Guerrier masqué au service d'Elsbeth",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 4
     },
     {
       "id": "jacen-syndulla",
@@ -5658,7 +7570,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Enfant pilote",
-      "hint2": "Fils de Hera et Kanan"
+      "hint2": "Fils de Hera et Kanan",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "capitaine-rex",
@@ -5679,7 +7598,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Capitaine clone de la 501ᵉ",
-      "hint2": "Ancien frère d'armes d'Anakin et d'Ahsoka"
+      "hint2": "Ancien frère d'armes d'Anakin et d'Ahsoka",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 1
     },
     {
       "id": "thrawn",
@@ -5700,7 +7626,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Grand amiral impérial",
-      "hint2": "Ennemi juré d'Ezra"
+      "hint2": "Ennemi juré d'Ezra",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "capitaine-enoch",
@@ -5719,7 +7652,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Commandant des Night Troopers",
-      "hint2": "Garde du corps de Thrawn"
+      "hint2": "Garde du corps de Thrawn",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 3
     },
     {
       "id": "osha-aniseya",
@@ -5749,7 +7689,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ancienne padawan, mécanicienne",
-      "hint2": "Sœur jumelle de Mae"
+      "hint2": "Sœur jumelle de Mae",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 8
     },
     {
       "id": "mae-aniseya",
@@ -5769,7 +7716,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Assassine",
-      "hint2": "Sœur jumelle d'Osha"
+      "hint2": "Sœur jumelle d'Osha",
+      "weapon": [
+        "Arme blanche"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 8
     },
     {
       "id": "maitre-sol",
@@ -5798,7 +7752,14 @@
       ],
       "difficulty": "Facile",
       "hint1": "Maître Jedi",
-      "hint2": "Ancien maître d'Osha"
+      "hint2": "Ancien maître d'Osha",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 8
     },
     {
       "id": "qimir",
@@ -5820,7 +7781,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Seigneur Sith",
-      "hint2": "Maître de Mae"
+      "hint2": "Maître de Mae",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 6
     },
     {
       "id": "indara",
@@ -5840,7 +7808,14 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Maître Jedi",
-      "hint2": "Tuée par Mae dans une cantina"
+      "hint2": "Tuée par Mae dans une cantina",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 4
     },
     {
       "id": "jecki-lon",
@@ -5869,7 +7844,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Padawan",
-      "hint2": "Apprentie de Sol"
+      "hint2": "Apprentie de Sol",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 5
     },
     {
       "id": "yord-fandar",
@@ -5898,7 +7880,14 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Chevalier Jedi",
-      "hint2": "Ancien camarade d'Osha"
+      "hint2": "Ancien camarade d'Osha",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 5
     },
     {
       "id": "vernestra-rwoh",
@@ -5918,7 +7907,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Maître Jedi",
-      "hint2": "Supérieure de Sol au Temple"
+      "hint2": "Supérieure de Sol au Temple",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 5
     },
     {
       "id": "pip",
@@ -5934,7 +7930,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Petit droïde réparateur",
-      "hint2": "Droïde de compagnie d'Osha"
+      "hint2": "Droïde de compagnie d'Osha",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 6
     },
     {
       "id": "kelnacca",
@@ -5951,7 +7954,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi ermite",
-      "hint2": "Jedi wookiee vivant en reclus"
+      "hint2": "Jedi wookiee vivant en reclus",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 5
     },
     {
       "id": "torbin",
@@ -5968,7 +7978,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Maître Jedi méditant",
-      "hint2": "Ancien padawan de Sol"
+      "hint2": "Ancien padawan de Sol",
+      "weapon": [
+        "Sabre laser"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 4
     },
     {
       "id": "mere-aniseya",
@@ -5987,7 +8004,14 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Sorcière, cheffe de clan",
-      "hint2": "Mère d'Osha et Mae"
+      "hint2": "Mère d'Osha et Mae",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 2
     },
     {
       "id": "mere-koril",
@@ -6015,7 +8039,14 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Sorcière",
-      "hint2": "Compagne d'Aniseya"
+      "hint2": "Compagne d'Aniseya",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 2
     },
     {
       "id": "bazil",
@@ -6031,7 +8062,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Pisteur",
-      "hint2": "Aide les Jedi à suivre Mae"
+      "hint2": "Aide les Jedi à suivre Mae",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Haute République"
+      ],
+      "appearances": 4
     },
     {
       "id": "wim",
@@ -6047,7 +8085,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Écolier rêveur",
-      "hint2": "Fils de Wendle"
+      "hint2": "Fils de Wendle",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "neel",
@@ -6063,7 +8108,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Écolier",
-      "hint2": "Meilleur ami de Wim"
+      "hint2": "Meilleur ami de Wim",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "fern",
@@ -6079,7 +8131,14 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Écolière",
-      "hint2": "Fille de Fara"
+      "hint2": "Fille de Fara",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "jod-na-nawood",
@@ -6100,7 +8159,15 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Pirate se faisant passer pour un Jedi",
-      "hint2": "Libéré par les enfants d'At Attin"
+      "hint2": "Libéré par les enfants d'At Attin",
+      "weapon": [
+        "Sabre laser",
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "kb",
@@ -6116,7 +8183,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Écolière cybernétique",
-      "hint2": "Amie de Fern"
+      "hint2": "Amie de Fern",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "sm-33",
@@ -6132,7 +8206,14 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Droïde premier maître pirate",
-      "hint2": "Ancien second du capitaine Rennod"
+      "hint2": "Ancien second du capitaine Rennod",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 8
     },
     {
       "id": "brutus",
@@ -6157,7 +8238,14 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Pirate",
-      "hint2": "Lieutenant pirate de Jod"
+      "hint2": "Lieutenant pirate de Jod",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 6
     },
     {
       "id": "fara",
@@ -6173,7 +8261,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Superviseuse d'At Attin",
-      "hint2": "Mère de Fern"
+      "hint2": "Mère de Fern",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 5
     },
     {
       "id": "wendle",
@@ -6189,7 +8284,14 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Employé d'At Attin",
-      "hint2": "Père de Wim"
+      "hint2": "Père de Wim",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 6
     },
     {
       "id": "gunter",
@@ -6205,7 +8307,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Pirate",
-      "hint2": "Membre de l'équipage pirate"
+      "hint2": "Membre de l'équipage pirate",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 7
     },
     {
       "id": "kh-ymm",
@@ -6221,7 +8330,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Astronome ermite",
-      "hint2": "Aide les enfants à retrouver At Attin"
+      "hint2": "Aide les enfants à retrouver At Attin",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Nouvelle République"
+      ],
+      "appearances": 2
     },
     {
       "id": "erskin-semaj",
@@ -6237,7 +8353,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Officier rebelle",
-      "hint2": "Membre du commandement rebelle sur Yavin"
+      "hint2": "Membre du commandement rebelle sur Yavin",
+      "weapon": [
+        "Arme de tir"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 7
     },
     {
       "id": "lezine",
@@ -6253,7 +8376,14 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Militant du Front de Ghorman",
-      "hint2": "Organise la résistance sur Ghorman"
+      "hint2": "Organise la résistance sur Ghorman",
+      "weapon": [
+        "Aucune"
+      ],
+      "era": [
+        "Règne de l'Empire"
+      ],
+      "appearances": 4
     }
   ]
 }
