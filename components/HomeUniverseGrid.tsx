@@ -126,11 +126,11 @@ export function HomeUniverseGrid({ groups }: { groups: HomeUniverseGroup[] }) {
           </h2>
           <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 md:grid-cols-3">
             {g.items.map((u) => (
-              <li key={u.key}>
-                <Card padding="none" variant="outline" className="overflow-hidden rounded-2xl transition hover:-translate-y-0.5 hover:border-ocean-500 hover:shadow-[0_0_0_1px_rgba(169,155,255,.4),0_18px_40px_-18px_rgba(169,155,255,.6)]">
+              <li key={u.key} className="flex">
+                <Card padding="none" variant="outline" className="flex w-full flex-col overflow-hidden rounded-2xl transition hover:-translate-y-0.5 hover:border-ocean-500 hover:shadow-[0_0_0_1px_rgba(169,155,255,.4),0_18px_40px_-18px_rgba(169,155,255,.6)]">
                   <Link
                     href={u.href}
-                    className="relative flex min-h-[4.5rem] items-center justify-center overflow-hidden px-4 py-4 transition hover:border-ocean-500/50 hover:bg-gray-800/60 sm:min-h-[5rem] sm:px-5 sm:py-5"
+                    className="relative flex min-h-[7rem] flex-1 items-center justify-center overflow-hidden px-4 py-4 transition hover:border-ocean-500/50 hover:bg-gray-800/60 sm:min-h-[8.5rem] sm:px-5 sm:py-5"
                     style={{
                       ...(u.banner && {
                         backgroundImage: `linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url(${u.banner})`,
