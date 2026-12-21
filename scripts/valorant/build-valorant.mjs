@@ -37,6 +37,10 @@ const characters = rows.map((r) => {
     continent: r.continent,
     nature: r.nature,
     releaseYear: Number(r.releaseDate.slice(0, 4)),
+    mainType: r.mainType,
+    element: r.element.split("|"),
+    ultPoints: Number(r.ultPoints),
+    basic: slot("Grenade"),
     signature: slot("Ability2"),
     ultimate: slot(ULT_OVERRIDE[r.id] ?? "Ultimate"),
   };
@@ -47,7 +51,7 @@ const universe = {
   id: "valorant",
   name: "Valorant",
   hintInterval: 5,
-  gridFields: ["role", "gender", "origin", "continent", "nature", "releaseYear"],
+  gridFields: ["role", "gender", "origin", "continent", "nature", "releaseYear", "mainType", "element", "ultPoints"],
   fieldMapping: {
     gender: {
       header: "Genre",
@@ -90,17 +94,41 @@ const universe = {
         allSelectedSummary: "Toutes les années",
       },
     },
+    mainType: {
+      header: "Type de sort",
+      fonction: "Classique",
+      description:
+        "Type de sort principal de l'agent : Fumée, Soin, Dégâts, Mobilité, Pièges, Repérage, Aveuglement, Étourdissement, Neutralisation (coupe les capacités adverses) ou Protection.",
+    },
+    element: {
+      header: "Élément",
+      fonction: "Multivalue",
+      description:
+        "Élément ou thème de ses pouvoirs (Feu, Ombres, Eau, Son, Technologie…). Orange si au moins un élément est commun.",
+    },
+    ultPoints: {
+      header: "Coût ultime",
+      fonction: "ComparaisonChiffre",
+      columnWidth: "small",
+      description: "Points d'ultime nécessaires (patch actuel, d'après le wiki Valorant). La flèche indique si l'ultime coûte plus ou moins.",
+    },
+    basic: {
+      header: "Capacité C",
+      fonction: "Indice",
+      description: "Indice 1 : nom français de la capacité de la touche C.",
+      hint: { prompt: "Capacité C", icon: "FaCube", order: 1 },
+    },
     signature: {
       header: "Signature",
       fonction: "Indice",
-      description: "Indice 1 : nom français de la capacité signature (touche E).",
-      hint: { prompt: "Capacité signature", icon: "FaCrosshairs", order: 1 },
+      description: "Indice 2 : nom français de la capacité signature (touche E).",
+      hint: { prompt: "Capacité signature", icon: "FaCrosshairs", order: 2 },
     },
     ultimate: {
       header: "Ultime",
       fonction: "Indice",
-      description: "Indice 2 : nom français de l'ultime (Viper : son passif, l'ultime contient son nom).",
-      hint: { prompt: "Ultime", icon: "FaBolt", order: 2 },
+      description: "Indice 3 : nom français de l'ultime (Viper : son passif, l'ultime contient son nom).",
+      hint: { prompt: "Ultime", icon: "FaBolt", order: 3 },
     },
     aliases: {
       header: "Alias",

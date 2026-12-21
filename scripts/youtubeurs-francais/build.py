@@ -46,6 +46,25 @@ def difficulty(cid, subs):
     if subs >= 1: return "Difficile"
     return "Impossible"
 
+# youtube-stats.tsv : vidéos, vues totales, vidéo la plus vue (relevés YouTube du 21/12/2026) et compte Twitch.
+STATS = {}
+for line in (Path(__file__).parent / "youtube-stats.tsv").read_text(encoding="utf-8").splitlines():
+    if not line.strip() or line.startswith("#"): continue
+    n, _cid, vids, views, top, twitch = (line.split("\t") + [""] * 6)[:6]
+    STATS[n] = (vids, views, top, twitch)
+
+# Noms à masquer dans le titre de la vidéo la plus vue (en plus du nom, des alias et du vrai nom).
+MASK_EXTRA = {
+    "Léna Situations": ["Lena Situations"], "Rémi Gaillard": ["REMI GAILLARD"], "Théodort": ["THEODORT"],
+    "Fuze III": ["FUZE"], "Loris Giuliano": ["LORIS"], "Juju Fitcats": ["Juju Fitcats"],
+}
+
+def mask_title(title, words):
+    for w in sorted({w for w in words if w and len(w) > 2}, key=len, reverse=True):
+        title = re.sub(re.escape(w), "…", title, flags=re.I)
+    title = re.sub(r"(…\s*)+", "… ", title)
+    return re.sub(r"…\s+([)\]])", r"…\1", title).strip()
+
 chars = []
 for line in (Path(__file__).parent / "roster.tsv").read_text(encoding="utf-8").splitlines():
     if not line.strip(): continue
@@ -70,6 +89,12 @@ for line in (Path(__file__).parent / "roster.tsv").read_text(encoding="utf-8").s
         "realName": real if real != "?" else "Non communiqué",
     })
     if real == name: c["realName"] = "C'est son vrai nom"
+    vids, views, top, twitch = STATS[name]
+    c["videos"] = int(vids) if vids != "?" else "?"
+    c["views"] = round(int(views) / 1e9, 2) if views != "?" else "?"
+    c["twitch"] = "Oui" if twitch else "Non"
+    words = [name, real, *aliases, *MASK_EXTRA.get(name, [])] + (real.split() if real != "?" else [])
+    c["topVideo"] = mask_title(top, words) if top != "?" else "Aucune vidéo publique sur sa chaîne"
     chars.append(c)
 
 data = {
@@ -77,7 +102,7 @@ data = {
     "name": "YouTubeurs français",
     "category": "personnalites",
     "hintInterval": 4,
-    "gridFields": ["gender", "content", "birthRegion", "birthYear", "debutYear", "subscribers"],
+    "gridFields": ["gender", "content", "birthRegion", "birthYear", "debutYear", "subscribers", "videos", "views", "twitch"],
     "fieldMapping": {
         "gender": {"header": "Genre", "fonction": "Classique", "columnWidth": "small",
                    "description": "Homme ou Femme."},
@@ -89,6 +114,12 @@ data = {
                       "description": "Année de création de la chaîne YouTube principale (« Actif depuis » sur YouTube)."},
         "subscribers": {"header": "Abonnés (M)", "fonction": "ComparaisonChiffre", "columnWidth": "small",
                         "description": "Abonnés de la chaîne principale, en millions (relevé de décembre 2026). Une chaîne commune (McFly et Carlito, Vilebrequin) compte pour les deux."},
+        "videos": {"header": "Vidéos", "fonction": "ComparaisonChiffre", "columnWidth": "small",
+                   "description": "Nombre de vidéos publiées sur la chaîne principale (relevé YouTube du 21 décembre 2026). « ? » si la chaîne n'affiche plus de vidéos."},
+        "views": {"header": "Vues (Md)", "fonction": "ComparaisonChiffre", "columnWidth": "small",
+                  "description": "Vues totales de la chaîne principale, en milliards (relevé YouTube du 21 décembre 2026)."},
+        "twitch": {"header": "Twitch", "fonction": "Classique", "columnWidth": "small",
+                   "description": "Oui s'il ou elle a une chaîne Twitch à son nom (plus de 10 000 followers)."},
         "birthRegion": {"header": "Région", "fonction": "Classique",
                         "description": "Région de naissance (régions actuelles). « Étranger » si né hors de France, « Outre-mer » pour les DROM, « ? » si inconnue."},
         "difficulty": {"header": "Difficulté", "fonction": "Comparaison", "columnWidth": "small",
@@ -99,8 +130,11 @@ data = {
         "birthCity": {"header": "Indice 1", "fonction": "Indice",
                       "hint": {"prompt": "Ville de naissance", "icon": "FaCity", "order": 1},
                       "description": "Ville de naissance (Wikidata)."},
-        "realName": {"header": "Indice 2", "fonction": "Indice",
-                     "hint": {"prompt": "Vrai nom", "icon": "FaIdCard", "order": 2},
+        "topVideo": {"header": "Indice 2", "fonction": "Indice",
+                     "hint": {"prompt": "Vidéo la plus vue", "icon": "FaYoutube", "order": 2},
+                     "description": "Titre de sa vidéo la plus vue (hors Shorts), son nom masqué par « … »."},
+        "realName": {"header": "Indice 3", "fonction": "Indice",
+                     "hint": {"prompt": "Vrai nom", "icon": "FaIdCard", "order": 3},
                      "description": "Vrai nom quand il est public."},
     },
     "characters": chars,
