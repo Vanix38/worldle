@@ -8,9 +8,9 @@
 export type UniverseCategory = "anime" | "jeux-video" | "films-series" | "personnalites" | "melanges" | "autres";
 
 export const UNIVERSE_CATEGORIES: { id: UniverseCategory; label: string }[] = [
-  { id: "anime", label: "Anime / Manga" },
   { id: "jeux-video", label: "Jeux vidéo" },
   { id: "films-series", label: "Films & séries" },
+  { id: "anime", label: "Anime / Manga" },
   { id: "personnalites", label: "Personnalités" },
   { id: "melanges", label: "Mélanges" },
   { id: "autres", label: "Autres" },
