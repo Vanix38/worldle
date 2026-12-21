@@ -140,3 +140,5 @@ if __name__ == "__main__":
         images(sys.argv[2])
     else:
         build()
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "extra-fields", "apply.py"), "re-zero"], check=True)
