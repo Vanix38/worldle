@@ -156,3 +156,6 @@ def build(images=None):
 if __name__ == "__main__":
     img = sys.argv[sys.argv.index("--images") + 1] if "--images" in sys.argv else None
     build(img)
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(HERE, "gen-extra-fields.py")], check=True)
+    subprocess.run([sys.executable, os.path.join(HERE, "..", "extra-fields", "apply.py"), "star-wars"], check=True)

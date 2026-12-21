@@ -107,6 +107,29 @@
       "fonction": "Multivalue",
       "description": "Équipe ou organisation à sa 1ʳᵉ apparition (Les Sept, Vought, The Boys, Payback, Godolkin, Les Bois, Teenage Kix…). « Aucune » sinon. Orange si une affiliation est commune."
     },
+    "episodes": {
+      "header": "Épisodes",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre d'épisodes (The Boys et Gen V) où il apparaît, d'après le wiki ; la flèche indique s'il apparaît plus ou moins souvent."
+    },
+    "profession": {
+      "header": "Profession",
+      "fonction": "Classique",
+      "description": "Super-héros, Étudiant (Godolkin, lycée), Vought (employés et dirigeants), Gouvernement (politique, CIA, armée, police), Justicier (les Boys), Enseignant (Godolkin), Scientifique ou médecin, Religieux, Criminel, Civil ou Aucune (animaux)."
+    },
+    "ageGroup": {
+      "header": "Âge",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Enfant",
+        "Jeune",
+        "Adulte",
+        "Âgé"
+      ],
+      "description": "Tranche d'âge à l'écran : Enfant, Jeune (ado ou étudiant), Adulte ou Âgé ; la flèche indique s'il est plus jeune ou plus vieux."
+    },
     "status": {
       "header": "Statut",
       "fonction": "Classique",
@@ -157,6 +180,9 @@
     "nature": 1.0,
     "powers": 1.0,
     "affiliation": 1.0,
+    "episodes": 1.0,
+    "profession": 1.0,
+    "ageGroup": 1.0,
     "status": 1.0,
     "difficulty": 1.0,
     "aliases": 0.434,
@@ -202,7 +228,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Justicier, chef des Boys",
-      "hint2": "Aucun pouvoir (ancien des forces spéciales)"
+      "hint2": "Aucun pouvoir (ancien des forces spéciales)",
+      "episodes": 41,
+      "profession": "Justicier",
+      "ageGroup": "Adulte"
     },
     {
       "id": "a-train",
@@ -242,7 +271,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Super-héros",
-      "hint2": "Super-vitesse dopée au Composé V"
+      "hint2": "Super-vitesse dopée au Composé V",
+      "episodes": 34,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "black-noir",
@@ -280,7 +312,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Super-héros, assassin muet",
-      "hint2": "Force, agilité et guérison accélérée, ne parle jamais"
+      "hint2": "Force, agilité et guérison accélérée, ne parle jamais",
+      "episodes": 19,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "becca-butcher",
@@ -315,7 +350,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Ancienne employée de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 12,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "ashley-barrett",
@@ -357,7 +395,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Directrice des relations talents de Vought",
-      "hint2": "Aucun pouvoir à ses débuts"
+      "hint2": "Aucun pouvoir à ses débuts",
+      "episodes": 40,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "angle-mort",
@@ -391,7 +432,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héros",
-      "hint2": "Ouïe surdéveloppée, se bat les yeux bandés"
+      "hint2": "Ouïe surdéveloppée, se bat les yeux bandés",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "big-game",
@@ -416,7 +460,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héros",
-      "hint2": "Force surhumaine"
+      "hint2": "Force surhumaine",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "alastair-adana",
@@ -448,7 +495,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Président de l'Église du Collectif",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Religieux",
+      "ageGroup": "Âgé"
     },
     {
       "id": "anika",
@@ -482,7 +532,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Analyste criminelle chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "anthony",
@@ -505,7 +558,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ami d'enfance de Hughie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "blue-hawk",
@@ -538,7 +594,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héros",
-      "hint2": "Force et peau quasi indestructible"
+      "hint2": "Force et peau quasi indestructible",
+      "episodes": 3,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "also-ashley",
@@ -571,7 +630,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Assistante d'Ashley Barrett",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "black-noir-ii",
@@ -612,7 +674,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Super-héros, nouveau Black Noir",
-      "hint2": "Force et vol, sous le costume de Black Noir"
+      "hint2": "Force et vol, sous le costume de Black Noir",
+      "episodes": 15,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "aleksy-lutz",
@@ -637,7 +702,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Propriétaire immobilier",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "bill-marsh",
@@ -669,7 +737,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Membre du conseil d'administration de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Vought",
+      "ageGroup": "Âgé"
     },
     {
       "id": "barbara",
@@ -692,7 +763,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Responsable de l'analyse criminelle de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "big-chief-apache",
@@ -715,7 +789,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Ancien super-héros de l'âge d'or",
-      "hint2": "Force et résistance surhumaines"
+      "hint2": "Force et résistance surhumaines",
+      "episodes": 2,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "ambrosius",
@@ -749,7 +826,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Pieuvre de l'Homme-poisson",
-      "hint2": "Aucun (pieuvre qui « parle » à l'Homme-poisson)"
+      "hint2": "Aucun (pieuvre qui « parle » à l'Homme-poisson)",
+      "episodes": 2,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "andre-anderson",
@@ -783,7 +863,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Contrôle du métal par magnétisme"
+      "hint2": "Contrôle du métal par magnétisme",
+      "episodes": 8,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "annabeth-moreau",
@@ -806,7 +889,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Lycéenne, sœur de Marie",
-      "hint2": "Voit l'avenir"
+      "hint2": "Voit l'avenir",
+      "episodes": 6,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "betsy",
@@ -830,7 +916,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Produit étincelles et flammes"
+      "hint2": "Produit étincelles et flammes",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "andy",
@@ -862,7 +951,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Pouvoirs jamais montrés"
+      "hint2": "Pouvoirs jamais montrés",
+      "episodes": 2,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "barbara-findley",
@@ -894,7 +986,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Scientifique du projet Odessa",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Âgé"
     },
     {
       "id": "benny",
@@ -917,7 +1012,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Change d'apparence"
+      "hint2": "Change d'apparence",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "bob",
@@ -949,7 +1047,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Agent de sécurité des Bois",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "ally",
@@ -974,7 +1075,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Influenceuse, étudiante à Godolkin",
-      "hint2": "Contrôle de ses poils pubiens"
+      "hint2": "Contrôle de ses poils pubiens",
+      "episodes": 4,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "black-hole",
@@ -997,7 +1101,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Influenceur, étudiant à Godolkin",
-      "hint2": "Avale tout ce qui passe par son ventre"
+      "hint2": "Avale tout ce qui passe par son ventre",
+      "episodes": 5,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "donna-january",
@@ -1020,7 +1127,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mère de Stella",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "dennis",
@@ -1043,7 +1153,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Automobiliste",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cherie",
@@ -1066,7 +1179,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Petite amie de Frenchie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 10,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "aigle-l-archer",
@@ -1094,7 +1210,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Super-héros archer",
-      "hint2": "Tir à l'arc surhumain"
+      "hint2": "Tir à l'arc surhumain",
+      "episodes": 5,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "carol-mannheim",
@@ -1117,7 +1236,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Directrice de l'Église du Collectif",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Religieux",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cassandra-schwartz",
@@ -1140,7 +1262,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Écrivaine, épouse de l'Homme-poisson",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 11,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "multimorphe",
@@ -1174,7 +1299,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Métamorphe au service de Vought",
-      "hint2": "Prend l'apparence de n'importe qui"
+      "hint2": "Prend l'apparence de n'importe qui",
+      "episodes": 2,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cindy",
@@ -1208,7 +1336,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-terroriste",
-      "hint2": "Télékinésie destructrice"
+      "hint2": "Télékinésie destructrice",
+      "episodes": 4,
+      "profession": "Criminel",
+      "ageGroup": "Jeune"
     },
     {
       "id": "doug-friedman",
@@ -1240,7 +1371,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Avocat de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "comtesse-rouge",
@@ -1277,7 +1411,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héroïne de l'âge d'or",
-      "hint2": "Boules de feu explosives"
+      "hint2": "Boules de feu explosives",
+      "episodes": 5,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cold-snap",
@@ -1300,7 +1437,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héros",
-      "hint2": "Crée de la glace"
+      "hint2": "Crée de la glace",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cleo",
@@ -1323,7 +1463,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Fille de Mesmer",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Enfant"
     },
     {
       "id": "ed-flanagan",
@@ -1346,7 +1489,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Shérif",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cate-dunlap",
@@ -1373,7 +1519,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Contrôle mental par le toucher, efface les souvenirs"
+      "hint2": "Contrôle mental par le toucher, efface les souvenirs",
+      "episodes": 18,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "dusty",
@@ -1407,7 +1556,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Vieillissement ralenti"
+      "hint2": "Vieillissement ralenti",
+      "episodes": 2,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "dogknott",
@@ -1443,7 +1595,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héros chasseur de primes",
-      "hint2": "Physiologie et télépathie canines"
+      "hint2": "Physiologie et télépathie canines",
+      "episodes": 4,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "cipher",
@@ -1479,7 +1634,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Doyen de Godolkin",
-      "hint2": "Pouvoirs mystérieux (en vérité, possédé par Godolkin)"
+      "hint2": "Pouvoirs mystérieux (en vérité, possédé par Godolkin)",
+      "episodes": 8,
+      "profession": "Enseignant",
+      "ageGroup": "Âgé"
     },
     {
       "id": "colin-hauser",
@@ -1502,7 +1660,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Bénévole à la Maison Starlight",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 4,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "bombsight",
@@ -1526,7 +1687,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Ancien super-héros de l'âge d'or",
-      "hint2": "Vol et atterrissages explosifs"
+      "hint2": "Vol et atterrissages explosifs",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "claudio",
@@ -1549,7 +1713,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Soldat des Contras",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "daniel",
@@ -1581,7 +1748,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Militant Starlighter",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "courtenay-fortney",
@@ -1605,7 +1775,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Productrice chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 4,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "daniel-god-u",
@@ -1629,7 +1802,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Vitesse et force surhumaines"
+      "hint2": "Vitesse et force surhumaines",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "countess-crow",
@@ -1655,7 +1831,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héroïne, influenceuse",
-      "hint2": "Télépathie avec les oiseaux"
+      "hint2": "Télépathie avec les oiseaux",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "ed-graham",
@@ -1678,7 +1857,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Shérif adjoint",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "le-francais",
@@ -1716,7 +1898,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Membre des Boys, expert en armes et chimie",
-      "hint2": "Aucun pouvoir (chimiste et tireur)"
+      "hint2": "Aucun pouvoir (chimiste et tireur)",
+      "episodes": 38,
+      "profession": "Justicier",
+      "ageGroup": "Adulte"
     },
     {
       "id": "ezekiel",
@@ -1748,7 +1933,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héros télévangéliste",
-      "hint2": "Corps élastique"
+      "hint2": "Corps élastique",
+      "episodes": 5,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "grace-mallory",
@@ -1786,7 +1974,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Ancienne directrice adjointe de la CIA",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 14,
+      "profession": "Gouvernement",
+      "ageGroup": "Âgé"
     },
     {
       "id": "elena",
@@ -1811,7 +2002,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Petite amie de Reine Maeve",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "evan-lambert",
@@ -1843,7 +2037,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Rédacteur RP chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 6,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "gecko",
@@ -1868,7 +2065,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Super-héros, cobaye de Vought",
-      "hint2": "Membres qui repoussent"
+      "hint2": "Membres qui repoussent",
+      "episodes": 2,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "gunpowder",
@@ -1903,7 +2103,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héros de l'âge d'or",
-      "hint2": "Tireur d'élite surhumain"
+      "hint2": "Tireur d'élite surhumain",
+      "episodes": 4,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "golden-boy",
@@ -1929,7 +2132,10 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Étudiant star de Godolkin",
-      "hint2": "Corps en feu thermonucléaire"
+      "hint2": "Corps en feu thermonucléaire",
+      "episodes": 5,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "gianna",
@@ -1952,7 +2158,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Prétendante de l'Homme-poisson",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "firecracker",
@@ -1990,7 +2199,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Super-héroïne, animatrice complotiste",
-      "hint2": "Projette des étincelles explosives"
+      "hint2": "Projette des étincelles explosives",
+      "episodes": 16,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "emma-meyer",
@@ -2018,7 +2230,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Rapetisse ou grandit à volonté"
+      "hint2": "Rapetisse ou grandit à volonté",
+      "episodes": 17,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "golden-geisha",
@@ -2044,7 +2259,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ancienne super-héroïne de l'âge d'or",
-      "hint2": "Crée des boucliers d'énergie"
+      "hint2": "Crée des boucliers d'énergie",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "father-wallace",
@@ -2067,7 +2285,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Prêtre",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Religieux",
+      "ageGroup": "Âgé"
     },
     {
       "id": "greg-les-bois",
@@ -2101,7 +2322,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Agent de sécurité des Bois",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "greg",
@@ -2124,7 +2348,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Influenceur, étudiant à Godolkin",
-      "hint2": "Pouvoirs jamais montrés"
+      "hint2": "Pouvoirs jamais montrés",
+      "episodes": 5,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "fiona",
@@ -2147,7 +2374,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Télékinésie"
+      "hint2": "Télékinésie",
+      "episodes": 2,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "gavin",
@@ -2170,7 +2400,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Régisseur de plateau chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "greg-dupree",
@@ -2193,7 +2426,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Révérend",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Religieux",
+      "ageGroup": "Adulte"
     },
     {
       "id": "gray-matter",
@@ -2216,7 +2452,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Télépathe au service du Protecteur",
-      "hint2": "Télépathie"
+      "hint2": "Télépathie",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "le-protecteur",
@@ -2261,7 +2500,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Chef des Sept, visage de Vought",
-      "hint2": "Vol, invulnérabilité, rayons laser et vision à rayons X"
+      "hint2": "Vol, invulnérabilité, rayons laser et vision à rayons X",
+      "episodes": 41,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "hughie-campbell",
@@ -2291,7 +2533,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Vendeur en électronique, puis membre des Boys",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 40,
+      "profession": "Justicier",
+      "ageGroup": "Adulte"
     },
     {
       "id": "hugh-campbell-sr",
@@ -2323,7 +2568,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Père de Hughie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 9,
+      "profession": "Civil",
+      "ageGroup": "Âgé"
     },
     {
       "id": "ivan",
@@ -2346,7 +2594,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Gangster russe",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "jay",
@@ -2369,7 +2620,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Ami de Frenchie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "ivy",
@@ -2401,7 +2655,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Ancienne collègue de Hughie au BFAS",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "janine-milk",
@@ -2424,7 +2681,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Fille de La Crème",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 9,
+      "profession": "Civil",
+      "ageGroup": "Enfant"
     },
     {
       "id": "indira-shetty",
@@ -2459,7 +2719,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Doyenne de Godolkin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "harper",
@@ -2482,7 +2745,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Influenceuse, étudiante à Godolkin",
-      "hint2": "Copie les pouvoirs des autres"
+      "hint2": "Copie les pouvoirs des autres",
+      "episodes": 10,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "jackie-moreau",
@@ -2505,7 +2771,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Mère de Marie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "jeremy",
@@ -2528,7 +2797,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Télékinésie"
+      "hint2": "Télékinésie",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "jeff-pitikarski",
@@ -2563,7 +2835,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Directeur des réseaux sociaux de Godolkin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 4,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "jetstreak",
@@ -2595,7 +2870,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Chef des Teenage Kix",
-      "hint2": "Vol"
+      "hint2": "Vol",
+      "episodes": 2,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "hailey-miller",
@@ -2619,7 +2897,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Présentatrice de VNN",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 4,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "janet-riordan",
@@ -2642,7 +2923,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Mère de Sam et Luke",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "harry",
@@ -2667,7 +2951,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Gardien du centre Elmira",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "hemple",
@@ -2693,7 +2980,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Transforme son pouce"
+      "hint2": "Transforme son pouce",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "hot-flash",
@@ -2716,7 +3006,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ancienne super-héroïne de l'âge d'or",
-      "hint2": "Bouffées de chaleur enflammées"
+      "hint2": "Bouffées de chaleur enflammées",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "jeremy-poisson",
@@ -2741,7 +3034,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Poisson",
-      "hint2": "Aucun (poisson)"
+      "hint2": "Aucun (poisson)",
+      "episodes": 0,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "gunter-van-ellis",
@@ -2764,7 +3060,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Milliardaire, astronaute amateur",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "madelyn-stillwell",
@@ -2799,7 +3098,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Vice-présidente de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 11,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "kimiko-miyashiro",
@@ -2828,7 +3130,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Ancienne soldate, membre des Boys",
-      "hint2": "Force et guérison instantanée"
+      "hint2": "Force et guérison instantanée",
+      "episodes": 37,
+      "profession": "Justicier",
+      "ageGroup": "Adulte"
     },
     {
       "id": "la-torche",
@@ -2863,7 +3168,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Ancien membre des Sept",
-      "hint2": "Contrôle le feu de sa lanterne"
+      "hint2": "Contrôle le feu de sa lanterne",
+      "episodes": 3,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "kenji-miyashiro",
@@ -2900,7 +3208,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-terroriste, frère de Kimiko",
-      "hint2": "Télékinésie"
+      "hint2": "Télékinésie",
+      "episodes": 5,
+      "profession": "Criminel",
+      "ageGroup": "Jeune"
     },
     {
       "id": "judy-atkinson",
@@ -2925,7 +3236,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Dealeuse",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "boudin-d-amour",
@@ -2960,7 +3274,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héros",
-      "hint2": "Pénis extensible"
+      "hint2": "Pénis extensible",
+      "episodes": 4,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "lisa-concilia",
@@ -2983,7 +3300,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Assistante de Victoria Neuman",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "petite-nina",
@@ -3008,7 +3328,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Patronne de la mafia russe",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "livewire",
@@ -3031,7 +3354,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héros",
-      "hint2": "Contrôle l'électricité"
+      "hint2": "Contrôle l'électricité",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "lamar-bishop",
@@ -3063,7 +3389,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Sénateur américain",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Gouvernement",
+      "ageGroup": "Âgé"
     },
     {
       "id": "laddio",
@@ -3086,7 +3415,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ancien acolyte de Tek Paladin",
-      "hint2": "Force surhumaine"
+      "hint2": "Force surhumaine",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "kuldeep-singh",
@@ -3109,7 +3441,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Caissier de supérette",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "jordan-li",
@@ -3137,7 +3472,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Étudiant(e) à Godolkin",
-      "hint2": "Change de corps (homme ou femme) et tire des rafales d'énergie"
+      "hint2": "Change de corps (homme ou femme) et tire des rafales d'énergie",
+      "episodes": 18,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "joe-kessler",
@@ -3169,7 +3507,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Agent de la CIA",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 7,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "justine-garcia",
@@ -3192,7 +3533,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Influenceuse, étudiante à Godolkin",
-      "hint2": "Guérison accélérée"
+      "hint2": "Guérison accélérée",
+      "episodes": 11,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "liam",
@@ -3215,7 +3559,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Pouvoirs jamais montrés"
+      "hint2": "Pouvoirs jamais montrés",
+      "episodes": 3,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "kayla-li",
@@ -3238,7 +3585,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mère de Jordan",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "kiara",
@@ -3261,7 +3611,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Bénévole à la Maison Starlight",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "lisa-henning",
@@ -3293,7 +3646,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Boules de feu"
+      "hint2": "Boules de feu",
+      "episodes": 2,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "kathy-january",
@@ -3316,7 +3672,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Membre de la famille de Stella",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "la-creme",
@@ -3347,7 +3706,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Ancien marine, membre des Boys",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 38,
+      "profession": "Justicier",
+      "ageGroup": "Adulte"
     },
     {
       "id": "naqib",
@@ -3381,7 +3743,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-terroriste",
-      "hint2": "Se fait exploser"
+      "hint2": "Se fait exploser",
+      "episodes": 2,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "mesmer",
@@ -3416,7 +3781,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Ancien enfant star",
-      "hint2": "Lit les pensées par le toucher"
+      "hint2": "Lit les pensées par le toucher",
+      "episodes": 2,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "nathan-franklin",
@@ -3441,7 +3809,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ancien coach d'A-Train",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 9,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "mister-marathon",
@@ -3467,7 +3838,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Ancien bolide des Sept",
-      "hint2": "Super-vitesse"
+      "hint2": "Super-vitesse",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "oslo",
@@ -3490,7 +3864,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Jeune détenu suivi par La Crème",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "mentaldroide",
@@ -3526,7 +3903,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Ancien membre de Payback",
-      "hint2": "Plonge les gens dans un sommeil cauchemardesque"
+      "hint2": "Plonge les gens dans un sommeil cauchemardesque",
+      "episodes": 3,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "peter",
@@ -3549,7 +3929,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Petit ami de Termite",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "moonshadow",
@@ -3572,7 +3955,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héroïne, mannequin à San Diego",
-      "hint2": "Manipule les nerfs"
+      "hint2": "Manipule les nerfs",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "monique-milk",
@@ -3595,7 +3981,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ex-femme de La Crème",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "marie-moreau",
@@ -3626,7 +4015,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Contrôle le sang"
+      "hint2": "Contrôle le sang",
+      "episodes": 18,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "olive",
@@ -3649,7 +4041,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Prétendante de l'Homme-poisson",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "mason",
@@ -3672,7 +4067,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Fils du maire de Baltimore",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "pat-willis",
@@ -3704,7 +4102,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Membre du conseil d'administration de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "maverick",
@@ -3737,7 +4138,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Peau de carbone et invisibilité"
+      "hint2": "Peau de carbone et invisibilité",
+      "episodes": 6,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "malchemical",
@@ -3762,7 +4166,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Super-héros, DJ",
-      "hint2": "Se transforme en gaz toxique"
+      "hint2": "Se transforme en gaz toxique",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "malcolm-moreau",
@@ -3785,7 +4192,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Père de Marie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "paul-li",
@@ -3808,7 +4218,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Père de Jordan",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "matthew-richardson",
@@ -3831,7 +4244,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Député, président de commission",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "mr-fuzzy-buzzy",
@@ -3855,7 +4271,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Lapin cobaye",
-      "hint2": "Aucun (lapin modifié)"
+      "hint2": "Aucun (lapin modifié)",
+      "episodes": 0,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "maureen-nohrenberg",
@@ -3887,7 +4306,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Membre du conseil d'administration de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "mrs-dunlap",
@@ -3910,7 +4332,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Mère de Cate",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "modesty-monarch",
@@ -3935,7 +4360,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héroïne, professeure à Godolkin",
-      "hint2": "Ailes de papillon"
+      "hint2": "Ailes de papillon",
+      "episodes": 1,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "pam-everett",
@@ -3960,7 +4388,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Mère adoptive d'Annabeth",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "oh-father",
@@ -3996,7 +4427,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Prédicateur super-héros",
-      "hint2": "Peau résistante"
+      "hint2": "Peau résistante",
+      "episodes": 7,
+      "profession": "Religieux",
+      "ageGroup": "Adulte"
     },
     {
       "id": "mason-january",
@@ -4019,7 +4453,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Demi-frère de Stella",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "reine-maeve",
@@ -4070,7 +4507,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Super-héroïne",
-      "hint2": "Force, résistance et maîtrise du combat"
+      "hint2": "Force, résistance et maîtrise du combat",
+      "episodes": 21,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "popclaw",
@@ -4104,7 +4544,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héroïne, actrice",
-      "hint2": "Griffes rétractables"
+      "hint2": "Griffes rétractables",
+      "episodes": 3,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "robin-ward",
@@ -4127,7 +4570,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Petite amie de Hughie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "seth-reed",
@@ -4153,7 +4599,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Rédacteur RP chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "ryan-butcher",
@@ -4178,7 +4627,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Fils de Becca",
-      "hint2": "Pouvoirs de son père : vol, force, rayons laser"
+      "hint2": "Pouvoirs de son père : vol, force, rayons laser",
+      "episodes": 19,
+      "profession": "Civil",
+      "ageGroup": "Enfant"
     },
     {
       "id": "robert-singer",
@@ -4203,7 +4655,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Secrétaire à la Défense",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 11,
+      "profession": "Gouvernement",
+      "ageGroup": "Âgé"
     },
     {
       "id": "rachel-saunders",
@@ -4226,7 +4681,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Sœur de Becca",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "sam-butcher",
@@ -4258,7 +4716,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Père de Billy Butcher",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Civil",
+      "ageGroup": "Âgé"
     },
     {
       "id": "silver-kincaid-ii",
@@ -4282,7 +4743,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Super-héroïne, ambassadrice de l'UNICEF",
-      "hint2": "Télékinésie et télépathie"
+      "hint2": "Télékinésie et télépathie",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "polarite",
@@ -4309,7 +4773,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ancien super-héros, doyen adjoint de Godolkin",
-      "hint2": "Contrôle du magnétisme"
+      "hint2": "Contrôle du magnétisme",
+      "episodes": 12,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "sam-riordan",
@@ -4337,7 +4804,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Pensionnaire des Bois",
-      "hint2": "Force et résistance surhumaines"
+      "hint2": "Force et résistance surhumaines",
+      "episodes": 17,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "richard-brinkerhoff",
@@ -4367,7 +4837,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Professeur de lutte contre le crime à Godolkin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "rufus-mccurdy",
@@ -4393,7 +4866,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Hypnose et télépathie"
+      "hint2": "Hypnose et télépathie",
+      "episodes": 10,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "ron-lehmann",
@@ -4425,7 +4901,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Concierge de Godolkin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "roland-keating",
@@ -4448,7 +4927,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Militant Starlighter",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "renata-ibarra",
@@ -4482,7 +4964,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Professeure de marketing à Godolkin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "sheline",
@@ -4514,7 +4999,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héroïne, influenceuse",
-      "hint2": "Physiologie féline"
+      "hint2": "Physiologie féline",
+      "episodes": 3,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "quinn",
@@ -4539,7 +5027,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Cobaye raté du V-One",
-      "hint2": "Hybride plante-humain, provoque la haine"
+      "hint2": "Hybride plante-humain, provoque la haine",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "rick-january",
@@ -4562,7 +5053,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Père de Stella, shérif",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "psych-k-o",
@@ -4585,7 +5079,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Télépathe au service du Protecteur",
-      "hint2": "Télépathie"
+      "hint2": "Télépathie",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "rachel",
@@ -4608,7 +5105,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Membre d'un groupe témoin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "stella",
@@ -4642,7 +5142,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Super-héroïne, nouvelle recrue des Sept",
-      "hint2": "Absorbe l'électricité et projette de la lumière"
+      "hint2": "Absorbe l'électricité et projette de la lumière",
+      "episodes": 42,
+      "profession": "Super-héros",
+      "ageGroup": "Jeune"
     },
     {
       "id": "l-homme-poisson",
@@ -4684,7 +5187,10 @@
       ],
       "difficulty": "Très facile",
       "hint1": "Super-héros",
-      "hint2": "Parle aux animaux marins, respire sous l'eau"
+      "hint2": "Parle aux animaux marins, respire sous l'eau",
+      "episodes": 44,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "susan-raynor",
@@ -4718,7 +5224,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Directrice adjointe de la CIA",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 6,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "stormfront",
@@ -4757,7 +5266,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Super-héroïne",
-      "hint2": "Contrôle la foudre"
+      "hint2": "Contrôle la foudre",
+      "episodes": 10,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "stan-edgar",
@@ -4786,7 +5298,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "PDG de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 15,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "le-petit-soldat",
@@ -4820,7 +5335,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Premier super-héros américain",
-      "hint2": "Force, invulnérabilité et explosion radioactive"
+      "hint2": "Force, invulnérabilité et explosion radioactive",
+      "episodes": 16,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "supersonic",
@@ -4854,7 +5372,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héros",
-      "hint2": "Clap supersonique"
+      "hint2": "Clap supersonique",
+      "episodes": 4,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "swatto",
@@ -4879,7 +5400,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Super-héros",
-      "hint2": "Ailes d'insecte"
+      "hint2": "Ailes d'insecte",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "la-legende",
@@ -4906,7 +5430,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ancien producteur chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Vought",
+      "ageGroup": "Âgé"
     },
     {
       "id": "jumeaux-tnt",
@@ -4941,7 +5468,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Duo de super-héros",
-      "hint2": "Plasma explosif"
+      "hint2": "Plasma explosif",
+      "episodes": 4,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "termite",
@@ -4973,7 +5503,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héros",
-      "hint2": "Rapetisse à volonté"
+      "hint2": "Rapetisse à volonté",
+      "episodes": 2,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "sister-sage",
@@ -5003,7 +5536,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Plus intelligente personne du monde",
-      "hint2": "Intelligence surhumaine"
+      "hint2": "Intelligence surhumaine",
+      "episodes": 18,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tek-paladin",
@@ -5039,7 +5575,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héros détective",
-      "hint2": "Sens surhumains et déduction"
+      "hint2": "Sens surhumains et déduction",
+      "episodes": 4,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "steve",
@@ -5062,7 +5601,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Souffle glacé"
+      "hint2": "Souffle glacé",
+      "episodes": 2,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "l-incroyable-steve",
@@ -5087,7 +5629,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Force surhumaine"
+      "hint2": "Force surhumaine",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "splinter",
@@ -5113,7 +5658,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Garde du corps de Firecracker",
-      "hint2": "Se duplique"
+      "hint2": "Se duplique",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tala",
@@ -5136,7 +5684,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Soldate de l'armée Shining Light",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "steven-calhoun",
@@ -5173,7 +5724,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Président de la Chambre des représentants",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 6,
+      "profession": "Gouvernement",
+      "ageGroup": "Âgé"
     },
     {
       "id": "the-shifter",
@@ -5210,7 +5764,10 @@
       ],
       "difficulty": "Impossible",
       "hint1": "Assassin métamorphe de Vought",
-      "hint2": "Prend l'apparence de ses victimes"
+      "hint2": "Prend l'apparence de ses victimes",
+      "episodes": 0,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "sloane",
@@ -5233,7 +5790,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Se transforme en alpaga"
+      "hint2": "Se transforme en alpaga",
+      "episodes": 0,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "ted-riordan",
@@ -5256,7 +5816,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Père de Sam et Luke",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tess-galloway",
@@ -5279,7 +5842,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Barista à Godolkin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "stacey-ferrara",
@@ -5304,7 +5870,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Responsable de la vie étudiante à Godolkin",
-      "hint2": "Dard d'abeille et miel"
+      "hint2": "Dard d'abeille et miel",
+      "episodes": 3,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "the-rememberer",
@@ -5329,7 +5898,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Archiviste de Godolkin",
-      "hint2": "Mémoire surhumaine"
+      "hint2": "Mémoire surhumaine",
+      "episodes": 1,
+      "profession": "Enseignant",
+      "ageGroup": "Âgé"
     },
     {
       "id": "sparkle",
@@ -5352,7 +5924,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Étudiante à Godolkin",
-      "hint2": "Crée des feux d'artifice"
+      "hint2": "Crée des feux d'artifice",
+      "episodes": 2,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "tanner",
@@ -5377,7 +5952,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Employé de cinéma",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Jeune"
     },
     {
       "id": "synapse",
@@ -5400,7 +5978,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Télépathe au service du Protecteur",
-      "hint2": "Contrôle mental et projection psychique"
+      "hint2": "Contrôle mental et projection psychique",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tavin-coleman",
@@ -5423,7 +6004,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Fan du Protecteur, testeur de film",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "translucide",
@@ -5460,7 +6044,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Super-héros",
-      "hint2": "Peau de carbone invisible et indestructible"
+      "hint2": "Peau de carbone invisible et indestructible",
+      "episodes": 3,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "victoria-neuman",
@@ -5518,7 +6105,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Députée anti-supers",
-      "hint2": "Fait exploser les têtes"
+      "hint2": "Fait exploser les têtes",
+      "episodes": 19,
+      "profession": "Gouvernement",
+      "ageGroup": "Adulte"
     },
     {
       "id": "jamie",
@@ -5543,7 +6133,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Hamster, premier animal doté de pouvoirs",
-      "hint2": "Hamster super-fort qui vole"
+      "hint2": "Hamster super-fort qui vole",
+      "episodes": 1,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tommy-peterson",
@@ -5566,7 +6159,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiant",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "cameron-coleman",
@@ -5601,7 +6197,10 @@
       ],
       "difficulty": "Facile",
       "hint1": "Présentateur de VNN",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 13,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tiny-hero",
@@ -5624,7 +6223,10 @@
       "status": "Inconnu",
       "difficulty": "Impossible",
       "hint1": "Patient de Sage Grove",
-      "hint2": "Minuscule"
+      "hint2": "Minuscule",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "webweaver",
@@ -5656,7 +6258,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Super-héros",
-      "hint2": "Physiologie d'araignée, tisse des toiles"
+      "hint2": "Physiologie d'araignée, tisse des toiles",
+      "episodes": 2,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "adam-bourke",
@@ -5689,7 +6294,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Réalisateur chez Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 8,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tony",
@@ -5712,7 +6320,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Ami d'enfance de Victoria Neuman",
-      "hint2": "Force surhumaine"
+      "hint2": "Force surhumaine",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "todd",
@@ -5744,7 +6355,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Instituteur, compagnon de Monique",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 6,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "zoe-neuman",
@@ -5770,7 +6384,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Fille de Victoria Neuman",
-      "hint2": "Bouches multiples dans le corps"
+      "hint2": "Bouches multiples dans le corps",
+      "episodes": 9,
+      "profession": "Civil",
+      "ageGroup": "Enfant"
     },
     {
       "id": "tim",
@@ -5793,7 +6410,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Patient de Sage Grove",
-      "hint2": "Télékinésie"
+      "hint2": "Télékinésie",
+      "episodes": 0,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "tina-mitchell",
@@ -5816,7 +6436,10 @@
       "status": "Inconnu",
       "difficulty": "Impossible",
       "hint1": "Assistante sociale, collègue de La Crème",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "edison-cardosa",
@@ -5851,7 +6474,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Médecin chercheur des Bois",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Adulte"
     },
     {
       "id": "thomas-godolkin",
@@ -5885,7 +6511,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Fondateur de Godolkin",
-      "hint2": "Prend possession des corps"
+      "hint2": "Prend possession des corps",
+      "episodes": 7,
+      "profession": "Super-héros",
+      "ageGroup": "Âgé"
     },
     {
       "id": "tyler-oppenheim",
@@ -5908,7 +6537,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Traverse les objets"
+      "hint2": "Traverse les objets",
+      "episodes": 4,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "tiffany-meyer",
@@ -5931,7 +6563,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mère d'Emma, agente",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "rich",
@@ -5954,7 +6589,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Étudiant à Godolkin",
-      "hint2": "Pouvoirs jamais montrés"
+      "hint2": "Pouvoirs jamais montrés",
+      "episodes": 1,
+      "profession": "Étudiant",
+      "ageGroup": "Jeune"
     },
     {
       "id": "vanessa",
@@ -5978,7 +6616,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Directrice de l'institut Red River",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Adulte"
     },
     {
       "id": "vikor",
@@ -6012,7 +6653,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Entraîneur de combat à Godolkin",
-      "hint2": "Force surhumaine et marteau"
+      "hint2": "Force surhumaine et marteau",
+      "episodes": 3,
+      "profession": "Enseignant",
+      "ageGroup": "Adulte"
     },
     {
       "id": "the-worm",
@@ -6037,7 +6681,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Scénariste de Vought",
-      "hint2": "Creuse des tunnels"
+      "hint2": "Creuse des tunnels",
+      "episodes": 3,
+      "profession": "Vought",
+      "ageGroup": "Adulte"
     },
     {
       "id": "xander",
@@ -6060,7 +6707,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Requin-marteau, ancien ami de l'Homme-poisson",
-      "hint2": "Aucun (requin)"
+      "hint2": "Aucun (requin)",
+      "episodes": 1,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "onde-de-choc",
@@ -6096,7 +6746,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Athlète super-héros",
-      "hint2": "Super-vitesse"
+      "hint2": "Super-vitesse",
+      "episodes": 5,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "jonah-vogelbaum",
@@ -6128,7 +6781,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Ancien scientifique en chef de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Âgé"
     },
     {
       "id": "terror",
@@ -6160,7 +6816,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Bouledogue de Butcher",
-      "hint2": "Aucun (chien)"
+      "hint2": "Aucun (chien)",
+      "episodes": 0,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "yevgenny",
@@ -6192,7 +6851,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Homme de main de Petite Nina",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "roberta-cho",
@@ -6215,7 +6877,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Proxénète (« Mamasan »)",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Criminel",
+      "ageGroup": "Adulte"
     },
     {
       "id": "timothy",
@@ -6238,7 +6903,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Pieuvre, ami de l'Homme-poisson",
-      "hint2": "Aucun (pieuvre)"
+      "hint2": "Aucun (pieuvre)",
+      "episodes": 0,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "lucy",
@@ -6261,7 +6929,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Baleine, amie de l'Homme-poisson",
-      "hint2": "Aucun (baleine)"
+      "hint2": "Aucun (baleine)",
+      "episodes": 0,
+      "profession": "Aucune",
+      "ageGroup": "Adulte"
     },
     {
       "id": "dirk",
@@ -6284,7 +6955,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Hometeamer",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "greg-hometeamer",
@@ -6307,7 +6981,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Hometeamer",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "martin",
@@ -6333,7 +7010,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Scientifique du projet Odessa",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Adulte"
     },
     {
       "id": "frank",
@@ -6356,7 +7036,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Scientifique du projet Odessa",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Adulte"
     },
     {
       "id": "rock-hard",
@@ -6380,7 +7063,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Super-héros, influenceur",
-      "hint2": "Peau de pierre et magma"
+      "hint2": "Peau de pierre et magma",
+      "episodes": 1,
+      "profession": "Super-héros",
+      "ageGroup": "Adulte"
     },
     {
       "id": "lenny-butcher",
@@ -6415,7 +7101,10 @@
       ],
       "difficulty": "Moyen",
       "hint1": "Petit frère de Billy",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 3,
+      "profession": "Civil",
+      "ageGroup": "Enfant"
     },
     {
       "id": "teddy-stillwell",
@@ -6440,7 +7129,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Fils de Madelyn Stillwell",
-      "hint2": "Se téléporte"
+      "hint2": "Se téléporte",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Enfant"
     },
     {
       "id": "connie-butcher",
@@ -6472,7 +7164,10 @@
       ],
       "difficulty": "Difficile",
       "hint1": "Mère de Billy Butcher",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Âgé"
     },
     {
       "id": "daphne-campbell",
@@ -6495,7 +7190,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mère de Hughie",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 6,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "sameer-shah",
@@ -6520,7 +7218,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chercheur de Vought",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 5,
+      "profession": "Scientifique ou médecin",
+      "ageGroup": "Adulte"
     },
     {
       "id": "elijah",
@@ -6543,7 +7244,10 @@
       "status": "Vivant",
       "difficulty": "Impossible",
       "hint1": "Ancien majordome de Tek Paladin",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 1,
+      "profession": "Civil",
+      "ageGroup": "Âgé"
     },
     {
       "id": "maya-lopez",
@@ -6566,7 +7270,10 @@
       "status": "Mort",
       "difficulty": "Impossible",
       "hint1": "Passagère du vol 37",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 0,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     },
     {
       "id": "steve-vought",
@@ -6591,7 +7298,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Avocat, bénévole Starlighter",
-      "hint2": "Aucun pouvoir"
+      "hint2": "Aucun pouvoir",
+      "episodes": 2,
+      "profession": "Civil",
+      "ageGroup": "Adulte"
     }
   ]
 }

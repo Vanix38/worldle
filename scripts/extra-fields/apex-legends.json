@@ -1,0 +1,13 @@
+{
+  "fields": {
+    "ultimateType": {"header": "Type d'ultime", "fonction": "Classique", "columnWidth": "medium", "description": "Effet principal de l'ultime : Dégâts, Contrôle (ralentir, déplacer ou bloquer l'ennemi), Défense, Mobilité, Repérage, Soutien (soin, objets, bonus d'équipe) ou Diversion."},
+    "mobility": {"header": "Déplacement", "fonction": "Classique", "columnWidth": "small", "description": "Oui si une de ses capacités la déplace ou la propulse (grappin, téléportation, saut, réacteur, ruée, double saut…)."},
+    "formerJob": {"header": "Ancien métier", "fonction": "Indice", "description": "Indice 1 : ce qu'elle faisait avant les Jeux d'après le lore (wiki Apex Legends).", "hint": {"prompt": "Ancien métier", "icon": "FaBriefcase", "order": 1}}
+  },
+  "before": "passive",
+  "patch": {
+    "passive": {"description": "Indice 2 : nom français de la capacité passive.", "hint": {"prompt": "Passif", "icon": "FaRunning", "order": 2}},
+    "tactical": {"description": "Indice 3 : nom français de la capacité tactique.", "hint": {"prompt": "Tactique", "icon": "FaCrosshairs", "order": 3}},
+    "ultimate": {"description": "Indice 4 : nom français de la capacité ultime.", "hint": {"prompt": "Ultime", "icon": "FaBolt", "order": 4}}
+  }
+}

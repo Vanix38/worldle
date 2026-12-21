@@ -1,0 +1,4491 @@
+{
+  "id": "createurs-de-contenu",
+  "name": "Créateurs de contenu",
+  "category": "personnalites",
+  "hintInterval": 4,
+  "gridFields": [
+    "gender",
+    "platform",
+    "content",
+    "birthYear",
+    "debutYear",
+    "audience"
+  ],
+  "fieldPrevalence": {
+    "gender": 1,
+    "platform": 1,
+    "content": 1,
+    "birthYear": 1,
+    "debutYear": 1,
+    "audience": 1,
+    "difficulty": 1,
+    "aliases": 0.524,
+    "clue": 1,
+    "realName": 1
+  },
+  "fieldMapping": {
+    "gender": {
+      "header": "Genre",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Homme ou Femme."
+    },
+    "platform": {
+      "header": "Plateforme",
+      "fonction": "Multivalue",
+      "order": [
+        "YouTube",
+        "Twitch",
+        "TikTok",
+        "Instagram"
+      ],
+      "description": "Plateforme(s) où il ou elle s'est fait connaître : YouTube, Twitch, TikTok ou Instagram (réseau phare pour les influenceurs). Plusieurs pour ceux qui sont à la fois youtubeurs et streamers. Orange si au moins une plateforme est commune."
+    },
+    "content": {
+      "header": "Contenu",
+      "fonction": "Multivalue",
+      "description": "Grands types de contenus (Actualité, Automobile, Beauté, Business, Cinéma, Cuisine, Culture web, Danse, Discussion, Divertissement, Esport, Famille, Fitness, Gaming, Humour, Jeux de société, Lifestyle, Mode, Musique, Santé, Sport, Tech, Vlog, Vulgarisation). Orange si au moins un type est commun."
+    },
+    "birthYear": {
+      "header": "Naissance",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de naissance (Wikidata). « ? » si elle n'est pas publique : pas de flèche."
+    },
+    "debutYear": {
+      "header": "Débuts",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Année de création de sa première chaîne ou de son compte (YouTube, Twitch ou TikTok). « ? » si elle n'est pas connue (comptes Instagram)."
+    },
+    "audience": {
+      "header": "Abonnés (M)",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Abonnés ou followers sur sa plus grosse plateforme, en millions (relevés de décembre 2026). ↑ = plus d'abonnés ; ↓ = moins."
+    },
+    "difficulty": {
+      "header": "Difficulté",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "order": [
+        "Très facile",
+        "Facile",
+        "Moyen",
+        "Difficile",
+        "Impossible"
+      ],
+      "description": "Notoriété (celle de son univers d'origine ; la plus facile pour ceux qui sont sur plusieurs plateformes)."
+    },
+    "aliases": {
+      "header": "Alias",
+      "fonction": "Recherche",
+      "description": "Vrai nom, pseudos et noms de chaîne, utilisés pour la recherche."
+    },
+    "clue": {
+      "header": "Indice 1",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Signe particulier",
+        "icon": "FaHashtag",
+        "order": 1
+      },
+      "description": "Youtubeurs : ville de naissance ; streamers : bio Twitch (pseudo masqué) ; influenceurs : ce qui l'a fait connaître."
+    },
+    "realName": {
+      "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Vrai nom",
+        "icon": "FaIdCard",
+        "order": 2
+      },
+      "description": "Vrai nom quand il est public."
+    }
+  },
+  "characters": [
+    {
+      "id": "influenceurs-francais--abrege-frere",
+      "name": "Abrège Frère",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": "?",
+      "debutYear": 2024,
+      "audience": 1.7,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Anecdotes du quotidien racontées en voix off"
+    },
+    {
+      "id": "influenceurs-francais--adele-tsy",
+      "name": "Adèle Tsy",
+      "aliases": [
+        "Adele_Tsy"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Divertissement"
+      ],
+      "birthYear": "?",
+      "debutYear": 2018,
+      "audience": 5.4,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Vlogs, tendances et lives Twitch"
+    },
+    {
+      "id": "streamers-francais--adrienmenielle",
+      "name": "Adrien Ménielle",
+      "aliases": [
+        "AdrienMenielle"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1980,
+      "debutYear": 2016,
+      "audience": 0.05,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Bio Twitch : « Bonjour, je suis ███. Scénariste espiègle, acteur ronchon, anciennement le chauve du Floodcast. Je diffuse sur le web mes activités de discussion, de gaming et de dessin, toujours dans le but de passer un moment convenable. »"
+    },
+    {
+      "id": "streamers-francais--af5live",
+      "name": "AF5",
+      "aliases": [
+        "AF5live",
+        "Arsène Froon"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Sport"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2014,
+      "audience": 0.19,
+      "difficulty": "Difficile",
+      "realName": "Arsène Froon",
+      "clue": "Bio Twitch : « Host | Youtubeur FIFA / FOOT ! »"
+    },
+    {
+      "id": "youtubeurs-francais--akim-omiri",
+      "name": "Akim Omiri",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "audience": 0.9,
+      "difficulty": "Impossible",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Le Havre"
+    },
+    {
+      "id": "streamers-francais--alderiate",
+      "name": "Alderiate",
+      "aliases": [
+        "Adrien Wils"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 0.48,
+      "difficulty": "Moyen",
+      "realName": "Adrien Wils",
+      "clue": "Bio Twitch : « GAMER ORIGINEL »"
+    },
+    {
+      "id": "streamers-francais--alphacast",
+      "name": "AlphaCast",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2015,
+      "audience": 0.66,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « L'empire Palpacastien vous accueille pour des streams qualitatifs, toujours dans la bonne humeur sur une variété de jeux allant d'Overwatch à Total War en passant par Baldur's Gate III, avec une touche de commentaire esport de temps en temps ! »"
+    },
+    {
+      "id": "streamers-francais--aminematue",
+      "name": "AmineMaTue",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2019,
+      "audience": 3.5,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je suis un mec cool ll »"
+    },
+    {
+      "id": "youtubeurs-francais--amixem",
+      "name": "Amixem",
+      "aliases": [
+        "Maxime Chabroud"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement",
+        "Gaming"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "audience": 9.7,
+      "difficulty": "Très facile",
+      "realName": "Maxime Chabroud",
+      "clue": "Ville de naissance : Lyon"
+    },
+    {
+      "id": "youtubeurs-francais--andy",
+      "name": "Andy",
+      "aliases": [
+        "Andy Raconte"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Vlog"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2013,
+      "audience": 3.3,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Brou-sur-Chantereine"
+    },
+    {
+      "id": "youtubeurs-francais--antoine-daniel",
+      "name": "Antoine Daniel",
+      "aliases": [
+        "What the Cut",
+        "antoinedaniel"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Humour",
+        "Cinéma",
+        "Gaming"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2012,
+      "audience": 2.8,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Enghien-les-Bains"
+    },
+    {
+      "id": "streamers-francais--anyme023",
+      "name": "Anyme",
+      "aliases": [
+        "anyme023"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 2003,
+      "debutYear": 2021,
+      "audience": 2.8,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Central Slibard en mode gaming et cuisine des fois aussi »"
+    },
+    {
+      "id": "influenceurs-francais--aqababe",
+      "name": "Aqababe",
+      "aliases": [
+        "Aniss Zitouni"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Divertissement"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2023,
+      "audience": 1,
+      "difficulty": "Difficile",
+      "realName": "Aniss Zitouni",
+      "clue": "Contenu phare : Potins et scoops people"
+    },
+    {
+      "id": "streamers-francais--areliann",
+      "name": "Areliann",
+      "aliases": [
+        "Adèle Valour"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 0.28,
+      "difficulty": "Difficile",
+      "realName": "Adèle Valour",
+      "clue": "Bio Twitch : « ███, Content Creator for · BR & FPS addict »"
+    },
+    {
+      "id": "streamers-francais--avamind",
+      "name": "AVAMind",
+      "aliases": [
+        "Ava Mind"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2018,
+      "audience": 0.3,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « SHE'S A BOT »"
+    },
+    {
+      "id": "influenceurs-francais--ayem-nour",
+      "name": "Ayem Nour",
+      "aliases": [
+        "Ayem Zamen Nour",
+        "Ayem"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Mode",
+        "Lifestyle"
+      ],
+      "birthYear": 1988,
+      "debutYear": "?",
+      "audience": 0.9,
+      "difficulty": "Difficile",
+      "realName": "Ayem Zamen Nour",
+      "clue": "Contenu phare : Révélée par Secret Story, mode et lifestyle"
+    },
+    {
+      "id": "youtubeurs-francais--aypierre",
+      "name": "Aypierre",
+      "aliases": [
+        "aypierre"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2007,
+      "audience": 1.5,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "streamers-francais--bagherajones",
+      "name": "Baghera Jones",
+      "aliases": [
+        "bagherajones"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2015,
+      "audience": 0.74,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « On fait rien et c'est rigolo »"
+    },
+    {
+      "id": "youtubeurs-francais--benzaie",
+      "name": "Benzaie",
+      "aliases": [
+        "Benjamin Daniel"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Culture web",
+        "Humour",
+        "Gaming"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2009,
+      "audience": 0.7,
+      "difficulty": "Difficile",
+      "realName": "Benjamin Daniel",
+      "clue": "Ville de naissance : Niort"
+    },
+    {
+      "id": "streamers-francais--blitzstream",
+      "name": "BlitzStream",
+      "aliases": [
+        "Kévin Bordi"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Jeux de société"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2013,
+      "audience": 0.24,
+      "difficulty": "Difficile",
+      "realName": "Kévin Bordi",
+      "clue": "Bio Twitch : « La chaîne Twitch de ███ ! Commentaires d'échecs en direct et jeu en parties blitz. »"
+    },
+    {
+      "id": "youtubeurs-francais--bob-lennon",
+      "name": "Bob Lennon",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Romans-sur-Isère"
+    },
+    {
+      "id": "streamers-francais--brawks",
+      "name": "brawks",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2015,
+      "audience": 0.42,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Anciennement joueur professionnel sur Call of duty et aujourd’hui co-founder de Gentle Mates. Ici on tryhard, on chill et on rigole ! »"
+    },
+    {
+      "id": "streamers-francais--cabochardlol",
+      "name": "Cabochard",
+      "aliases": [
+        "Cabochardlol"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2014,
+      "audience": 0.14,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Homeless »"
+    },
+    {
+      "id": "streamers-francais--caliste-lol",
+      "name": "Caliste",
+      "aliases": [
+        "Caliste_LoL"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 2006,
+      "debutYear": 2018,
+      "audience": 0.11,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « 20 yo Challenger Rank 1 ADC »"
+    },
+    {
+      "id": "youtubeurs-francais--carlito",
+      "name": "Carlito",
+      "aliases": [
+        "Raphaël Carlier",
+        "McFly et Carlito"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2012,
+      "audience": 7.7,
+      "difficulty": "Facile",
+      "realName": "Raphaël Carlier",
+      "clue": "Ville de naissance : Bois-Colombes"
+    },
+    {
+      "id": "influenceurs-francais--caroline-receveur",
+      "name": "Caroline Receveur",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Mode",
+        "Beauté"
+      ],
+      "birthYear": 1987,
+      "debutYear": "?",
+      "audience": 5,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Mode, beauté et sa marque, révélée par Secret Story"
+    },
+    {
+      "id": "influenceurs-francais--cassandra-cano",
+      "name": "Cassandra Cano",
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Humour"
+      ],
+      "birthYear": 2003,
+      "debutYear": 2016,
+      "audience": 3.2,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Vie franco-mexicaine, playbacks"
+    },
+    {
+      "id": "influenceurs-francais--cedric-grolet",
+      "name": "Cédric Grolet",
+      "gender": "Homme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Cuisine"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2020,
+      "audience": 14,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Pâtisseries en trompe-l'œil (fruits sculptés)"
+    },
+    {
+      "id": "streamers-francais--chap-gg",
+      "name": "Chap",
+      "aliases": [
+        "Chap_GG"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2016,
+      "audience": 0.27,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Jungler ADC Challenger 4x Champion d’Europe sur League Of Legends 🏆 »"
+    },
+    {
+      "id": "youtubeurs-francais--charlie-danger",
+      "name": "Charlie Danger",
+      "aliases": [
+        "Les Revues du Monde"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2014,
+      "audience": 1.2,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Saint-Nazaire"
+    },
+    {
+      "id": "youtubeurs-francais--chef-michel-dumas",
+      "name": "Chef Michel Dumas",
+      "aliases": [
+        "Michel Dumas"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Cuisine"
+      ],
+      "birthYear": 1954,
+      "debutYear": 2013,
+      "audience": 1.3,
+      "difficulty": "Difficile",
+      "realName": "Michel Dumas",
+      "clue": "Ville de naissance : Poitiers"
+    },
+    {
+      "id": "streamers-francais--chowh1",
+      "name": "ChowH1",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2016,
+      "audience": 0.9,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « L'animateur qui tue ton joueur pro préféré :D »"
+    },
+    {
+      "id": "streamers-francais--clemovitch",
+      "name": "Clément Viktorovitch",
+      "aliases": [
+        "Clemovitch"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1984,
+      "debutYear": 2016,
+      "audience": 0.24,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Bio Twitch : « ███ : docteur, auteur, streamer ! Sur scène pour \"L'art de ne pas dire\". En librairie avec \"Le Pouvoir Rhétorique\". Et ici le reste du temps ! »"
+    },
+    {
+      "id": "streamers-francais--cocottee",
+      "name": "Cocottee",
+      "aliases": [
+        "Cocottee_"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2021,
+      "audience": 0.59,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Salut je suis une québecoise de 26 ans. »"
+    },
+    {
+      "id": "youtubeurs-francais--cyprien",
+      "name": "Cyprien",
+      "aliases": [
+        "Cyprien Iov"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Gaming"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2007,
+      "audience": 14.5,
+      "difficulty": "Très facile",
+      "realName": "Cyprien Iov",
+      "clue": "Ville de naissance : Nice"
+    },
+    {
+      "id": "youtubeurs-francais--cyrus-north",
+      "name": "Cyrus North",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2013,
+      "audience": 0.9,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Clamart"
+    },
+    {
+      "id": "youtubeurs-francais--davidlafargepokemon",
+      "name": "DavidLafargePokemon",
+      "aliases": [
+        "David Lafarge",
+        "DavidLafargeOFF"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Divertissement",
+        "Gaming"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2013,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "David Lafarge",
+      "clue": "Ville de naissance : Blois"
+    },
+    {
+      "id": "youtubeurs-francais--denyzee",
+      "name": "Denyzee",
+      "aliases": [
+        "Delphine Giuliano"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vlog",
+        "Lifestyle"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2016,
+      "audience": 2.6,
+      "difficulty": "Moyen",
+      "realName": "Delphine Giuliano",
+      "clue": "Ville de naissance : Nice"
+    },
+    {
+      "id": "streamers-francais--deujna",
+      "name": "Deujna",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "audience": 0.69,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Tu peux toujours me retrouver sur Youtube et Twitter »"
+    },
+    {
+      "id": "streamers-francais--dfg",
+      "name": "DFG",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2012,
+      "audience": 0.32,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Cheveux. »"
+    },
+    {
+      "id": "influenceurs-francais--diego-alary",
+      "name": "Diego Alary",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Cuisine"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2020,
+      "audience": 3.2,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Recettes de chef, ancien de Top Chef"
+    },
+    {
+      "id": "influenceurs-francais--djayson-karavane",
+      "name": "Djayson Karavane",
+      "aliases": [
+        "Diego Sarthou",
+        "Djayson"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour",
+        "Gaming"
+      ],
+      "birthYear": 2001,
+      "debutYear": 2021,
+      "audience": 2.3,
+      "difficulty": "Moyen",
+      "realName": "Diego Sarthou",
+      "clue": "Contenu phare : Sketchs, imitations et lives gaming"
+    },
+    {
+      "id": "youtubeurs-francais--djilsi",
+      "name": "Djilsi",
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Divertissement",
+        "Humour",
+        "Gaming"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2018,
+      "audience": 2.5,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "youtubeurs-francais--doc-seven",
+      "name": "Doc Seven",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2015,
+      "audience": 2.3,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Saint-Laurent-du-Maroni"
+    },
+    {
+      "id": "youtubeurs-francais--doigby",
+      "name": "Doigby",
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2011,
+      "audience": 1.9,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "streamers-francais--domingo",
+      "name": "Domingo",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2013,
+      "audience": 2.1,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Président du FC Silmi »"
+    },
+    {
+      "id": "youtubeurs-francais--dr-nozman",
+      "name": "Dr Nozman",
+      "aliases": [
+        "Germain O'Livry",
+        "Nozman"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2011,
+      "audience": 4.9,
+      "difficulty": "Facile",
+      "realName": "Germain O'Livry",
+      "clue": "Ville de naissance : Plouha"
+    },
+    {
+      "id": "youtubeurs-francais--e-penser",
+      "name": "e-penser",
+      "aliases": [
+        "Bruce Benamran",
+        "e-penser 2.0"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1977,
+      "debutYear": 2013,
+      "audience": 1.1,
+      "difficulty": "Difficile",
+      "realName": "Bruce Benamran",
+      "clue": "Ville de naissance : Strasbourg"
+    },
+    {
+      "id": "influenceurs-francais--elsa-bois",
+      "name": "Elsa Bois",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Danse",
+        "Humour"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2022,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Danse et humour, puis Danse avec les stars"
+    },
+    {
+      "id": "influenceurs-francais--elysha",
+      "name": "Elysha",
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Divertissement"
+      ],
+      "birthYear": "?",
+      "debutYear": 2022,
+      "audience": 3.8,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Tendances, playbacks et quotidien"
+    },
+    {
+      "id": "youtubeurs-francais--emma-cakecup",
+      "name": "Emma CakeCup",
+      "aliases": [
+        "Emma Charatz",
+        "Emma Paris"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2013,
+      "audience": 1.3,
+      "difficulty": "Difficile",
+      "realName": "Emma Charatz",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "youtubeurs-francais--emy-ltr",
+      "name": "Emy LTR",
+      "aliases": [
+        "Emy Letertre"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Lifestyle"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2015,
+      "audience": 1.5,
+      "difficulty": "Difficile",
+      "realName": "Emy Letertre",
+      "clue": "Ville de naissance : Issy-les-Moulineaux"
+    },
+    {
+      "id": "youtubeurs-francais--enjoyphoenix",
+      "name": "EnjoyPhoenix",
+      "aliases": [
+        "Marie Lopez"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Beauté",
+        "Lifestyle"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2010,
+      "audience": 3.7,
+      "difficulty": "Facile",
+      "realName": "Marie Lopez",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "streamers-francais--etoiles",
+      "name": "Etoiles",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2015,
+      "audience": 1.3,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « ███ : Nuit de la culture, minecraft, smash et multigaming entre amis ! »"
+    },
+    {
+      "id": "youtubeurs-francais--experimentboy",
+      "name": "Experimentboy",
+      "aliases": [
+        "Baptiste Mortier-Dumont"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation",
+        "Divertissement"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "audience": 1.1,
+      "difficulty": "Difficile",
+      "realName": "Baptiste Mortier-Dumont",
+      "clue": "Ville de naissance : Ollioules"
+    },
+    {
+      "id": "youtubeurs-francais--fabien-olicard",
+      "name": "Fabien Olicard",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2011,
+      "audience": 2.3,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : La Rochelle"
+    },
+    {
+      "id": "youtubeurs-francais--fastgoodcuisine",
+      "name": "FastGoodCuisine",
+      "aliases": [
+        "Charles Gilles-Compagnon"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Cuisine"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "audience": 9.2,
+      "difficulty": "Très facile",
+      "realName": "Charles Gilles-Compagnon",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "youtubeurs-francais--feldup",
+      "name": "Feldup",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Culture web"
+      ],
+      "birthYear": 2002,
+      "debutYear": 2014,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "streamers-francais--flamby",
+      "name": "Flamby",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 0.87,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « J’essaye juste de mettre une pierre sur une pierre. »"
+    },
+    {
+      "id": "youtubeurs-francais--frigiel",
+      "name": "Frigiel",
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2009,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Montpellier"
+    },
+    {
+      "id": "streamers-francais--fugu-fps",
+      "name": "Fugu",
+      "aliases": [
+        "fugu_fps"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2016,
+      "audience": 1.3,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Catégorie la plus streamée : VALORANT"
+    },
+    {
+      "id": "streamers-francais--fukano",
+      "name": "Fukano",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2011,
+      "audience": 0.1,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je suis sûrement le pote de ton streamer préféré. »"
+    },
+    {
+      "id": "youtubeurs-francais--furious-jumper",
+      "name": "Furious Jumper",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "audience": 11,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Compiègne"
+    },
+    {
+      "id": "youtubeurs-francais--fuze-iii",
+      "name": "Fuze III",
+      "aliases": [
+        "fuzeiii"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2011,
+      "audience": 3.1,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "youtubeurs-francais--gaspard-g",
+      "name": "Gaspard G",
+      "aliases": [
+        "Gaspard Guermonprez"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "audience": 1.7,
+      "difficulty": "Difficile",
+      "realName": "Gaspard Guermonprez",
+      "clue": "Ville de naissance : Lille"
+    },
+    {
+      "id": "streamers-francais--gastronogeek",
+      "name": "Gastronogeek",
+      "aliases": [
+        "Thibaud Villanova"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Cuisine"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2017,
+      "audience": 0.1,
+      "difficulty": "Impossible",
+      "realName": "Thibaud Villanova",
+      "clue": "Bio Twitch : « Je suis ███, le créateur de ███, Cuisinier et passionné de PopCulture dans le sens le plus large du terme ! Ici on va cuisiner et on va jouer, on va parler gaming et gastronomie ! »"
+    },
+    {
+      "id": "streamers-francais--gius",
+      "name": "Gius",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 0.16,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « BONJOUR TOI | Rejoins l’aventure ! 🔥 Lives réguliers du lundi au samedi 🕗 Sport | Discussions | Jeux vidéo | 💥 Ici, on vient pour se divertir, progresser et partager. »"
+    },
+    {
+      "id": "streamers-francais--glutonnyssb",
+      "name": "Glutonny",
+      "aliases": [
+        "glutonnyssb"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2019,
+      "audience": 0.08,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Smash Ultimate top player »"
+    },
+    {
+      "id": "streamers-francais--gom4rt",
+      "name": "Gom4rt",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2017,
+      "audience": 0.24,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « On stream tout mais on fait rien, programme et horaires selon les aléas de la vie »"
+    },
+    {
+      "id": "youtubeurs-francais--gotaga",
+      "name": "Gotaga",
+      "aliases": [
+        "Corentin Houssein"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2008,
+      "audience": 4.7,
+      "difficulty": "Très facile",
+      "realName": "Corentin Houssein",
+      "clue": "Ville de naissance : Mantes-la-Jolie"
+    },
+    {
+      "id": "youtubeurs-francais--greg-guillotin",
+      "name": "Greg Guillotin",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1983,
+      "debutYear": 2016,
+      "audience": 4.4,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Rueil-Malmaison"
+    },
+    {
+      "id": "streamers-francais--grimkujow",
+      "name": "Grimkujow",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 2001,
+      "debutYear": 2015,
+      "audience": 0.34,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Il se prend pour un poisson ou quoi lui 🤣 »"
+    },
+    {
+      "id": "streamers-francais--hctuan",
+      "name": "Hctuan",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2017,
+      "audience": 0.59,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « La ponctualité n'est pas ma spécialité... »"
+    },
+    {
+      "id": "streamers-francais--helydia",
+      "name": "Helydia",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2018,
+      "audience": 1.1,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « SIUUUUUUUUUU »"
+    },
+    {
+      "id": "youtubeurs-francais--herve-cuisine",
+      "name": "Hervé Cuisine",
+      "aliases": [
+        "Hervé Palmieri"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Cuisine"
+      ],
+      "birthYear": 1979,
+      "debutYear": 2007,
+      "audience": 1.6,
+      "difficulty": "Difficile",
+      "realName": "Hervé Palmieri",
+      "clue": "Ville de naissance : Martigues"
+    },
+    {
+      "id": "streamers-francais--hortyunderscore",
+      "name": "Horty",
+      "aliases": [
+        "hortyunderscore",
+        "Horty Underscore"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2016,
+      "audience": 0.34,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Clairement on est pas ici pour les skills. »"
+    },
+    {
+      "id": "youtubeurs-francais--hugo-tout-seul",
+      "name": "Hugo Tout Seul",
+      "aliases": [
+        "Hugo Dessioux"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "audience": 2.1,
+      "difficulty": "Moyen",
+      "realName": "Hugo Dessioux",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "youtubeurs-francais--hugodecrypte",
+      "name": "HugoDécrypte",
+      "aliases": [
+        "Hugo Travers",
+        "Hugo Décrypte",
+        "hugodecrypte"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2015,
+      "audience": 3.9,
+      "difficulty": "Facile",
+      "realName": "Hugo Travers",
+      "clue": "Ville de naissance : Versailles"
+    },
+    {
+      "id": "streamers-francais--hugodelire",
+      "name": "HugoDélire",
+      "aliases": [
+        "hugodelire"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2013,
+      "audience": 0.3,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Homme super beau mais mauvaise haleine malheureusement, DJ Hugod pour les intimes ! »"
+    },
+    {
+      "id": "youtubeurs-francais--hugoposay",
+      "name": "Hugoposé",
+      "aliases": [
+        "Hugo Posay"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthYear": 1999,
+      "debutYear": 2011,
+      "audience": 5.2,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "streamers-francais--byilhann",
+      "name": "Ilhan",
+      "aliases": [
+        "byilhann",
+        "Ilhan Coskun"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 2004,
+      "debutYear": 2020,
+      "audience": 1.7,
+      "difficulty": "Très facile",
+      "realName": "Ilhan Coskun",
+      "clue": "Catégorie la plus streamée : Grand Theft Auto VI"
+    },
+    {
+      "id": "influenceurs-francais--ilyes-djadel",
+      "name": "Ilyes Djadel",
+      "gender": "Homme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1998,
+      "debutYear": "?",
+      "audience": 0.9,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Sketchs et caméras cachées"
+    },
+    {
+      "id": "youtubeurs-francais--inoxtag",
+      "name": "Inoxtag",
+      "aliases": [
+        "Inès Benazzouz"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthYear": 2002,
+      "debutYear": 2015,
+      "audience": 9.7,
+      "difficulty": "Très facile",
+      "realName": "Inès Benazzouz",
+      "clue": "Ville de naissance : Levallois-Perret"
+    },
+    {
+      "id": "youtubeurs-francais--jamy",
+      "name": "Jamy",
+      "aliases": [
+        "Jamy Gourmaud",
+        "Epicurieux"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1964,
+      "debutYear": 2020,
+      "audience": 2.4,
+      "difficulty": "Facile",
+      "realName": "Jamy Gourmaud",
+      "clue": "Ville de naissance : Fontenay-le-Comte"
+    },
+    {
+      "id": "streamers-francais--jeanmassiet",
+      "name": "Jean Massiet",
+      "aliases": [
+        "jeanmassiet"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2016,
+      "audience": 0.27,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Bio Twitch : « ███, 36 ans, stream depuis 10 ans pour t'expliquer autant que possible l'actu et t'aider à t'y retrouver dans ce beau boxon. Bref si la politique te saoule t'es au bon endroit. Ah et je suis Argent 2 sur Starcraft II aussi. Je sais ça impressionne. Follow me »"
+    },
+    {
+      "id": "influenceurs-francais--jeanne-damas",
+      "name": "Jeanne Damas",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Mode"
+      ],
+      "birthYear": 1992,
+      "debutYear": "?",
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Style parisien et sa marque Rouje"
+    },
+    {
+      "id": "influenceurs-francais--jeremstar",
+      "name": "Jeremstar",
+      "aliases": [
+        "Jérémy Gisclon"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Divertissement"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2018,
+      "audience": 3.1,
+      "difficulty": "Facile",
+      "realName": "Jérémy Gisclon",
+      "clue": "Contenu phare : Interviews de stars de téléréalité (dans un bain)"
+    },
+    {
+      "id": "influenceurs-francais--jerome-jarre",
+      "name": "Jérôme Jarre",
+      "gender": "Homme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1990,
+      "debutYear": "?",
+      "audience": 1,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Pionnier de Vine, défis de rue"
+    },
+    {
+      "id": "influenceurs-francais--jessica-errero",
+      "name": "Jessica Errero",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Lifestyle",
+        "Famille"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2019,
+      "audience": 1,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Marseillaise, vie de famille"
+    },
+    {
+      "id": "influenceurs-francais--jessica-thivenin",
+      "name": "Jessica Thivenin",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2019,
+      "audience": 6,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Marseillaise, vie de famille avec Thibault"
+    },
+    {
+      "id": "influenceurs-francais--jessie-inchauspe",
+      "name": "Jessie Inchauspé",
+      "aliases": [
+        "Glucose Goddess"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Santé",
+        "Cuisine"
+      ],
+      "birthYear": 1992,
+      "debutYear": "?",
+      "audience": 6,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Glucose Goddess : astuces anti-pics de glycémie"
+    },
+    {
+      "id": "streamers-francais--jirayalecochon",
+      "name": "Jiraya",
+      "aliases": [
+        "Jirayalecochon",
+        "Ludovic Save"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2011,
+      "audience": 0.63,
+      "difficulty": "Moyen",
+      "realName": "Ludovic Save",
+      "clue": "Bio Twitch : « Yo yo mes meilleurs potes. »"
+    },
+    {
+      "id": "streamers-francais--jltomy",
+      "name": "JLTomy",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2017,
+      "audience": 1.4,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « j'sais pas ce que j'fout la »"
+    },
+    {
+      "id": "youtubeurs-francais--joueur-du-grenier",
+      "name": "Joueur du Grenier",
+      "aliases": [
+        "Frédéric Molas",
+        "JDG",
+        "Joueur_du_Grenier"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Humour"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2009,
+      "audience": 3.9,
+      "difficulty": "Très facile",
+      "realName": "Frédéric Molas",
+      "clue": "Ville de naissance : Perpignan"
+    },
+    {
+      "id": "youtubeurs-francais--joyca",
+      "name": "Joyca",
+      "aliases": [
+        "Jordan Rondelli"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Divertissement",
+        "Musique",
+        "Gaming"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2016,
+      "audience": 7,
+      "difficulty": "Facile",
+      "realName": "Jordan Rondelli",
+      "clue": "Ville de naissance : Grenoble"
+    },
+    {
+      "id": "youtubeurs-francais--juju-fitcats",
+      "name": "Juju Fitcats",
+      "aliases": [
+        "Justine Becattini"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Sport",
+        "Lifestyle"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2017,
+      "audience": 3.2,
+      "difficulty": "Moyen",
+      "realName": "Justine Becattini",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "youtubeurs-francais--julien-chieze",
+      "name": "Julien Chièze",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1980,
+      "debutYear": 2011,
+      "audience": 1,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "influenceurs-francais--just-riadh",
+      "name": "Just Riadh",
+      "aliases": [
+        "Riadh Belaïche",
+        "Riadh"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2019,
+      "audience": 7.7,
+      "difficulty": "Très facile",
+      "realName": "Riadh Belaïche",
+      "clue": "Contenu phare : Sketchs face caméra où il joue tous les rôles"
+    },
+    {
+      "id": "streamers-francais--kaatsup",
+      "name": "Kaatsup",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 2002,
+      "debutYear": 2020,
+      "audience": 0.72,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Ne me demandez pas de décrire ma chaîne c’est un bazar sans nom , ici on fait de tout »"
+    },
+    {
+      "id": "streamers-francais--kamet0",
+      "name": "Kameto",
+      "aliases": [
+        "Kamet0"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2011,
+      "audience": 2.1,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « French Independant Streamer from Corbeil-Essonnes. »"
+    },
+    {
+      "id": "streamers-francais--kaydop",
+      "name": "Kaydop",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2014,
+      "audience": 0.96,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je m'appelle Alexandre, j'ai 26 ans. Je suis joueur professionnel sur Rocket League. Mon palmarès à ce jour est d'être 3x champion du monde et 6x champion d'Europe. Record sub : 4766 abonnés 28/09/2021 Stream full win : 15 | 13/08/2020 | WC Train : 792% »"
+    },
+    {
+      "id": "youtubeurs-francais--kemar",
+      "name": "Kemar",
+      "aliases": [
+        "Marc Jarousseau"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "audience": 1.3,
+      "difficulty": "Difficile",
+      "realName": "Marc Jarousseau",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "streamers-francais--kennystream",
+      "name": "Kenny",
+      "aliases": [
+        "kennystream"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2012,
+      "audience": 0.4,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Petit streamer indépendant qui joue principalement à des jeux compétitifs et aime s'illustrer dans différentes compétitions, mais sinon, je joue à pleins de trucs variés et j'adore vous faire découvrir de nouvelles choses ! ⚡ »"
+    },
+    {
+      "id": "streamers-francais--kennys",
+      "name": "kennyS",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2013,
+      "audience": 1.1,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Former CS:GO Pro Player, proud owner of the Magic Stick, often called The MagiciaN. Currently CS2 Content Creator. »"
+    },
+    {
+      "id": "influenceurs-francais--kevin-guedj",
+      "name": "Kevin Guedj",
+      "gender": "Homme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "birthYear": "?",
+      "debutYear": "?",
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Marseillais, vie de famille avec Carla Moreau"
+    },
+    {
+      "id": "youtubeurs-francais--kyan-khojandi",
+      "name": "Kyan Khojandi",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2006,
+      "audience": 0.6,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Reims"
+    },
+    {
+      "id": "influenceurs-francais--kyoshi-sad",
+      "name": "Kyoshi Sad",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour",
+        "Cuisine"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2020,
+      "audience": 1.7,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Humour et tests de bouffe"
+    },
+    {
+      "id": "streamers-francais--laink",
+      "name": "Laink",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2015,
+      "audience": 0.9,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « weeee »"
+    },
+    {
+      "id": "streamers-francais--lapi",
+      "name": "Lapi",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2013,
+      "audience": 0.23,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Streamer spécialiste des MMORPG, vous m'avez sans doute connu via le PVE HL sur World of Warcraft ! Parfois je m'aventure ailleurs #AKWAKONPLAY, mais je suis plutôt casanier... »"
+    },
+    {
+      "id": "youtubeurs-francais--le-fossoyeur-de-films",
+      "name": "Le Fossoyeur de Films",
+      "aliases": [
+        "François Theurel",
+        "Fossoyeur"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Cinéma"
+      ],
+      "birthYear": 1983,
+      "debutYear": 2012,
+      "audience": 0.8,
+      "difficulty": "Impossible",
+      "realName": "François Theurel",
+      "clue": "Ville de naissance : Lyon"
+    },
+    {
+      "id": "youtubeurs-francais--le-raptor",
+      "name": "Le Raptor",
+      "aliases": [
+        "Ismaïl Ouslimani"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2015,
+      "audience": 0.7,
+      "difficulty": "Impossible",
+      "realName": "Ismaïl Ouslimani",
+      "clue": "Ville de naissance : Orsay"
+    },
+    {
+      "id": "youtubeurs-francais--le-roi-des-rats",
+      "name": "Le Roi des Rats",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2011,
+      "audience": 1.4,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "influenceurs-francais--lea-elui",
+      "name": "Léa Elui",
+      "aliases": [
+        "Lea Elui"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Danse",
+        "Lifestyle"
+      ],
+      "birthYear": 2001,
+      "debutYear": 2015,
+      "audience": 18.1,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Chorégraphies et playbacks, star de Musical.ly"
+    },
+    {
+      "id": "youtubeurs-francais--lebouseuh",
+      "name": "LeBouseuh",
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2015,
+      "audience": 4.6,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Rennes"
+    },
+    {
+      "id": "youtubeurs-francais--lena-situations",
+      "name": "Léna Situations",
+      "aliases": [
+        "Léna Mahfouf",
+        "Lena Situations"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vlog",
+        "Lifestyle"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "audience": 3.2,
+      "difficulty": "Facile",
+      "realName": "Léna Mahfouf",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "streamers-francais--linca",
+      "name": "Linca",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2017,
+      "audience": 0.72,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « En live tous les jours ou presque, de 16h à 20h (pas une science exacte) »"
+    },
+    {
+      "id": "youtubeurs-francais--linguisticae",
+      "name": "Linguisticae",
+      "aliases": [
+        "Romain Filstroff",
+        "montedelinguisticae"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Vulgarisation",
+        "Discussion"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2014,
+      "audience": 0.5,
+      "difficulty": "Difficile",
+      "realName": "Romain Filstroff",
+      "clue": "Ville de naissance : Chaumont"
+    },
+    {
+      "id": "youtubeurs-francais--linksthesun",
+      "name": "LinksTheSun",
+      "aliases": [
+        "Alexis Breut",
+        "Links"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Gaming"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2006,
+      "audience": 1.6,
+      "difficulty": "Difficile",
+      "realName": "Alexis Breut",
+      "clue": "Ville de naissance : Caen"
+    },
+    {
+      "id": "streamers-francais--littlebigwhale",
+      "name": "LittleBigWhale",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2016,
+      "audience": 0.64,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Salut et bienvenue ! Les gens m'appellent ███, Trivia, ou bien Marianne (mon prénom). Je joue à toutes sortes de jeux, principalement des FPS et du BR ! On fait aussi du multigaming, des let's play et du chant (les dimanches soirs) ! »"
+    },
+    {
+      "id": "youtubeurs-francais--locklear",
+      "name": "Locklear",
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Humour",
+        "Discussion"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2010,
+      "audience": 2.4,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "influenceurs-francais--logan",
+      "name": "Logan (LogFive)",
+      "aliases": [
+        "Logan Sicoli",
+        "LogFive",
+        "Logan"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": "?",
+      "debutYear": "?",
+      "audience": 3.8,
+      "difficulty": "Facile",
+      "realName": "Logan Sicoli",
+      "clue": "Contenu phare : Humour, « ça va mes douces ? », marque Chokbar"
+    },
+    {
+      "id": "youtubeurs-francais--lola-dubini",
+      "name": "Lola Dubini",
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Musique",
+        "Humour"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2009,
+      "audience": 0.5,
+      "difficulty": "Impossible",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Lyon"
+    },
+    {
+      "id": "youtubeurs-francais--loris-giuliano",
+      "name": "Loris Giuliano",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2013,
+      "audience": 1.9,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Montpellier"
+    },
+    {
+      "id": "influenceurs-francais--louise-aubery",
+      "name": "Louise Aubery",
+      "aliases": [
+        "My Better Self"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Lifestyle",
+        "Business"
+      ],
+      "birthYear": 1997,
+      "debutYear": "?",
+      "audience": 0.6,
+      "difficulty": "Impossible",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Développement personnel (My Better Self)"
+    },
+    {
+      "id": "influenceurs-francais--louka",
+      "name": "Louka",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour",
+        "Famille"
+      ],
+      "birthYear": "?",
+      "debutYear": 2020,
+      "audience": 4.8,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Humour en famille"
+    },
+    {
+      "id": "streamers-francais--lutti",
+      "name": "Lutti",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2015,
+      "audience": 0.37,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Animateur, Commentateur, Improvisateur. C'est pas moi qui parle vite c'est votre cerveau qui est trop lent ! »"
+    },
+    {
+      "id": "influenceurs-francais--maddy-burciaga",
+      "name": "Maddy Burciaga",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "birthYear": "?",
+      "debutYear": "?",
+      "audience": 3,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Marseillaise, beauté et vie quotidienne"
+    },
+    {
+      "id": "influenceurs-francais--maeva-ghennam",
+      "name": "Maeva Ghennam",
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2020,
+      "audience": 4.1,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Marseillaise, beauté et coulisses de sa vie"
+    },
+    {
+      "id": "influenceurs-francais--magali-berdah",
+      "name": "Magali Berdah",
+      "aliases": [
+        "Magali Liévois"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Business"
+      ],
+      "birthYear": 1981,
+      "debutYear": 2020,
+      "audience": 2,
+      "difficulty": "Facile",
+      "realName": "Magali Liévois",
+      "clue": "Contenu phare : Agente d'influenceurs, fondatrice de Shauna Events"
+    },
+    {
+      "id": "streamers-francais--maghla",
+      "name": "Maghla",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2016,
+      "audience": 1.2,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Ceci est une bio ~~~ »"
+    },
+    {
+      "id": "influenceurs-francais--manon-tanti",
+      "name": "Manon Tanti",
+      "aliases": [
+        "Manon Marsault"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "birthYear": "?",
+      "debutYear": "?",
+      "audience": 3,
+      "difficulty": "Facile",
+      "realName": "Manon Marsault",
+      "clue": "Contenu phare : Ex-Marseillaise, vie de famille avec Julien Tanti"
+    },
+    {
+      "id": "streamers-francais--manonolita",
+      "name": "Manonolita",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2016,
+      "audience": 0.05,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « ✨ Streameuse & Créatrice de contenu belge • 🎨 Ici on fait pleiiiiins de contenus différents • 💌 #PartnerUbisoft #PartnerTwitch #PartnerAcer »"
+    },
+    {
+      "id": "streamers-francais--marcuszeboulet",
+      "name": "Marcus",
+      "aliases": [
+        "marcuszeboulet",
+        "Marc Lacombe"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1966,
+      "debutYear": 2014,
+      "audience": 0.07,
+      "difficulty": "Difficile",
+      "realName": "Marc Lacombe",
+      "clue": "Bio Twitch : « ███, l'animateur maladroit de Game One ! Retrouvez moi en stream tous les lundis et jeudis dès 21h30 ! »"
+    },
+    {
+      "id": "youtubeurs-francais--mastu",
+      "name": "Mastu",
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Divertissement",
+        "Musique",
+        "Gaming"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2014,
+      "audience": 7.1,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Reims"
+    },
+    {
+      "id": "youtubeurs-francais--mathieu-sommet",
+      "name": "Mathieu Sommet",
+      "aliases": [
+        "Salut les Geeks",
+        "SLG"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2011,
+      "audience": 1.5,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Saint-Étienne"
+    },
+    {
+      "id": "influenceurs-francais--matos",
+      "name": "Matos",
+      "aliases": [
+        "Matos Beatbox"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Cuisine",
+        "Fitness"
+      ],
+      "birthYear": "?",
+      "debutYear": 2020,
+      "audience": 6.3,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Défis bouffe XXL d'un « Professional Eater »"
+    },
+    {
+      "id": "youtubeurs-francais--max-bird",
+      "name": "Max Bird",
+      "aliases": [
+        "Maxime Déchelle"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Vulgarisation"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2016,
+      "audience": 0.8,
+      "difficulty": "Impossible",
+      "realName": "Maxime Déchelle",
+      "clue": "Ville de naissance : Tours"
+    },
+    {
+      "id": "streamers-francais--maxildan",
+      "name": "Maxildan",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Jeux de société"
+      ],
+      "birthYear": "?",
+      "debutYear": 2011,
+      "audience": 0.07,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Animateur, passionné de nouvelles technologies, de musique et de jeux.Suivez-moi sur Insta, Twitter et Youtube »"
+    },
+    {
+      "id": "youtubeurs-francais--maxime-biaggi",
+      "name": "Maxime Biaggi",
+      "aliases": [
+        "MaximeBiaggi"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Humour",
+        "Divertissement",
+        "Gaming"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2016,
+      "audience": 1.3,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Bastia"
+    },
+    {
+      "id": "youtubeurs-francais--mcfly",
+      "name": "McFly",
+      "aliases": [
+        "David Coscas",
+        "McFly et Carlito"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2012,
+      "audience": 7.7,
+      "difficulty": "Facile",
+      "realName": "David Coscas",
+      "clue": "Ville de naissance : Gennevilliers"
+    },
+    {
+      "id": "influenceurs-francais--melanie-da-cruz",
+      "name": "Mélanie Da Cruz",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Famille",
+        "Lifestyle"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2020,
+      "audience": 4,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Ange de la téléréalité, maman influenceuse"
+    },
+    {
+      "id": "youtubeurs-francais--michou",
+      "name": "Michou",
+      "aliases": [
+        "Miguel Mattioli"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthYear": 2001,
+      "debutYear": 2015,
+      "audience": 11,
+      "difficulty": "Très facile",
+      "realName": "Miguel Mattioli",
+      "clue": "Ville de naissance : Amiens"
+    },
+    {
+      "id": "streamers-francais--mickalow",
+      "name": "Mickalow",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2012,
+      "audience": 1.2,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Life of madness »"
+    },
+    {
+      "id": "youtubeurs-francais--micmaths",
+      "name": "Micmaths",
+      "aliases": [
+        "Mickaël Launay"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1984,
+      "debutYear": 2011,
+      "audience": 0.6,
+      "difficulty": "Impossible",
+      "realName": "Mickaël Launay",
+      "clue": "Ville de naissance : La Rochelle"
+    },
+    {
+      "id": "youtubeurs-francais--micode",
+      "name": "Micode",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Tech",
+        "Vulgarisation"
+      ],
+      "birthYear": 1999,
+      "debutYear": 2017,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Pau"
+    },
+    {
+      "id": "youtubeurs-francais--missjirachi",
+      "name": "MissJirachi",
+      "aliases": [
+        "Élodie Nassar"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Culture web"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "audience": 0.7,
+      "difficulty": "Impossible",
+      "realName": "Élodie Nassar",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "youtubeurs-francais--mister-v",
+      "name": "Mister V",
+      "aliases": [
+        "Yvick Letexier"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Musique"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2008,
+      "audience": 6.6,
+      "difficulty": "Facile",
+      "realName": "Yvick Letexier",
+      "clue": "Ville de naissance : Grenoble"
+    },
+    {
+      "id": "streamers-francais--misterjday",
+      "name": "MisterJDay",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2013,
+      "audience": 0.13,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Salut c'est ███ et je joue à Mario. »"
+    },
+    {
+      "id": "streamers-francais--mistermv",
+      "name": "MisterMV",
+      "aliases": [
+        "Xavier Dang"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1980,
+      "debutYear": 2012,
+      "audience": 0.91,
+      "difficulty": "Facile",
+      "realName": "Xavier Dang",
+      "clue": "Bio Twitch : « Streamer/Présentateur | Compositeur/Producteur de Musique (███) | Co-fondateur Team Aegis | Fondateur SpeeDons | Co-producteur Game of Rôles »"
+    },
+    {
+      "id": "influenceurs-francais--mlle-fantazia",
+      "name": "Mlle Fantazia",
+      "aliases": [
+        "Laurie"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Divertissement"
+      ],
+      "birthYear": "?",
+      "debutYear": 2021,
+      "audience": 3.8,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Mini-fictions de prévention"
+    },
+    {
+      "id": "streamers-francais--moman",
+      "name": "MoMaN",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2010,
+      "audience": 0.55,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Streamer depuis 15 ans déjà, je live chill, parfois try hard, et bonne ambiance pour vous sortir du quotidien. Ici vous trouverez des jeux solo et en coop, du fps, du br, du rts, du rôle play, et du mmo. Je stream presque tous les jours de l'année, venez nous rejoindre dans la champagne family! »"
+    },
+    {
+      "id": "streamers-francais--mrbboy45",
+      "name": "MrBboy45",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2011,
+      "audience": 0.45,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Ici c'est ta dose de bonheur de chill et de tryhard ! Installe toi et passe un bon moment avec une communauté qui claque grave. »"
+    },
+    {
+      "id": "streamers-francais--mynthos",
+      "name": "Mynthos",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2012,
+      "audience": 0.33,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Catégorie la plus streamée : Moon Sweepers"
+    },
+    {
+      "id": "streamers-francais--nasdas-off",
+      "name": "Nasdas",
+      "aliases": [
+        "nasdas_off"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Vlog"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2022,
+      "audience": 1.6,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « les paroles s'envolent mais les images restent »"
+    },
+    {
+      "id": "youtubeurs-francais--natoo",
+      "name": "Natoo",
+      "aliases": [
+        "Nathalie Odzierejko"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2006,
+      "audience": 5.2,
+      "difficulty": "Facile",
+      "realName": "Nathalie Odzierejko",
+      "clue": "Ville de naissance : Paris"
+    },
+    {
+      "id": "streamers-francais--nikof",
+      "name": "Nikof",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2015,
+      "audience": 0.83,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je fais des trucs drôles I Code ███ (affiliation) »"
+    },
+    {
+      "id": "influenceurs-francais--nikola-lozina",
+      "name": "Nikola Lozina",
+      "gender": "Homme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Lifestyle",
+        "Business"
+      ],
+      "birthYear": "?",
+      "debutYear": 2025,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Ex-Marseillais, voitures, voyages et investissements"
+    },
+    {
+      "id": "influenceurs-francais--noholito",
+      "name": "Noholito",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthYear": "?",
+      "debutYear": 2018,
+      "audience": 6.8,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Saynètes et objets insolites, auteur de livres"
+    },
+    {
+      "id": "youtubeurs-francais--norman",
+      "name": "Norman",
+      "aliases": [
+        "Norman Thavaud"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "audience": 11.2,
+      "difficulty": "Très facile",
+      "realName": "Norman Thavaud",
+      "clue": "Ville de naissance : Arras"
+    },
+    {
+      "id": "youtubeurs-francais--nota-bene",
+      "name": "Nota Bene",
+      "aliases": [
+        "Benjamin Brillaud"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2014,
+      "audience": 2.8,
+      "difficulty": "Moyen",
+      "realName": "Benjamin Brillaud",
+      "clue": "Ville de naissance : Athis-Mons"
+    },
+    {
+      "id": "influenceurs-francais--ogee",
+      "name": "Ogee",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Musique",
+        "Humour"
+      ],
+      "birthYear": 2003,
+      "debutYear": 2020,
+      "audience": 2.2,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Chansons et sketchs, puis albums"
+    },
+    {
+      "id": "influenceurs-francais--ovsie",
+      "name": "Ovsie",
+      "aliases": [
+        "Ovsannaaaa"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Beauté"
+      ],
+      "birthYear": "?",
+      "debutYear": 2016,
+      "audience": 1.1,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Lifestyle, beauté et tendances"
+    },
+    {
+      "id": "influenceurs-francais--paola-locatelli",
+      "name": "Paola Locatelli",
+      "aliases": [
+        "Paolalct"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Lifestyle",
+        "Mode"
+      ],
+      "birthYear": 2004,
+      "debutYear": 2015,
+      "audience": 2,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Vie d'ado, mode puis cinéma"
+    },
+    {
+      "id": "streamers-francais--pauleta-twitch",
+      "name": "PFut",
+      "aliases": [
+        "pauleta_twitch"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Sport"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2013,
+      "audience": 0.74,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « TON STREAMEUR PREFERÉ MAIS TU NE LE SAIS PAS ENCORE ! »"
+    },
+    {
+      "id": "youtubeurs-francais--pierre-chabrier",
+      "name": "Pierre Chabrier",
+      "aliases": [
+        "Vilebrequin"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Automobile"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2017,
+      "audience": 2.4,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Tours"
+    },
+    {
+      "id": "youtubeurs-francais--pierre-croce",
+      "name": "Pierre Croce",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1986,
+      "debutYear": 2012,
+      "audience": 3.8,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Villerupt"
+    },
+    {
+      "id": "youtubeurs-francais--poisson-fecond",
+      "name": "Poisson Fécond",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthYear": 1988,
+      "debutYear": 2011,
+      "audience": 3.9,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "streamers-francais--poko",
+      "name": "Poko",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2013,
+      "audience": 0.2,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Catégorie la plus streamée : Overwatch"
+    },
+    {
+      "id": "influenceurs-francais--polska",
+      "name": "Polska",
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle"
+      ],
+      "birthYear": "?",
+      "debutYear": 2021,
+      "audience": 1.7,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Vie quotidienne, star de Snapchat"
+    },
+    {
+      "id": "streamers-francais--ponce",
+      "name": "Ponce",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2013,
+      "audience": 0.77,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Nous sommes de très jolies fleurs dans un même bouquet. »"
+    },
+    {
+      "id": "influenceurs-francais--poupette-kenza",
+      "name": "Poupette Kenza",
+      "aliases": [
+        "Kenza Benchrif",
+        "Poupette",
+        "Kenza"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Lifestyle",
+        "Famille"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2021,
+      "audience": 2,
+      "difficulty": "Facile",
+      "realName": "Kenza Benchrif",
+      "clue": "Contenu phare : Vie de famille et sa marque, star de Snapchat"
+    },
+    {
+      "id": "youtubeurs-francais--prime",
+      "name": "Prime",
+      "aliases": [
+        "Amine Mekri",
+        "PrimeTimeFut"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Humour",
+        "Musique",
+        "Sport"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2012,
+      "audience": 1.6,
+      "difficulty": "Difficile",
+      "realName": "Amine Mekri",
+      "clue": "Ville de naissance : Aubervilliers"
+    },
+    {
+      "id": "youtubeurs-francais--raska",
+      "name": "Raska",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2016,
+      "audience": 0.9,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Angers"
+    },
+    {
+      "id": "streamers-francais--rebeudeter",
+      "name": "RebeuDeter",
+      "aliases": [
+        "Billal Hakkar"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2019,
+      "audience": 2.1,
+      "difficulty": "Très facile",
+      "realName": "Billal Hakkar",
+      "clue": "Bio Twitch : « Si tu as loupé un live mon ami : ███ 2.0 sur youtube ! »"
+    },
+    {
+      "id": "influenceurs-francais--redha-jr",
+      "name": "Redha JR",
+      "aliases": [
+        "Redha"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": "?",
+      "debutYear": 2018,
+      "audience": 5.7,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Saynètes humoristiques"
+    },
+    {
+      "id": "youtubeurs-francais--remi-gaillard",
+      "name": "Rémi Gaillard",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1975,
+      "debutYear": 2007,
+      "audience": 7.4,
+      "difficulty": "Facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Montpellier"
+    },
+    {
+      "id": "streamers-francais--rhobalas-lol",
+      "name": "Rhobalas",
+      "aliases": [
+        "rhobalas_lol",
+        "Valentin Ancelin"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2017,
+      "audience": 0.23,
+      "difficulty": "Difficile",
+      "realName": "Valentin Ancelin",
+      "clue": "Catégorie la plus streamée : Path of Exile 2"
+    },
+    {
+      "id": "streamers-francais--rivenzi",
+      "name": "Rivenzi",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2012,
+      "audience": 0.32,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je suis ███, Le père Castor breton qui vous permettra: aussi bien de vous délecter de sujets d'Histoire, que de vous dégoûter par son level sur une multitude de jeux, une RÉGALADE ! Rejoignez alors l’épopée de la communauté des cerveaux !!! »"
+    },
+    {
+      "id": "influenceurs-francais--roman-doduik",
+      "name": "Roman Doduik",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2019,
+      "audience": 2.9,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Humoriste qui joue sa « mère juive » en sketchs"
+    },
+    {
+      "id": "youtubeurs-francais--romy",
+      "name": "Romy",
+      "aliases": [
+        "Romane Jimonet"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Lifestyle",
+        "Vlog"
+      ],
+      "birthYear": 1998,
+      "debutYear": 2014,
+      "audience": 1.5,
+      "difficulty": "Difficile",
+      "realName": "Romane Jimonet",
+      "clue": "Ville de naissance : Rouen"
+    },
+    {
+      "id": "influenceurs-francais--sabina-socol",
+      "name": "Sabina Socol",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Mode"
+      ],
+      "birthYear": "?",
+      "debutYear": "?",
+      "audience": 0.9,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Mode parisienne et lifestyle"
+    },
+    {
+      "id": "streamers-francais--samzirah",
+      "name": "Sam Zirah",
+      "aliases": [
+        "SamZirah"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2022,
+      "audience": 0.08,
+      "difficulty": "Impossible",
+      "realName": "C'est son vrai nom",
+      "clue": "Bio Twitch : « Après avoir travaillé dans la mode et les médias, en 2015 j'ai publié ma toute première interview. Depuis, influenceurs, artistes et célébrités de la téléréalité viennent se confier en profondeur ou décrypter l'actualité des réseaux sur mon talk-show \"Au Jour d'Aujourd'hui / AJA\". »"
+    },
+    {
+      "id": "streamers-francais--samueletienne",
+      "name": "Samuel Étienne",
+      "aliases": [
+        "samueletienne"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1971,
+      "debutYear": 2020,
+      "audience": 1.1,
+      "difficulty": "Très facile",
+      "realName": "C'est son vrai nom",
+      "clue": "Bio Twitch : « 6 ans déjà sur Twitch ! Mon principal rendez-vous sur ma chaîne : LA MATINÉE EST TIENNE, une grande revue de presse quotidienne où on débat de l'actu avec la communauté. Mais on a aussi la passion du gaming ! (même si on est un piètre joueur ah ah) Pour me joindre »"
+    },
+    {
+      "id": "youtubeurs-francais--sananas",
+      "name": "Sananas",
+      "aliases": [
+        "Sanaa El Mahalli"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Beauté",
+        "Lifestyle"
+      ],
+      "birthYear": 1989,
+      "debutYear": 2010,
+      "audience": 3,
+      "difficulty": "Moyen",
+      "realName": "Sanaa El Mahalli",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "streamers-francais--sardoche",
+      "name": "Sardoche",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2013,
+      "audience": 1.2,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Tryharder sans limite // Chessboxer »"
+    },
+    {
+      "id": "youtubeurs-francais--science-etonnante",
+      "name": "Science étonnante",
+      "aliases": [
+        "David Louapre",
+        "ScienceEtonnante"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Vulgarisation"
+      ],
+      "birthYear": 1978,
+      "debutYear": 2011,
+      "audience": 1.5,
+      "difficulty": "Difficile",
+      "realName": "David Louapre",
+      "clue": "Ville de naissance : Reims"
+    },
+    {
+      "id": "youtubeurs-francais--scoot2street",
+      "name": "Scoot2Street",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Sport"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2012,
+      "audience": 2.3,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "youtubeurs-francais--seb-du-grenier",
+      "name": "Seb du Grenier",
+      "aliases": [
+        "Sébastien Rassiat",
+        "SebJDG"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Humour",
+        "Discussion"
+      ],
+      "birthYear": 1982,
+      "debutYear": 2012,
+      "audience": 2.1,
+      "difficulty": "Moyen",
+      "realName": "Sébastien Rassiat",
+      "clue": "Ville de naissance : Inconnue"
+    },
+    {
+      "id": "youtubeurs-francais--seb-la-frite",
+      "name": "Seb la Frite",
+      "aliases": [
+        "Sébastien Frit",
+        "SEB"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement",
+        "Humour"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2011,
+      "audience": 5.8,
+      "difficulty": "Facile",
+      "realName": "Sébastien Frit",
+      "clue": "Ville de naissance : Périgueux"
+    },
+    {
+      "id": "streamers-francais--shaunz",
+      "name": "Shaunz",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2013,
+      "audience": 0.29,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Salut c'est ███ ! Ancien joueur et coach LEC sur League of Legends, je suis maintenant streamer et je suis également président de l'équipe AEGIS ! Rejoins-moi pour être un Papichulo ! »"
+    },
+    {
+      "id": "influenceurs-francais--shayvise",
+      "name": "Shayvise",
+      "aliases": [
+        "Anna"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthYear": "?",
+      "debutYear": 2020,
+      "audience": 8.8,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Saynètes et défis du quotidien"
+    },
+    {
+      "id": "streamers-francais--shisheyu",
+      "name": "Shisheyu",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2014,
+      "audience": 0.16,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « L'animation du tryhard. »"
+    },
+    {
+      "id": "streamers-francais--siphano",
+      "name": "Siphano",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2011,
+      "audience": 0.24,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Catégorie la plus streamée : Minecraft"
+    },
+    {
+      "id": "influenceurs-francais--sissy-mua",
+      "name": "Sissy Mua",
+      "aliases": [
+        "Sissy"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Fitness"
+      ],
+      "birthYear": "?",
+      "debutYear": 2019,
+      "audience": 1,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Coach sportive, séances pour « bouger tes petites fesses »"
+    },
+    {
+      "id": "streamers-francais--sixquatre",
+      "name": "Sixquatre",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1984,
+      "debutYear": 2015,
+      "audience": 0.22,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « J'aime les jeux tactiques depuis 1998 🎓 Champion du Monde & d'Europe R6 🎓 Officier ORHN 🎓 Proviseur de la SALTY ACADEMY 🎓 Salty ? Oui, mais pas que... ❤ »"
+    },
+    {
+      "id": "streamers-francais--skyrroztv",
+      "name": "Skyrroz",
+      "aliases": [
+        "SkyrrozTV"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2013,
+      "audience": 1.2,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « On est la pour s'amuser et passer un bon moment, pas pour se prendre la tête. »"
+    },
+    {
+      "id": "streamers-francais--skyyart",
+      "name": "Skyyart",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 0.96,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Passionné de jeu vidéo stratégique :D »"
+    },
+    {
+      "id": "streamers-francais--slipix",
+      "name": "Slipix",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2015,
+      "audience": 0.22,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « \"C'est en achetant n'importe quoi qu'on OneShot n'importe qui.\" J'aime League of Legends, j'aime être différent et ensemble on va passer des bon moments. Vive la bière, vive la tartiflette et vive la #TEAMSLIP. »"
+    },
+    {
+      "id": "streamers-francais--soazed",
+      "name": "sOAZ",
+      "aliases": [
+        "soazed"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 1994,
+      "debutYear": 2012,
+      "audience": 0.1,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Catégorie la plus streamée : World of Warcraft"
+    },
+    {
+      "id": "youtubeurs-francais--squeezie",
+      "name": "Squeezie",
+      "aliases": [
+        "Lucas Hauchard"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Divertissement",
+        "Musique"
+      ],
+      "birthYear": 1996,
+      "debutYear": 2011,
+      "audience": 20.3,
+      "difficulty": "Très facile",
+      "realName": "Lucas Hauchard",
+      "clue": "Ville de naissance : Vitry-sur-Seine"
+    },
+    {
+      "id": "youtubeurs-francais--steven",
+      "name": "Steven",
+      "aliases": [
+        "Steven Lathoud"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Tech"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2010,
+      "audience": 1.1,
+      "difficulty": "Difficile",
+      "realName": "Steven Lathoud",
+      "clue": "Ville de naissance : Chambéry"
+    },
+    {
+      "id": "influenceurs-francais--sulivan-gwed",
+      "name": "Sulivan Gwed",
+      "aliases": [
+        "Sulivan Guedouar"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Humour"
+      ],
+      "birthYear": 2000,
+      "debutYear": 2015,
+      "audience": 1.4,
+      "difficulty": "Difficile",
+      "realName": "Sulivan Guedouar",
+      "clue": "Contenu phare : Tendances, mode et humour"
+    },
+    {
+      "id": "influenceurs-francais--sundy-jules",
+      "name": "Sundy Jules",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Musique"
+      ],
+      "birthYear": 1999,
+      "debutYear": 2015,
+      "audience": 2.6,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Contenu phare : Mode, lifestyle puis musique"
+    },
+    {
+      "id": "youtubeurs-francais--swann-perisse",
+      "name": "Swann Périssé",
+      "gender": "Femme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2011,
+      "audience": 0.6,
+      "difficulty": "Impossible",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Pontoise"
+    },
+    {
+      "id": "youtubeurs-francais--sylvain-levy",
+      "name": "Sylvain Levy",
+      "aliases": [
+        "Vilebrequin"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Automobile"
+      ],
+      "birthYear": 1993,
+      "debutYear": 2017,
+      "audience": 2.4,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Ville de naissance : Saint-Priest-en-Jarez"
+    },
+    {
+      "id": "streamers-francais--talmo",
+      "name": "Talmo",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 1,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Le neuille originel »"
+    },
+    {
+      "id": "streamers-francais--terracid",
+      "name": "Terracid",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2015,
+      "audience": 1.1,
+      "difficulty": "Facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je fais des lives super tip top vous devriez voir ça c'est incroyable »"
+    },
+    {
+      "id": "youtubeurs-francais--thekairi78",
+      "name": "TheKairi78",
+      "aliases": [
+        "Jaouad Daouki"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Gaming",
+        "Humour"
+      ],
+      "birthYear": 1987,
+      "debutYear": 2011,
+      "audience": 4.1,
+      "difficulty": "Facile",
+      "realName": "Jaouad Daouki",
+      "clue": "Ville de naissance : Sidi Smaïl (Maroc)"
+    },
+    {
+      "id": "youtubeurs-francais--theodort",
+      "name": "Théodort",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Divertissement",
+        "Musique"
+      ],
+      "birthYear": 2002,
+      "debutYear": 2013,
+      "audience": 3.1,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Lille"
+    },
+    {
+      "id": "influenceurs-francais--thylane-blondeau",
+      "name": "Thylane Blondeau",
+      "gender": "Femme",
+      "platform": [
+        "Instagram"
+      ],
+      "content": [
+        "Mode"
+      ],
+      "birthYear": 2001,
+      "debutYear": "?",
+      "audience": 7,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Mannequin, « la plus belle petite fille du monde »"
+    },
+    {
+      "id": "youtubeurs-francais--tibo-inshape",
+      "name": "Tibo InShape",
+      "aliases": [
+        "Thibaud Delapart",
+        "Tibo"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Sport",
+        "Divertissement"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2008,
+      "audience": 26.9,
+      "difficulty": "Très facile",
+      "realName": "Thibaud Delapart",
+      "clue": "Ville de naissance : Toulouse"
+    },
+    {
+      "id": "streamers-francais--tod",
+      "name": "ToD",
+      "aliases": [
+        "Yoan Merlo"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2011,
+      "audience": 0.07,
+      "difficulty": "Impossible",
+      "realName": "Yoan Merlo",
+      "clue": "Bio Twitch : « WarCraft III afficionado ███ \"███\" ███ »"
+    },
+    {
+      "id": "influenceurs-francais--tommy-pierre",
+      "name": "Tommy Pierre",
+      "aliases": [
+        "Tommypierremakeup"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Beauté"
+      ],
+      "birthYear": "?",
+      "debutYear": 2016,
+      "audience": 2.7,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Tutos maquillage expliqués simplement"
+    },
+    {
+      "id": "streamers-francais--tonton",
+      "name": "Tonton",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2014,
+      "audience": 0.51,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Je crois qu'il est préférable de ne pas connaître les raisons qui font que je suis complètement siphonné du bulbe...95A+ Saitama streamer body. »"
+    },
+    {
+      "id": "streamers-francais--trinity",
+      "name": "Trinity",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Vlog"
+      ],
+      "birthYear": "?",
+      "debutYear": 2013,
+      "audience": 0.21,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Globe twitcheuse en voyage en van autour du monde en direct 🚐 #Trinitrip »"
+    },
+    {
+      "id": "streamers-francais--ultia",
+      "name": "Ultia",
+      "gender": "Femme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2014,
+      "audience": 0.29,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Jsuis une pro c’est clair »"
+    },
+    {
+      "id": "streamers-francais--usul2000",
+      "name": "Usul",
+      "aliases": [
+        "usul2000"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Actualité"
+      ],
+      "birthYear": 1985,
+      "debutYear": 2016,
+      "audience": 0.08,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Catégorie la plus streamée : Politique"
+    },
+    {
+      "id": "youtubeurs-francais--valouzz",
+      "name": "Valouzz",
+      "aliases": [
+        "Valentin Roellinger"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Gaming",
+        "Divertissement"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2015,
+      "audience": 3.3,
+      "difficulty": "Moyen",
+      "realName": "Valentin Roellinger",
+      "clue": "Ville de naissance : Croix"
+    },
+    {
+      "id": "streamers-francais--vetheo",
+      "name": "Vetheo",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming",
+        "Esport"
+      ],
+      "birthYear": 2002,
+      "debutYear": 2016,
+      "audience": 0.1,
+      "difficulty": "Impossible",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Joueur Challenger fun marrant et re fun »"
+    },
+    {
+      "id": "influenceurs-francais--vincent-pourchot",
+      "name": "Vincent Pourchot",
+      "gender": "Homme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Humour"
+      ],
+      "birthYear": 1992,
+      "debutYear": 2020,
+      "audience": 1.6,
+      "difficulty": "Moyen",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Sketchs et réactions"
+    },
+    {
+      "id": "youtubeurs-francais--vinsky",
+      "name": "Vinsky",
+      "gender": "Homme",
+      "platform": [
+        "YouTube"
+      ],
+      "content": [
+        "Humour",
+        "Divertissement"
+      ],
+      "birthYear": 1991,
+      "debutYear": 2012,
+      "audience": 1.5,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Mantes-la-Jolie"
+    },
+    {
+      "id": "streamers-francais--xari",
+      "name": "Xari",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Discussion"
+      ],
+      "birthYear": "?",
+      "debutYear": 2015,
+      "audience": 0.41,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « ███, Roi du PAF, FAST. »"
+    },
+    {
+      "id": "streamers-francais--xewer",
+      "name": "Xewer",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": "?",
+      "debutYear": 2015,
+      "audience": 0.56,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Streamer MultiGaming. Ancien joueur professionnel sur Overwatch et Fortnite. »"
+    },
+    {
+      "id": "streamers-francais--yassencore",
+      "name": "YassEncore",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1997,
+      "debutYear": 2018,
+      "audience": 0.34,
+      "difficulty": "Difficile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « N'hésite pas à suivre la chaîne ! Bonne humeur, café et rigolade. Nul aux jeux vidéo. »"
+    },
+    {
+      "id": "youtubeurs-francais--zack-nani",
+      "name": "Zack Nani",
+      "aliases": [
+        "zacknani"
+      ],
+      "gender": "Homme",
+      "platform": [
+        "YouTube",
+        "Twitch"
+      ],
+      "content": [
+        "Sport",
+        "Discussion"
+      ],
+      "birthYear": 1995,
+      "debutYear": 2014,
+      "audience": 1,
+      "difficulty": "Moyen",
+      "realName": "Non communiqué",
+      "clue": "Ville de naissance : Lyon"
+    },
+    {
+      "id": "streamers-francais--zerator",
+      "name": "ZeratoR",
+      "gender": "Homme",
+      "platform": [
+        "Twitch"
+      ],
+      "content": [
+        "Gaming"
+      ],
+      "birthYear": 1990,
+      "debutYear": 2013,
+      "audience": 1.7,
+      "difficulty": "Très facile",
+      "realName": "Non communiqué",
+      "clue": "Bio Twitch : « Entrepreneur | Twitch partner | CEO & & Founder ZEVENT & ZLAN | Casu à mon grand dam mais je fais parfois des trucs. »"
+    },
+    {
+      "id": "influenceurs-francais--zoe-tondut",
+      "name": "Zoé Tondut",
+      "aliases": [
+        "Justezoe"
+      ],
+      "gender": "Femme",
+      "platform": [
+        "TikTok"
+      ],
+      "content": [
+        "Lifestyle",
+        "Humour"
+      ],
+      "birthYear": 2001,
+      "debutYear": 2019,
+      "audience": 1.1,
+      "difficulty": "Difficile",
+      "realName": "C'est son vrai nom",
+      "clue": "Contenu phare : Sa vie entre Paris et Marrakech, autodérision"
+    }
+  ]
+}

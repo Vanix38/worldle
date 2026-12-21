@@ -37,6 +37,41 @@
       "fonction": "Multivalue",
       "description": "Autres métiers connus en plus d'acteur : Réalisation, Scénario, Production, Humour, Chanson, Mannequinat, Écriture… « Aucune » sinon. Orange si une casquette est commune."
     },
+    "cesarNominations": {
+      "header": "Nominations César",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de nominations aux César d'interprétation (acteur, actrice, seconds rôles, révélations), victoires comprises, d'après les palmarès de Wikipédia."
+    },
+    "breakthrough": {
+      "header": "Percée",
+      "fonction": "Comparaison",
+      "columnWidth": "small",
+      "description": "Décennie où il ou elle est devenu(e) connu(e) du grand public ; la flèche indique si c'est avant ou après.",
+      "order": [
+        "Années 1930",
+        "Années 1940",
+        "Années 1950",
+        "Années 1960",
+        "Années 1970",
+        "Années 1980",
+        "Années 1990",
+        "Années 2000",
+        "Années 2010"
+      ]
+    },
+    "films": {
+      "header": "Films",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de films où il ou elle joue, d'après Wikidata (approximatif)."
+    },
+    "international": {
+      "header": "Carrière internationale",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Oui s'il ou elle a tenu un rôle marquant dans une production étrangère (Hollywood, Italie…)."
+    },
     "status": {
       "header": "Statut",
       "fonction": "Classique",
@@ -82,16 +117,20 @@
     }
   },
   "fieldPrevalence": {
-    "gender": 1,
-    "birthYear": 1,
-    "birthPlace": 1,
-    "genres": 1,
-    "awards": 1,
-    "otherJobs": 1,
-    "status": 1,
-    "difficulty": 1,
-    "hint1": 1,
-    "hint2": 1,
+    "gender": 1.0,
+    "birthYear": 1.0,
+    "birthPlace": 1.0,
+    "genres": 1.0,
+    "awards": 1.0,
+    "otherJobs": 1.0,
+    "cesarNominations": 1.0,
+    "breakthrough": 1.0,
+    "films": 1.0,
+    "international": 1.0,
+    "status": 1.0,
+    "difficulty": 1.0,
+    "hint1": 1.0,
+    "hint2": 1.0,
     "aliases": 0.186
   },
   "characters": [
@@ -113,7 +152,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Intouchables",
-      "hint2": "Assane Diop (Lupin)"
+      "hint2": "Assane Diop (Lupin)",
+      "cesarNominations": 2,
+      "breakthrough": "Années 2010",
+      "films": 47,
+      "international": "Oui"
     },
     {
       "id": "jean-dujardin",
@@ -132,7 +175,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "The Artist",
-      "hint2": "OSS 117"
+      "hint2": "OSS 117",
+      "cesarNominations": 4,
+      "breakthrough": "Années 2000",
+      "films": 50,
+      "international": "Oui"
     },
     {
       "id": "gerard-depardieu",
@@ -156,7 +203,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Les Valseuses",
-      "hint2": "Obélix"
+      "hint2": "Obélix",
+      "cesarNominations": 17,
+      "breakthrough": "Années 1970",
+      "films": 211,
+      "international": "Oui"
     },
     {
       "id": "jean-reno",
@@ -179,7 +230,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Léon",
-      "hint2": "Godefroy de Montmirail (Les Visiteurs)"
+      "hint2": "Godefroy de Montmirail (Les Visiteurs)",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1980",
+      "films": 90,
+      "international": "Oui"
     },
     {
       "id": "louis-de-funes",
@@ -197,7 +252,11 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "La Grande Vadrouille",
-      "hint2": "Ludovic Cruchot (Le Gendarme)"
+      "hint2": "Ludovic Cruchot (Le Gendarme)",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1960",
+      "films": 157,
+      "international": "Non"
     },
     {
       "id": "jean-paul-belmondo",
@@ -217,7 +276,11 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "À bout de souffle",
-      "hint2": "Le Professionnel (Josselin Beaumont)"
+      "hint2": "Le Professionnel (Josselin Beaumont)",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1960",
+      "films": 95,
+      "international": "Non"
     },
     {
       "id": "alain-delon",
@@ -237,7 +300,11 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Le Samouraï",
-      "hint2": "Jef Costello"
+      "hint2": "Jef Costello",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1960",
+      "films": 101,
+      "international": "Oui"
     },
     {
       "id": "marion-cotillard",
@@ -256,7 +323,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "La Môme",
-      "hint2": "Édith Piaf"
+      "hint2": "Édith Piaf",
+      "cesarNominations": 8,
+      "breakthrough": "Années 2000",
+      "films": 70,
+      "international": "Oui"
     },
     {
       "id": "audrey-tautou",
@@ -275,7 +346,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Le Fabuleux Destin d'Amélie Poulain",
-      "hint2": "Amélie Poulain"
+      "hint2": "Amélie Poulain",
+      "cesarNominations": 5,
+      "breakthrough": "Années 2000",
+      "films": 33,
+      "international": "Oui"
     },
     {
       "id": "sophie-marceau",
@@ -295,7 +370,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "La Boum",
-      "hint2": "Vic"
+      "hint2": "Vic",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1980",
+      "films": 50,
+      "international": "Oui"
     },
     {
       "id": "christian-clavier",
@@ -314,7 +393,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Les Visiteurs",
-      "hint2": "Jacquouille la Fripouille"
+      "hint2": "Jacquouille la Fripouille",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1970",
+      "films": 78,
+      "international": "Non"
     },
     {
       "id": "dany-boon",
@@ -336,7 +419,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Bienvenue chez les Ch'tis",
-      "hint2": "Antoine Bailleul"
+      "hint2": "Antoine Bailleul",
+      "cesarNominations": 2,
+      "breakthrough": "Années 2000",
+      "films": 31,
+      "international": "Non"
     },
     {
       "id": "kad-merad",
@@ -358,7 +445,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Bienvenue chez les Ch'tis",
-      "hint2": "Philippe Abrams"
+      "hint2": "Philippe Abrams",
+      "cesarNominations": 1,
+      "breakthrough": "Années 2000",
+      "films": 69,
+      "international": "Non"
     },
     {
       "id": "jamel-debbouze",
@@ -377,7 +468,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Astérix et Obélix : Mission Cléopâtre",
-      "hint2": "Numérobis"
+      "hint2": "Numérobis",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1990",
+      "films": 29,
+      "international": "Non"
     },
     {
       "id": "brigitte-bardot",
@@ -400,7 +495,11 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Et Dieu… créa la femme",
-      "hint2": "Juliette Hardy"
+      "hint2": "Juliette Hardy",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1950",
+      "films": 55,
+      "international": "Oui"
     },
     {
       "id": "catherine-deneuve",
@@ -419,7 +518,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Les Parapluies de Cherbourg",
-      "hint2": "Geneviève Emery"
+      "hint2": "Geneviève Emery",
+      "cesarNominations": 14,
+      "breakthrough": "Années 1960",
+      "films": 147,
+      "international": "Oui"
     },
     {
       "id": "vincent-cassel",
@@ -439,7 +542,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "La Haine",
-      "hint2": "Vinz"
+      "hint2": "Vinz",
+      "cesarNominations": 7,
+      "breakthrough": "Années 1990",
+      "films": 76,
+      "international": "Oui"
     },
     {
       "id": "lea-seydoux",
@@ -458,7 +565,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "La Vie d'Adèle",
-      "hint2": "Madeleine Swann (James Bond)"
+      "hint2": "Madeleine Swann (James Bond)",
+      "cesarNominations": 5,
+      "breakthrough": "Années 2010",
+      "films": 48,
+      "international": "Oui"
     },
     {
       "id": "bourvil",
@@ -479,7 +590,11 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "La Grande Vadrouille",
-      "hint2": "Augustin Bouvet"
+      "hint2": "Augustin Bouvet",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1940",
+      "films": 65,
+      "international": "Non"
     },
     {
       "id": "pierre-richard",
@@ -500,7 +615,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Le Grand Blond avec une chaussure noire",
-      "hint2": "François Perrin"
+      "hint2": "François Perrin",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1970",
+      "films": 81,
+      "international": "Non"
     },
     {
       "id": "jean-gabin",
@@ -522,7 +641,11 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "La Grande Illusion",
-      "hint2": "Le commissaire Maigret"
+      "hint2": "Le commissaire Maigret",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1930",
+      "films": 104,
+      "international": "Oui"
     },
     {
       "id": "guillaume-canet",
@@ -541,7 +664,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Les Petits Mouchoirs",
-      "hint2": "Astérix"
+      "hint2": "Astérix",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2000",
+      "films": 57,
+      "international": "Oui"
     },
     {
       "id": "franck-dubosc",
@@ -560,7 +687,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Camping",
-      "hint2": "Patrick Chirac"
+      "hint2": "Patrick Chirac",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2000",
+      "films": 43,
+      "international": "Non"
     },
     {
       "id": "jose-garcia",
@@ -578,7 +709,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Vérité si je mens !",
-      "hint2": "Serge Benamou"
+      "hint2": "Serge Benamou",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1990",
+      "films": 64,
+      "international": "Non"
     },
     {
       "id": "gad-elmaleh",
@@ -596,7 +731,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Coco",
-      "hint2": "Chouchou"
+      "hint2": "Chouchou",
+      "cesarNominations": 1,
+      "breakthrough": "Années 2000",
+      "films": 35,
+      "international": "Non"
     },
     {
       "id": "isabelle-adjani",
@@ -614,7 +753,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Reine Margot",
-      "hint2": "Camille Claudel"
+      "hint2": "Camille Claudel",
+      "cesarNominations": 9,
+      "breakthrough": "Années 1970",
+      "films": 44,
+      "international": "Oui"
     },
     {
       "id": "juliette-binoche",
@@ -633,7 +776,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Le Patient anglais",
-      "hint2": "Hana"
+      "hint2": "Hana",
+      "cesarNominations": 11,
+      "breakthrough": "Années 1980",
+      "films": 75,
+      "international": "Oui"
     },
     {
       "id": "francois-cluzet",
@@ -652,7 +799,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Intouchables",
-      "hint2": "Philippe"
+      "hint2": "Philippe",
+      "cesarNominations": 11,
+      "breakthrough": "Années 1980",
+      "films": 78,
+      "international": "Non"
     },
     {
       "id": "pierre-niney",
@@ -671,7 +822,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Yves Saint Laurent",
-      "hint2": "Edmond Dantès (Le Comte de Monte-Cristo)"
+      "hint2": "Edmond Dantès (Le Comte de Monte-Cristo)",
+      "cesarNominations": 6,
+      "breakthrough": "Années 2010",
+      "films": 31,
+      "international": "Non"
     },
     {
       "id": "fernandel",
@@ -692,7 +847,11 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Le Petit Monde de don Camillo",
-      "hint2": "Don Camillo"
+      "hint2": "Don Camillo",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1930",
+      "films": 145,
+      "international": "Oui"
     },
     {
       "id": "coluche",
@@ -714,7 +873,11 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Tchao Pantin",
-      "hint2": "Lambert"
+      "hint2": "Lambert",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1970",
+      "films": 26,
+      "international": "Non"
     },
     {
       "id": "melanie-laurent",
@@ -734,7 +897,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Inglourious Basterds",
-      "hint2": "Shosanna Dreyfus"
+      "hint2": "Shosanna Dreyfus",
+      "cesarNominations": 1,
+      "breakthrough": "Années 2000",
+      "films": 45,
+      "international": "Oui"
     },
     {
       "id": "eva-green",
@@ -753,7 +920,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Casino Royale",
-      "hint2": "Vesper Lynd"
+      "hint2": "Vesper Lynd",
+      "cesarNominations": 1,
+      "breakthrough": "Années 2000",
+      "films": 28,
+      "international": "Oui"
     },
     {
       "id": "vanessa-paradis",
@@ -773,7 +944,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Fille sur le pont",
-      "hint2": "Adèle"
+      "hint2": "Adèle",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1980",
+      "films": 31,
+      "international": "Non"
     },
     {
       "id": "charlotte-gainsbourg",
@@ -791,7 +966,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Antichrist",
-      "hint2": "Elle"
+      "hint2": "Elle",
+      "cesarNominations": 7,
+      "breakthrough": "Années 1980",
+      "films": 72,
+      "international": "Oui"
     },
     {
       "id": "isabelle-huppert",
@@ -810,7 +989,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Elle",
-      "hint2": "Michèle Leblanc"
+      "hint2": "Michèle Leblanc",
+      "cesarNominations": 17,
+      "breakthrough": "Années 1970",
+      "films": 140,
+      "international": "Oui"
     },
     {
       "id": "daniel-auteuil",
@@ -829,7 +1012,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Jean de Florette",
-      "hint2": "Ugolin"
+      "hint2": "Ugolin",
+      "cesarNominations": 14,
+      "breakthrough": "Années 1980",
+      "films": 98,
+      "international": "Non"
     },
     {
       "id": "lino-ventura",
@@ -851,7 +1038,11 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Les Tontons flingueurs",
-      "hint2": "Fernand Naudin"
+      "hint2": "Fernand Naudin",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1950",
+      "films": 78,
+      "international": "Non"
     },
     {
       "id": "fabrice-luchini",
@@ -870,7 +1061,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Les Femmes du 6e étage",
-      "hint2": "Robert Pujol (Potiche)"
+      "hint2": "Robert Pujol (Potiche)",
+      "cesarNominations": 11,
+      "breakthrough": "Années 1990",
+      "films": 73,
+      "international": "Non"
     },
     {
       "id": "thierry-lhermitte",
@@ -888,7 +1083,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Le Dîner de cons",
-      "hint2": "Pierre Brochant"
+      "hint2": "Pierre Brochant",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1970",
+      "films": 126,
+      "international": "Non"
     },
     {
       "id": "michel-blanc",
@@ -907,7 +1106,11 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Les Bronzés",
-      "hint2": "Jean-Claude Dusse"
+      "hint2": "Jean-Claude Dusse",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1970",
+      "films": 73,
+      "international": "Non"
     },
     {
       "id": "gerard-jugnot",
@@ -925,7 +1128,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Les Choristes",
-      "hint2": "Clément Mathieu"
+      "hint2": "Clément Mathieu",
+      "cesarNominations": 4,
+      "breakthrough": "Années 1970",
+      "films": 112,
+      "international": "Non"
     },
     {
       "id": "josiane-balasko",
@@ -944,7 +1151,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Père Noël est une ordure",
-      "hint2": "Josette"
+      "hint2": "Josette",
+      "cesarNominations": 4,
+      "breakthrough": "Années 1970",
+      "films": 86,
+      "international": "Non"
     },
     {
       "id": "valerie-lemercier",
@@ -963,7 +1174,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Les Visiteurs",
-      "hint2": "Frénégonde de Montmirail"
+      "hint2": "Frénégonde de Montmirail",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1990",
+      "films": 38,
+      "international": "Non"
     },
     {
       "id": "jean-pierre-bacri",
@@ -982,7 +1197,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Le Sens de la fête",
-      "hint2": "Max Angély"
+      "hint2": "Max Angély",
+      "cesarNominations": 8,
+      "breakthrough": "Années 1980",
+      "films": 48,
+      "international": "Non"
     },
     {
       "id": "agnes-jaoui",
@@ -1003,7 +1222,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Le Goût des autres",
-      "hint2": "Manie"
+      "hint2": "Manie",
+      "cesarNominations": 4,
+      "breakthrough": "Années 1990",
+      "films": 31,
+      "international": "Non"
     },
     {
       "id": "mathieu-kassovitz",
@@ -1022,7 +1245,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Fabuleux Destin d'Amélie Poulain",
-      "hint2": "Nino Quincampoix"
+      "hint2": "Nino Quincampoix",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1990",
+      "films": 47,
+      "international": "Oui"
     },
     {
       "id": "tahar-rahim",
@@ -1041,7 +1268,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Un prophète",
-      "hint2": "Malik El Djebena"
+      "hint2": "Malik El Djebena",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2000",
+      "films": 27,
+      "international": "Oui"
     },
     {
       "id": "romain-duris",
@@ -1060,7 +1291,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "L'Auberge espagnole",
-      "hint2": "Xavier"
+      "hint2": "Xavier",
+      "cesarNominations": 7,
+      "breakthrough": "Années 1990",
+      "films": 61,
+      "international": "Non"
     },
     {
       "id": "gilles-lellouche",
@@ -1079,7 +1314,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Le Grand Bain",
-      "hint2": "Greg (BAC Nord)"
+      "hint2": "Greg (BAC Nord)",
+      "cesarNominations": 5,
+      "breakthrough": "Années 2000",
+      "films": 64,
+      "international": "Non"
     },
     {
       "id": "alexandra-lamy",
@@ -1097,7 +1336,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Un gars, une fille",
-      "hint2": "Chouchou"
+      "hint2": "Chouchou",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2000",
+      "films": 39,
+      "international": "Non"
     },
     {
       "id": "berenice-bejo",
@@ -1116,7 +1359,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "The Artist",
-      "hint2": "Peppy Miller"
+      "hint2": "Peppy Miller",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2010",
+      "films": 48,
+      "international": "Oui"
     },
     {
       "id": "laetitia-casta",
@@ -1134,7 +1381,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Gainsbourg (vie héroïque)",
-      "hint2": "Falbala (Astérix)"
+      "hint2": "Falbala (Astérix)",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1990",
+      "films": 31,
+      "international": "Non"
     },
     {
       "id": "philippe-noiret",
@@ -1153,7 +1404,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Cinema Paradiso",
-      "hint2": "Alfredo"
+      "hint2": "Alfredo",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1960",
+      "films": 142,
+      "international": "Oui"
     },
     {
       "id": "michel-galabru",
@@ -1174,7 +1429,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Le Gendarme de Saint-Tropez",
-      "hint2": "L'adjudant Gerber"
+      "hint2": "L'adjudant Gerber",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1960",
+      "films": 202,
+      "international": "Non"
     },
     {
       "id": "jean-rochefort",
@@ -1193,7 +1452,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Un éléphant ça trompe énormément",
-      "hint2": "Étienne"
+      "hint2": "Étienne",
+      "cesarNominations": 6,
+      "breakthrough": "Années 1970",
+      "films": 122,
+      "international": "Non"
     },
     {
       "id": "michel-serrault",
@@ -1212,7 +1475,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "La Cage aux folles",
-      "hint2": "Albin (Zaza)"
+      "hint2": "Albin (Zaza)",
+      "cesarNominations": 8,
+      "breakthrough": "Années 1970",
+      "films": 145,
+      "international": "Non"
     },
     {
       "id": "yves-montand",
@@ -1234,7 +1501,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Le Salaire de la peur",
-      "hint2": "César Soubeyran (Jean de Florette)"
+      "hint2": "César Soubeyran (Jean de Florette)",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1950",
+      "films": 64,
+      "international": "Oui"
     },
     {
       "id": "simone-signoret",
@@ -1255,7 +1526,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Casque d'or",
-      "hint2": "Marie"
+      "hint2": "Marie",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1950",
+      "films": 64,
+      "international": "Oui"
     },
     {
       "id": "patrick-dewaere",
@@ -1277,7 +1552,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Les Valseuses",
-      "hint2": "Pierrot"
+      "hint2": "Pierrot",
+      "cesarNominations": 6,
+      "breakthrough": "Années 1970",
+      "films": 39,
+      "international": "Non"
     },
     {
       "id": "jean-marais",
@@ -1299,7 +1578,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "La Belle et la Bête",
-      "hint2": "Fantômas"
+      "hint2": "Fantômas",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1940",
+      "films": 94,
+      "international": "Non"
     },
     {
       "id": "jean-louis-trintignant",
@@ -1318,7 +1601,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Un homme et une femme",
-      "hint2": "Jean-Louis Duroc"
+      "hint2": "Jean-Louis Duroc",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1950",
+      "films": 127,
+      "international": "Oui"
     },
     {
       "id": "annie-girardot",
@@ -1337,7 +1624,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Rocco et ses frères",
-      "hint2": "Nadia"
+      "hint2": "Nadia",
+      "cesarNominations": 4,
+      "breakthrough": "Années 1960",
+      "films": 116,
+      "international": "Oui"
     },
     {
       "id": "michel-piccoli",
@@ -1355,7 +1646,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Le Mépris",
-      "hint2": "Paul Javal"
+      "hint2": "Paul Javal",
+      "cesarNominations": 4,
+      "breakthrough": "Années 1960",
+      "films": 193,
+      "international": "Oui"
     },
     {
       "id": "jeanne-moreau",
@@ -1374,7 +1669,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Jules et Jim",
-      "hint2": "Catherine"
+      "hint2": "Catherine",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1950",
+      "films": 128,
+      "international": "Oui"
     },
     {
       "id": "gaspard-ulliel",
@@ -1392,7 +1691,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Juste la fin du monde",
-      "hint2": "Yves Saint Laurent"
+      "hint2": "Yves Saint Laurent",
+      "cesarNominations": 5,
+      "breakthrough": "Années 2000",
+      "films": 26,
+      "international": "Oui"
     },
     {
       "id": "louis-garrel",
@@ -1411,7 +1714,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Les Amants réguliers",
-      "hint2": "Jean-Luc Godard (Le Redoutable)"
+      "hint2": "Jean-Luc Godard (Le Redoutable)",
+      "cesarNominations": 7,
+      "breakthrough": "Années 2000",
+      "films": 54,
+      "international": "Oui"
     },
     {
       "id": "adele-exarchopoulos",
@@ -1429,7 +1736,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "La Vie d'Adèle",
-      "hint2": "Adèle"
+      "hint2": "Adèle",
+      "cesarNominations": 5,
+      "breakthrough": "Années 2010",
+      "films": 35,
+      "international": "Non"
     },
     {
       "id": "timothee-chalamet",
@@ -1448,7 +1759,11 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Call Me by Your Name",
-      "hint2": "Paul Atréides (Dune)"
+      "hint2": "Paul Atréides (Dune)",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 22,
+      "international": "Oui"
     },
     {
       "id": "clovis-cornillac",
@@ -1467,7 +1782,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Astérix aux Jeux olympiques",
-      "hint2": "Astérix"
+      "hint2": "Astérix",
+      "cesarNominations": 4,
+      "breakthrough": "Années 2000",
+      "films": 67,
+      "international": "Non"
     },
     {
       "id": "jean-paul-rouve",
@@ -1486,7 +1805,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Podium",
-      "hint2": "Couscous"
+      "hint2": "Couscous",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1990",
+      "films": 55,
+      "international": "Non"
     },
     {
       "id": "vincent-lindon",
@@ -1504,7 +1827,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "La Loi du marché",
-      "hint2": "Thierry Taugourdeau"
+      "hint2": "Thierry Taugourdeau",
+      "cesarNominations": 6,
+      "breakthrough": "Années 1990",
+      "films": 76,
+      "international": "Non"
     },
     {
       "id": "karin-viard",
@@ -1523,7 +1850,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "La Famille Bélier",
-      "hint2": "Gigi Bélier"
+      "hint2": "Gigi Bélier",
+      "cesarNominations": 13,
+      "breakthrough": "Années 1990",
+      "films": 80,
+      "international": "Non"
     },
     {
       "id": "kev-adams",
@@ -1544,7 +1875,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Les Profs",
-      "hint2": "Adam (Soda)"
+      "hint2": "Adam (Soda)",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 22,
+      "international": "Non"
     },
     {
       "id": "ahmed-sylla",
@@ -1562,7 +1897,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "L'Ascension",
-      "hint2": "Samy"
+      "hint2": "Samy",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 10,
+      "international": "Non"
     },
     {
       "id": "pio-marmai",
@@ -1581,7 +1920,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "En liberté !",
-      "hint2": "Porthos (Les Trois Mousquetaires)"
+      "hint2": "Porthos (Les Trois Mousquetaires)",
+      "cesarNominations": 7,
+      "breakthrough": "Années 2010",
+      "films": 39,
+      "international": "Non"
     },
     {
       "id": "francois-civil",
@@ -1600,7 +1943,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Chant du loup",
-      "hint2": "D'Artagnan"
+      "hint2": "D'Artagnan",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2010",
+      "films": 33,
+      "international": "Non"
     },
     {
       "id": "reda-kateb",
@@ -1618,7 +1965,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Hors normes",
-      "hint2": "Malik"
+      "hint2": "Malik",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2010",
+      "films": 33,
+      "international": "Non"
     },
     {
       "id": "roschdy-zem",
@@ -1637,7 +1988,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Indigènes",
-      "hint2": "Daoud (Roubaix, une lumière)"
+      "hint2": "Daoud (Roubaix, une lumière)",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1990",
+      "films": 84,
+      "international": "Non"
     },
     {
       "id": "sami-bouajila",
@@ -1655,7 +2010,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Indigènes",
-      "hint2": "Abdelkader"
+      "hint2": "Abdelkader",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2000",
+      "films": 47,
+      "international": "Non"
     },
     {
       "id": "leila-bekhti",
@@ -1674,7 +2033,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Tout ce qui brille",
-      "hint2": "Lila"
+      "hint2": "Lila",
+      "cesarNominations": 6,
+      "breakthrough": "Années 2010",
+      "films": 36,
+      "international": "Non"
     },
     {
       "id": "geraldine-nakache",
@@ -1692,7 +2055,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Tout ce qui brille",
-      "hint2": "Ely"
+      "hint2": "Ely",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 21,
+      "international": "Non"
     },
     {
       "id": "camille-cottin",
@@ -1710,7 +2077,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Connasse, princesse des cœurs",
-      "hint2": "Andréa Martel (Dix pour cent)"
+      "hint2": "Andréa Martel (Dix pour cent)",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 32,
+      "international": "Oui"
     },
     {
       "id": "marina-fois",
@@ -1729,7 +2100,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "RRRrrrr!!!",
-      "hint2": "Sophie Pétoncule (Les Robins des Bois)"
+      "hint2": "Sophie Pétoncule (Les Robins des Bois)",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1990",
+      "films": 66,
+      "international": "Non"
     },
     {
       "id": "elodie-fontan",
@@ -1747,7 +2122,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Qu'est-ce qu'on a fait au Bon Dieu ?",
-      "hint2": "Laure Verneuil"
+      "hint2": "Laure Verneuil",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 16,
+      "international": "Non"
     },
     {
       "id": "noemie-merlant",
@@ -1766,7 +2145,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Portrait de la jeune fille en feu",
-      "hint2": "Marianne"
+      "hint2": "Marianne",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2010",
+      "films": 29,
+      "international": "Oui"
     },
     {
       "id": "emmanuelle-beart",
@@ -1784,7 +2167,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Manon des sources",
-      "hint2": "Manon"
+      "hint2": "Manon",
+      "cesarNominations": 8,
+      "breakthrough": "Années 1980",
+      "films": 56,
+      "international": "Oui"
     },
     {
       "id": "sandrine-kiberlain",
@@ -1804,7 +2191,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "9 mois ferme",
-      "hint2": "Ariane Felder"
+      "hint2": "Ariane Felder",
+      "cesarNominations": 9,
+      "breakthrough": "Années 1990",
+      "films": 68,
+      "international": "Non"
     },
     {
       "id": "nathalie-baye",
@@ -1822,7 +2213,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Catch Me If You Can",
-      "hint2": "Paula Abagnale"
+      "hint2": "Paula Abagnale",
+      "cesarNominations": 10,
+      "breakthrough": "Années 1980",
+      "films": 86,
+      "international": "Oui"
     },
     {
       "id": "fanny-ardant",
@@ -1841,7 +2236,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Femme d'à côté",
-      "hint2": "Mathilde"
+      "hint2": "Mathilde",
+      "cesarNominations": 8,
+      "breakthrough": "Années 1980",
+      "films": 82,
+      "international": "Oui"
     },
     {
       "id": "sabine-azema",
@@ -1860,7 +2259,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "On connaît la chanson",
-      "hint2": "Odile"
+      "hint2": "Odile",
+      "cesarNominations": 7,
+      "breakthrough": "Années 1980",
+      "films": 51,
+      "international": "Non"
     },
     {
       "id": "carole-bouquet",
@@ -1879,7 +2282,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Trop belle pour toi",
-      "hint2": "Melina Havelock (Rien que pour vos yeux)"
+      "hint2": "Melina Havelock (Rien que pour vos yeux)",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1980",
+      "films": 54,
+      "international": "Oui"
     },
     {
       "id": "mathieu-amalric",
@@ -1898,7 +2305,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Le Scaphandre et le Papillon",
-      "hint2": "Dominic Greene (James Bond)"
+      "hint2": "Dominic Greene (James Bond)",
+      "cesarNominations": 4,
+      "breakthrough": "Années 1990",
+      "films": 98,
+      "international": "Oui"
     },
     {
       "id": "jean-hugues-anglade",
@@ -1916,7 +2327,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "37°2 le matin",
-      "hint2": "Zorg"
+      "hint2": "Zorg",
+      "cesarNominations": 8,
+      "breakthrough": "Années 1980",
+      "films": 58,
+      "international": "Non"
     },
     {
       "id": "jacques-villeret",
@@ -1934,7 +2349,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Le Dîner de cons",
-      "hint2": "François Pignon"
+      "hint2": "François Pignon",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1970",
+      "films": 65,
+      "international": "Non"
     },
     {
       "id": "lambert-wilson",
@@ -1953,7 +2372,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Des hommes et des dieux",
-      "hint2": "Le Mérovingien (Matrix)"
+      "hint2": "Le Mérovingien (Matrix)",
+      "cesarNominations": 7,
+      "breakthrough": "Années 1980",
+      "films": 103,
+      "international": "Oui"
     },
     {
       "id": "samy-naceri",
@@ -1975,7 +2398,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Taxi",
-      "hint2": "Daniel Morales"
+      "hint2": "Daniel Morales",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1990",
+      "films": 28,
+      "international": "Non"
     },
     {
       "id": "frederic-diefenthal",
@@ -1994,7 +2421,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Taxi",
-      "hint2": "Émilien Coutant-Kerbalec"
+      "hint2": "Émilien Coutant-Kerbalec",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1990",
+      "films": 29,
+      "international": "Non"
     },
     {
       "id": "jean-pierre-darroussin",
@@ -2013,7 +2444,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Le Cœur des hommes",
-      "hint2": "Manu"
+      "hint2": "Manu",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1990",
+      "films": 93,
+      "international": "Non"
     },
     {
       "id": "michele-laroque",
@@ -2031,7 +2466,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Pédale douce",
-      "hint2": "Eva"
+      "hint2": "Eva",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1990",
+      "films": 51,
+      "international": "Non"
     },
     {
       "id": "isabelle-carre",
@@ -2050,7 +2489,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Se souvenir des belles choses",
-      "hint2": "Claire Poussin"
+      "hint2": "Claire Poussin",
+      "cesarNominations": 8,
+      "breakthrough": "Années 1990",
+      "films": 62,
+      "international": "Non"
     },
     {
       "id": "vincent-elbaz",
@@ -2068,7 +2511,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Vérité si je mens !",
-      "hint2": "Dov Mimran"
+      "hint2": "Dov Mimran",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1990",
+      "films": 46,
+      "international": "Non"
     },
     {
       "id": "jonathan-cohen",
@@ -2086,7 +2533,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "La Flamme",
-      "hint2": "Serge le Mytho"
+      "hint2": "Serge le Mytho",
+      "cesarNominations": 1,
+      "breakthrough": "Années 2010",
+      "films": 37,
+      "international": "Non"
     },
     {
       "id": "laurent-lafitte",
@@ -2105,7 +2556,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Elle",
-      "hint2": "Antoine (Les Petits Mouchoirs)"
+      "hint2": "Antoine (Les Petits Mouchoirs)",
+      "cesarNominations": 4,
+      "breakthrough": "Années 2010",
+      "films": 52,
+      "international": "Non"
     },
     {
       "id": "benoit-magimel",
@@ -2124,7 +2579,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "La Pianiste",
-      "hint2": "Walter Klemmer"
+      "hint2": "Walter Klemmer",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1990",
+      "films": 66,
+      "international": "Non"
     },
     {
       "id": "jean-pierre-marielle",
@@ -2143,7 +2602,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Les Galettes de Pont-Aven",
-      "hint2": "Henri Serin"
+      "hint2": "Henri Serin",
+      "cesarNominations": 7,
+      "breakthrough": "Années 1970",
+      "films": 106,
+      "international": "Non"
     },
     {
       "id": "bernard-blier",
@@ -2161,7 +2624,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Les Tontons flingueurs",
-      "hint2": "Raoul Volfoni"
+      "hint2": "Raoul Volfoni",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1930",
+      "films": 180,
+      "international": "Non"
     },
     {
       "id": "francis-blanche",
@@ -2180,7 +2647,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Les Tontons flingueurs",
-      "hint2": "Maître Folace"
+      "hint2": "Maître Folace",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1950",
+      "films": 110,
+      "international": "Non"
     },
     {
       "id": "jacques-tati",
@@ -2201,7 +2672,11 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Les Vacances de M. Hulot",
-      "hint2": "Monsieur Hulot"
+      "hint2": "Monsieur Hulot",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1940",
+      "films": 14,
+      "international": "Non"
     },
     {
       "id": "jean-lefebvre",
@@ -2219,7 +2694,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Le Gendarme de Saint-Tropez",
-      "hint2": "Lucien Fougasse"
+      "hint2": "Lucien Fougasse",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1960",
+      "films": 111,
+      "international": "Non"
     },
     {
       "id": "romane-bohringer",
@@ -2237,7 +2716,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Les Nuits fauves",
-      "hint2": "Laura"
+      "hint2": "Laura",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1990",
+      "films": 36,
+      "international": "Non"
     },
     {
       "id": "richard-berry",
@@ -2256,7 +2739,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Balance",
-      "hint2": "L'Inspecteur Palouzi"
+      "hint2": "L'Inspecteur Palouzi",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1980",
+      "films": 79,
+      "international": "Non"
     },
     {
       "id": "patrick-bruel",
@@ -2278,7 +2765,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Prénom",
-      "hint2": "Vincent Larchet"
+      "hint2": "Vincent Larchet",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1980",
+      "films": 41,
+      "international": "Non"
     },
     {
       "id": "alain-chabat",
@@ -2300,7 +2791,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Cité de la peur",
-      "hint2": "Serge Karamazov"
+      "hint2": "Serge Karamazov",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1990",
+      "films": 54,
+      "international": "Non"
     },
     {
       "id": "albert-dupontel",
@@ -2320,7 +2815,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Bernie",
-      "hint2": "Albert Maillard (Au revoir là-haut)"
+      "hint2": "Albert Maillard (Au revoir là-haut)",
+      "cesarNominations": 6,
+      "breakthrough": "Années 1990",
+      "films": 43,
+      "international": "Non"
     },
     {
       "id": "edouard-baer",
@@ -2339,7 +2838,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Astérix et Obélix : Mission Cléopâtre",
-      "hint2": "Otis"
+      "hint2": "Otis",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1990",
+      "films": 48,
+      "international": "Non"
     },
     {
       "id": "philippe-lacheau",
@@ -2358,7 +2861,11 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Babysitting",
-      "hint2": "Nicky Larson"
+      "hint2": "Nicky Larson",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2010",
+      "films": 14,
+      "international": "Non"
     },
     {
       "id": "michael-youn",
@@ -2382,7 +2889,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Les 11 commandements",
-      "hint2": "Fatal Bazooka"
+      "hint2": "Fatal Bazooka",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2000",
+      "films": 25,
+      "international": "Non"
     },
     {
       "id": "gerard-darmon",
@@ -2401,7 +2912,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Astérix et Obélix : Mission Cléopâtre",
-      "hint2": "Amonbofis"
+      "hint2": "Amonbofis",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1980",
+      "films": 74,
+      "international": "Non"
     },
     {
       "id": "claude-brasseur",
@@ -2420,7 +2935,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "La Boum",
-      "hint2": "Daniel (Un éléphant ça trompe énormément)"
+      "hint2": "Daniel (Un éléphant ça trompe énormément)",
+      "cesarNominations": 5,
+      "breakthrough": "Années 1970",
+      "films": 113,
+      "international": "Non"
     },
     {
       "id": "miou-miou",
@@ -2442,7 +2961,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Les Valseuses",
-      "hint2": "Marie-Ange"
+      "hint2": "Marie-Ange",
+      "cesarNominations": 11,
+      "breakthrough": "Années 1970",
+      "films": 79,
+      "international": "Non"
     },
     {
       "id": "anne-parillaud",
@@ -2461,7 +2984,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Nikita",
-      "hint2": "Nikita"
+      "hint2": "Nikita",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1990",
+      "films": 29,
+      "international": "Oui"
     },
     {
       "id": "julie-delpy",
@@ -2481,7 +3008,11 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Before Sunrise",
-      "hint2": "Céline"
+      "hint2": "Céline",
+      "cesarNominations": 2,
+      "breakthrough": "Années 1990",
+      "films": 48,
+      "international": "Oui"
     },
     {
       "id": "ludivine-sagnier",
@@ -2500,7 +3031,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Swimming Pool",
-      "hint2": "La fée Clochette (Peter Pan)"
+      "hint2": "La fée Clochette (Peter Pan)",
+      "cesarNominations": 3,
+      "breakthrough": "Années 2000",
+      "films": 43,
+      "international": "Oui"
     },
     {
       "id": "clemence-poesy",
@@ -2519,7 +3054,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Bons baisers de Bruges",
-      "hint2": "Fleur Delacour (Harry Potter)"
+      "hint2": "Fleur Delacour (Harry Potter)",
+      "cesarNominations": 0,
+      "breakthrough": "Années 2000",
+      "films": 32,
+      "international": "Oui"
     },
     {
       "id": "virginie-ledoyen",
@@ -2538,7 +3077,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Plage",
-      "hint2": "Françoise"
+      "hint2": "Françoise",
+      "cesarNominations": 3,
+      "breakthrough": "Années 1990",
+      "films": 45,
+      "international": "Oui"
     },
     {
       "id": "jean-pierre-leaud",
@@ -2556,7 +3099,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Les Quatre Cents Coups",
-      "hint2": "Antoine Doinel"
+      "hint2": "Antoine Doinel",
+      "cesarNominations": 1,
+      "breakthrough": "Années 1950",
+      "films": 79,
+      "international": "Oui"
     },
     {
       "id": "marie-anne-chazel",
@@ -2574,7 +3121,11 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Le Père Noël est une ordure",
-      "hint2": "Zézette"
+      "hint2": "Zézette",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1970",
+      "films": 40,
+      "international": "Non"
     },
     {
       "id": "anemone",
@@ -2595,7 +3146,11 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Le Père Noël est une ordure",
-      "hint2": "Thérèse"
+      "hint2": "Thérèse",
+      "cesarNominations": 0,
+      "breakthrough": "Années 1980",
+      "films": 75,
+      "international": "Non"
     }
   ]
 }

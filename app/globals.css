@@ -13872,3 +13872,185 @@ body {
   color: var(--ddm-ivory);
   box-shadow: inset 0 0 0 1px rgba(231, 192, 102, 0.6);
 }
+
+/* ---------- Créateurs de contenu (cdc) : régie de créateur en live. Fond studio graphite, liseré aux
+   4 couleurs des plateformes (YouTube rouge, Twitch violet, TikTok cyan, Instagram orange), avatars dans
+   un anneau de ring light blanc, pastille « REC » rouge qui clignote, boutons « En live ! ». ---------- */
+[data-skin="cdc"] {
+  --acc: #ff3d5a;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(255, 61, 90, 0.15);
+  --acc-link: #7ee8fa;
+  --cdc-bg: #0e0e13;
+  --cdc-raised: #17171f;
+  --cdc-line: #2a2a35;
+  --cdc-yt: #ff0033;
+  --cdc-tw: #9146ff;
+  --cdc-tt: #25f4ee;
+  --cdc-ig: #fd8d32;
+  --cdc-stripe: linear-gradient(90deg, var(--cdc-yt) 0 25%, var(--cdc-tw) 25% 50%, var(--cdc-tt) 50% 75%, var(--cdc-ig) 75% 100%);
+  --cdc-glow: linear-gradient(90deg, var(--cdc-yt), var(--cdc-tw) 35%, var(--cdc-tt) 68%, var(--cdc-ig));
+  --cdc-muted: #a3a3b4;
+}
+[data-skin="cdc"] .wd-skin-bg {
+  background:
+    radial-gradient(420px 260px at 8% 6%, rgba(255, 0, 51, 0.14), transparent 70%),
+    radial-gradient(420px 260px at 92% 6%, rgba(145, 70, 255, 0.18), transparent 70%),
+    radial-gradient(460px 300px at 10% 100%, rgba(37, 244, 238, 0.1), transparent 70%),
+    radial-gradient(460px 300px at 90% 100%, rgba(253, 141, 50, 0.12), transparent 70%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.035) 1px, transparent 1.5px) 0 0 / 22px 22px,
+    linear-gradient(180deg, #13131a, var(--cdc-bg) 50%, #09090d);
+}
+[data-skin="cdc"] .wd-title,
+[data-skin="cdc"] .wd-modal-title {
+  font-family: var(--font-righteous), "Poppins", "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+}
+/* Titre : dégradé des 4 plateformes. */
+[data-skin="cdc"] .wd-title {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  background: var(--cdc-glow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 14px rgba(145, 70, 255, 0.35));
+}
+/* Panneaux : écran de régie, liseré 4 couleurs en haut. */
+[data-skin="cdc"] .wd-panel {
+  border-radius: 16px;
+  border: 1px solid var(--cdc-line);
+  background:
+    var(--cdc-stripe) top / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(23, 23, 31, 0.97), rgba(14, 14, 19, 0.98));
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.95), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+[data-skin="cdc"] .wd-cell {
+  border-radius: 10px;
+  border-width: 1px;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+[data-skin="cdc"] .wd-th {
+  font-family: var(--font-righteous), "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--cdc-muted);
+}
+/* Avatars : anneau de ring light. */
+[data-skin="cdc"] .wd-av {
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.08), 0 0 14px rgba(255, 255, 255, 0.35);
+}
+/* Indices : tuiles de stats du tableau de bord ; prêt = liseré 4 couleurs. */
+[data-skin="cdc"] .wd-hint,
+[data-skin="cdc"] .wd-hint-reveal {
+  border-radius: 14px;
+  border-color: var(--cdc-line);
+  background: var(--cdc-raised);
+}
+[data-skin="cdc"] .wd-hint[data-state="available"],
+[data-skin="cdc"] .wd-hint[data-state="open"] {
+  border: 2px solid transparent;
+  background: linear-gradient(var(--cdc-raised), var(--cdc-raised)) padding-box, var(--cdc-glow) border-box;
+  box-shadow: 0 0 18px rgba(145, 70, 255, 0.3);
+}
+/* Recherche : barre de chat du live. */
+[data-skin="cdc"] .wd-srch {
+  border: 1px solid var(--cdc-line);
+  border-radius: 12px;
+  background: #1b1b24;
+}
+[data-skin="cdc"] .wd-srch:focus-within {
+  border-color: transparent;
+  background: linear-gradient(#1b1b24, #1b1b24) padding-box, var(--cdc-glow) border-box;
+  border: 1.5px solid transparent;
+}
+[data-skin="cdc"] .wd-srch input {
+  font-size: 1.02rem;
+}
+[data-skin="cdc"] .wd-srch input::placeholder {
+  color: #7c7c8e;
+}
+/* Déco : pastille REC qui clignote. */
+[data-skin="cdc"] .wd-deco {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  background: rgba(255, 0, 51, 0.16);
+  color: var(--cdc-yt);
+  font-size: 0.7rem;
+  line-height: 1;
+  animation: cdc-rec 1.6s ease-in-out infinite;
+}
+[data-skin="cdc"] .wd-deco::after {
+  content: "REC";
+  font-family: var(--font-righteous), "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+}
+@keyframes cdc-rec {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-skin="cdc"] .wd-deco { animation: none; }
+}
+[data-skin="cdc"] .wd-sug-box {
+  border: 1px solid var(--cdc-line);
+  border-radius: 14px;
+  background: rgba(23, 23, 31, 0.98);
+}
+[data-skin="cdc"] .wd-opt[aria-selected="true"] {
+  background: rgba(145, 70, 255, 0.16);
+}
+[data-skin="cdc"] .wd-modal {
+  border: 1px solid var(--cdc-line);
+  border-radius: 18px;
+  background:
+    var(--cdc-stripe) top / 100% 4px no-repeat,
+    linear-gradient(180deg, #1a1a23, #111118);
+}
+[data-skin="cdc"] .wd-modal-icon {
+  border-radius: 999px;
+  background: var(--cdc-glow);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(145, 70, 255, 0.45);
+}
+[data-skin="cdc"] .wd-reveal {
+  border: 3px solid transparent;
+  border-radius: 16px;
+  background: linear-gradient(#111118, #111118) padding-box, var(--cdc-glow) border-box;
+  box-shadow: 0 0 26px rgba(255, 255, 255, 0.18);
+}
+[data-skin="cdc"] .wd-name-tag {
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-family: var(--font-righteous), "Helvetica Neue", Arial, sans-serif;
+}
+/* Boutons : « En live ! » rouge. */
+[data-skin="cdc"] .wd-btn {
+  border: none;
+  border-radius: 10px;
+  background: var(--acc);
+  color: #fff;
+  font-family: var(--font-righteous), "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.02em;
+}
+[data-skin="cdc"] .wd-btn:hover {
+  background: #ff5c74;
+}
+[data-skin="cdc"] .wd-btn-ghost {
+  background: transparent;
+  color: #ffffff;
+  box-shadow: inset 0 0 0 1px var(--cdc-line);
+}
+[data-skin="cdc"] .wd-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.07);
+}

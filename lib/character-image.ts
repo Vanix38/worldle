@@ -23,6 +23,7 @@ export const SHARED_CHARACTER_IMAGES: Record<string, string> = {
  * est lue dans public/universes/<univers source>/characters/<id>.
  */
 export const COMPOSITE_CHARACTER_IMAGES: Record<string, readonly string[]> = {
+  "createurs-de-contenu": ["youtubeurs-francais", "streamers-francais", "influenceurs-francais"],
   "from-software": ["demons-souls", "dark-souls", "dark-souls-2", "bloodborne", "dark-souls-3", "sekiro", "elden-ring"],
 };
 
