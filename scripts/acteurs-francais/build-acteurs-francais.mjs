@@ -168,3 +168,8 @@ fs.writeFileSync(path.join(root, "data/acteurs-francais.json"), JSON.stringify(u
 const count = (k) => characters.reduce((m, c) => [c[k]].flat().reduce((mm, v) => ((mm[v] = (mm[v] ?? 0) + 1), mm), m), {});
 console.log(`${characters.length} acteurs`);
 for (const k of ["difficulty", "birthPlace", "genres", "otherJobs", "awards", "status", "gender"]) console.log(k, count(k));
+
+// Colonnes ajoutées (nominations César, percée, films, carrière internationale).
+import { execFileSync } from "node:child_process";
+execFileSync("python3", [path.join(root, "scripts/acteurs-francais/gen-extra-fields.py")], { stdio: "inherit" });
+execFileSync("python3", [path.join(root, "scripts/extra-fields/apply.py"), "acteurs-francais"], { stdio: "inherit" });

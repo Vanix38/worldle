@@ -68,5 +68,7 @@ out = {"id": "sportifs-francais", "name": "Sportifs français", "category": "per
 root = os.path.join(D, '..', '..')
 json.dump(out, open(os.path.join(root, 'data', 'sportifs-francais.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print(len(chars), 'sportifs')
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(root, 'scripts', 'extra-fields', 'apply.py'), 'sportifs-francais'], check=True)
 from collections import Counter
 print(Counter(c['sport'] for c in chars)); print(Counter(c['difficulty'] for c in chars)); print(Counter(c['birthPlace'] for c in chars).most_common(40))

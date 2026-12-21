@@ -160,3 +160,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import subprocess, sys
+    subprocess.run([sys.executable, os.path.join(HERE, "gen-extra-fields.py")], check=True)
+    subprocess.run([sys.executable, os.path.join(HERE, "..", "extra-fields", "apply.py"), "the-boys"], check=True)

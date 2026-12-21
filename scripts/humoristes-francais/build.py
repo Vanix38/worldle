@@ -155,3 +155,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    import subprocess, sys
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "humoristes-francais" / "gen-extra-fields.py")], check=True)
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "extra-fields" / "apply.py"), "humoristes-francais"], check=True)

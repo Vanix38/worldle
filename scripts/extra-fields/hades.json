@@ -1,0 +1,31 @@
+{
+  "fields": {
+    "keepsake": {
+      "header": "Souvenir",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Oui si on peut recevoir un souvenir (keepsake) de ce personnage en lui offrant du nectar, dans Hades ou Hades II."
+    },
+    "emblem": {
+      "header": "Attribut",
+      "fonction": "Indice",
+      "description": "Indice 2 : attribut, objet ou animal qui le symbolise (mythe ou jeu).",
+      "hint": {
+        "prompt": "Attribut ou symbole",
+        "icon": "FaGem",
+        "order": 2
+      }
+    }
+  },
+  "before": "title",
+  "patch": {
+    "myth": {
+      "description": "Indice 3 : ce que raconte la mythologie grecque (ou anecdote).",
+      "hint": {
+        "prompt": "Mythe",
+        "icon": "FaScroll",
+        "order": 3
+      }
+    }
+  }
+}

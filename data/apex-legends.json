@@ -81,40 +81,62 @@
         "allSelectedSummary": "Toutes les saisons"
       }
     },
+    "ultimateType": {
+      "header": "Type d'ultime",
+      "fonction": "Classique",
+      "columnWidth": "medium",
+      "description": "Effet principal de l'ultime : Dégâts, Contrôle (ralentir, déplacer ou bloquer l'ennemi), Défense, Mobilité, Repérage, Soutien (soin, objets, bonus d'équipe) ou Diversion."
+    },
+    "mobility": {
+      "header": "Déplacement",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Oui si une de ses capacités la déplace ou la propulse (grappin, téléportation, saut, réacteur, ruée, double saut…)."
+    },
     "passive": {
       "header": "Passif",
       "fonction": "Indice",
-      "description": "Indice 1 : nom français de la capacité passive.",
+      "description": "Indice 2 : nom français de la capacité passive.",
       "hint": {
         "prompt": "Passif",
         "icon": "FaRunning",
-        "order": 1
+        "order": 2
       }
     },
     "tactical": {
       "header": "Tactique",
       "fonction": "Indice",
-      "description": "Indice 2 : nom français de la capacité tactique.",
+      "description": "Indice 3 : nom français de la capacité tactique.",
       "hint": {
         "prompt": "Tactique",
         "icon": "FaCrosshairs",
-        "order": 2
+        "order": 3
       }
     },
     "ultimate": {
       "header": "Ultime",
       "fonction": "Indice",
-      "description": "Indice 3 : nom français de la capacité ultime.",
+      "description": "Indice 4 : nom français de la capacité ultime.",
       "hint": {
         "prompt": "Ultime",
         "icon": "FaBolt",
-        "order": 3
+        "order": 4
       }
     },
     "aliases": {
       "header": "Alias",
       "fonction": "Recherche",
       "description": "Vrai nom (recherche uniquement)."
+    },
+    "formerJob": {
+      "header": "Ancien métier",
+      "fonction": "Indice",
+      "description": "Indice 1 : ce qu'elle faisait avant les Jeux d'après le lore (wiki Apex Legends).",
+      "hint": {
+        "prompt": "Ancien métier",
+        "icon": "FaBriefcase",
+        "order": 1
+      }
     }
   },
   "characters": [
@@ -132,7 +154,10 @@
       "season": "Saison 0",
       "passive": "Traqueur",
       "tactical": "Œil du Faiseur d'Orages",
-      "ultimate": "Cape du Faiseur d'Orages"
+      "ultimate": "Cape du Faiseur d'Orages",
+      "ultimateType": "Repérage",
+      "mobility": "Non",
+      "formerJob": "Chasseur des terres sauvages de Talos"
     },
     {
       "id": "gibraltar",
@@ -148,7 +173,10 @@
       "season": "Saison 0",
       "passive": "Blindage d'armement",
       "tactical": "Dôme protecteur",
-      "ultimate": "Pilonnage défensif"
+      "ultimate": "Pilonnage défensif",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Secouriste bénévole sur Solace"
     },
     {
       "id": "lifeline",
@@ -164,7 +192,10 @@
       "season": "Saison 0",
       "passive": "Secouriste de combat",
       "tactical": "Drone-médecin DOC",
-      "ultimate": "Halo-DOC"
+      "ultimate": "Halo-DOC",
+      "ultimateType": "Soutien",
+      "mobility": "Non",
+      "formerJob": "Médecin de guerre du Frontier Corps"
     },
     {
       "id": "pathfinder",
@@ -180,7 +211,10 @@
       "season": "Saison 0",
       "passive": "Délit d'initié",
       "tactical": "Grappin",
-      "ultimate": "Lance-tyrolienne"
+      "ultimate": "Lance-tyrolienne",
+      "ultimateType": "Mobilité",
+      "mobility": "Oui",
+      "formerJob": "Robot éclaireur MRVN"
     },
     {
       "id": "wraith",
@@ -196,7 +230,10 @@
       "season": "Saison 0",
       "passive": "Voix du Vide",
       "tactical": "Dans le Vide",
-      "ultimate": "Faille dimensionnelle"
+      "ultimate": "Faille dimensionnelle",
+      "ultimateType": "Mobilité",
+      "mobility": "Oui",
+      "formerJob": "Cobaye d'un laboratoire de l'IMC"
     },
     {
       "id": "bangalore",
@@ -212,7 +249,10 @@
       "season": "Saison 0",
       "passive": "Pas de charge",
       "tactical": "Lance-fumigène",
-      "ultimate": "Tonnerre grondant"
+      "ultimate": "Tonnerre grondant",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Soldate de l'IMC"
     },
     {
       "id": "caustic",
@@ -228,7 +268,10 @@
       "season": "Saison 0",
       "passive": "Vision Nox",
       "tactical": "Piège à gaz Nox",
-      "ultimate": "Grenade à gaz Nox"
+      "ultimate": "Grenade à gaz Nox",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Chimiste chez Humbert Labs"
     },
     {
       "id": "mirage",
@@ -244,7 +287,10 @@
       "season": "Saison 0",
       "passive": "Insaisissable",
       "tactical": "Dissuasion",
-      "ultimate": "Extravagance"
+      "ultimate": "Extravagance",
+      "ultimateType": "Diversion",
+      "mobility": "Non",
+      "formerJob": "Barman et illusionniste holographique"
     },
     {
       "id": "octane",
@@ -260,7 +306,10 @@
       "season": "Saison 1",
       "passive": "Guérison rapide",
       "tactical": "Stimulant",
-      "ultimate": "Tremplin"
+      "ultimate": "Tremplin",
+      "ultimateType": "Mobilité",
+      "mobility": "Oui",
+      "formerJob": "Casse-cou, héritier d'une fortune pharmaceutique"
     },
     {
       "id": "wattson",
@@ -276,7 +325,10 @@
       "season": "Saison 2",
       "passive": "Éclair de génie",
       "tactical": "Périmètre de sécurité",
-      "ultimate": "Pylône d'interception"
+      "ultimate": "Pylône d'interception",
+      "ultimateType": "Défense",
+      "mobility": "Non",
+      "formerJob": "Fille de l'ingénieur électricien des Jeux"
     },
     {
       "id": "crypto",
@@ -293,7 +345,10 @@
       "season": "Saison 3",
       "passive": "Neurolien",
       "tactical": "Drone de surveillance",
-      "ultimate": "Drone IEM"
+      "ultimate": "Drone IEM",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Hackeur, orphelin des rues de Gaea"
     },
     {
       "id": "revenant",
@@ -309,7 +364,10 @@
       "season": "Saison 4",
       "passive": "Instinct assassin",
       "tactical": "Attaque fantôme",
-      "ultimate": "Faux fantômes"
+      "ultimate": "Faux fantômes",
+      "ultimateType": "Défense",
+      "mobility": "Oui",
+      "formerJob": "Tueur à gages du Mercenary Syndicate"
     },
     {
       "id": "loba",
@@ -325,7 +383,10 @@
       "season": "Saison 5",
       "passive": "Regard aiguisé",
       "tactical": "Monte-en-l'air",
-      "ultimate": "Boutique du Marché noir"
+      "ultimate": "Boutique du Marché noir",
+      "ultimateType": "Soutien",
+      "mobility": "Oui",
+      "formerJob": "Voleuse de luxe"
     },
     {
       "id": "rampart",
@@ -341,7 +402,10 @@
       "season": "Saison 6",
       "passive": "Bricoleuse de combat",
       "tactical": "Champ de force",
-      "ultimate": "Mitrailleuse montée « Sheila »"
+      "ultimate": "Mitrailleuse montée « Sheila »",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Mécanicienne et moddeuse d'armes"
     },
     {
       "id": "horizon",
@@ -357,7 +421,10 @@
       "season": "Saison 7",
       "passive": "Spationaute",
       "tactical": "Ascenseur de gravité",
-      "ultimate": "Trou noir"
+      "ultimate": "Trou noir",
+      "ultimateType": "Contrôle",
+      "mobility": "Oui",
+      "formerJob": "Astrophysicienne"
     },
     {
       "id": "fuse",
@@ -373,7 +440,10 @@
       "season": "Saison 8",
       "passive": "Grenadier",
       "tactical": "Bombe à dispersion",
-      "ultimate": "Gros lot"
+      "ultimate": "Gros lot",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Combattant de cage et mercenaire de Salvo"
     },
     {
       "id": "valkyrie",
@@ -389,7 +459,10 @@
       "season": "Saison 9",
       "passive": "Jetpack",
       "tactical": "Salve de missiles",
-      "ultimate": "Saut céleste"
+      "ultimate": "Saut céleste",
+      "ultimateType": "Mobilité",
+      "mobility": "Oui",
+      "formerJob": "Pilote de Titan, fille d'un mercenaire"
     },
     {
       "id": "seer",
@@ -405,7 +478,10 @@
       "season": "Saison 10",
       "passive": "Attrape-cœur",
       "tactical": "Centre d'attention",
-      "ultimate": "Exposition"
+      "ultimate": "Exposition",
+      "ultimateType": "Repérage",
+      "mobility": "Non",
+      "formerJob": "Danseur et inventeur de micro-drones"
     },
     {
       "id": "ash",
@@ -421,7 +497,10 @@
       "season": "Saison 11",
       "passive": "Prédation implacable",
       "tactical": "Piège à arc",
-      "ultimate": "Rupture phasique"
+      "ultimate": "Rupture phasique",
+      "ultimateType": "Mobilité",
+      "mobility": "Oui",
+      "formerJob": "Scientifique devenue simulacre"
     },
     {
       "id": "mad-maggie",
@@ -438,7 +517,10 @@
       "season": "Saison 12",
       "passive": "Colère de la guerre",
       "tactical": "Pointe perçante",
-      "ultimate": "Boule de démolition"
+      "ultimate": "Boule de démolition",
+      "ultimateType": "Dégâts",
+      "mobility": "Non",
+      "formerJob": "Cheffe de guerre rebelle de Salvo"
     },
     {
       "id": "newcastle",
@@ -454,7 +536,10 @@
       "season": "Saison 13",
       "passive": "Médecine de guerre",
       "tactical": "Bouclier mobile",
-      "ultimate": "Mur fortifié"
+      "ultimate": "Mur fortifié",
+      "ultimateType": "Défense",
+      "mobility": "Oui",
+      "formerJob": "Ancien soldat de l'IMC devenu justicier masqué"
     },
     {
       "id": "vantage",
@@ -470,7 +555,10 @@
       "season": "Saison 14",
       "passive": "Viseur de précision",
       "tactical": "Redéploiement ailé",
-      "ultimate": "Marque de la snipeuse"
+      "ultimate": "Marque de la snipeuse",
+      "ultimateType": "Repérage",
+      "mobility": "Oui",
+      "formerJob": "Survivaliste et tireuse d'élite"
     },
     {
       "id": "catalyst",
@@ -486,7 +574,10 @@
       "season": "Saison 15",
       "passive": "Renforcement",
       "tactical": "Bande perçante",
-      "ultimate": "Ferrobarrière"
+      "ultimate": "Ferrobarrière",
+      "ultimateType": "Contrôle",
+      "mobility": "Non",
+      "formerJob": "Sorcière militante de Boreas"
     },
     {
       "id": "ballistic",
@@ -502,7 +593,10 @@
       "season": "Saison 17",
       "passive": "Bandoulière",
       "tactical": "Sifflement",
-      "ultimate": "Tempête"
+      "ultimate": "Tempête",
+      "ultimateType": "Soutien",
+      "mobility": "Non",
+      "formerJob": "Ancien champion du Thunderdome"
     },
     {
       "id": "conduit",
@@ -518,7 +612,10 @@
       "season": "Saison 19",
       "passive": "Sauvetage rapide",
       "tactical": "Transfert radieux",
-      "ultimate": "Barricade d'énergie"
+      "ultimate": "Barricade d'énergie",
+      "ultimateType": "Contrôle",
+      "mobility": "Non",
+      "formerJob": "Fan des Jeux, soutien de sa famille sur Nexus"
     },
     {
       "id": "alter",
@@ -534,7 +631,10 @@
       "season": "Saison 21",
       "passive": "Cadeau de la Faille",
       "tactical": "Passage du Vide",
-      "ultimate": "Nexus du Vide"
+      "ultimate": "Nexus du Vide",
+      "ultimateType": "Mobilité",
+      "mobility": "Oui",
+      "formerJob": "Voyageuse interdimensionnelle et voleuse"
     },
     {
       "id": "sparrow",
@@ -550,7 +650,10 @@
       "season": "Saison 25",
       "passive": "Double saut",
       "tactical": "Fléchette traqueuse",
-      "ultimate": "Flèche ultime"
+      "ultimate": "Flèche ultime",
+      "ultimateType": "Contrôle",
+      "mobility": "Oui",
+      "formerJob": "Archer"
     },
     {
       "id": "axle",
@@ -566,7 +669,10 @@
       "season": "Saison 29",
       "passive": "Dérapage",
       "tactical": "Nitroportail",
-      "ultimate": "Impulsion"
+      "ultimate": "Impulsion",
+      "ultimateType": "Contrôle",
+      "mobility": "Oui",
+      "formerJob": "Pilote de course de combat"
     }
   ]
 }

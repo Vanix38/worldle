@@ -80,6 +80,12 @@
       },
       "description": "Jeu puis zone où on le croise pour la première fois (Hades avant Hades II, zones dans l'ordre de l'évasion : flèche avant/après). Sert aussi aux réglages « Qu'as-tu déjà vu ? » : coche un jeu entier ou seulement les zones atteintes."
     },
+    "keepsake": {
+      "header": "Souvenir",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Oui si on peut recevoir un souvenir (keepsake) de ce personnage en lui offrant du nectar, dans Hades ou Hades II."
+    },
     "title": {
       "header": "Titre",
       "fonction": "Indice",
@@ -93,11 +99,11 @@
     "myth": {
       "header": "Mythe",
       "fonction": "Indice",
-      "description": "Indice 2 : ce que raconte la mythologie grecque (ou anecdote).",
+      "description": "Indice 3 : ce que raconte la mythologie grecque (ou anecdote).",
       "hint": {
         "prompt": "Mythe",
         "icon": "FaScroll",
-        "order": 2
+        "order": 3
       }
     },
     "difficulty": {
@@ -117,6 +123,16 @@
       "header": "Alias",
       "fonction": "Recherche",
       "description": "Nom anglais, surnoms et autres formes (recherche uniquement)."
+    },
+    "emblem": {
+      "header": "Attribut",
+      "fonction": "Indice",
+      "description": "Indice 2 : attribut, objet ou animal qui le symbolise (mythe ou jeu).",
+      "hint": {
+        "prompt": "Attribut ou symbole",
+        "icon": "FaGem",
+        "order": 2
+      }
     }
   },
   "fieldPrevalence": {
@@ -127,10 +143,12 @@
     "region": 1.0,
     "fonction": 1.0,
     "firstAppearance": 1.0,
+    "keepsake": 1.0,
     "title": 1.0,
     "myth": 1.0,
     "difficulty": 1.0,
-    "aliases": 0.73
+    "aliases": 0.73,
+    "emblem": 1.0
   },
   "characters": [
     {
@@ -167,7 +185,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Non",
+      "emblem": "Couronne de lauriers et pieds enflammés"
     },
     {
       "id": "hades",
@@ -201,7 +221,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Bident et casque d'invisibilité"
     },
     {
       "id": "persephone",
@@ -237,7 +259,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Grenade (le fruit)"
     },
     {
       "id": "nyx",
@@ -269,7 +293,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Voile étoilé de la nuit"
     },
     {
       "id": "thanatos",
@@ -305,7 +331,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Faux"
     },
     {
       "id": "hypnos",
@@ -335,7 +363,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Pavot"
     },
     {
       "id": "charon",
@@ -370,7 +400,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Croisée des chemins"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Barque et obole"
     },
     {
       "id": "megere",
@@ -405,7 +437,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Fouet"
     },
     {
       "id": "alecto",
@@ -430,7 +464,9 @@
       "firstAppearance": "Tartare (Hades)",
       "title": "Tourmenteuse des passions",
       "myth": "Érinye de la colère implacable, sœur des deux autres Furies",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Fouet"
     },
     {
       "id": "tisiphone",
@@ -455,7 +491,9 @@
       "firstAppearance": "Tartare (Hades)",
       "title": "Tourmenteuse des meurtriers",
       "myth": "Érinye chargée de venger les meurtres",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Fouet"
     },
     {
       "id": "chaos",
@@ -483,7 +521,9 @@
       "difficulty": "Moyen",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Œuf cosmique"
     },
     {
       "id": "zeus",
@@ -511,7 +551,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Foudre et aigle"
     },
     {
       "id": "poseidon",
@@ -542,7 +584,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Trident"
     },
     {
       "id": "athena",
@@ -574,7 +618,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Mont Olympe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Chouette et égide"
     },
     {
       "id": "artemis",
@@ -608,7 +654,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Arc et biche"
     },
     {
       "id": "aphrodite",
@@ -636,7 +684,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Colombe et miroir"
     },
     {
       "id": "ares",
@@ -667,7 +717,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Mont Olympe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Lance et chien"
     },
     {
       "id": "dionysos",
@@ -700,7 +752,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Mont Olympe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Coupe de vin et vigne"
     },
     {
       "id": "hermes",
@@ -732,7 +786,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Sandales ailées et caducée"
     },
     {
       "id": "demeter",
@@ -763,7 +819,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Érèbe"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Gerbe de blé"
     },
     {
       "id": "hera",
@@ -791,7 +849,9 @@
       "firstAppearance": "Érèbe",
       "title": "Reine des Olympiens",
       "myth": "Épouse jalouse de Zeus, elle persécuta le fils d'Alcmène toute sa vie",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Oui",
+      "emblem": "Paon"
     },
     {
       "id": "apollon",
@@ -818,7 +878,9 @@
       "firstAppearance": "Érèbe",
       "title": "Dieu de la lumière",
       "myth": "Dieu des arts et de la musique, frère jumeau d'Artémis",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Oui",
+      "emblem": "Lyre et soleil"
     },
     {
       "id": "hephaistos",
@@ -847,7 +909,9 @@
       "firstAppearance": "Érèbe",
       "title": "Dieu de la forge",
       "myth": "Boiteux jeté du haut de l'Olympe, époux d'Aphrodite",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Oui",
+      "emblem": "Marteau et enclume"
     },
     {
       "id": "hestia",
@@ -874,7 +938,9 @@
       "firstAppearance": "Érèbe",
       "title": "Déesse du foyer",
       "myth": "Aînée des enfants de Cronos, gardienne du feu sacré",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Flamme du foyer"
     },
     {
       "id": "achille",
@@ -906,7 +972,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Lance et bouclier"
     },
     {
       "id": "patrocle",
@@ -933,7 +1001,9 @@
       "firstAppearance": "Élysée",
       "title": "Guerrier déchu",
       "myth": "Tué par Hector alors qu'il portait l'armure de son compagnon",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Pointe de lance brisée"
     },
     {
       "id": "thesee",
@@ -961,7 +1031,9 @@
       "firstAppearance": "Élysée",
       "title": "Héros d'Athènes",
       "myth": "Vainquit le Minotaure grâce au fil d'Ariane",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Lance et bouclier"
     },
     {
       "id": "asterion",
@@ -992,7 +1064,9 @@
       "firstAppearance": "Élysée",
       "title": "Taureau de Minos",
       "myth": "Fils de Pasiphaé et d'un taureau, enfermé dans le Labyrinthe de Dédale",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Hache à deux tranchants"
     },
     {
       "id": "dusa",
@@ -1021,7 +1095,9 @@
       "difficulty": "Moyen",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Plumeau"
     },
     {
       "id": "thados",
@@ -1057,7 +1133,9 @@
       "difficulty": "Facile",
       "progressAlso": [
         "Croisée des chemins"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Dent porte-bonheur"
     },
     {
       "id": "eurydice",
@@ -1081,7 +1159,9 @@
       "firstAppearance": "Asphodèle",
       "title": "Muse insouciante",
       "myth": "Mordue par un serpent, son époux musicien descendit la chercher aux Enfers",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Gland et marmite"
     },
     {
       "id": "orphee",
@@ -1112,7 +1192,9 @@
       "difficulty": "Moyen",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Lyre"
     },
     {
       "id": "sisyphe",
@@ -1139,7 +1221,9 @@
       "firstAppearance": "Tartare (Hades)",
       "title": "Âme tourmentée",
       "myth": "Roi rusé de Corinthe qui trompa la Mort à deux reprises",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Rocher"
     },
     {
       "id": "pierrot",
@@ -1171,7 +1255,9 @@
       "difficulty": "Difficile",
       "progressAlso": [
         "Tartare (Hades II)"
-      ]
+      ],
+      "keepsake": "Non",
+      "emblem": "Visage peint"
     },
     {
       "id": "cerbere",
@@ -1206,7 +1292,9 @@
       "difficulty": "Très facile",
       "progressAlso": [
         "Champs des Pleurs"
-      ]
+      ],
+      "keepsake": "Oui",
+      "emblem": "Collier à pointes"
     },
     {
       "id": "hydre-d-os",
@@ -1236,7 +1324,9 @@
       "firstAppearance": "Asphodèle",
       "title": "Gardienne de l'Asphodèle",
       "myth": "Monstre aux têtes qui repoussent, tué par Héraclès dans les marais de Lerne",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Têtes multiples"
     },
     {
       "id": "melinoe",
@@ -1275,7 +1365,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Princesse des Enfers",
       "myth": "Déesse des spectres et des cauchemars, fille de Perséphone dans un hymne orphique",
-      "difficulty": "Très facile"
+      "difficulty": "Très facile",
+      "keepsake": "Non",
+      "emblem": "Bâton de sorcière"
     },
     {
       "id": "hecate",
@@ -1306,7 +1398,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Sorcière de la Croisée",
       "myth": "Déesse des carrefours, de la magie et des torches, aida Déméter à chercher sa fille",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Oui",
+      "emblem": "Torches et roue d'argent"
     },
     {
       "id": "selene",
@@ -1334,7 +1428,9 @@
       "firstAppearance": "Érèbe",
       "title": "Incarnation de la Lune",
       "myth": "S'éprit du berger Endymion, plongé dans un sommeil éternel",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Croissant de lune"
     },
     {
       "id": "ulysse",
@@ -1362,7 +1458,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Tacticien vétéran",
       "myth": "Mit dix ans à rentrer à Ithaque après la guerre de Troie",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Oui",
+      "emblem": "Osselets"
     },
     {
       "id": "nemesis",
@@ -1393,7 +1491,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Incarnation de la Rétribution",
       "myth": "Châtie la démesure des mortels trop orgueilleux",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Épée et balance"
     },
     {
       "id": "moros",
@@ -1418,7 +1518,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Incarnation du Destin funeste",
       "myth": "Fils de la Nuit, personnifie la fatalité qui mène à la mort",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Sablier"
     },
     {
       "id": "dora",
@@ -1442,7 +1544,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Ombre apathique",
       "myth": "Aucun mythe : personnage original du jeu, qui hante la Croisée",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Oignon fantôme"
     },
     {
       "id": "circe",
@@ -1469,7 +1573,9 @@
       "firstAppearance": "Détroit de Thessalie",
       "title": "Sorcière des métamorphoses",
       "myth": "Changea les compagnons d'Ulysse en porcs sur son île d'Ééa",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Baguette et cochons"
     },
     {
       "id": "medee",
@@ -1497,7 +1603,9 @@
       "firstAppearance": "Cité d'Éphyre",
       "title": "Sorcière des ombres",
       "myth": "Aida Jason à conquérir la Toison d'or avant de se venger de lui",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Chaudron"
     },
     {
       "id": "icare",
@@ -1525,7 +1633,9 @@
       "firstAppearance": "Détroit de Thessalie",
       "title": "Esprit libre",
       "myth": "Ses ailes de cire fondirent quand il vola trop près du soleil",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Ailes de cire"
     },
     {
       "id": "narcisse",
@@ -1553,7 +1663,9 @@
       "firstAppearance": "Océanos",
       "title": "Belle fleur",
       "myth": "Tomba amoureux de son propre reflet dans l'eau",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Fleur de narcisse et reflet"
     },
     {
       "id": "echo",
@@ -1581,7 +1693,9 @@
       "firstAppearance": "Champs des Pleurs",
       "title": "Nymphe abattue",
       "myth": "Condamnée par Héra à ne répéter que les derniers mots des autres",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Voix qui répète"
     },
     {
       "id": "arachne",
@@ -1610,7 +1724,9 @@
       "firstAppearance": "Érèbe",
       "title": "Tisseuse de soie",
       "myth": "Changée en araignée par Athéna après un concours de tissage",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Toile et fils de soie"
     },
     {
       "id": "heracles",
@@ -1641,7 +1757,9 @@
       "firstAppearance": "Cité d'Éphyre",
       "title": "Le plus fort des hommes",
       "myth": "Accomplit douze travaux pour expier le meurtre de sa famille",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Oui",
+      "emblem": "Massue et peau de lion"
     },
     {
       "id": "cronos",
@@ -1669,7 +1787,9 @@
       "firstAppearance": "Tartare (Hades II)",
       "title": "Titan du Temps",
       "myth": "Dévorait ses enfants à leur naissance avant d'être renversé par Zeus",
-      "difficulty": "Facile"
+      "difficulty": "Facile",
+      "keepsake": "Non",
+      "emblem": "Faux du temps"
     },
     {
       "id": "typhon",
@@ -1693,7 +1813,9 @@
       "firstAppearance": "Sommet",
       "title": "Père de tous les monstres",
       "myth": "Géant aux cent têtes de serpent qui osa défier Zeus",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Cent têtes de serpent"
     },
     {
       "id": "promethee",
@@ -1720,7 +1842,9 @@
       "firstAppearance": "Mont Olympe",
       "title": "Titan de la prévoyance",
       "myth": "Vola le feu aux dieux pour l'offrir aux hommes, enchaîné au Caucase",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Oui",
+      "emblem": "Feu volé aux dieux"
     },
     {
       "id": "polypheme",
@@ -1747,7 +1871,9 @@
       "firstAppearance": "Cité d'Éphyre",
       "title": "Cyclope infâme",
       "myth": "Cyclope fils de Poséidon, aveuglé par Ulysse qui se faisait appeler « Personne »",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Œil unique et moutons"
     },
     {
       "id": "scylla",
@@ -1772,7 +1898,9 @@
       "firstAppearance": "Océanos",
       "title": "Fléau des mers",
       "myth": "Nymphe changée en monstre par Circé, elle dévora six marins d'Ulysse",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Chiens marins"
     },
     {
       "id": "eris",
@@ -1799,7 +1927,9 @@
       "firstAppearance": "Détroit de Thessalie",
       "title": "Incarnation de la Discorde",
       "myth": "Lança la pomme d'or qui déclencha la guerre de Troie",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Pomme de discorde"
     },
     {
       "id": "charybde",
@@ -1826,7 +1956,9 @@
       "firstAppearance": "Détroit de Thessalie",
       "title": "Gardienne du détroit",
       "myth": "Tourbillon monstrueux face à Scylla, qui engloutit la mer trois fois par jour",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Tourbillon"
     },
     {
       "id": "les-moires",
@@ -1859,7 +1991,9 @@
       "firstAppearance": "Épilogue (Hades II)",
       "title": "Fileuses du destin",
       "myth": "Trois sœurs qui filent, mesurent et coupent le fil de chaque vie",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Fil du destin et ciseaux"
     },
     {
       "id": "frinos",
@@ -1883,7 +2017,9 @@
       "firstAppearance": "Croisée des chemins",
       "title": "Familier de Mélinoé",
       "myth": "Un crapaud qui veille sur la tente de la princesse",
-      "difficulty": "Moyen"
+      "difficulty": "Moyen",
+      "keepsake": "Non",
+      "emblem": "Grenouille"
     },
     {
       "id": "raki",
@@ -1907,7 +2043,9 @@
       "firstAppearance": "Érèbe",
       "title": "Familier de Mélinoé",
       "myth": "Un corbeau blanc qui fréquente les fontaines de l'Érèbe",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Corbeau"
     },
     {
       "id": "toula",
@@ -1931,7 +2069,9 @@
       "firstAppearance": "Cité d'Éphyre",
       "title": "Familier de Mélinoé",
       "myth": "Une chatte sauvage tachetée qui rôde près des quais",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Chatte"
     },
     {
       "id": "hecube",
@@ -1958,7 +2098,9 @@
       "firstAppearance": "Champs des Pleurs",
       "title": "Familier de Mélinoé",
       "myth": "Une chienne noire, fidèle d'Hécate, qui patrouille seule",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Chienne"
     },
     {
       "id": "gale",
@@ -1982,7 +2124,9 @@
       "firstAppearance": "Mont Olympe",
       "title": "Familier de Mélinoé",
       "myth": "Un putois qui traîne dans la boutique de Charon",
-      "difficulty": "Difficile"
+      "difficulty": "Difficile",
+      "keepsake": "Non",
+      "emblem": "Putois"
     }
   ]
 }

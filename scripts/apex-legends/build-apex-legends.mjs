@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 // Construit data/apex-legends.json (+ data/abilities/apex-legends.json) à partir de scripts/apex-legends/legends.tsv.
 // Sources : apexlegends.wiki.gg (fiches légendes, décembre 2026) et help.ea.com/fr (noms FR des classes et compétences).
 // Usage : node scripts/apex-legends/build-apex-legends.mjs [chemin.csv]  (CSV de relecture optionnel, séparateur ;)
@@ -107,6 +108,8 @@ const universe = {
 };
 
 fs.writeFileSync(path.join(root, "data/apex-legends.json"), JSON.stringify(universe, null, 2) + "\n");
+// Colonnes et indices ajoutés après coup (scripts/extra-fields/apex-legends.*)
+execFileSync("python3", [path.join(root, "scripts/extra-fields/apply.py"), "apex-legends"], { stdio: "inherit" });
 console.log(`data/apex-legends.json : ${characters.length} légendes`);
 
 // Mode Compétence : écrit seulement les compétences dont l'icône existe.
