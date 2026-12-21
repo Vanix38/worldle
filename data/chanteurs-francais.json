@@ -44,6 +44,18 @@
       "columnWidth": "small",
       "description": "Année des débuts de carrière musicale (Wikidata). La flèche indique si la carrière a commencé avant ou après."
     },
+    "studioAlbums": {
+      "header": "Albums",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre d'albums studio (Wikidata, corrigé à la main ; approximatif pour les carrières anciennes). La flèche indique s'il y en a plus ou moins."
+    },
+    "instrument": {
+      "header": "Instrument",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Instrument dont l'artiste s'accompagne sur scène : Guitare, Piano, ou Aucun."
+    },
     "status": {
       "header": "Statut",
       "fonction": "Classique",
@@ -73,18 +85,30 @@
       "fonction": "Indice",
       "hint": {
         "prompt": "Une chanson",
-        "icon": "FaMusic"
+        "icon": "FaMusic",
+        "order": 2
       },
-      "description": "Une autre chanson connue de l'artiste (pas son plus grand tube)."
+      "description": "Indice 2 : une autre chanson connue de l'artiste (pas son plus grand tube)."
     },
     "hint2": {
       "header": "Indice 2",
       "fonction": "Indice",
       "hint": {
         "prompt": "Son tube",
-        "icon": "FaCompactDisc"
+        "icon": "FaCompactDisc",
+        "order": 3
       },
-      "description": "Le tube le plus connu de l'artiste."
+      "description": "Indice 3 : le tube le plus connu de l'artiste."
+    },
+    "firstAlbum": {
+      "header": "Premier album",
+      "fonction": "Indice",
+      "description": "Indice 1 : titre et année du premier album studio (« Album à son nom » s'il porte le nom de l'artiste).",
+      "hint": {
+        "prompt": "Premier album",
+        "icon": "FaRecordVinyl",
+        "order": 1
+      }
     }
   },
   "fieldPrevalence": {
@@ -94,11 +118,14 @@
     "birthPlace": 1.0,
     "birthYear": 1.0,
     "debutYear": 1.0,
+    "studioAlbums": 1.0,
+    "instrument": 1.0,
     "status": 1.0,
     "difficulty": 1.0,
     "aliases": 0.687,
     "hint1": 1.0,
-    "hint2": 1.0
+    "hint2": 1.0,
+    "firstAlbum": 1.0
   },
   "characters": [
     {
@@ -121,7 +148,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Que je t'aime",
-      "hint2": "Allumer le feu"
+      "hint2": "Allumer le feu",
+      "studioAlbums": 51,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1960)"
     },
     {
       "id": "edith-piaf",
@@ -142,7 +172,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "La Vie en rose",
-      "hint2": "Non, je ne regrette rien"
+      "hint2": "Non, je ne regrette rien",
+      "studioAlbums": 10,
+      "instrument": "Aucun",
+      "firstAlbum": "Chansons parisiennes (1949)"
     },
     {
       "id": "celine-dion",
@@ -164,7 +197,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "My Heart Will Go On",
-      "hint2": "Pour que tu m'aimes encore"
+      "hint2": "Pour que tu m'aimes encore",
+      "studioAlbums": 27,
+      "instrument": "Aucun",
+      "firstAlbum": "La Voix du bon Dieu (1981)"
     },
     {
       "id": "stromae",
@@ -184,7 +220,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Papaoutai",
-      "hint2": "Alors on danse"
+      "hint2": "Alors on danse",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Cheese (2010)"
     },
     {
       "id": "aya-nakamura",
@@ -207,7 +246,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Copines",
-      "hint2": "Djadja"
+      "hint2": "Djadja",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Journal intime (2017)"
     },
     {
       "id": "jul",
@@ -228,7 +270,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Bande organisée",
-      "hint2": "Tchikita"
+      "hint2": "Tchikita",
+      "studioAlbums": 27,
+      "instrument": "Aucun",
+      "firstAlbum": "Dans ma paranoïa (2014)"
     },
     {
       "id": "mylene-farmer",
@@ -251,7 +296,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Libertine",
-      "hint2": "Désenchantée"
+      "hint2": "Désenchantée",
+      "studioAlbums": 13,
+      "instrument": "Aucun",
+      "firstAlbum": "Cendres de lune (1986)"
     },
     {
       "id": "angele",
@@ -272,7 +320,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Tout oublier",
-      "hint2": "Balance ton quoi"
+      "hint2": "Balance ton quoi",
+      "studioAlbums": 3,
+      "instrument": "Piano",
+      "firstAlbum": "Brol (2018)"
     },
     {
       "id": "jean-jacques-goldman",
@@ -292,7 +343,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Quand la musique est bonne",
-      "hint2": "Je te donne"
+      "hint2": "Je te donne",
+      "studioAlbums": 8,
+      "instrument": "Guitare",
+      "firstAlbum": "Démodé (1981)"
     },
     {
       "id": "serge-gainsbourg",
@@ -315,7 +369,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Je t'aime… moi non plus",
-      "hint2": "La Javanaise"
+      "hint2": "La Javanaise",
+      "studioAlbums": 16,
+      "instrument": "Piano",
+      "firstAlbum": "Du chant à la une !… (1958)"
     },
     {
       "id": "charles-aznavour",
@@ -337,7 +394,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Emmenez-moi",
-      "hint2": "La Bohème"
+      "hint2": "La Bohème",
+      "studioAlbums": 51,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1953)"
     },
     {
       "id": "michel-sardou",
@@ -359,7 +419,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "En chantant",
-      "hint2": "Les Lacs du Connemara"
+      "hint2": "Les Lacs du Connemara",
+      "studioAlbums": 25,
+      "instrument": "Aucun",
+      "firstAlbum": "J'habite en France (1970)"
     },
     {
       "id": "indila",
@@ -381,7 +444,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Tourner dans le vide",
-      "hint2": "Dernière danse"
+      "hint2": "Dernière danse",
+      "studioAlbums": 1,
+      "instrument": "Aucun",
+      "firstAlbum": "Mini World (2014)"
     },
     {
       "id": "vianney",
@@ -400,7 +466,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Pas là",
-      "hint2": "Je m'en vais"
+      "hint2": "Je m'en vais",
+      "studioAlbums": 4,
+      "instrument": "Guitare",
+      "firstAlbum": "Idées blanches (2014)"
     },
     {
       "id": "soprano",
@@ -419,7 +488,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Fresh Prince",
-      "hint2": "En feu"
+      "hint2": "En feu",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "Puisqu'il faut vivre (2007)"
     },
     {
       "id": "orelsan",
@@ -437,7 +509,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "La pluie",
-      "hint2": "Basique"
+      "hint2": "Basique",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Perdu d'avance (2009)"
     },
     {
       "id": "kendji-girac",
@@ -459,7 +534,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Andalouse",
-      "hint2": "Color Gitano"
+      "hint2": "Color Gitano",
+      "studioAlbums": 6,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (2014)"
     },
     {
       "id": "claude-francois",
@@ -482,7 +560,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Comme d'habitude",
-      "hint2": "Alexandrie Alexandra"
+      "hint2": "Alexandrie Alexandra",
+      "studioAlbums": 10,
+      "instrument": "Aucun",
+      "firstAlbum": "Si douce à mon souvenir (1970)"
     },
     {
       "id": "jacques-brel",
@@ -503,7 +584,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Amsterdam",
-      "hint2": "Ne me quitte pas"
+      "hint2": "Ne me quitte pas",
+      "studioAlbums": 17,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1954)"
     },
     {
       "id": "patrick-bruel",
@@ -525,7 +609,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Place des grands hommes",
-      "hint2": "Casser la voix"
+      "hint2": "Casser la voix",
+      "studioAlbums": 11,
+      "instrument": "Guitare",
+      "firstAlbum": "De face (1986)"
     },
     {
       "id": "zaz",
@@ -547,7 +634,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Paris sera toujours Paris",
-      "hint2": "Je veux"
+      "hint2": "Je veux",
+      "studioAlbums": 5,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (2010)"
     },
     {
       "id": "m-pokora",
@@ -569,7 +659,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Elle me contrôle",
-      "hint2": "Juste une photo de toi"
+      "hint2": "Juste une photo de toi",
+      "studioAlbums": 10,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (2004)"
     },
     {
       "id": "gims",
@@ -592,7 +685,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Est-ce que tu m'aimes ?",
-      "hint2": "Bella"
+      "hint2": "Bella",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "Subliminal (2013)"
     },
     {
       "id": "booba",
@@ -613,7 +709,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Boulbi",
-      "hint2": "Validée"
+      "hint2": "Validée",
+      "studioAlbums": 11,
+      "instrument": "Aucun",
+      "firstAlbum": "Temps mort (2002)"
     },
     {
       "id": "nekfeu",
@@ -634,7 +733,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Reuf",
-      "hint2": "On verra"
+      "hint2": "On verra",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Feu (2015)"
     },
     {
       "id": "ninho",
@@ -655,7 +757,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Goutte d'eau",
-      "hint2": "Lettre à une femme"
+      "hint2": "Lettre à une femme",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Comme prévu (2017)"
     },
     {
       "id": "louane",
@@ -673,7 +778,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Jour 1",
-      "hint2": "Avenir"
+      "hint2": "Avenir",
+      "studioAlbums": 5,
+      "instrument": "Piano",
+      "firstAlbum": "Chambre 12 (2015)"
     },
     {
       "id": "calogero",
@@ -696,7 +804,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Face à la mer",
-      "hint2": "En apesanteur"
+      "hint2": "En apesanteur",
+      "studioAlbums": 10,
+      "instrument": "Guitare",
+      "firstAlbum": "Au milieu des autres (2000)"
     },
     {
       "id": "florent-pagny",
@@ -715,7 +826,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Savoir aimer",
-      "hint2": "Ma liberté de penser"
+      "hint2": "Ma liberté de penser",
+      "studioAlbums": 21,
+      "instrument": "Aucun",
+      "firstAlbum": "Merci (1990)"
     },
     {
       "id": "renaud",
@@ -734,7 +848,10 @@
       "status": "Vivant",
       "difficulty": "Très facile",
       "hint1": "Morgane de toi",
-      "hint2": "Mistral gagnant"
+      "hint2": "Mistral gagnant",
+      "studioAlbums": 19,
+      "instrument": "Guitare",
+      "firstAlbum": "Amoureux de Paname (1975)"
     },
     {
       "id": "francis-cabrel",
@@ -753,7 +870,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Petite Marie",
-      "hint2": "Je l'aime à mourir"
+      "hint2": "Je l'aime à mourir",
+      "studioAlbums": 14,
+      "instrument": "Guitare",
+      "firstAlbum": "Les Murs de poussière (1977)"
     },
     {
       "id": "daniel-balavoine",
@@ -776,7 +896,10 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Le Chanteur",
-      "hint2": "L'Aziza"
+      "hint2": "L'Aziza",
+      "studioAlbums": 8,
+      "instrument": "Piano",
+      "firstAlbum": "De vous à elle en passant par moi (1975)"
     },
     {
       "id": "alain-souchon",
@@ -798,7 +921,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Allô maman bobo",
-      "hint2": "Foule sentimentale"
+      "hint2": "Foule sentimentale",
+      "studioAlbums": 16,
+      "instrument": "Guitare",
+      "firstAlbum": "J'ai dix ans (1974)"
     },
     {
       "id": "jacques-dutronc",
@@ -817,7 +943,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Et moi, et moi, et moi",
-      "hint2": "Il est cinq heures, Paris s'éveille"
+      "hint2": "Il est cinq heures, Paris s'éveille",
+      "studioAlbums": 13,
+      "instrument": "Guitare",
+      "firstAlbum": "Et moi, et moi, et moi (1966)"
     },
     {
       "id": "francoise-hardy",
@@ -837,7 +966,10 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Message personnel",
-      "hint2": "Tous les garçons et les filles"
+      "hint2": "Tous les garçons et les filles",
+      "studioAlbums": 28,
+      "instrument": "Guitare",
+      "firstAlbum": "Tous les garçons et les filles (1962)"
     },
     {
       "id": "sylvie-vartan",
@@ -860,7 +992,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Maritza",
-      "hint2": "La plus belle pour aller danser"
+      "hint2": "La plus belle pour aller danser",
+      "studioAlbums": 43,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1962)"
     },
     {
       "id": "dalida",
@@ -883,7 +1018,10 @@
       "status": "Mort",
       "difficulty": "Très facile",
       "hint1": "Gigi l'amoroso",
-      "hint2": "Paroles, paroles"
+      "hint2": "Paroles, paroles",
+      "studioAlbums": 40,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1956)"
     },
     {
       "id": "joe-dassin",
@@ -905,7 +1043,10 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "L'Été indien",
-      "hint2": "Les Champs-Élysées"
+      "hint2": "Les Champs-Élysées",
+      "studioAlbums": 14,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1966)"
     },
     {
       "id": "julien-dore",
@@ -923,7 +1064,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Paris-Seychelles",
-      "hint2": "Le Lac"
+      "hint2": "Le Lac",
+      "studioAlbums": 8,
+      "instrument": "Guitare",
+      "firstAlbum": "Ersatz (2008)"
     },
     {
       "id": "amir",
@@ -946,7 +1090,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "On dirait",
-      "hint2": "J'ai cherché"
+      "hint2": "J'ai cherché",
+      "studioAlbums": 5,
+      "instrument": "Guitare",
+      "firstAlbum": "Vayehi (2011)"
     },
     {
       "id": "slimane",
@@ -965,7 +1112,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Viens on s'aime",
-      "hint2": "Mon amour"
+      "hint2": "Mon amour",
+      "studioAlbums": 4,
+      "instrument": "Guitare",
+      "firstAlbum": "À bout de rêves (2016)"
     },
     {
       "id": "grand-corps-malade",
@@ -986,7 +1136,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Pendant 24 h",
-      "hint2": "Mais je t'aime"
+      "hint2": "Mais je t'aime",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Midi 20 (2006)"
     },
     {
       "id": "christine-and-the-queens",
@@ -1010,7 +1163,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Saint Claude",
-      "hint2": "Christine"
+      "hint2": "Christine",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Chaleur humaine (2014)"
     },
     {
       "id": "vitaa",
@@ -1032,7 +1188,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Game Over",
-      "hint2": "Ça va ça vient"
+      "hint2": "Ça va ça vient",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "À fleur de toi (2007)"
     },
     {
       "id": "lomepal",
@@ -1053,7 +1212,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Yeux disent",
-      "hint2": "Trop beau"
+      "hint2": "Trop beau",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Flip (2017)"
     },
     {
       "id": "sch",
@@ -1074,7 +1236,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Bande organisée",
-      "hint2": "Champs-Élysées"
+      "hint2": "Champs-Élysées",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "Anarchie (2016)"
     },
     {
       "id": "damso",
@@ -1096,7 +1261,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Dégaine",
-      "hint2": "Macarena"
+      "hint2": "Macarena",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "Batterie faible (2016)"
     },
     {
       "id": "dadju",
@@ -1119,7 +1287,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Jaloux",
-      "hint2": "Reine"
+      "hint2": "Reine",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Gentleman 2.0 (2017)"
     },
     {
       "id": "tayc",
@@ -1140,7 +1311,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Temps",
-      "hint2": "N'y pense plus"
+      "hint2": "N'y pense plus",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Fleur froide (2020)"
     },
     {
       "id": "black-m",
@@ -1160,7 +1334,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Prince Aladin",
-      "hint2": "Sur ma route"
+      "hint2": "Sur ma route",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Les yeux plus gros que le monde (2014)"
     },
     {
       "id": "jenifer",
@@ -1179,7 +1356,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Au soleil",
-      "hint2": "J'attends l'amour"
+      "hint2": "J'attends l'amour",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (2002)"
     },
     {
       "id": "nolwenn-leroy",
@@ -1198,7 +1378,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Cassé",
-      "hint2": "Tri Martolod"
+      "hint2": "Tri Martolod",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (2003)"
     },
     {
       "id": "lorie",
@@ -1216,7 +1399,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Je serai (ta meilleure amie)",
-      "hint2": "Toute seule"
+      "hint2": "Toute seule",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "Près de toi (2001)"
     },
     {
       "id": "alizee",
@@ -1237,7 +1423,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "J'en ai marre !",
-      "hint2": "Moi… Lolita"
+      "hint2": "Moi… Lolita",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "Gourmandises (2000)"
     },
     {
       "id": "lara-fabian",
@@ -1260,7 +1449,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Croire",
-      "hint2": "Je t'aime"
+      "hint2": "Je t'aime",
+      "studioAlbums": 16,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1991)"
     },
     {
       "id": "garou",
@@ -1282,7 +1474,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Belle",
-      "hint2": "Sous le vent"
+      "hint2": "Sous le vent",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Seul (2000)"
     },
     {
       "id": "patricia-kaas",
@@ -1301,7 +1496,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mademoiselle chante le blues",
-      "hint2": "Mon mec à moi"
+      "hint2": "Mon mec à moi",
+      "studioAlbums": 11,
+      "instrument": "Aucun",
+      "firstAlbum": "Mademoiselle chante… (1988)"
     },
     {
       "id": "vanessa-paradis",
@@ -1323,7 +1521,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Marilyn et John",
-      "hint2": "Joe le taxi"
+      "hint2": "Joe le taxi",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "M et J (1988)"
     },
     {
       "id": "m",
@@ -1348,7 +1549,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Seine",
-      "hint2": "Je dis aime"
+      "hint2": "Je dis aime",
+      "studioAlbums": 9,
+      "instrument": "Guitare",
+      "firstAlbum": "Le Baptême (1998)"
     },
     {
       "id": "benjamin-biolay",
@@ -1370,7 +1574,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Rose Kennedy",
-      "hint2": "Comment est ta peine ?"
+      "hint2": "Comment est ta peine ?",
+      "studioAlbums": 11,
+      "instrument": "Piano",
+      "firstAlbum": "Rose Kennedy (2001)"
     },
     {
       "id": "pascal-obispo",
@@ -1392,7 +1599,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Fan",
-      "hint2": "Lucie"
+      "hint2": "Lucie",
+      "studioAlbums": 16,
+      "instrument": "Piano",
+      "firstAlbum": "Le Long du fleuve (1990)"
     },
     {
       "id": "marc-lavoine",
@@ -1414,7 +1624,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Pont Mirabeau",
-      "hint2": "Elle a les yeux revolver"
+      "hint2": "Elle a les yeux revolver",
+      "studioAlbums": 14,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1985)"
     },
     {
       "id": "eddy-mitchell",
@@ -1433,7 +1646,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Dernière Séance",
-      "hint2": "Couleur menthe à l'eau"
+      "hint2": "Couleur menthe à l'eau",
+      "studioAlbums": 39,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1963)"
     },
     {
       "id": "michel-polnareff",
@@ -1452,7 +1668,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "La Poupée qui fait non",
-      "hint2": "Lettre à France"
+      "hint2": "Lettre à France",
+      "studioAlbums": 11,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1966)"
     },
     {
       "id": "jean-ferrat",
@@ -1473,7 +1692,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Aimer à perdre la raison",
-      "hint2": "La Montagne"
+      "hint2": "La Montagne",
+      "studioAlbums": 18,
+      "instrument": "Aucun",
+      "firstAlbum": "Deux enfants au soleil (1961)"
     },
     {
       "id": "georges-brassens",
@@ -1494,7 +1716,10 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "La Mauvaise Réputation",
-      "hint2": "Les Copains d'abord"
+      "hint2": "Les Copains d'abord",
+      "studioAlbums": 14,
+      "instrument": "Guitare",
+      "firstAlbum": "La Mauvaise Réputation (1952)"
     },
     {
       "id": "barbara",
@@ -1515,7 +1740,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Nantes",
-      "hint2": "L'Aigle noir"
+      "hint2": "L'Aigle noir",
+      "studioAlbums": 19,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1959)"
     },
     {
       "id": "yves-montand",
@@ -1537,7 +1765,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "La Bicyclette",
-      "hint2": "Les Feuilles mortes"
+      "hint2": "Les Feuilles mortes",
+      "studioAlbums": 10,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1952)"
     },
     {
       "id": "henri-salvador",
@@ -1559,7 +1790,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Le travail c'est la santé",
-      "hint2": "Jardin d'hiver"
+      "hint2": "Jardin d'hiver",
+      "studioAlbums": 25,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1955)"
     },
     {
       "id": "gilbert-becaud",
@@ -1581,7 +1815,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Nathalie",
-      "hint2": "Et maintenant"
+      "hint2": "Et maintenant",
+      "studioAlbums": 26,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1953)"
     },
     {
       "id": "juliette-armanet",
@@ -1603,7 +1840,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "L'Amour en solitaire",
-      "hint2": "Le Dernier Jour du disco"
+      "hint2": "Le Dernier Jour du disco",
+      "studioAlbums": 3,
+      "instrument": "Piano",
+      "firstAlbum": "Petite Amie (2017)"
     },
     {
       "id": "clara-luciani",
@@ -1622,7 +1862,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Le Reste",
-      "hint2": "La Grenade"
+      "hint2": "La Grenade",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Sainte-Victoire (2018)"
     },
     {
       "id": "pomme",
@@ -1644,7 +1887,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Les Oiseaux",
-      "hint2": "Je sais pas danser"
+      "hint2": "Je sais pas danser",
+      "studioAlbums": 5,
+      "instrument": "Guitare",
+      "firstAlbum": "À peu près (2017)"
     },
     {
       "id": "hoshi",
@@ -1666,7 +1912,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Femme à la mer",
-      "hint2": "Ta marinière"
+      "hint2": "Ta marinière",
+      "studioAlbums": 4,
+      "instrument": "Guitare",
+      "firstAlbum": "Il suffit d'y croire (2018)"
     },
     {
       "id": "benabar",
@@ -1684,7 +1933,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "L'Effet papillon",
-      "hint2": "Le Dîner"
+      "hint2": "Le Dîner",
+      "studioAlbums": 8,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1997)"
     },
     {
       "id": "thomas-dutronc",
@@ -1703,7 +1955,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Comme un manouche sans guitare",
-      "hint2": "J'aime plus Paris"
+      "hint2": "J'aime plus Paris",
+      "studioAlbums": 3,
+      "instrument": "Guitare",
+      "firstAlbum": "Comme un manouche sans guitare (2007)"
     },
     {
       "id": "nicola-sirkis",
@@ -1725,7 +1980,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "J'ai demandé à la lune",
-      "hint2": "L'Aventurier"
+      "hint2": "L'Aventurier",
+      "studioAlbums": 1,
+      "instrument": "Guitare",
+      "firstAlbum": "Ultra Mundi (2019)"
     },
     {
       "id": "bernard-lavilliers",
@@ -1748,7 +2006,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Noir et Blanc",
-      "hint2": "On the Road Again"
+      "hint2": "On the Road Again",
+      "studioAlbums": 25,
+      "instrument": "Guitare",
+      "firstAlbum": "Chanson pour ma mie (1968)"
     },
     {
       "id": "alain-bashung",
@@ -1770,7 +2031,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Gaby oh Gaby",
-      "hint2": "Osez Joséphine"
+      "hint2": "Osez Joséphine",
+      "studioAlbums": 15,
+      "instrument": "Guitare",
+      "firstAlbum": "Roman-photos (1977)"
     },
     {
       "id": "etienne-daho",
@@ -1791,7 +2055,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Tombé pour la France",
-      "hint2": "Week-end à Rome"
+      "hint2": "Week-end à Rome",
+      "studioAlbums": 14,
+      "instrument": "Aucun",
+      "firstAlbum": "Mythomane (1981)"
     },
     {
       "id": "jean-louis-aubert",
@@ -1812,7 +2079,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Alter Ego",
-      "hint2": "Voilà, c'est fini"
+      "hint2": "Voilà, c'est fini",
+      "studioAlbums": 11,
+      "instrument": "Guitare",
+      "firstAlbum": "Plâtre et ciment (1987)"
     },
     {
       "id": "gerald-de-palmas",
@@ -1834,7 +2104,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "J'en rêve encore",
-      "hint2": "Sur la route"
+      "hint2": "Sur la route",
+      "studioAlbums": 7,
+      "instrument": "Guitare",
+      "firstAlbum": "La Dernière Année (1994)"
     },
     {
       "id": "raphael",
@@ -1853,7 +2126,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ne partons pas fâchés",
-      "hint2": "Caravane"
+      "hint2": "Caravane",
+      "studioAlbums": 8,
+      "instrument": "Guitare",
+      "firstAlbum": "Hôtel de l'univers (2000)"
     },
     {
       "id": "cali",
@@ -1872,7 +2148,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Elle m'a dit",
-      "hint2": "C'est quand le bonheur ?"
+      "hint2": "C'est quand le bonheur ?",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "L'Amour parfait (2003)"
     },
     {
       "id": "sheila",
@@ -1895,7 +2174,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Spacer",
-      "hint2": "L'école est finie"
+      "hint2": "L'école est finie",
+      "studioAlbums": 21,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1963)"
     },
     {
       "id": "herve-vilard",
@@ -1916,7 +2198,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Nous",
-      "hint2": "Capri c'est fini"
+      "hint2": "Capri c'est fini",
+      "studioAlbums": 16,
+      "instrument": "Aucun",
+      "firstAlbum": "Capri c'est fini (1965)"
     },
     {
       "id": "mireille-mathieu",
@@ -1935,7 +2220,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Pardonne-moi ce caprice d'enfant",
-      "hint2": "Mon credo"
+      "hint2": "Mon credo",
+      "studioAlbums": 40,
+      "instrument": "Aucun",
+      "firstAlbum": "En direct de l'Olympia (1966)"
     },
     {
       "id": "nana-mouskouri",
@@ -1954,7 +2242,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Plaisir d'amour",
-      "hint2": "Le Ciel est noir"
+      "hint2": "Le Ciel est noir",
+      "studioAlbums": 40,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1962)"
     },
     {
       "id": "enrico-macias",
@@ -1975,7 +2266,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Enfants de tous pays",
-      "hint2": "Les Filles de mon pays"
+      "hint2": "Les Filles de mon pays",
+      "studioAlbums": 28,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1963)"
     },
     {
       "id": "hugues-aufray",
@@ -1997,7 +2291,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Céline",
-      "hint2": "Santiano"
+      "hint2": "Santiano",
+      "studioAlbums": 20,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1961)"
     },
     {
       "id": "serge-lama",
@@ -2019,7 +2316,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Les P'tites Femmes de Pigalle",
-      "hint2": "Je suis malade"
+      "hint2": "Je suis malade",
+      "studioAlbums": 24,
+      "instrument": "Aucun",
+      "firstAlbum": "D'aventures en aventures (1968)"
     },
     {
       "id": "julien-clerc",
@@ -2041,7 +2341,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Ce n'est rien",
-      "hint2": "Ma préférence"
+      "hint2": "Ma préférence",
+      "studioAlbums": 26,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1968)"
     },
     {
       "id": "yannick-noah",
@@ -2061,7 +2364,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Aux arbres citoyens",
-      "hint2": "Saga Africa"
+      "hint2": "Saga Africa",
+      "studioAlbums": 12,
+      "instrument": "Aucun",
+      "firstAlbum": "Black & What (1991)"
     },
     {
       "id": "mc-solaar",
@@ -2083,7 +2389,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Bouge de là",
-      "hint2": "Caroline"
+      "hint2": "Caroline",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Qui sème le vent récolte le tempo (1991)"
     },
     {
       "id": "akhenaton",
@@ -2105,7 +2414,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Je suis Marseille",
-      "hint2": "Bad Boys de Marseille"
+      "hint2": "Bad Boys de Marseille",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "Métèque et Mat (1995)"
     },
     {
       "id": "kery-james",
@@ -2124,7 +2436,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "À l'ombre du show business",
-      "hint2": "Lettre à la République"
+      "hint2": "Lettre à la République",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "Si c'était à refaire (2001)"
     },
     {
       "id": "diam-s",
@@ -2146,7 +2461,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Jeune demoiselle",
-      "hint2": "La Boulette"
+      "hint2": "La Boulette",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Premier Mandat (1999)"
     },
     {
       "id": "lacrim",
@@ -2167,7 +2485,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Traîtres",
-      "hint2": "Oh bah oui"
+      "hint2": "Oh bah oui",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "Corleone (2014)"
     },
     {
       "id": "rohff",
@@ -2185,7 +2506,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Dounia",
-      "hint2": "Qui est l'exemple ?"
+      "hint2": "Qui est l'exemple ?",
+      "studioAlbums": 11,
+      "instrument": "Aucun",
+      "firstAlbum": "Le Code de l'honneur (1999)"
     },
     {
       "id": "kaaris",
@@ -2206,7 +2530,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Tchoin",
-      "hint2": "Zoo"
+      "hint2": "Zoo",
+      "studioAlbums": 10,
+      "instrument": "Aucun",
+      "firstAlbum": "Or noir (2013)"
     },
     {
       "id": "niska",
@@ -2227,7 +2554,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Sapés comme jamais",
-      "hint2": "Réseaux"
+      "hint2": "Réseaux",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Zifukoro (2016)"
     },
     {
       "id": "gazo",
@@ -2249,7 +2579,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Casanova",
-      "hint2": "Die"
+      "hint2": "Die",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "KMT (2022)"
     },
     {
       "id": "tiakola",
@@ -2271,7 +2604,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Cartier",
-      "hint2": "Meuda"
+      "hint2": "Meuda",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Mélo (2022)"
     },
     {
       "id": "plk",
@@ -2292,7 +2628,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Hier",
-      "hint2": "Petrouchka"
+      "hint2": "Petrouchka",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Polak (2018)"
     },
     {
       "id": "hamza",
@@ -2316,7 +2655,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "God Bless",
-      "hint2": "Paradise"
+      "hint2": "Paradise",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Paradise (2019)"
     },
     {
       "id": "werenoi",
@@ -2338,7 +2680,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Chemin d'or",
-      "hint2": "Laboratoire"
+      "hint2": "Laboratoire",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Carré (2023)"
     },
     {
       "id": "keen-v",
@@ -2361,7 +2706,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Les Mots",
-      "hint2": "J'aimerais trop"
+      "hint2": "J'aimerais trop",
+      "studioAlbums": 11,
+      "instrument": "Aucun",
+      "firstAlbum": "Phenom'N (2008)"
     },
     {
       "id": "shy-m",
@@ -2384,7 +2732,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Et alors !",
-      "hint2": "Femme de couleur"
+      "hint2": "Femme de couleur",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "Mes fantaisies (2006)"
     },
     {
       "id": "amel-bent",
@@ -2406,7 +2757,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Où je vais",
-      "hint2": "Ma philosophie"
+      "hint2": "Ma philosophie",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "Un jour d'été (2004)"
     },
     {
       "id": "tal",
@@ -2429,7 +2783,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Envole-moi",
-      "hint2": "Le Sens de la vie"
+      "hint2": "Le Sens de la vie",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Le Droit de rêver (2012)"
     },
     {
       "id": "chimene-badi",
@@ -2448,7 +2805,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Là-haut",
-      "hint2": "Entre nous"
+      "hint2": "Entre nous",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "Entre nous (2003)"
     },
     {
       "id": "christophe-willem",
@@ -2467,7 +2827,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Jacques a dit",
-      "hint2": "Double je"
+      "hint2": "Double je",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "Inventaire (2007)"
     },
     {
       "id": "emmanuel-moire",
@@ -2486,7 +2849,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Sois tranquille",
-      "hint2": "Beau Malheur"
+      "hint2": "Beau Malheur",
+      "studioAlbums": 5,
+      "instrument": "Piano",
+      "firstAlbum": "(Là) où je pars (2006)"
     },
     {
       "id": "gregoire",
@@ -2505,7 +2871,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Rue des étoiles",
-      "hint2": "Toi + moi"
+      "hint2": "Toi + moi",
+      "studioAlbums": 7,
+      "instrument": "Piano",
+      "firstAlbum": "Toi + Moi (2008)"
     },
     {
       "id": "zazie",
@@ -2527,7 +2896,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Rue de la Paix",
-      "hint2": "Je suis un homme"
+      "hint2": "Je suis un homme",
+      "studioAlbums": 11,
+      "instrument": "Piano",
+      "firstAlbum": "Je, tu, ils (1992)"
     },
     {
       "id": "axelle-red",
@@ -2549,7 +2921,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Parce que c'est toi",
-      "hint2": "Sensualité"
+      "hint2": "Sensualité",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Sans plus attendre (1993)"
     },
     {
       "id": "lio",
@@ -2571,7 +2946,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Amoureux solitaires",
-      "hint2": "Banana Split"
+      "hint2": "Banana Split",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1980)"
     },
     {
       "id": "renan-luce",
@@ -2589,7 +2967,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Lettre",
-      "hint2": "Les Voisines"
+      "hint2": "Les Voisines",
+      "studioAlbums": 3,
+      "instrument": "Guitare",
+      "firstAlbum": "Repenti (2006)"
     },
     {
       "id": "pierre-garnier",
@@ -2607,7 +2988,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chaque seconde",
-      "hint2": "Ceux qu'on était"
+      "hint2": "Ceux qu'on était",
+      "studioAlbums": 1,
+      "instrument": "Guitare",
+      "firstAlbum": "Chaque seconde (2024)"
     },
     {
       "id": "patrick-fiori",
@@ -2628,7 +3012,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mama Corsica",
-      "hint2": "Elle est"
+      "hint2": "Elle est",
+      "studioAlbums": 12,
+      "instrument": "Aucun",
+      "firstAlbum": "Puisque c'est l'heure (1994)"
     },
     {
       "id": "roch-voisine",
@@ -2647,7 +3034,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Avant de partir",
-      "hint2": "Hélène"
+      "hint2": "Hélène",
+      "studioAlbums": 16,
+      "instrument": "Guitare",
+      "firstAlbum": "Hélène (1989)"
     },
     {
       "id": "isabelle-boulay",
@@ -2666,7 +3056,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Je t'oublierai, je t'oublierai",
-      "hint2": "Parle-moi"
+      "hint2": "Parle-moi",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "Fallait pas (1996)"
     },
     {
       "id": "natasha-st-pier",
@@ -2689,7 +3082,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Je n'ai que mon âme",
-      "hint2": "Tu trouveras"
+      "hint2": "Tu trouveras",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Émergence (1996)"
     },
     {
       "id": "boby-lapointe",
@@ -2710,7 +3106,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Avanie et Framboise",
-      "hint2": "Ta Katie t'a quitté"
+      "hint2": "Ta Katie t'a quitté",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Comprend qui peut (1960)"
     },
     {
       "id": "bourvil",
@@ -2731,7 +3130,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Salade de fruits",
-      "hint2": "La Tendresse"
+      "hint2": "La Tendresse",
+      "studioAlbums": 10,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1955)"
     },
     {
       "id": "leo-ferre",
@@ -2753,7 +3155,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Paris canaille",
-      "hint2": "Avec le temps"
+      "hint2": "Avec le temps",
+      "studioAlbums": 43,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1954)"
     },
     {
       "id": "alain-chamfort",
@@ -2775,7 +3180,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Bambou",
-      "hint2": "Manureva"
+      "hint2": "Manureva",
+      "studioAlbums": 16,
+      "instrument": "Piano",
+      "firstAlbum": "Rêves de starlette (1973)"
     },
     {
       "id": "christophe",
@@ -2798,7 +3206,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Les Mots bleus",
-      "hint2": "Aline"
+      "hint2": "Aline",
+      "studioAlbums": 12,
+      "instrument": "Piano",
+      "firstAlbum": "Les Marionnettes (1965)"
     },
     {
       "id": "michel-delpech",
@@ -2820,7 +3231,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Le Loir-et-Cher",
-      "hint2": "Pour un flirt"
+      "hint2": "Pour un flirt",
+      "studioAlbums": 16,
+      "instrument": "Aucun",
+      "firstAlbum": "Chez Laurette (1965)"
     },
     {
       "id": "gerard-lenorman",
@@ -2841,7 +3255,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Ballade des gens heureux",
-      "hint2": "Si j'étais président"
+      "hint2": "Si j'étais président",
+      "studioAlbums": 17,
+      "instrument": "Piano",
+      "firstAlbum": "La Ballade des gens heureux (1971)"
     },
     {
       "id": "michel-berger",
@@ -2863,7 +3280,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "La Groupie du pianiste",
-      "hint2": "Quelques mots d'amour"
+      "hint2": "Quelques mots d'amour",
+      "studioAlbums": 12,
+      "instrument": "Piano",
+      "firstAlbum": "Puzzle (1971)"
     },
     {
       "id": "france-gall",
@@ -2885,7 +3305,10 @@
       "status": "Mort",
       "difficulty": "Facile",
       "hint1": "Poupée de cire, poupée de son",
-      "hint2": "Ella, elle l'a"
+      "hint2": "Ella, elle l'a",
+      "studioAlbums": 15,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1964)"
     },
     {
       "id": "william-sheller",
@@ -2907,7 +3330,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Le Carnet à spirale",
-      "hint2": "Un homme heureux"
+      "hint2": "Un homme heureux",
+      "studioAlbums": 13,
+      "instrument": "Piano",
+      "firstAlbum": "Lux aeterna (1972)"
     },
     {
       "id": "veronique-sanson",
@@ -2929,7 +3355,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Chanson sur ma drôle de vie",
-      "hint2": "Amoureuse"
+      "hint2": "Amoureuse",
+      "studioAlbums": 16,
+      "instrument": "Piano",
+      "firstAlbum": "Amoureuse (1972)"
     },
     {
       "id": "jacques-higelin",
@@ -2951,7 +3380,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Champagne",
-      "hint2": "Tombé du ciel"
+      "hint2": "Tombé du ciel",
+      "studioAlbums": 17,
+      "instrument": "Piano",
+      "firstAlbum": "Album à son nom (1969)"
     },
     {
       "id": "damien-saez",
@@ -2972,7 +3404,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Fils de France",
-      "hint2": "Jeune et con"
+      "hint2": "Jeune et con",
+      "studioAlbums": 12,
+      "instrument": "Guitare",
+      "firstAlbum": "Jours étranges (1999)"
     },
     {
       "id": "hubert-felix-thiefaine",
@@ -2994,7 +3429,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Les Dingues et les Paumés",
-      "hint2": "La Fille du coupeur de joints"
+      "hint2": "La Fille du coupeur de joints",
+      "studioAlbums": 18,
+      "instrument": "Guitare",
+      "firstAlbum": "Tout corps vivant branché sur le secteur étant appelé à s'émouvoir (1978)"
     },
     {
       "id": "gaetan-roussel",
@@ -3016,7 +3454,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Dis-moi encore que tu m'aimes",
-      "hint2": "Help Myself"
+      "hint2": "Help Myself",
+      "studioAlbums": 5,
+      "instrument": "Guitare",
+      "firstAlbum": "Ginger (2010)"
     },
     {
       "id": "philippe-katerine",
@@ -3037,7 +3478,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Moustache",
-      "hint2": "Louxor, j'adore"
+      "hint2": "Louxor, j'adore",
+      "studioAlbums": 15,
+      "instrument": "Aucun",
+      "firstAlbum": "Les Mariages chinois et la Relecture (1991)"
     },
     {
       "id": "sebastien-tellier",
@@ -3056,7 +3500,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Divine",
-      "hint2": "La Ritournelle"
+      "hint2": "La Ritournelle",
+      "studioAlbums": 8,
+      "instrument": "Piano",
+      "firstAlbum": "L'Incroyable Vérité (2001)"
     },
     {
       "id": "jain",
@@ -3078,7 +3525,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Come",
-      "hint2": "Makeba"
+      "hint2": "Makeba",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Zanaka (2015)"
     },
     {
       "id": "camelia-jordana",
@@ -3097,7 +3547,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Moi c'est",
-      "hint2": "Non non non"
+      "hint2": "Non non non",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (2010)"
     },
     {
       "id": "imany",
@@ -3119,7 +3572,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "You Will Never Know",
-      "hint2": "Don't Be So Shy"
+      "hint2": "Don't Be So Shy",
+      "studioAlbums": 3,
+      "instrument": "Guitare",
+      "firstAlbum": "The Shape of a Broken Heart (2011)"
     },
     {
       "id": "bilal-hassani",
@@ -3137,7 +3593,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Jaloux",
-      "hint2": "Roi"
+      "hint2": "Roi",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Kingdom (2019)"
     },
     {
       "id": "barbara-pravi",
@@ -3158,7 +3617,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Le Malamour",
-      "hint2": "Voilà"
+      "hint2": "Voilà",
+      "studioAlbums": 1,
+      "instrument": "Aucun",
+      "firstAlbum": "On n'enferme pas les oiseaux (2021)"
     },
     {
       "id": "la-zarra",
@@ -3176,7 +3638,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Évidemment",
-      "hint2": "Tu t'en iras"
+      "hint2": "Tu t'en iras",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Traîtrise (2021)"
     },
     {
       "id": "mentissa",
@@ -3197,7 +3662,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mamma Mia",
-      "hint2": "Et bien plus encore"
+      "hint2": "Et bien plus encore",
+      "studioAlbums": 1,
+      "instrument": "Aucun",
+      "firstAlbum": "La Vingtaine (2022)"
     },
     {
       "id": "marwa-loud",
@@ -3216,7 +3684,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Bad Boy",
-      "hint2": "Fallait pas"
+      "hint2": "Fallait pas",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (2018)"
     },
     {
       "id": "wejdene",
@@ -3238,7 +3709,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Coco",
-      "hint2": "Anissa"
+      "hint2": "Anissa",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "16 (2021)"
     },
     {
       "id": "gradur",
@@ -3260,7 +3734,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Sheguey",
-      "hint2": "Ne reviens pas"
+      "hint2": "Ne reviens pas",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "L'homme au bob (2015)"
     },
     {
       "id": "alonzo",
@@ -3281,7 +3758,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Finis-les",
-      "hint2": "Tout va bien"
+      "hint2": "Tout va bien",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "Les Temps modernes (2010)"
     },
     {
       "id": "soolking",
@@ -3306,7 +3786,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Zemër",
-      "hint2": "Suavemente"
+      "hint2": "Suavemente",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Fruit du démon (2018)"
     },
     {
       "id": "rim-k",
@@ -3329,7 +3812,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Tonton du bled",
-      "hint2": "Air Max"
+      "hint2": "Air Max",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "L'Enfant du pays (2004)"
     },
     {
       "id": "lartiste",
@@ -3354,7 +3840,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Mafiosa",
-      "hint2": "Chocolat"
+      "hint2": "Chocolat",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Maestro (2016)"
     },
     {
       "id": "naza",
@@ -3375,7 +3864,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "MMM",
-      "hint2": "Joli bébé"
+      "hint2": "Joli bébé",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Incroyable (2017)"
     },
     {
       "id": "keblack",
@@ -3398,7 +3890,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Aucune attache",
-      "hint2": "Bazardée"
+      "hint2": "Bazardée",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Appartement 105 (2018)"
     },
     {
       "id": "dinos",
@@ -3419,7 +3914,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Flashé",
-      "hint2": "Hiver à Paris"
+      "hint2": "Hiver à Paris",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Imany (2018)"
     },
     {
       "id": "vald",
@@ -3440,7 +3938,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Eurotrap",
-      "hint2": "Désaccordé"
+      "hint2": "Désaccordé",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "Agartha (2017)"
     },
     {
       "id": "freeze-corleone",
@@ -3461,7 +3962,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "IRM",
-      "hint2": "Freeze Raël"
+      "hint2": "Freeze Raël",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "LMF (2020)"
     },
     {
       "id": "laylow",
@@ -3482,7 +3986,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Dernière ligne droite",
-      "hint2": "Megatron"
+      "hint2": "Megatron",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Trinity (2020)"
     },
     {
       "id": "zola",
@@ -3503,7 +4010,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Wow",
-      "hint2": "Amber"
+      "hint2": "Amber",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Cicatrices (2019)"
     },
     {
       "id": "koba-lad",
@@ -3521,7 +4031,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Train de vie",
-      "hint2": "RR 9.1"
+      "hint2": "RR 9.1",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "VII (2018)"
     },
     {
       "id": "maes",
@@ -3539,7 +4052,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Distant",
-      "hint2": "Madrina"
+      "hint2": "Madrina",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Pure (2018)"
     },
     {
       "id": "ophelie-winter",
@@ -3558,7 +4074,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Shame on U",
-      "hint2": "Dieu m'a donné la foi"
+      "hint2": "Dieu m'a donné la foi",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "No Soucy ! (1996)"
     },
     {
       "id": "michel-fugain",
@@ -3576,7 +4095,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Fais comme l'oiseau",
-      "hint2": "Une belle histoire"
+      "hint2": "Une belle histoire",
+      "studioAlbums": 14,
+      "instrument": "Piano",
+      "firstAlbum": "Je n'aurai pas le temps (1967)"
     },
     {
       "id": "carla-bruni",
@@ -3599,7 +4121,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Raphaël",
-      "hint2": "Quelqu'un m'a dit"
+      "hint2": "Quelqu'un m'a dit",
+      "studioAlbums": 6,
+      "instrument": "Guitare",
+      "firstAlbum": "Quelqu'un m'a dit (2002)"
     },
     {
       "id": "jane-birkin",
@@ -3622,7 +4147,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Je t'aime… moi non plus",
-      "hint2": "Ex fan des sixties"
+      "hint2": "Ex fan des sixties",
+      "studioAlbums": 15,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1969)"
     },
     {
       "id": "gilbert-montagne",
@@ -3641,7 +4169,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Les Sunlights des tropiques",
-      "hint2": "On va s'aimer"
+      "hint2": "On va s'aimer",
+      "studioAlbums": 17,
+      "instrument": "Piano",
+      "firstAlbum": "The Fool (1971)"
     },
     {
       "id": "corneille",
@@ -3661,7 +4192,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Seul au monde",
-      "hint2": "Parce qu'on vient de loin"
+      "hint2": "Parce qu'on vient de loin",
+      "studioAlbums": 6,
+      "instrument": "Guitare",
+      "firstAlbum": "Parce qu'on vient de loin (2002)"
     },
     {
       "id": "kenza-farah",
@@ -3683,7 +4217,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Je me bats",
-      "hint2": "Lettre du front"
+      "hint2": "Lettre du front",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Authentik (2007)"
     },
     {
       "id": "sinik",
@@ -3701,7 +4238,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Une époque formidable",
-      "hint2": "Je réalise"
+      "hint2": "Je réalise",
+      "studioAlbums": 6,
+      "instrument": "Aucun",
+      "firstAlbum": "La Main sur le cœur (2005)"
     },
     {
       "id": "oxmo-puccino",
@@ -3722,7 +4262,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Mama Lova",
-      "hint2": "L'Enfant seul"
+      "hint2": "L'Enfant seul",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1998)"
     },
     {
       "id": "youssoupha",
@@ -3744,7 +4287,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Avoir de l'argent",
-      "hint2": "Dreamin'"
+      "hint2": "Dreamin'",
+      "studioAlbums": 7,
+      "instrument": "Aucun",
+      "firstAlbum": "À chaque frère (2007)"
     },
     {
       "id": "nadiya",
@@ -3766,7 +4312,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Et c'est parti…",
-      "hint2": "Roc"
+      "hint2": "Roc",
+      "studioAlbums": 5,
+      "instrument": "Aucun",
+      "firstAlbum": "Changer les choses (2001)"
     },
     {
       "id": "joyce-jonathan",
@@ -3784,7 +4333,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Je ne sais pas",
-      "hint2": "Ça ira"
+      "hint2": "Ça ira",
+      "studioAlbums": 5,
+      "instrument": "Guitare",
+      "firstAlbum": "Sur mes gardes (2010)"
     },
     {
       "id": "claudio-capeo",
@@ -3807,7 +4359,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Ça va ça va",
-      "hint2": "Un homme debout"
+      "hint2": "Un homme debout",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (2016)"
     },
     {
       "id": "marie-laforet",
@@ -3830,7 +4385,10 @@
       "status": "Mort",
       "difficulty": "Difficile",
       "hint1": "Mon amour, mon ami",
-      "hint2": "Viens, viens"
+      "hint2": "Viens, viens",
+      "studioAlbums": 15,
+      "instrument": "Guitare",
+      "firstAlbum": "Album à son nom (1964)"
     },
     {
       "id": "juliette-greco",
@@ -3848,7 +4406,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Sous le ciel de Paris",
-      "hint2": "Déshabillez-moi"
+      "hint2": "Déshabillez-moi",
+      "studioAlbums": 20,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1954)"
     },
     {
       "id": "boris-vian",
@@ -3867,7 +4428,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "J'suis snob",
-      "hint2": "Le Déserteur"
+      "hint2": "Le Déserteur",
+      "studioAlbums": 4,
+      "instrument": "Aucun",
+      "firstAlbum": "Chansons possibles et impossibles (1956)"
     },
     {
       "id": "tino-rossi",
@@ -3888,7 +4452,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Marinella",
-      "hint2": "Petit Papa Noël"
+      "hint2": "Petit Papa Noël",
+      "studioAlbums": 20,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1950)"
     },
     {
       "id": "annie-cordy",
@@ -3910,7 +4477,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "La Bonne du curé",
-      "hint2": "Tata Yoyo"
+      "hint2": "Tata Yoyo",
+      "studioAlbums": 30,
+      "instrument": "Aucun",
+      "firstAlbum": "Les Trois Bandits de Napoli (1953)"
     },
     {
       "id": "chantal-goya",
@@ -3931,7 +4501,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Pandi-Panda",
-      "hint2": "Bécassine, c'est ma cousine"
+      "hint2": "Bécassine, c'est ma cousine",
+      "studioAlbums": 20,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1978)"
     },
     {
       "id": "dorothee",
@@ -3949,7 +4522,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Rox et Rouky",
-      "hint2": "Hou ! La menteuse"
+      "hint2": "Hou ! La menteuse",
+      "studioAlbums": 17,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1980)"
     },
     {
       "id": "patrick-sebastien",
@@ -3967,7 +4543,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Les Sardines",
-      "hint2": "Le Petit Bonhomme en mousse"
+      "hint2": "Le Petit Bonhomme en mousse",
+      "studioAlbums": 24,
+      "instrument": "Aucun",
+      "firstAlbum": "L'Album du Gambadou (1990)"
     },
     {
       "id": "frederic-francois",
@@ -3986,7 +4565,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Je t'aime à l'italienne",
-      "hint2": "Mon cœur te dit je t'aime"
+      "hint2": "Mon cœur te dit je t'aime",
+      "studioAlbums": 50,
+      "instrument": "Aucun",
+      "firstAlbum": "I love you, je t'aime (1971)"
     },
     {
       "id": "claude-nougaro",
@@ -4005,7 +4587,10 @@
       "status": "Mort",
       "difficulty": "Moyen",
       "hint1": "Armstrong",
-      "hint2": "Toulouse"
+      "hint2": "Toulouse",
+      "studioAlbums": 21,
+      "instrument": "Aucun",
+      "firstAlbum": "Album à son nom (1958)"
     },
     {
       "id": "maxime-le-forestier",
@@ -4027,7 +4612,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Né quelque part",
-      "hint2": "San Francisco"
+      "hint2": "San Francisco",
+      "studioAlbums": 18,
+      "instrument": "Guitare",
+      "firstAlbum": "Mon frère (1972)"
     },
     {
       "id": "yves-duteil",
@@ -4045,7 +4633,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "La Langue de chez nous",
-      "hint2": "Prendre un enfant"
+      "hint2": "Prendre un enfant",
+      "studioAlbums": 13,
+      "instrument": "Guitare",
+      "firstAlbum": "Tarentelle (1977)"
     },
     {
       "id": "santa",
@@ -4067,7 +4658,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Recommence-moi",
-      "hint2": "Popcorn salé"
+      "hint2": "Popcorn salé",
+      "studioAlbums": 1,
+      "instrument": "Piano",
+      "firstAlbum": "Recommence-moi (2024)"
     },
     {
       "id": "gael-faye",
@@ -4086,7 +4680,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Paris métèque",
-      "hint2": "Petit Pays"
+      "hint2": "Petit Pays",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Pili pili sur un croissant au beurre (2013)"
     },
     {
       "id": "eddy-de-pretto",
@@ -4105,7 +4702,10 @@
       "status": "Vivant",
       "difficulty": "Difficile",
       "hint1": "Fête de trop",
-      "hint2": "Kid"
+      "hint2": "Kid",
+      "studioAlbums": 3,
+      "instrument": "Aucun",
+      "firstAlbum": "Cure (2018)"
     },
     {
       "id": "doc-gyneco",
@@ -4123,7 +4723,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Viens voir le docteur",
-      "hint2": "Nirvana"
+      "hint2": "Nirvana",
+      "studioAlbums": 8,
+      "instrument": "Aucun",
+      "firstAlbum": "Première consultation (1996)"
     },
     {
       "id": "joeystarr",
@@ -4146,7 +4749,10 @@
       "status": "Vivant",
       "difficulty": "Facile",
       "hint1": "Gare au Jaguarr",
-      "hint2": "La Seine-Saint-Denis style"
+      "hint2": "La Seine-Saint-Denis style",
+      "studioAlbums": 1,
+      "instrument": "Aucun",
+      "firstAlbum": "Egomaniac (2006)"
     },
     {
       "id": "kool-shen",
@@ -4168,7 +4774,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Un ange dans le ciel",
-      "hint2": "Laisse pas traîner ton fils"
+      "hint2": "Laisse pas traîner ton fils",
+      "studioAlbums": 2,
+      "instrument": "Aucun",
+      "firstAlbum": "Dernier Round (2004)"
     },
     {
       "id": "la-fouine",
@@ -4190,7 +4799,10 @@
       "status": "Vivant",
       "difficulty": "Moyen",
       "hint1": "Veni vidi vici",
-      "hint2": "Ma meilleure"
+      "hint2": "Ma meilleure",
+      "studioAlbums": 9,
+      "instrument": "Aucun",
+      "firstAlbum": "Bourré au son (2005)"
     }
   ]
 }

@@ -150,6 +150,11 @@ out = os.path.join(ROOT, "data", "chanteurs-francais.json")
 with open(out, "w", encoding="utf-8") as fh:
     json.dump(universe, fh, ensure_ascii=False, indent=2)
     fh.write("\n")
+
+# Colonnes ajoutées (albums studio, instrument) + indice Premier album.
+import subprocess
+subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "chanteurs-francais", "gen-extra-fields.py")], check=True)
+subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "extra-fields", "apply.py"), "chanteurs-francais"], check=True)
 print(f"{n} chanteurs -> {out}")
 
 if "--csv" in sys.argv:

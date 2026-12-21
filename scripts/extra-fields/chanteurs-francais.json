@@ -1,0 +1,37 @@
+{
+  "fields": {
+    "studioAlbums": {
+      "header": "Albums",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre d'albums studio (Wikidata, corrigé à la main ; approximatif pour les carrières anciennes). La flèche indique s'il y en a plus ou moins."
+    },
+    "instrument": {
+      "header": "Instrument",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Instrument dont l'artiste s'accompagne sur scène : Guitare, Piano, ou Aucun."
+    },
+    "firstAlbum": {
+      "header": "Premier album",
+      "fonction": "Indice",
+      "description": "Indice 1 : titre et année du premier album studio (« Album à son nom » s'il porte le nom de l'artiste).",
+      "hint": {
+        "prompt": "Premier album",
+        "icon": "FaRecordVinyl",
+        "order": 1
+      }
+    }
+  },
+  "before": "status",
+  "patch": {
+    "hint1": {
+      "description": "Indice 2 : une autre chanson connue de l'artiste (pas son plus grand tube).",
+      "hint": {"prompt": "Une chanson", "icon": "FaMusic", "order": 2}
+    },
+    "hint2": {
+      "description": "Indice 3 : le tube le plus connu de l'artiste.",
+      "hint": {"prompt": "Son tube", "icon": "FaCompactDisc", "order": 3}
+    }
+  }
+}
