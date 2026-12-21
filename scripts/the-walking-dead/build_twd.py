@@ -12,6 +12,7 @@ ids = json.load(open(sys.argv[2]))
 ov = json.load(open(sys.argv[3]))
 OUT = sys.argv[4]
 COMM = json.load(open(sys.argv[5]))
+JOBS = json.load(open(__file__.rsplit('/', 1)[0] + '/roles_fr.json' if '/' in __file__ else 'roles_fr.json'))['jobs']
 
 SER = {
     'TV Series Episodes': ('TWD', 'The Walking Dead'),
@@ -94,6 +95,112 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
 
 
+COUNTRY = {
+    'American': 'États-Unis', 'French': 'France', 'Spanish': 'Espagne', 'Mexican': 'Mexique', 'English': 'Royaume-Uni',
+    'English/Japanese': 'Royaume-Uni', 'Croatian': 'Croatie', 'South African': 'Afrique du Sud',
+}
+ANIMALS = {'Belgian Malinois', 'Mustang', 'Bengal Tiger', 'Bloodhound', 'Tabby', 'Grizzly Bear'}
+
+
+def nationality(eth, cats):
+    """Pays d'après le champ « ethnicity » de l'infobox (ex. « African-French » → France)."""
+    eth = strip(eth).strip()
+    if eth in ANIMALS or 'Animals' in cats:
+        return 'Animal'
+    if eth in COUNTRY:
+        return COUNTRY[eth]
+    m = re.search(r'-([A-Za-z ]+)$', eth)
+    return COUNTRY.get(m.group(1).strip(), 'Inconnu') if m else 'Inconnu'
+
+
+AGE_ORDER = ['Enfant', 'Ado', '20 ans', '30 ans', '40 ans', '50 ans', '60 ans et +']
+AGE_STEP = {'Early': 2, 'Early to Mid': 3.5, 'Mid': 5, 'Mid to Late': 6.5, 'Late': 8}
+
+
+def age_bracket(raw):
+    """Âge à la 1re apparition : 1re valeur de l'infobox hors flashback (les suivantes sont après des ellipses)."""
+    entries = [e for e in re.split(r'<br\s*/?>|\n', raw) if strip(e).strip(' ;')]
+    kept = [e for e in entries if not re.search(r'flashback', e, re.I)] or entries
+    first = re.split(r';', strip(kept[0]).replace("40's", '40s'))[0].strip() if kept else ''
+    if not first or first == 'Unknown':
+        return 'Inconnu'
+    if re.search(r'month|Newborn|Pre-Teen', first, re.I):
+        return 'Enfant'
+    m = re.match(r'(\d+)', first)
+    if m:
+        age = int(m.group(1))
+    else:
+        parts = re.findall(r'(Early to Mid|Mid to Late|Early|Mid|Late)\s*(\d+0s|Teens)?', first)
+        vals, decade = [], None
+        for step, dec in reversed(parts):
+            decade = dec or decade
+            base = 13 if decade == 'Teens' else int(decade[:-1])
+            vals.append(base + (AGE_STEP[step] * 0.7 if decade == 'Teens' else AGE_STEP[step]))
+        if not vals:
+            return 'Inconnu'
+        age = sum(vals) / len(vals)
+    if age < 13:
+        return 'Enfant'
+    if age < 20:
+        return 'Ado'
+    if age >= 60:
+        return '60 ans et +'
+    return f'{int(age // 10) * 10} ans'
+
+
+ROLE_CATS = [
+    ('Personnage principal', lambda c: c.startswith('Main Characters') or c in ('Protagonist', 'Deuteragonist', 'Tritagonist')),
+    ('Leader', lambda c: c == 'Leaders'),
+    ('Antagoniste', lambda c: c.startswith('Antagonists') or c in ('Primary Antagonists', 'Secondary Antagonists', 'Tertiary Antagonists')),
+    ('Militaire', lambda c: c in ('Military', 'Civic Republic Military', 'Commonwealth Army')),
+    ('Médecin', lambda c: c == 'Medics'),
+    ('Politicien', lambda c: c == 'Politicians'),
+    ('Animal', lambda c: c == 'Animals'),
+]
+
+
+def roles(cats):
+    out = [r for r, test in ROLE_CATS if any(test(c) for c in cats)]
+    return out or ['Survivant']
+
+
+FEM = {'Écrivain': 'Écrivaine', 'Éducateur': 'Éducatrice', 'Vendeur': 'Vendeuse', 'Homme d\'affaires': 'Femme d\'affaires',
+       'Soigneur': 'Soigneuse', 'Assistant': 'Assistante', 'Conseiller': 'Conseillère', 'Fermier': 'Fermière', 'Adjoint du shérif': 'Adjointe du shérif',
+       'Étudiant': 'Étudiante', 'Lycéen': 'Lycéenne', 'Écolier': 'Écolière', 'Collégien': 'Collégienne', 'Infirmier': 'Infirmière',
+       'Policier': 'Policière', 'Serveur': 'Serveuse', 'Chanteur': 'Chanteuse', 'Coiffeur': 'Coiffeuse', 'Professeur': 'Professeure',
+       'Chercheur': 'Chercheuse', 'Avocat': 'Avocate', 'Retraité': 'Retraitée', 'Employé': 'Employée', 'Ouvrier': 'Ouvrière',
+       'Mécanicien': 'Mécanicienne', 'Pharmacien': 'Pharmacienne', 'Généticien': 'Généticienne', 'Musicien': 'Musicienne',
+       'Ingénieur': 'Ingénieure', 'Chirurgien': 'Chirurgienne', 'Vétérinaire': 'Vétérinaire', 'Élève policier': 'Élève policière',
+       'Barman': 'Barmaid', 'Comédien': 'Comédienne', 'Entraîneur': 'Entraîneuse', 'Psychiatre': 'Psychiatre', 'Soldat': 'Soldate',
+       'Homme politique': 'Femme politique', 'Routier': 'Routière', 'Interne': 'Interne', 'Livreur': 'Livreuse', 'Magicien': 'Magicienne',
+       'Gérant': 'Gérante', 'Directeur': 'Directrice', 'Documentariste': 'Documentariste', 'Critique': 'Critique', 'Marin': 'Marin'}
+
+
+def job(occ, cats, gender):
+    """Métier avant l'apocalypse (dernière entrée de la section Pre-Apocalypse de l'infobox, la plus récente)."""
+    o = re.sub(r'<ref[^>]*/>|<ref[\s\S]*?</ref>', '', occ)
+    for _ in range(3):
+        o = re.sub(r'\{\{[^{}]*\}\}', '', o)
+    o = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', o)
+    o = re.sub(r'<[^>]+>', '\n', o).replace("'''", '')
+    m = re.search(r'Pre-Apocalypse(.*?)(Post-Apocalypse|$)', o, re.S)
+    items = [i.strip(' *:;').replace("\'\'", '') for i in m.group(1).split('\n') if i.strip(' *:;&')] if m else []
+    items = [i for i in items if not i.startswith('Pre ')]
+    if not items:
+        return ('Née' if gender == 'Femme' else 'Né') + ' après l\'apocalypse' if 'Born Into the Apocalypse' in cats or 'Babies' in cats else 'Inconnu'
+    first = re.sub(r'^(Former|Assumed|Possible)\s+', '', items[-1])
+    fr = JOBS.get(first)
+    if fr is None:
+        print('job?', first)
+        return 'Inconnu'
+    if gender == 'Femme':
+        for m_, f_ in FEM.items():
+            if fr.startswith(m_):
+                fr = f_ + fr[len(m_):]
+                break
+    return fr
+
+
 def initials(name):
     return '. '.join(w[0].upper() for w in re.split(r'[\s-]+', name) if w and w[0].isalpha()) + '.'
 
@@ -134,6 +241,10 @@ for title, imgid in ids.items():
     ch['firstAppearance'] = o.get('first') or apps[0]
     ch['series'] = series_full
     ch['gender'] = {'Male': 'Homme', 'Female': 'Femme'}.get(f.get('gender', '').strip(), 'Inconnu')
+    cats = c['cats']
+    ch['nationality'] = o.get('nationality') or nationality(f.get('ethnicity', ''), cats)
+    ch['ageGroup'] = o.get('ageGroup') or age_bracket(f.get('age', ''))
+    ch['role'] = o.get('role') or roles(cats)
     tl = o.get('community') or COMM.get(title) or [{'value': 'Aucun'}]
     ch['community'] = tl[-1]['value']
     if len(tl) > 1:
@@ -151,7 +262,8 @@ for title, imgid in ids.items():
     ch['difficulty'] = o.get('difficulty') or diff
     actor = strip(f.get('actor', '')).split(';')[0].strip()
     ch['hint1'] = initials(name)
-    ch['hint2'] = actor or 'Inconnu'
+    ch['hint2'] = o.get('job') or job(f.get('occupation', ''), cats, ch['gender'])
+    ch['hint3'] = actor or 'Inconnu'
     ch['_n'] = n
     ch['_title'] = title
     chars.append(ch)
@@ -171,6 +283,12 @@ fm = {
     'series': {'header': 'Séries', 'fonction': 'Multivalue',
                'description': 'Séries de la franchise où le personnage apparaît à l\'écran (The Walking Dead, Fear the Walking Dead, World Beyond, Dead City, Daryl Dixon, The Ones Who Live, Tales of the Walking Dead). Orange si une série est commune.'},
     'gender': {'header': 'Genre', 'fonction': 'Classique', 'columnWidth': 'small', 'description': 'Homme ou Femme.'},
+    'nationality': {'header': 'Nationalité', 'fonction': 'Classique',
+                    'description': "Pays d'origine du personnage (États-Unis, France, Espagne, Mexique…), d'après le wiki. « Animal » pour les animaux."},
+    'ageGroup': {'header': "Tranche d'âge", 'fonction': 'Comparaison', 'columnWidth': 'small', 'order': AGE_ORDER,
+                 'description': "Âge du personnage à sa 1ʳᵉ apparition, d'après le wiki : Enfant (< 13 ans), Ado, 20 ans, 30 ans, 40 ans, 50 ans, 60 ans et +. ↑ = plus vieux ; ↓ = plus jeune."},
+    'role': {'header': 'Rôle', 'fonction': 'Multivalue',
+             'description': "Rôle du personnage dans les séries, d'après les catégories du wiki : Personnage principal, Leader, Antagoniste, Militaire, Médecin, Politicien, Animal ; « Survivant » sinon. Orange si au moins un rôle est commun."},
     'community': {'header': 'Communauté', 'fonction': 'Classique',
                   'description': "Communauté ou groupe dont le personnage fait partie (Alexandria, Hilltop, Sauveurs, Chuchoteurs, Commonwealth, République civique…), « Aucun » sinon. Sans spoiler : c'est sa communauté au dernier épisode que tu as coché, elle change s'il en rejoint une autre plus tard."},
     'status': {'header': 'Statut', 'fonction': 'Classique', 'columnWidth': 'small',
@@ -183,7 +301,9 @@ fm = {
     'aliases': {'header': 'Alias', 'fonction': 'Recherche', 'description': 'Noms complets, surnoms et titres, utilisés pour la recherche.'},
     'hint1': {'header': 'Indice 1', 'fonction': 'Indice', 'hint': {'prompt': 'Initiales', 'icon': 'FaFont'},
               'description': 'Initiales du nom du personnage.'},
-    'hint2': {'header': 'Indice 2', 'fonction': 'Indice', 'hint': {'prompt': 'Interprète', 'icon': 'FaTheaterMasks'},
+    'hint2': {'header': 'Indice 2', 'fonction': 'Indice', 'hint': {'prompt': "Métier avant l'apocalypse", 'icon': 'FaBriefcase'},
+              'description': "Métier ou activité du personnage avant l'apocalypse, d'après le wiki (« Né après l'apocalypse » ou « Inconnu » sinon)."},
+    'hint3': {'header': 'Indice 3', 'fonction': 'Indice', 'hint': {'prompt': 'Interprète', 'icon': 'FaTheaterMasks'},
               'description': "Acteur ou actrice qui joue le personnage."},
 }
 out_chars = []
