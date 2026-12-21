@@ -130,6 +130,8 @@ with open(os.path.join(ROOT, "data", "hades.json"), "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
     f.write("\n")
 print(f"{len(chars)} persos écrits dans data/hades.json")
+import subprocess
+subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "extra-fields", "apply.py"), "hades"], check=True)
 if removed:
     print("Retirés (pas d'image) :", ", ".join(removed))
 
