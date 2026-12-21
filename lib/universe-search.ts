@@ -28,6 +28,7 @@ const UNIVERSE_SEARCH_ALIASES: Record<string, string[]> = {
   "genshin-impact": ["genshin"],
   "elden-ring": ["fromsoft"],
   "from-software": ["fromsoft", "soulslike"],
+  "createurs-de-contenu": ["createur de contenu", "influenceurs", "youtubeurs", "streamers", "tiktokeurs"],
   "dark-souls": ["ds1"],
   "dark-souls-2": ["ds2"],
   "dark-souls-3": ["ds3"],
