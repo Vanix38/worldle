@@ -74,7 +74,10 @@ function compareNumeric(guessVal: unknown, targetVal: unknown): FeedbackStatus {
   if (isUnknownValue(guessVal) || isUnknownValue(targetVal)) return "none";
   const g = parseApproxNumber(guessVal);
   const t = parseApproxNumber(targetVal);
-  if (Number.isNaN(g) || Number.isNaN(t)) return "none";
+  if (Number.isNaN(g) || Number.isNaN(t)) {
+    // Valeur texte (ex. « Pas de TikTok ») : identique des deux côtés → vert, sans flèche sinon.
+    return String(guessVal ?? "").trim() === String(targetVal ?? "").trim() ? "exact" : "none";
+  }
   if (g === t) return "exact";
   return g < t ? "higher" : "lower";
 }

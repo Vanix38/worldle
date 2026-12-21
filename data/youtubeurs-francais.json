@@ -9,7 +9,10 @@
     "birthRegion",
     "birthYear",
     "debutYear",
-    "subscribers"
+    "subscribers",
+    "videos",
+    "views",
+    "twitch"
   ],
   "fieldMapping": {
     "gender": {
@@ -40,6 +43,24 @@
       "fonction": "ComparaisonChiffre",
       "columnWidth": "small",
       "description": "Abonnés de la chaîne principale, en millions (relevé de décembre 2026). Une chaîne commune (McFly et Carlito, Vilebrequin) compte pour les deux."
+    },
+    "videos": {
+      "header": "Vidéos",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre de vidéos publiées sur la chaîne principale (relevé YouTube du 21 décembre 2026). « ? » si la chaîne n'affiche plus de vidéos."
+    },
+    "views": {
+      "header": "Vues (Md)",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Vues totales de la chaîne principale, en milliards (relevé YouTube du 21 décembre 2026)."
+    },
+    "twitch": {
+      "header": "Twitch",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Oui s'il ou elle a une chaîne Twitch à son nom (plus de 10 000 followers)."
     },
     "birthRegion": {
       "header": "Région",
@@ -74,13 +95,23 @@
       },
       "description": "Ville de naissance (Wikidata)."
     },
-    "realName": {
+    "topVideo": {
       "header": "Indice 2",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Vidéo la plus vue",
+        "icon": "FaYoutube",
+        "order": 2
+      },
+      "description": "Titre de sa vidéo la plus vue (hors Shorts), son nom masqué par « … »."
+    },
+    "realName": {
+      "header": "Indice 3",
       "fonction": "Indice",
       "hint": {
         "prompt": "Vrai nom",
         "icon": "FaIdCard",
-        "order": 2
+        "order": 3
       },
       "description": "Vrai nom quand il est public."
     }
@@ -104,7 +135,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Très facile",
       "birthCity": "Vitry-sur-Seine",
-      "realName": "Lucas Hauchard"
+      "realName": "Lucas Hauchard",
+      "videos": 1907,
+      "views": 12.22,
+      "twitch": "Oui",
+      "topVideo": "OVERWATCH RAP BATTLE"
     },
     {
       "id": "cyprien",
@@ -123,7 +158,11 @@
       "birthRegion": "Provence-Alpes-Côte d'Azur",
       "difficulty": "Très facile",
       "birthCity": "Nice",
-      "realName": "Cyprien Iov"
+      "realName": "Cyprien Iov",
+      "videos": 300,
+      "views": 3.35,
+      "twitch": "Non",
+      "topVideo": "… - L'école"
     },
     {
       "id": "norman",
@@ -141,7 +180,11 @@
       "birthRegion": "Hauts-de-France",
       "difficulty": "Très facile",
       "birthCity": "Arras",
-      "realName": "Norman Thavaud"
+      "realName": "Norman Thavaud",
+      "videos": 267,
+      "views": 2.78,
+      "twitch": "Non",
+      "topVideo": "… - LUIGI CLASH MARIO"
     },
     {
       "id": "natoo",
@@ -159,7 +202,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Paris",
-      "realName": "Nathalie Odzierejko"
+      "realName": "Nathalie Odzierejko",
+      "videos": 284,
+      "views": 0.96,
+      "twitch": "Oui",
+      "topVideo": "JE SAIS PAS DANSER! - …"
     },
     {
       "id": "tibo-inshape",
@@ -179,7 +226,11 @@
       "birthRegion": "Occitanie",
       "difficulty": "Très facile",
       "birthCity": "Toulouse",
-      "realName": "Thibaud Delapart"
+      "realName": "Thibaud Delapart",
+      "videos": 7164,
+      "views": 21.91,
+      "twitch": "Non",
+      "topVideo": "JE GAGNE MA COMPÉTITION DE FITNESS !!"
     },
     {
       "id": "michou",
@@ -198,7 +249,11 @@
       "birthRegion": "Hauts-de-France",
       "difficulty": "Très facile",
       "birthCity": "Amiens",
-      "realName": "Miguel Mattioli"
+      "realName": "Miguel Mattioli",
+      "videos": 911,
+      "views": 3.37,
+      "twitch": "Oui",
+      "topVideo": "… - FIER (Clip Officiel)"
     },
     {
       "id": "inoxtag",
@@ -217,7 +272,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Très facile",
       "birthCity": "Levallois-Perret",
-      "realName": "Inès Benazzouz"
+      "realName": "Inès Benazzouz",
+      "videos": 459,
+      "views": 1.51,
+      "twitch": "Oui",
+      "topVideo": "… - MILI MILI (clip officiel)"
     },
     {
       "id": "amixem",
@@ -236,7 +295,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Très facile",
       "birthCity": "Lyon",
-      "realName": "Maxime Chabroud"
+      "realName": "Maxime Chabroud",
+      "videos": 1506,
+      "views": 4.87,
+      "twitch": "Oui",
+      "topVideo": "On a construit ce lego Disney sous alc*ol (24h sans dormir)(on a craqué)"
     },
     {
       "id": "seb-la-frite",
@@ -256,7 +319,11 @@
       "birthRegion": "Nouvelle-Aquitaine",
       "difficulty": "Facile",
       "birthCity": "Périgueux",
-      "realName": "Sébastien Frit"
+      "realName": "Sébastien Frit",
+      "videos": 214,
+      "views": 0.84,
+      "twitch": "Non",
+      "topVideo": "CE MEC... - Au supermarché"
     },
     {
       "id": "mister-v",
@@ -275,7 +342,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Facile",
       "birthCity": "Grenoble",
-      "realName": "Yvick Letexier"
+      "realName": "Yvick Letexier",
+      "videos": 51,
+      "views": 0.59,
+      "twitch": "Non",
+      "topVideo": "… - RAP VS RÉALITÉ"
     },
     {
       "id": "joyca",
@@ -294,7 +365,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Facile",
       "birthCity": "Grenoble",
-      "realName": "Jordan Rondelli"
+      "realName": "Jordan Rondelli",
+      "videos": 464,
+      "views": 2.05,
+      "twitch": "Oui",
+      "topVideo": "… - CONFINÉS"
     },
     {
       "id": "mastu",
@@ -310,7 +385,11 @@
       "birthRegion": "Grand Est",
       "difficulty": "Facile",
       "birthCity": "Reims",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 365,
+      "views": 1.39,
+      "twitch": "Oui",
+      "topVideo": "… - Déprime"
     },
     {
       "id": "lebouseuh",
@@ -326,7 +405,11 @@
       "birthRegion": "Bretagne",
       "difficulty": "Facile",
       "birthCity": "Rennes",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 1897,
+      "views": 1.4,
+      "twitch": "Oui",
+      "topVideo": "… - Les Boss (Clip Officiel) ft. Pidi"
     },
     {
       "id": "pierre-croce",
@@ -341,7 +424,11 @@
       "birthRegion": "Grand Est",
       "difficulty": "Moyen",
       "birthCity": "Villerupt",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 1058,
+      "views": 1.5,
+      "twitch": "Oui",
+      "topVideo": "Airbnb à 2000€ la nuit VS Airbnb à 30€ la nuit"
     },
     {
       "id": "hugodecrypte",
@@ -360,7 +447,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Versailles",
-      "realName": "Hugo Travers"
+      "realName": "Hugo Travers",
+      "videos": 6082,
+      "views": 1.82,
+      "twitch": "Oui",
+      "topVideo": "Les dessous de l'industrie du p*rno, Camaïeu ferme, 1 femme sur 3 ne veut pas d’enfant… Actus du jour"
     },
     {
       "id": "lena-situations",
@@ -380,7 +471,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Paris",
-      "realName": "Léna Mahfouf"
+      "realName": "Léna Mahfouf",
+      "videos": 539,
+      "views": 0.71,
+      "twitch": "Oui",
+      "topVideo": "24 HEURES MENOTTÉE À BILAL HASSANI ll …"
     },
     {
       "id": "enjoyphoenix",
@@ -399,7 +494,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Paris",
-      "realName": "Marie Lopez"
+      "realName": "Marie Lopez",
+      "videos": 1078,
+      "views": 0.67,
+      "twitch": "Oui",
+      "topVideo": "ROXANE ET LOUANE ME MAQUILLENT À L'AVEUGLE ET ÇA \"TOURNE MAL\" 😂 FT. L'ATELIER DE ROXANE"
     },
     {
       "id": "poisson-fecond",
@@ -415,7 +514,11 @@
       "birthRegion": "?",
       "difficulty": "Moyen",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 1080,
+      "views": 1.08,
+      "twitch": "Non",
+      "topVideo": "Et Si Hitler Avait Gagné la 2nd Guerre Mondiale ?! (en 360s)"
     },
     {
       "id": "mcfly",
@@ -435,7 +538,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Gennevilliers",
-      "realName": "David Coscas"
+      "realName": "David Coscas",
+      "videos": 1206,
+      "views": 3.39,
+      "twitch": "Oui",
+      "topVideo": "ON APPELLE DES GENS AU HASARD DANS NOS TÉLÉPHONES #4 feat. SQUEEZIE"
     },
     {
       "id": "carlito",
@@ -455,7 +562,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Bois-Colombes",
-      "realName": "Raphaël Carlier"
+      "realName": "Raphaël Carlier",
+      "videos": 1206,
+      "views": 3.39,
+      "twitch": "Oui",
+      "topVideo": "ON APPELLE DES GENS AU HASARD DANS NOS TÉLÉPHONES #4 feat. SQUEEZIE"
     },
     {
       "id": "remi-gaillard",
@@ -470,7 +581,11 @@
       "birthRegion": "Occitanie",
       "difficulty": "Facile",
       "birthCity": "Montpellier",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 185,
+      "views": 2.03,
+      "twitch": "Non",
+      "topVideo": "KANGOUROU (…)"
     },
     {
       "id": "furious-jumper",
@@ -485,7 +600,11 @@
       "birthRegion": "Hauts-de-France",
       "difficulty": "Très facile",
       "birthCity": "Compiègne",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 8036,
+      "views": 7.35,
+      "twitch": "Oui",
+      "topVideo": "Voitures vs Mosasaurus | Teardown"
     },
     {
       "id": "hugoposay",
@@ -504,7 +623,11 @@
       "birthRegion": "?",
       "difficulty": "Facile",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 477,
+      "views": 1.08,
+      "twitch": "Non",
+      "topVideo": "Le Siège d'Avion Qui Coûte 7 000€ (Business Class A380)"
     },
     {
       "id": "andy",
@@ -523,7 +646,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Moyen",
       "birthCity": "Brou-sur-Chantereine",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": "?",
+      "views": "?",
+      "twitch": "Non",
+      "topVideo": "Aucune vidéo publique sur sa chaîne"
     },
     {
       "id": "theodort",
@@ -539,7 +666,11 @@
       "birthRegion": "Hauts-de-France",
       "difficulty": "Moyen",
       "birthCity": "Lille",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 55,
+      "views": 0.16,
+      "twitch": "Oui",
+      "topVideo": "… - Wayeh"
     },
     {
       "id": "fuze-iii",
@@ -554,7 +685,11 @@
       "birthRegion": "?",
       "difficulty": "Moyen",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 3217,
+      "views": 1.88,
+      "twitch": "Oui",
+      "topVideo": "… - ON M'APPELLE … (Musique Complète)"
     },
     {
       "id": "antoine-daniel",
@@ -573,7 +708,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Moyen",
       "birthCity": "Enghien-les-Bains",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 77,
+      "views": 0.35,
+      "twitch": "Oui",
+      "topVideo": "… - SPÉCIAL VIDÉOS RUSSES"
     },
     {
       "id": "mathieu-sommet",
@@ -592,7 +731,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Difficile",
       "birthCity": "Saint-Étienne",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 161,
+      "views": 0.34,
+      "twitch": "Non",
+      "topVideo": "SOIS BELLE MAIS PAS TROP - … N°90 - …"
     },
     {
       "id": "doc-seven",
@@ -607,7 +750,11 @@
       "birthRegion": "Outre-mer",
       "difficulty": "Moyen",
       "birthCity": "Saint-Laurent-du-Maroni",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 750,
+      "views": 0.5,
+      "twitch": "Non",
+      "topVideo": "197 LIEUX LES PLUS FOUS ET INSOLITES DU MONDE"
     },
     {
       "id": "jamy",
@@ -626,7 +773,11 @@
       "birthRegion": "Pays de la Loire",
       "difficulty": "Facile",
       "birthCity": "Fontenay-le-Comte",
-      "realName": "Jamy Gourmaud"
+      "realName": "Jamy Gourmaud",
+      "videos": 533,
+      "views": 0.3,
+      "twitch": "Non",
+      "topVideo": "On a volé le cerveau d’Einstein !"
     },
     {
       "id": "frigiel",
@@ -641,7 +792,11 @@
       "birthRegion": "Occitanie",
       "difficulty": "Moyen",
       "birthCity": "Montpellier",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 4112,
+      "views": 0.74,
+      "twitch": "Oui",
+      "topVideo": "BATAILLE GOURMANDE : Burger VS Pizza sur Fortnite !"
     },
     {
       "id": "locklear",
@@ -656,7 +811,11 @@
       "birthRegion": "?",
       "difficulty": "Difficile",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 2075,
+      "views": 0.66,
+      "twitch": "Oui",
+      "topVideo": "ESSAYEZ DE NE PAS RIRE, SI JE NE RIGOLE PAS JE BAN !! 😂🤣 (vous allez rire!) #1"
     },
     {
       "id": "micode",
@@ -672,7 +831,11 @@
       "birthRegion": "Nouvelle-Aquitaine",
       "difficulty": "Moyen",
       "birthCity": "Pau",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 90,
+      "views": 0.15,
+      "twitch": "Oui",
+      "topVideo": "Faux SMS de colis : qui sont les arnaqueurs ? Je les ai infiltrés"
     },
     {
       "id": "linksthesun",
@@ -692,7 +855,11 @@
       "birthRegion": "Normandie",
       "difficulty": "Difficile",
       "birthCity": "Caen",
-      "realName": "Alexis Breut"
+      "realName": "Alexis Breut",
+      "videos": 416,
+      "views": 0.37,
+      "twitch": "Non",
+      "topVideo": "Les chansons Disney (critique)"
     },
     {
       "id": "vinsky",
@@ -708,7 +875,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Difficile",
       "birthCity": "Mantes-la-Jolie",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 774,
+      "views": 0.38,
+      "twitch": "Oui",
+      "topVideo": "J'AI JOUÉ AVEC CRISTIANO RONALDO CHEZ LUI ! (vs CR7)"
     },
     {
       "id": "dr-nozman",
@@ -727,7 +898,11 @@
       "birthRegion": "Bretagne",
       "difficulty": "Facile",
       "birthCity": "Plouha",
-      "realName": "Germain O'Livry"
+      "realName": "Germain O'Livry",
+      "videos": 968,
+      "views": 1.24,
+      "twitch": "Non",
+      "topVideo": "OUVRIR DES GÉODES AVEC SQUEEZIE !"
     },
     {
       "id": "e-penser",
@@ -746,7 +921,11 @@
       "birthRegion": "Grand Est",
       "difficulty": "Difficile",
       "birthCity": "Strasbourg",
-      "realName": "Bruce Benamran"
+      "realName": "Bruce Benamran",
+      "videos": 237,
+      "views": 0.15,
+      "twitch": "Oui",
+      "topVideo": "7 histoires incroyables mais vraies - 28 - …"
     },
     {
       "id": "science-etonnante",
@@ -765,7 +944,11 @@
       "birthRegion": "Grand Est",
       "difficulty": "Difficile",
       "birthCity": "Reims",
-      "realName": "David Louapre"
+      "realName": "David Louapre",
+      "videos": 160,
+      "views": 0.14,
+      "twitch": "Non",
+      "topVideo": "La Théorie de Relativité Restreinte d'Einstein"
     },
     {
       "id": "experimentboy",
@@ -784,7 +967,11 @@
       "birthRegion": "Provence-Alpes-Côte d'Azur",
       "difficulty": "Difficile",
       "birthCity": "Ollioules",
-      "realName": "Baptiste Mortier-Dumont"
+      "realName": "Baptiste Mortier-Dumont",
+      "videos": 137,
+      "views": 0.12,
+      "twitch": "Non",
+      "topVideo": "MON ÉNORME FEU D'ARTIFICE À L'HORIZONTALE ! (2018)"
     },
     {
       "id": "charlie-danger",
@@ -802,7 +989,11 @@
       "birthRegion": "Pays de la Loire",
       "difficulty": "Difficile",
       "birthCity": "Saint-Nazaire",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 106,
+      "views": 0.07,
+      "twitch": "Oui",
+      "topVideo": "Réponse à Squeezie - À propos des pyramides..."
     },
     {
       "id": "missjirachi",
@@ -820,7 +1011,11 @@
       "birthRegion": "?",
       "difficulty": "Impossible",
       "birthCity": "Inconnue",
-      "realName": "Élodie Nassar"
+      "realName": "Élodie Nassar",
+      "videos": 2132,
+      "views": 0.16,
+      "twitch": "Non",
+      "topVideo": "Dégustation My American Market en Couple ! ON MANGE DES PRODUITS AMÉRICAINS !"
     },
     {
       "id": "max-bird",
@@ -839,7 +1034,11 @@
       "birthRegion": "Centre-Val de Loire",
       "difficulty": "Impossible",
       "birthCity": "Tours",
-      "realName": "Maxime Déchelle"
+      "realName": "Maxime Déchelle",
+      "videos": 148,
+      "views": 0.08,
+      "twitch": "Non",
+      "topVideo": "IDÉE REÇUE #24 : L'homosexualité est contre-nature ?"
     },
     {
       "id": "benzaie",
@@ -858,7 +1057,11 @@
       "birthRegion": "Nouvelle-Aquitaine",
       "difficulty": "Impossible",
       "birthCity": "Niort",
-      "realName": "Benjamin Daniel"
+      "realName": "Benjamin Daniel",
+      "videos": 838,
+      "views": 0.29,
+      "twitch": "Oui",
+      "topVideo": "Le Meilleur Jeu Harry Potter ? ft. LinksTheSun & Bob Lennon - Hard Corner par … TV"
     },
     {
       "id": "le-raptor",
@@ -876,7 +1079,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Impossible",
       "birthCity": "Orsay",
-      "realName": "Ismaïl Ouslimani"
+      "realName": "Ismaïl Ouslimani",
+      "videos": 82,
+      "views": 0.05,
+      "twitch": "Non",
+      "topVideo": "Je BALAYE les Bobo ANTI-TRUMP - Expliquez Moi Cette Merde #9"
     },
     {
       "id": "swann-perisse",
@@ -891,7 +1098,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Impossible",
       "birthCity": "Pontoise",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 402,
+      "views": 0.12,
+      "twitch": "Non",
+      "topVideo": "COMMENT LES ETRANGERS VOIENT LE FRANÇAIS - Mat&…"
     },
     {
       "id": "micmaths",
@@ -909,7 +1120,11 @@
       "birthRegion": "Nouvelle-Aquitaine",
       "difficulty": "Impossible",
       "birthCity": "La Rochelle",
-      "realName": "Mickaël Launay"
+      "realName": "Mickaël Launay",
+      "videos": 220,
+      "views": 0.06,
+      "twitch": "Non",
+      "topVideo": "La face cachée des tables de multiplication - …"
     },
     {
       "id": "lola-dubini",
@@ -925,7 +1140,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Impossible",
       "birthCity": "Lyon",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 131,
+      "views": 0.03,
+      "twitch": "Non",
+      "topVideo": "Matt Simons ft. … – Open Up (Dis-Le Moi) - Clip Officiel"
     },
     {
       "id": "maxime-biaggi",
@@ -941,7 +1160,11 @@
       "birthRegion": "Corse",
       "difficulty": "Difficile",
       "birthCity": "Bastia",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 196,
+      "views": 0.16,
+      "twitch": "Oui",
+      "topVideo": "J'ouvre un restaurant et c'est un DÉSASTRE (ft Squeezie Djilsi Tatiana Leila Nico Gotaga Theo Elian)"
     },
     {
       "id": "nota-bene",
@@ -959,7 +1182,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Moyen",
       "birthCity": "Athis-Mons",
-      "realName": "Benjamin Brillaud"
+      "realName": "Benjamin Brillaud",
+      "videos": 1167,
+      "views": 0.55,
+      "twitch": "Non",
+      "topVideo": "Le sexe au Moyen Âge - … #29"
     },
     {
       "id": "joueur-du-grenier",
@@ -979,7 +1206,11 @@
       "birthRegion": "Occitanie",
       "difficulty": "Facile",
       "birthCity": "Perpignan",
-      "realName": "Frédéric Molas"
+      "realName": "Frédéric Molas",
+      "videos": 173,
+      "views": 1.24,
+      "twitch": "Oui",
+      "topVideo": "… - HARRY POTTER"
     },
     {
       "id": "seb-du-grenier",
@@ -998,7 +1229,11 @@
       "birthRegion": "?",
       "difficulty": "Moyen",
       "birthCity": "Inconnue",
-      "realName": "Sébastien Rassiat"
+      "realName": "Sébastien Rassiat",
+      "videos": 1698,
+      "views": 1.19,
+      "twitch": "Oui",
+      "topVideo": "JEUX EN VRAC - SPORE"
     },
     {
       "id": "bob-lennon",
@@ -1013,7 +1248,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Moyen",
       "birthCity": "Romans-sur-Isère",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 5458,
+      "views": 1.14,
+      "twitch": "Oui",
+      "topVideo": "La chanson du Pyro-Barbare ! par … [FantaBobGames]"
     },
     {
       "id": "aypierre",
@@ -1028,7 +1267,11 @@
       "birthRegion": "?",
       "difficulty": "Difficile",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 5265,
+      "views": 0.72,
+      "twitch": "Oui",
+      "topVideo": "Bienvenue chez … !"
     },
     {
       "id": "doigby",
@@ -1043,7 +1286,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Difficile",
       "birthCity": "Paris",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 2470,
+      "views": 0.27,
+      "twitch": "Oui",
+      "topVideo": "… - Battle Royale (clip officiel)"
     },
     {
       "id": "le-fossoyeur-de-films",
@@ -1062,7 +1309,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Impossible",
       "birthCity": "Lyon",
-      "realName": "François Theurel"
+      "realName": "François Theurel",
+      "videos": 329,
+      "views": 0.13,
+      "twitch": "Non",
+      "topVideo": "… #16 - Top 10 des légendes urbaines du cinéma (feat. Axolot)"
     },
     {
       "id": "fastgoodcuisine",
@@ -1080,7 +1331,11 @@
       "birthRegion": "?",
       "difficulty": "Très facile",
       "birthCity": "Inconnue",
-      "realName": "Charles Gilles-Compagnon"
+      "realName": "Charles Gilles-Compagnon",
+      "videos": 1136,
+      "views": 3.33,
+      "twitch": "Non",
+      "topVideo": "Le Dernier qui Mange le Piment Gagne 10.000€ !"
     },
     {
       "id": "herve-cuisine",
@@ -1098,7 +1353,11 @@
       "birthRegion": "Provence-Alpes-Côte d'Azur",
       "difficulty": "Difficile",
       "birthCity": "Martigues",
-      "realName": "Hervé Palmieri"
+      "realName": "Hervé Palmieri",
+      "videos": 1204,
+      "views": 0.25,
+      "twitch": "Non",
+      "topVideo": "Astuce cuisine : comment réussir sa pâte à tarte brisée maison en 5 minutes"
     },
     {
       "id": "chef-michel-dumas",
@@ -1116,7 +1375,11 @@
       "birthRegion": "Nouvelle-Aquitaine",
       "difficulty": "Difficile",
       "birthCity": "Poitiers",
-      "realName": "Michel Dumas"
+      "realName": "Michel Dumas",
+      "videos": 1026,
+      "views": 0.24,
+      "twitch": "Non",
+      "topVideo": "Boeuf Bourguignon"
     },
     {
       "id": "feldup",
@@ -1131,7 +1394,11 @@
       "birthRegion": "Bourgogne-Franche-Comté",
       "difficulty": "Moyen",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 363,
+      "views": 0.26,
+      "twitch": "Oui",
+      "topVideo": "Les HORREURS CACHÉES les plus SOMBRES de YOUTUBE - Partie 3/3 - Findings N°92"
     },
     {
       "id": "gotaga",
@@ -1149,7 +1416,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Mantes-la-Jolie",
-      "realName": "Corentin Houssein"
+      "realName": "Corentin Houssein",
+      "videos": 2614,
+      "views": 1.53,
+      "twitch": "Oui",
+      "topVideo": "ON AFFRONTE LES JOUEURS DU PSG SUR FIFA !!! (Mbappé, Hakimi, Marquinhos..)"
     },
     {
       "id": "thekairi78",
@@ -1168,7 +1439,11 @@
       "birthRegion": "Étranger",
       "difficulty": "Facile",
       "birthCity": "Sidi Smaïl (Maroc)",
-      "realName": "Jaouad Daouki"
+      "realName": "Jaouad Daouki",
+      "videos": 3724,
+      "views": 1.29,
+      "twitch": "Non",
+      "topVideo": "JE VOUS PRESENTE LE PETIT FRERE A LEBOUSEUH"
     },
     {
       "id": "gaspard-g",
@@ -1186,7 +1461,11 @@
       "birthRegion": "Hauts-de-France",
       "difficulty": "Difficile",
       "birthCity": "Lille",
-      "realName": "Gaspard Guermonprez"
+      "realName": "Gaspard Guermonprez",
+      "videos": 374,
+      "views": 0.16,
+      "twitch": "Non",
+      "topVideo": "La véritable histoire de Ben Laden"
     },
     {
       "id": "valouzz",
@@ -1205,7 +1484,11 @@
       "birthRegion": "Hauts-de-France",
       "difficulty": "Moyen",
       "birthCity": "Croix",
-      "realName": "Valentin Roellinger"
+      "realName": "Valentin Roellinger",
+      "videos": 1440,
+      "views": 1.2,
+      "twitch": "Oui",
+      "topVideo": "Inoxtag mange en tête à tête avec la sirène (il obtient un bisou) #7"
     },
     {
       "id": "juju-fitcats",
@@ -1224,7 +1507,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Moyen",
       "birthCity": "Paris",
-      "realName": "Justine Becattini"
+      "realName": "Justine Becattini",
+      "videos": 403,
+      "views": 0.72,
+      "twitch": "Non",
+      "topVideo": "… - Clash Tibo Inshape (Clip Officiel)"
     },
     {
       "id": "sananas",
@@ -1243,7 +1530,11 @@
       "birthRegion": "Normandie",
       "difficulty": "Moyen",
       "birthCity": "Inconnue",
-      "realName": "Sanaa El Mahalli"
+      "realName": "Sanaa El Mahalli",
+      "videos": 1598,
+      "views": 0.62,
+      "twitch": "Non",
+      "topVideo": "La vraie pote VS La fausse pote ⎮… ft Shera !"
     },
     {
       "id": "emma-cakecup",
@@ -1263,7 +1554,11 @@
       "birthRegion": "?",
       "difficulty": "Difficile",
       "birthCity": "Inconnue",
-      "realName": "Emma Charatz"
+      "realName": "Emma Charatz",
+      "videos": 174,
+      "views": 0.13,
+      "twitch": "Non",
+      "topVideo": "10 conseils pour avoir des cheveux longs"
     },
     {
       "id": "greg-guillotin",
@@ -1278,7 +1573,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Facile",
       "birthCity": "Rueil-Malmaison",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 150,
+      "views": 0.75,
+      "twitch": "Non",
+      "topVideo": "Le Pire Stagiaire : Le rappeur"
     },
     {
       "id": "kemar",
@@ -1296,7 +1595,11 @@
       "birthRegion": "?",
       "difficulty": "Difficile",
       "birthCity": "Inconnue",
-      "realName": "Marc Jarousseau"
+      "realName": "Marc Jarousseau",
+      "videos": 429,
+      "views": 0.16,
+      "twitch": "Non",
+      "topVideo": "… - DRAW MY LIFE"
     },
     {
       "id": "cyrus-north",
@@ -1311,7 +1614,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Impossible",
       "birthCity": "Clamart",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 299,
+      "views": 0.09,
+      "twitch": "Oui",
+      "topVideo": "L'homme qui a défié l'absurde : Albert Camus"
     },
     {
       "id": "linguisticae",
@@ -1329,7 +1636,11 @@
       "birthRegion": "Grand Est",
       "difficulty": "Impossible",
       "birthCity": "Chaumont",
-      "realName": "Romain Filstroff"
+      "realName": "Romain Filstroff",
+      "videos": 390,
+      "views": 0.05,
+      "twitch": "Oui",
+      "topVideo": "La VÉRITÉ sur l'Académie française"
     },
     {
       "id": "hugo-tout-seul",
@@ -1347,7 +1658,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Moyen",
       "birthCity": "Paris",
-      "realName": "Hugo Dessioux"
+      "realName": "Hugo Dessioux",
+      "videos": 45,
+      "views": 0.1,
+      "twitch": "Non",
+      "topVideo": "LA RENTRÉE"
     },
     {
       "id": "zack-nani",
@@ -1362,7 +1677,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Difficile",
       "birthCity": "Lyon",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 2285,
+      "views": 0.25,
+      "twitch": "Oui",
+      "topVideo": "Le Parcours du Petit Prince de Marseille I Samir Nasri"
     },
     {
       "id": "pierre-chabrier",
@@ -1380,7 +1699,11 @@
       "birthRegion": "Centre-Val de Loire",
       "difficulty": "Moyen",
       "birthCity": "Tours",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 281,
+      "views": 0.65,
+      "twitch": "Oui",
+      "topVideo": "ON PREND UN DOS D’ÂNE À 170km/h."
     },
     {
       "id": "sylvain-levy",
@@ -1398,7 +1721,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Moyen",
       "birthCity": "Saint-Priest-en-Jarez",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 281,
+      "views": 0.65,
+      "twitch": "Oui",
+      "topVideo": "ON PREND UN DOS D’ÂNE À 170km/h."
     },
     {
       "id": "akim-omiri",
@@ -1413,7 +1740,11 @@
       "birthRegion": "Normandie",
       "difficulty": "Impossible",
       "birthCity": "Le Havre",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 505,
+      "views": 0.24,
+      "twitch": "Non",
+      "topVideo": "LE CLOWN D'HÔPITAL (… ft Emy Ltr)"
     },
     {
       "id": "fabien-olicard",
@@ -1428,7 +1759,11 @@
       "birthRegion": "Nouvelle-Aquitaine",
       "difficulty": "Moyen",
       "birthCity": "La Rochelle",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 490,
+      "views": 0.27,
+      "twitch": "Oui",
+      "topVideo": "La Signification des Logos de 10 Marques (…)"
     },
     {
       "id": "julien-chieze",
@@ -1443,7 +1778,11 @@
       "birthRegion": "?",
       "difficulty": "Difficile",
       "birthCity": "Inconnue",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 7810,
+      "views": 0.57,
+      "twitch": "Oui",
+      "topVideo": "GTA 6 TEST ⭐ J’AI FINI le JEU de ROCKSTAR GAMES c’est MONUMENTAL : REVIEW + GAMEPLAY (SANS SPOILER)"
     },
     {
       "id": "denyzee",
@@ -1462,7 +1801,11 @@
       "birthRegion": "Provence-Alpes-Côte d'Azur",
       "difficulty": "Moyen",
       "birthCity": "Nice",
-      "realName": "Delphine Giuliano"
+      "realName": "Delphine Giuliano",
+      "videos": 266,
+      "views": 0.69,
+      "twitch": "Non",
+      "topVideo": "… - Diva (Clip Officiel) ft. Kingdom Street"
     },
     {
       "id": "djilsi",
@@ -1478,7 +1821,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Moyen",
       "birthCity": "Paris",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 258,
+      "views": 0.43,
+      "twitch": "Oui",
+      "topVideo": "ROI DU SILENCE 2 (ft Squeezie, Gotaga et Billy)"
     },
     {
       "id": "loris-giuliano",
@@ -1493,7 +1840,11 @@
       "birthRegion": "Occitanie",
       "difficulty": "Difficile",
       "birthCity": "Montpellier",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 64,
+      "views": 0.22,
+      "twitch": "Non",
+      "topVideo": "… - LA SAPOLOGIE"
     },
     {
       "id": "davidlafargepokemon",
@@ -1511,7 +1862,11 @@
       "birthRegion": "Centre-Val de Loire",
       "difficulty": "Moyen",
       "birthCity": "Blois",
-      "realName": "David Lafarge"
+      "realName": "David Lafarge",
+      "videos": 2631,
+      "views": 0.72,
+      "twitch": "Oui",
+      "topVideo": "PIE FACE CHALLENGE PRANK ! Mousse à raser, Nutella, Ketchup, Moutarde !"
     },
     {
       "id": "emy-ltr",
@@ -1530,7 +1885,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Difficile",
       "birthCity": "Issy-les-Moulineaux",
-      "realName": "Emy Letertre"
+      "realName": "Emy Letertre",
+      "videos": 319,
+      "views": 0.11,
+      "twitch": "Non",
+      "topVideo": "Les Couples Parfaits ft. Benjamin SAMAT"
     },
     {
       "id": "le-roi-des-rats",
@@ -1545,7 +1904,11 @@
       "birthRegion": "?",
       "difficulty": "Difficile",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 81,
+      "views": 0.12,
+      "twitch": "Oui",
+      "topVideo": "REPORTAGE : Je me suis infiltré en Corée du Nord"
     },
     {
       "id": "scoot2street",
@@ -1560,7 +1923,11 @@
       "birthRegion": "?",
       "difficulty": "Moyen",
       "birthCity": "Inconnue",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 613,
+      "views": 0.56,
+      "twitch": "Non",
+      "topVideo": "ON ÉCHANGE NOS SPORTS ! #3 (TROTTINETTE VS BMX) Ft @philippecantenot"
     },
     {
       "id": "romy",
@@ -1579,7 +1946,11 @@
       "birthRegion": "Normandie",
       "difficulty": "Difficile",
       "birthCity": "Rouen",
-      "realName": "Romane Jimonet"
+      "realName": "Romane Jimonet",
+      "videos": 936,
+      "views": 0.18,
+      "twitch": "Non",
+      "topVideo": "ON A ÉCHANGÉ NOS MORNING ROUTINES !"
     },
     {
       "id": "raska",
@@ -1594,7 +1965,11 @@
       "birthRegion": "Pays de la Loire",
       "difficulty": "Impossible",
       "birthCity": "Angers",
-      "realName": "Non communiqué"
+      "realName": "Non communiqué",
+      "videos": 167,
+      "views": 0.08,
+      "twitch": "Oui",
+      "topVideo": "LE PIRE ENTRETIEN (avec Mastu, Michou & Théodort)"
     },
     {
       "id": "prime",
@@ -1613,7 +1988,11 @@
       "birthRegion": "Île-de-France",
       "difficulty": "Difficile",
       "birthCity": "Aubervilliers",
-      "realName": "Amine Mekri"
+      "realName": "Amine Mekri",
+      "videos": 474,
+      "views": 0.07,
+      "twitch": "Oui",
+      "topVideo": "MELROSE.MP3"
     },
     {
       "id": "steven",
@@ -1631,7 +2010,11 @@
       "birthRegion": "Auvergne-Rhône-Alpes",
       "difficulty": "Difficile",
       "birthCity": "Chambéry",
-      "realName": "Steven Lathoud"
+      "realName": "Steven Lathoud",
+      "videos": 1533,
+      "views": 0.21,
+      "twitch": "Non",
+      "topVideo": "iPhone vs FAKE - Reconnaitre un faux iPhone"
     },
     {
       "id": "kyan-khojandi",
@@ -1646,7 +2029,11 @@
       "birthRegion": "Grand Est",
       "difficulty": "Moyen",
       "birthCity": "Reims",
-      "realName": "C'est son vrai nom"
+      "realName": "C'est son vrai nom",
+      "videos": 522,
+      "views": 0.15,
+      "twitch": "Non",
+      "topVideo": "… - PULSIONS [SUBS : ENG, SPA, ITA, PORT & FR]"
     }
   ],
   "fieldPrevalence": {
@@ -1655,10 +2042,14 @@
     "birthYear": 1.0,
     "debutYear": 1.0,
     "subscribers": 1.0,
+    "videos": 1.0,
+    "views": 1.0,
+    "twitch": 1.0,
     "birthRegion": 1.0,
     "difficulty": 1.0,
     "aliases": 0.64,
     "birthCity": 1.0,
+    "topVideo": 1.0,
     "realName": 1.0
   }
 }

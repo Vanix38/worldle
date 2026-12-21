@@ -9,6 +9,7 @@ instagram.json : abonnés Instagram tels qu'affichés par Instagram (arrondis : 
 Naissance et vrai nom : Wikidata quand l'élément existe.
 """
 import json, re, unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -58,6 +59,9 @@ for line in (HERE / "roster.tsv").read_text(encoding="utf-8").splitlines():
     ttf = tiktok[tt]["f"] / 1e6 if tt else 0.0
     igf = ig_count(instagram.get(ig)) if ig else 0.0
     platform = "TikTok" if ttf >= igf else "Instagram"
+    other = igf if platform == "TikTok" else ttf
+    other = max(round(other, 2), 0.01) if other > 0 else 0
+    tt_year = datetime.fromtimestamp(tiktok[tt]["ct"], timezone.utc).year if tt else "Pas de TikTok"
     subs = round(max(ttf, igf), 1)
     al = [a for a in aliases.split(",") if a and a != name]
     if real not in ("=", "?") and real not in al:
@@ -70,6 +74,8 @@ for line in (HERE / "roster.tsv").read_text(encoding="utf-8").splitlines():
         "content": content.split(","),
         "platform": platform,
         "followers": subs,
+        "otherFollowers": other,
+        "tiktokSince": tt_year,
         "realityTv": tv,
         "birthYear": int(birth) if birth != "?" else "?",
         "difficulty": difficulty(cid, subs),
@@ -85,7 +91,7 @@ data = {
     "name": "Influenceurs français",
     "category": "personnalites",
     "hintInterval": 4,
-    "gridFields": ["gender", "content", "platform", "followers", "realityTv", "birthYear"],
+    "gridFields": ["gender", "content", "platform", "followers", "otherFollowers", "tiktokSince", "realityTv", "birthYear"],
     "fieldMapping": {
         "gender": {"header": "Genre", "fonction": "Classique", "columnWidth": "small",
                    "description": "Homme ou Femme."},
@@ -95,6 +101,10 @@ data = {
                      "description": "Réseau où il ou elle a le plus d'abonnés : TikTok ou Instagram."},
         "followers": {"header": "Abonnés (M)", "fonction": "ComparaisonChiffre", "columnWidth": "small",
                       "description": "Abonnés sur son réseau phare, en millions (relevé du 20 décembre 2026 ; Instagram arrondit au million au-delà d'un million)."},
+        "otherFollowers": {"header": "Autre réseau (M)", "fonction": "ComparaisonChiffre", "columnWidth": "small",
+                           "description": "Abonnés sur l'autre réseau (Instagram si son réseau phare est TikTok, et inversement), en millions. 0 s'il n'y a pas de compte."},
+        "tiktokSince": {"header": "Sur TikTok depuis", "fonction": "ComparaisonChiffre", "columnWidth": "small",
+                        "description": "Année de création du compte TikTok. « Pas de TikTok » s'il n'en a pas. ↑ = compte créé plus tard ; ↓ = plus tôt."},
         "realityTv": {"header": "Téléréalité", "fonction": "Classique", "columnWidth": "small",
                       "description": "Oui si la personne a été révélée ou est passée par la téléréalité (Les Marseillais, Les Anges, Secret Story…)."},
         "birthYear": {"header": "Naissance", "fonction": "ComparaisonChiffre", "columnWidth": "small",

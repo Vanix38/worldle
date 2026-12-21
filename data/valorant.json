@@ -8,7 +8,10 @@
     "origin",
     "continent",
     "nature",
-    "releaseYear"
+    "releaseYear",
+    "mainType",
+    "element",
+    "ultPoints"
   ],
   "fieldMapping": {
     "gender": {
@@ -49,24 +52,50 @@
         "allSelectedSummary": "Toutes les années"
       }
     },
+    "mainType": {
+      "header": "Type de sort",
+      "fonction": "Classique",
+      "description": "Type de sort principal de l'agent : Fumée, Soin, Dégâts, Mobilité, Pièges, Repérage, Aveuglement, Étourdissement, Neutralisation (coupe les capacités adverses) ou Protection."
+    },
+    "element": {
+      "header": "Élément",
+      "fonction": "Multivalue",
+      "description": "Élément ou thème de ses pouvoirs (Feu, Ombres, Eau, Son, Technologie…). Orange si au moins un élément est commun."
+    },
+    "ultPoints": {
+      "header": "Coût ultime",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Points d'ultime nécessaires (patch actuel, d'après le wiki Valorant). La flèche indique si l'ultime coûte plus ou moins."
+    },
+    "basic": {
+      "header": "Capacité C",
+      "fonction": "Indice",
+      "description": "Indice 1 : nom français de la capacité de la touche C.",
+      "hint": {
+        "prompt": "Capacité C",
+        "icon": "FaCube",
+        "order": 1
+      }
+    },
     "signature": {
       "header": "Signature",
       "fonction": "Indice",
-      "description": "Indice 1 : nom français de la capacité signature (touche E).",
+      "description": "Indice 2 : nom français de la capacité signature (touche E).",
       "hint": {
         "prompt": "Capacité signature",
         "icon": "FaCrosshairs",
-        "order": 1
+        "order": 2
       }
     },
     "ultimate": {
       "header": "Ultime",
       "fonction": "Indice",
-      "description": "Indice 2 : nom français de l'ultime (Viper : son passif, l'ultime contient son nom).",
+      "description": "Indice 3 : nom français de l'ultime (Viper : son passif, l'ultime contient son nom).",
       "hint": {
         "prompt": "Ultime",
         "icon": "FaBolt",
-        "order": 2
+        "order": 3
       }
     },
     "aliases": {
@@ -82,6 +111,10 @@
     "continent": 1,
     "nature": 1,
     "releaseYear": 1,
+    "mainType": 1,
+    "element": 1,
+    "ultPoints": 1,
+    "basic": 1,
     "signature": 1,
     "ultimate": 1,
     "aliases": 0.8
@@ -99,6 +132,12 @@
       "continent": "Afrique",
       "nature": "Radiant",
       "releaseYear": 2021,
+      "mainType": "Fumée",
+      "element": [
+        "Gravité"
+      ],
+      "ultPoints": 7,
+      "basic": "Puits de gravité",
       "signature": "Nébuleuse",
       "ultimate": "Division cosmique"
     },
@@ -114,6 +153,13 @@
       "continent": "Europe",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Étourdissement",
+      "element": [
+        "Séisme",
+        "Technologie"
+      ],
+      "ultPoints": 8,
+      "basic": "Réplique",
       "signature": "Ligne de fracture",
       "ultimate": "Onde sismique"
     },
@@ -129,6 +175,13 @@
       "continent": "Amérique du Nord",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Fumée",
+      "element": [
+        "Technologie",
+        "Feu"
+      ],
+      "ultPoints": 8,
+      "basic": "Balise stimulante",
       "signature": "Frappe fumigène",
       "ultimate": "Rayon orbital"
     },
@@ -144,6 +197,12 @@
       "continent": "Europe",
       "nature": "Non-Radiant",
       "releaseYear": 2021,
+      "mainType": "Dégâts",
+      "element": [
+        "Technologie"
+      ],
+      "ultPoints": 8,
+      "basic": "Guet-apens",
       "signature": "Rendez-vous",
       "ultimate": "Tour de force"
     },
@@ -159,6 +218,12 @@
       "continent": "Europe",
       "nature": "Radiant",
       "releaseYear": 2024,
+      "mainType": "Fumée",
+      "element": [
+        "Âmes"
+      ],
+      "ultPoints": 8,
+      "basic": "Coup de boost",
       "signature": "Ruse",
       "ultimate": "Toujours debout"
     },
@@ -174,6 +239,12 @@
       "continent": "Afrique",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Pièges",
+      "element": [
+        "Technologie"
+      ],
+      "ultPoints": 7,
+      "basic": "Fil de détente",
       "signature": "Caméra espionne",
       "ultimate": "Vol neural"
     },
@@ -189,6 +260,13 @@
       "continent": "Europe",
       "nature": "Non-Radiant",
       "releaseYear": 2023,
+      "mainType": "Pièges",
+      "element": [
+        "Technologie",
+        "Son"
+      ],
+      "ultPoints": 7,
+      "basic": "Disque barrière",
       "signature": "GravNet",
       "ultimate": "Annihilation"
     },
@@ -204,6 +282,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2022,
+      "mainType": "Repérage",
+      "element": [
+        "Ombres"
+      ],
+      "ultPoints": 8,
+      "basic": "Rôdeur",
       "signature": "Hanteur",
       "ultimate": "Nuit tombante"
     },
@@ -219,6 +303,12 @@
       "continent": "Amérique du Nord",
       "nature": "Non-Radiant",
       "releaseYear": 2023,
+      "mainType": "Aveuglement",
+      "element": [
+        "Créatures"
+      ],
+      "ultPoints": 8,
+      "basic": "Pogo",
       "signature": "Verti",
       "ultimate": "Mordicus"
     },
@@ -234,6 +324,12 @@
       "continent": "Asie",
       "nature": "Non-Radiant",
       "releaseYear": 2022,
+      "mainType": "Fumée",
+      "element": [
+        "Eau"
+      ],
+      "ultPoints": 7,
+      "basic": "Tempête déferlante",
       "signature": "Dôme aqueux",
       "ultimate": "Raz-de-marée"
     },
@@ -247,6 +343,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2026,
+      "mainType": "Étourdissement",
+      "element": [
+        "Gravité"
+      ],
+      "ultPoints": 8,
+      "basic": "Flux",
       "signature": "Déplacement",
       "ultimate": "Suspension"
     },
@@ -262,6 +364,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2023,
+      "mainType": "Protection",
+      "element": [
+        "Énergie"
+      ],
+      "ultPoints": 7,
+      "basic": "Contingence",
       "signature": "Tir couplé",
       "ultimate": "Duel à huis clos"
     },
@@ -277,6 +385,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2020,
+      "mainType": "Mobilité",
+      "element": [
+        "Vent"
+      ],
+      "ultPoints": 8,
+      "basic": "Averse",
       "signature": "Vent arrière",
       "ultimate": "Tempête de lames"
     },
@@ -294,6 +408,12 @@
       "continent": "Inconnu",
       "nature": "Robot",
       "releaseYear": 2021,
+      "mainType": "Neutralisation",
+      "element": [
+        "Technologie"
+      ],
+      "ultPoints": 8,
+      "basic": "FRAG/ment",
       "signature": "POINT/zéro",
       "ultimate": "CMD/null"
     },
@@ -309,6 +429,12 @@
       "continent": "Europe",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Pièges",
+      "element": [
+        "Technologie"
+      ],
+      "ultPoints": 9,
+      "basic": "Essaim de nanites",
       "signature": "Tourelle",
       "ultimate": "Confinement"
     },
@@ -322,6 +448,12 @@
       "continent": "Europe",
       "nature": "Radiant",
       "releaseYear": 2026,
+      "mainType": "Fumée",
+      "element": [
+        "Son"
+      ],
+      "ultPoints": 8,
+      "basic": "M-pulsion",
       "signature": "Forme d'onde",
       "ultimate": "Basse sismique"
     },
@@ -337,6 +469,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2022,
+      "mainType": "Mobilité",
+      "element": [
+        "Énergie"
+      ],
+      "ultPoints": 8,
+      "basic": "Voie rapide",
       "signature": "Vitesse supérieure",
       "ultimate": "Ultra-vitesse"
     },
@@ -350,6 +488,12 @@
       "continent": "Inconnu",
       "nature": "Radiant",
       "releaseYear": 2020,
+      "mainType": "Fumée",
+      "element": [
+        "Ombres"
+      ],
+      "ultPoints": 7,
+      "basic": "Voie des ombres",
       "signature": "Voile sombre",
       "ultimate": "Depuis les ombres"
     },
@@ -365,6 +509,12 @@
       "continent": "Europe",
       "nature": "Radiant",
       "releaseYear": 2020,
+      "mainType": "Aveuglement",
+      "element": [
+        "Feu"
+      ],
+      "ultPoints": 7,
+      "basic": "Brasier",
       "signature": "Balle courbe",
       "ultimate": "Revanche"
     },
@@ -380,6 +530,12 @@
       "continent": "Amérique du Sud",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Dégâts",
+      "element": [
+        "Explosifs"
+      ],
+      "ultPoints": 8,
+      "basic": "Boum Bot",
       "signature": "Grenade gigogne",
       "ultimate": "Bouquet final"
     },
@@ -395,6 +551,12 @@
       "continent": "Amérique du Nord",
       "nature": "Radiant",
       "releaseYear": 2020,
+      "mainType": "Soin",
+      "element": [
+        "Âmes"
+      ],
+      "ultPoints": 7,
+      "basic": "Œillade",
       "signature": "Rebuffade",
       "ultimate": "Impératrice"
     },
@@ -410,6 +572,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2020,
+      "mainType": "Soin",
+      "element": [
+        "Cristal"
+      ],
+      "ultPoints": 7,
+      "basic": "Orbe barrière",
       "signature": "Orbe de soin",
       "ultimate": "Résurrection"
     },
@@ -425,6 +593,12 @@
       "continent": "Océanie",
       "nature": "Radiant",
       "releaseYear": 2020,
+      "mainType": "Soin",
+      "element": [
+        "Créatures"
+      ],
+      "ultPoints": 8,
+      "basic": "Revitalisation",
       "signature": "Guide éclatant",
       "ultimate": "Traqueurs"
     },
@@ -440,6 +614,12 @@
       "continent": "Europe",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Repérage",
+      "element": [
+        "Technologie"
+      ],
+      "ultPoints": 8,
+      "basic": "Drone rapace",
       "signature": "Flèche de reconnaissance",
       "ultimate": "Fureur du chasseur"
     },
@@ -453,6 +633,13 @@
       "continent": "Amérique du Sud",
       "nature": "Non-Radiant",
       "releaseYear": 2025,
+      "mainType": "Dégâts",
+      "element": [
+        "Technologie",
+        "Explosifs"
+      ],
+      "ultPoints": 9,
+      "basic": "Drone furtif",
       "signature": "Salve autoguidée",
       "ultimate": "Apocalypse"
     },
@@ -466,6 +653,12 @@
       "continent": "Afrique",
       "nature": "Radiant",
       "releaseYear": 2025,
+      "mainType": "Neutralisation",
+      "element": [
+        "Mutation"
+      ],
+      "ultPoints": 7,
+      "basic": "Vortex",
       "signature": "Intercepteur",
       "ultimate": "Évolution"
     },
@@ -481,6 +674,13 @@
       "continent": "Amérique du Nord",
       "nature": "Non-Radiant",
       "releaseYear": 2020,
+      "mainType": "Fumée",
+      "element": [
+        "Toxine",
+        "Technologie"
+      ],
+      "ultPoints": 9,
+      "basic": "Morsure du serpent",
       "signature": "Écran toxique",
       "ultimate": "Toxine"
     },
@@ -494,6 +694,12 @@
       "continent": "Inconnu",
       "nature": "Radiant",
       "releaseYear": 2024,
+      "mainType": "Pièges",
+      "element": [
+        "Métal"
+      ],
+      "ultPoints": 8,
+      "basic": "Ronces barbelées",
       "signature": "Rose métallique",
       "ultimate": "Jardin d'acier"
     },
@@ -509,6 +715,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2025,
+      "mainType": "Mobilité",
+      "element": [
+        "Lumière"
+      ],
+      "ultPoints": 8,
+      "basic": "Saturation",
       "signature": "Réfraction",
       "ultimate": "Croisée des chemins"
     },
@@ -524,6 +736,12 @@
       "continent": "Asie",
       "nature": "Radiant",
       "releaseYear": 2021,
+      "mainType": "Mobilité",
+      "element": [
+        "Dimensions"
+      ],
+      "ultPoints": 8,
+      "basic": "Feinte",
       "signature": "Visite surprise",
       "ultimate": "Transfert dimensionnel"
     }

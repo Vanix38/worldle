@@ -47,14 +47,29 @@ FIELD_MAPPING = {
     "affiliation": {"header": "Affiliation", "fonction": "Multivalue", "description": "Groupes, maisons ou organisations du personnage dans la série. Orange si au moins une entrée est commune avec la cible."},
     "status": {"header": "Statut", "fonction": "Classique", "columnWidth": "small", "description": "Vivant, Mort ou Inconnu à la fin de la saison 2. Sans spoiler : un perso mort après sa 1ʳᵉ apparition reste Vivant tant que l'épisode de sa mort n'est pas coché."},
     "firstAppearance": {"header": "1ʳᵉ apparition", "fonction": "Comparaison", "order": None, "description": "Épisode de la 1ʳᵉ apparition à l'écran (flashbacks compris). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."},
+    "seasons": {"header": "Saisons", "fonction": "Classique", "columnWidth": "small", "description": "Saison(s) où le perso apparaît à l'écran : Saison 1, Saison 2 ou Les deux. Les visions, illusions, flashbacks et la réalité alternative ne comptent pas."},
+    "combat": {"header": "Combat", "fonction": "Multivalue", "description": "Façon de se battre : Poings, Arme à feu, Lame, Arme contondante, Explosifs, Hextech, Shimmer, Magie ou Aucun. Orange si au moins une entrée est commune."},
+    "hair": {"header": "Cheveux", "fonction": "Classique", "columnWidth": "small", "description": "Couleur de cheveux (ou de pelage) la plus visible dans la série. « Chauve » sans cheveux, « Couverts » si on ne les voit jamais."},
+    "episodes": {"header": "Épisodes", "fonction": "ComparaisonChiffre", "columnWidth": "small", "description": "Nombre d'épisodes (sur 18) où le perso apparaît à l'écran, d'après le wiki Arcane (visions, illusions, flashbacks et réalité alternative exclus). ↑ = plus d'épisodes ; ↓ = moins."},
     "difficulty": {"header": "Difficulté", "fonction": "Comparaison", "columnWidth": "small", "order": ["Très facile", "Facile", "Moyen", "Difficile", "Impossible"], "description": "Facilité à deviner le personnage (notoriété). Ordre : Très facile → Facile → Moyen → Difficile → Impossible."},
     "aliases": {"header": "Alias", "fonction": "Recherche", "description": "Noms complets, surnoms et titres, utilisés pour la recherche."},
     "hint1": {"header": "Indice 1", "fonction": "Indice", "hint": {"prompt": "Occupation", "icon": "FaBriefcase"}, "description": "Occupation(s) du personnage dans la série."},
     "hint2": {"header": "Indice 2", "fonction": "Indice", "hint": {"prompt": "Lien", "icon": "FaLink"}, "description": "Lien avec un autre personnage de la série."},
 }
 
+def extra():
+    """extra.tsv : épisodes à l'écran, cheveux et façon de combattre (arcane.fandom.com : modèles S1/S2Appearances, listes de doublage)."""
+    out = {}
+    for line in open(os.path.join(HERE, "extra.tsv"), encoding="utf-8").read().splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        cid, eps, hair, combat = line.split("\t")
+        out[cid] = (eps.split(), hair, split(combat))
+    return out
+
 def build():
     chars = []
+    ext = extra()
     for r in rows():
         c = {"id": r["id"], "name": r["name"]}
         if r["aliases"]:
@@ -77,6 +92,12 @@ def build():
                     steps.append({"value": part})
             assert steps[-1]["value"] == r["status"], r["id"]
             c["statusTimeline"] = steps
+        eps, hair, combat = ext[r["id"]]
+        seasons = {e[:2] for e in eps}
+        c["seasons"] = "Les deux" if len(seasons) == 2 else ("Saison 1" if "S1" in seasons else "Saison 2")
+        c["combat"] = combat
+        c["hair"] = hair
+        c["episodes"] = len(eps)
         c["difficulty"] = r["difficulty"]
         c["hint1"] = ", ".join(split(r["occupation"]))
         c["hint2"] = r["lien"]

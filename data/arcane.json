@@ -67,6 +67,29 @@
       },
       "description": "Épisode de la 1ʳᵉ apparition à l'écran (flashbacks compris). ↑ = plus tôt ; ↓ = plus tard. Sert aussi au filtre « Qu'as-tu déjà vu ? »."
     },
+    "seasons": {
+      "header": "Saisons",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Saison(s) où le perso apparaît à l'écran : Saison 1, Saison 2 ou Les deux. Les visions, illusions, flashbacks et la réalité alternative ne comptent pas."
+    },
+    "combat": {
+      "header": "Combat",
+      "fonction": "Multivalue",
+      "description": "Façon de se battre : Poings, Arme à feu, Lame, Arme contondante, Explosifs, Hextech, Shimmer, Magie ou Aucun. Orange si au moins une entrée est commune."
+    },
+    "hair": {
+      "header": "Cheveux",
+      "fonction": "Classique",
+      "columnWidth": "small",
+      "description": "Couleur de cheveux (ou de pelage) la plus visible dans la série. « Chauve » sans cheveux, « Couverts » si on ne les voit jamais."
+    },
+    "episodes": {
+      "header": "Épisodes",
+      "fonction": "ComparaisonChiffre",
+      "columnWidth": "small",
+      "description": "Nombre d'épisodes (sur 18) où le perso apparaît à l'écran, d'après le wiki Arcane (visions, illusions, flashbacks et réalité alternative exclus). ↑ = plus d'épisodes ; ↓ = moins."
+    },
     "difficulty": {
       "header": "Difficulté",
       "fonction": "Comparaison",
@@ -111,6 +134,10 @@
     "affiliation": 1.0,
     "status": 1.0,
     "firstAppearance": 1.0,
+    "seasons": 1.0,
+    "combat": 1.0,
+    "hair": 1.0,
+    "episodes": 1.0,
     "difficulty": 1.0,
     "aliases": 0.545,
     "hint1": 1.0,
@@ -135,6 +162,13 @@
         "Exécuteurs"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Poings",
+        "Hextech"
+      ],
+      "hair": "Rose",
+      "episodes": 17,
       "difficulty": "Très facile",
       "hint1": "Voleuse, Prisonnière, Exécutrice, Combattante de fosse",
       "hint2": "Grande sœur protectrice, élevée par Vander"
@@ -166,6 +200,13 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Arme à feu",
+        "Explosifs"
+      ],
+      "hair": "Bleu",
+      "episodes": 16,
       "difficulty": "Très facile",
       "hint1": "Inventrice, Bras armé de Silco, Symbole de la révolte de Zaun",
       "hint2": "Petite sœur d'une bagarreuse, adoptée par un baron de Zaun"
@@ -220,6 +261,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Poings"
+      ],
+      "hair": "Brun",
+      "episodes": 9,
       "difficulty": "Très facile",
       "hint1": "Patron du Dernier Verre, Ancien révolutionnaire",
       "hint2": "Père adoptif de deux sœurs, ancien ami de Silco"
@@ -251,6 +298,12 @@
           "from": "Saison 1, épisode 9"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Lame"
+      ],
+      "hair": "Noir",
+      "episodes": 10,
       "difficulty": "Très facile",
       "hint1": "Baron du crime, Industriel",
       "hint2": "Ancien frère d'armes de Vander, père adoptif de Jinx"
@@ -283,6 +336,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Hextech"
+      ],
+      "hair": "Brun",
+      "episodes": 17,
       "difficulty": "Très facile",
       "hint1": "Scientifique, Inventeur, Conseiller",
       "hint2": "Partenaire de recherche de Viktor, fils de Ximena"
@@ -314,6 +373,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Hextech"
+      ],
+      "hair": "Brun",
+      "episodes": 15,
       "difficulty": "Très facile",
       "hint1": "Assistant de recherche, Scientifique",
       "hint2": "Partenaire de recherche de Jayce, ancien élève de Heimerdinger"
@@ -337,6 +402,12 @@
         "Maison Kiramman"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Bleu",
+      "episodes": 15,
       "difficulty": "Très facile",
       "hint1": "Exécutrice, Commandante",
       "hint2": "Fille de Cassandra et Tobias, partenaire de Vi"
@@ -368,6 +439,12 @@
           "from": "Saison 2, épisode 7"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Blanc",
+      "episodes": 10,
       "difficulty": "Facile",
       "hint1": "Doyen de l'Académie, Professeur, Inventeur",
       "hint2": "Mentor de Jayce et Viktor, puis d'Ekko"
@@ -390,6 +467,12 @@
         "Maison Medarda"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Magie"
+      ],
+      "hair": "Noir",
+      "episodes": 13,
       "difficulty": "Facile",
       "hint1": "Conseillère de Piltover",
       "hint2": "Fille d'Ambessa, sœur de Kino"
@@ -411,6 +494,13 @@
         "Firelights"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Arme contondante",
+        "Hextech"
+      ],
+      "hair": "Blanc",
+      "episodes": 12,
       "difficulty": "Très facile",
       "hint1": "Chef des Firelights, Inventeur",
       "hint2": "Ami d'enfance de Powder, protégé de Benzo"
@@ -428,6 +518,13 @@
         "Hommes de Silco"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Lame",
+        "Shimmer"
+      ],
+      "hair": "Noir",
+      "episodes": 14,
       "difficulty": "Facile",
       "hint1": "Bras droit de Silco, Conseillère",
       "hint2": "Bras droit d'un baron du crime, puis rivale de Jinx"
@@ -450,6 +547,12 @@
         "Hommes de Silco"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Chauve",
+      "episodes": 15,
       "difficulty": "Facile",
       "hint1": "Scientifique, Alchimiste",
       "hint2": "Fournisseur de Silco, ancien mentor de Viktor, père d'Orianna"
@@ -481,6 +584,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Lame"
+      ],
+      "hair": "Noir",
+      "episodes": 9,
       "difficulty": "Facile",
       "hint1": "Générale noxienne",
       "hint2": "Mère de Mel et Kino"
@@ -511,6 +620,12 @@
           "from": "Saison 1, épisode 7"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Noir",
+      "episodes": 8,
       "difficulty": "Facile",
       "hint1": "Exécuteur, Shérif",
       "hint2": "Successeur de Grayson, père de Ren"
@@ -540,6 +655,12 @@
           "from": "Saison 1, épisode 3"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Noir",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Shérif",
       "hint2": "Supérieure de Marcus, alliée secrète de Vander"
@@ -566,6 +687,12 @@
           "from": "Saison 1, épisode 3"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Poings"
+      ],
+      "hair": "Brun",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Voleur",
       "hint2": "Frère adoptif de Vi et Powder, toujours à taquiner la plus jeune"
@@ -595,6 +722,12 @@
           "from": "Saison 1, épisode 3"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Poings"
+      ],
+      "hair": "Brun",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Voleur, Bricoleur",
       "hint2": "Frère adoptif de Vi et Powder, le plus calme de la bande"
@@ -621,6 +754,12 @@
           "from": "Saison 1, épisode 3"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Poings"
+      ],
+      "hair": "Brun",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Prêteur sur gages",
       "hint2": "Ami de Vander, mentor d'Ekko"
@@ -647,6 +786,13 @@
           "from": "Saison 1, épisode 3"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Poings",
+        "Shimmer"
+      ],
+      "hair": "Blond",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Homme de main",
       "hint2": "Brute rivale de la bande de Vander, cobaye du Shimmer"
@@ -673,6 +819,12 @@
           "from": "Saison 2, épisode 6"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Brun",
+      "episodes": 5,
       "difficulty": "Difficile",
       "hint1": "Accro au Shimmer, Garde de la commune",
       "hint2": "Client du Dernier Verre, guéri par le Héraut"
@@ -703,6 +855,12 @@
           "from": "Saison 2, épisode 1"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Brun",
+      "episodes": 7,
       "difficulty": "Moyen",
       "hint1": "Conseillère de Piltover",
       "hint2": "Mère de Caitlyn, épouse de Tobias"
@@ -720,6 +878,12 @@
         "Maison Kiramman"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Noir",
+      "episodes": 4,
       "difficulty": "Difficile",
       "hint1": "Aristocrate",
       "hint2": "Père de Caitlyn, époux de Cassandra"
@@ -751,6 +915,12 @@
           "from": "Saison 2, épisode 5"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Blond",
+      "episodes": 11,
       "difficulty": "Difficile",
       "hint1": "Conseiller de Piltover",
       "hint2": "Conseiller rival de Jayce, guéri par le Héraut"
@@ -771,6 +941,12 @@
         "Conseil de Piltover"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Chauve",
+      "episodes": 8,
       "difficulty": "Difficile",
       "hint1": "Conseillère de Piltover",
       "hint2": "Membre du Conseil, survivante de l'attentat"
@@ -801,6 +977,12 @@
           "from": "Saison 2, épisode 1"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Couverts",
+      "episodes": 7,
       "difficulty": "Difficile",
       "hint1": "Conseiller de Piltover",
       "hint2": "Conseiller à la peau grisâtre, victime de l'attentat contre le Conseil"
@@ -831,6 +1013,12 @@
           "from": "Saison 2, épisode 1"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Noir",
+      "episodes": 7,
       "difficulty": "Difficile",
       "hint1": "Conseiller de Piltover",
       "hint2": "Conseiller âgé, victime de l'attentat contre le Conseil"
@@ -848,6 +1036,12 @@
         "Maison Talis"
       ],
       "status": "Vivant",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Gris",
+      "episodes": 1,
       "difficulty": "Difficile",
       "hint1": "Mère de famille",
       "hint2": "Mère de Jayce"
@@ -874,6 +1068,12 @@
           "from": "Saison 2, épisode 5"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Brun",
+      "episodes": 8,
       "difficulty": "Difficile",
       "hint1": "Assistante",
       "hint2": "Assistante de Mel"
@@ -904,6 +1104,12 @@
           "from": "Saison 1, épisode 8"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Noir",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Assistante de recherche",
       "hint2": "Amie d'enfance et assistante de Viktor"
@@ -921,6 +1127,12 @@
         "Aucune"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Roux",
+      "episodes": 5,
       "difficulty": "Moyen",
       "hint1": "Tenancière de maison close",
       "hint2": "Vieille connaissance de Vander, aide Vi à retrouver sa sœur"
@@ -947,6 +1159,12 @@
           "from": "Saison 1, épisode 9"
         }
       ],
+      "seasons": "Saison 1",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Noir",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Baron de la chimie",
       "hint2": "Baron qui complote dans le dos de Silco"
@@ -973,6 +1191,12 @@
           "from": "Saison 2, épisode 1"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Roux",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Baronne de la chimie, Mineuse",
       "hint2": "Baronne dont le fils travaille dans une usine"
@@ -990,6 +1214,12 @@
         "Barons de la chimie"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Chauve",
+      "episodes": 3,
       "difficulty": "Moyen",
       "hint1": "Baron de la chimie",
       "hint2": "Baron qui emploie Isha avant qu'elle rejoigne Jinx"
@@ -1016,6 +1246,12 @@
           "from": "Saison 2, épisode 2"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Brun",
+      "episodes": 2,
       "difficulty": "Moyen",
       "hint1": "Baron de la chimie",
       "hint2": "Baron yordle traqué par Jinx et Sevika"
@@ -1036,6 +1272,12 @@
         "Barons de la chimie"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Blond",
+      "episodes": 2,
       "difficulty": "Difficile",
       "hint1": "Baronne de la chimie",
       "hint2": "Baronne présente aux réunions de Silco"
@@ -1053,6 +1295,12 @@
         "Firelights"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Lame"
+      ],
+      "hair": "Noir",
+      "episodes": 4,
       "difficulty": "Moyen",
       "hint1": "Membre des Firelights",
       "hint2": "Second d'Ekko"
@@ -1079,6 +1327,12 @@
           "from": "Saison 2, épisode 3"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Blanc",
+      "episodes": 3,
       "difficulty": "Difficile",
       "hint1": "Marchande, Mage",
       "hint2": "Riche marchande alliée en secret à des mages"
@@ -1108,6 +1362,12 @@
           "from": "Saison 2, épisode 6"
         }
       ],
+      "seasons": "Saison 2",
+      "combat": [
+        "Explosifs"
+      ],
+      "hair": "Brun",
+      "episodes": 6,
       "difficulty": "Facile",
       "hint1": "Ouvrière d'usine",
       "hint2": "Petite fille muette qui suit Jinx partout"
@@ -1134,6 +1394,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Saison 2",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Brun",
+      "episodes": 6,
       "difficulty": "Moyen",
       "hint1": "Exécuteur",
       "hint2": "Exécuteur de l'escouade de Caitlyn"
@@ -1164,6 +1430,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Saison 2",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Blond",
+      "episodes": 5,
       "difficulty": "Moyen",
       "hint1": "Exécutrice",
       "hint2": "Jeune recrue de l'escouade de Caitlyn"
@@ -1181,6 +1453,12 @@
         "Exécuteurs"
       ],
       "status": "Vivant",
+      "seasons": "Saison 2",
+      "combat": [
+        "Arme à feu"
+      ],
+      "hair": "Bleu",
+      "episodes": 1,
       "difficulty": "Difficile",
       "hint1": "Exécuteur",
       "hint2": "Exécuteur à cornes de l'escouade de Caitlyn"
@@ -1207,6 +1485,12 @@
           "from": "Saison 2, épisode 6"
         }
       ],
+      "seasons": "Les deux",
+      "combat": [
+        "Lame"
+      ],
+      "hair": "Brun",
+      "episodes": 7,
       "difficulty": "Moyen",
       "hint1": "Garde du corps",
       "hint2": "Garde du corps d'Ambessa"
@@ -1224,6 +1508,12 @@
         "Aucune"
       ],
       "status": "Vivant",
+      "seasons": "Saison 2",
+      "combat": [
+        "Lame"
+      ],
+      "hair": "Couverts",
+      "episodes": 2,
       "difficulty": "Difficile",
       "hint1": "Soigneuse",
       "hint2": "Soigneuse vastaya qui aide Vi et Caitlyn"
@@ -1250,6 +1540,12 @@
           "from": "Saison 2, épisode 9"
         }
       ],
+      "seasons": "Saison 2",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Bleu",
+      "episodes": 3,
       "difficulty": "Difficile",
       "hint1": "Jinxer",
       "hint2": "Fan de Jinx aux cheveux teints en bleu"
@@ -1271,6 +1567,12 @@
         "Rose Noire"
       ],
       "status": "Vivant",
+      "seasons": "Saison 2",
+      "combat": [
+        "Magie"
+      ],
+      "hair": "Noir",
+      "episodes": 4,
       "difficulty": "Moyen",
       "hint1": "Matriarche de la Rose Noire, Mage",
       "hint2": "Ennemie jurée de la famille Medarda"
@@ -1291,6 +1593,12 @@
         "Maison Medarda"
       ],
       "status": "Mort",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Noir",
+      "episodes": 3,
       "difficulty": "Difficile",
       "hint1": "Guerrier noxien",
       "hint2": "Grand frère de Mel"
@@ -1312,6 +1620,12 @@
         "Rose Noire"
       ],
       "status": "Mort",
+      "seasons": "Saison 1",
+      "combat": [
+        "Magie"
+      ],
+      "hair": "Noir",
+      "episodes": 1,
       "difficulty": "Impossible",
       "hint1": "Noble ionienne",
       "hint2": "Otage d'Ambessa dans un souvenir de Mel"
@@ -1329,6 +1643,12 @@
         "Révolutionnaires de Zaun"
       ],
       "status": "Mort",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Violet",
+      "episodes": 1,
       "difficulty": "Difficile",
       "hint1": "Révolutionnaire, Mineuse",
       "hint2": "Mère de Vi et Powder"
@@ -1350,6 +1670,12 @@
         "Aucune"
       ],
       "status": "Vivant",
+      "seasons": "Saison 2",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Blanc",
+      "episodes": 1,
       "difficulty": "Difficile",
       "hint1": "Aucune",
       "hint2": "Fille de Singed, gardée en stase"
@@ -1367,6 +1693,12 @@
         "Aucune"
       ],
       "status": "Vivant",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Violet",
+      "episodes": 1,
       "difficulty": "Impossible",
       "hint1": "Trafiquante",
       "hint2": "Associée de Vern, sort son couteau face à Huck"
@@ -1384,6 +1716,12 @@
         "Aucune"
       ],
       "status": "Vivant",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Chauve",
+      "episodes": 1,
       "difficulty": "Impossible",
       "hint1": "Trafiquant",
       "hint2": "Associé de Jules, client du Dernier Verre"
@@ -1404,6 +1742,12 @@
         "Hommes de Silco"
       ],
       "status": "Vivant",
+      "seasons": "Les deux",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Noir",
+      "episodes": 2,
       "difficulty": "Impossible",
       "hint1": "Barman",
       "hint2": "Remplace Vander derrière le bar du Dernier Verre"
@@ -1425,6 +1769,12 @@
         "Hommes de Silco"
       ],
       "status": "Vivant",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Chauve",
+      "episodes": 1,
       "difficulty": "Impossible",
       "hint1": "Homme de main, Combattant de fosse",
       "hint2": "Colosse tatoué battu trois fois par Vi"
@@ -1442,6 +1792,12 @@
         "Aucune"
       ],
       "status": "Vivant",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Roux",
+      "episodes": 2,
       "difficulty": "Impossible",
       "hint1": "Enfant",
       "hint2": "Fille de Marcus, menacée par Silco"
@@ -1459,6 +1815,12 @@
         "Aucune"
       ],
       "status": "Inconnu",
+      "seasons": "Saison 1",
+      "combat": [
+        "Aucun"
+      ],
+      "hair": "Chauve",
+      "episodes": 1,
       "difficulty": "Impossible",
       "hint1": "Cobaye",
       "hint2": "Créature régénératrice à l'origine du Shimmer"
