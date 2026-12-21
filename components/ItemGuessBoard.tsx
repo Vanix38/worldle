@@ -95,7 +95,7 @@ function ItemIcon({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={itemImageSrc(universeId, item.id, dir)}
+      src={itemImageSrc(universeId, item.id, dir, item.image)}
       alt=""
       draggable={false}
       className={`${className} shrink-0 rounded-md border border-white/15 ${dir === "weapons" ? "bg-black/30 object-contain" : "object-cover"}`}
@@ -253,7 +253,7 @@ function ItemBoardView({ universeId, items, modes, variant = "objet", game }: It
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={itemImageSrc(universeId, target.id, v.dir)}
+          src={itemImageSrc(universeId, target.id, v.dir, target.image)}
           alt=""
           draggable={false}
           className={`pointer-events-none h-full w-full select-none ${variant === "arme" ? "object-contain p-3" : "object-cover"} transition-[filter,transform] duration-700 ease-out`}

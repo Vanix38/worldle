@@ -4,6 +4,11 @@ export interface BossArena {
   characterId: string;
   /** Nom VF du lieu, affiché avec la réponse. */
   place: string;
+  /**
+   * Image prise dans un autre univers (univers mélangés comme From Software) :
+   * chemin sous /universes/, ex. « dark-souls/arenas/gwyn.webp ».
+   */
+  image?: string;
 }
 
 export interface ArenaData {
@@ -11,7 +16,8 @@ export interface ArenaData {
   arenas: BossArena[];
 }
 
-export function arenaImageSrc(universeId: string, characterId: string): string {
+export function arenaImageSrc(universeId: string, characterId: string, image?: string): string {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
-  return `${basePath}/universes/${universeId}/arenas/${characterId}.webp`.replace(/^\/+/, "/");
+  const rel = image ?? `${universeId}/arenas/${characterId}.webp`;
+  return `${basePath}/universes/${rel}`.replace(/^\/+/, "/");
 }
