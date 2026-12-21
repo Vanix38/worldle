@@ -9,6 +9,9 @@ laissées de côté. Le glyphe est recolorié en clair pour le fond sombre du je
 Sortie : data/abilities/marvel-rivals.json + public/universes/marvel-rivals/abilities/<id>-<slug>.webp.
 
 Usage : python3 -I scripts/marvel-rivals/build-abilities.py <dossier des PNG>
+Si <n>.png manque dans le dossier, la webp déjà présente dans public/ est conservée (ajout de héros
+sans retélécharger toutes les icônes). Décembre 2026 : +9 héros (White Fox → Dracula), icônes
+téléchargées depuis static.wikia.nocookie.net (« <Nom> Icon.png »).
 """
 import json, os, re, sys, unicodedata
 
@@ -47,6 +50,11 @@ EXCLUDE = {
     ("deadpool", "Deadpool In Your Area - Duelist"),      # masque de Deadpool
     ("deadpool", "Deadpool In Your Area - Strategist"),   # masque de Deadpool
     ("deadpool", "Pop Quiz!"),                # Deadpool en entier
+    ("black-cat", "Malkin Misfortune"),       # tête de chat (masque de Black Cat)
+    ("black-cat", "Sticky Paws"),             # masque de Black Cat
+    ("devil-dinosaur", "Prehistoric Plating"),  # tête de Devil Dinosaur
+    ("gorr", "Shadow Harvest"),               # visages
+    ("gorr", "Symbiote Swarm"),               # tête de symbiote
 }
 
 # Noms nettoyés (variantes de Deadpool, etc.).
@@ -67,8 +75,7 @@ def main(src):
     ids = {c["id"] for c in universe["characters"]}
     chars = {}
     os.makedirs(OUT_DIR, exist_ok=True)
-    for f in os.listdir(OUT_DIR):
-        os.remove(os.path.join(OUT_DIR, f))
+    written = set()
     lines = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "abilities.txt"), encoding="utf-8").read().splitlines()
     for n, line in enumerate(lines):
         cid, name, key = line.split("|")
@@ -81,11 +88,22 @@ def main(src):
         lst = chars.setdefault(cid, [])
         assert all(a["id"] != aid for a in lst), (cid, aid)
         lst.append({"key": k, "name": name, "id": aid})
-        img = Image.open(os.path.join(src, f"{n}.png")).convert("RGBA")
+        out = f"{cid}-{aid}.webp"
+        written.add(out)
+        png = os.path.join(src, f"{n}.png")
+        if not os.path.exists(png):
+            assert os.path.exists(os.path.join(OUT_DIR, out)), (n, out)
+            continue
+        img = Image.open(png).convert("RGBA")
+        if img.size[0] > 88:  # icônes 280 px de Black Cat
+            img = img.resize((88, 88), Image.LANCZOS)
         alpha = img.getchannel("A")
         light = Image.new("RGBA", img.size, (240, 240, 240, 255))
         light.putalpha(alpha)
-        light.save(os.path.join(OUT_DIR, f"{cid}-{aid}.webp"), "WEBP", quality=90, method=6)
+        light.save(os.path.join(OUT_DIR, out), "WEBP", quality=90, method=6)
+    for f in os.listdir(OUT_DIR):
+        if f not in written:
+            os.remove(os.path.join(OUT_DIR, f))
     order = {k: i for i, (k, _) in enumerate(KEYS)}
     for lst in chars.values():
         lst.sort(key=lambda a: order[a["key"]])
