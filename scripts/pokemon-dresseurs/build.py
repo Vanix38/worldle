@@ -286,3 +286,7 @@ json.dump(data, open(os.path.join(ROOT, "data/pokemon-dresseurs.json"), "w", enc
 open(os.path.join(ROOT, "data/pokemon-dresseurs.json"), "a").write("\n")
 json.dump({c["_title"]: c["id"] for c in chars}, open(os.path.join(ROOT, "scripts/pokemon-dresseurs/ids.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(out_chars), "dresseurs")
+
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(ROOT, "scripts/pokemon-dresseurs/gen-extra-fields.py")], check=True)
+subprocess.run([sys.executable, os.path.join(ROOT, "scripts/extra-fields/apply.py"), "pokemon-dresseurs"], check=True)
