@@ -3,11 +3,12 @@
  * Les couleurs de feedback (vert / orange / rouge + symboles) ne changent jamais :
  * seul l'habillage (forme des cases, barre de recherche, avatars, modales) varie.
  */
-export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd" | "hg" | "tvf" | "stf" | "ytb" | "hfr" | "afr" | "chf" | "pol" | "spf" | "ddm" | "fbm" | "chi" | "ifr" | "nba";
+export type UniverseSkin = "neon" | "op" | "cp" | "xm" | "nr" | "hx" | "mc" | "mr" | "db" | "iv" | "lol" | "ds" | "mha" | "aot" | "co" | "er" | "bc" | "ow" | "ap" | "csm" | "va" | "ar" | "tb" | "bl" | "jjk" | "ed" | "dso" | "dks" | "sk" | "d2" | "d3" | "bb" | "fs" | "dgb" | "frn" | "st" | "hq" | "sl" | "gi" | "dn" | "hd" | "twd" | "pk" | "pkd" | "sw" | "sy" | "xf" | "ff" | "rs" | "as" | "sv" | "mi" | "ts" | "bsd" | "acl" | "sao" | "hp" | "vs" | "hpt" | "tpn" | "rz" | "bex" | "sxf" | "onk" | "drs" | "trv" | "wow" | "hwd" | "hg" | "tvf" | "stf" | "ytb" | "hfr" | "afr" | "chf" | "pol" | "spf" | "ddm" | "fbm" | "chi" | "ifr" | "cdc" | "nba";
 
 const SKIN_BY_UNIVERSE: Record<string, UniverseSkin> = {
   "youtubeurs-francais": "ytb",
   "influenceurs-francais": "ifr",
+  "createurs-de-contenu": "cdc",
   "oshi-no-ko": "onk",
   "one-piece-manga": "op",
   "one-piece-anime": "op",
@@ -187,6 +188,7 @@ const COPY: Record<UniverseSkin, SkinCopy> = {
   spf: { searchPlaceholder: "Quel champion tricolore cherches-tu ?", enterLabel: "Allez les Bleus !", deco: "🏅" },
   ddm: { searchPlaceholder: "Quel chef d'État cherches-tu ?", enterLabel: "Au sommet !", deco: "🌐" },
   fbm: { searchPlaceholder: "Quel joueur entre sur le terrain ?", enterLabel: "Au but !", deco: "⚽" },
+  cdc: { searchPlaceholder: "Quel créateur ou quelle créatrice ?", enterLabel: "En live !", deco: "●" },
   ifr: { searchPlaceholder: "Rechercher un compte", enterLabel: "Suivre", deco: "♥" },
   nba: { searchPlaceholder: "Quel joueur NBA cherches-tu ?", enterLabel: "Swish !", deco: "🏀" },
 };
