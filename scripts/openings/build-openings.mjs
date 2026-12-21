@@ -4,6 +4,8 @@
  *
  *   node scripts/openings/build-openings.mjs [dossier-des-wav]
  *
+ * `exclude` (facultatif) : réponses à ne pas proposer (OVA, films dont le nom ne contient pas « film »…).
+ *
  * Le dossier contient <audio sans .ogg>.opus (ou .wav) : les 18 premières secondes de chaque
  * générique (silence du début retiré), découpées dans le navigateur depuis a.animethemes.moe. Sans dossier, seul le JSON est refait
  * (les mp3 déjà présents sont gardés).
@@ -25,13 +27,13 @@ function parseRange(r) {
 }
 
 /** Réponses possibles (ordre chronologique) + épisodes de chaque réponse. */
-function answersFor(universeId, field) {
+function answersFor(universeId, field, exclude = []) {
   const data = JSON.parse(fs.readFileSync(path.join(ROOT, "data", `${universeId}.json`), "utf8"));
   const fm = data.fieldMapping;
   const answers = []; // { label, group }
   const episodes = new Map(); // label -> Set<number>
   const add = (label, group, eps = []) => {
-    if (!label || label === "Inconnu" || isFilm(label) || (group && isFilm(group))) return;
+    if (!label || label === "Inconnu" || isFilm(label) || (group && isFilm(group)) || exclude.includes(label)) return;
     if (!episodes.has(label)) {
       episodes.set(label, new Set());
       answers.push(group ? { label, group } : { label });
@@ -76,7 +78,7 @@ const csv = [["univers", "morceau", "titre", "épisodes", "réponses acceptées"
 
 for (const [universeId, cfg] of Object.entries(source)) {
   if (universeId.startsWith("_")) continue;
-  const { answers, episodes } = answersFor(universeId, cfg.answerField);
+  const { answers, episodes } = answersFor(universeId, cfg.answerField, cfg.exclude);
   const known = new Set(answers.map((a) => a.label));
   const outAudio = path.join(ROOT, "public/universes", universeId, "openings");
   fs.mkdirSync(outAudio, { recursive: true });
