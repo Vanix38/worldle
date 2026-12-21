@@ -5,7 +5,7 @@
     "gender": {
       "header": "Genre",
       "fonction": "Classique",
-      "description": "Genre du héros ou de l'anti-héros. Valeurs possibles : Féminin, Masculin, Non applicable, Non-binaire / Duo."
+      "description": "Genre du héros. Valeurs possibles : Féminin, Masculin, Non applicable, Non-binaire / Duo."
     },
     "role": {
       "header": "Rôle",
@@ -15,7 +15,7 @@
     "affiliation": {
       "header": "Affiliation",
       "fonction": "Classique",
-      "description": "Équipe ou faction principale (Avengers, X-Men, etc.)."
+      "description": "Équipe ou faction principale (Avengers, X-Men, Villains, etc.)."
     },
     "race": {
       "header": "Race",
@@ -37,37 +37,28 @@
       "fonction": "ComparaisonDate",
       "description": "Mois de sortie du personnage dans Marvel Rivals ; comparaison chronologique."
     },
+    "ultimate": {
+      "header": "Capacité ultime",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Capacité ultime",
+        "icon": "FaBolt"
+      },
+      "description": "Nom anglais de la capacité ultime (touche Q), d'après le wiki Marvel Rivals."
+    },
+    "movement": {
+      "header": "Compétence (Maj)",
+      "fonction": "Indice",
+      "hint": {
+        "prompt": "Compétence (Maj)",
+        "icon": "FaRunning"
+      },
+      "description": "Nom anglais de la compétence lancée avec Maj, d'après le wiki Marvel Rivals."
+    },
     "aliases": {
       "header": "Alias",
       "fonction": "Recherche",
       "description": "Champ de recherche par alias (non affiché dans la grille)."
-    },
-    "hint1": {
-      "header": "Indice 1",
-      "fonction": "Indice",
-      "hint": {
-        "prompt": "Équipe & origine",
-        "icon": "FaUsers"
-      },
-      "description": "Indice sur l'équipe et l'origine, débloqué après plusieurs tentatives."
-    },
-    "hint2": {
-      "header": "Indice 2",
-      "fonction": "Indice",
-      "hint": {
-        "prompt": "Rôle & race",
-        "icon": "FaBolt"
-      },
-      "description": "Indice sur le rôle et la race, débloqué après plusieurs tentatives."
-    },
-    "hint3": {
-      "header": "Indice 3",
-      "fonction": "Indice",
-      "hint": {
-        "prompt": "Source de pouvoir",
-        "icon": "FaMagic"
-      },
-      "description": "Indice sur la source de pouvoir, débloqué après plusieurs tentatives."
     }
   },
   "characters": [
@@ -76,15 +67,14 @@
       "name": "Adam Warlock",
       "aliases": [],
       "gender": "Masculin",
-      "affiliation": "Gardiens de la Galaxie",
       "role": "Stratège",
-      "race": "Etre Synthétique",
+      "affiliation": "Gardiens de la Galaxie",
+      "race": "Être synthétique",
       "origin": "Terre",
       "powerSource": "Cosmique",
       "releaseDate": "Décembre 2024",
-      "hint1": "Gardiens de la Galaxie",
-      "hint2": "Stratège",
-      "hint3": "Cosmique"
+      "movement": "Soul Bond",
+      "ultimate": "Karmic Revival"
     },
     {
       "id": "black-panther",
@@ -93,15 +83,14 @@
         "T'Challa"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "Wakanda",
       "powerSource": "Artéfact",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Artéfact"
+      "movement": "Spirit Rend",
+      "ultimate": "Bast's Descent"
     },
     {
       "id": "black-widow",
@@ -110,15 +99,14 @@
         "Natasha Romanoff"
       ],
       "gender": "Féminin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "Russie",
       "powerSource": "Entraînement",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Entraînement"
+      "movement": "Fleet Foot",
+      "ultimate": "Assassin's Focus"
     },
     {
       "id": "captain-america",
@@ -128,15 +116,14 @@
         "Cap"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Avant-garde",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Sérum",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Avant-garde",
-      "hint3": "Sérum"
+      "movement": "Leading Dash",
+      "ultimate": "Freedom Charge"
     },
     {
       "id": "cloak-and-dagger",
@@ -146,15 +133,14 @@
         "Tandy Bowen"
       ],
       "gender": "Non-binaire / Duo",
-      "affiliation": "Indépendants",
       "role": "Stratège",
+      "affiliation": "Indépendants",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Stratège",
-      "hint3": "Mutation"
+      "movement": "Light's Embrace",
+      "ultimate": "Eternal Bond"
     },
     {
       "id": "doctor-strange",
@@ -163,15 +149,14 @@
         "Stephen Strange"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Avant-garde",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Magie",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Avant-garde",
-      "hint3": "Magie"
+      "movement": "Cloak of Levitation",
+      "ultimate": "Eye of Agamotto"
     },
     {
       "id": "groot",
@@ -180,15 +165,14 @@
         "I am Groot"
       ],
       "gender": "Masculin",
-      "affiliation": "Gardiens de la Galaxie",
       "role": "Avant-garde",
+      "affiliation": "Gardiens de la Galaxie",
       "race": "Flora Colossus",
       "origin": "Planet X",
       "powerSource": "Naturel",
       "releaseDate": "Décembre 2024",
-      "hint1": "Gardiens de la Galaxie",
-      "hint2": "Avant-garde",
-      "hint3": "Naturel"
+      "movement": "Thornlash Wall",
+      "ultimate": "Strangling Prison"
     },
     {
       "id": "hawkeye",
@@ -197,30 +181,28 @@
         "Clint Barton"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Entraînement",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Entraînement"
+      "movement": "Crescent Slash",
+      "ultimate": "Hunter's Sight"
     },
     {
       "id": "hela",
       "name": "Hela",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "Asgardiens",
       "role": "Duelliste",
-      "race": "Asgardienne",
+      "affiliation": "Asgardiens",
+      "race": "Asgardien",
       "origin": "Asgard",
       "powerSource": "Divin",
       "releaseDate": "Décembre 2024",
-      "hint1": "Asgardiens",
-      "hint2": "Duelliste",
-      "hint3": "Divin"
+      "movement": "Astral Flock",
+      "ultimate": "Goddess of Death"
     },
     {
       "id": "hulk",
@@ -229,15 +211,14 @@
         "Bruce Banner"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Avant-garde",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Radiation",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Avant-garde",
-      "hint3": "Radiation"
+      "movement": "Indestructible Guard",
+      "ultimate": "Hulk Smash!"
     },
     {
       "id": "iron-fist",
@@ -246,15 +227,14 @@
         "Danny Rand"
       ],
       "gender": "Masculin",
-      "affiliation": "Defenders",
       "role": "Duelliste",
+      "affiliation": "Defenders",
       "race": "Humain",
       "origin": "K'un-Lun",
       "powerSource": "Artéfact",
       "releaseDate": "Décembre 2024",
-      "hint1": "Defenders",
-      "hint2": "Duelliste",
-      "hint3": "Artéfact"
+      "movement": "K'un-Lun Kick",
+      "ultimate": "Living Chi"
     },
     {
       "id": "iron-man",
@@ -263,59 +243,55 @@
         "Tony Stark"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Technologie",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Technologie"
+      "movement": "Hyper-Velocity",
+      "ultimate": "Invincible Pulse Cannon"
     },
     {
       "id": "jeff-the-land-shark",
       "name": "Jeff the Land Shark",
       "aliases": [],
       "gender": "Masculin",
-      "affiliation": "Indépendants",
       "role": "Stratège",
+      "affiliation": "Indépendants",
       "race": "Requin terrestre",
       "origin": "Terre",
       "powerSource": "Naturel",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Stratège",
-      "hint3": "Naturel"
+      "movement": "Hide and Seek",
+      "ultimate": "It's Jeff!"
     },
     {
       "id": "loki",
       "name": "Loki",
       "gender": "Masculin",
-      "affiliation": "Asgardiens",
       "role": "Stratège",
-      "race": "Dieu de l'illusion / Géant de givre",
+      "affiliation": "Asgardiens",
+      "race": "Géant de givre",
       "origin": "Jotunheim",
       "powerSource": "Divin",
       "releaseDate": "Décembre 2024",
-      "hint1": "Asgardiens",
-      "hint2": "Stratège",
-      "hint3": "Divin"
+      "movement": "Regeneration Domain",
+      "ultimate": "God of Mischief"
     },
     {
       "id": "luna-snow",
       "name": "Luna Snow",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "Indépendants",
       "role": "Stratège",
+      "affiliation": "Indépendants",
       "race": "Humain",
       "origin": "Corée du Sud",
       "powerSource": "Inhumain",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Stratège",
-      "hint3": "Inhumain"
+      "movement": "Ice Arts",
+      "ultimate": "Fate of Both Worlds"
     },
     {
       "id": "magik",
@@ -324,15 +300,14 @@
         "Illyana Rasputin"
       ],
       "gender": "Féminin",
-      "affiliation": "X-Men",
       "role": "Duelliste",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "Russie",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "X-Men",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Stepping Discs",
+      "ultimate": "Darkchild"
     },
     {
       "id": "magneto",
@@ -341,30 +316,28 @@
         "Erik Lehnsherr"
       ],
       "gender": "Masculin",
-      "affiliation": "X-Men",
       "role": "Avant-garde",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "Allemagne",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "X-Men",
-      "hint2": "Avant-garde",
-      "hint3": "Mutation"
+      "movement": "Metallic Curtain",
+      "ultimate": "Meteor M"
     },
     {
       "id": "mantis",
       "name": "Mantis",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "Gardiens de la Galaxie",
       "role": "Stratège",
+      "affiliation": "Gardiens de la Galaxie",
       "race": "Humain",
       "origin": "Vietnam",
       "powerSource": "Génétique",
       "releaseDate": "Décembre 2024",
-      "hint1": "Gardiens de la Galaxie",
-      "hint2": "Stratège",
-      "hint3": "Génétique"
+      "movement": "Spore Slumber",
+      "ultimate": "Soul Resurgence"
     },
     {
       "id": "moon-knight",
@@ -373,15 +346,14 @@
         "Marc Spector"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Divin",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Divin"
+      "movement": "Night Glider",
+      "ultimate": "Hand of Khonshu"
     },
     {
       "id": "namor",
@@ -390,30 +362,28 @@
         "Sub-Mariner"
       ],
       "gender": "Masculin",
-      "affiliation": "Indépendants",
       "role": "Duelliste",
+      "affiliation": "Indépendants",
       "race": "Atlante / Mutant",
       "origin": "Atlantis",
       "powerSource": "Naturel",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Duelliste",
-      "hint3": "Naturel"
+      "movement": "Blessing of the Deep",
+      "ultimate": "Horn of Proteus"
     },
     {
       "id": "peni-parker",
       "name": "Peni Parker",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "Indépendants",
       "role": "Avant-garde",
+      "affiliation": "Indépendants",
       "race": "Humain",
       "origin": "Terre",
       "powerSource": "Technologie",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Avant-garde",
-      "hint3": "Technologie"
+      "movement": "Bionic Spider-Nest",
+      "ultimate": "Spider-Sweeper"
     },
     {
       "id": "psylocke",
@@ -422,15 +392,14 @@
         "Betsy Braddock"
       ],
       "gender": "Féminin",
-      "affiliation": "X-Men",
       "role": "Duelliste",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "Royaume-Uni",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "X-Men",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Psi-Blade Dash",
+      "ultimate": "Dance of the Butterfly"
     },
     {
       "id": "punisher",
@@ -439,15 +408,14 @@
         "Frank Castle"
       ],
       "gender": "Masculin",
-      "affiliation": "Indépendants",
       "role": "Duelliste",
+      "affiliation": "Indépendants",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Entraînement",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Duelliste",
-      "hint3": "Entraînement"
+      "movement": "Vantage Connection",
+      "ultimate": "Final Judgement"
     },
     {
       "id": "rocket-raccoon",
@@ -456,15 +424,14 @@
         "Rocket"
       ],
       "gender": "Masculin",
-      "affiliation": "Gardiens de la Galaxie",
       "role": "Stratège",
-      "race": "Ratons laveur",
+      "affiliation": "Gardiens de la Galaxie",
+      "race": "Raton laveur",
       "origin": "Contre-Terre",
       "powerSource": "Génétique",
       "releaseDate": "Décembre 2024",
-      "hint1": "Gardiens de la Galaxie",
-      "hint2": "Stratège",
-      "hint3": "Génétique"
+      "movement": "Jetpack Dash",
+      "ultimate": "C.Y.A."
     },
     {
       "id": "scarlet-witch",
@@ -474,15 +441,14 @@
         "Wanda"
       ],
       "gender": "Féminin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Mutant",
       "origin": "Sokovie",
       "powerSource": "Magie",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Magie"
+      "movement": "Mystic Projection",
+      "ultimate": "Reality Erasure"
     },
     {
       "id": "spider-man",
@@ -491,15 +457,14 @@
         "Peter Parker"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
-      "powerSource": "Mutation",
+      "powerSource": "Radiation",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Web-Swing",
+      "ultimate": "Spectacular Spin"
     },
     {
       "id": "squirrel-girl",
@@ -508,15 +473,14 @@
         "Doreen Green"
       ],
       "gender": "Féminin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Mutant",
       "origin": "États-Unis",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Tail Bounce",
+      "ultimate": "Unbeatable Squirrel Tsunami"
     },
     {
       "id": "star-lord",
@@ -525,44 +489,41 @@
         "Peter Quill"
       ],
       "gender": "Masculin",
-      "affiliation": "Gardiens de la Galaxie",
       "role": "Duelliste",
+      "affiliation": "Gardiens de la Galaxie",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Technologie",
       "releaseDate": "Décembre 2024",
-      "hint1": "Gardiens de la Galaxie",
-      "hint2": "Duelliste",
-      "hint3": "Technologie"
+      "movement": "Rocket Propulsion",
+      "ultimate": "Galactic Legend"
     },
     {
       "id": "storm",
       "name": "Storm",
       "gender": "Féminin",
-      "affiliation": "X-Men",
       "role": "Duelliste",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "Kenya",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "X-Men",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Weather Control",
+      "ultimate": "Omega Hurricane"
     },
     {
       "id": "thor",
       "name": "Thor",
       "aliases": [],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Avant-garde",
+      "affiliation": "Avengers",
       "race": "Asgardien",
       "origin": "Asgard",
       "powerSource": "Divin",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Avant-garde",
-      "hint3": "Divin"
+      "movement": "Storm Surge",
+      "ultimate": "God of Thunder"
     },
     {
       "id": "venom",
@@ -571,15 +532,14 @@
         "Eddie Brock"
       ],
       "gender": "Masculin",
-      "affiliation": "Indépendants",
       "role": "Avant-garde",
+      "affiliation": "Indépendants",
       "race": "Symbiote / Humain",
       "origin": "Terre",
       "powerSource": "Symbiote",
       "releaseDate": "Décembre 2024",
-      "hint1": "Indépendants",
-      "hint2": "Avant-garde",
-      "hint3": "Symbiote"
+      "movement": "Venom Swing",
+      "ultimate": "Feast of the Abyss"
     },
     {
       "id": "winter-soldier",
@@ -589,15 +549,14 @@
         "Bucky"
       ],
       "gender": "Masculin",
-      "affiliation": "Avengers",
       "role": "Duelliste",
+      "affiliation": "Avengers",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Technologie",
       "releaseDate": "Décembre 2024",
-      "hint1": "Avengers",
-      "hint2": "Duelliste",
-      "hint3": "Technologie"
+      "movement": "Trooper's Fist",
+      "ultimate": "Kraken Impact"
     },
     {
       "id": "wolverine",
@@ -606,15 +565,14 @@
         "Logan"
       ],
       "gender": "Masculin",
-      "affiliation": "X-Men",
       "role": "Duelliste",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "Canada",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2024",
-      "hint1": "X-Men",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Feral Leap",
+      "ultimate": "Last Stand"
     },
     {
       "id": "mister-fantastic",
@@ -623,15 +581,14 @@
         "Reed Richards"
       ],
       "gender": "Masculin",
-      "affiliation": "Fantastic Four",
       "role": "Duelliste",
+      "affiliation": "Fantastic Four",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Rayonnement cosmique",
-      "releaseDate": "Décembre 2024",
-      "hint1": "Fantastic Four",
-      "hint2": "Duelliste",
-      "hint3": "Rayonnement cosmique"
+      "releaseDate": "Janvier 2025",
+      "movement": "Reflexive Rubber",
+      "ultimate": "Brainiac Bounce"
     },
     {
       "id": "invisible-woman",
@@ -641,15 +598,14 @@
         "Sue Storm"
       ],
       "gender": "Féminin",
-      "affiliation": "Fantastic Four",
       "role": "Stratège",
+      "affiliation": "Fantastic Four",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Rayonnement cosmique",
-      "releaseDate": "Décembre 2024",
-      "hint1": "Fantastic Four",
-      "hint2": "Stratège",
-      "hint3": "Rayonnement cosmique"
+      "releaseDate": "Janvier 2025",
+      "movement": "Psionic Vortex",
+      "ultimate": "Invisible Boundary"
     },
     {
       "id": "human-torch",
@@ -658,15 +614,14 @@
         "Johnny Storm"
       ],
       "gender": "Masculin",
-      "affiliation": "Fantastic Four",
       "role": "Duelliste",
+      "affiliation": "Fantastic Four",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Rayonnement cosmique",
-      "releaseDate": "Décembre 2024",
-      "hint1": "Fantastic Four",
-      "hint2": "Duelliste",
-      "hint3": "Rayonnement cosmique"
+      "releaseDate": "Février 2025",
+      "movement": "Plasma Body",
+      "ultimate": "Supernova"
     },
     {
       "id": "the-thing",
@@ -675,15 +630,14 @@
         "Ben Grimm"
       ],
       "gender": "Masculin",
-      "affiliation": "Fantastic Four",
       "role": "Avant-garde",
+      "affiliation": "Fantastic Four",
       "race": "Humain",
       "origin": "États-Unis",
       "powerSource": "Rayonnement cosmique",
-      "releaseDate": "Décembre 2024",
-      "hint1": "Fantastic Four",
-      "hint2": "Avant-garde",
-      "hint3": "Rayonnement cosmique"
+      "releaseDate": "Février 2025",
+      "movement": "Yancy Street Charge",
+      "ultimate": "Clobberin' Time"
     },
     {
       "id": "emma-frost",
@@ -692,30 +646,28 @@
         "White Queen"
       ],
       "gender": "Féminin",
-      "affiliation": "X-Men",
       "role": "Avant-garde",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "États-Unis",
       "powerSource": "Mutation",
-      "releaseDate": "Décembre 2024",
-      "hint1": "X-Men",
-      "hint2": "Avant-garde",
-      "hint3": "Mutation"
+      "releaseDate": "Avril 2025",
+      "movement": "Diamond Form",
+      "ultimate": "Psionic Seduction"
     },
     {
       "id": "ultron",
       "name": "Ultron",
       "aliases": [],
       "gender": "Non applicable",
-      "affiliation": "Villains",
       "role": "Stratège",
+      "affiliation": "Villains",
       "race": "Androïde / IA",
       "origin": "Terre",
       "powerSource": "Technologie",
       "releaseDate": "Mai 2025",
-      "hint1": "Villains",
-      "hint2": "Stratège",
-      "hint3": "Technologie"
+      "movement": "Dynamic Flight",
+      "ultimate": "Rage of Ultron"
     },
     {
       "id": "phoenix",
@@ -724,15 +676,14 @@
         "Jean Grey"
       ],
       "gender": "Féminin",
-      "affiliation": "X-Men",
       "role": "Duelliste",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "États-Unis",
       "powerSource": "Cosmique",
       "releaseDate": "Juillet 2025",
-      "hint1": "X-Men",
-      "hint2": "Duelliste",
-      "hint3": "Cosmique"
+      "movement": "Telepathic Illusion",
+      "ultimate": "Endsong Inferno"
     },
     {
       "id": "blade",
@@ -741,30 +692,28 @@
         "Eric Brooks"
       ],
       "gender": "Masculin",
-      "affiliation": "Indépendants",
       "role": "Duelliste",
+      "affiliation": "Indépendants",
       "race": "Dhampir",
       "origin": "Royaume-Uni",
       "powerSource": "Génétique",
       "releaseDate": "Août 2025",
-      "hint1": "Indépendants",
-      "hint2": "Duelliste",
-      "hint3": "Génétique"
+      "movement": "Daywalker Dash",
+      "ultimate": "Thousand-Fold Slash"
     },
     {
       "id": "angela",
       "name": "Angela",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "Asgardiens",
       "role": "Avant-garde",
-      "race": "Asgardienne",
+      "affiliation": "Asgardiens",
+      "race": "Asgardien",
       "origin": "Asgard",
       "powerSource": "Divin",
       "releaseDate": "Septembre 2025",
-      "hint1": "Asgardiens",
-      "hint2": "Avant-garde",
-      "hint3": "Divin"
+      "movement": "Assassin's Charge",
+      "ultimate": "Heven's Retribution"
     },
     {
       "id": "daredevil",
@@ -773,15 +722,14 @@
         "Matt Murdock"
       ],
       "gender": "Masculin",
-      "affiliation": "Defenders",
       "role": "Duelliste",
+      "affiliation": "Defenders",
       "race": "Humain",
       "origin": "États-Unis",
-      "powerSource": "Mutation",
+      "powerSource": "Radiation",
       "releaseDate": "Octobre 2025",
-      "hint1": "Defenders",
-      "hint2": "Duelliste",
-      "hint3": "Mutation"
+      "movement": "Devil's Latch",
+      "ultimate": "Let The Devil Out"
     },
     {
       "id": "gambit",
@@ -790,30 +738,28 @@
         "Remy LeBeau"
       ],
       "gender": "Masculin",
-      "affiliation": "X-Men",
       "role": "Stratège",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "Louisiane",
       "powerSource": "Mutation",
       "releaseDate": "Novembre 2025",
-      "hint1": "X-Men",
-      "hint2": "Stratège",
-      "hint3": "Mutation"
+      "movement": "Cajun Charge",
+      "ultimate": "Ragin' Royal Flush"
     },
     {
       "id": "rogue",
       "name": "Rogue",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "X-Men",
       "role": "Avant-garde",
+      "affiliation": "X-Men",
       "race": "Mutant",
       "origin": "États-Unis",
       "powerSource": "Mutation",
       "releaseDate": "Décembre 2025",
-      "hint1": "X-Men",
-      "hint2": "Avant-garde",
-      "hint3": "Mutation"
+      "movement": "Fatal Attraction",
+      "ultimate": "Heartbreaker"
     },
     {
       "id": "deadpool",
@@ -822,30 +768,180 @@
         "Wade Wilson"
       ],
       "gender": "Masculin",
-      "affiliation": "Indépendants",
       "role": "Multi-Role",
+      "affiliation": "Indépendants",
       "race": "Humain",
       "origin": "Canada",
       "powerSource": "Mutation",
       "releaseDate": "Janvier 2026",
-      "hint1": "Indépendants",
-      "hint2": "Multi-Role",
-      "hint3": "Mutation"
+      "movement": "Slice And Dice!",
+      "ultimate": "Skill Issue"
     },
     {
       "id": "elsa-bloodstone",
       "name": "Elsa Bloodstone",
       "aliases": [],
       "gender": "Féminin",
-      "affiliation": "Indépendants",
       "role": "Duelliste",
+      "affiliation": "Indépendants",
       "race": "Humain",
       "origin": "Royaume-Uni",
       "powerSource": "Génétique",
       "releaseDate": "Février 2026",
-      "hint1": "Indépendants",
-      "hint2": "Duelliste",
-      "hint3": "Génétique"
+      "movement": "Helix Advance",
+      "ultimate": "Apex Predator"
+    },
+    {
+      "id": "white-fox",
+      "name": "White Fox",
+      "aliases": [
+        "Ami Han",
+        "Renarde blanche"
+      ],
+      "gender": "Féminin",
+      "role": "Stratège",
+      "affiliation": "Indépendants",
+      "race": "Kumiho",
+      "origin": "Corée du Sud",
+      "powerSource": "Génétique",
+      "releaseDate": "Mars 2026",
+      "movement": "Spirit Sanctuary",
+      "ultimate": "Kumiho Unleashed"
+    },
+    {
+      "id": "black-cat",
+      "name": "Black Cat",
+      "aliases": [
+        "Felicia Hardy",
+        "La Chatte noire"
+      ],
+      "gender": "Féminin",
+      "role": "Duelliste",
+      "affiliation": "Indépendants",
+      "race": "Humain",
+      "origin": "États-Unis",
+      "powerSource": "Entraînement",
+      "releaseDate": "Avril 2026",
+      "movement": "Cat's Cradle",
+      "ultimate": "Calling Card"
+    },
+    {
+      "id": "devil-dinosaur",
+      "name": "Devil Dinosaur",
+      "aliases": [
+        "Devil Dino"
+      ],
+      "gender": "Masculin",
+      "role": "Avant-garde",
+      "affiliation": "Indépendants",
+      "race": "Dinosaure",
+      "origin": "Monde des dinosaures",
+      "powerSource": "Naturel",
+      "releaseDate": "Mai 2026",
+      "movement": "Savage Predation",
+      "ultimate": "Devil-Beast Rampage"
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "aliases": [
+        "Cyclope",
+        "Scott Summers"
+      ],
+      "gender": "Masculin",
+      "role": "Duelliste",
+      "affiliation": "X-Men",
+      "race": "Mutant",
+      "origin": "États-Unis",
+      "powerSource": "Mutation",
+      "releaseDate": "Juin 2026",
+      "movement": "Propulsion Burst",
+      "ultimate": "Ruby Rage"
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "aliases": [
+        "Jubilé",
+        "Jubilation Lee"
+      ],
+      "gender": "Féminin",
+      "role": "Stratège",
+      "affiliation": "X-Men",
+      "race": "Mutant / Vampire",
+      "origin": "États-Unis",
+      "powerSource": "Mutation",
+      "releaseDate": "Juillet 2026",
+      "movement": "Sparking Sprint",
+      "ultimate": "Firework Finale"
+    },
+    {
+      "id": "the-hood",
+      "name": "The Hood",
+      "aliases": [
+        "Hood",
+        "Parker Robbins"
+      ],
+      "gender": "Masculin",
+      "role": "Avant-garde",
+      "affiliation": "Villains",
+      "race": "Humain",
+      "origin": "Porto Rico",
+      "powerSource": "Magie",
+      "releaseDate": "Août 2026",
+      "movement": "Void Walk",
+      "ultimate": "Demon of the End"
+    },
+    {
+      "id": "gorr",
+      "name": "Gorr",
+      "aliases": [
+        "Gorr the God Butcher",
+        "Gorr le Boucher des dieux"
+      ],
+      "gender": "Masculin",
+      "role": "Duelliste",
+      "affiliation": "Villains",
+      "race": "Extraterrestre",
+      "origin": "Planète sans nom",
+      "powerSource": "Symbiote",
+      "releaseDate": "Septembre 2026",
+      "movement": "Living Abyss",
+      "ultimate": "Twilight of the Gods"
+    },
+    {
+      "id": "nightcrawler",
+      "name": "Nightcrawler",
+      "aliases": [
+        "Diablo",
+        "Kurt Wagner"
+      ],
+      "gender": "Masculin",
+      "role": "Stratège",
+      "affiliation": "X-Men",
+      "race": "Mutant",
+      "origin": "Allemagne",
+      "powerSource": "Mutation",
+      "releaseDate": "Novembre 2026",
+      "movement": "Swift Intervention",
+      "ultimate": "Phasing Finale"
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "aliases": [
+        "Vlad Tepes",
+        "Comte Dracula"
+      ],
+      "gender": "Masculin",
+      "role": "Avant-garde",
+      "affiliation": "Villains",
+      "race": "Vampire",
+      "origin": "Transylvanie",
+      "powerSource": "Magie",
+      "releaseDate": "Décembre 2026",
+      "movement": "Phantom Cloud",
+      "ultimate": "Eternal Night"
     }
   ]
 }
