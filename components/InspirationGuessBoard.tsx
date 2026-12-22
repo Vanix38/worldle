@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { FaFlag } from "react-icons/fa";
 import type { Character } from "@/types/game";
 import type { GameModes } from "@/types/game-modes";
-import { inspirationImageSrc, type InspirationClue, type InspirationEntry } from "@/types/inspirations";
+import { inspirationImageSrc, type InspirationClue, type InspirationEntry, type InspirationSettings } from "@/types/inspirations";
 import { useUniverseData } from "@/contexts/UniverseDataContext";
 import { DailyPoolScope, useSpoilerProgress } from "@/contexts/SpoilerProgressContext";
 import { useCharacterImage } from "@/hooks/useCharacterImage";
@@ -32,7 +32,8 @@ interface InspirationGameState {
 interface InspirationGuessBoardProps {
   universeId: string;
   entries: InspirationEntry[];
-  /** Indices par id de perso à deviner (Espèce, Occupation, Pouvoirs). */
+  settings?: InspirationSettings;
+  /** Indices par id de perso à deviner. */
   clues: Record<string, InspirationClue[]>;
   modes?: GameModes | null;
 }
@@ -40,8 +41,9 @@ interface InspirationGuessBoardProps {
 /**
  * Mode « Inspiration » : on montre un perso d'une autre œuvre (ex. Superman) et il faut trouver
  * le perso de l'univers qui s'en inspire (Omni-Man). Indices sur la réponse au fil des erreurs.
+ * Si le nom de la source donne la réponse (écrivains de Bungo Stray Dogs), il reste caché jusqu'à la fin.
  */
-export function InspirationGuessBoard({ universeId, entries, clues, modes }: InspirationGuessBoardProps) {
+export function InspirationGuessBoard({ universeId, entries, settings, clues, modes }: InspirationGuessBoardProps) {
   const { characters } = useUniverseData();
   const { playableCharacters, dailyPoolCharacters, hydrated } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
@@ -82,6 +84,7 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
   const targetImage = useCharacterImage(universeId, target?.id);
 
   const finished = Boolean(state?.won || state?.gaveUp);
+  const sourceHidden = Boolean(settings?.hideSource) && !finished;
   const clueList = (state && clues[state.targetId]) || [];
   const wrongGuesses = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const revealed = finished ? clueList.length : Math.min(clueList.length, Math.floor(wrongGuesses / CLUE_STEP));
@@ -115,7 +118,7 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
     <div className="flex flex-col items-center gap-5">
       <DailyModeBar daily={daily} />
       <p className="max-w-md text-center text-sm text-gray-300">
-        {stripAccents("Quel personnage de la série s'inspire de celui-ci ?")}
+        {stripAccents(settings?.question ?? "Quel personnage de la série s'inspire de celui-ci ?")}
       </p>
 
       <div className="flex w-full max-w-xl items-center justify-between gap-2 text-sm text-gray-300">
@@ -136,14 +139,19 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={inspirationImageSrc(universeId, entry.characterId)}
-            alt={stripAccents(entry.source)}
+            alt={stripAccents(sourceHidden ? "Portrait à identifier" : entry.source)}
             draggable={false}
             className="pointer-events-none h-full w-full select-none object-contain"
           />
         </div>
         <div className="flex flex-col items-center text-center">
-          <span className="wd-title text-2xl leading-tight sm:text-4xl">{stripAccents(entry.source)}</span>
+          <span className="wd-title text-2xl leading-tight sm:text-4xl">{sourceHidden ? "???" : stripAccents(entry.source)}</span>
           <span className="mt-1 text-sm text-gray-400">{stripAccents(entry.franchise)}</span>
+          {(entry.facts ?? []).map((fact) => (
+            <p key={fact.label} className="mt-2 max-w-md text-sm text-gray-200">
+              <span className="text-gray-400">{stripAccents(`${fact.label} :`)}</span> {stripAccents(fact.value)}
+            </p>
+          ))}
         </div>
         {clueList.length > 0 ? (
           <dl className="grid w-full max-w-md grid-cols-[auto_1fr] gap-x-3 gap-y-2 text-sm">
@@ -190,7 +198,7 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
           </p>
           {entry.note ? (
             <p className="max-w-md text-center text-sm text-gray-400">
-              {stripAccents(`D'après le wiki de la série : ${entry.note}.`)}
+              {stripAccents(settings?.hideSource ? entry.note : `D'après le wiki de la série : ${entry.note}.`)}
             </p>
           ) : null}
           <NextGameButton daily={daily} onNewGame={() => newGame(target.id)} />
@@ -244,7 +252,7 @@ export function InspirationGuessBoard({ universeId, entries, clues, modes }: Ins
         <div className="space-y-4">
           <p className="text-center">
             {stripAccents(
-              `${entry.source} a inspiré ${target.name} : trouvé en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
+              `${settings?.hideSource ? `C'était bien ${entry.source}` : `${entry.source} a inspiré ${target.name}`} : trouvé en ${state.guessIds.length} essai${state.guessIds.length > 1 ? "s" : ""} !`
             )}
           </p>
           <DailyRankingCard daily={daily} />

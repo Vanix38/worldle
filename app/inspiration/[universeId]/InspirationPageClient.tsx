@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { stripAccents } from "@/lib/utils";
 import type { UniverseData } from "@/types/game";
-import type { InspirationClue, InspirationEntry } from "@/types/inspirations";
+import type { InspirationClue, InspirationEntry, InspirationSettings } from "@/types/inspirations";
 import type { GameModes } from "@/types/game-modes";
 import { UniverseDataProvider } from "@/contexts/UniverseDataContext";
 import { GameModeSwitch } from "@/components/GameModeSwitch";
@@ -14,11 +14,12 @@ interface InspirationPageClientProps {
   universeId: string;
   universeData: UniverseData;
   entries: InspirationEntry[];
+  settings?: InspirationSettings;
   clues: Record<string, InspirationClue[]>;
   modes?: GameModes | null;
 }
 
-export function InspirationPageClient({ universeId, universeData, entries, clues, modes }: InspirationPageClientProps) {
+export function InspirationPageClient({ universeId, universeData, entries, settings, clues, modes }: InspirationPageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
   const skin = getUniverseSkin(universeId);
 
@@ -58,7 +59,7 @@ export function InspirationPageClient({ universeId, universeData, entries, clues
 
           <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
 
-          <InspirationGuessBoard universeId={universeId} entries={entries} clues={clues} modes={modes} />
+          <InspirationGuessBoard universeId={universeId} entries={entries} settings={settings} clues={clues} modes={modes} />
         </div>
       </div>
     </UniverseDataProvider>

@@ -1,17 +1,29 @@
-/** Un perso d'une autre œuvre qui a inspiré un perso de l'univers (mode « Inspiration »). Client-safe. */
+/** Un perso d'une autre œuvre, ou une personne réelle, qui a inspiré un perso de l'univers (mode « Inspiration »). Client-safe. */
 export interface InspirationEntry {
   /** Perso de l'univers à deviner. Image : /universes/<univers>/inspirations/<characterId>.webp */
   characterId: string;
-  /** Perso source affiché (ex. « Superman »). */
+  /** Perso ou personne source (ex. « Superman », « Osamu Dazai »). */
   source: string;
-  /** Œuvre / éditeur du perso source (ex. « DC Comics »). */
+  /** Œuvre / éditeur du perso source (ex. « DC Comics ») ou métier de la personne. */
   franchise: string;
-  /** Ce que dit le wiki de l'univers (montré avec la réponse). */
+  /** Infos sur la source, visibles dès le début (ex. dates et œuvres d'un écrivain). */
+  facts?: InspirationClue[];
+  /** Précision montrée avec la réponse. */
   note?: string;
 }
 
-export interface InspirationData {
+/** Réglages du mode propres à un univers. */
+export interface InspirationSettings {
+  /** Question posée au joueur. */
+  question?: string;
+  /** Vrai si le nom de la source donne la réponse : il reste caché jusqu'à la fin. */
+  hideSource?: boolean;
+}
+
+export interface InspirationData extends InspirationSettings {
   source?: string;
+  /** Champs du perso à deviner donnés en indice, dans l'ordre (défaut : Espèce, Occupation, Pouvoirs). */
+  clueFields?: { key: string; label: string }[];
   entries: InspirationEntry[];
 }
 
