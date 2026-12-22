@@ -115,7 +115,7 @@ export function PlusMoinsBoard({ universeId, data, modes }: PlusMoinsBoardProps)
 
   /** Manche suivante : nouvelle stat, nouveau perso à droite (valeur différente de celle de gauche). */
   const makeRound = useCallback(
-    (leftId?: string): Round | null => {
+    function makeRound(leftId?: string): Round | null {
       if (pool.length < 2) return null;
       for (let tries = 0; tries < 200; tries++) {
         const stat = pickOne(data.stats);
@@ -126,7 +126,8 @@ export function PlusMoinsBoard({ universeId, data, modes }: PlusMoinsBoardProps)
         if (right === left || typeof a !== "number" || typeof b !== "number" || a === b) continue;
         return { stat, leftId: left, rightId: right };
       }
-      return null;
+      // Perso de gauche sans assez de valeurs comparables (stats incomplètes) : nouvelle paire.
+      return leftId ? makeRound() : null;
     },
     [pool, data]
   );

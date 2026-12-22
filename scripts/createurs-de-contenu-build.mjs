@@ -327,7 +327,7 @@ for (const k of Object.keys(fieldMapping)) {
 const out = {
   id: "createurs-de-contenu",
   name: "Créateurs de contenu",
-  category: "personnalites",
+  category: "melanges",
   hintInterval: 4,
   gridFields: ["gender", "platform", "content", "birthYear", "debutYear", "audience"],
   fieldPrevalence: prevalence,
