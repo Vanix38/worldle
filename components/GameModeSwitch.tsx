@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiPistolGun, GiRuneStone, GiStoneTower } from "react-icons/gi";
+import { MdCatchingPokemon } from "react-icons/md";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -45,6 +46,7 @@ export const GAME_MODE_KINDS: Record<
   nevron: { label: "Nevrons", icon: GiMonsterGrasp, suggestion: (n) => `Nevrons ${n}`, daily: true },
   inspiration: { label: "Inspiration", icon: FaLightbulb, suggestion: (n) => `Inspiration ${n}`, daily: true },
   lore: { label: "Lore", icon: FaBookOpen, suggestion: (n) => `Lore et relations ${n}`, daily: true },
+  equipe: { label: "Équipe", icon: MdCatchingPokemon, suggestion: (n) => `Équipe ${n}`, daily: true },
   kit: { label: "Kit caviardé", icon: FaScroll, suggestion: (n) => `Kit caviardé ${n}`, daily: true },
   affiche: { label: "Affiche", icon: FaFilm, suggestion: (n) => `Affiche ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}`, daily: true },
