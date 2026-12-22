@@ -14,10 +14,11 @@ interface PosterPageClientProps {
   universeId: string;
   universeData: UniverseData;
   posters: Character[];
+  imageUniverse?: string;
   modes?: GameModes | null;
 }
 
-export function PosterPageClient({ universeId, universeData, posters, modes }: PosterPageClientProps) {
+export function PosterPageClient({ universeId, universeData, posters, imageUniverse, modes }: PosterPageClientProps) {
   const hasBackground = Boolean(universeData.backgroundImage?.trim());
   const skin = getUniverseSkin(universeId);
 
@@ -57,7 +58,7 @@ export function PosterPageClient({ universeId, universeData, posters, modes }: P
 
           <GameModeSwitch modes={modes} className="-mt-2 mb-5" />
 
-            <PosterGuessBoard universeId={universeId} posters={posters} modes={modes} />
+            <PosterGuessBoard universeId={universeId} posters={posters} imageUniverse={imageUniverse} modes={modes} />
         </div>
       </div>
     </UniverseDataProvider>

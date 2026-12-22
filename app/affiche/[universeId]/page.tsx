@@ -24,6 +24,7 @@ export default async function PosterPage({ params }: { params: Promise<{ univers
       universeId={universeId}
       universeData={universeData}
       posters={posterData.posters}
+      imageUniverse={posterData.imageUniverse}
       modes={getGameModes("affiche", universeId)}
     />
   );

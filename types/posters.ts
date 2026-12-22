@@ -8,6 +8,8 @@ import type { Character } from "@/types/game";
  */
 export interface PosterData {
   source?: string;
+  /** Univers dont on réutilise les images (public/universes/<imageUniverse>/posters/), par défaut l'univers lui-même. */
+  imageUniverse?: string;
   posters: Character[];
 }
 
