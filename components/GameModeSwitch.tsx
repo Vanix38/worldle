@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp } from "react-icons/fa";
-import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiPistolGun, GiRuneStone, GiStoneTower } from "react-icons/gi";
+import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
 import { stripAccents } from "@/lib/utils";
@@ -55,6 +55,7 @@ export const GAME_MODE_KINDS: Record<
   pro: { label: "Joueurs pros", icon: FaHeadset, suggestion: (n) => `Joueurs pros ${n}` },
   // Toujours libres : séries et record personnels, pas de défi du jour.
   plusmoins: { label: "Plus ou moins", icon: FaBalanceScale, suggestion: (n) => `Plus ou moins ${n}` },
+  contretype: { label: "Contre-type", icon: GiPunchBlast, suggestion: (n) => `Contre-type ${n}` },
   chrono: { label: "Contre-la-montre", icon: FaStopwatch, suggestion: (n) => `Contre-la-montre ${n}` },
   grille: { label: "Grille", icon: FaTh, suggestion: (n) => `Grille ${n}` },
   intrus: { label: "Qui est l'intrus ?", icon: FaUserSecret, suggestion: (n) => `Qui est l'intrus ? ${n}` },
