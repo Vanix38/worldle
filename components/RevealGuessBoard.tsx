@@ -79,6 +79,8 @@ export function RevealGuessBoard({ kind, universeId, data, modes }: RevealGuessB
   const wrongGuesses = state ? state.guessIds.filter((id) => !isRight(id)).length : 0;
   const used = Math.min(clueList.length, 1 + wrongGuesses);
   const revealed = finished ? clueList.length : used;
+  const shownClues = data.compact ? clueList.slice(0, revealed) : clueList;
+  const hiddenCount = clueList.length - shownClues.length;
 
   const handleGuess = (character: Character) => {
     if (!state || finished) return;
@@ -129,7 +131,7 @@ export function RevealGuessBoard({ kind, universeId, data, modes }: RevealGuessB
         className="flex w-full max-w-xl flex-col gap-2 rounded-2xl border-2 border-white/15 bg-gray-950/85 px-4 py-5 shadow-2xl shadow-black/50 sm:px-6"
         aria-label={stripAccents("Indices")}
       >
-        {clueList.map((c, i) => {
+        {shownClues.map((c, i) => {
           const visible = i < revealed;
           const left = i - wrongGuesses;
           return (
@@ -157,6 +159,11 @@ export function RevealGuessBoard({ kind, universeId, data, modes }: RevealGuessB
             </li>
           );
         })}
+        {hiddenCount > 0 ? (
+          <li className="rounded-xl border border-dashed border-white/15 px-3 py-2 text-center text-sm text-gray-400">
+            {stripAccents(`Encore ${hiddenCount} indice${hiddenCount > 1 ? "s" : ""}`)}
+          </li>
+        ) : null}
       </ol>
 
       {finished ? (

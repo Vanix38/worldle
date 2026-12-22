@@ -333,6 +333,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  crescendo: () => {
+    const ids = new Set(getRevealUniverseIds("crescendo"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "crescendo", id: u.id, name: u.name, href: `/crescendo/${u.id}`, themes: [u.id] }));
+  },
   equipe: () => {
     const ids = new Set(getRevealUniverseIds("equipe"));
     return getUniverses()
@@ -414,7 +420,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "equipe", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
