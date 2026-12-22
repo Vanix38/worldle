@@ -16,6 +16,11 @@ export interface RevealData {
   question: string;
   /** Rappel de la règle (« Un indice plus connu à chaque erreur »). */
   progress?: string;
+  /**
+   * N'affiche que les indices révélés, puis une ligne « Encore n indices ». Pour les listes longues, ou quand
+   * les titres des indices à venir en diraient trop (années d'un parcours).
+   */
+  compact?: boolean;
   /** Autres réponses acceptées : cible → ids qui ont exactement les mêmes indices. */
   accept?: Record<string, string[]>;
   /** Indices par personnage, dans l'ordre où ils sont révélés. */
