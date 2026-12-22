@@ -8,6 +8,7 @@ import { getItemUniverseIds } from "@/lib/items-data";
 import { getSkinLineUniverseIds } from "@/lib/skinlines-data";
 import { getImplantUniverseIds } from "@/lib/implants-data";
 import { getIconicWeaponUniverseIds } from "@/lib/iconic-weapons-data";
+import { getFusionUniverseIds } from "@/lib/fusions-data";
 import { getTitanUniverseIds } from "@/lib/titans-data";
 import { getArenaUniverseIds } from "@/lib/arenas-data";
 import { getTechniqueUniverseIds } from "@/lib/techniques-data";
@@ -59,6 +60,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/flou/${u.id}`,
         themes: [u.id],
       })),
+  fusion: () => {
+    const ids = new Set(getFusionUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "fusion", id: u.id, name: u.name, href: `/fusion/${u.id}`, themes: [u.id] }));
+  },
   arene: () => {
     const ids = new Set(getArenaUniverseIds());
     return getUniverses()
@@ -407,7 +414,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

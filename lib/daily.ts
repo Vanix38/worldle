@@ -54,6 +54,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   kit: 10,
   // Partage le créneau d'« arène » : aucun univers n'a les deux modes (arène = Elden Ring, Clair Obscur ; iconique = Cyberpunk).
   iconique: 11,
+  // Partage le créneau d'« implant » : Pokémon n'a ni implant, ni rire, ni inspiration, ni lore.
+  fusion: 9,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
