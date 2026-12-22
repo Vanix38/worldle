@@ -64,6 +64,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   journal: 9,
   // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français).
   election: 3,
+  // Partage le créneau d'« arène » : aucun univers n'a les deux modes (arène = jeux ; iconique = Cyberpunk ; frise = Personnalités).
+  frise: 11,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
