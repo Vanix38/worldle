@@ -68,6 +68,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   frise: 11,
   // Partage le créneau d'« implant » : Pokémon n'a ni implant, ni rire, ni inspiration, ni lore.
   fusion: 9,
+  // Partage le créneau de « titan » : aucun univers n'a les deux modes (titan = L'Attaque des Titans ; nevron = Clair Obscur ; kit = League of Legends ; arret = films, séries et animes).
+  arret: 10,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */

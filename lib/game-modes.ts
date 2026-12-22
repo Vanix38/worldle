@@ -25,6 +25,7 @@ import { getStatsUniverseIds } from "@/lib/stats-data";
 import { getContreTypeUniverseIds } from "@/lib/contretype-data";
 import { getChronoUniverseIds } from "@/lib/chrono-data";
 import { getPosterUniverseIds } from "@/lib/posters-data";
+import { getStillsUniverseIds } from "@/lib/stills-data";
 import { getPerkUniverseIds } from "@/lib/perks-data";
 import { getElectionUniverseIds } from "@/lib/elections-data";
 import { getProUniverseIds } from "@/lib/pros-data";
@@ -415,6 +416,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  arret: () => {
+    const ids = new Set(getStillsUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "arret", id: u.id, name: u.name, href: `/arret/${u.id}`, themes: [u.id] }));
+  },
   election: () => {
     const ids = new Set(getElectionUniverseIds());
     return getUniverses()
@@ -460,7 +467,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "frise", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "arret", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "frise", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
