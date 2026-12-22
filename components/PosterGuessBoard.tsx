@@ -45,11 +45,14 @@ interface PosterGameState {
 interface PosterGuessBoardProps {
   universeId: string;
   posters: Character[];
+  /** Dossier d'images des affiches s'il diffère de l'univers (sous-univers Marvel → marvel-cineverse). */
+  imageUniverse?: string;
   modes?: GameModes | null;
 }
 
 /** Mode « Affiche » : l'affiche (sans texte) se dé-pixelise à chaque erreur, il faut trouver le film ou la série. */
-export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoardProps) {
+export function PosterGuessBoard({ universeId, posters, imageUniverse, modes }: PosterGuessBoardProps) {
+  const imagesId = imageUniverse ?? universeId;
   const { progressField, selection, difficultyConfig, maxDifficulty, hydrated, filterDailyPool } = useSpoilerProgress();
   // Fermée par défaut : ne s'ouvre qu'au moment où l'on gagne (pas en revenant sur un défi déjà réussi).
   const [victoryDismissed, setVictoryDismissed] = useState(true);
@@ -139,13 +142,13 @@ export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoar
           // Avec la réponse : la vraie affiche française, titre compris.
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={posterTitleImageSrc(universeId, target.id)}
+            src={posterTitleImageSrc(imagesId, target.id)}
             alt=""
             draggable={false}
             className="pointer-events-none h-full w-full select-none object-cover"
           />
         ) : (
-          <PixelatedImage src={posterImageSrc(universeId, target.id)} blocks={blocks} aspect={POSTER_ASPECT} />
+          <PixelatedImage src={posterImageSrc(imagesId, target.id)} blocks={blocks} aspect={POSTER_ASPECT} />
         )}
       </div>
 
@@ -237,7 +240,7 @@ export function PosterGuessBoard({ universeId, posters, modes }: PosterGuessBoar
           <div className="flex justify-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={posterTitleImageSrc(universeId, target.id)}
+              src={posterTitleImageSrc(imagesId, target.id)}
               alt=""
               draggable={false}
               className="h-48 w-32 rounded-lg border border-white/15 object-cover"
