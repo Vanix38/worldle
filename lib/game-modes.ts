@@ -18,11 +18,14 @@ import { getIntrusUniverseIds } from "@/lib/intrus-data";
 import { getLaughUniverseIds } from "@/lib/laughs-data";
 import { getInspirationUniverseIds } from "@/lib/inspirations-data";
 import { getLoreUniverseIds } from "@/lib/lore-data";
+import { getRevealUniverseIds } from "@/lib/reveal-data";
 import { getKitUniverseIds } from "@/lib/kits-data";
 import { getStatsUniverseIds } from "@/lib/stats-data";
+import { getContreTypeUniverseIds } from "@/lib/contretype-data";
 import { getChronoUniverseIds } from "@/lib/chrono-data";
 import { getPosterUniverseIds } from "@/lib/posters-data";
 import { getPerkUniverseIds } from "@/lib/perks-data";
+import { getElectionUniverseIds } from "@/lib/elections-data";
 import { getProUniverseIds } from "@/lib/pros-data";
 
 /**
@@ -309,6 +312,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  journal: () => {
+    const ids = new Set(getRevealUniverseIds("journal"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "journal", id: u.id, name: u.name, href: `/journal/${u.id}`, themes: [u.id] }));
+  },
   kit: () => {
     const ids = new Set(getKitUniverseIds());
     return getUniverses()
@@ -320,6 +329,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
     return getUniverses()
       .filter((u) => ids.has(u.id))
       .map((u) => ({ kind: "plusmoins", id: u.id, name: u.name, href: `/plusmoins/${u.id}`, themes: [u.id] }));
+  },
+  contretype: () => {
+    const ids = new Set(getContreTypeUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "contretype", id: u.id, name: u.name, href: `/contretype/${u.id}`, themes: [u.id] }));
   },
   chrono: () => {
     const ids = new Set(getChronoUniverseIds());
@@ -338,6 +353,24 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/lore/${u.id}`,
         themes: [u.id],
       }));
+  },
+  crescendo: () => {
+    const ids = new Set(getRevealUniverseIds("crescendo"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "crescendo", id: u.id, name: u.name, href: `/crescendo/${u.id}`, themes: [u.id] }));
+  },
+  equipe: () => {
+    const ids = new Set(getRevealUniverseIds("equipe"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "equipe", id: u.id, name: u.name, href: `/equipe/${u.id}`, themes: [u.id] }));
+  },
+  parcours: () => {
+    const ids = new Set(getRevealUniverseIds("parcours"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "parcours", id: u.id, name: u.name, href: `/parcours/${u.id}`, themes: [u.id] }));
   },
   affiche: () => {
     const ids = new Set(getPosterUniverseIds());
@@ -374,6 +407,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/pro/${u.id}`,
         themes: [u.id],
       }));
+  },
+  election: () => {
+    const ids = new Set(getElectionUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "election", id: u.id, name: u.name, href: `/election/${u.id}`, themes: [u.id] }));
   },
   grille: () =>
     getUniverses()
@@ -414,7 +453,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "frise", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "frise", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
