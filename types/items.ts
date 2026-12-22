@@ -6,6 +6,11 @@ export interface GameItem {
   name: string;
   /** Autres noms acceptés à la recherche (nom anglais en premier, surnoms). */
   aliases?: string[];
+  /**
+   * Icône prise dans un autre univers (univers mélangés comme From Software) :
+   * chemin sous /universes/, ex. « dark-souls/weapons/zweihander.webp ».
+   */
+  image?: string;
 }
 
 export interface ItemData {
@@ -14,7 +19,8 @@ export interface ItemData {
 }
 
 /** Icône d'un objet (dossier « items ») ou d'une arme (dossier « weapons »). */
-export function itemImageSrc(universeId: string, itemId: string, dir = "items"): string {
+export function itemImageSrc(universeId: string, itemId: string, dir = "items", image?: string): string {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
-  return `${basePath}/universes/${universeId}/${dir}/${itemId}.webp`.replace(/^\/+/, "/");
+  const rel = image ?? `${universeId}/${dir}/${itemId}.webp`;
+  return `${basePath}/universes/${rel}`.replace(/^\/+/, "/");
 }

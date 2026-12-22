@@ -84,8 +84,8 @@ export function BlurGuessBoard({ universeId, imageIds, modes, arenas }: BlurGues
   const byId = useMemo(() => new Map(characters.map((c) => [c.id, c])), [characters]);
   const target = state ? byId.get(state.targetId) : undefined;
   const portraitSrc = useCharacterImage(universeId, target?.id, !isArena);
-  const imageSrc = isArena ? (target ? arenaImageSrc(universeId, target.id) : null) : portraitSrc;
   const arena = target ? arenaById.get(target.id) : undefined;
+  const imageSrc = isArena ? (target ? arenaImageSrc(universeId, target.id, arena?.image) : null) : portraitSrc;
 
   const wrongCount = state ? state.guessIds.filter((id) => id !== state.targetId).length : 0;
   const finished = Boolean(state?.won || state?.gaveUp);

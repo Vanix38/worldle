@@ -10,6 +10,9 @@
  *   se voit dans la 1ʳᵉ apparition.
  * - « 1ʳᵉ apparition » = jeu → (jeu de base / DLC) → zone : l'écran de réglages permet de cocher
  *   des jeux entiers ou seulement les zones déjà faites.
+ * - Modes « Arène » et « Armes » : data/arenas/from-software.json et data/weapons/from-software.json
+ *   regroupent ceux des 7 jeux (images lues dans le dossier du jeu, champ `image`) ; armes de même
+ *   nom VF fusionnées (icône du premier jeu sorti). Relancer après tout changement de ces fichiers.
  * - Persos récurrents (même personnage d'un jeu à l'autre, voir RECURRING) : UNE seule entrée.
  *   Nom, image et indices = entrée `main` ; Jeu = tous ses jeux ; Espèce / Affiliation / Affinité = union ;
  *   Zone = celles du jeu principal + la 1ʳᵉ zone de chaque autre jeu ;
@@ -232,7 +235,7 @@ for (const k of Object.keys(fieldMapping)) {
 const out = {
   id: "from-software",
   name: "From Software",
-  category: "jeux-video",
+  category: "melanges",
   hintInterval: 5,
   fieldPrevalence: prevalence,
   fieldMapping,
@@ -241,3 +244,52 @@ const out = {
 fs.writeFileSync(path.join(ROOT, "data/from-software.json"), JSON.stringify(out, null, 2) + "\n");
 const perGame = Object.fromEntries(GAMES.map((g) => [g.label, characters.filter((c) => c.game.includes(g.label)).length]));
 console.log(`from-software : ${characters.length} persos`, perGame);
+
+// ---------- Modes « Arène » et « Armes » ----------
+/** Id dans l'univers combiné d'un perso d'un jeu (les persos récurrents pointent vers l'entrée principale). */
+const mixId = (gameId, charId) => {
+  const key = `${gameId}:${charId}`;
+  const r = RECURRING.find((x) => x.others.includes(key));
+  const k = r ? r.main : key;
+  return k.replace(":", "--");
+};
+const readJson = (p) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : null);
+const charIds = new Set(characters.map((c) => c.id));
+
+const arenas = [];
+const arenaSeen = new Set();
+const weapons = new Map();
+for (const g of GAMES) {
+  const a = readJson(path.join(ROOT, "data/arenas", `${g.id}.json`));
+  for (const e of a?.arenas ?? []) {
+    const id = mixId(g.id, e.characterId);
+    if (!charIds.has(id)) throw new Error(`Arène : ${g.id}/${e.characterId} absent de From Software`);
+    if (arenaSeen.has(id)) continue;
+    arenaSeen.add(id);
+    arenas.push({ characterId: id, place: `${e.place} (${g.label})`, image: `${g.id}/arenas/${e.characterId}.webp` });
+  }
+  const w = readJson(path.join(ROOT, "data/weapons", `${g.id}.json`));
+  for (const it of w?.items ?? []) {
+    const prev = weapons.get(it.name);
+    if (prev) {
+      prev.aliases = uniq([...(prev.aliases ?? []), ...(it.aliases ?? [])]);
+      continue;
+    }
+    weapons.set(it.name, { ...clone(it), image: `${g.id}/weapons/${it.id}.webp` });
+  }
+}
+const weaponIds = new Set();
+for (const it of weapons.values()) {
+  if (weaponIds.has(it.id)) throw new Error(`Arme : id en double ${it.id}`);
+  weaponIds.add(it.id);
+}
+const writeJson = (p, data) => fs.writeFileSync(path.join(ROOT, p), JSON.stringify(data, null, 2) + "\n");
+writeJson("data/arenas/from-software.json", {
+  source: "Arènes des 7 jeux (voir chaque univers)",
+  arenas,
+});
+writeJson("data/weapons/from-software.json", {
+  source: "Armes des 7 jeux (voir chaque univers) ; même nom VF = une seule arme, icône du premier jeu sorti",
+  items: [...weapons.values()].sort((a, b) => a.id.localeCompare(b.id)),
+});
+console.log(`from-software : ${arenas.length} arènes, ${weapons.size} armes`);
