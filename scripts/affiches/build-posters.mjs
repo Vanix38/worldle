@@ -31,6 +31,25 @@ const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const words = (s) => norm(s).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf-8"));
 
+/** Tous les libellés sous un nœud de l'ordre. */
+const leaves = (o) => (Array.isArray(o) ? o : Object.values(o).flatMap(leaves));
+
+/**
+ * Libellés de « l'œuvre » d'un libellé de saison : le plus grand groupe de l'ordre qui le contient
+ * sans contenir le libellé d'une autre affiche (saison 5 de MHA = tous ses arcs ; X-Men 1992 S2 = la saison).
+ */
+function workLabels(order, label, otherLabels) {
+  let node = order;
+  while (node && !Array.isArray(node)) {
+    const child = Object.values(node).find((c) => leaves(c).includes(label));
+    if (!child) return [label];
+    const all = leaves(child);
+    if (!all.some((l) => l !== label && otherLabels.has(l))) return all;
+    node = child;
+  }
+  return node ? leaves(node) : [label];
+}
+
 /** Listes de libellés (feuilles) de l'ordre « Qu'as-tu déjà vu ? ». */
 function leafGroups(order) {
   const groups = [];
@@ -45,6 +64,8 @@ function buildUniverse(id) {
   const groups = leafGroups(universe.fieldMapping?.firstAppearance?.order);
   const allLabels = new Set(groups.flat());
   const posters = [];
+  const order = universe.fieldMapping?.firstAppearance?.order;
+  const posterLabels = new Set(tsv.split("\n").filter((l) => l.trim() && !l.startsWith("#")).map((l) => l.split("\t")[2]));
   for (const line of tsv.split("\n")) {
     if (!line.trim() || line.startsWith("#")) continue;
     const [pid, name, label, type, year, franchise, difficulty, , aliases = "", characterOverride = ""] = line.split("\t");
@@ -52,7 +73,7 @@ function buildUniverse(id) {
     if (allLabels.size && !allLabels.has(label)) throw new Error(`${id}/${pid}: libellé absent de « Qu'as-tu déjà vu ? » : ${label}`);
     // Marvel : « Série (Saison N) » → toutes les saisons ; ailleurs : toute la saison (groupe du libellé).
     const marvelBase = label.match(/^(.*) \(Saison \d+\)$/)?.[1];
-    const group = groups.find((g) => g.includes(label));
+    const group = order ? workLabels(order, label, posterLabels) : [label];
     const inWork =
       type !== "Série" ? (c) => c.firstAppearance === label
       : marvelBase ? (c) => c.firstAppearance?.startsWith(`${marvelBase} (Saison`)
