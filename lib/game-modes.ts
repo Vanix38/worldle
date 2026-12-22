@@ -352,6 +352,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
       .filter((u) => ids.has(u.id))
       .map((u) => ({ kind: "equipe", id: u.id, name: u.name, href: `/equipe/${u.id}`, themes: [u.id] }));
   },
+  parcours: () => {
+    const ids = new Set(getRevealUniverseIds("parcours"));
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "parcours", id: u.id, name: u.name, href: `/parcours/${u.id}`, themes: [u.id] }));
+  },
   affiche: () => {
     const ids = new Set(getPosterUniverseIds());
     return getUniverses()
@@ -433,7 +439,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {

@@ -44,6 +44,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   crescendo: 9,
   // Partage le créneau d'« implant » : Dresseurs Pokémon n'a aucun des autres modes de ce créneau.
   equipe: 9,
+  // Partage le créneau d'« implant » : Footballeurs et Joueurs NBA n'ont ni implant, ni rire, ni inspiration, ni lore, ni crescendo.
+  parcours: 9,
   // Partage le créneau de « compétence » : aucun univers n'a les deux modes (compétence = jeux vidéo ; affiche = films & séries).
   affiche: 2,
   // Partage le créneau de « competence » : aucun univers n'a les deux modes (competence = League of Legends ; perk = Dead by Daylight).
