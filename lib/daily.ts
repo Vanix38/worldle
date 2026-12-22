@@ -60,6 +60,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   iconique: 11,
   // Partage le créneau d'« implant » : World of Warcraft n'a ni implant, ni rire, ni inspiration, ni lore.
   journal: 9,
+  // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français).
+  election: 3,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
