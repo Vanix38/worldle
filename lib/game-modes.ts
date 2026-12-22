@@ -22,6 +22,7 @@ import { getStatsUniverseIds } from "@/lib/stats-data";
 import { getChronoUniverseIds } from "@/lib/chrono-data";
 import { getPosterUniverseIds } from "@/lib/posters-data";
 import { getPerkUniverseIds } from "@/lib/perks-data";
+import { getElectionUniverseIds } from "@/lib/elections-data";
 import { getProUniverseIds } from "@/lib/pros-data";
 
 /**
@@ -368,6 +369,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  election: () => {
+    const ids = new Set(getElectionUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "election", id: u.id, name: u.name, href: `/election/${u.id}`, themes: [u.id] }));
+  },
   grille: () =>
     getUniverses()
       .filter((u) => u.gridFields)
@@ -407,7 +414,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "objet", "arme", "pro", "plusmoins", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
