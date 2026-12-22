@@ -40,6 +40,12 @@ export const DAILY_SLOTS: Record<string, number> = {
   inspiration: 9,
   // Partage le créneau d'« implant » : League of Legends n'a ni implant, ni rire, ni inspiration (LoL utilise 0 à 6).
   lore: 9,
+  // Partage le créneau d'« implant » : les univers Personnalités n'ont ni implant, ni rire, ni inspiration, ni lore.
+  crescendo: 9,
+  // Partage le créneau d'« implant » : Dresseurs Pokémon n'a aucun des autres modes de ce créneau.
+  equipe: 9,
+  // Partage le créneau d'« implant » : Footballeurs et Joueurs NBA n'ont ni implant, ni rire, ni inspiration, ni lore, ni crescendo.
+  parcours: 9,
   // Partage le créneau de « compétence » : aucun univers n'a les deux modes (compétence = jeux vidéo ; affiche = films & séries).
   affiche: 2,
   // Partage le créneau de « competence » : aucun univers n'a les deux modes (competence = League of Legends ; perk = Dead by Daylight).
@@ -54,6 +60,10 @@ export const DAILY_SLOTS: Record<string, number> = {
   kit: 10,
   // Partage le créneau d'« arène » : aucun univers n'a les deux modes (arène = Elden Ring, Clair Obscur ; iconique = Cyberpunk).
   iconique: 11,
+  // Partage le créneau d'« implant » : World of Warcraft n'a ni implant, ni rire, ni inspiration, ni lore.
+  journal: 9,
+  // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français).
+  election: 3,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
