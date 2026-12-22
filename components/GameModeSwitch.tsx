@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp, FaVoteYea } from "react-icons/fa";
+import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMapMarkedAlt, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp, FaVoteYea } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import { MdCatchingPokemon } from "react-icons/md";
 import type { IconType } from "react-icons";
@@ -40,6 +40,7 @@ export const GAME_MODE_KINDS: Record<
   fruit: { label: "Fruit du démon", icon: FaAppleAlt, suggestion: (n) => `Fruit du démon ${n}`, daily: true },
   nen: { label: "Type de Nen", icon: GiAura, suggestion: (n) => `Type de Nen ${n}`, daily: true },
   frise: { label: "Frise", icon: FaHistory, suggestion: (n) => `Frise chronologique ${n}`, daily: true },
+  carte: { label: "Sur la carte", icon: FaMapMarkedAlt, suggestion: (n) => `Sur la carte ${n}`, daily: true },
   rire: { label: "Rire", icon: FaLaughSquint, suggestion: (n) => `Rire ${n}`, daily: true },
   musique: { label: "Musique", icon: FaMusic, suggestion: (n) => `Musique ${n}`, daily: true },
   perk: { label: "Perk", icon: GiRuneStone, suggestion: (n) => `Perk ${n}`, daily: true },

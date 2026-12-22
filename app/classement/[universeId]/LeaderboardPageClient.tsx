@@ -13,6 +13,7 @@ import {
   type AggregateRankingRow,
   type LeaderboardRow,
 } from "@/lib/leaderboard";
+import { cartePointsFromAttempts } from "@/lib/carte";
 import { getUniverseSkin } from "@/lib/universe-skin";
 import { stripAccents } from "@/lib/utils";
 import { GameModeIcon, gameModeLabel } from "@/components/GameModeSwitch";
@@ -152,7 +153,7 @@ export function LeaderboardPageClient({ universeId, name, backgroundImage, kinds
               ? stripAccents(
                   tab === ALL
                     ? `Défis du ${formatDailyDate(day)} · tous les modes (${kinds.length}) : classé par défis réussis, puis par temps total`
-                    : `Défi du ${formatDailyDate(day)} · classé par essais, puis par temps`
+                    : `Défi du ${formatDailyDate(day)} · classé par ${tab === "carte" ? "points" : "essais"}, puis par temps`
                 )
               : null}
           </p>
@@ -182,7 +183,9 @@ export function LeaderboardPageClient({ universeId, name, backgroundImage, kinds
               me={me}
               empty={<>{stripAccents("Personne n'a encore réussi ce défi. ")}{firstLink}</>}
               columns={[
-                { header: "Essais", cell: (r) => r.attempts },
+                tab === "carte"
+                  ? { header: "Points", cell: (r) => cartePointsFromAttempts(r.attempts).toLocaleString("fr-FR") }
+                  : { header: "Essais", cell: (r) => r.attempts },
                 { header: "Temps", cell: (r) => formatDuration(r.durationMs) },
               ]}
             />
