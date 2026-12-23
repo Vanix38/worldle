@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/one-piece-source.mjs check",
+    "prebuild": "node scripts/one-piece-source.mjs check && node scripts/check-quizzes.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
@@ -35,6 +35,7 @@
     "one-piece:check": "node scripts/one-piece-source.mjs check",
     "one-piece:merge": "node scripts/one-piece-source.mjs merge",
     "one-piece:validate": "node scripts/validate-one-piece.mjs",
+    "quizzes:check": "node scripts/check-quizzes.mjs",
     "one-piece:hints:export": "node scripts/one-piece-hints-csv.mjs export",
     "one-piece:hints:import": "node scripts/one-piece-hints-csv.mjs import"
   },

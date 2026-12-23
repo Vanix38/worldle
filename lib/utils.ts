@@ -6,8 +6,10 @@ import type { Character } from "@/types/game";
  */
 export function stripAccents(str: string): string {
   return str
-    .replace(/\u00E6/gi, "ae")
-    .replace(/\u0153/gi, "oe")
+    .replace(/\u00C6/g, "Ae")
+    .replace(/\u00E6/g, "ae")
+    .replace(/\u0152/g, "Oe")
+    .replace(/\u0153/g, "oe")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .normalize("NFC");
