@@ -17,6 +17,7 @@ import { getNenUniverseIds } from "@/lib/nen-data";
 import { getFriseUniverseIds } from "@/lib/frise-data";
 import { getCarteUniverseIds } from "@/lib/carte-data";
 import { getIntrusUniverseIds } from "@/lib/intrus-data";
+import { getQuiEstCeUniverseIds } from "@/lib/quiestce-data";
 import { getLaughUniverseIds } from "@/lib/laughs-data";
 import { getInspirationUniverseIds } from "@/lib/inspirations-data";
 import { getLoreUniverseIds } from "@/lib/lore-data";
@@ -26,7 +27,10 @@ import { getStatsUniverseIds } from "@/lib/stats-data";
 import { getContreTypeUniverseIds } from "@/lib/contretype-data";
 import { getChronoUniverseIds } from "@/lib/chrono-data";
 import { getPosterUniverseIds } from "@/lib/posters-data";
+import { getThumbnailUniverseIds } from "@/lib/thumbnails-data";
+import { getCastingUniverseIds } from "@/lib/casting-data";
 import { getPerkUniverseIds } from "@/lib/perks-data";
+import { getBoonUniverseIds } from "@/lib/faveurs-data";
 import { getElectionUniverseIds } from "@/lib/elections-data";
 import { getProUniverseIds } from "@/lib/pros-data";
 
@@ -232,6 +236,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  faveur: () => {
+    const ids = new Set(getBoonUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "faveur", id: u.id, name: u.name, href: `/faveur/${u.id}`, themes: [u.id] }));
+  },
   opening: () =>
     getUniverses()
       .filter((u) => u.openingMode)
@@ -398,6 +408,18 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         themes: [u.id],
       }));
   },
+  miniature: () => {
+    const ids = new Set(getThumbnailUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "miniature", id: u.id, name: u.name, href: `/miniature/${u.id}`, themes: [u.id] }));
+  },
+  casting: () => {
+    const ids = new Set(getCastingUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "casting", id: u.id, name: u.name, href: `/casting/${u.id}`, themes: [u.id] }));
+  },
   arme: () => {
     const ids = new Set(getItemUniverseIds("arme"));
     return getUniverses()
@@ -438,6 +460,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
         href: `/grille/${u.id}`,
         themes: [u.id],
       })),
+  quiestce: () => {
+    const ids = new Set(getQuiEstCeUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "quiestce", id: u.id, name: u.name, href: `/quiestce/${u.id}`, themes: [u.id] }));
+  },
   intrus: () => {
     const ids = new Set(getIntrusUniverseIds());
     return getUniverses()
@@ -467,7 +495,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "fruit", "rire", "nen", "frise", "carte", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "quiestce", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "casting", "miniature", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "faveur", "fruit", "rire", "nen", "frise", "carte", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
