@@ -68,6 +68,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   frise: 11,
   // Partage le créneau d'« implant » : Pokémon n'a ni implant, ni rire, ni inspiration, ni lore.
   fusion: 9,
+  // Partage le créneau de « fruit » : aucun univers n'a les deux modes (fruit, technique, nen, lignee = animes et jeux ; casting = films & séries).
+  casting: 7,
   // Présent sur tous les univers : aucun créneau n'est libre partout. Un créneau négatif prend le
   // dernier perso jouable du classement du jour (les autres modes partent du début).
   quiestce: -1,
