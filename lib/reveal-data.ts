@@ -12,6 +12,13 @@ export function getRevealData(kind: RevealKind, universeId: string): RevealData 
     if (!fs.existsSync(file)) return null;
     const data = JSON.parse(fs.readFileSync(file, "utf-8")) as RevealData;
     if (!data || !data.entries || typeof data.entries !== "object" || Object.keys(data.entries).length === 0) return null;
+    // Le site est servi sous un préfixe (/worldle sur GitHub Pages) : les images en ont besoin.
+    const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
+    if (base) {
+      for (const clues of Object.values(data.entries)) {
+        for (const clue of clues) if (clue.image) clue.image = `${base}${clue.image}`;
+      }
+    }
     return data;
   } catch {
     return null;
