@@ -66,6 +66,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   journal: 9,
   // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français).
   election: 3,
+  // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français ; miniature = YouTubeurs français, Créateurs de contenu).
+  miniature: 3,
   // Partage le créneau d'« arène » : aucun univers n'a les deux modes (arène = jeux ; iconique = Cyberpunk ; frise = Personnalités).
   frise: 11,
   // Partage le créneau d'« implant » : Pokémon n'a ni implant, ni rire, ni inspiration, ni lore.

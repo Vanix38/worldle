@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTheaterMasks, FaTshirt, FaUserAlt, FaUsers, FaUserSecret, FaVolumeUp, FaVoteYea } from "react-icons/fa";
+import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTheaterMasks, FaTshirt, FaUserAlt, FaUsers, FaUserSecret, FaVolumeUp, FaVoteYea, FaYoutube } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiLaurelCrown, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import { MdCatchingPokemon } from "react-icons/md";
 import type { IconType } from "react-icons";
@@ -56,6 +56,7 @@ export const GAME_MODE_KINDS: Record<
   parcours: { label: "Parcours", icon: FaRoute, suggestion: (n) => `Parcours ${n}`, daily: true },
   kit: { label: "Kit caviardé", icon: FaScroll, suggestion: (n) => `Kit caviardé ${n}`, daily: true },
   affiche: { label: "Affiche", icon: FaFilm, suggestion: (n) => `Affiche ${n}`, daily: true },
+  miniature: { label: "Miniature", icon: FaYoutube, suggestion: (n) => `Miniature ${n}`, daily: true },
   casting: { label: "Casting", icon: FaTheaterMasks, suggestion: (n) => `Casting ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}`, daily: true },
   implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
