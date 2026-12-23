@@ -10,6 +10,7 @@ import { isQuizAnswerCorrect, quizAnswerText, quizSignature, shuffledQuizOptions
 import { readQuizRecord, writeQuizRecord, type QuizGame } from "@/lib/quiz-storage";
 import { stripAccents } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
+import { LogoDifficultyBadge } from "@/components/logo-quiz/LogoDifficultyBadge";
 import { GameModeSuggestions } from "@/components/GameModeSwitch";
 
 const TYPE_LABELS: Record<QuizQuestion["type"], string> = {
@@ -333,6 +334,7 @@ export function QuizBoard({ universeId, quiz, modes }: QuizBoardProps) {
       <div className="flex flex-col items-center gap-5">
         <div className="wd-panel w-full max-w-xl rounded-2xl border border-white/10 bg-gray-950/85 p-5 text-center" role="status">
           <p className="text-sm font-semibold uppercase tracking-[0.1em] text-gray-400">{stripAccents(quiz.title)}</p>
+          <LogoDifficultyBadge difficulty={quiz.difficulty} variant="full" className="mt-2" />
           <p className="mt-1 text-4xl font-extrabold text-white">
             {score}
             <span className="text-2xl text-gray-400">/{total}</span>
@@ -402,6 +404,10 @@ export function QuizBoard({ universeId, quiz, modes }: QuizBoardProps) {
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col items-center gap-4">
       <div ref={topRef} className="w-full scroll-mt-16">
+        <p className="flex items-center justify-center gap-2.5 text-sm font-semibold text-white">
+          {stripAccents(quiz.title)}
+          <LogoDifficultyBadge difficulty={quiz.difficulty} variant="full" />
+        </p>
         <div className="flex items-center justify-between gap-2 text-sm text-gray-300">
           <span>
             Question <strong className="text-white">{game.current + 1}/{total}</strong>

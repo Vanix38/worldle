@@ -1,3 +1,5 @@
+import type { LogoQuizDifficulty } from "@/types/logo-quiz";
+
 /** Mode « Quiz » : data/quizzes/<universeId>.json contient un ou plusieurs quiz. */
 
 /** Réponse proposée ; `character` = id d'un perso dont le portrait illustre la réponse. */
@@ -59,6 +61,8 @@ export interface Quiz {
   title: string;
   /** Thème du quiz (« Lore »…) ; absent = quiz général sur l'univers. */
   theme?: string;
+  /** Niveau du quiz dans son ensemble (même échelle que les persos et les icônes). */
+  difficulty: LogoQuizDifficulty;
   description: string;
   questions: QuizQuestion[];
 }
@@ -72,6 +76,7 @@ export interface QuizSummary {
   id: string;
   title: string;
   theme?: string;
+  difficulty: LogoQuizDifficulty;
   description: string;
   questionCount: number;
 }

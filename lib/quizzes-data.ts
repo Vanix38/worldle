@@ -16,10 +16,11 @@ export function getQuizzes(universeId: string): Quiz[] {
 }
 
 export function getQuizSummaries(universeId: string): QuizSummary[] {
-  return getQuizzes(universeId).map(({ id, title, theme, description, questions }) => ({
+  return getQuizzes(universeId).map(({ id, title, theme, difficulty, description, questions }) => ({
     id,
     title,
     theme,
+    difficulty,
     description,
     questionCount: questions.length,
   }));

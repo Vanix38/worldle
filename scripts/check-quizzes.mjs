@@ -4,6 +4,7 @@ import fs from "fs";
 import path from "path";
 
 const DIR = path.join(process.cwd(), "data", "quizzes");
+const DIFFICULTIES = ["Très facile", "Facile", "Moyen", "Difficile", "Impossible"];
 const errors = [];
 
 for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith(".json"))) {
@@ -16,6 +17,7 @@ for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith(".json"))) {
   for (const quiz of quizzes) {
     if (quizIds.has(quiz.id)) errors.push(`${universeId}/${quiz.id} : quiz en double`);
     quizIds.add(quiz.id);
+    if (!DIFFICULTIES.includes(quiz.difficulty)) errors.push(`${universeId}/${quiz.id} : difficulté inconnue « ${quiz.difficulty} »`);
     const questionIds = new Set();
 
     for (const q of quiz.questions) {

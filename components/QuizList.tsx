@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { FaArrowRight, FaTrophy } from "react-icons/fa";
 import type { QuizSummary } from "@/types/quiz";
+import { LogoDifficultyBadge } from "@/components/logo-quiz/LogoDifficultyBadge";
 import { readQuizRecord, type QuizRecord } from "@/lib/quiz-storage";
 import { stripAccents } from "@/lib/utils";
 
@@ -29,10 +30,11 @@ export function QuizList({ universeId, quizzes }: { universeId: string; quizzes:
                 className="wd-panel group flex items-center gap-4 rounded-2xl border border-white/15 bg-gray-950/85 p-4 transition hover:border-white/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-500 sm:p-5"
               >
                 <span className="min-w-0 flex-1">
-                  <span className="text-xs font-bold uppercase tracking-[0.1em] text-[var(--acc-link)]">
+                  <span className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.1em] text-[var(--acc-link)]">
                     {stripAccents(quiz.theme ?? "Général")}
+                    <LogoDifficultyBadge difficulty={quiz.difficulty} variant="full" />
                   </span>
-                  <span className="mt-0.5 block text-lg font-bold leading-tight text-white sm:text-xl">
+                  <span className="mt-1 block text-lg font-bold leading-tight text-white sm:text-xl">
                     {stripAccents(quiz.title)}
                   </span>
                   <span className="mt-1 block text-sm text-gray-300">{stripAccents(quiz.description)}</span>
