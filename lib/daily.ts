@@ -50,6 +50,8 @@ export const DAILY_SLOTS: Record<string, number> = {
   affiche: 2,
   // Partage le créneau de « competence » : aucun univers n'a les deux modes (competence = League of Legends ; perk = Dead by Daylight).
   perk: 2,
+  // Partage le créneau de « competence » : Hades n'a ni compétence, ni affiche, ni perk.
+  faveur: 2,
   // Partage le créneau de « musique » : aucun univers n'a les deux modes (musique = Dead by Daylight ; opening = animes).
   opening: 8,
   // Partage le créneau de « fruit » : League of Legends n'a ni fruit, ni technique, ni nen (One Piece, animes, Hunter × Hunter).
@@ -64,10 +66,21 @@ export const DAILY_SLOTS: Record<string, number> = {
   journal: 9,
   // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français).
   election: 3,
+  // Partage le créneau de « splash » : aucun univers n'a les deux modes (splash = League of Legends ; election = Politiques français ; miniature = YouTubeurs français, Créateurs de contenu).
+  miniature: 3,
   // Partage le créneau d'« arène » : aucun univers n'a les deux modes (arène = jeux ; iconique = Cyberpunk ; frise = Personnalités).
   frise: 11,
+  // Partage le créneau de « splash » : Dirigeants du monde n'a ni splash (League of Legends), ni election (Politiques français).
+  carte: 3,
   // Partage le créneau d'« implant » : Pokémon n'a ni implant, ni rire, ni inspiration, ni lore.
   fusion: 9,
+  // Partage le créneau de « titan » : aucun univers n'a les deux modes (titan = L'Attaque des Titans ; nevron = Clair Obscur ; kit = League of Legends ; arret = films, séries et animes).
+  arret: 10,
+  // Partage le créneau de « fruit » : aucun univers n'a les deux modes (fruit, technique, nen, lignee = animes et jeux ; casting = films & séries).
+  casting: 7,
+  // Présent sur tous les univers : aucun créneau n'est libre partout. Un créneau négatif prend le
+  // dernier perso jouable du classement du jour (les autres modes partent du début).
+  quiestce: -1,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
@@ -156,6 +169,7 @@ export function pickDailyId(
 ): string | undefined {
   const ranking = dailyRanking(rankingIds, dateKey, themeId);
   const slot = DAILY_SLOTS[kind] ?? hashString(kind) % DAILY_SLOT_COUNT;
+  if (slot < 0) return ranking.reverse().find(isEligible);
   for (let i = slot; i < ranking.length; i += DAILY_SLOT_COUNT) {
     if (isEligible(ranking[i])) return ranking[i];
   }
