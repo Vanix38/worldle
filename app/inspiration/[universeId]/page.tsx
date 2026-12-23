@@ -23,7 +23,8 @@ export default async function InspirationPage({ params }: { params: Promise<{ un
       universeId={universeId}
       universeData={universeData}
       entries={data.entries}
-      clues={getInspirationClues(universeId, data.entries.map((e) => e.characterId))}
+      settings={{ question: data.question, hideSource: data.hideSource }}
+      clues={getInspirationClues(universeId, data)}
       modes={getGameModes("inspiration", universeId)}
     />
   );

@@ -36,7 +36,7 @@ export const DAILY_SLOTS: Record<string, number> = {
   nen: 7,
   // Partage le créneau d'« implant » : aucun univers n'a les deux modes (implant = Cyberpunk ; rire = One Piece).
   rire: 9,
-  // Partage le créneau d'« implant » : aucun univers n'a les deux modes (implant = Cyberpunk ; inspiration = Invincible).
+  // Partage le créneau d'« implant » : aucun univers n'a les deux modes (implant = Cyberpunk ; inspiration = Invincible, Bungo Stray Dogs).
   inspiration: 9,
   // Partage le créneau d'« implant » : League of Legends n'a ni implant, ni rire, ni inspiration (LoL utilise 0 à 6).
   lore: 9,

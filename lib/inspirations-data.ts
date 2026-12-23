@@ -34,28 +34,37 @@ export function getInspirationUniverseIds(): string[] {
   }
 }
 
-/** Champs du perso à deviner donnés en indice, dans l'ordre (un toutes les 2 erreurs). */
-const CLUE_FIELDS: { key: string; label: string }[] = [
+/** Indices par défaut, dans l'ordre (un toutes les 2 erreurs) ; `clueFields` du JSON les remplace. */
+const DEFAULT_CLUE_FIELDS: { key: string; label: string }[] = [
   { key: "species", label: "Espèce" },
   { key: "occupation", label: "Occupation" },
   { key: "hint1", label: "Pouvoirs" },
 ];
 
-/** Indices (Espèce, Occupation, Pouvoirs) des persos à deviner. Server-only. */
-export function getInspirationClues(universeId: string, ids: string[]): Record<string, InspirationClue[]> {
+/** Remplace les mots du nom du perso par « … » (ex. « Le Magnifique Fitzgerald »). */
+function maskName(value: string, name: string): string {
+  return name
+    .split(/[\s.]+/)
+    .filter((word) => word.length > 3)
+    .reduce((text, word) => text.split(word).join("…"), value);
+}
+
+/** Indices des persos à deviner, par id. Server-only. */
+export function getInspirationClues(universeId: string, inspirations: InspirationData): Record<string, InspirationClue[]> {
   const data = getUniverseData(universeId);
-  const wanted = new Set(ids);
+  const wanted = new Set(inspirations.entries.map((e) => e.characterId));
+  const fields = inspirations.clueFields ?? DEFAULT_CLUE_FIELDS;
   const result: Record<string, InspirationClue[]> = {};
   for (const c of data?.characters ?? []) {
     if (!wanted.has(c.id)) continue;
-    result[c.id] = CLUE_FIELDS.map(({ key, label }) => {
+    result[c.id] = fields.map(({ key, label }) => {
       const raw = c[key];
       const value = Array.isArray(raw)
         ? raw.filter((v): v is string => typeof v === "string").join(", ")
         : typeof raw === "string" || typeof raw === "number"
           ? String(raw)
           : "";
-      return { label, value: value || "—" };
+      return { label, value: (inspirations.hideSource ? maskName(value, c.name) : value) || "—" };
     });
   }
   return result;
