@@ -15,6 +15,7 @@ import { getTechniqueUniverseIds } from "@/lib/techniques-data";
 import { getNevronUniverseIds } from "@/lib/nevrons-data";
 import { getNenUniverseIds } from "@/lib/nen-data";
 import { getFriseUniverseIds } from "@/lib/frise-data";
+import { getCarteUniverseIds } from "@/lib/carte-data";
 import { getIntrusUniverseIds } from "@/lib/intrus-data";
 import { getQuiEstCeUniverseIds } from "@/lib/quiestce-data";
 import { getLaughUniverseIds } from "@/lib/laughs-data";
@@ -206,6 +207,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
     return getUniverses()
       .filter((u) => ids.has(u.id))
       .map((u) => ({ kind: "frise", id: u.id, name: u.name, href: `/frise/${u.id}`, themes: [u.id] }));
+  },
+  carte: () => {
+    const ids = new Set(getCarteUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "carte", id: u.id, name: u.name, href: `/carte/${u.id}`, themes: [u.id] }));
   },
   musique: () =>
     getUniverses()
@@ -488,7 +495,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "quiestce", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "casting", "miniature", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "faveur", "fruit", "rire", "nen", "frise", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "quiestce", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "casting", "miniature", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "faveur", "fruit", "rire", "nen", "frise", "carte", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
