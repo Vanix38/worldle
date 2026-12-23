@@ -2,8 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPauseCircle, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp, FaVoteYea } from "react-icons/fa";
-import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
+import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMapMarkedAlt, FaMicrochip, FaMusic, FaPauseCircle, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTheaterMasks, FaTshirt, FaUserAlt, FaUsers, FaUserSecret, FaVolumeUp, FaVoteYea, FaYoutube } from "react-icons/fa";
+import { GiAura, GiCrossedSwords, GiGiant, GiLaurelCrown, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import { MdCatchingPokemon } from "react-icons/md";
 import type { IconType } from "react-icons";
 import type { GameModeKind, GameModeLink, GameModes } from "@/types/game-modes";
@@ -27,6 +27,7 @@ export const GAME_MODE_KINDS: Record<
 > = {
   dle: { label: "Personnages", icon: FaUserAlt, suggestion: (n) => `Deviner les personnages de ${n}`, daily: true },
   flou: { label: "Photo pixelisée", icon: FaEye, suggestion: (n) => `Photo pixelisée ${n}`, daily: true },
+  quiestce: { label: "Qui est-ce ?", icon: FaUsers, suggestion: (n) => `Qui est-ce ? ${n}`, daily: true },
   fusion: { label: "Fusion", icon: FaDna, suggestion: (n) => `Fusion ${n}`, daily: true },
   arene: { label: "Arène", icon: GiStoneTower, suggestion: (n) => `Arène des boss ${n}`, daily: true },
   competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}`, daily: true },
@@ -40,9 +41,11 @@ export const GAME_MODE_KINDS: Record<
   fruit: { label: "Fruit du démon", icon: FaAppleAlt, suggestion: (n) => `Fruit du démon ${n}`, daily: true },
   nen: { label: "Type de Nen", icon: GiAura, suggestion: (n) => `Type de Nen ${n}`, daily: true },
   frise: { label: "Frise", icon: FaHistory, suggestion: (n) => `Frise chronologique ${n}`, daily: true },
+  carte: { label: "Sur la carte", icon: FaMapMarkedAlt, suggestion: (n) => `Sur la carte ${n}`, daily: true },
   rire: { label: "Rire", icon: FaLaughSquint, suggestion: (n) => `Rire ${n}`, daily: true },
   musique: { label: "Musique", icon: FaMusic, suggestion: (n) => `Musique ${n}`, daily: true },
   perk: { label: "Perk", icon: GiRuneStone, suggestion: (n) => `Perk ${n}`, daily: true },
+  faveur: { label: "Faveur", icon: GiLaurelCrown, suggestion: (n) => `Faveur des dieux ${n}`, daily: true },
   opening: { label: "Opening", icon: FaCompactDisc, suggestion: (n) => `Opening ${n}`, daily: true },
   titan: { label: "Titan", icon: GiGiant, suggestion: (n) => `Titan ${n}`, daily: true },
   nevron: { label: "Nevrons", icon: GiMonsterGrasp, suggestion: (n) => `Nevrons ${n}`, daily: true },
@@ -55,6 +58,8 @@ export const GAME_MODE_KINDS: Record<
   kit: { label: "Kit caviardé", icon: FaScroll, suggestion: (n) => `Kit caviardé ${n}`, daily: true },
   affiche: { label: "Affiche", icon: FaFilm, suggestion: (n) => `Affiche ${n}`, daily: true },
   arret: { label: "Arrêt sur image", icon: FaPauseCircle, suggestion: (n) => `Arrêt sur image ${n}`, daily: true },
+  miniature: { label: "Miniature", icon: FaYoutube, suggestion: (n) => `Miniature ${n}`, daily: true },
+  casting: { label: "Casting", icon: FaTheaterMasks, suggestion: (n) => `Casting ${n}`, daily: true },
   objet: { label: "Objets", icon: FaGem, suggestion: (n) => `Objets ${n}`, daily: true },
   implant: { label: "Implant", icon: FaMicrochip, suggestion: (n) => `Implant ${n}`, daily: true },
   iconique: { label: "Arme iconique", icon: GiPistolGun, suggestion: (n) => `Arme iconique ${n}`, daily: true },
