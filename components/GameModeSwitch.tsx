@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUserSecret, FaVolumeUp, FaVoteYea } from "react-icons/fa";
+import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMicrochip, FaMusic, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTshirt, FaUserAlt, FaUsers, FaUserSecret, FaVolumeUp, FaVoteYea } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import { MdCatchingPokemon } from "react-icons/md";
 import type { IconType } from "react-icons";
@@ -27,6 +27,7 @@ export const GAME_MODE_KINDS: Record<
 > = {
   dle: { label: "Personnages", icon: FaUserAlt, suggestion: (n) => `Deviner les personnages de ${n}`, daily: true },
   flou: { label: "Photo pixelisée", icon: FaEye, suggestion: (n) => `Photo pixelisée ${n}`, daily: true },
+  quiestce: { label: "Qui est-ce ?", icon: FaUsers, suggestion: (n) => `Qui est-ce ? ${n}`, daily: true },
   fusion: { label: "Fusion", icon: FaDna, suggestion: (n) => `Fusion ${n}`, daily: true },
   arene: { label: "Arène", icon: GiStoneTower, suggestion: (n) => `Arène des boss ${n}`, daily: true },
   competence: { label: "Compétence", icon: FaMagic, suggestion: (n) => `Compétence ${n}`, daily: true },

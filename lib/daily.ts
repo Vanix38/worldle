@@ -68,6 +68,9 @@ export const DAILY_SLOTS: Record<string, number> = {
   frise: 11,
   // Partage le créneau d'« implant » : Pokémon n'a ni implant, ni rire, ni inspiration, ni lore.
   fusion: 9,
+  // Présent sur tous les univers : aucun créneau n'est libre partout. Un créneau négatif prend le
+  // dernier perso jouable du classement du jour (les autres modes partent du début).
+  quiestce: -1,
 };
 
 /** Nombre de créneaux réservés (laisse de la place pour de futurs modes sans tout décaler). */
@@ -156,6 +159,7 @@ export function pickDailyId(
 ): string | undefined {
   const ranking = dailyRanking(rankingIds, dateKey, themeId);
   const slot = DAILY_SLOTS[kind] ?? hashString(kind) % DAILY_SLOT_COUNT;
+  if (slot < 0) return ranking.reverse().find(isEligible);
   for (let i = slot; i < ranking.length; i += DAILY_SLOT_COUNT) {
     if (isEligible(ranking[i])) return ranking[i];
   }
