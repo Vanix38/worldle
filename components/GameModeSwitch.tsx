@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMapMarkedAlt, FaMicrochip, FaMusic, FaPauseCircle, FaPuzzlePiece, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTheaterMasks, FaTshirt, FaUserAlt, FaUsers, FaUserSecret, FaVolumeUp, FaVoteYea, FaYoutube } from "react-icons/fa";
+import { FaAppleAlt, FaBalanceScale, FaScroll, FaStopwatch, FaArrowRight, FaBookDead, FaBookOpen, FaCalendarDay, FaCheck, FaCompactDisc, FaDna, FaEye, FaFilm, FaFire, FaGem, FaHeadset, FaHistory, FaImage, FaInfinity, FaLaughSquint, FaLightbulb, FaMagic, FaMapMarkedAlt, FaMicrochip, FaMusic, FaPauseCircle, FaPuzzlePiece, FaQuestion, FaQuoteLeft, FaRedo, FaRoute, FaSignal, FaShieldAlt, FaSmile, FaTh, FaTheaterMasks, FaTshirt, FaUserAlt, FaUsers, FaUserSecret, FaVolumeUp, FaVoteYea, FaYoutube } from "react-icons/fa";
 import { GiAura, GiCrossedSwords, GiGiant, GiLaurelCrown, GiMonsterGrasp, GiPistolGun, GiPunchBlast, GiRuneStone, GiStoneTower } from "react-icons/gi";
 import { MdCatchingPokemon } from "react-icons/md";
 import type { IconType } from "react-icons";
@@ -71,6 +71,8 @@ export const GAME_MODE_KINDS: Record<
   plusmoins: { label: "Plus ou moins", icon: FaBalanceScale, suggestion: (n) => `Plus ou moins ${n}` },
   contretype: { label: "Contre-type", icon: GiPunchBlast, suggestion: (n) => `Contre-type ${n}` },
   chrono: { label: "Contre-la-montre", icon: FaStopwatch, suggestion: (n) => `Contre-la-montre ${n}` },
+  // Toujours libre : les mêmes questions à chaque partie, donc pas de défi du jour.
+  quiz: { label: "Quiz", icon: FaQuestion, suggestion: (n) => `Quiz ${n}` },
   grille: { label: "Grille", icon: FaTh, suggestion: (n) => `Grille ${n}` },
   intrus: { label: "Qui est l'intrus ?", icon: FaUserSecret, suggestion: (n) => `Qui est l'intrus ? ${n}` },
   logo: { label: "Icônes", icon: FaShieldAlt, suggestion: (n) => `Icônes ${n}` },

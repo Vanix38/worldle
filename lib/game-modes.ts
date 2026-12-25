@@ -34,6 +34,7 @@ import { getPerkUniverseIds } from "@/lib/perks-data";
 import { getBoonUniverseIds } from "@/lib/faveurs-data";
 import { getElectionUniverseIds } from "@/lib/elections-data";
 import { getProUniverseIds } from "@/lib/pros-data";
+import { getQuizUniverseIds } from "@/lib/quizzes-data";
 
 /**
  * Links between game modes of the same theme ("rebond" dle <-> Logo Quiz <-> futurs modes).
@@ -457,6 +458,12 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
       .filter((u) => ids.has(u.id))
       .map((u) => ({ kind: "election", id: u.id, name: u.name, href: `/election/${u.id}`, themes: [u.id] }));
   },
+  quiz: () => {
+    const ids = new Set(getQuizUniverseIds());
+    return getUniverses()
+      .filter((u) => ids.has(u.id))
+      .map((u) => ({ kind: "quiz", id: u.id, name: u.name, href: `/quiz/${u.id}`, themes: [u.id] }));
+  },
   grille: () =>
     getUniverses()
       .filter((u) => u.gridFields)
@@ -502,7 +509,7 @@ const PROVIDERS: Record<GameModeKind, GameModeProvider> = {
 };
 
 /** Mode order in the switch (also the order of the kinds). */
-export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "quiestce", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "casting", "miniature", "arret", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "faveur", "fruit", "rire", "nen", "frise", "carte", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "grille", "intrus", "logo"];
+export const GAME_MODE_ORDER: GameModeKind[] = ["dle", "flou", "quiestce", "fusion", "arene", "competence", "son", "technique", "splash", "puzzle", "lignee", "citation", "emoji", "titan", "nevron", "affiche", "casting", "miniature", "arret", "inspiration", "lore", "parcours", "journal", "equipe", "crescendo", "kit", "musique", "opening", "perk", "faveur", "fruit", "rire", "nen", "frise", "carte", "objet", "arme", "pro", "plusmoins", "contretype", "chrono", "implant", "iconique", "election", "quiz", "grille", "intrus", "logo"];
 
 let cache: GameModeEntry[] | null = null;
 function allEntries(): GameModeEntry[] {
