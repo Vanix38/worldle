@@ -438,7 +438,7 @@ export function QuizBoard({ universeId, quiz, modes }: QuizBoardProps) {
             ))}
           </div>
         ) : null}
-        <h2 className="text-lg font-bold leading-snug text-white sm:text-xl">{stripAccents(question.question)}</h2>
+        <h2 className="text-balance text-lg font-bold leading-snug text-white sm:text-xl">{stripAccents(question.question)}</h2>
       </div>
 
       {/* key : la saisie en cours repart de zéro à chaque question et à chaque partie. */}

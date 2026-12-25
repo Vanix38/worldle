@@ -34,7 +34,8 @@ export function matchesQuizText(typed: string, accepted: string[]): boolean {
   if (!guess) return false;
   return accepted.some((answer) => {
     const target = normalizeQuizText(answer);
-    return editDistance(guess, target) <= typosAllowed(target.length);
+    // Un chiffre faux n'est pas une faute de frappe : « 3334 » ≠ « 3333 ».
+    return editDistance(guess, target) <= (/\d/.test(target) ? 0 : typosAllowed(target.length));
   });
 }
 
